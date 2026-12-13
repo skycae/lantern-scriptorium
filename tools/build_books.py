@@ -22,12 +22,18 @@ def clean(p):
     p = re.sub(r'\*\d+\*\s*', '', p)
     return p.strip()
 
-def paras(block, verse):
+def is_poem(lines):
+    # a block of short, indented lines inside a prose book (e.g. Boethius' Songs)
+    ls = [x for x in lines if x.strip()]
+    return len(ls) >= 2 and all(x.startswith('  ') and len(x.rstrip()) < 72 for x in ls)
+
+def paras(block, verse, poems=False):
     out, cur = [], []
     for l in block + ['']:
         if l.strip() == '':
             if cur:
-                out.append('\n'.join(x.rstrip() for x in cur) if verse else re.sub(r'\s+', ' ', ' '.join(cur)).strip())
+                v = verse or (poems and is_poem(cur))
+                out.append('\n'.join(x.rstrip() for x in cur) if v else re.sub(r'\s+', ' ', ' '.join(cur)).strip())
                 cur = []
         else:
             cur.append(l)
@@ -37,11 +43,11 @@ def paras(block, verse):
         if not s or re.fullmatch(r'[\*\s\.\-=]+', s): continue
         if re.match(r'\[(Footnote|Illustration|Sidenote|FN#)|^\[\d+\]', s): continue
         if re.fullmatch(r'#.*#', s): continue
-        if verse:
+        if verse or '\n' in p:
             # keep indentation of verse but drop a shared left margin
             ls = p.split('\n'); m = min(len(x) - len(x.lstrip()) for x in ls if x.strip())
             p = '\n'.join(x[m:] for x in ls)
-        if verse:
+        if verse or '\n' in p:
             p = '\n'.join(x for x in p.split('\n') if not re.fullmatch(r'[\s*]+', x))
         c = clean(p).replace('\ufffd', '')
         if c: res.append(c)
@@ -88,7 +94,7 @@ def build(b):
     chapters = []
     for s in secs:
         if s['drop']: continue
-        p = paras(s['lines'], verse)
+        p = paras(s['lines'], verse, b.get('poems', False))
         if b.get('english'): p = [x for x in p if english(x)]
         if b.get('strip'): p = [re.sub(r'\s+', ' ', re.sub(b['strip'], '', x)).strip() if not b.get('verse') else re.sub(b['strip'], '', x) for x in p]
         if b.get('fnum'): p = [re.sub(r"(?<=[A-Za-z!?.,;:'\"])\d+\b", '', x) for x in p]
@@ -145,6 +151,7 @@ def build(b):
                 out.append({'title': f"{c['title']} · part {idx}", 'paras': part}); part = []; idx += 1
         if part: out.append({'title': f"{c['title']} · part {idx}" if idx > 1 else c['title'], 'paras': part})
     book = {'id': b['id'], 'title': b['title'], 'author': b['author'], 'year': b['year'], 'blurb': b['blurb'], 'verse': verse,
+            **({'poems': True} if b.get('poems') else {}),
             'source': 'Public domain' + (f"; translated by {b['tr']}" if b.get('tr') else ''), 'chapters': out}
     s = json.dumps(book, ensure_ascii=False, separators=(',', ':'))
     open(OUT + b['id'] + '.json', 'w').write(s)
@@ -254,7 +261,7 @@ dict(id='enchiridion', pg=45109, file='45109.txt', title='The Enchiridion', auth
      blurb='A pocket handbook of Stoic advice: control what you can, accept the rest.', start=410, head=r'^\s*'+R+r'\s*$', merge=6000, unit='Sayings ', stop=r"The Library of Liberal Arts"),
 dict(id='lucretius', pg=785, file='785.txt', title='On the Nature of Things', author='Lucretius', year='c. 55 BC', tr='William Ellery Leonard', shelf='Philosophy', verse=True,
      blurb='A Roman poem explaining atoms, the soul, and why we need not fear death.', start=47, head=r'^BOOK '+R+r'\s*$'),
-dict(id='boethius', pg=14328, file='14328.txt', title='The Consolation of Philosophy', author='Boethius', year='524', tr='H. R. James', shelf='Philosophy',
+dict(id='boethius', pg=14328, file='14328.txt', title='The Consolation of Philosophy', author='Boethius', year='524', tr='H. R. James', shelf='Philosophy', poems=True,
      blurb='Awaiting execution, a Roman statesman is visited by Lady Philosophy.', start=279, head=r'^BOOK '+R+r'\.\s*$', stop=r'^EPILOGUE\.'),
 dict(id='confessions', pg=3296, file='3296.txt', title='Confessions', author='Augustine of Hippo', year='c. 400', tr='E. B. Pusey', shelf='Philosophy',
      blurb='The first great autobiography: a restless young man searches for truth.', start=52, head=r'^BOOK '+R+r'\s*$'),
