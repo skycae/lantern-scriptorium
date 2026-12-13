@@ -1,0 +1,92 @@
+[
+{
+"id": "republic",
+"title": "The Republic",
+"author": "Plato",
+"year": "c. 375 BC",
+"blurb": "Socrates and friends ask what justice is, and build an ideal city to find out.",
+"chapters": 10,
+"chars": 633335
+},
+{
+"id": "meditations",
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"year": "c. 180",
+"blurb": "Private notes of a Roman emperor on patience, duty and the shortness of life.",
+"chapters": 12,
+"chars": 313959
+},
+{
+"id": "art-of-war",
+"title": "The Art of War",
+"author": "Sun Tzu",
+"year": "c. 500 BC",
+"blurb": "Thirteen short chapters on strategy, planning and winning without fighting.",
+"chapters": 13,
+"chars": 229060
+},
+{
+"id": "prince",
+"title": "The Prince",
+"author": "Niccolò Machiavelli",
+"year": "1532",
+"blurb": "A blunt handbook on how rulers gain power and keep it.",
+"chapters": 26,
+"chars": 252308
+},
+{
+"id": "frankenstein",
+"title": "Frankenstein",
+"author": "Mary Shelley",
+"year": "1818",
+"blurb": "A young scientist builds a living creature and runs from what he has made.",
+"chapters": 28,
+"chars": 417040
+},
+{
+"id": "pride-and-prejudice",
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": "1813",
+"blurb": "Elizabeth Bennet, Mr. Darcy, and a great deal of misjudgment on both sides.",
+"chapters": 61,
+"chars": 678754
+},
+{
+"id": "walden",
+"title": "Walden",
+"author": "Henry David Thoreau",
+"year": "1854",
+"blurb": "Two years in a cabin by a pond, and what living simply taught him.",
+"chapters": 19,
+"chars": 630344
+},
+{
+"id": "hamlet",
+"title": "Hamlet",
+"author": "William Shakespeare",
+"year": "1603",
+"blurb": "A Danish prince, a ghost, and a revenge he cannot bring himself to take.",
+"chapters": 20,
+"chars": 169736
+},
+{
+"id": "alice",
+"title": "Alice's Adventures in Wonderland",
+"author": "Lewis Carroll",
+"year": "1865",
+"blurb": "A girl follows a rabbit underground into a world of riddles and nonsense logic.",
+"chapters": 11,
+"chars": 141088
+},
+{
+"id": "paradise-lost",
+"title": "Paradise Lost",
+"author": "John Milton",
+"year": "1667",
+"blurb": "An epic poem of the fall of Satan and of Adam and Eve.",
+"chapters": 12,
+"chars": 456677
+}
+]

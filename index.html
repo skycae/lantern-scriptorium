@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Lantern Scriptorium</title>
+<meta name="claude:search" content="A cozy reading and study game set in a candlelit scriptorium. You read classic books at an oak desk, earn ink, take quizzes from a pet familiar, keep notes and quests, and run a candle focus timer. Hand-drawn style art with a night window, sleeping cat, lantern and bookshelves; installable on a phone home screen.">
+<meta name="description" content="A cozy study game: read classic books by candlelight, earn ink, and take quizzes from your familiar.">
+<meta name="theme-color" content="#2a1f18">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Scriptorium">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=UnifrakturMaguntia&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+[hidden]{display:none!important}
+body{margin:0}
+/* Layout: a scriptorium wall (scene) above an oak desk; on the desk sit the
+   scholar's corner (portrait, familiar, candle), the open book, and a notebook. */
+:root{
+  --wall:#cdbd9d; --wall-deep:#a99572; --stone-line:#b6a47f;
+  --sky-top:#9fc3d6; --sky-low:#f2dfae; --glass-lead:#5a4a36;
+  --oak:#7a5434; --oak-deep:#57391f; --oak-hi:#93694a;
+  --vellum:#f3e8cf; --vellum-edge:#e2d1ab; --paper:#f7f1e1; --paper-line:#c9d6de;
+  --ink:#2c2118; --ink-soft:#5d4c3b; --ink-faint:#8a7864;
+  --rubric:#9a2f22; --gold:#b48a32; --gold-hi:#d8b25a;
+  --verdigris:#2f6b5b; --verdigris-hi:#3d8572; --on-accent:#f6efe0;
+  --ok:#3f7a3a; --bad:#a63a2a; --shadow:rgba(44,28,12,.28);
+  --font-display:"IM Fell English SC","Cormorant SC",Georgia,serif;
+  --font-head:"IM Fell English",Georgia,serif;
+  --font-read:"EB Garamond",Garamond,Georgia,serif;
+  --font-ui:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
+  --font-initial:"UnifrakturMaguntia","IM Fell English",serif;
+  --read-size:20px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --wall:#2b2620; --wall-deep:#1f1b16; --stone-line:#3a332a;
+  --sky-top:#0d1830; --sky-low:#2a3558; --glass-lead:#16120d;
+  --oak:#3b281a; --oak-deep:#261910; --oak-hi:#4f3624;
+  --vellum:#2e261c; --vellum-edge:#3b3124; --paper:#29231b; --paper-line:#3a3a3a;
+  --ink:#ecdfc4; --ink-soft:#c4b293; --ink-faint:#8f7f66;
+  --rubric:#e0735c; --gold:#d6aa4e; --gold-hi:#f0cc77;
+  --verdigris:#4a9a83; --verdigris-hi:#5db39a; --on-accent:#14110c;
+  --ok:#7fbf6f; --bad:#e2725e; --shadow:rgba(0,0,0,.5); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --wall:#2b2620; --wall-deep:#1f1b16; --stone-line:#3a332a;
+  --sky-top:#0d1830; --sky-low:#2a3558; --glass-lead:#16120d;
+  --oak:#3b281a; --oak-deep:#261910; --oak-hi:#4f3624;
+  --vellum:#2e261c; --vellum-edge:#3b3124; --paper:#29231b; --paper-line:#3a3a3a;
+  --ink:#ecdfc4; --ink-soft:#c4b293; --ink-faint:#8f7f66;
+  --rubric:#e0735c; --gold:#d6aa4e; --gold-hi:#f0cc77;
+  --verdigris:#4a9a83; --verdigris-hi:#5db39a; --on-accent:#14110c;
+  --ok:#7fbf6f; --bad:#e2725e; --shadow:rgba(0,0,0,.5); color-scheme:dark}
+
+html,body{height:100%}
+body{background:var(--oak-deep);color:var(--ink);font-family:var(--font-ui);font-size:15px;overflow:hidden}
+*{box-sizing:border-box}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+.app{height:100%;display:flex;flex-direction:column}
+
+/* ---------- scene ---------- */
+.scene{position:relative;flex:0 0 auto;height:150px;background:var(--wall);overflow:hidden;border-bottom:6px solid var(--oak-hi)}
+.scene svg.wall{position:absolute;inset:0;width:100%;height:100%}
+.hud{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+  padding-top:12px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));pointer-events:none}
+.hud>*{pointer-events:auto}
+.crest{background:color-mix(in srgb,var(--vellum) 92%,transparent);border:1px solid var(--vellum-edge);border-radius:6px;padding:8px 12px;box-shadow:0 2px 8px var(--shadow);min-width:0;max-width:340px}
+.crest .who{font-family:var(--font-display);font-size:20px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crest .rank{font-size:13px;color:var(--ink-soft);letter-spacing:.04em}
+.inkbar{height:7px;border-radius:4px;background:var(--vellum-edge);margin-top:6px;overflow:hidden}
+.inkbar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));width:0;transition:width .6s}
+.inkline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);margin-top:3px;font-variant-numeric:tabular-nums}
+.hud-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.hbtn{background:color-mix(in srgb,var(--vellum) 92%,transparent);border:1px solid var(--vellum-edge);border-radius:999px;padding:6px 12px;font-size:14px;box-shadow:0 2px 6px var(--shadow);display:inline-flex;gap:6px;align-items:center}
+.hbtn[aria-pressed="true"]{background:var(--verdigris);color:var(--on-accent);border-color:var(--verdigris)}
+.hbtn svg{width:16px;height:16px}
+
+/* ---------- desk ---------- */
+.desk{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:250px minmax(0,1fr) 330px;gap:18px;
+  padding-block:18px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  background:
+   repeating-linear-gradient(90deg,transparent 0 140px,rgba(0,0,0,.06) 140px 142px),
+   repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 3px,transparent 3px 9px),
+   linear-gradient(180deg,var(--oak),var(--oak-deep))}
+.pane{min-height:0;min-width:0}
+
+/* scholar corner */
+.corner{display:flex;flex-direction:column;gap:14px;overflow-y:auto;padding-bottom:8px}
+.portrait{background:var(--vellum);border-radius:110px 110px 8px 8px;padding:10px 10px 12px;box-shadow:0 4px 14px var(--shadow);text-align:center;border:3px solid var(--gold)}
+.portrait svg{width:100%;max-width:170px;display:block;margin:0 auto}
+.portrait .nm{font-family:var(--font-head);font-size:18px;margin-top:2px}
+.portrait .ord{font-size:12.5px;color:var(--ink-soft)}
+.portrait button{margin-top:8px}
+.familiar-spot{position:relative;padding-top:70px}
+.bubble{position:absolute;left:0;right:0;top:0;background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 11px;font-family:var(--font-read);font-size:15.5px;line-height:1.3;box-shadow:0 3px 10px var(--shadow);min-height:56px}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-9px;border:9px solid transparent;border-bottom:0;border-top-color:var(--paper);transform:translateX(-50%)}
+.bubble b{font-family:var(--font-head);font-weight:400;color:var(--rubric)}
+.familiar{display:block;width:130px;height:130px;margin:6px auto 0;background:none;border:0;padding:0;position:relative}
+.familiar svg{width:100%;height:100%;animation:bob 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.familiar .eyes{animation:blink 6s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px) scaleY(1.01)}}
+@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+.heart{position:absolute;font-size:18px;color:var(--rubric);pointer-events:none;animation:float 1.4s ease-out forwards}
+@keyframes float{to{transform:translateY(-60px);opacity:0}}
+.fam-actions{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+.trinkets{display:flex;gap:6px;align-items:flex-end;justify-content:center;min-height:56px;flex-wrap:wrap}
+.trinkets svg{height:54px;width:auto}
+.candle-card{background:color-mix(in srgb,var(--oak-deep) 70%,transparent);border-radius:8px;padding:10px;color:#f0e2c4;display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center}
+.candle-card .t{font-variant-numeric:tabular-nums;font-size:22px;font-family:var(--font-head)}
+.candle-card .s{font-size:12.5px;opacity:.85}
+.candle-card select,.candle-card button{font-size:13px}
+.candle-card .row{display:flex;gap:6px;margin-top:5px;flex-wrap:wrap}
+#candleSvg{width:44px;height:84px}
+.fl{animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45}}
+.flame{animation:flick 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flick{0%,100%{transform:scale(1,1)}30%{transform:scale(.92,1.06) rotate(-2deg)}60%{transform:scale(1.04,.96) rotate(2deg)}}
+
+/* buttons */
+.btn{border:1px solid var(--vellum-edge);background:var(--paper);border-radius:6px;padding:6px 11px;font-size:14px}
+.btn:hover{border-color:var(--gold)}
+.btn.primary{background:var(--verdigris);border-color:var(--verdigris);color:var(--on-accent)}
+.btn.primary:hover{background:var(--verdigris-hi)}
+.btn.gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold));border-color:var(--gold);color:#2a1d08}
+.btn.small{padding:3px 8px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:default}
+
+/* ---------- book ---------- */
+.book{display:flex;flex-direction:column;background:var(--vellum);border-radius:4px;box-shadow:0 10px 30px var(--shadow),inset 0 0 60px rgba(120,80,30,.12);border:1px solid var(--vellum-edge);position:relative}
+.book::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:4px;box-shadow:inset 14px 0 18px -14px rgba(60,35,10,.35)}
+.bookbar{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid var(--vellum-edge);flex-wrap:wrap}
+.bookbar .ttl{flex:1 1 200px;min-width:0}
+.bookbar .ttl b{font-family:var(--font-head);font-weight:400;font-size:18px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bookbar .ttl span{font-size:13px;color:var(--ink-soft)}
+.bookbar select{max-width:220px;font-size:13.5px;background:var(--paper);border:1px solid var(--vellum-edge);border-radius:6px;padding:5px;color:var(--ink)}
+.pages{flex:1;min-height:0;overflow-y:auto;scroll-behavior:auto;padding-block:28px 60px;padding-inline:clamp(18px,5vw,64px)}
+.leaf{max-width:66ch;margin:0 auto;font-family:var(--font-read);font-size:var(--read-size);line-height:1.62;color:var(--ink)}
+.leaf h2{font-family:var(--font-head);font-weight:400;color:var(--rubric);text-align:center;font-size:1.45em;line-height:1.2;margin:0 0 .2em;text-wrap:balance}
+.leaf .byline{text-align:center;font-style:italic;color:var(--ink-soft);margin-bottom:1.6em;font-size:.85em}
+.leaf .orn{text-align:center;color:var(--gold);letter-spacing:.6em;margin:.4em 0 1.2em}
+.leaf p{margin:0 0 .9em;text-align:justify;hyphens:auto}
+.leaf p.verse{text-align:left;white-space:pre-line}
+.leaf p.note{font-size:.82em;color:var(--ink-soft);border-left:2px solid var(--vellum-edge);padding-left:.8em;text-align:left}
+.leaf p.first::first-letter{font-family:var(--font-initial);float:left;font-size:3.6em;line-height:.8;padding:.06em .1em 0 0;color:var(--rubric);text-shadow:1px 1px 0 var(--gold-hi)}
+.leaf p.seen{}
+.leaf .endmark{text-align:center;margin:2em 0 0;color:var(--ink-soft);font-style:italic}
+.readprog{height:3px;background:var(--vellum-edge)}
+.readprog i{display:block;height:100%;width:0;background:var(--rubric)}
+.bookfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px;border-top:1px solid var(--vellum-edge);font-size:13px;color:var(--ink-soft);flex-wrap:wrap}
+.selbar{position:fixed;z-index:40;display:flex;gap:4px;background:var(--ink);color:var(--vellum);padding:4px;border-radius:8px;box-shadow:0 4px 14px var(--shadow)}
+.selbar button{background:transparent;border:0;color:var(--vellum);padding:5px 9px;border-radius:5px;font-size:13.5px}
+.selbar button:hover{background:rgba(255,255,255,.12)}
+.loading{text-align:center;color:var(--ink-soft);font-style:italic;padding:40px 0}
+
+/* ---------- notebook ---------- */
+.notebook{display:flex;flex-direction:column;background:var(--paper);border-radius:3px 8px 8px 3px;box-shadow:0 8px 22px var(--shadow);border-left:14px solid var(--verdigris);position:relative}
+.tabs{display:flex;gap:2px;padding:8px 10px 0;border-bottom:1px solid var(--vellum-edge)}
+.tab{background:transparent;border:0;border-bottom:3px solid transparent;padding:6px 10px;font-family:var(--font-head);font-size:17px;color:var(--ink-soft)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--rubric)}
+.tabpanel{flex:1;min-height:0;overflow-y:auto;padding:12px 14px 20px}
+.lined{background-image:repeating-linear-gradient(180deg,transparent 0 27px,var(--paper-line) 27px 28px);background-attachment:local}
+textarea,input[type=text],input[type=number],select{font:inherit;color:var(--ink)}
+.noteform textarea{width:100%;min-height:76px;resize:vertical;background:transparent;border:1px dashed var(--vellum-edge);border-radius:6px;padding:8px;font-family:var(--font-read);font-size:16px;line-height:1.4}
+.noteform .quote{font-family:var(--font-read);font-style:italic;font-size:14.5px;color:var(--ink-soft);border-left:3px solid var(--gold);padding:2px 8px;margin-bottom:6px;max-height:90px;overflow:auto}
+.noteform .row{display:flex;justify-content:space-between;gap:8px;margin-top:6px;align-items:center;flex-wrap:wrap}
+.filter{font-size:13px;color:var(--ink-soft);display:flex;gap:6px;align-items:center;margin:12px 0 4px}
+.filter select{font-size:13px;background:var(--paper);border:1px solid var(--vellum-edge);border-radius:5px;padding:2px 4px}
+.note{padding:10px 0;border-bottom:1px solid var(--vellum-edge)}
+.note .meta{font-size:12px;color:var(--ink-faint);display:flex;justify-content:space-between;gap:6px}
+.note .meta button{background:none;border:0;color:var(--ink-faint);font-size:12px;padding:0}
+.note .meta button:hover{color:var(--bad)}
+.note blockquote{margin:4px 0;font-family:var(--font-read);font-style:italic;color:var(--ink-soft);border-left:3px solid var(--gold);padding-left:8px;font-size:15px}
+.note .body{font-family:var(--font-read);font-size:16.5px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{color:var(--ink-faint);font-style:italic;font-family:var(--font-read);font-size:16px;padding:14px 0}
+
+.quest{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--vellum-edge)}
+.seal{width:26px;height:26px;border-radius:50%;border:2px solid var(--ink-faint);display:grid;place-items:center;font-size:13px;background:transparent;padding:0}
+.quest.done .seal{background:var(--rubric);border-color:var(--rubric);color:#fff;box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 30%,transparent)}
+.quest .qt{font-family:var(--font-read);font-size:16.5px;line-height:1.25}
+.quest.done .qt{color:var(--ink-soft)}
+.quest .qm{font-size:12.5px;color:var(--ink-faint);display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:3px}
+.quest .qbar{height:5px;background:var(--vellum-edge);border-radius:3px;margin-top:5px;overflow:hidden}
+.quest .qbar i{display:block;height:100%;background:var(--verdigris)}
+.chip{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:0 6px}
+.chip.daily{color:var(--verdigris)} .chip.once{color:var(--gold)}
+.qdel{background:none;border:0;color:var(--ink-faint);font-size:12px;padding:0;margin-left:auto}
+.qdel:hover{color:var(--bad)}
+.questform{margin-top:14px;background:color-mix(in srgb,var(--vellum) 60%,transparent);border-radius:8px;padding:10px;display:grid;gap:8px}
+.questform label{font-size:12.5px;color:var(--ink-soft);display:grid;gap:3px}
+.questform input,.questform select{background:var(--paper);border:1px solid var(--vellum-edge);border-radius:5px;padding:5px 7px;width:100%}
+.questform .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+h3.sec{font-family:var(--font-display);font-weight:400;font-size:15px;letter-spacing:.06em;color:var(--rubric);margin:14px 0 2px}
+h3.sec:first-child{margin-top:0}
+.statgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
+.stat{background:color-mix(in srgb,var(--vellum) 70%,transparent);border-radius:6px;padding:8px}
+.stat b{display:block;font-family:var(--font-head);font-size:22px;font-weight:400;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--ink-soft)}
+
+/* ---------- modals ---------- */
+.veil{position:fixed;inset:0;background:rgba(20,12,4,.55);z-index:50;display:grid;place-items:center;padding:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.modal{background:var(--vellum);color:var(--ink);border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);width:min(760px,100%);max-height:min(88vh,100%);overflow:auto;position:relative;border:1px solid var(--vellum-edge)}
+.modal header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;border-bottom:1px solid var(--vellum-edge);position:sticky;top:0;background:var(--vellum);z-index:2}
+.modal header h2{font-family:var(--font-display);font-weight:400;font-size:22px;margin:0;color:var(--rubric)}
+.modal .x{background:none;border:0;font-size:24px;line-height:1;color:var(--ink-soft);padding:2px 6px}
+.modal .inner{padding:16px 18px 20px}
+
+/* library */
+.shelf{display:flex;align-items:flex-end;gap:5px;padding:14px 10px 0;border-bottom:14px solid var(--oak);background:linear-gradient(180deg,transparent 70%,rgba(0,0,0,.08));overflow-x:auto;min-height:190px;border-radius:4px 4px 0 0}
+.spine{flex:0 0 auto;width:46px;border-radius:3px 3px 0 0;border:0;padding:10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;color:#f5ead2;box-shadow:inset -4px 0 6px rgba(0,0,0,.25),inset 3px 0 3px rgba(255,255,255,.12);transition:transform .2s}
+.spine:hover,.spine[aria-pressed="true"]{transform:translateY(-10px)}
+.spine .st{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--font-head);font-size:14.5px;line-height:1.05;max-height:130px;overflow:hidden;text-align:left}
+.spine .band{width:100%;height:3px;background:var(--gold-hi);opacity:.8}
+.spine.add{background:repeating-linear-gradient(45deg,var(--vellum-edge) 0 6px,transparent 6px 12px);color:var(--ink);border:2px dashed var(--ink-faint)}
+.bookcard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:16px 4px 4px;align-items:start}
+.bookcard h4{font-family:var(--font-head);font-weight:400;font-size:24px;margin:0}
+.bookcard .au{color:var(--ink-soft);font-style:italic;font-family:var(--font-read);font-size:17px}
+.bookcard p{font-family:var(--font-read);font-size:17px;margin:.5em 0}
+.bookcard .facts{font-size:13px;color:var(--ink-faint)}
+.uploader{margin-top:18px;border:2px dashed var(--vellum-edge);border-radius:8px;padding:14px;font-size:14px;color:var(--ink-soft)}
+.uploader b{color:var(--ink)}
+
+/* wardrobe */
+.wardrobe{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px}
+.wardrobe .preview{background:var(--paper);border-radius:110px 110px 10px 10px;border:3px solid var(--gold);padding:10px}
+.wardrobe .preview svg{width:100%}
+.opts{display:grid;gap:12px}
+.opt label.l{font-size:12.5px;color:var(--ink-soft);display:block;margin-bottom:4px;letter-spacing:.04em}
+.opt input[type=text]{width:100%;background:var(--paper);border:1px solid var(--vellum-edge);border-radius:6px;padding:6px 8px}
+.swatches{display:flex;gap:6px;flex-wrap:wrap}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid var(--vellum-edge);padding:0}
+.sw[aria-pressed="true"]{outline:3px solid var(--rubric);outline-offset:1px}
+.pill{border:1px solid var(--vellum-edge);background:var(--paper);border-radius:999px;padding:4px 11px;font-size:13.5px}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--vellum);border-color:var(--ink)}
+.pill:disabled{opacity:.45;cursor:not-allowed}
+.famgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.famopt{background:var(--paper);border:2px solid var(--vellum-edge);border-radius:8px;padding:6px 4px;font-size:13px}
+.famopt svg{width:100%;height:70px}
+.famopt[aria-pressed="true"]{border-color:var(--rubric)}
+
+/* quiz */
+.quiz .head{display:flex;gap:12px;align-items:center}
+.quiz .head svg{width:70px;height:70px;flex:0 0 auto}
+.quiz .intro{font-family:var(--font-read);font-size:18px;font-style:italic}
+.quiz .qnum{font-size:12.5px;color:var(--ink-faint);letter-spacing:.06em;margin-top:16px}
+.quiz .q{font-family:var(--font-read);font-size:21px;line-height:1.3;margin:4px 0 12px;text-wrap:balance}
+.choices{display:grid;gap:8px}
+.choice{text-align:left;background:var(--paper);border:1px solid var(--vellum-edge);border-radius:8px;padding:10px 12px;font-family:var(--font-read);font-size:17px;display:flex;gap:10px}
+.choice .k{font-family:var(--font-display);color:var(--rubric);width:1.2em;flex:0 0 auto}
+.choice:hover:not(:disabled){border-color:var(--gold)}
+.choice.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--paper))}
+.choice.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--paper))}
+.choice:disabled{cursor:default}
+.explain{margin-top:12px;font-family:var(--font-read);font-size:16.5px;background:var(--paper);border-radius:8px;padding:10px 12px;border-left:4px solid var(--gold)}
+.explain q{display:block;font-style:italic;color:var(--ink-soft);margin-top:6px}
+.qfoot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:10px;flex-wrap:wrap}
+.pips{display:flex;gap:5px}
+.pips i{width:10px;height:10px;border-radius:50%;background:var(--vellum-edge)}
+.pips i.r{background:var(--ok)} .pips i.w{background:var(--bad)} .pips i.c{outline:2px solid var(--ink-soft)}
+.thinking{display:flex;gap:16px;align-items:center;padding:20px 0;font-family:var(--font-read);font-size:18px;font-style:italic}
+.thinking svg{width:90px;height:90px;flex:0 0 auto;animation:bob 1.2s ease-in-out infinite}
+.dots::after{content:"";animation:dots 1.4s steps(4) infinite}
+@keyframes dots{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+.scorebig{font-family:var(--font-display);font-size:48px;color:var(--rubric);text-align:center;margin:10px 0 0;font-variant-numeric:tabular-nums}
+.answer{font-family:var(--font-read);font-size:18px;line-height:1.5;white-space:pre-wrap}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--vellum);padding:9px 16px;border-radius:999px;z-index:70;box-shadow:0 6px 20px var(--shadow);font-size:14.5px;max-width:calc(100% - 32px);text-align:center}
+.toast.gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold));color:#2a1d08}
+
+.mobtabs{display:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .desk{grid-template-columns:210px minmax(0,1fr) 290px;gap:12px}
+}
+@media (max-width:980px){
+  .desk{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+  .desk>.pane{display:none}
+  .desk[data-view="read"]>.book,.desk[data-view="desk"]>.corner,.desk[data-view="notes"]>.notebook{display:flex}
+  .corner{max-width:520px;width:100%;margin:0 auto}
+  .mobtabs{display:flex;background:var(--oak-deep);border-top:1px solid var(--oak-hi);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+  .mobtabs button{flex:1;background:none;border:0;color:#e9d9b8;padding:10px 4px;font-family:var(--font-head);font-size:16px;border-top:3px solid transparent}
+  .mobtabs button[aria-selected="true"]{border-top-color:var(--gold-hi);color:#fff}
+  .scene{height:118px}
+  .crest .who{font-size:17px}
+  .hbtn .lbl{display:none}
+  .wardrobe{grid-template-columns:1fr}
+  .wardrobe .preview{max-width:200px;margin:0 auto}
+}
+@media (max-width:560px){
+  .crest{max-width:200px;padding:6px 9px}
+  .crest .rank{font-size:12px}
+  :root{--read-size:18px}
+  .famgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bookcard{grid-template-columns:1fr}
+  .pages{padding-inline:16px}
+  #footR{display:none}
+}
+
+
+/* ---------- welcome screen ---------- */
+.splash{position:fixed;inset:0;z-index:90;background:linear-gradient(180deg,#6b4a2e,#3d2614);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;transition:opacity .7s ease,visibility .7s;overflow:hidden}
+.splash.gone{opacity:0;visibility:hidden}
+.splash>svg{position:absolute;left:0;top:0;width:100%;height:calc(100% - 250px - env(safe-area-inset-bottom,0px))}
+.splash>svg{}
+@media (min-aspect-ratio:3/4){.splash>svg{width:auto;aspect-ratio:400/560;left:50%;transform:translateX(-50%);top:24px;height:calc(100% - 270px);border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.5)}}
+.splash .sflame{animation:flick 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.steam{animation:steam 3.2s ease-in-out infinite}
+@keyframes steam{0%,100%{opacity:.15;transform:translateY(2px)}50%{opacity:.6;transform:translateY(-3px)}}
+.splash .card{position:relative;text-align:center;color:#f3e8cf;padding:0 24px calc(40px + env(safe-area-inset-bottom,0px));width:100%;}
+.splash h1{font-family:var(--font-display);font-weight:400;font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 6px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.splash p{font-family:var(--font-read);font-style:italic;font-size:18px;margin:0 0 18px;color:#e9d9b8}
+.splash .go{font-family:var(--font-head);font-size:20px;padding:12px 34px;border-radius:999px;border:0;background:linear-gradient(180deg,#f0cc77,#b48a32);color:#2a1d08;box-shadow:0 6px 24px rgba(242,181,65,.35);min-height:48px}
+.splash .hint{display:block;margin-top:14px;font-size:13.5px;color:#cbb791;font-family:var(--font-ui)}
+/* ---------- desk still life ---------- */
+.still{display:block;width:100%;max-width:300px;margin:4px auto 0;opacity:.95}
+/* ---------- phone polish ---------- */
+.inkline{gap:8px}
+.mobtabs button svg{display:block;width:22px;height:22px;margin:0 auto 2px}
+@media (max-width:980px){
+  .mobtabs button{min-height:56px;font-size:15px}
+  .bookbar{padding:10px 12px;gap:6px}
+  .bookbar .ttl{flex:1 1 100%}
+  .bookbar select{flex:1 1 auto;min-width:0;max-width:60%}
+  .bookbar .btn.small{min-height:36px;min-width:36px}
+  .desk{padding-block:12px}
+}
+@media (max-width:560px){
+  .leaf p{text-align:left}
+  .desk{padding-left:max(10px,env(safe-area-inset-left,0px));padding-right:max(10px,env(safe-area-inset-right,0px))}
+}
+@media (display-mode: standalone){
+  .scene{padding-top:env(safe-area-inset-top,0px);height:calc(150px + env(safe-area-inset-top,0px))}
+  .hud{padding-top:calc(12px + env(safe-area-inset-top,0px))}
+  @media (max-width:980px){.scene{height:calc(118px + env(safe-area-inset-top,0px))}}
+}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+<div class="splash" id="splash" role="dialog" aria-label="Welcome">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1f18"/><stop offset="1" stop-color="#3d2a1c"/></linearGradient>
+<linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16223f"/><stop offset=".7" stop-color="#34437a"/><stop offset="1" stop-color="#7a6a8c"/></linearGradient>
+<linearGradient id="sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5f3a"/><stop offset="1" stop-color="#4a2f1a"/></linearGradient>
+<radialGradient id="sg" cx="50%" cy="72%" r="55%"><stop offset="0" stop-color="#f6c76a" stop-opacity=".5"/><stop offset=".5" stop-color="#f6c76a" stop-opacity=".1"/><stop offset="1" stop-color="#f6c76a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="700" fill="url(#sw)"/>
+<!-- window -->
+<path d="M80 470V190a120 120 0 0 1 240 0v280z" fill="url(#sn)"/>
+<g fill="#f2dfa0"><circle cx="120" cy="170" r="1.6"/><circle cx="160" cy="120" r="1.2"/><circle cx="290" cy="220" r="1.4"/><circle cx="210" cy="100" r="1"/><circle cx="130" cy="250" r="1.1"/><circle cx="300" cy="150" r="1"/><circle cx="185" cy="200" r="1.3"/></g>
+<circle cx="255" cy="160" r="26" fill="#f4ecd0"/><circle cx="267" cy="152" r="23" fill="#24315a" opacity=".92"/>
+<path d="M80 420q60-50 120-20t120-30v100H80z" fill="#1d2a44"/>
+<path d="M80 440q80-30 150-10t90-10v50H80z" fill="#16203a"/>
+<g fill="#16203a"><path d="M118 420l12-46 12 46z"/><path d="M136 424l10-34 10 34z"/></g>
+<path d="M200 70V470M80 310H320M80 390H320" stroke="#1a120c" stroke-width="5" fill="none"/>
+<path d="M80 470V190a120 120 0 0 1 240 0v280z" fill="none" stroke="#5a4030" stroke-width="16"/>
+<rect x="60" y="466" width="280" height="16" rx="3" fill="#6b4a2e"/>
+<!-- sleeping cat on sill -->
+<g transform="translate(232 432)"><path d="M0 34q-4-34 34-36q36 0 40 36z" fill="#d48a4a"/><path d="M58 8l6-16 6 18z" fill="#d48a4a"/><path d="M44 6l4-15 8 13z" fill="#d48a4a"/><circle cx="56" cy="16" r="15" fill="#d48a4a"/><path d="M49 17q3 2 6 0M58 17q3 2 6 0" stroke="#5a3418" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M4 32q-14-2-10-14" stroke="#d48a4a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M20 8q4 8 0 16M32 4q4 8 0 16" stroke="#b86e34" stroke-width="3" fill="none" stroke-linecap="round"/><text x="74" y="-6" font-family="Georgia,serif" font-size="12" fill="#f2dfa0" opacity=".8">z</text><text x="84" y="-18" font-family="Georgia,serif" font-size="9" fill="#f2dfa0" opacity=".6">z</text></g>
+<!-- hanging plant -->
+<path d="M44 0v70" stroke="#6b4a2e" stroke-width="2"/>
+<path d="M24 70h40l-6 28H30z" fill="#b5653a"/>
+<g fill="#5e8f4a"><ellipse cx="30" cy="104" rx="5" ry="9" transform="rotate(20 30 104)"/><ellipse cx="26" cy="124" rx="5" ry="8" transform="rotate(-15 26 124)"/><ellipse cx="30" cy="144" rx="4" ry="7" transform="rotate(25 30 144)"/><ellipse cx="56" cy="106" rx="5" ry="9" transform="rotate(-20 56 106)"/><ellipse cx="60" cy="128" rx="5" ry="8" transform="rotate(15 60 128)"/><ellipse cx="34" cy="66" rx="6" ry="10" transform="rotate(-30 34 66)"/><ellipse cx="54" cy="64" rx="6" ry="10" transform="rotate(30 54 64)"/><ellipse cx="44" cy="60" rx="5" ry="10"/></g>
+<path d="M30 96q-6 30 2 54M58 96q6 20 2 36" stroke="#4a7338" stroke-width="2" fill="none"/>
+<!-- shelf right -->
+<rect x="350" y="250" width="50" height="6" fill="#6b4a2e"/>
+<rect x="356" y="214" width="10" height="36" fill="#6a2a24"/><rect x="368" y="220" width="8" height="30" fill="#2d4a3e"/><rect x="378" y="210" width="11" height="40" fill="#2e3b5c"/><rect x="391" y="222" width="9" height="28" fill="#b48a32"/>
+<!-- desk -->
+<rect y="520" width="400" height="180" fill="url(#sd)"/>
+<rect y="514" width="400" height="10" fill="#93694a"/>
+<path d="M0 560h400M0 610h400M0 660h400" stroke="#3d2614" stroke-width="1" opacity=".35"/>
+<rect width="400" height="700" fill="url(#sg)"/>
+<!-- stacked books -->
+<rect x="30" y="490" width="110" height="24" rx="3" fill="#2d4a3e"/><rect x="36" y="496" width="98" height="3" fill="#d8b25a" opacity=".7"/>
+<rect x="40" y="468" width="96" height="22" rx="3" fill="#6a2a24"/><rect x="46" y="474" width="84" height="3" fill="#d8b25a" opacity=".7"/>
+<rect x="34" y="448" width="90" height="20" rx="3" fill="#2e3b5c"/>
+<!-- candle -->
+<g class="sflame-wrap" transform="translate(200 0)"><ellipse cx="0" cy="512" rx="26" ry="6" fill="#8a6a2a"/><rect x="-11" y="450" width="22" height="60" rx="3" fill="#efe3c4"/><path d="M-11 456q5 8 0 18" stroke="#d9caa4" stroke-width="3" fill="none"/><line x1="0" y1="450" x2="0" y2="442" stroke="#3a2a1a" stroke-width="2"/><circle cx="0" cy="428" r="30" fill="#f6c76a" opacity=".22"/><path class="sflame" d="M0 412q10 14 0 28q-10-14 0-28z" fill="#f2b541"/><path d="M0 424q4 6 0 12q-4-6 0-12z" fill="#fff3c4"/></g>
+<!-- mug -->
+<g transform="translate(296 470)"><rect x="0" y="0" width="44" height="44" rx="6" fill="#2f6b5b"/><path d="M44 10q16 0 16 12t-16 12" stroke="#2f6b5b" stroke-width="6" fill="none"/><ellipse cx="22" cy="2" rx="20" ry="4" fill="#5a3418"/><path d="M10 10h24" stroke="#f6efe0" stroke-width="2" opacity=".4"/><path class="steam" d="M14-8q-6-10 0-20t0-20M28-6q-6-10 0-20t0-20" stroke="#f6efe0" stroke-width="2.5" fill="none" opacity=".5" stroke-linecap="round"/></g>
+</svg>
+
+  <div class="card">
+    <h1>The Lantern Scriptorium</h1>
+    <p>Pull up a chair. The candle is lit.</p>
+    <button class="go" id="splashGo">Open the book</button>
+    <span class="hint" id="installHint"></span>
+  </div>
+</div>
+<div class="app" id="app">
+  <section class="scene" aria-label="The scriptorium">
+    <svg class="wall" id="wall" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+    <div class="hud">
+      <div class="crest">
+        <div class="who" id="hudName">Scholar</div>
+        <div class="rank" id="hudRank">Novice Copyist · Level 1</div>
+        <div class="inkbar"><i id="hudInk"></i></div>
+        <div class="inkline"><span id="hudInkTxt">0 ink</span><span id="hudNext">100 to next rank</span></div>
+      </div>
+      <div class="hud-btns">
+        <button class="hbtn" id="btnLibrary" title="Open the library"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h3v12H2zM6 3h3v11H6zM10.2 3.4l2.8-.8 2.2 10.6-2.8.8z" fill="currentColor"/></svg><span class="lbl">Library</span></button>
+        <button class="hbtn" id="btnWardrobe" title="Change your scholar and familiar"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="currentColor"/><path d="M2 15c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5z" fill="currentColor"/></svg><span class="lbl">Wardrobe</span></button>
+        <button class="hbtn" id="btnRain" aria-pressed="false" title="Rain on the windows"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 9a3 3 0 0 1 .4-6A4 4 0 0 1 12 4a2.5 2.5 0 0 1 0 5z" fill="currentColor"/><path d="M5 11l-1 3M8 11l-1 3M11 11l-1 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="lbl">Rain</span></button>
+      </div>
+    </div>
+  </section>
+
+  <main class="desk" id="desk" data-view="read">
+    <aside class="pane corner" aria-label="Your corner of the desk">
+      <div class="portrait">
+        <div id="portraitSvg"></div>
+        <div class="nm" id="pName">Scholar</div>
+        <div class="ord" id="pOrder">Order of the Lantern</div>
+      </div>
+      <div class="familiar-spot">
+        <div class="bubble" id="bubble" aria-live="polite"></div>
+        <button class="familiar" id="familiarBtn" title="Pet your familiar"><span id="famSvg"></span></button>
+        <div class="fam-actions">
+          <button class="btn primary small" id="quizBtn2">Quiz me</button>
+          <button class="btn small" id="petBtn">Pet</button>
+        </div>
+      </div>
+      <div class="trinkets" id="trinkets" aria-label="Desk trinkets"></div>
+      <div class="candle-card">
+        <svg id="candleSvg" viewBox="0 0 44 84" aria-hidden="true"></svg>
+        <div>
+          <div class="t" id="candleTime">25:00</div>
+          <div class="s" id="candleState">Light the candle to start a focus session.</div>
+          <div class="row">
+            <select id="candleLen" aria-label="Focus length"><option value="15">15 min</option><option value="25" selected>25 min</option><option value="45">45 min</option></select>
+            <button class="btn gold small" id="candleBtn">Light</button>
+          </div>
+        </div>
+      </div>
+      <svg class="still" viewBox="0 0 300 120" aria-hidden="true">
+<rect x="0" y="104" width="300" height="10" rx="3" fill="#93694a"/>
+<g transform="translate(18 40)"><path d="M6 36h40l-6 28H12z" fill="#b5653a"/><rect x="2" y="32" width="48" height="8" rx="2" fill="#c97a4a"/><g fill="#5e8f4a"><ellipse cx="26" cy="10" rx="6" ry="16"/><ellipse cx="12" cy="18" rx="5" ry="13" transform="rotate(-30 12 18)"/><ellipse cx="40" cy="18" rx="5" ry="13" transform="rotate(30 40 18)"/><ellipse cx="4" cy="30" rx="4" ry="9" transform="rotate(-60 4 30)"/><ellipse cx="48" cy="30" rx="4" ry="9" transform="rotate(60 48 30)"/></g></g>
+<g transform="translate(84 58)"><rect width="78" height="16" rx="2" fill="#2e3b5c"/><rect x="6" y="-14" width="70" height="14" rx="2" fill="#6a2a24"/><rect x="2" y="-28" width="64" height="14" rx="2" fill="#2d4a3e"/><rect x="8" y="4" width="62" height="2" fill="#d8b25a" opacity=".7"/><rect x="12" y="-9" width="58" height="2" fill="#d8b25a" opacity=".7"/><rect x="8" y="-23" width="52" height="2" fill="#d8b25a" opacity=".7"/>
+<g transform="translate(10 -52)"><path d="M0 24q-2-22 24-24q24 0 26 24z" fill="#d48a4a"/><circle cx="40" cy="12" r="11" fill="#d48a4a"/><path d="M34 4l3-11 6 10zM42 4l5-10 3 12z" fill="#d48a4a"/><path d="M35 13q2 1.5 4 0M42 13q2 1.5 4 0" stroke="#5a3418" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M2 22q-10 0-8-10" stroke="#d48a4a" stroke-width="5" fill="none" stroke-linecap="round"/></g></g>
+<g transform="translate(186 62)"><rect width="38" height="40" rx="6" fill="#2f6b5b"/><path d="M38 9q14 0 14 11t-14 11" stroke="#2f6b5b" stroke-width="5" fill="none"/><ellipse cx="19" cy="2" rx="17" ry="3.5" fill="#5a3418"/><path class="steam" d="M12-6q-5-8 0-16t0-16M26-4q-5-8 0-16t0-16" stroke="#f6efe0" stroke-width="2.2" fill="none" opacity=".55" stroke-linecap="round"/></g>
+<g transform="translate(244 54)"><path d="M0 20h26l-3 30H3z" fill="#1f1f2a"/><ellipse cx="13" cy="20" rx="13" ry="4" fill="#2a2a38"/><path d="M14 18q-6-40 20-62q4 26-18 62z" fill="#f1e6c8"/><path d="M14 18L30-38" stroke="#d8b25a" stroke-width="1.2"/></g>
+</svg>
+
+    </aside>
+
+    <section class="pane book" aria-label="Your open book">
+      <div class="bookbar">
+        <div class="ttl"><b id="bkTitle">The Republic</b><span id="bkAuthor">Plato</span></div>
+        <button class="btn small" id="prevCh" title="Previous chapter" aria-label="Previous chapter">‹</button>
+        <select id="chSel" aria-label="Chapter"></select>
+        <button class="btn small" id="nextCh" title="Next chapter" aria-label="Next chapter">›</button>
+        <button class="btn small" id="fontDown" aria-label="Smaller text">A−</button>
+        <button class="btn small" id="fontUp" aria-label="Larger text">A+</button>
+        <button class="btn primary small" id="quizBtn">Quiz me</button>
+      </div>
+      <div class="readprog"><i id="readProg"></i></div>
+      <div class="pages" id="pages"><div class="leaf" id="leaf"><div class="loading">Taking the book down from the shelf…</div></div></div>
+      <div class="bookfoot"><span id="footL">—</span><span id="footR">Select a passage to copy it into your notebook or ask your familiar about it.</span></div>
+    </section>
+
+    <section class="pane notebook" aria-label="Your notebook">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" id="tabNotes" aria-selected="true" data-tab="notes">Notes</button>
+        <button class="tab" role="tab" id="tabQuests" aria-selected="false" data-tab="quests">Quests</button>
+        <button class="tab" role="tab" id="tabLedger" aria-selected="false" data-tab="ledger">Ledger</button>
+      </div>
+      <div class="tabpanel lined" id="panelNotes" role="tabpanel">
+        <div class="noteform">
+          <div class="quote" id="noteQuote" hidden></div>
+          <textarea id="noteText" placeholder="Write a note about what you're reading…"></textarea>
+          <div class="row"><span id="noteWhere" style="font-size:12.5px;color:var(--ink-faint)"></span>
+            <span style="display:flex;gap:6px"><button class="btn small" id="noteClearQuote" hidden>Drop quote</button><button class="btn primary small" id="noteSave">Add note</button></span></div>
+        </div>
+        <div class="filter"><label for="noteFilter">Showing</label><select id="noteFilter"><option value="book">this book</option><option value="all">all books</option></select></div>
+        <div id="notesList"></div>
+      </div>
+      <div class="tabpanel" id="panelQuests" role="tabpanel" hidden>
+        <div id="questList"></div>
+        <form class="questform" id="questForm">
+          <h3 class="sec">Set a new quest</h3>
+          <label>Quest<input type="text" id="qTitle" placeholder="e.g. Read The Prince before the seminar" required maxlength="90"></label>
+          <div class="two">
+            <label>Counts<select id="qKind">
+              <option value="minutes">Minutes of reading</option>
+              <option value="quizzes">Quizzes passed</option>
+              <option value="notes">Notes written</option>
+              <option value="focus">Candle sessions</option>
+              <option value="chapter">Finish this chapter</option>
+              <option value="manual">I'll tick it myself</option>
+            </select></label>
+            <label>Target<input type="number" id="qTarget" min="1" max="999" value="30"></label>
+          </div>
+          <div class="two">
+            <label>Repeats<select id="qScope"><option value="daily">Every day</option><option value="once">Once</option></select></label>
+            <label>Reward<select id="qReward"><option value="15">15 ink</option><option value="30" selected>30 ink</option><option value="60">60 ink</option></select></label>
+          </div>
+          <button class="btn primary" type="submit">Add quest</button>
+        </form>
+      </div>
+      <div class="tabpanel" id="panelLedger" role="tabpanel" hidden></div>
+    </section>
+  </main>
+  <nav class="mobtabs" role="tablist" aria-label="Views">
+    <button role="tab" data-view="desk" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 2 5 0 7-2-2-2-4 0-7z" fill="currentColor"/><rect x="9.5" y="10" width="5" height="8" rx="1" fill="currentColor"/><path d="M5 20h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Desk</button>
+    <button role="tab" data-view="read" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6q5-2 10 1q5-3 10-1v13q-5-2-10 1q-5-3-10-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 7v13" stroke="currentColor" stroke-width="1.8"/></svg>Book</button>
+    <button role="tab" data-view="notes" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Notebook</button>
+  </nav>
+</div>
+
+<div class="selbar" id="selbar" hidden>
+  <button id="selNote">Copy to notebook</button>
+  <button id="selAsk">Ask familiar</button>
+</div>
+<input type="file" id="fileIn" accept=".txt,.md,.markdown,.text,.pdf,text/plain,application/pdf" hidden>
+
+<script>
+(()=>{
+"use strict";
+/* ================= helpers ================= */
+const $=s=>document.querySelector(s);
+const el=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==="class")e.className=v;else if(k==="text")e.textContent=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else if(v===true)e.setAttribute(k,"");else if(v!==false&&v!=null)e.setAttribute(k,v)}for(const c of kids.flat()){if(c==null)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lsGet=k=>{try{return localStorage.getItem(k)}catch{return null}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+let toastT;
+function toast(msg,gold){document.querySelectorAll(".toast").forEach(t=>t.remove());const t=el("div",{class:"toast"+(gold?" gold":""),role:"status",text:msg});document.body.append(t);clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),3200)}
+
+/* ================= static data ================= */
+const RANKS=[[0,"Novice Copyist"],[100,"Apprentice Scribe"],[300,"Rubricator"],[700,"Illuminator"],[1400,"Archivist"],[2500,"Lector"],[4000,"Loremaster"],[6000,"Keeper of the Lantern"]];
+const ORDERS={lantern:{name:"Order of the Lantern",a:"#c98a2b",b:"#25324f"},moth:{name:"Order of the Moth",a:"#7d4f86",b:"#c9c4cf"},oak:{name:"Order of the Oak",a:"#3e6b3a",b:"#c9a54a"},tide:{name:"Order of the Tide",a:"#2f5f86",b:"#b87a4b"}};
+const SKIN=["#f6d7bd","#e8b996","#c98d63","#a2683f","#7a4a2a","#4f2f1d"];
+const HAIRC=["#2a1d14","#5b3a22","#8a5a2b","#c58b45","#e3c27a","#a7a39c","#8c2f1f","#3b3f6e"];
+const ROBES=["#3b2a20","#2c3346","#4a2c3a","#2f4334","#5a4636","#1f1f22"];
+const HAIRS=[["short","Short"],["long","Long"],["bun","Bun"],["curls","Curls"],["braid","Braid"],["none","Shaved"]];
+const HATS=[["none","None",1],["beret","Beret",3],["cap","Scholar's cap",4],["hood","Hood",2],["laurel","Laurel",5],["wizard","Pointed hat",6]];
+const FAMS={owl:"Owl",cat:"Cat",fox:"Fox",toad:"Toad"};
+const FAM_VOICE={owl:{hi:"Hoo!",tic:"ruffles feathers"},cat:{hi:"Mrrp.",tic:"flicks tail"},fox:{hi:"Yip!",tic:"tilts head"},toad:{hi:"Rrribbit.",tic:"blinks slowly"}};
+const TRINKETS=[["candle",1,"Candle"],["fern",2,"Potted fern"],["globe",3,"Brass globe"],["hourglass",4,"Hourglass"],["quill",5,"Golden quill"],["skull",6,"Memento mori"],["stars",7,"Star chart"]];
+
+/* ================= state ================= */
+const DEFAULT=()=>({v:1,
+  profile:{name:"Scholar",order:"lantern",skin:1,hair:"short",hairColor:1,robe:0,hat:"none",glasses:false,scarf:true},
+  familiar:{kind:"owl",name:"Quill",affection:0},
+  ink:0,lastBook:"republic",settings:{readSize:20,rain:false},
+  progress:{},notes:[],
+  quests:[
+    {id:"q1",title:"Read for 20 minutes today",kind:"minutes",target:20,scope:"daily",reward:20,claimed:{}},
+    {id:"q2",title:"Pass one of your familiar's quizzes",kind:"quizzes",target:1,scope:"daily",reward:25,claimed:{}},
+    {id:"q3",title:"Write two notes in your notebook",kind:"notes",target:2,scope:"daily",reward:15,claimed:{}},
+    {id:"q4",title:"Finish Book I of The Republic",kind:"chapter",target:1,scope:"once",reward:60,book:"republic",ch:0,claimed:{}},
+    {id:"q5",title:"Burn one candle all the way down",kind:"focus",target:1,scope:"once",reward:30,claimed:{}}
+  ],
+  stats:{days:{},quizzes:[],chaptersDone:0}
+});
+let S=DEFAULT();
+function day(){const d=today();return S.stats.days[d]||(S.stats.days[d]={min:0,sec:0,chars:0,quizzes:0,notes:0,focus:0})}
+
+/* persistence: per-player save in the artifact db when signed in, browser storage as backup */
+let dbRef=null,saveT=null,loaded=false;
+function save(){if(!loaded)return;clearTimeout(saveT);saveT=setTimeout(flush,1200)}
+async function flush(){const json=JSON.stringify(S);lsSet("lantern-save",json);if(dbRef){try{await dbRef.set({json,at:Date.now()})}catch(e){console.warn("db save",e)}}}
+window.addEventListener("pagehide",()=>{lsSet("lantern-save",JSON.stringify(S))});
+function merge(saved){const d=DEFAULT();const s=Object.assign(d,saved||{});s.profile=Object.assign(DEFAULT().profile,s.profile);s.familiar=Object.assign(DEFAULT().familiar,s.familiar);s.settings=Object.assign(DEFAULT().settings,s.settings);s.stats=Object.assign(DEFAULT().stats,s.stats);return s}
+async function loadState(){
+  const local=lsGet("lantern-save");let fromLocal=null;try{fromLocal=local?JSON.parse(local):null}catch{}
+  if(fromLocal)S=merge(fromLocal);
+  loaded=true;
+  try{
+    if(!window.claude?.use)return;
+    const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);
+    if(!db||!user)return;const id=await user.id();if(!id)return;
+    dbRef=db.doc("data/users/"+id+"/save");
+    const snap=await dbRef.get();
+    if(snap.exists){const d=snap.data();const remote=JSON.parse(d.json);
+      const localAt=fromLocal?._at||0;
+      if(!fromLocal||(d.at||0)>=localAt){S=merge(remote);renderAll();openBook(S.lastBook,true)}}
+    else save();
+  }catch(e){console.warn("db unavailable",e)}
+}
+const _flush=flush;flush=async function(){S._at=Date.now();return _flush()};
+
+/* ================= ink & ranks ================= */
+function rankOf(ink){let i=0;for(let k=0;k<RANKS.length;k++)if(ink>=RANKS[k][0])i=k;return i}
+function level(){return rankOf(S.ink)+1}
+function gainInk(n,why){
+  if(!n)return;const before=rankOf(S.ink);S.ink+=n;const after=rankOf(S.ink);
+  renderHud();save();
+  if(after>before){toast("New rank: "+RANKS[after][1]+"! New things unlocked in the wardrobe.",true);say(`<b>${esc(S.familiar.name)}</b> hops about: you are now a ${esc(RANKS[after][1])}!`);renderTrinkets()}
+  else if(why)toast("+"+n+" ink · "+why);
+}
+function renderHud(){
+  const r=rankOf(S.ink),cur=RANKS[r][0],nxt=RANKS[r+1]?.[0];
+  $("#hudName").textContent=S.profile.name;
+  $("#hudRank").textContent=RANKS[r][1]+" · Level "+(r+1);
+  $("#hudInk").style.width=(nxt?((S.ink-cur)/(nxt-cur)*100):100)+"%";
+  $("#hudInkTxt").textContent=S.ink.toLocaleString()+" ink";
+  $("#hudNext").textContent=nxt?(nxt-S.ink)+" to "+RANKS[r+1][1]:"Highest rank";
+}
+
+/* ================= art: scene ================= */
+function drawWall(){
+  const NS="http://www.w3.org/2000/svg";const w=$("#wall");let s="";
+  s+=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky-top)"/><stop offset="1" style="stop-color:var(--sky-low)"/></linearGradient>
+  <pattern id="stones" width="80" height="36" patternUnits="userSpaceOnUse"><rect width="80" height="36" style="fill:var(--wall)"/><path d="M0 18H80M40 0V18M0 36V18M80 18V36M20 18V36M60 18V36" style="stroke:var(--stone-line)" stroke-width="1.5" fill="none"/></pattern></defs>`;
+  s+=`<rect width="1200" height="150" fill="url(#stones)"/>`;
+  // windows
+  const win=(x)=>{let g=`<g transform="translate(${x},14)"><path d="M0 136V50A50 50 0 0 1 100 50V136Z" fill="url(#sky)"/>`;
+    g+=`<circle class="moon" cx="70" cy="40" r="11" fill="#f4ecd0" opacity=".9"/>`;
+    for(let i=0;i<9;i++)g+=`<circle cx="${10+Math.random()*80}" cy="${10+Math.random()*70}" r="${Math.random()*1.2+.4}" style="fill:var(--sky-low);opacity:.8"/>`;
+    g+=`<g class="rain" style="display:${S.settings.rain?"inline":"none"}">`;for(let i=0;i<22;i++){const rx=Math.random()*100,ry=Math.random()*130;g+=`<line x1="${rx}" y1="${ry}" x2="${rx-3}" y2="${ry+10}" style="stroke:var(--sky-low);opacity:.55" stroke-width="1"><animate attributeName="y1" from="${-10}" to="140" dur="${.6+Math.random()*.5}s" begin="-${Math.random()}s" repeatCount="indefinite"/><animate attributeName="y2" from="0" to="150" dur="${.6+Math.random()*.5}s" begin="-${Math.random()}s" repeatCount="indefinite"/></line>`}g+=`</g>`;
+    g+=`<path d="M50 0V136M0 70H100M0 104H100" style="stroke:var(--glass-lead)" stroke-width="3" fill="none"/><path d="M0 136V50A50 50 0 0 1 100 50V136Z" style="stroke:var(--wall-deep)" stroke-width="8" fill="none"/><rect x="-8" y="132" width="116" height="8" style="fill:var(--wall-deep)"/></g>`;return g};
+  s+=win(150)+win(950);
+  // shelves
+  const shelf=(x,width)=>{let g=`<g transform="translate(${x},0)">`;for(let row=0;row<3;row++){const y=18+row*44;let cx=6;while(cx<width-14){const bw=8+Math.random()*9,bh=26+Math.random()*12;const hue=[18,30,140,200,350,40,260][Math.floor(Math.random()*7)];const l=28+Math.random()*16;g+=`<rect x="${cx}" y="${y+38-bh}" width="${bw}" height="${bh}" rx="1" fill="hsl(${hue} ${30+Math.random()*25}% ${l}%)"/><rect x="${cx}" y="${y+38-bh+5}" width="${bw}" height="2" fill="#d8b25a" opacity=".55"/>`;cx+=bw+1.5;if(Math.random()<.08)cx+=10}g+=`<rect x="0" y="${y+38}" width="${width}" height="5" style="fill:var(--oak-hi)"/>`}g+=`<rect x="-6" y="10" width="6" height="140" style="fill:var(--oak)"/><rect x="${width}" y="10" width="6" height="140" style="fill:var(--oak)"/></g>`;return g};
+  s+=shelf(330,250)+shelf(620,260);
+  s+=shelf(10,110)+shelf(1080,110);
+  // lantern
+  s+=`<g transform="translate(600,0)"><line x1="0" y1="0" x2="0" y2="40" stroke="#3a2a18" stroke-width="2"/><path d="M-12 40h24l-4 30h-16z" fill="#3a2a18"/><path d="M-9 44h18l-3 23h-12z" style="fill:var(--gold-hi);opacity:.85"/><circle cx="0" cy="56" r="20" style="fill:var(--gold-hi);opacity:.12"/></g>`;
+
+  // cozy extras: ivy along the top, string lights, a cat asleep on a shelf, plants on the sills
+  let ivy=`<g fill="#5e8f4a" opacity=".95">`;for(let x=0;x<1200;x+=26){const y=4+Math.sin(x/40)*4;ivy+=`<ellipse cx="${x}" cy="${y+6}" rx="6" ry="9" transform="rotate(${(x%52)?35:-35} ${x} ${y+6})"/>`;if(x%78===0){for(let k=1;k<4;k++)ivy+=`<ellipse cx="${x+(k%2?4:-4)}" cy="${y+6+k*11}" rx="4" ry="6" transform="rotate(${k%2?30:-30} ${x} ${y+6+k*11})"/>`}}
+  ivy+=`</g><path d="M0 8${Array.from({length:24},(_,i)=>` Q${i*50+25} ${16} ${i*50+50} 8`).join("")}" stroke="#4a7338" stroke-width="2" fill="none"/>`;s+=ivy;
+  let lights=`<path d="M260 30Q440 70 600 40Q760 70 940 30" stroke="#3a2a18" stroke-width="1.2" fill="none"/>`;
+  const lp=(t,a,b,c)=>{const u=1-t;return u*u*a+2*u*t*b+t*t*c};
+  for(let i=1;i<12;i++){const t=i/12;const x=lp(t,260,440,600),y=lp(t,30,70,40);lights+=`<circle class="fl" cx="${x}" cy="${y+3}" r="3.2" fill="${["#f2b541","#f6c76a","#e98a6a","#9fd0a0"][i%4]}" style="animation-delay:${(i*0.37)%2}s"/>`;const x2=lp(t,600,760,940),y2=lp(t,40,70,30);lights+=`<circle class="fl" cx="${x2}" cy="${y2+3}" r="3.2" fill="${["#f6c76a","#f2b541","#9fd0a0","#e98a6a"][i%4]}" style="animation-delay:${(i*0.53)%2}s"/>`}
+  s+=lights;
+  s+=`<g transform="translate(1092,4)"><path d="M0 14q-2-16 20-17q20 0 22 17z" fill="#d48a4a"/><circle cx="34" cy="4" r="8" fill="#d48a4a"/><path d="M29-2l2-8 5 7zM36-2l4-7 2 8z" fill="#d48a4a"/><path d="M30 5q1.5 1 3 0M36 5q1.5 1 3 0" stroke="#5a3418" stroke-width="1.1" fill="none"/><path d="M2 13q-8 0-6-8" stroke="#d48a4a" stroke-width="4" fill="none" stroke-linecap="round"/></g>`;
+  const pot=(x)=>`<g transform="translate(${x},124)"><path d="M0 0h18l-3 12H3z" fill="#b5653a"/><g fill="#5e8f4a"><ellipse cx="9" cy="-6" rx="3" ry="8"/><ellipse cx="3" cy="-3" rx="3" ry="6" transform="rotate(-35 3 -3)"/><ellipse cx="15" cy="-3" rx="3" ry="6" transform="rotate(35 15 -3)"/></g></g>`;
+  s+=pot(160)+pot(1022);
+  w.innerHTML=s;
+}
+
+/* ================= art: familiars ================= */
+function famSVG(kind,extra=""){
+  const k={
+  owl:`<ellipse cx="50" cy="96" rx="26" ry="4" fill="#000" opacity=".18"/>
+    <path d="M28 40 L22 18 L38 30 Z M72 40 L78 18 L62 30Z" fill="#6b4a2e"/>
+    <ellipse cx="50" cy="62" rx="27" ry="33" fill="#8a603b"/>
+    <ellipse cx="50" cy="72" rx="17" ry="21" fill="#e6cfa4"/>
+    <path d="M42 64q4 3 8 0q4 3 8 0M40 72q5 3 10 0q5 3 10 0M42 80q4 3 8 0q4 3 8 0" stroke="#b48c5a" stroke-width="1.6" fill="none"/>
+    <path d="M23 55q-6 18 4 34q6-12 4-30z M77 55q6 18-4 34q-6-12-4-30z" fill="#6b4a2e"/>
+    <g class="eyes"><circle cx="39" cy="45" r="11" fill="#f6ecd2"/><circle cx="61" cy="45" r="11" fill="#f6ecd2"/><circle cx="39" cy="46" r="6" fill="#2a1a0e"/><circle cx="61" cy="46" r="6" fill="#2a1a0e"/><circle cx="41" cy="44" r="2" fill="#fff"/><circle cx="63" cy="44" r="2" fill="#fff"/></g>
+    <path d="M46 52 L54 52 L50 60Z" fill="#d49a2a"/>
+    <path d="M40 94l-3 4M44 94v4M56 94v4M60 94l3 4" stroke="#d49a2a" stroke-width="2.4" stroke-linecap="round"/>`,
+  cat:`<ellipse cx="50" cy="96" rx="28" ry="4" fill="#000" opacity=".18"/>
+    <path d="M74 90q22-4 14-30q-4-10 2-16" stroke="#232028" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M26 94q-4-34 24-38q28 4 24 38z" fill="#2b2830"/>
+    <path d="M30 34 L28 12 L44 26Z M70 34 L72 12 L56 26Z" fill="#2b2830"/><path d="M32 30 L31 18 L40 26Z M68 30 L69 18 L60 26Z" fill="#c98a8a"/>
+    <ellipse cx="50" cy="42" rx="22" ry="19" fill="#2b2830"/>
+    <g class="eyes"><ellipse cx="41" cy="41" rx="5" ry="6" fill="#b9d35a"/><ellipse cx="59" cy="41" rx="5" ry="6" fill="#b9d35a"/><ellipse cx="41" cy="41" rx="1.6" ry="5" fill="#111"/><ellipse cx="59" cy="41" rx="1.6" ry="5" fill="#111"/></g>
+    <path d="M48 50h4l-2 2.5z" fill="#c98a8a"/><path d="M50 52.5q-2 3-5 2M50 52.5q2 3 5 2" stroke="#6d6670" stroke-width="1.2" fill="none"/>
+    <path d="M30 50h-12M30 53l-11 3M70 50h12M70 53l11 3" stroke="#6d6670" stroke-width="1"/>
+    <path d="M38 94v-6M62 94v-6" stroke="#1a181d" stroke-width="2"/>`,
+  fox:`<ellipse cx="50" cy="96" rx="30" ry="4" fill="#000" opacity=".18"/>
+    <path d="M70 92q28-6 22-34q-2-8-8-10q4 14-6 26z" fill="#d06a2a"/><path d="M86 52q6 4 6 10q-4-2-8-8z" fill="#f3e6cf"/>
+    <path d="M28 94q-2-34 22-36q24 2 22 36z" fill="#d06a2a"/><path d="M40 94q0-22 10-24q10 2 10 24z" fill="#f3e6cf"/>
+    <path d="M30 34 L26 10 L44 26Z M70 34 L74 10 L56 26Z" fill="#d06a2a"/><path d="M31 28 L29 16 L39 25Z M69 28 L71 16 L61 25Z" fill="#3a2417"/>
+    <path d="M28 36q0-14 22-14q22 0 22 14q0 10-22 24q-22-14-22-24z" fill="#e07a34"/>
+    <path d="M34 44q8 4 16 16q8-12 16-16q-6 14-16 18q-10-4-16-18z" fill="#f3e6cf"/>
+    <g class="eyes"><ellipse cx="40" cy="38" rx="3.4" ry="4" fill="#2a1a0e"/><ellipse cx="60" cy="38" rx="3.4" ry="4" fill="#2a1a0e"/><circle cx="41" cy="37" r="1.2" fill="#fff"/><circle cx="61" cy="37" r="1.2" fill="#fff"/></g>
+    <ellipse cx="50" cy="58" rx="3" ry="2.2" fill="#2a1a0e"/>`,
+  toad:`<ellipse cx="50" cy="94" rx="34" ry="4" fill="#000" opacity=".18"/>
+    <path d="M14 90q-2-34 36-36q38 2 36 36z" fill="#6f8a3c"/>
+    <path d="M26 90q2-18 24-20q22 2 24 20z" fill="#d7d39a"/>
+    <circle cx="34" cy="50" r="12" fill="#6f8a3c"/><circle cx="66" cy="50" r="12" fill="#6f8a3c"/>
+    <g class="eyes"><circle cx="34" cy="48" r="8" fill="#e8c64a"/><circle cx="66" cy="48" r="8" fill="#e8c64a"/><rect x="29" y="46.5" width="10" height="3" rx="1.5" fill="#1d1a0e"/><rect x="61" y="46.5" width="10" height="3" rx="1.5" fill="#1d1a0e"/></g>
+    <path d="M30 68q20 10 40 0" stroke="#3b4a1e" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="24" cy="76" r="2" fill="#566d2c"/><circle cx="74" cy="72" r="2.4" fill="#566d2c"/><circle cx="62" cy="62" r="1.6" fill="#566d2c"/>
+    <path d="M14 90q-6 2-8 0M86 90q6 2 8 0" stroke="#566d2c" stroke-width="4" stroke-linecap="round"/>`}[kind];
+  return `<svg viewBox="0 0 100 100" aria-hidden="true">${k}${extra}</svg>`;
+}
+
+/* ================= art: scholar portrait ================= */
+function scholarSVG(p){
+  const sk=SKIN[p.skin]||SKIN[1],hc=HAIRC[p.hairColor]||HAIRC[1],rb=ROBES[p.robe]||ROBES[0],o=ORDERS[p.order]||ORDERS.lantern;
+  let back="",front="",hat="",hatBack="";
+  if(p.hair==="long")back=`<path d="M28 52q-4 34 4 50h36q8-16 4-50q-6-26-22-26t-22 26z" fill="${hc}"/>`;
+  if(p.hair==="braid")back=`<path d="M64 70q10 10 4 30" stroke="${hc}" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="68" cy="102" r="3" fill="${o.a}"/>`;
+  if(p.hair==="bun")back=`<circle cx="50" cy="26" r="10" fill="${hc}"/>`;
+  if(p.hair==="curls"){let c="";[[30,44],[34,34],[42,28],[50,26],[58,28],[66,34],[70,44],[28,54],[72,54]].forEach(([x,y])=>c+=`<circle cx="${x}" cy="${y}" r="8" fill="${hc}"/>`);back=c}
+  const cap=`<path d="M29 54q-1-26 21-27q22 1 21 27q-6-12-21-14q-15 2-21 14z" fill="${hc}"/>`;
+  if(p.hair==="short")front=`<path d="M29 54q-2-27 21-28q23 1 21 28q-3-8-8-12q-6 6-26 4q-6 3-8 8z" fill="${hc}"/>`;
+  else if(p.hair==="long"||p.hair==="bun"||p.hair==="braid")front=cap;
+  else if(p.hair==="curls")front=`<path d="M31 48q4-14 19-15q15 1 19 15q-8-6-19-6t-19 6z" fill="${hc}"/>`;
+  if(p.hat==="beret")hat=`<ellipse cx="46" cy="32" rx="25" ry="9" fill="${o.b}" transform="rotate(-8 46 32)"/><circle cx="44" cy="23" r="2.5" fill="${o.b}"/>`;
+  if(p.hat==="cap")hat=`<path d="M30 38q20-8 40 0v-6q-20-6-40 0z" fill="#1b1b1f"/><path d="M50 18l30 10-30 10-30-10z" fill="#25252b"/><path d="M74 28v14" stroke="${o.a}" stroke-width="2"/><circle cx="74" cy="43" r="2.4" fill="${o.a}"/>`;
+  if(p.hat==="hood"){hatBack=`<path d="M22 100q-6-50 28-70q34 20 28 70z" fill="${rb}" style="filter:brightness(1.15)"/>`;hat=`<path d="M24 62q0-34 26-36q26 2 26 36q-6-22-26-24q-20 2-26 24z" fill="${rb}" style="filter:brightness(1.25)"/>`}
+  if(p.hat==="laurel"){let l="";for(let i=0;i<7;i++){const a=-160+i*20,r=24,x=50+r*Math.cos(a*Math.PI/180),y=48+r*Math.sin(a*Math.PI/180);l+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="5" ry="2.4" fill="#7e9a3c" transform="rotate(${a+90} ${x.toFixed(1)} ${y.toFixed(1)})"/>`}hat=l}
+  if(p.hat==="wizard")hat=`<path d="M24 36q26-10 52 0l-4 4q-22-6-44 0z" fill="${o.b}"/><path d="M30 36q12-10 18-34q6 2 22 30q-20-4-40 4z" fill="${o.b}" style="filter:brightness(.8)"/><circle cx="52" cy="22" r="1.6" fill="${o.a}"/><circle cx="44" cy="30" r="1.2" fill="${o.a}"/>`;
+  const glasses=p.glasses?`<g fill="none" stroke="#3a2a1a" stroke-width="1.6"><circle cx="42" cy="57" r="5.5"/><circle cx="58" cy="57" r="5.5"/><path d="M47.5 57h5M36.5 56l-7-2M63.5 56l7-2"/></g>`:"";
+  const scarf=p.scarf?`<path d="M34 86q16 8 32 0l2 7q-18 9-36 0z" fill="${o.a}"/><path d="M38 89l2 6M46 91l1 6M54 91l-1 6M62 89l-2 6" stroke="${o.b}" stroke-width="2.4"/><path d="M58 92l4 22h7l-4-24z" fill="${o.a}"/><path d="M60 100h7M61 107h7" stroke="${o.b}" stroke-width="2.4"/>`:`<path d="M42 84l8 12 8-12z" fill="#f3ecdc"/><path d="M48 90h4l1 14h-6z" fill="${o.a}"/>`;
+  return `<svg viewBox="0 0 100 120" aria-hidden="true"><rect width="100" height="120" fill="none"/>${hatBack}${back}
+   <path d="M10 120q2-34 40-38q38 4 40 38z" fill="${rb}"/><path d="M50 82l-14 38M50 82l14 38" stroke="rgba(0,0,0,.25)" stroke-width="1.5"/>
+   <rect x="44" y="70" width="12" height="14" fill="${sk}"/>
+   <ellipse cx="50" cy="56" rx="20" ry="23" fill="${sk}"/>
+   <ellipse cx="30.5" cy="58" rx="3" ry="5" fill="${sk}"/><ellipse cx="69.5" cy="58" rx="3" ry="5" fill="${sk}"/>
+   ${front}
+   <circle cx="42" cy="57" r="2.2" fill="#2a1d14"/><circle cx="58" cy="57" r="2.2" fill="#2a1d14"/>
+   <path d="M38 51q4-2 7 0M55 51q3-2 7 0" stroke="${hc}" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+   <path d="M45 67q5 4 10 0" stroke="#8a4a3a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+   <circle cx="38" cy="64" r="3.4" fill="#e08a7a" opacity=".35"/><circle cx="62" cy="64" r="3.4" fill="#e08a7a" opacity=".35"/>
+   ${glasses}${scarf}${hat}</svg>`;
+}
+
+/* ================= art: trinkets & candle ================= */
+const TRINKET_SVG={
+ candle:`<svg viewBox="0 0 30 60"><ellipse cx="15" cy="57" rx="13" ry="3" fill="#7a5a2a"/><rect x="9" y="22" width="12" height="34" rx="2" fill="#efe3c4"/><path class="flame" d="M15 8q6 8 0 14q-6-6 0-14z" fill="#f2b541"/><circle cx="15" cy="16" r="9" fill="#f6c76a" opacity=".18"/></svg>`,
+ fern:`<svg viewBox="0 0 50 60"><path d="M14 40h22l-3 18H17z" fill="#a0502e"/><g stroke="#4f7a36" stroke-width="3" fill="none" stroke-linecap="round"><path d="M25 40q-2-18-14-26"/><path d="M25 40q2-22 12-30"/><path d="M25 40q-10-8-20-8"/><path d="M25 40q10-10 20-10"/><path d="M25 40V12"/></g></svg>`,
+ globe:`<svg viewBox="0 0 50 60"><path d="M15 56h20l-4-6h-12z" fill="#8a6a2a"/><path d="M25 50v-6" stroke="#8a6a2a" stroke-width="3"/><circle cx="25" cy="26" r="17" fill="#4c7a8a"/><path d="M14 18q6 4 4 10t6 8M30 12q-2 8 6 10q4 6 0 12" stroke="#c9b27a" stroke-width="3" fill="none"/><path d="M6 26a19 19 0 0 0 38 0" stroke="#c9a14a" stroke-width="2" fill="none"/></svg>`,
+ hourglass:`<svg viewBox="0 0 36 60"><rect x="4" y="4" width="28" height="5" fill="#6b4a2e"/><rect x="4" y="51" width="28" height="5" fill="#6b4a2e"/><path d="M8 9h20q0 14-10 21q10 7 10 21H8q0-14 10-21Q8 23 8 9z" fill="#e6eef0" opacity=".7"/><path d="M12 46h12l-6-8z M13 16h10q-2 6-5 9q-3-3-5-9z" fill="#d8b25a"/></svg>`,
+ quill:`<svg viewBox="0 0 40 60"><path d="M8 54q10-30 28-48q-2 22-20 40z" fill="#f1e6c8"/><path d="M8 54L30 14" stroke="#d8b25a" stroke-width="1.6"/><ellipse cx="10" cy="54" rx="8" ry="4" fill="#1f1f2a"/></svg>`,
+ skull:`<svg viewBox="0 0 44 60"><path d="M6 30q0-20 16-20t16 20q0 8-6 11v8H12v-8q-6-3-6-11z" fill="#e8ddc4"/><circle cx="15" cy="30" r="4.5" fill="#3a2a1a"/><circle cx="29" cy="30" r="4.5" fill="#3a2a1a"/><path d="M22 36l-2 4h4z" fill="#3a2a1a"/><path d="M16 49v-4M22 49v-4M28 49v-4" stroke="#3a2a1a" stroke-width="1.4"/><path d="M4 56h36" stroke="#6b4a2e" stroke-width="5"/></svg>`,
+ stars:`<svg viewBox="0 0 50 60"><rect x="4" y="8" width="42" height="46" rx="2" fill="#1f2a4a"/><path d="M4 8q21 6 42 0M4 54q21-6 42 0" stroke="#c9a14a" stroke-width="2" fill="none"/><g fill="#f2dfa0"><circle cx="14" cy="20" r="1.5"/><circle cx="24" cy="26" r="1.2"/><circle cx="34" cy="18" r="1.8"/><circle cx="38" cy="36" r="1.3"/><circle cx="18" cy="40" r="1.6"/></g><path d="M14 20L24 26L34 18M24 26L38 36M24 26L18 40" stroke="#f2dfa0" stroke-width=".6"/></svg>`
+};
+function renderTrinkets(){const box=$("#trinkets");box.textContent="";const lv=level();for(const[k,need,label]of TRINKETS){if(lv>=need){const s=el("span",{title:label});s.innerHTML=TRINKET_SVG[k];box.append(s)}}const nextT=TRINKETS.find(t=>t[1]>lv);if(nextT)box.title="Next trinket at level "+nextT[1]+": "+nextT[2]}
+
+/* ================= familiar talk ================= */
+let bubbleT;
+function say(html,ms){$("#bubble").innerHTML=html;clearTimeout(bubbleT);if(window.innerWidth<=980&&ms!==0){const tmp=document.createElement("div");tmp.innerHTML=html;toast(tmp.textContent)}}
+function famName(){return esc(S.familiar.name)}
+function greet(){
+  const v=FAM_VOICE[S.familiar.kind];const d=day();const h=new Date().getHours();
+  const part=h<5?"Burning the midnight oil":h<12?"Good morning":h<18?"Good afternoon":"Good evening";
+  const open=S.quests.filter(q=>!questDone(q)).length;
+  say(`<b>${famName()}:</b> ${v.hi} ${part}, ${esc(S.profile.name)}. ${d.min?`${d.min} minutes read today.`:"Shall we read?"} ${open?`${open} quest${open>1?"s":""} open.`:"Every quest is sealed!"}`,0);
+}
+function pet(){
+  S.familiar.affection=(S.familiar.affection||0)+1;save();
+  const b=$("#familiarBtn");for(let i=0;i<3;i++){const h=el("span",{class:"heart",text:"♥"});h.style.left=(30+Math.random()*60)+"px";h.style.top=(20+Math.random()*30)+"px";h.style.animationDelay=(i*.15)+"s";b.append(h);setTimeout(()=>h.remove(),1800)}
+  const v=FAM_VOICE[S.familiar.kind];const lines=[`${famName()} ${v.tic} contentedly.`,`${famName()} leans into your hand.`,`${v.hi} ${famName()} looks very pleased.`,`${famName()} nudges the book toward you.`];
+  say(`<b>${famName()}</b> · ${lines[S.familiar.affection%lines.length]}`,0);
+}
+function renderFamiliar(){$("#famSvg").innerHTML=famSVG(S.familiar.kind);$("#quizBtn").textContent="Quiz me";$("#selAsk").textContent="Ask "+S.familiar.name;$("#familiarBtn").title="Pet "+S.familiar.name}
+function renderPortrait(){$("#portraitSvg").innerHTML=scholarSVG(S.profile);$("#pName").textContent=S.profile.name;$("#pOrder").textContent=(ORDERS[S.profile.order]||ORDERS.lantern).name}
+
+/* ================= library ================= */
+let CATALOG=[];const bookCache={};
+async function loadCatalog(){
+  try{const r=await fetch("books/catalog.json");CATALOG=await r.json()}catch(e){CATALOG=[]}
+  const ups=await idbAll();for(const u of ups)if(!CATALOG.find(c=>c.id===u.id))CATALOG.push({id:u.id,title:u.title,author:u.author||"Your upload",year:"",blurb:"A text you added to your own shelf. It stays in this browser only.",chapters:u.chapters.length,chars:u.chapters.reduce((a,c)=>a+c.paras.join("").length,0),upload:true});
+}
+async function getBook(id){
+  if(bookCache[id])return bookCache[id];
+  const meta=CATALOG.find(c=>c.id===id);
+  if(meta?.upload||id.startsWith("up-")){const b=await idbGet(id);if(b){bookCache[id]=b;return b}throw new Error("missing")}
+  const r=await fetch("books/"+id+".json");if(!r.ok)throw new Error("fetch "+r.status);const b=await r.json();bookCache[id]=b;return b;
+}
+const SPINE_COLORS=["#6a2a24","#2d4a3e","#2e3b5c","#5c3a1e","#4b2d4f","#3f4a24","#6b4a1e","#273e4a","#5a2236","#3b3b3b","#5e4a2a","#2a4f4f"];
+function openLibrary(){
+  let picked=S.lastBook;
+  const shelf=el("div",{class:"shelf",role:"group","aria-label":"Bookshelf"});
+  const card=el("div",{class:"bookcard"});
+  const draw=()=>{shelf.textContent="";CATALOG.forEach((b,i)=>{const h=150+((b.chars||300000)/1e6)*30+(i%3)*8;const sp=el("button",{class:"spine","aria-pressed":String(b.id===picked),title:b.title,onclick:()=>{picked=b.id;draw()}},el("span",{class:"band"}),el("span",{class:"st",text:b.title}),el("span",{class:"band"}));sp.style.height=Math.min(186,h)+"px";sp.style.background=b.upload?"#7a6a52":SPINE_COLORS[i%SPINE_COLORS.length];shelf.append(sp)});
+    shelf.append(el("button",{class:"spine add",title:"Add your own text",onclick:()=>$("#fileIn").click(),style:"height:150px"},el("span",{class:"st",text:"+ Add your own"})));
+    const b=CATALOG.find(c=>c.id===picked)||CATALOG[0];card.textContent="";if(!b)return;
+    const p=S.progress[b.id];const done=p?Object.keys(p.done||{}).length:0;
+    card.append(el("div",{},el("h4",{text:b.title}),el("div",{class:"au",text:b.author+(b.year?" · "+b.year:"")}),el("p",{text:b.blurb}),el("div",{class:"facts",text:`${b.chapters} parts · about ${Math.max(1,Math.round(b.chars/1500/60))} hours of reading · ${done} of ${b.chapters} finished`})),
+      el("div",{style:"display:flex;flex-direction:column;gap:6px"},el("button",{class:"btn primary",text:p?"Continue reading":"Begin reading",onclick:()=>{closeModal();openBook(b.id)}}),b.upload?el("button",{class:"btn small",text:"Remove from shelf",onclick:async()=>{await idbDel(b.id);CATALOG=CATALOG.filter(c=>c.id!==b.id);if(S.lastBook===b.id)S.lastBook="republic";picked=CATALOG[0].id;draw();save()}}):null));
+  };
+  draw();
+  const up=el("div",{class:"uploader"});up.innerHTML=`<b>Bring your own text.</b> Add a book you own or a public-domain text as a .txt, .md or .pdf file. It is read and kept in this browser only, and chapters are found automatically.`;
+  up.append(el("div",{style:"margin-top:8px"},el("button",{class:"btn",text:"Choose a file…",onclick:()=>$("#fileIn").click()})));
+  modal("The Library",el("div",{},shelf,card,up));
+}
+
+/* uploads: IndexedDB, kept in this browser */
+let idbP=null;
+function idb(){if(idbP)return idbP;idbP=new Promise((res)=>{try{const r=indexedDB.open("lantern-books",1);r.onupgradeneeded=()=>r.result.createObjectStore("books",{keyPath:"id"});r.onsuccess=()=>res(r.result);r.onerror=()=>res(null)}catch{res(null)}});return idbP}
+async function idbTx(mode,fn){const d=await idb();if(!d)return null;return new Promise(res=>{try{const t=d.transaction("books",mode);const r=fn(t.objectStore("books"));t.oncomplete=()=>res(r?.result);t.onerror=()=>res(null)}catch{res(null)}})}
+const idbAll=async()=>(await idbTx("readonly",s=>s.getAll()))||[];
+const idbGet=id=>idbTx("readonly",s=>s.get(id));
+const idbPut=b=>idbTx("readwrite",s=>s.put(b));
+const idbDel=id=>idbTx("readwrite",s=>s.delete(id));
+
+function splitText(text){
+  text=text.replace(/\r/g,"");
+  const start=text.search(/\*\*\* ?START OF (THE|THIS) PROJECT GUTENBERG[^\n]*\n/);if(start>=0)text=text.slice(text.indexOf("\n",start)+1);
+  const end=text.search(/\*\*\* ?END OF (THE|THIS) PROJECT GUTENBERG/);if(end>=0)text=text.slice(0,end);
+  const lines=text.split("\n");const head=/^\s{0,4}(#{1,3}\s+.+|(chapter|book|part|section|lesson|unit|letter|act)\s+([0-9]+|[ivxlc]+|one|two|three|four|five|six|seven|eight|nine|ten)\b.{0,80})\s*$/i;
+  let chs=[],cur={title:"Opening",lines:[]};
+  for(const l of lines){if(head.test(l)&&l.trim().length<90){if(cur.lines.join("").trim().length>200)chs.push(cur);cur={title:l.replace(/^#+\s*/,"").trim(),lines:[]}}else cur.lines.push(l)}
+  if(cur.lines.join("").trim().length>50)chs.push(cur);
+  const toParas=ls=>ls.join("\n").split(/\n\s*\n/).map(p=>p.replace(/\s+/g," ").trim()).filter(Boolean);
+  let out=chs.map(c=>({title:c.title,paras:toParas(c.lines)}));
+  if(out.length<2){const all=toParas(lines);out=[];let buf=[],n=0,len=0;for(const p of all){buf.push(p);len+=p.length;if(len>24000){out.push({title:"Part "+(++n),paras:buf});buf=[];len=0}}if(buf.length)out.push({title:"Part "+(++n),paras:buf})}
+  // break very long chapters into readable parts
+  const fin=[];for(const c of out){let len=0,buf=[],k=0;const total=c.paras.join("").length;if(total<60000){fin.push(c);continue}for(const p of c.paras){buf.push(p);len+=p.length;if(len>40000){fin.push({title:c.title+" ("+(++k)+")",paras:buf});buf=[];len=0}}if(buf.length)fin.push({title:c.title+" ("+(++k)+")",paras:buf})}
+  return fin;
+}
+let pdfLoading=null;
+function loadPdfJs(){if(window.pdfjsLib)return Promise.resolve();if(pdfLoading)return pdfLoading;const add=src=>new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.append(s)});
+  pdfLoading=add("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js").then(()=>add("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"));return pdfLoading}
+async function pdfToText(file,onProg){
+  await loadPdfJs();const lib=window.pdfjsLib;
+  const doc=await lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),disableWorker:true,isEvalSupported:false}).promise;
+  let out=[];for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i);const tc=await pg.getTextContent();let lastY=null,line="",lines=[];for(const it of tc.items){const y=it.transform?.[5];if(lastY!==null&&Math.abs(y-lastY)>2){lines.push(line);line=""}line+=it.str;if(it.hasEOL){lines.push(line);line=""}lastY=y}lines.push(line);out.push(lines.join("\n"));if(onProg)onProg(i,doc.numPages)}
+  // pages become paragraphs separated by blank lines; join hyphenated breaks
+  return out.join("\n\n").replace(/-\n(?=[a-z])/g,"").replace(/([^\n.!?:;])\n(?=[a-z])/g,"$1 ");
+}
+$("#fileIn").addEventListener("change",async e=>{
+  const f=e.target.files[0];e.target.value="";if(!f)return;
+  closeModal();toast("Copying "+f.name+" onto vellum…");
+  try{
+    let text;if(/\.pdf$/i.test(f.name)||f.type==="application/pdf"){text=await pdfToText(f,(i,n)=>{if(i%10===0)toast(`Reading page ${i} of ${n}…`)})}else text=await f.text();
+    const chapters=splitText(text);if(!chapters.length||!chapters[0].paras.length)throw new Error("empty");
+    const id="up-"+uid();const title=f.name.replace(/\.[^.]+$/,"").replace(/[_-]+/g," ").trim()||"Untitled";
+    const book={id,title,author:"Your upload",chapters,verse:false,upload:true};
+    await idbPut(book);bookCache[id]=book;
+    CATALOG.push({id,title,author:"Your upload",year:"",blurb:"A text you added to your own shelf. It stays in this browser only.",chapters:chapters.length,chars:chapters.reduce((a,c)=>a+c.paras.join("").length,0),upload:true});
+    toast(`Added “${title}” with ${chapters.length} parts.`,true);openBook(id);
+  }catch(err){console.warn(err);toast("That file couldn't be read. Try a .txt or a PDF that has selectable text.")}
+});
+
+/* ================= reader ================= */
+let BOOK=null,CH=0,io=null,readTick=null;
+function prog(id){return S.progress[id]||(S.progress[id]={ch:0,top:0,seen:{},done:{},quizFrom:{}})}
+async function openBook(id,quiet){
+  $("#leaf").innerHTML=`<div class="loading">Taking the book down from the shelf…</div>`;
+  try{BOOK=await getBook(id)}catch(e){if(id!=="republic")return openBook("republic");$("#leaf").innerHTML=`<div class="loading">The library is closed right now. Reload the page to try again.</div>`;return}
+  S.lastBook=id;const p=prog(id);
+  $("#bkTitle").textContent=BOOK.title;$("#bkAuthor").textContent=BOOK.author;
+  const sel=$("#chSel");sel.textContent="";BOOK.chapters.forEach((c,i)=>sel.append(el("option",{value:i,text:(p.done[i]?"✓ ":"")+c.title})));
+  showChapter(clamp(p.ch||0,0,BOOK.chapters.length-1),p.top||0);
+  renderNotes();save();
+  if(!quiet)say(`<b>${famName()}:</b> ${esc(BOOK.title)}! ${BOOK.chapters.length} parts. I'll have questions ready when you are.`);
+}
+function showChapter(i,top=0){
+  CH=i;const c=BOOK.chapters[i];const p=prog(BOOK.id);p.ch=i;
+  $("#chSel").value=i;$("#prevCh").disabled=i===0;$("#nextCh").disabled=i===BOOK.chapters.length-1;
+  const leaf=$("#leaf");leaf.textContent="";
+  leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
+  const frag=document.createDocumentFragment();let first=true;
+  c.paras.forEach((t,k)=>{const cls=[];if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(el("p",{class:cls.join(" "),"data-i":k,text:t}))});
+  leaf.append(frag);
+  leaf.append(el("div",{class:"endmark",text:i<BOOK.chapters.length-1?"Here ends “"+c.title+"”.":"Finis."}),el("div",{style:"text-align:center;margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Quiz me on this",onclick:startQuiz}),i<BOOK.chapters.length-1?el("button",{class:"btn",text:"Next part ›",onclick:()=>showChapter(i+1)}):null));
+  const pages=$("#pages");
+  requestAnimationFrame(()=>{const tp=leaf.querySelector(`p[data-i="${top}"]`);pages.scrollTop=top&&tp?tp.offsetTop-pages.offsetTop-20:0;observe()});
+  noteWhere();updateFoot();save();
+}
+function observe(){
+  if(io)io.disconnect();const pages=$("#pages");const p=prog(BOOK.id);
+  io=new IntersectionObserver(ents=>{for(const e of ents){if(!e.isIntersecting)continue;const i=+e.target.dataset.i;const prev=p.seen[CH]??-1;if(i>prev){let chars=0;const ps=BOOK.chapters[CH].paras;for(let k=prev+1;k<=i;k++)chars+=ps[k].length;p.seen[CH]=i;day().chars+=chars;inkFromChars(chars);if(i>=ps.length-1&&!p.done[CH])finishChapter()}}updateFoot();save()},{root:pages,rootMargin:"0px 0px -35% 0px"});
+  $("#leaf").querySelectorAll("p[data-i]").forEach(n=>io.observe(n));
+}
+let charBank=0;
+function inkFromChars(c){charBank+=c;const n=Math.floor(charBank/1500);if(n>0){charBank-=n*1500;const before=rankOf(S.ink);S.ink+=n;renderHud();if(rankOf(S.ink)>before){toast("New rank: "+RANKS[rankOf(S.ink)][1]+"! New things unlocked in the wardrobe.",true);renderTrinkets()}}}
+function finishChapter(){
+  const p=prog(BOOK.id);p.done[CH]=true;S.stats.chaptersDone++;
+  const opt=$("#chSel").options[CH];if(opt)opt.textContent="✓ "+BOOK.chapters[CH].title;
+  gainInk(25,"finished “"+BOOK.chapters[CH].title+"”");
+  say(`<b>${famName()}:</b> You reached the end of ${esc(BOOK.chapters[CH].title)}. Shall I test you on it?`);
+  renderQuests();
+}
+function updateFoot(){
+  if(!BOOK)return;const p=prog(BOOK.id);const ps=BOOK.chapters[CH].paras;const seen=(p.seen[CH]??-1)+1;
+  const pct=Math.round(seen/ps.length*100);$("#readProg").style.width=pct+"%";
+  const doneN=Object.keys(p.done).length;
+  $("#footL").textContent=`Part ${CH+1} of ${BOOK.chapters.length} · ${pct}% read · ${doneN} part${doneN===1?"":"s"} finished`;
+}
+$("#chSel").addEventListener("change",e=>showChapter(+e.target.value));
+$("#prevCh").addEventListener("click",()=>CH>0&&showChapter(CH-1));
+$("#nextCh").addEventListener("click",()=>CH<BOOK.chapters.length-1&&showChapter(CH+1));
+function setSize(d){S.settings.readSize=clamp((S.settings.readSize||20)+d,15,28);document.documentElement.style.setProperty("--read-size",S.settings.readSize+"px");save()}
+$("#fontDown").addEventListener("click",()=>setSize(-1));$("#fontUp").addEventListener("click",()=>setSize(1));
+// remember position & count study time
+let lastActive=0,scrollT;
+$("#pages").addEventListener("scroll",()=>{lastActive=Date.now();clearTimeout(scrollT);scrollT=setTimeout(()=>{const pages=$("#pages");const ps=$("#leaf").querySelectorAll("p[data-i]");const y=pages.scrollTop+pages.offsetTop+30;let top=0;for(const n of ps){if(n.offsetTop>y)break;top=+n.dataset.i}if(BOOK){prog(BOOK.id).top=top;save()}},300)},{passive:true});
+["keydown","pointerdown","pointermove"].forEach(ev=>document.addEventListener(ev,()=>{lastActive=Date.now()},{passive:true}));
+setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
+
+/* selection toolbar */
+let selText="";
+function checkSel(){const s=window.getSelection();const t=s?String(s).trim():"";const bar=$("#selbar");if(t.length<3||!s.rangeCount||!$("#leaf").contains(s.anchorNode)){bar.hidden=true;return}selText=t.slice(0,2000);const r=s.getRangeAt(0).getBoundingClientRect();bar.hidden=false;const bw=bar.offsetWidth;bar.style.left=clamp(r.left+r.width/2-bw/2,8,window.innerWidth-bw-8)+"px";bar.style.top=(r.top>70?r.top-46:r.bottom+8)+"px"}
+document.addEventListener("selectionchange",()=>{clearTimeout(checkSel.t);checkSel.t=setTimeout(checkSel,180)});
+$("#pages").addEventListener("scroll",()=>{$("#selbar").hidden=true},{passive:true});
+$("#selNote").addEventListener("click",()=>{pendingQuote=selText;$("#noteQuote").textContent="“"+selText+"”";$("#noteQuote").hidden=false;$("#noteClearQuote").hidden=false;$("#selbar").hidden=true;window.getSelection().removeAllRanges();setTab("notes");setView("notes");$("#noteText").focus()});
+$("#selAsk").addEventListener("click",()=>{$("#selbar").hidden=true;askAbout(selText)});
+
+/* ================= notes ================= */
+let pendingQuote="";
+function noteWhere(){if(BOOK)$("#noteWhere").textContent=BOOK.title+" · "+BOOK.chapters[CH].title}
+$("#noteClearQuote").addEventListener("click",()=>{pendingQuote="";$("#noteQuote").hidden=true;$("#noteClearQuote").hidden=true});
+$("#noteSave").addEventListener("click",()=>{
+  const t=$("#noteText").value.trim();if(!t&&!pendingQuote)return;
+  S.notes.unshift({id:uid(),book:BOOK?.id,bookTitle:BOOK?.title,ch:CH,chTitle:BOOK?.chapters[CH].title,quote:pendingQuote,text:t,ts:Date.now()});
+  $("#noteText").value="";pendingQuote="";$("#noteQuote").hidden=true;$("#noteClearQuote").hidden=true;
+  day().notes++;gainInk(3,"note written");renderNotes();renderQuests();
+});
+$("#noteFilter").addEventListener("change",renderNotes);
+function renderNotes(){
+  const box=$("#notesList");box.textContent="";const all=$("#noteFilter").value==="all";
+  const list=S.notes.filter(n=>all||n.book===BOOK?.id);
+  if(!list.length){box.append(el("div",{class:"empty",text:all?"Your notebook is empty. Select a passage in the book to copy it here, or write a thought above.":"No notes for this book yet. Select a passage to copy it here, or write a thought above."}));return}
+  for(const n of list){
+    const d=new Date(n.ts);
+    box.append(el("div",{class:"note"},
+      el("div",{class:"meta"},el("span",{text:(all?n.bookTitle+" · ":"")+(n.chTitle||"")+" · "+d.toLocaleDateString(undefined,{month:"short",day:"numeric"})}),
+        el("span",{},n.book===BOOK?.id&&n.ch!==CH?el("button",{text:"go to ",onclick:()=>showChapter(n.ch)}):null," ",el("button",{text:"remove",onclick:()=>{S.notes=S.notes.filter(x=>x.id!==n.id);renderNotes();save()}}))),
+      n.quote?el("blockquote",{text:n.quote}):null,
+      n.text?el("div",{class:"body",text:n.text}):null));
+  }
+}
+
+/* ================= quests ================= */
+function questProgress(q){
+  const d=S.stats.days[today()]||{};const tot=k=>Object.values(S.stats.days).reduce((a,x)=>a+(x[k]||0),0);
+  const v=q.scope==="daily"?(k=>d[k]||0):tot;
+  switch(q.kind){
+    case"minutes":return v("min");case"quizzes":return v("quizzes");case"notes":return v("notes");case"focus":return v("focus");
+    case"chapter":return S.progress[q.book]?.done?.[q.ch]?1:0;
+    case"manual":return q.scope==="daily"?(q.ticked===today()?1:0):(q.ticked?1:0);}
+  return 0;
+}
+function questKey(q){return q.scope==="daily"?today():"once"}
+function questDone(q){return questProgress(q)>=(q.kind==="chapter"||q.kind==="manual"?1:q.target)}
+function renderQuests(){
+  const box=$("#questList");box.textContent="";let newly=[];
+  const daily=S.quests.filter(q=>q.scope==="daily"),once=S.quests.filter(q=>q.scope!=="daily");
+  const section=(title,list)=>{if(!list.length)return;box.append(el("h3",{class:"sec",text:title}));for(const q of list){
+    const target=(q.kind==="chapter"||q.kind==="manual")?1:q.target;const pr=Math.min(questProgress(q),target);const done=pr>=target;
+    if(done&&!q.claimed?.[questKey(q)]){q.claimed=q.claimed||{};q.claimed[questKey(q)]=true;newly.push(q)}
+    const unit={minutes:"min",quizzes:"quizzes",notes:"notes",focus:"candles"}[q.kind];
+    box.append(el("div",{class:"quest"+(done?" done":"")},
+      el("button",{class:"seal",title:q.kind==="manual"?(done?"Untick":"Tick when done"):(done?"Sealed":"In progress"),"aria-label":done?"Done":"Not done",onclick:()=>{if(q.kind!=="manual")return;if(q.scope==="daily")q.ticked=q.ticked===today()?null:today();else q.ticked=!q.ticked;if(!questDone(q)&&q.claimed)delete q.claimed[questKey(q)];renderQuests();save()},text:done?"✦":""}),
+      el("div",{},el("div",{class:"qt",text:q.title}),
+        el("div",{class:"qm"},el("span",{class:"chip "+(q.scope==="daily"?"daily":"once"),text:q.scope==="daily"?"daily":"once"}),el("span",{text:unit?`${pr} / ${target} ${unit}`:(q.kind==="chapter"?(done?"finished":"not finished yet"):(done?"done":"tick the seal when done"))}),el("span",{text:"· "+q.reward+" ink"}),el("button",{class:"qdel",text:"remove",onclick:()=>{S.quests=S.quests.filter(x=>x.id!==q.id);renderQuests();save()}})),
+        unit?el("div",{class:"qbar"},el("i",{style:`width:${pr/target*100}%`})):null)));
+  }};
+  section("Today's quests",daily);section("Long quests",once);
+  if(!S.quests.length)box.append(el("div",{class:"empty",text:"No quests yet. Set one below: a reading target, a chapter to finish, or anything on your study plan."}));
+  if(newly.length&&loaded){const sum=newly.reduce((a,q)=>a+q.reward,0);setTimeout(()=>{gainInk(sum,"quest complete: "+newly.map(q=>q.title).join(", "));say(`<b>${famName()}</b> stamps a wax seal: “${esc(newly[0].title)}” is done!`)},50)}
+}
+$("#qKind").addEventListener("change",e=>{const k=e.target.value;$("#qTarget").disabled=k==="chapter"||k==="manual";$("#qTarget").value={minutes:30,quizzes:2,notes:3,focus:2}[k]||1});
+$("#questForm").addEventListener("submit",e=>{e.preventDefault();const k=$("#qKind").value;const q={id:uid(),title:$("#qTitle").value.trim(),kind:k,target:+$("#qTarget").value||1,scope:$("#qScope").value,reward:+$("#qReward").value,claimed:{}};
+  if(!q.title)return;if(k==="chapter"){if(!BOOK)return;q.book=BOOK.id;q.ch=CH;if(!/finish|read/i.test(q.title))q.title+=" ("+BOOK.chapters[CH].title+")"}
+  S.quests.push(q);$("#qTitle").value="";renderQuests();save();toast("Quest added")});
+
+/* ================= ledger ================= */
+function renderLedger(){
+  const box=$("#panelLedger");box.textContent="";
+  const days=S.stats.days;const keys=Object.keys(days).sort();const tot=k=>keys.reduce((a,d)=>a+(days[d][k]||0),0);
+  let streak=0;{const dt=new Date();for(;;){const k=dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0");if((days[k]?.min||0)>0||(days[k]?.chars||0)>2000){streak++;dt.setDate(dt.getDate()-1)}else{if(streak===0&&k===today()){dt.setDate(dt.getDate()-1);if(!(days[dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")]?.min))break;continue}break}}}
+  const qz=S.stats.quizzes;const acc=qz.length?Math.round(qz.reduce((a,q)=>a+q.score,0)/qz.reduce((a,q)=>a+q.total,0)*100):0;
+  box.append(el("h3",{class:"sec",text:"Your study ledger"}),
+    el("div",{class:"statgrid"},
+      ...[[day().min,"minutes today"],[tot("min"),"minutes in all"],[streak,"day streak"],[Math.round(tot("chars")/1500),"folios read"],[qz.length,"quizzes taken"],[qz.length?acc+"%":"—","quiz accuracy"],[S.stats.chaptersDone,"parts finished"],[tot("focus"),"candles burned"]].map(([b,s])=>el("div",{class:"stat"},el("b",{text:String(b)}),el("span",{text:s})))));
+  // 14-day bar strip
+  const W=280,H=70;let svg=`<svg viewBox="0 0 ${W} ${H+16}" width="100%" role="img" aria-label="Minutes read over the last 14 days">`;const arr=[];const dt=new Date();dt.setDate(dt.getDate()-13);for(let i=0;i<14;i++){const k=dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0");arr.push([dt.getDate(),days[k]?.min||0]);dt.setDate(dt.getDate()+1)}
+  const mx=Math.max(30,...arr.map(a=>a[1]));arr.forEach(([dd,m],i)=>{const bw=W/14-4,h=m/mx*H,x=i*(W/14)+2;svg+=`<rect x="${x}" y="${H-h}" width="${bw}" height="${Math.max(h,1)}" rx="2" style="fill:${i===13?"var(--rubric)":"var(--verdigris)"}"/><text x="${x+bw/2}" y="${H+12}" text-anchor="middle" font-size="9" style="fill:var(--ink-faint)">${dd}</text>`});svg+=`<line x1="0" y1="${H}" x2="${W}" y2="${H}" style="stroke:var(--vellum-edge)"/></svg>`;
+  const chart=el("div",{style:"margin-top:8px"});chart.innerHTML=svg;
+  box.append(el("h3",{class:"sec",text:"Minutes read, last 14 days"}),chart);
+  if(qz.length){box.append(el("h3",{class:"sec",text:"Recent quizzes"}));for(const q of qz.slice(-6).reverse())box.append(el("div",{class:"note"},el("div",{class:"meta"},el("span",{text:new Date(q.ts).toLocaleDateString(undefined,{month:"short",day:"numeric"})}),el("span",{text:q.score+" / "+q.total})),el("div",{class:"body",style:"font-size:15px",text:q.bookTitle+" · "+q.chTitle})))}
+}
+function renderLedgerIfOpen(){if(!$("#panelLedger").hidden)renderLedger()}
+
+/* ================= tabs & views ================= */
+function setTab(t){document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));$("#panelNotes").hidden=t!=="notes";$("#panelQuests").hidden=t!=="quests";$("#panelLedger").hidden=t!=="ledger";if(t==="ledger")renderLedger();if(t==="quests")renderQuests()}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
+function setView(v){$("#desk").dataset.view=v;document.querySelectorAll(".mobtabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.view===v)))}
+document.querySelectorAll(".mobtabs button").forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
+
+/* ================= modal ================= */
+let onClose=null;
+function modal(title,body,closeCb){closeModal();onClose=closeCb||null;const v=el("div",{class:"veil",onclick:e=>{if(e.target===v)closeModal()}},el("div",{class:"modal",role:"dialog","aria-modal":"true","aria-label":title},el("header",{},el("h2",{text:title}),el("button",{class:"x","aria-label":"Close",onclick:closeModal,text:"×"})),el("div",{class:"inner"},body)));document.body.append(v);v.querySelector(".x").focus();return v}
+function closeModal(){const v=document.querySelector(".veil");if(v){v.remove();const cb=onClose;onClose=null;if(cb)cb()}}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+
+/* ================= wardrobe ================= */
+function openWardrobe(){
+  const p=JSON.parse(JSON.stringify(S.profile));const f=JSON.parse(JSON.stringify(S.familiar));const lv=level();
+  const prev=el("div",{class:"preview"});const fprev=el("div",{style:"width:110px;margin:8px auto 0"});
+  const upd=()=>{prev.innerHTML=scholarSVG(p);fprev.innerHTML=famSVG(f.kind);rebuild()};
+  const opts=el("div",{class:"opts"});
+  const row=(label,...c)=>el("div",{class:"opt"},el("label",{class:"l",text:label}),...c);
+  function rebuild(){
+    opts.textContent="";
+    const nm=el("input",{type:"text",id:"wName",value:p.name,maxlength:"28",oninput:e=>{p.name=e.target.value||"Scholar"}});
+    opts.append(row("Your name",nm));
+    opts.append(row("Order",el("div",{class:"swatches"},Object.entries(ORDERS).map(([k,o])=>el("button",{class:"pill","aria-pressed":String(p.order===k),onclick:()=>{p.order=k;upd()},text:o.name.replace("Order of the ","")})))));
+    opts.append(row("Skin",el("div",{class:"swatches"},SKIN.map((c,i)=>el("button",{class:"sw","aria-label":"Skin tone "+(i+1),"aria-pressed":String(p.skin===i),style:"background:"+c,onclick:()=>{p.skin=i;upd()}})))));
+    opts.append(row("Hair",el("div",{class:"swatches"},HAIRS.map(([k,l])=>el("button",{class:"pill","aria-pressed":String(p.hair===k),onclick:()=>{p.hair=k;upd()},text:l})))));
+    opts.append(row("Hair colour",el("div",{class:"swatches"},HAIRC.map((c,i)=>el("button",{class:"sw","aria-label":"Hair colour "+(i+1),"aria-pressed":String(p.hairColor===i),style:"background:"+c,onclick:()=>{p.hairColor=i;upd()}})))));
+    opts.append(row("Robe",el("div",{class:"swatches"},ROBES.map((c,i)=>el("button",{class:"sw","aria-label":"Robe "+(i+1),"aria-pressed":String(p.robe===i),style:"background:"+c,onclick:()=>{p.robe=i;upd()}})))));
+    opts.append(row("Headwear (more unlock as you rank up)",el("div",{class:"swatches"},HATS.map(([k,l,need])=>el("button",{class:"pill","aria-pressed":String(p.hat===k),disabled:lv<need,title:lv<need?"Unlocks at level "+need:"",onclick:()=>{p.hat=k;upd()},text:lv<need?l+" · Lv "+need:l})))));
+    opts.append(row("Extras",el("div",{class:"swatches"},el("button",{class:"pill","aria-pressed":String(p.glasses),onclick:()=>{p.glasses=!p.glasses;upd()},text:"Spectacles"}),el("button",{class:"pill","aria-pressed":String(p.scarf),onclick:()=>{p.scarf=!p.scarf;upd()},text:"Order scarf"}))));
+    opts.append(row("Familiar",el("div",{class:"famgrid"},Object.entries(FAMS).map(([k,l])=>{const b=el("button",{class:"famopt","aria-pressed":String(f.kind===k),onclick:()=>{f.kind=k;upd()}});b.innerHTML=famSVG(k);b.append(el("div",{text:l}));return b}))));
+    opts.append(row("Familiar's name",el("input",{type:"text",id:"wFam",value:f.name,maxlength:"20",oninput:e=>{f.name=e.target.value||"Quill"}})));
+    opts.append(el("div",{style:"display:flex;gap:8px;justify-content:flex-end"},el("button",{class:"btn",text:"Cancel",onclick:closeModal}),el("button",{class:"btn primary",text:"Save",onclick:()=>{S.profile=p;f.affection=S.familiar.affection;S.familiar=f;renderPortrait();renderFamiliar();renderHud();save();closeModal();say(`<b>${famName()}:</b> Looking scholarly, ${esc(p.name)}.`)}})));
+  }
+  upd();
+  modal("The Wardrobe",el("div",{class:"wardrobe"},el("div",{},prev,fprev),opts));
+}
+
+/* ================= AI ================= */
+let samplerP=null;
+function sampler(){if(!samplerP)samplerP=(window.claude?.use?claude.use("sample"):Promise.resolve(null)).catch(()=>null);return samplerP}
+let aiDenied=false;
+
+function passageForQuiz(){
+  const p=prog(BOOK.id);const ps=BOOK.chapters[CH].paras;
+  const pages=$("#pages");const nodes=$("#leaf").querySelectorAll("p[data-i]");
+  const bottom=pages.scrollTop+pages.offsetTop+pages.clientHeight;let vis=0;for(const n of nodes){if(n.offsetTop>bottom)break;vis=+n.dataset.i}
+  const upto=Math.max(vis,p.seen[CH]??0);
+  let from=p.quizFrom?.[CH]??0;if(from>=upto-1)from=0; // nothing new: quiz on the whole part so far
+  let txt="",k=upto;const parts=[];
+  for(;k>=from&&txt.length<14000;k--){parts.unshift(ps[k]);txt=parts.join("\n\n")}
+  if(txt.length<1200){for(let j=upto+1;j<ps.length&&txt.length<3000;j++){parts.push(ps[j]);txt=parts.join("\n\n")}}
+  return {text:txt.slice(-16000),upto};
+}
+function validQuiz(d){if(!d||!Array.isArray(d.questions))return null;const qs=d.questions.filter(q=>q&&typeof q.q==="string"&&Array.isArray(q.choices)&&q.choices.length>=2&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.choices.length).slice(0,6).map(q=>({q:String(q.q),choices:q.choices.map(String).slice(0,5),answer:q.answer,explain:String(q.explain||""),quote:String(q.quote||"")}));return qs.length?{intro:String(d.intro||""),questions:qs}:null}
+function localQuiz(text){
+  // fill-in-the-blank from the passage itself, used when AI quizzes are unavailable
+  const sents=text.replace(/\s+/g," ").match(/[^.!?]{50,240}[.!?]/g)||[];const words=[...new Set(text.match(/\b[a-z]{6,13}\b/g)||[])];
+  const stop=new Set("therefore themselves because whatever without another between nothing something however through should though rather whether before against things itself".split(" "));
+  const pool=words.filter(w=>!stop.has(w));const qs=[];const used=new Set();
+  const shuffled=sents.map(s=>[Math.random(),s]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
+  for(const s of shuffled){if(qs.length>=5)break;const cands=(s.match(/\b[a-z]{6,13}\b/g)||[]).filter(w=>!stop.has(w)&&!used.has(w));if(!cands.length)continue;const ans=cands.sort((a,b)=>b.length-a.length)[0];used.add(ans);
+    const dis=pool.filter(w=>w!==ans&&Math.abs(w.length-ans.length)<4).sort(()=>Math.random()-.5).slice(0,3);if(dis.length<3)continue;const choices=[ans,...dis].sort(()=>Math.random()-.5);
+    qs.push({q:"Fill in the missing word: “"+s.trim().replace(new RegExp("\\b"+ans+"\\b"),"_____")+"”",choices,answer:choices.indexOf(ans),explain:"The passage reads: “"+s.trim()+"”",quote:""})}
+  return qs.length?{intro:"I copied out some lines from what you read. Which word is missing?",questions:qs,local:true}:null;
+}
+async function startQuiz(){
+  if(!BOOK)return;
+  const {text,upto}=passageForQuiz();const ch=BOOK.chapters[CH];
+  const body=el("div",{class:"quiz"});
+  const thinking=el("div",{class:"thinking"});thinking.innerHTML=famSVG(S.familiar.kind);
+  const tline=el("div",{},el("span",{text:S.familiar.name+" is rummaging through your pages and inking some questions"}),el("span",{class:"dots"}));thinking.append(tline);
+  body.append(thinking);
+  let cancelled=false;const ctrl=new AbortController();
+  modal("Questions from "+S.familiar.name,body,()=>{cancelled=true;ctrl.abort()});
+  let quiz=null;const s=await sampler();
+  if(s&&!aiDenied){
+    const prompt=`You are ${S.familiar.name}, a friendly ${FAMS[S.familiar.kind].toLowerCase()} familiar who sits on a student's desk in a cozy scriptorium study game. The student has just read the passage below from "${BOOK.title}" by ${BOOK.author} (${ch.title}). Write 5 multiple-choice questions that check real understanding of THIS passage: its main ideas, arguments, events, who said what, and key terms. Mix recall with comprehension, and include at least one "why" question. Do not ask about anything outside the passage. Each question has exactly 4 short choices with one correct answer; vary which position is correct; make wrong choices plausible.
+
+Reply with only JSON in this shape:
+{"intro":"one short warm in-character line (max 20 words)","questions":[{"q":"question","choices":["a","b","c","d"],"answer":0,"explain":"1-2 sentences on why this is right","quote":"a short exact quote from the passage that supports the answer (max 25 words)"}]}
+
+PASSAGE:
+"""
+${text}
+"""`;
+    try{quiz=validQuiz(await s.json(prompt,{signal:ctrl.signal,modelTier:"default",cache:false}))}
+    catch(e){if(cancelled)return;console.warn("quiz",e);if(e?.code==="not_granted")aiDenied=true;tline.firstChild.textContent=e?.code==="rate_limited"?S.familiar.name+" is out of ink for a moment. Here are some fill-in-the-blank questions instead":"Copying out some lines instead";}
+  }
+  if(cancelled)return;
+  if(!quiz){quiz=localQuiz(text);if(quiz&&!s)quiz.note="AI-written quizzes need this page open in Claude. These come straight from your text."}
+  if(!quiz){body.textContent="";body.append(el("p",{class:"intro",text:"Read a little further first, then I'll have questions for you."}));return}
+  runQuiz(body,quiz,upto,ch.title);
+}
+function runQuiz(body,quiz,upto,chTitle){
+  let i=0,score=0;const res=[];const missed=[];
+  const draw=()=>{
+    body.textContent="";
+    const head=el("div",{class:"head"});head.innerHTML=famSVG(S.familiar.kind);head.append(el("div",{class:"intro",text:quiz.intro||"Let's see what stayed with you."}));body.append(head);
+    if(quiz.note)body.append(el("div",{style:"font-size:12.5px;color:var(--ink-faint);margin-top:6px",text:quiz.note}));
+    if(i>=quiz.questions.length){
+      const total=quiz.questions.length;const pass=score/total>=.6;
+      body.append(el("div",{class:"scorebig",text:score+" / "+total}),el("p",{class:"intro",style:"text-align:center",text:pass?(score===total?"Flawless! "+S.familiar.name+" is delighted.":"Well read. "+S.familiar.name+" approves."):"A good start. Reread the passage and try again."}));
+      const earned=score*10+(pass?10:0);
+      S.stats.quizzes.push({book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle,score,total,ts:Date.now()});
+      if(pass){day().quizzes++;const p=prog(BOOK.id);p.quizFrom=p.quizFrom||{};p.quizFrom[CH]=upto}
+      gainInk(earned,"quiz "+score+"/"+total);renderQuests();
+      const row=el("div",{class:"qfoot"});
+      if(missed.length)row.append(el("button",{class:"btn",text:"Copy missed questions to notes",onclick:e=>{for(const m of missed)S.notes.unshift({id:uid(),book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle,quote:m.quote,text:"Q: "+m.q+"\nA: "+m.choices[m.answer]+(m.explain?"\n"+m.explain:""),ts:Date.now()});renderNotes();save();e.target.disabled=true;e.target.textContent="Copied"}}));else row.append(el("span"));
+      row.append(el("button",{class:"btn primary",text:"Back to reading",onclick:closeModal}));body.append(row);
+      say(`<b>${famName()}:</b> ${score} of ${total}. ${pass?"Your quill grows sharper.":"We'll try again after another look."}`,0);
+      return;
+    }
+    const q=quiz.questions[i];
+    body.append(el("div",{class:"qnum",text:"QUESTION "+(i+1)+" OF "+quiz.questions.length}),el("div",{class:"q",text:q.q}));
+    const ch=el("div",{class:"choices"});let answered=false;const exp=el("div");
+    const next=el("button",{class:"btn primary",text:i===quiz.questions.length-1?"See my score":"Next question",disabled:true,onclick:()=>{i++;draw()}});
+    q.choices.forEach((c,k)=>{const b=el("button",{class:"choice",onclick:()=>{if(answered)return;answered=true;const ok=k===q.answer;if(ok)score++;else missed.push(q);res[i]=ok;
+      ch.querySelectorAll(".choice").forEach((x,j)=>{x.disabled=true;if(j===q.answer)x.classList.add("right");else if(j===k)x.classList.add("wrong")});
+      const ex=el("div",{class:"explain"},el("b",{text:ok?"Right. ":"Not quite. "}),q.explain||"");if(q.quote)ex.append(el("q",{text:q.quote}));exp.append(ex);next.disabled=false;next.focus();draw.pips()}},el("span",{class:"k",text:"ABCDE"[k]}),el("span",{text:c}));ch.append(b)});
+    body.append(ch,exp);
+    const pips=el("div",{class:"pips"});draw.pips=()=>{pips.textContent="";quiz.questions.forEach((_,j)=>pips.append(el("i",{class:res[j]===true?"r":res[j]===false?"w":j===i?"c":""})))};draw.pips();
+    body.append(el("div",{class:"qfoot"},pips,next));
+  };
+  draw();
+}
+async function askAbout(passage){
+  const body=el("div",{});const head=el("div",{class:"thinking"});head.innerHTML=famSVG(S.familiar.kind);const status=el("div",{},el("span",{text:S.familiar.name+" is thinking it over"}),el("span",{class:"dots"}));head.append(status);
+  body.append(el("blockquote",{style:"font-family:var(--font-read);font-style:italic;color:var(--ink-soft);border-left:3px solid var(--gold);padding-left:10px;margin:0 0 8px;max-height:140px;overflow:auto",text:passage}),head);
+  const ans=el("div",{class:"answer"});body.append(ans);
+  const ctrl=new AbortController();let cancelled=false;modal(S.familiar.name+" explains",body,()=>{cancelled=true;ctrl.abort()});
+  const s=await sampler();
+  if(!s||aiDenied){head.remove();ans.textContent=s?"You chose not to let this page use Claude, so I can't explain passages this time. You can still copy it to your notebook.":"Explanations need this page open in Claude. You can still copy the passage into your notebook.";return}
+  const ps=BOOK.chapters[CH].paras;
+  try{
+    const r=await s(`You are ${S.familiar.name}, a wise, warm ${FAMS[S.familiar.kind].toLowerCase()} familiar on a student's desk in a cozy scriptorium. The student is reading "${BOOK.title}" by ${BOOK.author} (${BOOK.chapters[CH].title}) and selected this passage:\n\n"""${passage}"""\n\nExplain it in plain modern English for a curious student: what it means, any difficult words or references, and how it fits the argument or story around it. Keep it under 170 words. A single light in-character touch is fine; no headings, no markdown.`,{signal:ctrl.signal,modelTier:"default",onText:({text})=>{head.remove();ans.textContent=text}});
+    if(cancelled)return;head.remove();ans.textContent=r.text;
+    body.append(el("div",{class:"qfoot"},el("span"),el("button",{class:"btn primary",text:"Save to notebook",onclick:e=>{S.notes.unshift({id:uid(),book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle:BOOK.chapters[CH].title,quote:passage,text:S.familiar.name+" explains: "+r.text,ts:Date.now()});day().notes++;renderNotes();renderQuests();save();e.target.disabled=true;e.target.textContent="Saved"}})));
+  }catch(e){if(cancelled)return;head.remove();if(e?.code==="not_granted")aiDenied=true;ans.textContent=e?.text||(e?.code==="rate_limited"?S.familiar.name+" needs a short rest. Try again in a minute.":"Something went wrong while asking. Try again.")}
+}
+$("#quizBtn").addEventListener("click",startQuiz);$("#quizBtn2").addEventListener("click",()=>{setView("read");startQuiz()});
+
+/* ================= candle focus timer ================= */
+const candle={running:false,end:0,len:25*60,t:null};
+function drawCandle(frac){const h=Math.max(4,52*frac);const top=78-h;$("#candleSvg").innerHTML=`<ellipse cx="22" cy="80" rx="20" ry="4" fill="#8a6a2a"/><rect x="13" y="${top}" width="18" height="${h}" rx="2" fill="#efe3c4"/><path d="M13 ${top+2}q4 6 0 12" stroke="#d9caa4" stroke-width="2" fill="none"/><line x1="22" y1="${top}" x2="22" y2="${top-4}" stroke="#3a2a1a" stroke-width="1.4"/>${candle.running?`<circle cx="22" cy="${top-12}" r="14" fill="#f6c76a" opacity=".18"/><path class="flame" d="M22 ${top-22}q7 9 0 18q-7-9 0-18z" fill="#f2b541"/><path d="M22 ${top-14}q3 4 0 8q-3-4 0-8z" fill="#fff3c4"/>`:""}`}
+function tickCandle(){const left=Math.max(0,candle.end-Date.now());const m=Math.floor(left/60000),s=Math.floor(left/1000)%60;$("#candleTime").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");drawCandle(left/(candle.len*1000));if(left<=0){stopCandle(true)}}
+function startCandle(){candle.len=+$("#candleLen").value*60;candle.end=Date.now()+candle.len*1000;candle.running=true;$("#candleBtn").textContent="Snuff";$("#candleState").textContent="Focus. The candle burns until you're done.";candle.t=setInterval(tickCandle,1000);tickCandle();say(`<b>${famName()}</b> settles down quietly to watch the flame.`,0)}
+function stopCandle(done){clearInterval(candle.t);candle.running=false;$("#candleBtn").textContent="Light";
+  if(done){day().focus++;chime();gainInk(Math.round(candle.len/60*.6),"candle burned down");$("#candleState").textContent="The candle has burned down. Stretch, then light another.";say(`<b>${famName()}:</b> The candle is out. A fine session! Take a breath.`);renderQuests()}
+  else $("#candleState").textContent="Snuffed. Light it again whenever you're ready.";
+  $("#candleTime").textContent=String($("#candleLen").value).padStart(2,"0")+":00";drawCandle(1);save()}
+$("#candleBtn").addEventListener("click",()=>candle.running?stopCandle(false):startCandle());
+$("#candleLen").addEventListener("change",()=>{if(!candle.running){$("#candleTime").textContent=String($("#candleLen").value).padStart(2,"0")+":00"}});
+
+/* ================= sound ================= */
+let AC=null,rainNode=null;
+function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch{AC=null}}return AC}
+function chime(){const a=ac();if(!a)return;[784,1046,1318].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0,a.currentTime+i*.18);g.gain.linearRampToValueAtTime(.12,a.currentTime+i*.18+.02);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+i*.18+1.6);o.connect(g).connect(a.destination);o.start(a.currentTime+i*.18);o.stop(a.currentTime+i*.18+1.7)})}
+function rain(on){
+  const a=ac();if(!a)return;if(a.state==="suspended")a.resume();
+  if(on&&!rainNode){const len=a.sampleRate*4,buf=a.createBuffer(2,len,a.sampleRate);for(let c=0;c<2;c++){const d=buf.getChannelData(c);let b0=0,b1=0,b2=0;for(let i=0;i<len;i++){const w=Math.random()*2-1;b0=.99765*b0+w*.099;b1=.963*b1+w*.2965;b2=.57*b2+w*1.0526;d[i]=(b0+b1+b2+w*.1848)*.11;if(Math.random()<.0006)d[i]+=(Math.random()-.5)*.8}}
+    const src=a.createBufferSource();src.buffer=buf;src.loop=true;const lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2400;const hp=a.createBiquadFilter();hp.type="highpass";hp.frequency.value=180;const g=a.createGain();g.gain.value=0;g.gain.linearRampToValueAtTime(.5,a.currentTime+1.5);src.connect(hp).connect(lp).connect(g).connect(a.destination);src.start();rainNode={src,g}}
+  else if(!on&&rainNode){const{src,g}=rainNode;g.gain.linearRampToValueAtTime(0,a.currentTime+.8);setTimeout(()=>src.stop(),900);rainNode=null}
+}
+$("#btnRain").addEventListener("click",()=>{const on=!(S.settings.rain&&rainNode);S.settings.rain=on;$("#btnRain").setAttribute("aria-pressed",String(on));document.querySelectorAll("#wall .rain").forEach(g=>g.style.display=on?"inline":"none");rain(on);save()});
+
+/* ================= wiring ================= */
+$("#btnLibrary").addEventListener("click",openLibrary);
+$("#btnWardrobe").addEventListener("click",openWardrobe);
+$("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("click",pet);
+
+function renderAll(){
+  document.documentElement.style.setProperty("--read-size",(S.settings.readSize||20)+"px");
+  renderHud();renderPortrait();renderFamiliar();renderTrinkets();renderQuests();drawCandle(1);
+  $("#btnRain").setAttribute("aria-pressed","false");S.settings.rain=false;drawWall();greet();
+}
+(async function boot(){
+  const saved=lsGet("lantern-save");try{if(saved)S=merge(JSON.parse(saved))}catch{}
+  renderAll();setTab("notes");
+  await loadCatalog();
+  await openBook(S.lastBook||"republic",true);
+  loadState();
+})();
+})();
+</script>
+<script>
+/* ================= welcome screen & app install ================= */
+(function(){
+  const sp=document.getElementById("splash");if(!sp)return;
+  let seen=false;try{seen=sessionStorage.getItem("lantern-splash")==="1"}catch{}
+  if(seen){sp.remove();return}
+  const hint=document.getElementById("installHint");
+  const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  const inClaude=!!window.claude;
+  if(!standalone&&!inClaude){hint.textContent=ios?"Tip: tap Share, then “Add to Home Screen” to keep it as an app.":"Tip: open your browser menu and choose “Install app” or “Add to Home screen”."}
+  document.getElementById("splashGo").addEventListener("click",()=>{sp.classList.add("gone");try{sessionStorage.setItem("lantern-splash","1")}catch{}setTimeout(()=>sp.remove(),800)});
+})();
+if("serviceWorker" in navigator&&location.protocol==="https:"&&!window.claude){window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}
+</script>
+</body>
+</html>
