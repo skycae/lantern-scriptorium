@@ -789,12 +789,13 @@ function openLibrary(){
   const card=el("div",{class:"bookcard"});
   // Subject shelves: books are grouped so a big library stays easy to browse.
   const shelfOf=b=>b.upload?"Your texts":(b.shelf||"Other");
-  const shelves=["All",...new Set(CATALOG.map(shelfOf))];
+  const inShelf=(b,n)=>n==="All"||shelfOf(b)===n||(b.tags||[]).includes(n);
+  const shelves=["All",...new Set(CATALOG.map(shelfOf)),...new Set(CATALOG.flatMap(b=>b.tags||[]))];
   let room=shelfOf(CATALOG.find(c=>c.id===picked)||{});if(!shelves.includes(room))room="All";
   const tabs=el("div",{class:"shelftabs",role:"group","aria-label":"Subjects"});
-  const drawTabs=()=>{tabs.textContent="";shelves.forEach(n=>tabs.append(el("button",{class:"pill","aria-pressed":String(n===room),text:n,onclick:()=>{room=n;const f=CATALOG.find(c=>n==="All"||shelfOf(c)===n);if(f&&n!=="All"&&shelfOf(CATALOG.find(c=>c.id===picked)||{})!==n)picked=f.id;drawTabs();draw()}})))};
+  const drawTabs=()=>{tabs.textContent="";shelves.forEach(n=>tabs.append(el("button",{class:"pill","aria-pressed":String(n===room),text:n,onclick:()=>{room=n;const f=CATALOG.find(c=>inShelf(c,n));if(f&&!inShelf(CATALOG.find(c=>c.id===picked)||{},n))picked=f.id;drawTabs();draw()}})))};
   drawTabs();
-  const draw=()=>{shelf.textContent="";shelf.classList.toggle("asList",S.settings.libList===true);CATALOG.forEach((b,i)=>{if(room!=="All"&&shelfOf(b)!==room)return;const seed=seedOf(b.id),col=b.upload?"#8a7a62":SPINE_COLORS[(seed>>>3)%SPINE_COLORS.length],isP=b.id===picked;const pr=S.progress[b.id],dn=pr?Object.keys(pr.done||{}).length:0;
+  const draw=()=>{shelf.textContent="";shelf.classList.toggle("asList",S.settings.libList===true);CATALOG.forEach((b,i)=>{if(!inShelf(b,room))return;const seed=seedOf(b.id),col=b.upload?"#8a7a62":SPINE_COLORS[(seed>>>3)%SPINE_COLORS.length],isP=b.id===picked;const pr=S.progress[b.id],dn=pr?Object.keys(pr.done||{}).length:0;
       if(S.settings.libList===true){const it=el("button",{class:"bookrow","aria-pressed":String(isP),onclick:()=>{picked=b.id;draw()}});it.innerHTML=spineSVG(seed,col,9,24);it.append(el("span",{class:"bt"},el("b",{text:b.title}),el("i",{text:b.author+(dn?` · ${dn}/${b.chapters} parts`:"")})));shelf.append(it);return}
       const H=Math.min(62,48+Math.round((b.chars||300000)/1e6*6)+(seed%3)*2),W=18;const sp=el("button",{class:"spine px","aria-pressed":String(isP),title:b.title,"aria-label":b.title,onclick:()=>{picked=b.id;draw()}});sp.innerHTML=spineSVG(seed,col,W,H);sp.style.height=H*3+"px";sp.append(el("span",{class:"st",text:shortTitle(b.title)}));
       if(isP){for(let k=0;k<3;k++)sp.append(el("i",{class:"spk"+k}))}shelf.append(sp)});

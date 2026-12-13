@@ -157,6 +157,7 @@ def build(b):
     open(OUT + b['id'] + '.json', 'w').write(s)
     meta = {k: book[k] for k in ['id', 'title', 'author', 'year', 'blurb']}
     if b.get('tr'): meta['translator'] = b['tr']
+    if b.get('tags'): meta['tags'] = b['tags']
     meta.update({'shelf': b['shelf'], 'chapters': len(out), 'chars': sum(len(x) for c in out for x in c['paras'])})
     return meta, s
 
@@ -331,6 +332,8 @@ dict(id='tocqueville', pg=815, file='815.txt', title='Democracy in America, Vol.
 dict(id='on-liberty', pg=34901, file='34901.txt', title='On Liberty', author='John Stuart Mill', year='1859', shelf='Politics',
      blurb='Why free speech and personal freedom matter, and where they stop.', start=490, head=r'^CHAPTER '+R+r'\.'),
 # ---- Novels
+dict(id='monte-cristo', pg=1184, file='1184.txt', title='The Count of Monte Cristo', author='Alexandre Dumas', year='1844', shelf='Novels',
+     blurb='Betrayed and locked away for years, Edmond Dantès escapes, finds a fortune and plans a patient revenge.', start=39, head=r'^Chapter \d+\. ', tf=lambda t: t.split('.')[0].split()[1], merge=30000, unit='Chapters '),
 dict(id='tale-of-two-cities', pg=98, file='98.txt', title='A Tale of Two Cities', author='Charles Dickens', year='1859', shelf='Novels',
      blurb='London and Paris before and during the French Revolution.', start=107, head=r'^('+R+r'\. [A-Z]|Book the )', merge=20000),
 # ---- Religion
@@ -379,6 +382,11 @@ dict(id='enoch', pg=77935, file='77935.txt', title='The Book of Enoch', author='
 ORIGINAL_SHELVES = {'republic': 'Philosophy', 'meditations': 'Philosophy', 'art-of-war': 'Politics', 'prince': 'Politics',
     'frankenstein': 'Novels', 'pride-and-prejudice': 'Novels', 'walden': 'Philosophy', 'hamlet': 'Epics & Plays',
     'alice': 'Novels', 'paradise-lost': 'Epics & Plays'}
+# Extra groupings shown as tabs in the Library next to the subject shelves.
+# Red Rising's Roots: books Pierce Brown names as inspirations (Goodreads interview): Antigone, Plato's Republic, Homer, Dumas.
+RR = "Red Rising's Roots"
+TAGS = {'sophocles': [RR], 'republic': [RR], 'iliad': [RR], 'odyssey': [RR], 'monte-cristo': [RR], 'metamorphoses': [RR]}
+
 if __name__ == '__main__':
     only = sys.argv[3:]; metas = {}
     for b in BOOKS:
@@ -395,5 +403,7 @@ if __name__ == '__main__':
         old.update(metas)
         order = ['Epics & Plays', 'Philosophy', 'Religion', 'Oratory & Rhetoric', 'History', 'Politics', 'Novels', 'Other']
         allb = sorted(old.values(), key=lambda c: order.index(c['shelf']))
+        for c in allb:
+            if c['id'] in TAGS: c['tags'] = TAGS[c['id']]
         open(OUT + 'catalog.json', 'w').write(json.dumps(allb, ensure_ascii=False, indent=0))
         print(len(allb), 'books in catalog')
