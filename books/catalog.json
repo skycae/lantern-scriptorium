@@ -61,7 +61,7 @@
 "translator": "F. Storr",
 "shelf": "Epics & Plays",
 "chapters": 6,
-"chars": 207938
+"chars": 207546
 },
 {
 "id": "metamorphoses",
@@ -91,10 +91,10 @@
 "author": "Anonymous",
 "year": "c. 1000",
 "blurb": "A hero fights the monster Grendel, its mother, and at last a dragon.",
-"translator": "Francis B. Gummere",
+"translator": "J. Lesslie Hall",
 "shelf": "Epics & Plays",
 "chapters": 21,
-"chars": 182083
+"chars": 178804
 },
 {
 "id": "roland",
@@ -165,7 +165,7 @@
 "author": "Aristotle",
 "year": "c. 340 BC",
 "blurb": "What a good life is, and how good character is built by habit.",
-"translator": "W. D. Ross",
+"translator": "D. P. Chase",
 "shelf": "Philosophy",
 "chapters": 10,
 "chars": 444714
@@ -201,7 +201,7 @@
 "translator": "William Ellery Leonard",
 "shelf": "Philosophy",
 "chapters": 10,
-"chars": 414247
+"chars": 414193
 },
 {
 "id": "boethius",
@@ -362,7 +362,7 @@
 "author": "Julius Caesar",
 "year": "c. 50 BC",
 "blurb": "Caesar's own account of conquering Gaul and fighting Pompey.",
-"translator": "W. A. McDevitte and W. S. Bohn",
+"translator": "W. A. McDevitte",
 "shelf": "History",
 "chapters": 18,
 "chars": 794346
@@ -384,7 +384,7 @@
 "author": "Suetonius",
 "year": "121",
 "blurb": "Gossipy, vivid lives of the first Roman emperors, from Julius Caesar to Domitian.",
-"translator": "Alexander Thomson",
+"translator": "Alexander Thomson, revised by T. Forester",
 "shelf": "History",
 "chapters": 24,
 "chars": 1038106

@@ -39,7 +39,9 @@ def paras(block, verse):
             # keep indentation of verse but drop a shared left margin
             ls = p.split('\n'); m = min(len(x) - len(x.lstrip()) for x in ls if x.strip())
             p = '\n'.join(x[m:] for x in ls)
-        c = clean(p)
+        if verse:
+            p = '\n'.join(x for x in p.split('\n') if not re.fullmatch(r'[\s*]+', x))
+        c = clean(p).replace('\ufffd', '')
         if c: res.append(c)
     return res
 
@@ -86,6 +88,11 @@ def build(b):
         if s['drop']: continue
         p = paras(s['lines'], verse)
         if b.get('english'): p = [x for x in p if english(x)]
+        if b.get('linenums'): p = [re.sub(r'(?m)^\s*\d+ ', '', x) for x in p]
+        if b.get('speakers'):
+            # plays: show "OEDIPUS" as "Oedipus" on its own first line, which the reader turns into a speaker label
+            p = [(lambda ls: '\n'.join([ls[0].title()] + ls[1:]) if re.fullmatch(r"[A-Z][A-Z' ]{1,22}", ls[0]) else x)(x.split('\n')) for x in p]
+            p = [x for x in p if '\n' in x or not re.fullmatch(r"[A-Z][A-Za-z' ]{1,22}", x)]
         p = [x for x in p if not JUNK.match(x) and not (b.get('skip') and re.search(b['skip'], x))]
         norm = lambda x: re.sub(r'[^a-z]', '', x.lower())
         while p and s['title'] and len(p[0]) < 120 and p[0].upper() == p[0] and (norm(p[0]) in norm(s['title']) or norm(s['title'].split(' · ')[0]) in norm(p[0])): p = p[1:]
@@ -159,13 +166,13 @@ dict(id='odyssey', pg=1727, file='1727.txt', title='The Odyssey', author='Homer'
      blurb='Odysseus spends ten years trying to sail home from Troy.', start=346, head=r'^Book '+R+r'\s*$', stop=r'^\s*FOOTNOTES\s*$'),
 dict(id='aeneid', pg=228, file='228.txt', title='The Aeneid', author='Virgil', year='19 BC', tr='John Dryden', shelf='Epics & Plays', verse=True,
      blurb="A Trojan refugee's journey to Italy and the founding of Rome.", start=40, head=r'^\s*BOOK '+R+r'\s*$'),
-dict(id='sophocles', pg=31, file='31.txt', title='The Oedipus Plays', author='Sophocles', year='c. 429 BC', tr='F. Storr', shelf='Epics & Plays', verse=True,
-     blurb='Oedipus the King, Oedipus at Colonus and Antigone: fate, pride and duty.', start=33, first='Oedipus the King', marks={2593:'Oedipus at Colonus', 5640:'Antigone'}, cap=45000, skip=r'Translation by F\. Storr|^ARGUMENT$|^DRAMATIS PERSONAE'),
+dict(id='sophocles', speakers=True, pg=31, file='31.txt', title='The Oedipus Plays', author='Sophocles', year='c. 429 BC', tr='F. Storr', shelf='Epics & Plays', verse=True,
+     blurb='Oedipus the King, Oedipus at Colonus and Antigone: fate, pride and duty.', start=33, first='Oedipus the King', marks={2593:'Oedipus at Colonus', 5640:'Antigone'}, cap=45000, skip=r'Translation by F\. Storr|^First published in|^ARGUMENT$|^DRAMATIS PERSONAE'),
 dict(id='metamorphoses', pg=21765, file='21765.txt', title='Metamorphoses (Books I–VII)', author='Ovid', year='8 AD', tr='Henry T. Riley', shelf='Epics & Plays',
      blurb='The great book of Greek and Roman myths, from Creation to Medea.', start=488, head=r'^BOOK THE [A-Z]+\.\s*$', stop=r'^\s*(INDEX|FOOTNOTES)\s*$', stop2=r"^The Hamilton, Locke and Clark"),
 dict(id='inferno', pg=1001, file='1001.txt', title='Inferno', author='Dante Alighieri', year='c. 1320', tr='Henry Wadsworth Longfellow', shelf='Epics & Plays', verse=True,
      blurb="Dante's guided descent through the nine circles of Hell.", start=192, head=r'^Inferno: Canto', tf=lambda t: t.replace('Inferno: ', ''), merge=9000),
-dict(id='beowulf', pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='Francis B. Gummere', shelf='Epics & Plays', verse=True,
+dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='J. Lesslie Hall', shelf='Epics & Plays', verse=True,
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
      blurb="Charlemagne's rear guard makes its last stand in the Pyrenees.", start=48, head=r'^\s*'+R+r'\s*$', merge=9000, unit='Laisses '),
@@ -174,7 +181,7 @@ dict(id='apology', pg=1656, file='1656.txt', title='Apology', author='Plato', ye
      blurb='Socrates defends his life and his questioning at his trial in Athens.', start=470, first='The Defence of Socrates', cap=25000),
 dict(id='symposium', pg=1600, file='1600.txt', title='Symposium', author='Plato', year='c. 385 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='A dinner party where friends take turns praising love.', start=970, first='Symposium', cap=25000),
-dict(id='ethics', pg=8438, file='8438.txt', title='Nicomachean Ethics', author='Aristotle', year='c. 340 BC', tr='W. D. Ross', shelf='Philosophy',
+dict(id='ethics', pg=8438, file='8438.txt', title='Nicomachean Ethics', author='Aristotle', year='c. 340 BC', tr='D. P. Chase', shelf='Philosophy',
      blurb='What a good life is, and how good character is built by habit.', start=850, head=r'^BOOK '+R+r'\s*$', stop=r'^NOTES\s*$'),
 dict(id='politics', pg=6762, file='6762.txt', title='Politics', author='Aristotle', year='c. 350 BC', tr='William Ellis', shelf='Philosophy',
      blurb='How cities are formed and which constitutions work best.', start=517, head=r'^BOOK '+R+r'\s*$', stop=r'^INDEX\s*$'),
@@ -214,11 +221,11 @@ dict(id='herodotus', pg=2707, file='2707.txt', title='The Histories, Books I–I
      blurb='The "father of history" on Persia, Egypt and the road to the Persian Wars.', start=186, head=r'^BOOK '+R+r'\. ', drop=r'^NOTES TO BOOK', tf=lambda t: nice(t.split('.')[0])+' · '+nice(t.split('CALLED')[-1])),
 dict(id='thucydides', pg=7142, file='7142.txt', title='History of the Peloponnesian War', author='Thucydides', year='c. 400 BC', tr='Richard Crawley', shelf='History',
      blurb='Athens and Sparta fight a long war, told by an Athenian general who lived it.', start=208, head=r'^CHAPTER '+R+r'\s*$', tf=lambda t: t.split()[1], merge=30000, unit='Chapters '),
-dict(id='caesar', pg=10657, file='10657.txt', title='The Gallic and Civil Wars', author='Julius Caesar', year='c. 50 BC', tr='W. A. McDevitte and W. S. Bohn', shelf='History',
+dict(id='caesar', pg=10657, file='10657.txt', title='The Gallic and Civil Wars', author='Julius Caesar', year='c. 50 BC', tr='W. A. McDevitte', shelf='History',
      blurb="Caesar's own account of conquering Gaul and fighting Pompey.", start=693, head=r'^BOOK '+R+r'\s*$', tf=caesar(), stop=r'^INDEX\s*$'),
 dict(id='plutarch', pg=14033, file='14033.txt', title="Plutarch's Lives, Vol. 1", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
      blurb='Paired lives of famous Greeks and Romans, from Theseus to Pericles.', start=827, head=r'^(LIFE OF|COMPARISON OF)'),
-dict(id='suetonius', pg=6400, file='6400.txt', title='The Twelve Caesars', author='Suetonius', year='121', tr='Alexander Thomson', shelf='History',
+dict(id='suetonius', pg=6400, file='6400.txt', title='The Twelve Caesars', author='Suetonius', year='121', tr='Alexander Thomson, revised by T. Forester', shelf='History',
      blurb='Gossipy, vivid lives of the first Roman emperors, from Julius Caesar to Domitian.', start=159, head=CAES, stop=r'^THE END OF THE TWELVE CAESARS', tf=lambda t: nice(t.replace('CASAR','CAESAR').split('[')[0])),
 dict(id='tacitus-germany', pg=7524, file='7524.txt', title='Germany and Agricola', author='Tacitus', year='98', tr='Oxford translation', shelf='History',
      blurb="Rome's view of the German tribes, and the life of the general who conquered Britain.", start=194, first='Germany', marks={1088:'The Life of Agricola', 2266:None}),
