@@ -157,6 +157,14 @@ def tale():
     def f(t):
         return nice(t)
     return f
+def bookch(fmt):
+    st = ['']
+    def f(t):
+        m = re.match(r'BOOK ([IVXL]+)', t.strip())
+        if m: st[0] = m.group(1); return 'Book ' + st[0]
+        n = re.match(r'CHAPTER ([IVXL]+)', t.strip()).group(1)
+        return fmt.format(b=st[0], c=n)
+    return f
 CAES = r'^(CAIUS JULIUS CAESAR|CAIUS JULIUS CASAR|D\. OCTAVIUS CAESAR AUGUSTUS|TIBERIUS NERO CAESAR|CAIUS CAESAR CALIGULA|TIBERIUS CLAUDIUS DRUSUS CAESAR|NERO CLAUDIUS CAESAR|SERGIUS SULPICIUS GALBA|A\.  SALVIUS OTHO|AULUS VITELLIUS|T\. FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS DOMITIANUS)\.'
 BOOKS = [
 # ---- Epics & plays
@@ -244,6 +252,10 @@ dict(id='locke', pg=7370, file='7370.txt', title='Second Treatise of Government'
      blurb='Natural rights, consent of the governed, and when people may resist a ruler.', start=161, head=r'^CHAPTER\. '+R+r'\.', tf=lambda t: nice(t.replace('CHAPTER.', 'CHAPTER')), merge=15000),
 dict(id='social-contract', pg=46333, file='46333.txt', title='The Social Contract', author='Jean-Jacques Rousseau', year='1762', tr='G. D. H. Cole', shelf='Politics',
      blurb='"Man is born free, and everywhere he is in chains": the case for popular sovereignty.', start=1694, head=r'^BOOK '+R+r'\s*$', stop=r'^A DISCOURSE ON THE ARTS AND SCIENCES\s*$|^\s*DISCOURSE ON THE ARTS'),
+dict(id='machiavelli-discourses', pg=10827, file='10827.txt', title='Discourses on Livy', author='Niccolò Machiavelli', year='1531', tr='Ninian Hill Thomson', shelf='Politics',
+     blurb="Machiavelli's longer, republican book: what Rome's history teaches about keeping a state free.", start=569, head=r'^(BOOK [IVX]+\.\s*$|CHAPTER [IVXL]+\.(--|\s*$))', tf=bookch('Book {b}, Ch. {c}'), merge=25000),
+dict(id='machiavelli-florence', pg=2464, file='2464.txt', title='History of Florence', author='Niccolò Machiavelli', year='1532', shelf='History',
+     blurb='Florence from its founding to the death of Lorenzo de\' Medici, told by its most famous civil servant.', start=217, head=r'^(BOOK [IVX]+\s*$|CHAPTER [IVXL]+\s*$)', tf=bookch('Book {b}, Ch. {c}'), merge=25000),
 dict(id='common-sense', pg=147, file='147.txt', title='Common Sense', author='Thomas Paine', year='1776', shelf='Politics',
      blurb='The pamphlet that persuaded Americans to break from Britain.', start=63, head=r'^(INTRODUCTION|OF THE ORIGIN|OF MONARCHY|THOUGHTS ON THE PRESENT|OF THE PRESENT|APPENDIX)'),
 dict(id='rights-of-man', pg=3742, file='3742.txt', title='Rights of Man', author='Thomas Paine', year='1791', shelf='Politics',

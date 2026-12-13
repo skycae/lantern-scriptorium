@@ -442,6 +442,16 @@
 "chars": 196624
 },
 {
+"id": "machiavelli-florence",
+"title": "History of Florence",
+"author": "Niccolò Machiavelli",
+"year": "1532",
+"blurb": "Florence from its founding to the death of Lorenzo de' Medici, told by its most famous civil servant.",
+"shelf": "History",
+"chapters": 29,
+"chars": 928127
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",
@@ -553,6 +563,17 @@
 "shelf": "Politics",
 "chapters": 6,
 "chars": 275042
+},
+{
+"id": "machiavelli-discourses",
+"title": "Discourses on Livy",
+"author": "Niccolò Machiavelli",
+"year": "1531",
+"blurb": "Machiavelli's longer, republican book: what Rome's history teaches about keeping a state free.",
+"translator": "Ninian Hill Thomson",
+"shelf": "Politics",
+"chapters": 27,
+"chars": 766495
 },
 {
 "id": "frankenstein",
