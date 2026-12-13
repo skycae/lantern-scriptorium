@@ -258,7 +258,7 @@ h3.sec:first-child{margin-top:0}
 .spine .st{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--font-head);font-size:14.5px;line-height:1.05;max-height:130px;overflow:hidden;text-align:left}
 .spine .band{width:100%;height:3px;background:var(--gold-hi);opacity:.8}
 .spine.px{width:54px;padding:0;position:relative;background:none;box-shadow:none;justify-content:center;filter:drop-shadow(2px 0 0 rgba(0,0,0,.35))}
-.spine .pxs,.bookrow .pxs,.bk .pxs{position:absolute;inset:0;width:100%;height:100%}
+.spine .pxs,.bookrow .pxs,.bk .pxs{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .spine.px{justify-content:flex-start;padding-top:18px}.spine.px .st{position:relative;max-height:calc(100% - 70px);font-size:15px;font-weight:600;color:#fbf0d8;text-shadow:0 1px 2px rgba(0,0,0,.7)}
 .spine.px[aria-pressed="true"]{transform:translateY(-12px);filter:drop-shadow(0 0 6px rgba(246,214,130,.8)) drop-shadow(2px 0 0 rgba(0,0,0,.35))}
 .spine .pop{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#2a1c22;color:#fff3d6;font-family:var(--font-head);font-size:13px;padding:3px 8px;border-radius:4px;white-space:nowrap;max-width:240px;overflow:hidden;text-overflow:ellipsis;pointer-events:none;z-index:2}
@@ -463,7 +463,7 @@ h3.sec:first-child{margin-top:0}
       <div class="trinkets" id="trinkets" aria-label="Desk trinkets"></div>
       <section class="myshelf" aria-label="My bookshelf"><h3>My bookshelf</h3><div class="shelfrow" id="myShelf"></div><div class="shelfnote" id="myShelfNote"></div></section>
       <div class="candle-card">
-        <svg id="candleSvg" viewBox="0 0 44 84" aria-hidden="true"></svg>
+        <svg id="candleSvg" viewBox="0 0 44 84" shape-rendering="crispEdges" aria-hidden="true"></svg>
         <div>
           <div class="t" id="candleTime">25:00</div>
           <div class="s" id="candleState">Light the candle to start a focus session.</div>
@@ -810,13 +810,15 @@ async function getBook(id){
 const SPINE_COLORS=["#2f4f8f","#7a2a24","#3e7d6e","#5a3a6a","#8a5a2a","#2a3a4a","#6b2f4a","#3d5a2f","#1f3d6a","#8a3a2a","#4a3a5e","#2f5a5a"];
 /* cozy pixel-art book spine: dark outline, light and shadow columns, gold pixel bands, a little emblem */
 const EMBLEMS=[["..#..",".###.","#####",".###.","..#.."],[".##..","#....","#....","#....",".##.."],[".#.#.","#####","#####",".###.","..#.."],["..##.",".###.","###..","#....","....."],["#...#",".#.#.","..#..",".#.#.","#...#"],["..#..","..#..","#####","..#..","..#.."]];
-/* illuminated book spine: leather with soft light and shadow, gilt double rules and a small gold ornament */
-let spineN=0;
-function spineSVG(seed,c,W,H){const id="sg"+(spineN++),G="#e8cd7a",Gd="#b08a3a",rx=Math.max(.6,W*.07);
-  const rules=y=>`<rect x="${W*.12}" y="${y}" width="${W*.76}" height="${H*.006+.18}" fill="${G}"/><rect x="${W*.12}" y="${y+H*.022}" width="${W*.76}" height="${H*.006+.18}" fill="${G}"/>`;
-  let orn="";if(H>=40){const cx=W/2,cy=H*.8,r=W*.14;orn=`<path d="M${cx} ${cy-r*1.5}L${cx+r} ${cy}L${cx} ${cy+r*1.5}L${cx-r} ${cy}Z" fill="${G}" stroke="${Gd}" stroke-width=".25"/><circle cx="${cx}" cy="${cy}" r="${r*.35}" fill="${shadeC(c,.6)}"/>`}
-  const band=(seed>>>5)%2?`<rect x="0" y="${H*.2}" width="${W}" height="${H*.05}" fill="${shadeC(c,.7)}"/><rect x="0" y="${H*.2}" width="${W}" height="${H*.008+.1}" fill="${G}" opacity=".8"/>`:"";
-  return `<svg class="pxs" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${shadeC(c,.62)}"/><stop offset=".22" stop-color="${shadeC(c,1.12)}"/><stop offset=".45" stop-color="${c}"/><stop offset="1" stop-color="${shadeC(c,.5)}"/></linearGradient></defs><rect x="0" y="0" width="${W}" height="${H}" rx="${rx}" fill="url(#${id})"/><rect x="0" y="${H-rx}" width="${W}" height="${rx}" fill="${shadeC(c,.55)}"/>${rules(H*.06)}${band}${rules(H*.86)}${orn}</svg>`}
+/* book spine in fine pixel art (a 1.5x finer grid than the room's pixels): leather in jewel tones, light and shadow columns, gilt double rules and a gold diamond */
+function spineSVG(seed,c,W,H){const w=Math.round(W*1.5),h=Math.round(H*1.5),OL="#1a120c",G="#e8c46a",Gh="#fff1b8",Gd="#8a6420";let r="";const R=(x,y,ww,hh,f)=>{r+=`<rect x="${x}" y="${y}" width="${ww}" height="${hh}" fill="${f}"/>`};
+  R(1,0,w-2,1,OL);R(0,1,w,h-1,OL);R(1,1,w-2,h-1,c);R(1,1,1,h-1,shadeC(c,1.3));R(2,1,1,h-1,shadeC(c,1.14));R(w-3,1,1,h-1,shadeC(c,.78));R(w-2,1,1,h-1,shadeC(c,.6));R(1,1,w-2,1,shadeC(c,1.2));
+  let z=seed||1;const rnd=()=>(z=(z*1103515245+12345)>>>0)/4294967296;for(let k=0;k<Math.floor(w*h/22);k++)R(3+Math.floor(rnd()*(w-6)),3+Math.floor(rnd()*(h-6)),1,1,rnd()<.5?shadeC(c,.88):shadeC(c,1.08));
+  const rule=y=>{R(2,y,w-4,1,G);R(2,y+1,w-4,1,Gd);R(2,y+3,w-4,1,G);R(2,y+4,w-4,1,Gd);for(let x=3;x<w-3;x+=4)R(x,y,1,1,Gh)};
+  rule(Math.round(h*.05)+1);rule(Math.round(h*.86));
+  if((seed>>>5)%2){const y=Math.round(h*.2);R(1,y,w-2,3,shadeC(c,.68));R(1,y,w-2,1,shadeC(c,.5))}
+  if(h>=60){const cx=Math.floor(w/2),cy=Math.round(h*.77);for(let d=-3;d<=3;d++){const half=3-Math.abs(d);R(cx-half,cy+d,half*2+1,1,G)}R(cx,cy-3,1,1,Gh);R(cx-1,cy,3,1,shadeC(c,.55));R(cx,cy-1,1,3,shadeC(c,.55));R(cx,cy,1,1,Gh)}
+  return `<svg class="pxs" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
 function seedOf(id){let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;return h}
 function shortTitle(t){t=t.replace(/^(The|A|An) /,"").replace(/[:(].*$/,"").trim();return t.length>24?t.slice(0,22).replace(/\s+\S*$/,"")+"…":t}
 function openLibrary(){
@@ -1296,15 +1298,19 @@ $("#quizBtn").addEventListener("click",startQuiz);$("#quizBtn2").addEventListene
 
 /* ================= candle focus timer ================= */
 const candle={running:false,end:0,len:25*60,t:null};
-/* gilt candlestick: ivory candle with a soft drip in a gold cup and dish, warm glow when lit */
-function giltCandle(h,lit,id="cdl"){const top=72-h;return `<defs><linearGradient id="${id}g" x1="0" x2="1"><stop offset="0" stop-color="#9a6b22"/><stop offset=".35" stop-color="#f0d27a"/><stop offset=".6" stop-color="#d4ae4a"/><stop offset="1" stop-color="#7a5218"/></linearGradient><linearGradient id="${id}w" x1="0" x2="1"><stop offset="0" stop-color="#d9c59b"/><stop offset=".3" stop-color="#fff8e6"/><stop offset="1" stop-color="#cdb58a"/></linearGradient><radialGradient id="${id}r"><stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>`+
-  (lit?`<circle cx="22" cy="${top-10}" r="20" fill="url(#${id}r)"/>`:"")+
-  `<ellipse cx="22" cy="79" rx="19" ry="4" fill="url(#${id}g)"/><ellipse cx="22" cy="78.2" rx="15.5" ry="2.6" fill="none" stroke="#fff1b8" stroke-width=".5" opacity=".7"/><ellipse cx="22" cy="78.2" rx="13" ry="2" fill="none" stroke="#7a5218" stroke-width=".5"/>`+
-  `<path d="M19 78l1-5h4l1 5z" fill="url(#${id}g)"/>`+
-  `<rect x="15" y="${top}" width="14" height="${h}" rx="2" fill="url(#${id}w)"/><path d="M15 ${top+1}h14v2q-2 0-2 3t-1.4 0q-.6-3-2-1.5t-1.6 3q-.6 1.5-1.2-1t-2 -1.2q-1.4 0-1.6 -1.3z" fill="#fffaf0"/>`+
-  `<path d="M14 73h16v3q-1 1.5-8 1.5t-8-1.5z" fill="url(#${id}g)"/><path d="M14.5 74.2h15" stroke="#fff1b8" stroke-width=".5" opacity=".8"/>`+
-  `<line x1="22" y1="${top}" x2="22" y2="${top-3.5}" stroke="#3a2a1a" stroke-width="1.2" stroke-linecap="round"/>`+
-  (lit?`<path class="flame" d="M22 ${top-20}q6.5 8 3.5 14.5q-1.5 3-3.5 3t-3.5-3q-3-6.5 3.5-14.5z" fill="#f2a541"/><path d="M22 ${top-13}q3 4 1.6 7.5q-.8 1.4-1.6 1.4t-1.6-1.4q-1.4-3.5 1.6-7.5z" fill="#fff3c4"/>`:"")}
+/* gilt candlestick in fine pixel art (2-unit pixels in the 44x84 box): ivory candle, gold cup and dish, pixel flame, soft glow when lit */
+function giltCandle(h,lit,id="cdl"){const P=2,top=Math.round((72-h)/P)*P;let r="";const R=(x,y,w,hh,f)=>{r+=`<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="${f}"/>`};const OL="#1a120c",G="#e8c46a",Gh="#fff1b8",Gd="#9a6b22",Gm="#c99a3a";
+  if(lit)r+=`<defs><radialGradient id="${id}r"><stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs><circle cx="22" cy="${top-10}" r="20" fill="url(#${id}r)"/>`;
+  // dish
+  R(8,76,28,2,OL);R(4,78,36,2,OL);R(4,80,36,2,OL);R(8,82,28,2,OL);R(10,76,24,2,Gm);R(6,78,32,2,G);R(6,80,32,2,Gd);R(10,82,24,0,Gd);R(8,78,6,2,Gh);R(12,80,20,2,Gm);
+  // cup
+  R(12,70,20,6,OL);R(14,70,16,6,Gm);R(14,70,4,6,G);R(16,70,2,2,Gh);R(26,70,4,6,Gd);
+  // candle
+  const ch=70-top;R(14,top,16,ch,OL);R(16,top,12,ch,"#f4e7c8");R(16,top,2,ch,"#fffaf0");R(18,top,2,ch,"#fbf2dc");R(24,top,2,ch,"#e2d0a6");R(26,top,2,ch,"#cdb58a");
+  if(ch>8){R(16,top,12,2,"#fffaf0");R(18,top+2,2,4,"#fffaf0");R(24,top+2,2,2,"#fffaf0")}
+  R(20,top-4,2,4,"#3a2a1a");
+  if(lit){const O="#f2a541",Y="#ffd27a",W="#fff3c4";R(20,top-20,2,4,O);R(18,top-16,6,2,O);R(16,top-14,10,6,O);R(18,top-8,6,2,O);R(20,top-6,2,2,"#e8862e");R(18,top-14,6,6,Y);R(20,top-16,2,2,Y);R(20,top-8,2,2,Y);R(20,top-12,2,4,W)}
+  return r}
 function drawCandle(frac){const h=Math.max(4,48*frac);$("#candleSvg").innerHTML=giltCandle(h,candle.running)}
 function tickCandle(){const left=Math.max(0,candle.end-Date.now());const m=Math.floor(left/60000),s=Math.floor(left/1000)%60;$("#candleTime").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");drawCandle(left/(candle.len*1000));if(left<=0){stopCandle(true)}}
 function startCandle(){candle.len=+$("#candleLen").value*60;candle.end=Date.now()+candle.len*1000;candle.running=true;$("#candleBtn").textContent="Snuff";$("#candleState").textContent="Focus. The candle burns until you're done.";candle.t=setInterval(tickCandle,1000);tickCandle();say(`<b>${famName()}</b> settles down quietly to watch the flame.`,0)}
