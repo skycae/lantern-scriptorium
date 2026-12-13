@@ -75,9 +75,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .crest .rank{font-size:13px;color:var(--ink-soft);letter-spacing:.04em}
 .ranklink{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--ink-soft) 50%,transparent);text-underline-offset:3px}.ranklink::after{content:" ▸";opacity:.6}#hudInkBar{cursor:pointer}
 .ranks{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ranks li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;border:1px solid var(--vellum-edge);border-radius:8px}
-.ranks li.now{border-color:var(--rubric);box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 30%,transparent);background:color-mix(in srgb,var(--gold-hi) 14%,transparent)}.ranks li.locked{opacity:.62}
+.ranks li.now{border-color:var(--rubric);box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 30%,transparent);background:color-mix(in srgb,var(--gold-hi) 14%,transparent)}.ranks li.locked{opacity:.62}.ranks li.locked .ricon{filter:saturate(.7)}
+.ranks li{grid-template-columns:56px minmax(0,1fr)!important}.ricwrap{display:block;margin:0 auto 4px;width:48px;height:48px;position:relative}.ricon{width:48px;height:48px;image-rendering:pixelated;display:block}.ranks li.now .ricwrap{animation:sprBob 1.6s steps(2) infinite}.ranks li.now .ricwrap::after{content:"";position:absolute;inset:-4px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,170,.45),transparent 70%);z-index:-1}
 .ranks .lv{font-family:var(--font-display);font-size:24px;text-align:center;color:var(--rubric);line-height:1.1}.ranks .lv small{display:block;font-family:inherit;font-size:10px;color:var(--ink-faint);letter-spacing:.06em}
-.ranks h4{margin:0;font-family:var(--font-head);font-weight:400;font-size:19px}.ranks .need{font-size:12.5px;color:var(--ink-faint)}.ranks p{margin:4px 0;font-family:var(--font-read);font-size:15.5px}.ranks .unl{font-size:13px;color:var(--ink-soft)}.ranks .unl b{color:var(--ink)}
+.ranks h4{margin:0;font-family:var(--font-head);font-weight:400;font-size:19px}.rstars{color:var(--gold);font-size:15px;letter-spacing:1px;white-space:nowrap}.ranks .need{font-size:12.5px;color:var(--ink-faint)}.ranks p{margin:4px 0;font-family:var(--font-read);font-size:15.5px}.ranks .unl{font-size:13px;color:var(--ink-soft)}.ranks .unl b{color:var(--ink)}
 .ranks .bar{height:6px;border-radius:3px;background:var(--vellum-edge);overflow:hidden;margin-top:6px}.ranks .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi))}
 .inkbar{height:7px;border-radius:4px;background:var(--vellum-edge);margin-top:6px;overflow:hidden}
 .inkbar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));width:0;transition:width .6s}
@@ -602,13 +603,20 @@ function gainInk(n,why){
   if(after>before){toast("New rank: "+RANKS[after][1]+"! New things unlocked in the wardrobe.",true);say(`<b>${esc(S.familiar.name)}</b> hops about: you are now a ${esc(RANKS[after][1])}!`);renderTrinkets()}
   else if(why)toast("+"+n+" ink · "+why);
 }
+/* stars: every rank has 3 stars, so there is always a step close by; past the top rank, a new lantern star every 1,500 ink */
+const TOP_STAR=1500;
+function starInfo(ink){const r=rankOf(ink),cur=RANKS[r][0],nxt=RANKS[r+1]?.[0];
+  if(!nxt){const n=1+Math.floor((ink-cur)/TOP_STAR);return{r,stars:n,top:true,from:cur+(n-1)*TOP_STAR,to:cur+n*TOP_STAR}}
+  const step=(nxt-cur)/3,n=Math.min(3,1+Math.floor((ink-cur)/step));return{r,stars:n,top:false,from:Math.round(cur+(n-1)*step),to:n<3?Math.round(cur+n*step):nxt}}
+const starTxt=i=>i.top?"★"+(i.stars>1?"×"+i.stars:""):"★".repeat(i.stars)+"☆".repeat(3-i.stars);
 function renderHud(){
-  const r=rankOf(S.ink),cur=RANKS[r][0],nxt=RANKS[r+1]?.[0];
+  const si=starInfo(S.ink),r=si.r,nxtRank=RANKS[r+1];
   $("#hudName").textContent=S.profile.name;
-  $("#hudRank").textContent=RANKS[r][1]+" · Level "+(r+1);
-  $("#hudInk").style.width=(nxt?((S.ink-cur)/(nxt-cur)*100):100)+"%";
+  $("#hudRank").textContent=RANKS[r][1]+" "+starTxt(si)+" · Level "+(r+1);
+  $("#hudInk").style.width=Math.min(100,(S.ink-si.from)/(si.to-si.from)*100)+"%";
   $("#hudInkTxt").textContent=S.ink.toLocaleString()+" ink";
-  $("#hudNext").textContent=nxt?(nxt-S.ink)+" to "+RANKS[r+1][1]:"Highest rank";
+  const left=si.to-S.ink;$("#hudNext").textContent=si.stars<3||si.top?left+" to next star":left+" to "+nxtRank[1];
+  const key=r*1000+si.stars;if(S.starKey==null)S.starKey=key;else if(key>S.starKey){const newRank=Math.floor(S.starKey/1000)<r;S.starKey=key;if(!newRank){chime();toast(`A new star! ${RANKS[r][1]} ${starTxt(si)}`,true)}}
 }
 
 const GOALS=[10,20,30,45,60];
@@ -1274,12 +1282,31 @@ function openBackup(){const box=el("div",{class:"small",style:"margin-top:10px"}
 $("#pBackup").addEventListener("click",openBackup);
 /* the ranks page: the whole ladder, what each role really was, and what it unlocks */
 const RANK_LORE=["A newcomer to the scriptorium. Novices learned to rule lines, cut quills and copy letter by letter in the house's book hand.","Trusted to copy whole pages, an apprentice still worked under a master's eye, who checked every line for slips.","The rubricator added the red ink: headings, first letters and markers. 'Rubric' comes from Latin rubrica, red ochre.","Illuminators 'lit up' the page with gold leaf, bright paints, painted initials and tiny pictures in the margins.","The keeper of charters, deeds and letters, who made sure the abbey's records were safe and could be found again.","A lector (Latin for 'reader') read Scripture and learned books aloud at services and at meals, and often taught.","The master of the books. In real abbeys this was the armarius, who ran the library and the scriptorium and chose what was copied.","The game's own highest honour: the scholar who keeps the lantern lit so that learning is never lost."];
+const RANK_ICONS=[
+// Novice Copyist: a quill with a drop of ink
+["...........OOO..",".Y........OWWO..","YYY......OWPWO..",".Y......OWPWwO..",".......OWPWwO...","......OWPWwO....",".....OWPWwO.....","....OWPWwO......","...OWWWwO.......","...OWWwO........","..OGgOO.........","..OgO...........",".OKO.......OO...",".OO.......OKKO..","..........OKKO..","...........OO..."],
+// Apprentice Scribe: a page with lines
+["................","..OOOOOOOOO.....","..OWWWWWWWOO....","..OWLLLLWWOwO...","..OWWWWWWWOOOO..","..OWLLLLLLWWWO..","..OWWWWWWWWWWO..","..OWLLLLLLLWWO..","..OWWWWWWWWWWO..","..OWLLLLLWWWWO..","..OWWWWWWWWWWO..","..OWLLLLLLLWWO..","..OWWWWWWWWWWO..","..OwwwwwwwwwwO..","..OOOOOOOOOOOO..","................"],
+// Rubricator: a page with a big red initial
+["................",".OOOOOOOOOOOOO..",".OWWWWWWWWWWWO..",".OWRRRRRWWWWWO..",".OWRrWWRrWLLWO..",".OWRrWWRrWWWWO..",".OWRRRRRWWLLWO..",".OWRrRrWWWWWWO..",".OWRrWRrWLLLWO..",".OWRrWWRrWWWWO..",".OWWWWWWWWLLWO..",".OWLLLLLLLLLWO..",".OWWWWWWWWWWWO..",".OwwwwwwwwwwwO..",".OOOOOOOOOOOOO..","................"],
+// Illuminator: gold-leaf frame, blue ground, shining flower
+["..........Y.....",".........YYY....","..OOOOOOOOYOO...","..OGGGGGGGGGO...","..OGbBBBBBbGO...","..OGBBBPBBBGO...","..OGBBPYPBBGO...","..OGBBBPBBBGO...","..OGBSBBBSBGO...","..OGBBSSSBBGO...","..OGbBBBBBbGO...","..OGGGGGGGGGO...","..OOOOOOOOOOO.Y.",".............YYY","..............Y.","................"],
+// Archivist: a gold key
+["................","...OOOO.........","..OGGGGO........",".OGGOOGGO.......",".OGO..OGO.......",".OGGOOGGO.......","..OGGGGgO.......","...OOOOGgO......",".......OGgO.....","........OGgO....",".........OGgOOO.","..........OGgGO.",".........OGgOgO.",".........OGO.O..","..........O.....","................"],
+// Lector: an open book on a stand
+["................","................","..OOOO....OOOO..",".OWWWWOOOOWWWWO.",".OWLLWWWOWWLLWO.",".OWWWWWWOWWWWWO.",".OWLLLWWOWLLLWO.",".OWWWWWWOWWWWWO.",".OWLLWWWOWWLLWO.",".OWWWWWWOWWWWWO.",".ORRRRRROrRRRRO.","..OOOOOOOOOOOO..",".......OnO......","......OnNnO.....",".....OOOOOOO....","................"],
+// Loremaster: a crowned stack of books
+["....O..O..O.....","....OGOGOGO.....","....OGGGGGO.....","....OOOOOOO.....","..OOOOOOOOOOO...","..OPPPPPPPPWO...","..OppppppppWO...","...OOOOOOOOOOO..","...OSSSSSSSSWO..","...OssssssssWO..","..OOOOOOOOOOOO..","..OLLLLLLLLLWO..","..OllllllllWWO..","..OOOOOOOOOOOO..","................","................"],
+// Keeper of the Lantern: a glowing lantern
+[".......OO.......","......O..O......","......OOOO......","....OOOOOOOO....","....OGGGGGGO....",".....OOOOOO.....","....OgOOOOgO....","....OgYFFYgO....","....OgYFFYgO....","....OgFYYFgO....","....OgYYYYgO....","....OOOOOOOO....","....OGGGGGGO....",".....OOOOOO.....","................","................"]];
+const ICON_PAL={O:"#2a1c22",W:"#f6e7c8",w:"#d9c59b",G:"#e8c46a",g:"#9a6b22",R:"#c0403f",r:"#7a2430",B:"#5d7fc0",b:"#33467a",P:"#e79ab0",p:"#b4607c",L:"#a99ccf",l:"#7563a0",S:"#8fb08a",s:"#5d7a52",K:"#3b2a3a",Y:"#fff1b8",F:"#f2a541",N:"#9a6a44",n:"#6a4428"};
+function rankIcon(i){const g=RANK_ICONS[i];if(!g)return"";let r="";g.forEach((row,y)=>{let x=0;while(x<row.length){const c=row[x];if(c==="."){x++;continue}let e=x;while(e<row.length&&row[e]===c)e++;r+=`<rect x="${x}" y="${y}" width="${e-x}" height="1" fill="${ICON_PAL[c]}"/>`;x=e}});return `<svg class="ricon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
 function openRanks(){const cur=rankOf(S.ink);const list=el("ol",{class:"ranks"});
   RANKS.forEach(([need,name],i)=>{const lv=i+1;const hats=HATS.filter(h=>h[2]===lv&&lv>1).map(h=>h[1]),tr=TRINKETS.filter(t=>t[1]===lv).map(t=>t[2]);const unl=[...hats.map(h=>h+" (headwear)"),...tr.map(t=>t+" (desk trinket)")];
-    const li=el("li",{class:i===cur?"now":i>cur?"locked":""},el("div",{class:"lv"},el("small",{text:"LEVEL"}),String(lv)),el("div",{},el("h4",{text:(i>cur?"🔒 ":i<cur?"✓ ":"✦ ")+name}),el("div",{class:"need",text:need?need.toLocaleString()+" ink":"Where everyone begins"}),el("p",{text:RANK_LORE[i]||""}),unl.length?el("div",{class:"unl"},el("b",{text:"Unlocks: "}),unl.join(", ")):null));
-    if(i===cur&&RANKS[i+1]){const nx=RANKS[i+1][0],pc=Math.round((S.ink-need)/(nx-need)*100);li.lastChild.append(el("div",{class:"bar"},el("i",{style:"width:"+pc+"%"})),el("div",{class:"need",text:`You have ${S.ink.toLocaleString()} ink. ${(nx-S.ink).toLocaleString()} more to become ${RANKS[i+1][1]}.`}))}
+    const li=el("li",{class:i===cur?"now":i>cur?"locked":""},el("div",{class:"lv"},Object.assign(el("span",{class:"ricwrap"}),{innerHTML:rankIcon(i)}),el("small",{text:"LEVEL"}),String(lv)),el("div",{},el("h4",{},(i>cur?"🔒 ":"")+name+" ",el("span",{class:"rstars",text:i<cur?"★★★":i>cur?(RANKS[i+1]?"☆☆☆":"☆"):starTxt(starInfo(S.ink))})),el("div",{class:"need",text:need?need.toLocaleString()+" ink":"Where everyone begins"}),el("p",{text:RANK_LORE[i]||""}),unl.length?el("div",{class:"unl"},el("b",{text:"Unlocks: "}),unl.join(", ")):null));
+    if(i===cur){const si=starInfo(S.ink),pc=Math.round((S.ink-si.from)/(si.to-si.from)*100);li.lastChild.append(el("div",{class:"bar"},el("i",{style:"width:"+pc+"%"})),el("div",{class:"need",text:`You have ${S.ink.toLocaleString()} ink. `+(si.top||si.stars<3?`${(si.to-S.ink).toLocaleString()} more for your next star.`:`${(si.to-S.ink).toLocaleString()} more to become ${RANKS[i+1][1]}.`)}))}
     list.append(li)});
-  modal("The ranks of the scriptorium",el("div",{},el("p",{class:"small",style:"margin:0 0 12px",text:"Earn ink by reading, passing quizzes, writing notes and burning candles. Each new rank is a real role from a medieval scriptorium and unlocks something new."}),list));
+  modal("The ranks of the scriptorium",el("div",{},el("p",{class:"small",style:"margin:0 0 12px",text:"Earn ink by reading, passing quizzes, writing notes and burning candles. Each rank has three stars to earn on the way up, and each new rank is a real role from a medieval scriptorium that unlocks something new. Past the top, a new lantern star every 1,500 ink."}),list));
   requestAnimationFrame(()=>document.querySelector(".ranks li.now")?.scrollIntoView({block:"center"}))}
 $("#hudRank").addEventListener("click",openRanks);$("#hudInkBar").addEventListener("click",openRanks);
 $("#btnWardrobe").addEventListener("click",openWardrobe);$("#pDress").addEventListener("click",openWardrobe);
