@@ -1,0 +1,362 @@
+"""Builds the study-book JSON files from Project Gutenberg plain-text files.
+Usage: python3 tools/build_books.py <folder with NNNN.txt files> <books folder> [book ids...]
+The text files are the plain-text Project Gutenberg editions (see "pg" below), fetched from the
+GITenberg mirrors on GitHub, e.g. https://raw.githubusercontent.com/GITenberg/The-Iliad_2199/master/2199.txt
+All of these works and translations are in the public domain in the United States.
+Each entry in BOOKS says where the real text starts, what a chapter heading
+looks like, and which sections (notes, indexes) to leave out."""
+import re, json, sys
+SRC, OUT = sys.argv[1].rstrip('/') + '/', sys.argv[2].rstrip('/') + '/'
+EN = set('the and of to that is in it he his was for with as be not but which by they this you i have are from all we their had or so them will one what who on there were an my me when would your if our him been no do these then'.split())
+LA = set('et est in non ad ut quod cum sed qui quae quam se esse enim autem atque etiam ab ex de eius nec si sit nam vel hoc id iam tamen neque quidem ita igitur'.split())
+
+def english(p):
+    w = re.findall(r"[a-z]+", p.lower())
+    return sum(x in EN for x in w) >= sum(x in LA for x in w)
+
+def clean(p):
+    p = re.sub(r'\s*\[FN#\d+\]', '', p.replace('_', ''))
+    p = re.sub(r'\s*\[(\d+|[a-z]|\*|Footnote [^\]]*)\]', '', p)
+    p = re.sub(r'\*\d+\*\s*', '', p)
+    return p.strip()
+
+def paras(block, verse):
+    out, cur = [], []
+    for l in block + ['']:
+        if l.strip() == '':
+            if cur:
+                out.append('\n'.join(x.rstrip() for x in cur) if verse else re.sub(r'\s+', ' ', ' '.join(cur)).strip())
+                cur = []
+        else:
+            cur.append(l)
+    res = []
+    for p in out:
+        s = p.strip()
+        if not s or re.fullmatch(r'[\*\s\.\-=]+', s): continue
+        if re.match(r'\[(Footnote|Illustration|Sidenote|FN#)|^\[\d+\]', s): continue
+        if re.fullmatch(r'#.*#', s): continue
+        if verse:
+            # keep indentation of verse but drop a shared left margin
+            ls = p.split('\n'); m = min(len(x) - len(x.lstrip()) for x in ls if x.strip())
+            p = '\n'.join(x[m:] for x in ls)
+        if verse:
+            p = '\n'.join(x for x in p.split('\n') if not re.fullmatch(r'[\s*]+', x))
+        c = clean(p).replace('\ufffd', '')
+        if c: res.append(c)
+    return res
+
+def nice(t):
+    t = re.sub(r'\s+', ' ', t.replace('_', '')).strip().rstrip('.').strip()
+    if t.isupper():
+        small = {'of', 'the', 'and', 'on', 'in', 'to', 'a', 'an', 'for', 'or', 'by', 'with', 'at', 'from'}
+        w = t.title().split(' ')
+        t = ' '.join(x.lower() if i and x.lower() in small else x for i, x in enumerate(w))
+    t = re.sub(r"(\w)'S\b", r"\1's", t).rstrip(',;:').strip()
+    t = re.sub(r'\b[A-Za-z]+\b', lambda m: m.group(0).upper() if ROMAN.fullmatch(m.group(0).upper()) and m.group(0) not in ('I', 'a', 'A', 'mix', 'did', 'Did', 'civil', 'Civil') else m.group(0), t)
+    return re.sub(r'([.:] )([a-z])', lambda m: m.group(1) + m.group(2).upper(), t)
+ROMAN = re.compile(r'(?=[MDCLXVI])M*(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})')
+
+JUNK = re.compile(r'(?i)^\W*(the end|finis|f i n i s|end of (vol|part|the)\b.*|london: printed by.*|gratias tibi domine|the liberal arts press.*|formerly published by.*|\[[A-Z]\].*|footnotes:?|.*printers to her majesty.*|.*project gutenberg.*|\[FN#\d+\].*)\W*$')
+
+def build(b):
+    raw = open(SRC + b['file'], encoding='utf-8', errors='replace').read().replace('\r', '')
+    L = raw.split('\n')
+    for i, l in enumerate(L):
+        if re.search(r'(?i)END OF (THE|THIS) PROJECT GUTENBERG|^End of (the )?Project Gutenberg', l): L = L[:i]; break
+    L = L[b['start'] - 1:]
+    for key in ('stop', 'stop2'):
+        if b.get(key):
+            for i, l in enumerate(L):
+                if re.search(b[key], l): L = L[:i]; break
+    head = b.get('head'); drop = b.get('drop'); verse = b.get('verse', False)
+    secs = []; cur = {'title': b.get('first', b['title']), 'lines': [], 'drop': False}
+    secs.append(cur)
+    marks = b.get('marks', {})
+    for n, l in enumerate(L, b['start']):
+        if n in marks:
+            cur = {'title': marks[n], 'lines': [l] if b.get('keep_mark_line') else [], 'drop': marks[n] is None}; secs.append(cur)
+        elif drop and re.search(drop, l):
+            cur = {'title': '', 'lines': [], 'drop': True}; secs.append(cur)
+        elif head and re.search(head, l):
+            t = l.strip()
+            t = b['tf'](t) if b.get('tf') else nice(t)
+            cur = {'title': t, 'lines': [], 'drop': False}; secs.append(cur)
+        else:
+            cur['lines'].append(l)
+    chapters = []
+    for s in secs:
+        if s['drop']: continue
+        p = paras(s['lines'], verse)
+        if b.get('english'): p = [x for x in p if english(x)]
+        if b.get('fnum'): p = [re.sub(r"(?<=[A-Za-z!?.,;:'\"])\d+\b", '', x) for x in p]
+        if b.get('colon_speakers'): p = [re.sub(r"^([A-Z][a-z]+):\n", r"\1\n", x) for x in p]
+        if b.get('linenums'): p = [re.sub(r'(?m)^\s*\d+ ', '', x) for x in p]
+        if b.get('speakers'):
+            # plays: show "OEDIPUS" as "Oedipus" on its own first line, which the reader turns into a speaker label
+            p = [(lambda ls: '\n'.join([ls[0].title()] + ls[1:]) if re.fullmatch(r"[A-Z][A-Z' ]{1,22}", ls[0]) else x)(x.split('\n')) for x in p]
+            p = [x for x in p if '\n' in x or not re.fullmatch(r"[A-Z][A-Za-z' ]{1,22}", x)]
+        p = [x for x in p if not JUNK.match(x) and not (b.get('skip') and re.search(b['skip'], x))]
+        norm = lambda x: re.sub(r'[^a-z]', '', x.lower())
+        while p and s['title'] and len(p[0]) < 120 and p[0].upper() == p[0] and (norm(p[0]) in norm(s['title']) or norm(s['title'].split(' · ')[0]) in norm(p[0])): p = p[1:]
+        if sum(len(x) for x in p) < b.get('min', 200): continue
+        chapters.append({'title': s['title'], 'paras': p})
+    joined = []
+    for c in chapters:
+        if joined and joined[-1]['title'] == c['title']: joined[-1]['paras'] += c['paras']
+        else: joined.append(c)
+    chapters = joined
+    gm = b.get('groupmerge')
+    if gm:
+        merged = []
+        for c in chapters:
+            key, n = c['title'].rsplit(' ', 1)
+            m = merged[-1] if merged else None
+            if m and m['key'] == key and sum(len(x) for x in m['paras']) < gm:
+                m['paras'] += c['paras']; m['last'] = n
+            else:
+                merged.append({'key': key, 'first': n, 'last': n, 'paras': list(c['paras'])})
+        chapters = [{'title': m['key'] if m['first'] == '1' and m is merged[-1] and False else (f"{m['key']} {m['first']}" + (f"–{m['last']}" if m['last'] != m['first'] else '')), 'paras': m['paras']} for m in merged]
+    # merge runs of very short sections (e.g. 291 short laisses) into readable sittings
+    mg = b.get('merge')
+    if mg:
+        merged = []
+        for c in chapters:
+            if merged and sum(len(x) for x in merged[-1]['paras']) < mg:
+                m = merged[-1]; m['last'] = c['title']; m['paras'] += ([c['title']] if b.get('keep_sub') else []) + c['paras']
+            else:
+                merged.append({'title': c['title'], 'paras': ([c['title']] if b.get('keep_sub') else []) + c['paras']})
+        for m in merged:
+            u = b.get('unit', '')
+            if 'last' in m: m['title'] = f"{u}{m['title']} – {m.pop('last')}".strip()
+            elif u: m['title'] = (u[:-2] + ' ' if u.endswith('s ') else u) + m['title']
+        chapters = merged
+    # split very long sections so one sitting stays a sensible length
+    cap = b.get('cap', 60000); out = []
+    for c in chapters:
+        n = sum(len(x) for x in c['paras'])
+        if n <= cap: out.append(c); continue
+        k = -(-n // cap); size = n / k; part = []; acc = 0; idx = 1
+        for x in c['paras']:
+            part.append(x); acc += len(x)
+            if acc >= size * idx and idx < k:
+                out.append({'title': f"{c['title']} · part {idx}", 'paras': part}); part = []; idx += 1
+        if part: out.append({'title': f"{c['title']} · part {idx}" if idx > 1 else c['title'], 'paras': part})
+    book = {'id': b['id'], 'title': b['title'], 'author': b['author'], 'year': b['year'], 'blurb': b['blurb'], 'verse': verse,
+            'source': 'Public domain' + (f"; translated by {b['tr']}" if b.get('tr') else ''), 'chapters': out}
+    s = json.dumps(book, ensure_ascii=False, separators=(',', ':'))
+    open(OUT + b['id'] + '.json', 'w').write(s)
+    meta = {k: book[k] for k in ['id', 'title', 'author', 'year', 'blurb']}
+    if b.get('tr'): meta['translator'] = b['tr']
+    meta.update({'shelf': b['shelf'], 'chapters': len(out), 'chars': sum(len(x) for c in out for x in c['paras'])})
+    return meta, s
+
+
+# ---------------- The books ----------------
+R = r'[IVXLC]+'
+def tusc():
+    works = ['Tusculan Disputations', 'On the Nature of the Gods', 'On the Commonwealth']; st = [-1]
+    def f(t):
+        if re.match(r'BOOK I\.?$', t.strip()): st[0] += 1
+        return works[st[0]] + ' · ' + nice(t)
+    return f
+def caesar():
+    st = [-1]
+    def f(t):
+        if re.match(r'BOOK I\s*$', t.strip()): st[0] += 1
+        return ['Gallic War', 'Civil War'][st[0]] + ' · ' + nice(t)
+    return f
+def tale():
+    st = ['']
+    def f(t):
+        return nice(t)
+    return f
+def bookch(fmt):
+    st = ['']
+    def f(t):
+        m = re.match(r'BOOK ([IVXL]+)', t.strip())
+        if m: st[0] = m.group(1); return 'Book ' + st[0]
+        n = re.match(r'CHAPTER ([IVXL]+)', t.strip()).group(1)
+        return fmt.format(b=st[0], c=n)
+    return f
+KJV = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings',
+ '1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon','Isaiah','Jeremiah',
+ 'Lamentations','Ezekiel','Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah',
+ 'Malachi','Matthew','Mark','Luke','John','Acts','Romans','1 Corinthians','2 Corinthians','Galatians','Ephesians','Philippians',
+ 'Colossians','1 Thessalonians','2 Thessalonians','1 Timothy','2 Timothy','Titus','Philemon','Hebrews','James','1 Peter','2 Peter',
+ '1 John','2 John','3 John','Jude','Revelation']
+def kjv_marks(f):
+    """One section per Bible chapter, named like "Ephesians 6". A book's title line is left out."""
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    marks = {}; bk = -1
+    for i, l in enumerate(L):
+        m = re.match(r'(\d+):1 ', l)
+        if not m: continue
+        if m.group(1) == '1':
+            bk += 1; j = i - 1
+            while not L[j].strip(): j -= 1
+            marks[j + 1] = None
+        marks[i + 1] = f"{KJV[bk]} {m.group(1)}"
+    return marks
+KJV_MARKS = kjv_marks('10.txt') if __import__('os').path.exists(SRC + '10.txt') else {}
+def imit():
+    st = ['']
+    def f(t):
+        m = re.match(r'THE ([A-Z]+) BOOK', t)
+        if m: st[0] = {'FIRST': '1', 'SECOND': '2', 'THIRD': '3', 'FOURTH': '4'}[m.group(1)]; return 'Book ' + st[0]
+        return f"Book {st[0]}, Ch. {t.split()[1]}"
+    return f
+def sura(t):
+    m = re.match(r'SURA\d*\s+([IVXLC]+)\.?\d*\s*-?\s*\d*\s*-?\s*(.*?)\s*(\[.*)?$', t)
+    if not m: return nice(t)
+    return f"Sura {m.group(1)} · " + (nice(re.sub(r'\d+', '', m.group(2)).strip(' .-')) or 'The Opening')
+CAES = r'^(CAIUS JULIUS CAESAR|CAIUS JULIUS CASAR|D\. OCTAVIUS CAESAR AUGUSTUS|TIBERIUS NERO CAESAR|CAIUS CAESAR CALIGULA|TIBERIUS CLAUDIUS DRUSUS CAESAR|NERO CLAUDIUS CAESAR|SERGIUS SULPICIUS GALBA|A\.  SALVIUS OTHO|AULUS VITELLIUS|T\. FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS DOMITIANUS)\.'
+BOOKS = [
+# ---- Epics & plays
+dict(id='iliad', pg=2199, file='2199.txt', title='The Iliad', author='Homer', year='c. 750 BC', tr='Samuel Butler', shelf='Epics & Plays',
+     blurb='The anger of Achilles and the last weeks of the Trojan War.', start=56, head=r'^BOOK '+R+r'\s*$'),
+dict(id='odyssey', pg=1727, file='1727.txt', title='The Odyssey', author='Homer', year='c. 725 BC', tr='Samuel Butler', shelf='Epics & Plays',
+     blurb='Odysseus spends ten years trying to sail home from Troy.', start=346, head=r'^Book '+R+r'\s*$', stop=r'^\s*FOOTNOTES\s*$'),
+dict(id='aeneid', pg=228, file='228.txt', title='The Aeneid', author='Virgil', year='19 BC', tr='John Dryden', shelf='Epics & Plays', verse=True,
+     blurb="A Trojan refugee's journey to Italy and the founding of Rome.", start=40, head=r'^\s*BOOK '+R+r'\s*$'),
+dict(id='sophocles', speakers=True, pg=31, file='31.txt', title='The Oedipus Plays', author='Sophocles', year='c. 429 BC', tr='F. Storr', shelf='Epics & Plays', verse=True,
+     blurb='Oedipus the King, Oedipus at Colonus and Antigone: fate, pride and duty.', start=33, first='Oedipus the King', marks={2593:'Oedipus at Colonus', 5640:'Antigone'}, cap=45000, skip=r'Translation by F\. Storr|^First published in|^ARGUMENT$|^DRAMATIS PERSONAE'),
+dict(id='metamorphoses', pg=21765, file='21765.txt', title='Metamorphoses (Books I–VII)', author='Ovid', year='8 AD', tr='Henry T. Riley', shelf='Epics & Plays',
+     blurb='The great book of Greek and Roman myths, from Creation to Medea.', start=488, head=r'^BOOK THE [A-Z]+\.\s*$', stop=r'^\s*(INDEX|FOOTNOTES)\s*$', stop2=r"^The Hamilton, Locke and Clark"),
+dict(id='inferno', pg=1001, file='1001.txt', title='Inferno', author='Dante Alighieri', year='c. 1320', tr='Henry Wadsworth Longfellow', shelf='Epics & Plays', verse=True,
+     blurb="Dante's guided descent through the nine circles of Hell.", start=192, head=r'^Inferno: Canto', tf=lambda t: t.replace('Inferno: ', ''), merge=9000),
+dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='J. Lesslie Hall', shelf='Epics & Plays', verse=True,
+     blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
+dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
+     blurb="Charlemagne's rear guard makes its last stand in the Pyrenees.", start=48, head=r'^\s*'+R+r'\s*$', merge=9000, unit='Laisses '),
+# ---- Philosophy
+dict(id='apology', pg=1656, file='1656.txt', title='Apology', author='Plato', year='c. 399 BC', tr='Benjamin Jowett', shelf='Philosophy',
+     blurb='Socrates defends his life and his questioning at his trial in Athens.', start=470, first='The Defence of Socrates', cap=25000),
+dict(id='symposium', pg=1600, file='1600.txt', title='Symposium', author='Plato', year='c. 385 BC', tr='Benjamin Jowett', shelf='Philosophy',
+     blurb='A dinner party where friends take turns praising love.', start=970, first='Symposium', cap=25000),
+dict(id='ethics', pg=8438, file='8438.txt', title='Nicomachean Ethics', author='Aristotle', year='c. 340 BC', tr='D. P. Chase', shelf='Philosophy',
+     blurb='What a good life is, and how good character is built by habit.', start=850, head=r'^BOOK '+R+r'\s*$', stop=r'^NOTES\s*$'),
+dict(id='politics', pg=6762, file='6762.txt', title='Politics', author='Aristotle', year='c. 350 BC', tr='William Ellis', shelf='Philosophy',
+     blurb='How cities are formed and which constitutions work best.', start=517, head=r'^BOOK '+R+r'\s*$', stop=r'^INDEX\s*$'),
+dict(id='poetics', pg=1974, file='1974.txt', title='Poetics', author='Aristotle', year='c. 335 BC', tr='S. H. Butcher', shelf='Oratory & Rhetoric',
+     blurb='The first great study of how stories, plot and tragedy work.', start=98, head=r'^'+R+r'\s*$', tf=lambda t: 'Section '+t, merge=8000),
+dict(id='enchiridion', pg=45109, file='45109.txt', title='The Enchiridion', author='Epictetus', year='c. 125', tr='Thomas W. Higginson', shelf='Philosophy',
+     blurb='A pocket handbook of Stoic advice: control what you can, accept the rest.', start=410, head=r'^\s*'+R+r'\s*$', merge=6000, unit='Sayings ', stop=r"The Library of Liberal Arts"),
+dict(id='lucretius', pg=785, file='785.txt', title='On the Nature of Things', author='Lucretius', year='c. 55 BC', tr='William Ellery Leonard', shelf='Philosophy', verse=True,
+     blurb='A Roman poem explaining atoms, the soul, and why we need not fear death.', start=47, head=r'^BOOK '+R+r'\s*$'),
+dict(id='boethius', pg=14328, file='14328.txt', title='The Consolation of Philosophy', author='Boethius', year='524', tr='H. R. James', shelf='Philosophy',
+     blurb='Awaiting execution, a Roman statesman is visited by Lady Philosophy.', start=279, head=r'^BOOK '+R+r'\.\s*$', stop=r'^EPILOGUE\.'),
+dict(id='confessions', pg=3296, file='3296.txt', title='Confessions', author='Augustine of Hippo', year='c. 400', tr='E. B. Pusey', shelf='Philosophy',
+     blurb='The first great autobiography: a restless young man searches for truth.', start=52, head=r'^BOOK '+R+r'\s*$'),
+dict(id='leviathan', pg=3207, file='3207.txt', title='Leviathan', author='Thomas Hobbes', year='1651', shelf='Philosophy',
+     blurb='Why people give up some freedom to a strong state, to escape a war of all against all.', start=396, head=r'^CHAPTER '+R+r'\.', merge=20000),
+# ---- Oratory & rhetoric
+dict(id='cicero-orator', pg=9776, file='9776.txt', title='Brutus and Orator', author='Cicero', year='46 BC', tr='E. Jones', shelf='Oratory & Rhetoric',
+     blurb="Cicero's history of Rome's great speakers, and his portrait of the perfect orator.", start=108, first='Brutus, or the History of Eloquence', marks={3720:'The Orator'}, cap=40000),
+dict(id='cicero-duties', pg=47001, file='47001.txt', title='On Duties', author='Cicero', year='44 BC', tr='Walter Miller', shelf='Oratory & Rhetoric',
+     blurb='A letter to his son on honour, usefulness, and what to do when they clash.', start=344, head=r'^LIBER .*/ BOOK', tf=lambda t: nice(t.split('/')[1]), english=True, stop=r'^INDEX\s*$'),
+dict(id='cicero-friendship', pg=2808, file='2808.txt', title='On Friendship and On Old Age', author='Cicero', year='44 BC', tr='E. S. Shuckburgh', shelf='Oratory & Rhetoric',
+     blurb='Two short, warm dialogues on true friendship and on growing old well.', start=168, head=r'^\s*(ON FRIENDSHIP|ON OLD AGE)\s*$', cap=30000),
+dict(id='cicero-tusculan', pg=14988, file='14988.txt', title='Tusculan Disputations', author='Cicero', year='45 BC', tr='C. D. Yonge', shelf='Oratory & Rhetoric',
+     blurb='Talks on death, pain and grief, plus On the Nature of the Gods and On the Commonwealth.', start=181, head=r'^BOOK '+R+r'\.?\s*$', tf=tusc()),
+dict(id='cicero-letters', pg=2812, file='2812.txt', title='Letters of Cicero', author='Cicero', year='68–43 BC', tr='E. S. Shuckburgh', shelf='Oratory & Rhetoric',
+     blurb="Cicero's private letters to friends and family as the Roman Republic falls.", start=395, head=r'^'+R+r'\s*$', tf=lambda t: 'Letter '+t, merge=12000),
+dict(id='demosthenes-1', pg=9060, file='9060.txt', title='Speeches of Demosthenes, Vol. 1', author='Demosthenes', year='c. 350 BC', tr='A. W. Pickard-Cambridge', shelf='Oratory & Rhetoric',
+     blurb="The Philippics, the Olynthiacs and On the Embassy: Athens' greatest speaker warns against Philip of Macedon.",
+     start=805, head=r'^(ON THE |FOR THE |THE (FIRST|SECOND|THIRD) (PHILIPPIC|OLYNTHIAC)|THE OLYNTHIAC ORATIONS)', drop=r'^\s*FOOTNOTES\s*$', tf=lambda t: nice(re.sub(r'\s*\((OR|Or)\..*\)', '', t))),
+dict(id='demosthenes-2', pg=9061, file='9061.txt', title='Speeches of Demosthenes, Vol. 2', author='Demosthenes', year='c. 340 BC', tr='A. W. Pickard-Cambridge', shelf='Oratory & Rhetoric',
+     blurb='Includes On the Crown, often called the greatest speech of the ancient world.',
+     start=50, stop=r'^ON THE NAVAL BOARDS\s*$', head=r'^(ON THE |THE THIRD PHILIPPIC)', drop=r'^\s*FOOTNOTES\s*$', tf=lambda t: nice(re.sub(r'\s*\((OR|Or)\..*\)', '', t))),
+dict(id='tacitus-oratory', pg=15017, file='15017.txt', title='A Dialogue on Oratory', author='Tacitus', year='c. 102', tr='Arthur Murphy', shelf='Oratory & Rhetoric',
+     blurb='Romans debate why great public speaking has gone into decline.', start=229, first='A Dialogue Concerning Oratory', stop=r'^END OF THE DIALOGUE', cap=25000),
+# ---- History
+dict(id='herodotus', pg=2707, file='2707.txt', title='The Histories, Books I–IV', author='Herodotus', year='c. 430 BC', tr='G. C. Macaulay', shelf='History',
+     blurb='The "father of history" on Persia, Egypt and the road to the Persian Wars.', start=186, head=r'^BOOK '+R+r'\. ', drop=r'^NOTES TO BOOK', tf=lambda t: nice(t.split('.')[0])+' · '+nice(t.split('CALLED')[-1])),
+dict(id='thucydides', pg=7142, file='7142.txt', title='History of the Peloponnesian War', author='Thucydides', year='c. 400 BC', tr='Richard Crawley', shelf='History',
+     blurb='Athens and Sparta fight a long war, told by an Athenian general who lived it.', start=208, head=r'^CHAPTER '+R+r'\s*$', tf=lambda t: t.split()[1], merge=30000, unit='Chapters '),
+dict(id='caesar', pg=10657, file='10657.txt', title='The Gallic and Civil Wars', author='Julius Caesar', year='c. 50 BC', tr='W. A. McDevitte', shelf='History',
+     blurb="Caesar's own account of conquering Gaul and fighting Pompey.", start=693, head=r'^BOOK '+R+r'\s*$', tf=caesar(), stop=r'^INDEX\s*$'),
+dict(id='plutarch', pg=14033, file='14033.txt', title="Plutarch's Lives, Vol. 1", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
+     blurb='Paired lives of famous Greeks and Romans, from Theseus to Pericles.', start=827, head=r'^(LIFE OF|COMPARISON OF)'),
+dict(id='suetonius', pg=6400, file='6400.txt', title='The Twelve Caesars', author='Suetonius', year='121', tr='Alexander Thomson, revised by T. Forester', shelf='History',
+     blurb='Gossipy, vivid lives of the first Roman emperors, from Julius Caesar to Domitian.', start=159, head=CAES, stop=r'^THE END OF THE TWELVE CAESARS', tf=lambda t: nice(t.replace('CASAR','CAESAR').split('[')[0])),
+dict(id='tacitus-germany', pg=7524, file='7524.txt', title='Germany and Agricola', author='Tacitus', year='98', tr='Oxford translation', shelf='History',
+     blurb="Rome's view of the German tribes, and the life of the general who conquered Britain.", start=194, first='Germany', marks={1088:'The Life of Agricola', 2266:None}),
+dict(id='gibbon', pg=731, file='731.txt', title='Decline and Fall of the Roman Empire, Vol. 1', author='Edward Gibbon', year='1776', shelf='History',
+     blurb='The great history of how Rome fell, starting with the age of the Antonines.', start=829, head=r'^Chapter '+R+r':', tf=lambda t: nice(re.sub(r'\.?--Part', ' · Part', re.sub(r'\s+', ' ', t)))),
+dict(id='bede', pg=38326, file='38326.txt', title='Ecclesiastical History of England', author='Bede', year='731', tr='A. M. Sellar', shelf='History',
+     blurb='The first history of the English people, from Roman Britain to the 700s.', start=1349, head=r'^BOOK '+R+r'\s*$', stop=r'^\s*(INDEX|FOOTNOTES)\s*$'),
+dict(id='magna-carta', pg=10000, file='10000.txt', title='Magna Carta', author='King John and the Barons', year='1215', shelf='History',
+     blurb="The 1215 charter that first put England's king under the law.", start=1027, first='The Great Charter', cap=30000),
+dict(id='douglass', pg=23, file='23.txt', title='Narrative of the Life of Frederick Douglass', author='Frederick Douglass', year='1845', shelf='History',
+     blurb='A man born into slavery tells how he learned to read and escaped to freedom.', start=538, head=r'^\s*CHAPTER '+R+r'\s*$'),
+# ---- Politics & founding texts
+dict(id='utopia', pg=2130, file='2130.txt', title='Utopia', author='Thomas More', year='1516', tr='Gilbert Burnet', shelf='Politics',
+     blurb='A traveller describes an island with no money, no private property, and strange laws.', start=169, first="Hythloday's Discourse", head=r'^OF (THE|THEIR) [A-Z ,]+$'),
+dict(id='locke', pg=7370, file='7370.txt', title='Second Treatise of Government', author='John Locke', year='1689', shelf='Politics',
+     blurb='Natural rights, consent of the governed, and when people may resist a ruler.', start=161, head=r'^CHAPTER\. '+R+r'\.', tf=lambda t: nice(t.replace('CHAPTER.', 'CHAPTER')), merge=15000),
+dict(id='social-contract', pg=46333, file='46333.txt', title='The Social Contract', author='Jean-Jacques Rousseau', year='1762', tr='G. D. H. Cole', shelf='Politics',
+     blurb='"Man is born free, and everywhere he is in chains": the case for popular sovereignty.', start=1694, head=r'^BOOK '+R+r'\s*$', stop=r'^A DISCOURSE ON THE ARTS AND SCIENCES\s*$|^\s*DISCOURSE ON THE ARTS'),
+dict(id='machiavelli-discourses', pg=10827, file='10827.txt', title='Discourses on Livy', author='Niccolò Machiavelli', year='1531', tr='Ninian Hill Thomson', shelf='Politics',
+     blurb="Machiavelli's longer, republican book: what Rome's history teaches about keeping a state free.", start=569, head=r'^(BOOK [IVX]+\.\s*$|CHAPTER [IVXL]+\.(--|\s*$))', tf=bookch('Book {b}, Ch. {c}'), merge=25000),
+dict(id='machiavelli-florence', pg=2464, file='2464.txt', title='History of Florence', author='Niccolò Machiavelli', year='1532', shelf='History',
+     blurb='Florence from its founding to the death of Lorenzo de\' Medici, told by its most famous civil servant.', start=217, head=r'^(BOOK [IVX]+\s*$|CHAPTER [IVXL]+\s*$)', tf=bookch('Book {b}, Ch. {c}'), merge=25000),
+dict(id='common-sense', pg=147, file='147.txt', title='Common Sense', author='Thomas Paine', year='1776', shelf='Politics',
+     blurb='The pamphlet that persuaded Americans to break from Britain.', start=63, head=r'^(INTRODUCTION|OF THE ORIGIN|OF MONARCHY|THOUGHTS ON THE PRESENT|OF THE PRESENT|APPENDIX)'),
+dict(id='rights-of-man', pg=3742, file='3742.txt', title='Rights of Man', author='Thomas Paine', year='1791', shelf='Politics',
+     blurb="Paine defends the French Revolution and argues for rights and representative government.", start=471, head=r'^(RIGHTS OF MAN\. PART|CHAPTER '+R+r'\.)', tf=lambda t: nice(t.split(' BEING')[0].split(', COMBINING')[0])),
+dict(id='burke', pg=15679, file='15679.txt', title='Reflections on the Revolution in France', author='Edmund Burke', year='1790', shelf='Politics',
+     blurb='The founding text of conservatism: a warning against tearing down old institutions.', start=6534, first='Reflections', cap=40000),
+dict(id='federalist', pg=1404, file='1404.txt', title='The Federalist Papers', author='Hamilton, Madison and Jay', year='1788', shelf='Politics',
+     blurb='85 essays arguing for the new United States Constitution.', start=39, head=r'^FEDERALIST No\. \d+', tf=lambda t: 'No. '+t.split('No.')[1].strip(), merge=25000, unit='Federalist '),
+dict(id='tocqueville', pg=815, file='815.txt', title='Democracy in America, Vol. 1', author='Alexis de Tocqueville', year='1835', tr='Henry Reeve', shelf='Politics',
+     blurb='A young Frenchman visits the United States and studies how democracy really works.', start=902, head=r'^Chapter '+R+r':', tf=lambda t: nice(re.sub(r'\.?--Part', ' · Part', re.sub(r'\s+', ' ', t)))),
+dict(id='on-liberty', pg=34901, file='34901.txt', title='On Liberty', author='John Stuart Mill', year='1859', shelf='Politics',
+     blurb='Why free speech and personal freedom matter, and where they stop.', start=490, head=r'^CHAPTER '+R+r'\.'),
+# ---- Novels
+dict(id='tale-of-two-cities', pg=98, file='98.txt', title='A Tale of Two Cities', author='Charles Dickens', year='1859', shelf='Novels',
+     blurb='London and Paris before and during the French Revolution.', start=107, head=r'^('+R+r'\. [A-Z]|Book the )', merge=20000),
+# ---- Religion
+dict(id='bible-ot', pg=10, file='10.txt', title='The Bible: Old Testament', author='King James Version', year='1611', shelf='Religion',
+     blurb='Genesis to Malachi: creation, the patriarchs, the law, the prophets, the Psalms and Daniel.', start=39, stop=r'^The New Testament of the King James', marks=KJV_MARKS, keep_mark_line=True, groupmerge=40000),
+dict(id='bible-nt', pg=10, file='10.txt', title='The Bible: New Testament', author='King James Version', year='1611', shelf='Religion',
+     blurb="The Gospels, Acts, Paul's letters (Romans, Ephesians, Colossians on 'principalities and powers') and Revelation.", start=76644, marks=KJV_MARKS, keep_mark_line=True, groupmerge=30000),
+dict(id='city-of-god-1', pg=45304, file='45304.txt', title='The City of God, Vol. 1', author='Augustine of Hippo', year='426', tr='Marcus Dods', shelf='Religion',
+     blurb='Books I–XIII: after Rome is sacked, Augustine answers those who blame Christianity, and contrasts the city of man with the city of God.', start=605, head=r'^\s*BOOK [A-Z-]+(ST|ND|RD|TH)\.', drop=r'^FOOTNOTES:', tf=lambda t: nice(t.split('[')[0])),
+dict(id='city-of-god-2', pg=45305, file='45305.txt', title='The City of God, Vol. 2', author='Augustine of Hippo', year='426', tr='Marcus Dods', shelf='Religion',
+     blurb='Books XIV–XXII: the two cities through history, the last judgement, and the end of time.', start=236, head=r'^\s*BOOK [A-Z-]+(ST|ND|RD|TH)\.', drop=r'^FOOTNOTES:', tf=lambda t: nice(t.split('[')[0])),
+dict(id='imitation', pg=1653, file='1653.txt', title='The Imitation of Christ', author='Thomas à Kempis', year='c. 1420', tr='William Benham', shelf='Religion',
+     blurb='Short chapters of quiet advice on humility, prayer and the inner life; one of the most read Christian books.', start=319, head=r'^(THE [A-Z]+ BOOK|CHAPTER [IVXL]+)\s*$', tf=imit(), merge=15000, skip=r'^\(\d+\) '),
+dict(id='pilgrims-progress', pg=131, file='131.txt', title="The Pilgrim's Progress", author='John Bunyan', year='1678', shelf='Religion',
+     blurb='Christian leaves the City of Destruction for the Celestial City, an allegory told as a dream.', start=346, first="The Pilgrim's Progress", cap=30000),
+dict(id='gita', colon_speakers=True, pg=2388, file='2388.txt', title='The Bhagavad Gita', author='Anonymous', year='c. 200 BC', tr='Edwin Arnold', shelf='Religion', verse=True,
+     blurb='On a battlefield, the prince Arjuna asks the god Krishna about duty, action and the self.', start=168, head=r'^\s*CHAPTER [IVXL]+\s*$', merge=9000),
+dict(id='dhammapada', pg=2017, file='2017.txt', title='The Dhammapada', author='Attributed to the Buddha', year='c. 250 BC', tr='F. Max Müller', shelf='Religion',
+     blurb='Short sayings of the Buddha on the mind, desire and the path to peace.', start=93, head=r'^Chapter [IVXL]+\.', merge=9000),
+dict(id='tao-te-ching', pg=216, file='216.txt', title='Tao Te Ching', author='Laozi', year='c. 400 BC', tr='James Legge', shelf='Religion',
+     blurb='Eighty-one short chapters on the Way, softness and doing by not-doing.', start=45, head=r'^PART', tf=lambda t: 'Chapters 1–37' if '1' in t else 'Chapters 38–81', cap=20000),
+dict(id='koran', pg=2800, file='2800.txt', title="The Qur'an", author='Muhammad (revealed text)', year='c. 632', tr='J. M. Rodwell', shelf='Religion',
+     blurb="Islam's holy book. This translation arranges the suras in the order scholars of the 1800s thought they were revealed.", start=1278, head=r'^SURA', drop=r'^_{5,}', fnum=True,
+     tf=sura),
+]
+
+ORIGINAL_SHELVES = {'republic': 'Philosophy', 'meditations': 'Philosophy', 'art-of-war': 'Politics', 'prince': 'Politics',
+    'frankenstein': 'Novels', 'pride-and-prejudice': 'Novels', 'walden': 'Philosophy', 'hamlet': 'Epics & Plays',
+    'alice': 'Novels', 'paradise-lost': 'Epics & Plays'}
+if __name__ == '__main__':
+    only = sys.argv[3:]; metas = {}
+    for b in BOOKS:
+        if only and b['id'] not in only: continue
+        m, s = build(b); metas[m['id']] = m
+        ts = [c['title'] for c in json.loads(s)['chapters']]
+        print(f"{b['id']:22} {m['chapters']:3} ch {len(s)//1024:5} KB | {ts[:4]} ... {ts[-2:]}")
+
+    # Rebuild catalog.json: keep the original ten books (from parse.py) and add or refresh these.
+    if not only:
+        cat = json.load(open(OUT + 'catalog.json'))
+        old = {c['id']: c for c in cat}
+        for c in cat: c.setdefault('shelf', ORIGINAL_SHELVES.get(c['id'], 'Other'))
+        old.update(metas)
+        order = ['Epics & Plays', 'Philosophy', 'Religion', 'Oratory & Rhetoric', 'History', 'Politics', 'Novels', 'Other']
+        allb = sorted(old.values(), key=lambda c: order.index(c['shelf']))
+        open(OUT + 'catalog.json', 'w').write(json.dumps(allb, ensure_ascii=False, indent=0))
+        print(len(allb), 'books in catalog')
