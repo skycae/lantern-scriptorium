@@ -73,6 +73,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .crest{background:color-mix(in srgb,var(--vellum) 92%,transparent);border:1px solid var(--vellum-edge);border-radius:6px;padding:8px 12px;box-shadow:0 2px 8px var(--shadow);min-width:0;max-width:340px}
 .crest .who{font-family:var(--font-display);font-size:20px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .crest .rank{font-size:13px;color:var(--ink-soft);letter-spacing:.04em}
+.ranklink{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--ink-soft) 50%,transparent);text-underline-offset:3px}.ranklink::after{content:" ▸";opacity:.6}#hudInkBar{cursor:pointer}
+.ranks{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ranks li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;border:1px solid var(--vellum-edge);border-radius:8px}
+.ranks li.now{border-color:var(--rubric);box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 30%,transparent);background:color-mix(in srgb,var(--gold-hi) 14%,transparent)}.ranks li.locked{opacity:.62}
+.ranks .lv{font-family:var(--font-display);font-size:24px;text-align:center;color:var(--rubric);line-height:1.1}.ranks .lv small{display:block;font-family:inherit;font-size:10px;color:var(--ink-faint);letter-spacing:.06em}
+.ranks h4{margin:0;font-family:var(--font-head);font-weight:400;font-size:19px}.ranks .need{font-size:12.5px;color:var(--ink-faint)}.ranks p{margin:4px 0;font-family:var(--font-read);font-size:15.5px}.ranks .unl{font-size:13px;color:var(--ink-soft)}.ranks .unl b{color:var(--ink)}
+.ranks .bar{height:6px;border-radius:3px;background:var(--vellum-edge);overflow:hidden;margin-top:6px}.ranks .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi))}
 .inkbar{height:7px;border-radius:4px;background:var(--vellum-edge);margin-top:6px;overflow:hidden}
 .inkbar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));width:0;transition:width .6s}
 .inkline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);margin-top:3px;font-variant-numeric:tabular-nums}
@@ -124,6 +130,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bk::before,.bk::after{content:"";position:absolute;left:3px;right:3px;height:2px;background:#d8b25a;opacity:.85}.bk::before{top:6px}.bk::after{bottom:8px}
 .bk .pg{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#f2d27a,#c98a2b);opacity:.9}
 .bk.done{box-shadow:0 0 10px 2px rgba(242,210,122,.55),inset -4px 0 0 rgba(0,0,0,.22)}.bk.done .star{position:absolute;top:-14px;left:50%;transform:translateX(-50%);color:#f2d27a;font-size:13px;animation:twinkle 2.4s infinite}
+.bk.px{background:none;box-shadow:none;border-radius:0;width:30px}.bk.px::before,.bk.px::after{display:none}.bk.px .tt{z-index:1;color:#fff6e4;text-shadow:1px 0 #2a1c22,-1px 0 #2a1c22}.bk.px.done{box-shadow:none;filter:drop-shadow(0 0 6px rgba(242,210,122,.7))}
 .bk.add::before,.bk.add::after{display:none}.bk.add{background:repeating-linear-gradient(45deg,#0000 0 6px,rgba(216,178,90,.25) 6px 8px);border:2px dashed #d8b25a;color:#d8b25a;font-size:20px;height:70px}
 .shelfnote{font-size:12.5px;color:#e9d9b8;text-shadow:0 1px 2px #000;text-align:center;margin-top:4px}
 .trinkets{display:flex;gap:6px;align-items:flex-end;justify-content:center;min-height:56px;flex-wrap:wrap}
@@ -235,6 +242,20 @@ h3.sec:first-child{margin-top:0}
 .spine:hover,.spine[aria-pressed="true"]{transform:translateY(-10px)}
 .spine .st{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--font-head);font-size:14.5px;line-height:1.05;max-height:130px;overflow:hidden;text-align:left}
 .spine .band{width:100%;height:3px;background:var(--gold-hi);opacity:.8}
+.spine.px{width:54px;padding:0;position:relative;background:none;box-shadow:none;justify-content:center;filter:drop-shadow(2px 0 0 rgba(0,0,0,.35))}
+.spine .pxs,.bookrow .pxs,.bk .pxs{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.spine.px{justify-content:flex-start;padding-top:18px}.spine.px .st{position:relative;max-height:calc(100% - 66px);font-size:13.5px;color:#fff6e4;text-shadow:1px 0 #2a1c22,-1px 0 #2a1c22,0 1px #2a1c22,0 -1px #2a1c22}
+.spine.px[aria-pressed="true"]{transform:translateY(-12px);filter:drop-shadow(0 0 6px rgba(246,214,130,.8)) drop-shadow(2px 0 0 rgba(0,0,0,.35))}
+.spine .pop{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#2a1c22;color:#fff3d6;font-family:var(--font-head);font-size:13px;padding:3px 8px;border-radius:4px;white-space:nowrap;max-width:240px;overflow:hidden;text-overflow:ellipsis;pointer-events:none;z-index:2}
+.spine [class^="spk"]{position:absolute;width:6px;height:6px;background:#fff1b8;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle 1.6s infinite}
+.spine .spk0{top:8px;left:-8px}.spine .spk1{top:40%;right:-9px;animation-delay:.5s}.spine .spk2{bottom:14px;left:-7px;animation-delay:1s}
+.shelf{padding-top:40px}
+.shelf.asList{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px;border-bottom:0;padding:6px 2px;min-height:0;max-height:46vh;overflow-y:auto;background:none}
+.bookrow{display:flex;align-items:center;gap:10px;text-align:left;background:color-mix(in srgb,var(--vellum-edge) 45%,transparent);border:1px solid var(--vellum-edge);border-radius:8px;padding:6px 10px;color:var(--ink);min-height:56px}
+.bookrow[aria-pressed="true"]{border-color:var(--rubric);box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 35%,transparent)}
+.bookrow .pxs{position:relative;flex:none;width:18px;height:48px}
+.bookrow .bt{display:flex;flex-direction:column;min-width:0}.bookrow b{font-family:var(--font-head);font-weight:400;font-size:16px;line-height:1.15}.bookrow i{font-size:12.5px;color:var(--ink-soft)}
+.libtop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}.libview{display:flex;gap:4px;padding:4px 0 8px}
 .spine.add{background:repeating-linear-gradient(45deg,var(--vellum-edge) 0 6px,transparent 6px 12px);color:var(--ink);border:2px dashed var(--ink-faint)}
 .shelftabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 2px 8px}
 .bookcard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:16px 4px 4px;align-items:start}
@@ -385,8 +406,8 @@ h3.sec:first-child{margin-top:0}
     <div class="hud">
       <div class="crest">
         <div class="who" id="hudName">Scholar</div>
-        <div class="rank" id="hudRank">Novice Copyist · Level 1</div>
-        <div class="inkbar"><i id="hudInk"></i></div>
+        <button class="rank ranklink" id="hudRank" type="button" title="See all the ranks">Novice Copyist · Level 1</button>
+        <div class="inkbar" id="hudInkBar" title="See all the ranks"><i id="hudInk"></i></div>
         <div class="inkline"><span id="hudInkTxt">0 ink</span><span id="hudNext">100 to next rank</span></div>
         <button class="goal" id="hudGoal" title="Tap to change today's study goal"><span class="goal-lbl" id="hudGoalTxt">Today: 0 / 20 min</span><span class="goalbar"><i id="hudGoalBar"></i></span></button>
       </div>
@@ -751,7 +772,17 @@ async function getBook(id){
   if(meta?.upload||id.startsWith("up-")){const b=await idbGet(id);if(b){bookCache[id]=b;return b}throw new Error("missing")}
   const r=await fetch("books/"+id+".json");if(!r.ok)throw new Error("fetch "+r.status);const b=await r.json();bookCache[id]=b;return b;
 }
-const SPINE_COLORS=["#6a2a24","#2d4a3e","#2e3b5c","#5c3a1e","#4b2d4f","#3f4a24","#6b4a1e","#273e4a","#5a2236","#3b3b3b","#5e4a2a","#2a4f4f"];
+const SPINE_COLORS=["#a8667a","#6f8a6a","#7f70a8","#5e3f63","#4f7778","#8f5a74","#5d6b42","#3e4a72","#7a3444","#a5803f","#5f7398","#6b4a3a"];
+/* cozy pixel-art book spine: dark outline, light and shadow columns, gold pixel bands, a little emblem */
+const EMBLEMS=[["..#..",".###.","#####",".###.","..#.."],[".##..","#....","#....","#....",".##.."],[".#.#.","#####","#####",".###.","..#.."],["..##.",".###.","###..","#....","....."],["#...#",".#.#.","..#..",".#.#.","#...#"],["..#..","..#..","#####","..#..","..#.."]];
+function spineSVG(seed,c,W,H){const OL="#2a1c22",hi=shadeC(c,1.28),sh=shadeC(c,.72),dk=shadeC(c,.55),G="#e8c46a",Gd="#9a6b22",cr="#f6e7c8";let r="";const R=(x,y,w,h,f)=>{r+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`};
+  R(1,0,W-2,1,OL);R(0,1,W,H-1,OL);R(1,1,W-2,H-1,c);R(2,1,1,H-1,hi);R(W-3,1,1,H-1,sh);R(W-2,1,1,H-1,dk);R(1,1,W-2,1,hi);
+  const band=y=>{R(1,y,W-2,1,G);R(1,y+1,W-2,1,Gd);for(let x=3;x<W-3;x+=3)R(x,y-1,1,1,G)};band(3);band(H-6);
+  for(let k=0;k<4;k++){const x=3+((seed>>>(k*3))%(W-6)),y=9+((seed>>>(k*2+5))%Math.max(1,H-20));R(x,y,1,1,(k&1)?sh:hi)}
+  if(H>=40){const em=EMBLEMS[(seed>>>7)%EMBLEMS.length],ex=Math.floor((W-5)/2),ey=H-13;em.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch==="#")R(ex+i,ey+j,1,1,j<2?cr:G)}))}
+  return `<svg class="pxs" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
+function seedOf(id){let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;return h}
+function shortTitle(t){t=t.replace(/^(The|A|An) /,"").replace(/[:(].*$/,"").trim();return t.length>24?t.slice(0,22).replace(/\s+\S*$/,"")+"…":t}
 function openLibrary(){
   let picked=S.lastBook;
   const shelf=el("div",{class:"shelf",role:"group","aria-label":"Bookshelf"});
@@ -763,8 +794,12 @@ function openLibrary(){
   const tabs=el("div",{class:"shelftabs",role:"group","aria-label":"Subjects"});
   const drawTabs=()=>{tabs.textContent="";shelves.forEach(n=>tabs.append(el("button",{class:"pill","aria-pressed":String(n===room),text:n,onclick:()=>{room=n;const f=CATALOG.find(c=>n==="All"||shelfOf(c)===n);if(f&&n!=="All"&&shelfOf(CATALOG.find(c=>c.id===picked)||{})!==n)picked=f.id;drawTabs();draw()}})))};
   drawTabs();
-  const draw=()=>{shelf.textContent="";CATALOG.forEach((b,i)=>{if(room!=="All"&&shelfOf(b)!==room)return;const h=150+((b.chars||300000)/1e6)*30+(i%3)*8;const sp=el("button",{class:"spine","aria-pressed":String(b.id===picked),title:b.title,onclick:()=>{picked=b.id;draw()}},el("span",{class:"band"}),el("span",{class:"st",text:b.title}),el("span",{class:"band"}));sp.style.height=Math.min(186,h)+"px";sp.style.background=b.upload?"#7a6a52":SPINE_COLORS[i%SPINE_COLORS.length];shelf.append(sp)});
+  const draw=()=>{shelf.textContent="";shelf.classList.toggle("asList",S.settings.libList===true);CATALOG.forEach((b,i)=>{if(room!=="All"&&shelfOf(b)!==room)return;const seed=seedOf(b.id),col=b.upload?"#8a7a62":SPINE_COLORS[(seed>>>3)%SPINE_COLORS.length],isP=b.id===picked;const pr=S.progress[b.id],dn=pr?Object.keys(pr.done||{}).length:0;
+      if(S.settings.libList===true){const it=el("button",{class:"bookrow","aria-pressed":String(isP),onclick:()=>{picked=b.id;draw()}});it.innerHTML=spineSVG(seed,col,9,24);it.append(el("span",{class:"bt"},el("b",{text:b.title}),el("i",{text:b.author+(dn?` · ${dn}/${b.chapters} parts`:"")})));shelf.append(it);return}
+      const H=Math.min(62,48+Math.round((b.chars||300000)/1e6*6)+(seed%3)*2),W=18;const sp=el("button",{class:"spine px","aria-pressed":String(isP),title:b.title,"aria-label":b.title,onclick:()=>{picked=b.id;draw()}});sp.innerHTML=spineSVG(seed,col,W,H);sp.style.height=H*3+"px";sp.append(el("span",{class:"st",text:shortTitle(b.title)}));
+      if(isP){for(let k=0;k<3;k++)sp.append(el("i",{class:"spk"+k}))}shelf.append(sp)});
     shelf.append(el("button",{class:"spine add",title:"Add your own text",onclick:()=>$("#fileIn").click(),style:"height:150px"},el("span",{class:"st",text:"+ Add your own"})));
+    if(!S.settings.libList)requestAnimationFrame(()=>{const sel=shelf.querySelector('.spine[aria-pressed="true"]');if(sel)sel.scrollIntoView({block:"nearest",inline:"center"})});
     const b=CATALOG.find(c=>c.id===picked)||CATALOG[0];card.textContent="";if(!b)return;
     const p=S.progress[b.id];const done=p?Object.keys(p.done||{}).length:0;
     card.append(el("div",{},el("h4",{text:b.title}),el("div",{class:"au",text:b.author+(b.year?" · "+b.year:"")}),b.translator?el("div",{class:"facts",text:"Translated by "+b.translator}):null,el("p",{text:b.blurb}),el("div",{class:"facts",text:`${b.chapters} parts · about ${Math.max(1,Math.round(b.chars/1500/60))} hours of reading · ${done} of ${b.chapters} finished`})),
@@ -773,7 +808,8 @@ function openLibrary(){
   draw();
   const up=el("div",{class:"uploader"});up.innerHTML=`<b>Bring your own text.</b> Add a book you own or a public-domain text as a .txt, .md or .pdf file. It is read and kept in this browser only, and chapters are found automatically.`;
   up.append(el("div",{style:"margin-top:8px"},el("button",{class:"btn",text:"Choose a file…",onclick:()=>$("#fileIn").click()})));
-  modal("The Library",el("div",{},tabs,shelf,card,up));
+  const view=el("div",{class:"libview",role:"group","aria-label":"How to show the books"},...[["shelf","▥ Shelf"],["list","☰ List"]].map(([k,t])=>el("button",{class:"pill","aria-pressed":String((k==="list")===(S.settings.libList===true)),text:t,onclick:e=>{S.settings.libList=k==="list";save();view.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===e.currentTarget)));draw()}})));
+  modal("The Library",el("div",{},el("div",{class:"libtop"},tabs,view),shelf,card,up));
 }
 
 /* uploads: IndexedDB, kept in this browser */
@@ -895,7 +931,7 @@ function renderShelf(){
   let finished=0;
   ids.forEach(id=>{const b=CATALOG.find(c=>c.id===id),p=S.progress[id],n=b.chapters||1,d=Object.keys(p.done||{}).length,pct=Math.min(100,Math.round(d/n*100)),done=d>=n;if(done)finished++;
     let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;
-    const sp=el("button",{class:"bk"+(done?" done":""),title:b.title+" · "+(done?"finished!":pct+"% read"),"aria-label":b.title+", "+(done?"finished":pct+" percent read"),style:`height:${92+h%22}px;background:${SPINES[h%SPINES.length]}`,onclick:()=>{openBook(id);setView("read")}});
+    const H=30+h%7;const sp=el("button",{class:"bk px"+(done?" done":""),title:b.title+" · "+(done?"finished!":pct+"% read"),"aria-label":b.title+", "+(done?"finished":pct+" percent read"),style:`height:${H*3}px`,onclick:()=>{openBook(id);setView("read")}});sp.innerHTML=spineSVG(h,SPINE_COLORS[h%SPINE_COLORS.length],10,H);
     sp.append(el("i",{class:"pg",style:`height:${Math.max(done?0:3,pct*.12)}px`}),el("span",{class:"tt",text:b.title}));if(done)sp.append(el("span",{class:"star",text:"✦"}));row.append(sp)});
   row.append(el("button",{class:"bk add",title:"Find a new book","aria-label":"Open the library",text:"+",onclick:openLibrary}));
   $("#myShelfNote").textContent=ids.length?`${ids.length} book${ids.length>1?"s":""} on your shelf · ${finished} finished · tap a book to keep reading`:"Open a book from the Library and it will appear here.";
@@ -1236,6 +1272,16 @@ function openBackup(){const box=el("div",{class:"small",style:"margin-top:10px"}
     el("div",{class:"qfoot",style:"gap:8px;flex-wrap:wrap"},el("button",{class:"btn",text:"Open a save file",onclick:()=>file.click()}),el("button",{class:"btn",text:"Use pasted code",onclick:async()=>{try{restoreSave(await unpackSave(ta.value),box)}catch(e){box.textContent="That code didn't work. Check it was copied whole."}}})),ta,file,box);
   modal("Back up my progress",body)}
 $("#pBackup").addEventListener("click",openBackup);
+/* the ranks page: the whole ladder, what each role really was, and what it unlocks */
+const RANK_LORE=["A newcomer to the scriptorium. Novices learned to rule lines, cut quills and copy letter by letter in the house's book hand.","Trusted to copy whole pages, an apprentice still worked under a master's eye, who checked every line for slips.","The rubricator added the red ink: headings, first letters and markers. 'Rubric' comes from Latin rubrica, red ochre.","Illuminators 'lit up' the page with gold leaf, bright paints, painted initials and tiny pictures in the margins.","The keeper of charters, deeds and letters, who made sure the abbey's records were safe and could be found again.","A lector (Latin for 'reader') read Scripture and learned books aloud at services and at meals, and often taught.","The master of the books. In real abbeys this was the armarius, who ran the library and the scriptorium and chose what was copied.","The game's own highest honour: the scholar who keeps the lantern lit so that learning is never lost."];
+function openRanks(){const cur=rankOf(S.ink);const list=el("ol",{class:"ranks"});
+  RANKS.forEach(([need,name],i)=>{const lv=i+1;const hats=HATS.filter(h=>h[2]===lv&&lv>1).map(h=>h[1]),tr=TRINKETS.filter(t=>t[1]===lv).map(t=>t[2]);const unl=[...hats.map(h=>h+" (headwear)"),...tr.map(t=>t+" (desk trinket)")];
+    const li=el("li",{class:i===cur?"now":i>cur?"locked":""},el("div",{class:"lv"},el("small",{text:"LEVEL"}),String(lv)),el("div",{},el("h4",{text:(i>cur?"🔒 ":i<cur?"✓ ":"✦ ")+name}),el("div",{class:"need",text:need?need.toLocaleString()+" ink":"Where everyone begins"}),el("p",{text:RANK_LORE[i]||""}),unl.length?el("div",{class:"unl"},el("b",{text:"Unlocks: "}),unl.join(", ")):null));
+    if(i===cur&&RANKS[i+1]){const nx=RANKS[i+1][0],pc=Math.round((S.ink-need)/(nx-need)*100);li.lastChild.append(el("div",{class:"bar"},el("i",{style:"width:"+pc+"%"})),el("div",{class:"need",text:`You have ${S.ink.toLocaleString()} ink. ${(nx-S.ink).toLocaleString()} more to become ${RANKS[i+1][1]}.`}))}
+    list.append(li)});
+  modal("The ranks of the scriptorium",el("div",{},el("p",{class:"small",style:"margin:0 0 12px",text:"Earn ink by reading, passing quizzes, writing notes and burning candles. Each new rank is a real role from a medieval scriptorium and unlocks something new."}),list));
+  requestAnimationFrame(()=>document.querySelector(".ranks li.now")?.scrollIntoView({block:"center"}))}
+$("#hudRank").addEventListener("click",openRanks);$("#hudInkBar").addEventListener("click",openRanks);
 $("#btnWardrobe").addEventListener("click",openWardrobe);$("#pDress").addEventListener("click",openWardrobe);
 $("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("click",pet);
 
