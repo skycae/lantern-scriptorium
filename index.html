@@ -95,7 +95,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* scholar corner */
 .corner{display:flex;flex-direction:column;gap:14px;overflow-y:auto;padding-bottom:8px}
 .portrait{background:var(--vellum);border-radius:110px 110px 8px 8px;padding:10px 10px 12px;box-shadow:0 4px 14px var(--shadow);text-align:center;border:3px solid var(--gold)}
-.portrait svg{width:100%;max-width:170px;display:block;margin:0 auto}
+.portrait svg{width:100%;max-width:150px;display:block;margin:0 auto}
+.sprite{image-rendering:pixelated}.sprite .blink{opacity:0;animation:blink 5s infinite}.sprite .bob{animation:bob 1.6s steps(1) infinite}.sprite .spk{opacity:0;animation:twinkle 2.4s infinite}
+@keyframes blink{0%,94%,100%{opacity:0}95%,98%{opacity:1}}@keyframes bob{50%{transform:translateY(-1px)}}@keyframes twinkle{0%,100%{opacity:0}50%{opacity:1}}
 .portrait .nm{font-family:var(--font-head);font-size:18px;margin-top:2px}
 .portrait .ord{font-size:12.5px;color:var(--ink-soft)}
 .portrait button{margin-top:8px}
@@ -381,6 +383,7 @@ h3.sec:first-child{margin-top:0}
         <div id="portraitSvg"></div>
         <div class="nm" id="pName">Scholar</div>
         <div class="ord" id="pOrder">Order of the Lantern</div>
+        <button class="btn" id="pDress" type="button">Change my look</button>
       </div>
       <div class="familiar-spot">
         <div class="bubble" id="bubble" aria-live="polite"></div>
@@ -496,16 +499,17 @@ const RANKS=[[0,"Novice Copyist"],[100,"Apprentice Scribe"],[300,"Rubricator"],[
 const ORDERS={lantern:{name:"Order of the Lantern",a:"#c98a2b",b:"#25324f"},moth:{name:"Order of the Moth",a:"#7d4f86",b:"#c9c4cf"},oak:{name:"Order of the Oak",a:"#3e6b3a",b:"#c9a54a"},tide:{name:"Order of the Tide",a:"#2f5f86",b:"#b87a4b"}};
 const SKIN=["#f6d7bd","#e8b996","#c98d63","#a2683f","#7a4a2a","#4f2f1d"];
 const HAIRC=["#2a1d14","#5b3a22","#8a5a2b","#c58b45","#e3c27a","#a7a39c","#8c2f1f","#3b3f6e"];
-const ROBES=["#3b2a20","#2c3346","#4a2c3a","#2f4334","#5a4636","#1f1f22"];
+const ROBES=["#3b2a20","#2c3346","#4a2c3a","#2f4334","#5a4636","#1f1f22","#d79aa8","#9aae8a","#a99ccf","#e3d5b8","#6f86a8","#b0643f"];
+const EYES=["#6b3f22","#8a6a2a","#3f7a4a","#3d6aa8","#6f7a80","#7a4f9a"];
 const HAIRS=[["short","Short"],["long","Long"],["bun","Bun"],["curls","Curls"],["braid","Braid"],["none","Shaved"]];
-const HATS=[["none","None",1],["beret","Beret",3],["cap","Scholar's cap",4],["hood","Hood",2],["laurel","Laurel",5],["wizard","Pointed hat",6]];
+const HATS=[["none","None",1],["wizard","Witch hat",1],["hood","Hood",1],["flowers","Flower crown",2],["beret","Beret",3],["cap","Scholar's cap",4],["laurel","Laurel",5]];
 const FAMS={owl:"Owl",cat:"Cat",fox:"Fox",toad:"Toad"};
 const FAM_VOICE={owl:{hi:"Hoo!",tic:"ruffles feathers"},cat:{hi:"Mrrp.",tic:"flicks tail"},fox:{hi:"Yip!",tic:"tilts head"},toad:{hi:"Rrribbit.",tic:"blinks slowly"}};
 const TRINKETS=[["candle",1,"Candle"],["fern",2,"Potted fern"],["globe",3,"Brass globe"],["hourglass",4,"Hourglass"],["quill",5,"Golden quill"],["skull",6,"Memento mori"],["stars",7,"Star chart"]];
 
 /* ================= state ================= */
 const DEFAULT=()=>({v:1,
-  profile:{name:"Scholar",order:"lantern",skin:1,hair:"short",hairColor:1,robe:0,hat:"none",glasses:false,scarf:true},
+  profile:{name:"Scholar",order:"lantern",skin:1,hair:"short",hairColor:1,robe:0,hat:"none",glasses:false,scarf:true,eyes:0,ears:false,freckles:false},
   familiar:{kind:"owl",name:"Quill",affection:0},
   ink:0,lastBook:"republic",settings:{readSize:20,rain:false},
   progress:{},notes:[],
@@ -621,35 +625,64 @@ function famSVG(kind,extra=""){
 }
 
 /* ================= art: scholar portrait ================= */
+function shadeC(h,f){const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;if(f<1){r*=f;g*=f;b*=f}else{const t=f-1;r+=(255-r)*t;g+=(255-g)*t;b+=(255-b)*t}return"#"+[r,g,b].map(v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,"0")).join("")}
 function scholarSVG(p){
-  const sk=SKIN[p.skin]||SKIN[1],hc=HAIRC[p.hairColor]||HAIRC[1],rb=ROBES[p.robe]||ROBES[0],o=ORDERS[p.order]||ORDERS.lantern;
-  let back="",front="",hat="",hatBack="";
-  if(p.hair==="long")back=`<path d="M28 52q-4 34 4 50h36q8-16 4-50q-6-26-22-26t-22 26z" fill="${hc}"/>`;
-  if(p.hair==="braid")back=`<path d="M64 70q10 10 4 30" stroke="${hc}" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="68" cy="102" r="3" fill="${o.a}"/>`;
-  if(p.hair==="bun")back=`<circle cx="50" cy="26" r="10" fill="${hc}"/>`;
-  if(p.hair==="curls"){let c="";[[30,44],[34,34],[42,28],[50,26],[58,28],[66,34],[70,44],[28,54],[72,54]].forEach(([x,y])=>c+=`<circle cx="${x}" cy="${y}" r="8" fill="${hc}"/>`);back=c}
-  const cap=`<path d="M29 54q-1-26 21-27q22 1 21 27q-6-12-21-14q-15 2-21 14z" fill="${hc}"/>`;
-  if(p.hair==="short")front=`<path d="M29 54q-2-27 21-28q23 1 21 28q-3-8-8-12q-6 6-26 4q-6 3-8 8z" fill="${hc}"/>`;
-  else if(p.hair==="long"||p.hair==="bun"||p.hair==="braid")front=cap;
-  else if(p.hair==="curls")front=`<path d="M31 48q4-14 19-15q15 1 19 15q-8-6-19-6t-19 6z" fill="${hc}"/>`;
-  if(p.hat==="beret")hat=`<ellipse cx="46" cy="32" rx="25" ry="9" fill="${o.b}" transform="rotate(-8 46 32)"/><circle cx="44" cy="23" r="2.5" fill="${o.b}"/>`;
-  if(p.hat==="cap")hat=`<path d="M30 38q20-8 40 0v-6q-20-6-40 0z" fill="#1b1b1f"/><path d="M50 18l30 10-30 10-30-10z" fill="#25252b"/><path d="M74 28v14" stroke="${o.a}" stroke-width="2"/><circle cx="74" cy="43" r="2.4" fill="${o.a}"/>`;
-  if(p.hat==="hood"){hatBack=`<path d="M22 100q-6-50 28-70q34 20 28 70z" fill="${rb}" style="filter:brightness(1.15)"/>`;hat=`<path d="M24 62q0-34 26-36q26 2 26 36q-6-22-26-24q-20 2-26 24z" fill="${rb}" style="filter:brightness(1.25)"/>`}
-  if(p.hat==="laurel"){let l="";for(let i=0;i<7;i++){const a=-160+i*20,r=24,x=50+r*Math.cos(a*Math.PI/180),y=48+r*Math.sin(a*Math.PI/180);l+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="5" ry="2.4" fill="#7e9a3c" transform="rotate(${a+90} ${x.toFixed(1)} ${y.toFixed(1)})"/>`}hat=l}
-  if(p.hat==="wizard")hat=`<path d="M24 36q26-10 52 0l-4 4q-22-6-44 0z" fill="${o.b}"/><path d="M30 36q12-10 18-34q6 2 22 30q-20-4-40 4z" fill="${o.b}" style="filter:brightness(.8)"/><circle cx="52" cy="22" r="1.6" fill="${o.a}"/><circle cx="44" cy="30" r="1.2" fill="${o.a}"/>`;
-  const glasses=p.glasses?`<g fill="none" stroke="#3a2a1a" stroke-width="1.6"><circle cx="42" cy="57" r="5.5"/><circle cx="58" cy="57" r="5.5"/><path d="M47.5 57h5M36.5 56l-7-2M63.5 56l7-2"/></g>`:"";
-  const scarf=p.scarf?`<path d="M34 86q16 8 32 0l2 7q-18 9-36 0z" fill="${o.a}"/><path d="M38 89l2 6M46 91l1 6M54 91l-1 6M62 89l-2 6" stroke="${o.b}" stroke-width="2.4"/><path d="M58 92l4 22h7l-4-24z" fill="${o.a}"/><path d="M60 100h7M61 107h7" stroke="${o.b}" stroke-width="2.4"/>`:`<path d="M42 84l8 12 8-12z" fill="#f3ecdc"/><path d="M48 90h4l1 14h-6z" fill="${o.a}"/>`;
-  return `<svg viewBox="0 0 100 120" aria-hidden="true"><rect width="100" height="120" fill="none"/>${hatBack}${back}
-   <path d="M10 120q2-34 40-38q38 4 40 38z" fill="${rb}"/><path d="M50 82l-14 38M50 82l14 38" stroke="rgba(0,0,0,.25)" stroke-width="1.5"/>
-   <rect x="44" y="70" width="12" height="14" fill="${sk}"/>
-   <ellipse cx="50" cy="56" rx="20" ry="23" fill="${sk}"/>
-   <ellipse cx="30.5" cy="58" rx="3" ry="5" fill="${sk}"/><ellipse cx="69.5" cy="58" rx="3" ry="5" fill="${sk}"/>
-   ${front}
-   <circle cx="42" cy="57" r="2.2" fill="#2a1d14"/><circle cx="58" cy="57" r="2.2" fill="#2a1d14"/>
-   <path d="M38 51q4-2 7 0M55 51q3-2 7 0" stroke="${hc}" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-   <path d="M45 67q5 4 10 0" stroke="#8a4a3a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-   <circle cx="38" cy="64" r="3.4" fill="#e08a7a" opacity=".35"/><circle cx="62" cy="64" r="3.4" fill="#e08a7a" opacity=".35"/>
-   ${glasses}${scarf}${hat}</svg>`;
+  const sk=SKIN[p.skin]||SKIN[1],hc=HAIRC[p.hairColor]||HAIRC[1],rb=ROBES[p.robe]||ROBES[0],o=ORDERS[p.order]||ORDERS.lantern,ey=EYES[p.eyes||0]||EYES[0];
+  const W=32,H=46,g=Array.from({length:H},()=>Array(W).fill(null));
+  const put=(x,y,c)=>{x=Math.round(x);if(x>=0&&x<W&&y>=0&&y<H&&c)g[y][x]=c};
+  const ell=(cx,cy,rx,ry,c,t)=>{for(let y=Math.floor(cy-ry);y<=cy+ry;y++)for(let x=Math.floor(cx-rx);x<=cx+rx;x++){const dx=(x+.5-cx)/rx,dy=(y+.5-cy)/ry;if(dx*dx+dy*dy<=1&&(!t||t(x,y)))put(x,y,typeof c==="function"?c(x,y):c)}};
+  const rect=(x0,y0,x1,y1,c)=>{for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++)put(x,y,c)};
+  const D="#2a1c22",hcL=shadeC(hc,1.35),hcD=shadeC(hc,.78),rbD=shadeC(rb,.8),rbL=shadeC(rb,1.18),hat=p.hat,hair=p.hair;
+  // back layer
+  if(hat==="hood")ell(16,15,11,10.5,rbL);
+  if(hair==="long"){ell(16,14,10.4,9,hc);rect(6,14,25,31,hc);for(let x=6;x<=25;x++)if(x%2)put(x,32,hc);rect(7,20,8,30,hcD);rect(23,20,24,30,hcD)}
+  if(hair==="curls")[[7,13],[6,17],[7,21],[25,13],[26,17],[25,21],[9,8],[13,6.5],[19,6.5],[23,8]].forEach(([x,y])=>ell(x,y,2.4,2.4,hc));
+  if(hair==="bun")ell(16,6.5,3,2.6,hc);
+  // cloak & body
+  for(let y=22;y<=39;y++){const hw=4+(y-22)*.34;for(let x=0;x<W;x++)if(Math.abs(x+.5-16)<=hw)put(x,y,y===39?rbD:x>=16?shadeC(rb,.88):rb)}
+  for(let y=25;y<=39;y++){const hw=1.2+(y-25)*.17;for(let x=0;x<W;x++)if(Math.abs(x+.5-16)<=hw)put(x,y,x>=16?"#ddd0b6":"#efe4cc")}
+  ell(9.6,28,2.6,4.4,rb);ell(22.4,28,2.6,4.4,rbD);
+  rect(12,40,14,41,"#5a3a2a");rect(17,40,19,41,"#4a2e22");
+  rect(12,29,19,32,o.a);rect(12,29,19,29,"#f3ead2");rect(15,29,16,32,shadeC(o.a,.7));put(13,31,o.b);put(18,31,o.b);
+  rect(10,30,11,31,sk);rect(20,30,21,31,shadeC(sk,.9));
+  // head
+  rect(14,21,17,22,shadeC(sk,.88));
+  ell(16,15,8.6,7.4,sk);
+  rect(7,15,7,17,sk);rect(24,15,24,17,shadeC(sk,.92));
+  if(p.ears){put(6,14,sk);put(5,13,sk);put(6,15,sk);put(25,14,sk);put(26,13,sk);put(25,15,sk)}
+  // face
+  [[11,13],[18,20]].forEach(([a])=>{put(a+1,15,D);put(a,16,D);put(a+1,16,"#fff");put(a+2,16,D);put(a,17,D);put(a+1,17,ey);put(a+2,17,D);put(a+1,18,D)});
+  put(10,16,D);put(21,16,D);rect(9,19,10,19,"#ef9f9f");rect(21,19,22,19,"#ef9f9f");
+  put(15,19,"#9b4f4a");put(16,19,"#9b4f4a");
+  if(p.freckles){const f=shadeC(sk,.72);[[9,18],[11,20],[22,18],[20,20]].forEach(([x,y])=>put(x,y,f))}
+  // front hair
+  if(hair==="none")ell(16,13.5,9,7.4,shadeC(hc,1.5),(x,y)=>y<=9);
+  else{
+    ell(16,13.5,9.4,7.6,hc,(x,y)=>y<=11);
+    const L=hair==="curls"?[2,3,3,2,3,3,2,3,3,2,3,3,2,3,3,2]:[2,3,2,1,2,3,3,2,2,3,3,2,1,2,3,2];
+    for(let x=8;x<=23;x++)for(let y=12;y<12+L[x-8];y++)put(x,y,hc);
+    const side=hair==="long"?24:hair==="short"||hair==="braid"?17:19;
+    rect(7,11,8,side,hc);rect(23,11,24,side,hcD);
+    [[11,9],[12,9],[13,8],[10,10],[14,8]].forEach(([x,y])=>put(x,y,hcL));
+    if(hair==="braid"){[[24.5,19],[25,22],[24.5,25],[24,28]].forEach(([x,y],i)=>ell(x,y,1.7,1.6,i%2?hcD:hc));rect(23,30,24,30,o.a)}
+  }
+  // neckwear
+  if(p.scarf){rect(11,22,20,23,o.a);[13,16,19].forEach(x=>{put(x,22,o.b);put(x,23,o.b)});rect(18,24,19,28,o.a);rect(18,26,19,26,o.b)}
+  else{[[13,22],[14,22],[17,22],[18,22],[14,23],[17,23]].forEach(([x,y])=>put(x,y,"#f3ecdc"));put(15,23,o.a);put(16,23,o.a)}
+  // hats
+  if(hat==="hood")ell(16,14,10.6,9.6,rbL,(x,y)=>{const dx=(x+.5-16)/9.2,dy=(y+.5-14.6)/8;return dx*dx+dy*dy>1&&y<=19});
+  if(hat==="wizard"){const hcol=shadeC(rb,1.1);for(let r=0;r<=7;r++){const hw=.7+r*.8,cx=19.4-r*.45;for(let x=0;x<W;x++)if(Math.abs(x+.5-cx)<=hw)put(x,r,r===6?o.a:x+.5>cx?shadeC(hcol,.85):hcol)}ell(16,8.4,12.6,1.7,hcol);put(18,3,"#f2d27a")}
+  if(hat==="beret"){ell(15,8,9.2,2.5,o.a);put(15,5,o.a)}
+  if(hat==="cap"){rect(7,5,24,6,"#2a2a33");rect(10,7,21,8,"#1e1e24");rect(24,6,24,11,o.a)}
+  if(hat==="laurel"||hat==="flowers"){for(let a=200;a<=340;a+=10){const x=16+10*Math.cos(a*Math.PI/180),y=Math.round(15+8.6*Math.sin(a*Math.PI/180));const i=(a-200)/10;put(x,y,hat==="flowers"?(i%3===0?"#f7e08a":i%3===1?"#f2a7c3":"#7e9a3c"):(i%2?"#5e7a2c":"#7e9a3c"))}}
+  if(p.glasses){const c="#4a3326";[[10,14],[17,21]].forEach(([a,b])=>{rect(a,14,b,14,c);rect(a,19,b,19,c);rect(a,14,a,19,c);rect(b,14,b,19,c)});rect(15,15,16,15,c)}
+  // outline
+  const out=[];for(let y=0;y<H;y++)for(let x=0;x<W;x++)if(!g[y][x]&&[[1,0],[-1,0],[0,1],[0,-1]].some(([dx,dy])=>g[y+dy]?.[x+dx]))out.push([x,y]);
+  out.forEach(([x,y])=>g[y][x]=D);
+  let s="";for(let y=0;y<H;y++){let x=0;while(x<W){const c=g[y][x];let e=x;while(e+1<W&&g[y][e+1]===c)e++;if(c)s+=`<rect x="${x}" y="${y}" width="${e-x+1}" height="1" fill="${c}"/>`;x=e+1}}
+  const lid=[[11,13],[18,20]].map(([a,b])=>`<rect x="${a}" y="15" width="3" height="4" fill="${sk}"/><rect x="${a}" y="17" width="3" height="1" fill="${D}"/>`).join("");
+  const spk=[[3,12],[28,8],[27,33],[4,36]].map(([x,y],i)=>`<g class="spk" style="animation-delay:${i*.6}s" fill="#f2d27a"><rect x="${x}" y="${y-1}" width="1" height="3"/><rect x="${x-1}" y="${y}" width="3" height="1"/></g>`).join("");
+  return `<svg class="sprite" viewBox="0 0 32 46" shape-rendering="crispEdges" aria-hidden="true"><ellipse cx="16" cy="42.6" rx="9" ry="1.4" fill="rgba(0,0,0,.28)"/>${spk}<g class="bob">${s}<g class="blink">${lid}</g></g></svg>`;
 }
 
 /* ================= art: trinkets & candle ================= */
@@ -930,9 +963,10 @@ function openWardrobe(){
     opts.append(row("Skin",el("div",{class:"swatches"},SKIN.map((c,i)=>el("button",{class:"sw","aria-label":"Skin tone "+(i+1),"aria-pressed":String(p.skin===i),style:"background:"+c,onclick:()=>{p.skin=i;upd()}})))));
     opts.append(row("Hair",el("div",{class:"swatches"},HAIRS.map(([k,l])=>el("button",{class:"pill","aria-pressed":String(p.hair===k),onclick:()=>{p.hair=k;upd()},text:l})))));
     opts.append(row("Hair colour",el("div",{class:"swatches"},HAIRC.map((c,i)=>el("button",{class:"sw","aria-label":"Hair colour "+(i+1),"aria-pressed":String(p.hairColor===i),style:"background:"+c,onclick:()=>{p.hairColor=i;upd()}})))));
-    opts.append(row("Robe",el("div",{class:"swatches"},ROBES.map((c,i)=>el("button",{class:"sw","aria-label":"Robe "+(i+1),"aria-pressed":String(p.robe===i),style:"background:"+c,onclick:()=>{p.robe=i;upd()}})))));
+    opts.append(row("Eye colour",el("div",{class:"swatches"},EYES.map((c,i)=>el("button",{class:"sw","aria-label":"Eye colour "+(i+1),"aria-pressed":String((p.eyes||0)===i),style:"background:"+c,onclick:()=>{p.eyes=i;upd()}})))));
+    opts.append(row("Cloak",el("div",{class:"swatches"},ROBES.map((c,i)=>el("button",{class:"sw","aria-label":"Robe "+(i+1),"aria-pressed":String(p.robe===i),style:"background:"+c,onclick:()=>{p.robe=i;upd()}})))));
     opts.append(row("Headwear (more unlock as you rank up)",el("div",{class:"swatches"},HATS.map(([k,l,need])=>el("button",{class:"pill","aria-pressed":String(p.hat===k),disabled:lv<need,title:lv<need?"Unlocks at level "+need:"",onclick:()=>{p.hat=k;upd()},text:lv<need?l+" · Lv "+need:l})))));
-    opts.append(row("Extras",el("div",{class:"swatches"},el("button",{class:"pill","aria-pressed":String(p.glasses),onclick:()=>{p.glasses=!p.glasses;upd()},text:"Spectacles"}),el("button",{class:"pill","aria-pressed":String(p.scarf),onclick:()=>{p.scarf=!p.scarf;upd()},text:"Order scarf"}))));
+    opts.append(row("Extras",el("div",{class:"swatches"},el("button",{class:"pill","aria-pressed":String(p.glasses),onclick:()=>{p.glasses=!p.glasses;upd()},text:"Spectacles"}),el("button",{class:"pill","aria-pressed":String(p.scarf),onclick:()=>{p.scarf=!p.scarf;upd()},text:"Order scarf"}),el("button",{class:"pill","aria-pressed":String(!!p.ears),onclick:()=>{p.ears=!p.ears;upd()},text:"Pointed ears"}),el("button",{class:"pill","aria-pressed":String(!!p.freckles),onclick:()=>{p.freckles=!p.freckles;upd()},text:"Freckles"}))));
     opts.append(row("Familiar",el("div",{class:"famgrid"},Object.entries(FAMS).map(([k,l])=>{const b=el("button",{class:"famopt","aria-pressed":String(f.kind===k),onclick:()=>{f.kind=k;upd()}});b.innerHTML=famSVG(k);b.append(el("div",{text:l}));return b}))));
     opts.append(row("Familiar's name",el("input",{type:"text",id:"wFam",value:f.name,maxlength:"20",oninput:e=>{f.name=e.target.value||"Quill"}})));
     opts.append(el("div",{style:"display:flex;gap:8px;justify-content:flex-end"},el("button",{class:"btn",text:"Cancel",onclick:closeModal}),el("button",{class:"btn primary",text:"Save",onclick:()=>{S.profile=p;f.affection=S.familiar.affection;S.familiar=f;renderPortrait();renderFamiliar();renderHud();save();closeModal();say(`<b>${famName()}:</b> Looking scholarly, ${esc(p.name)}.`)}})));
@@ -1071,7 +1105,7 @@ $("#btnRain").addEventListener("click",()=>{const on=!(S.settings.rain&&rainNode
 
 /* ================= wiring ================= */
 $("#btnLibrary").addEventListener("click",openLibrary);
-$("#btnWardrobe").addEventListener("click",openWardrobe);
+$("#btnWardrobe").addEventListener("click",openWardrobe);$("#pDress").addEventListener("click",openWardrobe);
 $("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("click",pet);
 
 function renderAll(){
