@@ -405,6 +405,7 @@ h3.sec:first-child{margin-top:0}
         <div class="nm" id="pName">Scholar</div>
         <div class="ord" id="pOrder">Order of the Lantern</div>
         <button class="btn" id="pDress" type="button">Change my look</button>
+        <button class="btn" id="pBackup" type="button" title="Keep a copy of your progress, or move it to another device">Back up my progress</button>
       </div>
       <div class="familiar-spot">
         <div class="bubble" id="bubble" aria-live="polite"></div>
@@ -1222,6 +1223,19 @@ addEventListener("popstate",e=>{
 
 /* ================= wiring ================= */
 $("#btnLibrary").addEventListener("click",openLibrary);
+/* save backup: file + code (works anywhere, no account) */
+async function packSave(){const json=JSON.stringify(S);try{const cs=new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"));const buf=new Uint8Array(await new Response(cs).arrayBuffer());let b="";for(let i=0;i<buf.length;i+=8192)b+=String.fromCharCode(...buf.subarray(i,i+8192));return "LS1:"+btoa(b)}catch(e){return "LS0:"+btoa(unescape(encodeURIComponent(json)))}}
+async function unpackSave(code){code=code.trim();if(code.startsWith("{"))return JSON.parse(code);const[tag,b64]=[code.slice(0,4),code.slice(4).replace(/\s+/g,"")];const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));if(tag==="LS1:"){const ds=new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));return JSON.parse(await new Response(ds).text())}if(tag==="LS0:")return JSON.parse(decodeURIComponent(escape(String.fromCharCode(...bin))));throw new Error("bad code")}
+function restoreSave(data,box){if(!data||typeof data!=="object"||!data.profile||data.ink==null){box.textContent="That doesn't look like a Lantern Scriptorium save.";return}
+  box.textContent="";box.append(el("p",{text:`This save belongs to ${data.profile.name||"a scholar"} with ${data.ink} ink. Loading it replaces the progress on this device.`}),el("button",{class:"btn primary",text:"Yes, load this save",onclick:()=>{S=merge(data);flush();closeModal();renderAll();openBook(S.lastBook||"republic",true);chime();toast("Welcome back! Your progress is restored.",true)}}))}
+function openBackup(){const box=el("div",{class:"small",style:"margin-top:10px"});const ta=el("textarea",{rows:"3",style:"width:100%;font:12px monospace",placeholder:"Paste a save code here"});const file=el("input",{type:"file",accept:".json,.txt,application/json",hidden:true,onchange:async e=>{const f=e.target.files[0];if(!f)return;try{restoreSave(await unpackSave(await f.text()),box)}catch(err){box.textContent="I couldn't read that file."}}});
+  const body=el("div",{},el("p",{text:"Your progress is saved in this browser. Make a backup so you never lose it, or to move to another phone or computer."}),
+    el("div",{class:"qfoot",style:"gap:8px;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Download save file",onclick:async()=>{const a=el("a",{href:URL.createObjectURL(new Blob([await packSave()],{type:"text/plain"})),download:"lantern-scriptorium-save-"+today()+".txt"});document.body.append(a);a.click();a.remove();S.lastBackup=Date.now();save();toast("Save file downloaded. Keep it somewhere safe!",true)}}),
+      el("button",{class:"btn",text:"Copy save code",onclick:async()=>{const c=await packSave();ta.value=c;try{await navigator.clipboard.writeText(c);toast("Save code copied. Paste it somewhere safe, like a note to yourself.")}catch(e){ta.select();toast("Here's your code: copy it from the box.")}S.lastBackup=Date.now();save()}})),
+    el("h4",{text:"Load a save",style:"margin:16px 0 6px"}),
+    el("div",{class:"qfoot",style:"gap:8px;flex-wrap:wrap"},el("button",{class:"btn",text:"Open a save file",onclick:()=>file.click()}),el("button",{class:"btn",text:"Use pasted code",onclick:async()=>{try{restoreSave(await unpackSave(ta.value),box)}catch(e){box.textContent="That code didn't work. Check it was copied whole."}}})),ta,file,box);
+  modal("Back up my progress",body)}
+$("#pBackup").addEventListener("click",openBackup);
 $("#btnWardrobe").addEventListener("click",openWardrobe);$("#pDress").addEventListener("click",openWardrobe);
 $("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("click",pet);
 
