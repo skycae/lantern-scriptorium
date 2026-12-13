@@ -814,12 +814,24 @@ async function openBook(id,quiet){
   renderNotes();save();
   if(!quiet)say(`<b>${famName()}:</b> ${esc(BOOK.title)}! ${BOOK.chapters.length} parts. I'll have questions ready when you are.`);
 }
+const NARRATED={republic:"Socrates"};let DLG=null;
+const TAGV="said|replied|answered|asked|added|rejoined|continued|retorted|exclaimed";
+function dialogueSpeaker(t){
+  const D=DLG;let who=null;const head=t.slice(0,220);
+  let m=new RegExp("\\bI\\s+(?:"+TAGV+")\\b|\\b(?:"+TAGV+")\\s+I\\b").exec(head);
+  if(m)who=D.narr;
+  else if(m=new RegExp("\\b([A-Z][a-z]{2,})\\s+(?:"+TAGV+")\\b|\\b(?:"+TAGV+")\\s+([A-Z][a-z]{2,})\\b").exec(head)){who=m[1]||m[2];if(who===D.narr||/^(He|She|They|Then|And|But|Yes|Very|True)$/.test(who))who=null}
+  if(!who&&new RegExp("\\b(?:he|she)\\s+(?:"+TAGV+")\\b|\\b(?:"+TAGV+")\\s+(?:he|she)\\b").test(head))who=D.other;
+  if(!who){if(t.length>700)return null;who=D.last===D.narr?D.other:D.narr}
+  if(who&&who!==D.narr)D.other=who;D.last=who;return who;
+}
 const VOICES=[0,1,2,3,4,5,6,7].map(i=>"var(--v"+i+")");
 function voiceOf(name){let h=0;for(const c of name.toLowerCase().replace(/[^a-z]/g,""))h=(h*31+c.charCodeAt(0))>>>0;return VOICES[h%VOICES.length]}
 const SAID=/(?:said|replied|cried|asked|answered|returned|continued|added|exclaimed|whispered|observed)\s+((?:Mr|Mrs|Miss|Lady|Sir|Dr)\.?\s+)?([A-Z][a-z]+)|([A-Z][a-z]+)\s+(?:said|replied|cried|asked|answered|returned|continued|added|exclaimed|whispered|observed)\b/;
 function voicePara(pEl,t){
   const play=/^([A-Z][A-Za-z' ]{0,22}\.?)\n/.exec(t);
   if(play&&!/^\s*\[/.test(t)){const name=play[1].replace(/\.$/,"");pEl.style.color=voiceOf(name);pEl.classList.add("spoken");pEl.append(el("span",{class:"spk",text:name}),document.createTextNode(t.slice(play[0].length)));return pEl}
+  if(DLG&&!/[“"]/.test(t)&&!/^\s*\[/.test(t)){const who=dialogueSpeaker(t);if(who){pEl.style.color=voiceOf(who);pEl.classList.add("spoken");pEl.append(el("span",{class:"spk",text:who}),document.createTextNode(t));return pEl}}
   if(!/[“"]/.test(t)){pEl.textContent=t;return pEl}
   const m=SAID.exec(t);const col=m?voiceOf(m[2]||m[3]):"var(--voice-default)";
   const parts=t.split(/(“[^”]*”?|"[^"]*"?)/);
@@ -831,7 +843,7 @@ function showChapter(i,top=0){
   $("#chSel").value=i;$("#prevCh").disabled=i===0;$("#nextCh").disabled=i===BOOK.chapters.length-1;
   const leaf=$("#leaf");leaf.textContent="";
   leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
-  const frag=document.createDocumentFragment();let first=true;
+  const frag=document.createDocumentFragment();let first=true;DLG=NARRATED[BOOK.id]?{narr:NARRATED[BOOK.id],last:null,other:null}:null;
   c.paras.forEach((t,k)=>{const cls=[];if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
   leaf.append(frag);
   leaf.append(el("div",{class:"endmark",text:i<BOOK.chapters.length-1?"Here ends “"+c.title+"”.":"Finis."}),el("div",{style:"text-align:center;margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Quiz me on this",onclick:startQuiz}),i<BOOK.chapters.length-1?el("button",{class:"btn",text:"Next part ›",onclick:()=>showChapter(i+1)}):null));
