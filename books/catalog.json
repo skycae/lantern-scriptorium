@@ -28,7 +28,10 @@
 "translator": "Samuel Butler",
 "shelf": "Epics & Plays",
 "chapters": 24,
-"chars": 807030
+"chars": 807030,
+"tags": [
+"Red Rising's Roots"
+]
 },
 {
 "id": "odyssey",
@@ -39,7 +42,10 @@
 "translator": "Samuel Butler",
 "shelf": "Epics & Plays",
 "chapters": 24,
-"chars": 609368
+"chars": 609368,
+"tags": [
+"Red Rising's Roots"
+]
 },
 {
 "id": "aeneid",
@@ -61,7 +67,10 @@
 "translator": "F. Storr",
 "shelf": "Epics & Plays",
 "chapters": 6,
-"chars": 207546
+"chars": 207546,
+"tags": [
+"Red Rising's Roots"
+]
 },
 {
 "id": "metamorphoses",
@@ -72,7 +81,10 @@
 "translator": "Henry T. Riley",
 "shelf": "Epics & Plays",
 "chapters": 14,
-"chars": 500886
+"chars": 500886,
+"tags": [
+"Red Rising's Roots"
+]
 },
 {
 "id": "inferno",
@@ -115,7 +127,10 @@
 "blurb": "Socrates and friends ask what justice is, and build an ideal city to find out.",
 "chapters": 10,
 "chars": 633335,
-"shelf": "Philosophy"
+"shelf": "Philosophy",
+"tags": [
+"Red Rising's Roots"
+]
 },
 {
 "id": "meditations",
@@ -828,5 +843,18 @@
 "shelf": "Novels",
 "chapters": 31,
 "chars": 747266
+},
+{
+"id": "monte-cristo",
+"title": "The Count of Monte Cristo",
+"author": "Alexandre Dumas",
+"year": "1844",
+"blurb": "Betrayed and locked away for years, Edmond Dantès escapes, finds a fortune and plans a patient revenge.",
+"shelf": "Novels",
+"chapters": 66,
+"chars": 2584684,
+"tags": [
+"Red Rising's Roots"
+]
 }
 ]
