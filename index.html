@@ -76,6 +76,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .inkbar{height:7px;border-radius:4px;background:var(--vellum-edge);margin-top:6px;overflow:hidden}
 .inkbar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));width:0;transition:width .6s}
 .inkline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-soft);margin-top:3px;font-variant-numeric:tabular-nums}
+.goal{display:block;width:100%;margin-top:7px;padding:0;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.goal-lbl{font-size:12px;opacity:.85}
+.goalbar{display:block;height:5px;border-radius:3px;background:var(--vellum-edge);margin-top:3px;overflow:hidden}
+.goalbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7fa66a,#b7d98a);transition:width .6s}
+.goal.met .goal-lbl{color:var(--gold-hi);opacity:1}
 .hud-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .hbtn{background:color-mix(in srgb,var(--vellum) 92%,transparent);border:1px solid var(--vellum-edge);border-radius:999px;padding:6px 12px;font-size:14px;box-shadow:0 2px 6px var(--shadow);display:inline-flex;gap:6px;align-items:center}
 .hbtn[aria-pressed="true"]{background:var(--verdigris);color:var(--on-accent);border-color:var(--verdigris)}
@@ -360,6 +365,7 @@ h3.sec:first-child{margin-top:0}
         <div class="rank" id="hudRank">Novice Copyist · Level 1</div>
         <div class="inkbar"><i id="hudInk"></i></div>
         <div class="inkline"><span id="hudInkTxt">0 ink</span><span id="hudNext">100 to next rank</span></div>
+        <button class="goal" id="hudGoal" title="Tap to change today's study goal"><span class="goal-lbl" id="hudGoalTxt">Today: 0 / 20 min</span><span class="goalbar"><i id="hudGoalBar"></i></span></button>
       </div>
       <div class="hud-btns">
         <button class="hbtn" id="btnLibrary" title="Open the library"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h3v12H2zM6 3h3v11H6zM10.2 3.4l2.8-.8 2.2 10.6-2.8.8z" fill="currentColor"/></svg><span class="lbl">Library</span></button>
@@ -556,6 +562,12 @@ function renderHud(){
   $("#hudInkTxt").textContent=S.ink.toLocaleString()+" ink";
   $("#hudNext").textContent=nxt?(nxt-S.ink)+" to "+RANKS[r+1][1]:"Highest rank";
 }
+
+const GOALS=[10,20,30,45,60];
+function goalMin(){return S.settings.goal||20}
+function renderGoal(){const d=day(),g=goalMin(),met=d.min>=g;$("#hudGoalTxt").textContent=met?"Today's goal met: "+d.min+" min ✦":"Today: "+d.min+" / "+g+" min";$("#hudGoalBar").style.width=Math.min(100,d.min/g*100)+"%";$("#hudGoal").classList.toggle("met",met)}
+function checkGoal(){const d=day();renderGoal();if(!d.goalMet&&d.min>=goalMin()){d.goalMet=true;chime();toast("Daily goal reached! +10 ink",true);say(`<b>${famName()}</b> curls up happily: you reached today's goal of ${goalMin()} minutes.`);gainInk(10)}}
+$("#hudGoal").addEventListener("click",()=>{const i=GOALS.indexOf(goalMin());S.settings.goal=GOALS[(i+1)%GOALS.length];renderGoal();toast("Daily goal: "+S.settings.goal+" minutes");save()});
 
 /* ================= art: scene ================= */
 function drawWall(){
@@ -804,7 +816,7 @@ $("#fontDown").addEventListener("click",()=>setSize(-1));$("#fontUp").addEventLi
 let lastActive=0,scrollT;
 $("#pages").addEventListener("scroll",()=>{lastActive=Date.now();clearTimeout(scrollT);scrollT=setTimeout(()=>{const pages=$("#pages");const ps=$("#leaf").querySelectorAll("p[data-i]");const y=pages.scrollTop+pages.offsetTop+30;let top=0;for(const n of ps){if(n.offsetTop>y)break;top=+n.dataset.i}if(BOOK){prog(BOOK.id).top=top;save()}},300)},{passive:true});
 ["keydown","pointerdown","pointermove"].forEach(ev=>document.addEventListener(ev,()=>{lastActive=Date.now()},{passive:true}));
-setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
+setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;checkGoal();renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
 
 /* selection toolbar */
 let selText="";
@@ -1064,7 +1076,7 @@ $("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("c
 
 function renderAll(){
   document.documentElement.style.setProperty("--read-size",(S.settings.readSize||20)+"px");
-  renderHud();renderPortrait();renderFamiliar();renderTrinkets();renderQuests();drawCandle(1);
+  renderHud();renderGoal();renderPortrait();renderFamiliar();renderTrinkets();renderQuests();drawCandle(1);
   $("#btnRain").setAttribute("aria-pressed","false");S.settings.rain=false;drawWall();greet();
 }
 (async function boot(){
