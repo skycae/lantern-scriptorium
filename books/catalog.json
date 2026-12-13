@@ -236,6 +236,113 @@
 "chars": 1189130
 },
 {
+"id": "bible-ot",
+"title": "The Bible: Old Testament",
+"author": "King James Version",
+"year": "1611",
+"blurb": "Genesis to Malachi: creation, the patriarchs, the law, the prophets, the Psalms and Daniel.",
+"shelf": "Religion",
+"chapters": 98,
+"chars": 3294091
+},
+{
+"id": "bible-nt",
+"title": "The Bible: New Testament",
+"author": "King James Version",
+"year": "1611",
+"blurb": "The Gospels, Acts, Paul's letters (Romans, Ephesians, Colossians on 'principalities and powers') and Revelation.",
+"shelf": "Religion",
+"chapters": 50,
+"chars": 984814
+},
+{
+"id": "city-of-god-1",
+"title": "The City of God, Vol. 1",
+"author": "Augustine of Hippo",
+"year": "426",
+"blurb": "Books I–XIII: after Rome is sacked, Augustine answers those who blame Christianity, and contrasts the city of man with the city of God.",
+"translator": "Marcus Dods",
+"shelf": "Religion",
+"chapters": 27,
+"chars": 1229595
+},
+{
+"id": "city-of-god-2",
+"title": "The City of God, Vol. 2",
+"author": "Augustine of Hippo",
+"year": "426",
+"blurb": "Books XIV–XXII: the two cities through history, the last judgement, and the end of time.",
+"translator": "Marcus Dods",
+"shelf": "Religion",
+"chapters": 23,
+"chars": 1195669
+},
+{
+"id": "imitation",
+"title": "The Imitation of Christ",
+"author": "Thomas à Kempis",
+"year": "c. 1420",
+"blurb": "Short chapters of quiet advice on humility, prayer and the inner life; one of the most read Christian books.",
+"translator": "William Benham",
+"shelf": "Religion",
+"chapters": 20,
+"chars": 329823
+},
+{
+"id": "pilgrims-progress",
+"title": "The Pilgrim's Progress",
+"author": "John Bunyan",
+"year": "1678",
+"blurb": "Christian leaves the City of Destruction for the Celestial City, an allegory told as a dream.",
+"shelf": "Religion",
+"chapters": 10,
+"chars": 291821
+},
+{
+"id": "gita",
+"title": "The Bhagavad Gita",
+"author": "Anonymous",
+"year": "c. 200 BC",
+"blurb": "On a battlefield, the prince Arjuna asks the god Krishna about duty, action and the self.",
+"translator": "Edwin Arnold",
+"shelf": "Religion",
+"chapters": 8,
+"chars": 109895
+},
+{
+"id": "dhammapada",
+"title": "The Dhammapada",
+"author": "Attributed to the Buddha",
+"year": "c. 250 BC",
+"blurb": "Short sayings of the Buddha on the mind, desire and the path to peace.",
+"translator": "F. Max Müller",
+"shelf": "Religion",
+"chapters": 6,
+"chars": 63940
+},
+{
+"id": "tao-te-ching",
+"title": "Tao Te Ching",
+"author": "Laozi",
+"year": "c. 400 BC",
+"blurb": "Eighty-one short chapters on the Way, softness and doing by not-doing.",
+"translator": "James Legge",
+"shelf": "Religion",
+"chapters": 4,
+"chars": 57492
+},
+{
+"id": "koran",
+"title": "The Qur'an",
+"author": "Muhammad (revealed text)",
+"year": "c. 632",
+"blurb": "Islam's holy book. This translation arranges the suras in the order scholars of the 1800s thought they were revealed.",
+"translator": "J. M. Rodwell",
+"shelf": "Religion",
+"chapters": 113,
+"chars": 824841
+},
+{
 "id": "poetics",
 "title": "Poetics",
 "author": "Aristotle",

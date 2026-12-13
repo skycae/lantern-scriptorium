@@ -15,7 +15,7 @@ def english(p):
     return sum(x in EN for x in w) >= sum(x in LA for x in w)
 
 def clean(p):
-    p = p.replace('_', '')
+    p = re.sub(r'\s*\[FN#\d+\]', '', p.replace('_', ''))
     p = re.sub(r'\s*\[(\d+|[a-z]|\*|Footnote [^\]]*)\]', '', p)
     p = re.sub(r'\*\d+\*\s*', '', p)
     return p.strip()
@@ -33,7 +33,7 @@ def paras(block, verse):
     for p in out:
         s = p.strip()
         if not s or re.fullmatch(r'[\*\s\.\-=]+', s): continue
-        if re.match(r'\[(Footnote|Illustration|Sidenote)|^\[\d+\]', s): continue
+        if re.match(r'\[(Footnote|Illustration|Sidenote|FN#)|^\[\d+\]', s): continue
         if re.fullmatch(r'#.*#', s): continue
         if verse:
             # keep indentation of verse but drop a shared left margin
@@ -56,7 +56,7 @@ def nice(t):
     return re.sub(r'([.:] )([a-z])', lambda m: m.group(1) + m.group(2).upper(), t)
 ROMAN = re.compile(r'(?=[MDCLXVI])M*(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})')
 
-JUNK = re.compile(r'(?i)^\W*(the end|finis|f i n i s|end of (vol|part|the)\b.*|london: printed by.*|gratias tibi domine|the liberal arts press.*|formerly published by.*|\[[A-Z]\].*|footnotes:?)\W*$')
+JUNK = re.compile(r'(?i)^\W*(the end|finis|f i n i s|end of (vol|part|the)\b.*|london: printed by.*|gratias tibi domine|the liberal arts press.*|formerly published by.*|\[[A-Z]\].*|footnotes:?|.*printers to her majesty.*|.*project gutenberg.*|\[FN#\d+\].*)\W*$')
 
 def build(b):
     raw = open(SRC + b['file'], encoding='utf-8', errors='replace').read().replace('\r', '')
@@ -74,7 +74,7 @@ def build(b):
     marks = b.get('marks', {})
     for n, l in enumerate(L, b['start']):
         if n in marks:
-            cur = {'title': marks[n], 'lines': [], 'drop': marks[n] is None}; secs.append(cur)
+            cur = {'title': marks[n], 'lines': [l] if b.get('keep_mark_line') else [], 'drop': marks[n] is None}; secs.append(cur)
         elif drop and re.search(drop, l):
             cur = {'title': '', 'lines': [], 'drop': True}; secs.append(cur)
         elif head and re.search(head, l):
@@ -88,6 +88,8 @@ def build(b):
         if s['drop']: continue
         p = paras(s['lines'], verse)
         if b.get('english'): p = [x for x in p if english(x)]
+        if b.get('fnum'): p = [re.sub(r"(?<=[A-Za-z!?.,;:'\"])\d+\b", '', x) for x in p]
+        if b.get('colon_speakers'): p = [re.sub(r"^([A-Z][a-z]+):\n", r"\1\n", x) for x in p]
         if b.get('linenums'): p = [re.sub(r'(?m)^\s*\d+ ', '', x) for x in p]
         if b.get('speakers'):
             # plays: show "OEDIPUS" as "Oedipus" on its own first line, which the reader turns into a speaker label
@@ -103,6 +105,17 @@ def build(b):
         if joined and joined[-1]['title'] == c['title']: joined[-1]['paras'] += c['paras']
         else: joined.append(c)
     chapters = joined
+    gm = b.get('groupmerge')
+    if gm:
+        merged = []
+        for c in chapters:
+            key, n = c['title'].rsplit(' ', 1)
+            m = merged[-1] if merged else None
+            if m and m['key'] == key and sum(len(x) for x in m['paras']) < gm:
+                m['paras'] += c['paras']; m['last'] = n
+            else:
+                merged.append({'key': key, 'first': n, 'last': n, 'paras': list(c['paras'])})
+        chapters = [{'title': m['key'] if m['first'] == '1' and m is merged[-1] and False else (f"{m['key']} {m['first']}" + (f"–{m['last']}" if m['last'] != m['first'] else '')), 'paras': m['paras']} for m in merged]
     # merge runs of very short sections (e.g. 291 short laisses) into readable sittings
     mg = b.get('merge')
     if mg:
@@ -165,6 +178,37 @@ def bookch(fmt):
         n = re.match(r'CHAPTER ([IVXL]+)', t.strip()).group(1)
         return fmt.format(b=st[0], c=n)
     return f
+KJV = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings',
+ '1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon','Isaiah','Jeremiah',
+ 'Lamentations','Ezekiel','Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah',
+ 'Malachi','Matthew','Mark','Luke','John','Acts','Romans','1 Corinthians','2 Corinthians','Galatians','Ephesians','Philippians',
+ 'Colossians','1 Thessalonians','2 Thessalonians','1 Timothy','2 Timothy','Titus','Philemon','Hebrews','James','1 Peter','2 Peter',
+ '1 John','2 John','3 John','Jude','Revelation']
+def kjv_marks(f):
+    """One section per Bible chapter, named like "Ephesians 6". A book's title line is left out."""
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    marks = {}; bk = -1
+    for i, l in enumerate(L):
+        m = re.match(r'(\d+):1 ', l)
+        if not m: continue
+        if m.group(1) == '1':
+            bk += 1; j = i - 1
+            while not L[j].strip(): j -= 1
+            marks[j + 1] = None
+        marks[i + 1] = f"{KJV[bk]} {m.group(1)}"
+    return marks
+KJV_MARKS = kjv_marks('10.txt') if __import__('os').path.exists(SRC + '10.txt') else {}
+def imit():
+    st = ['']
+    def f(t):
+        m = re.match(r'THE ([A-Z]+) BOOK', t)
+        if m: st[0] = {'FIRST': '1', 'SECOND': '2', 'THIRD': '3', 'FOURTH': '4'}[m.group(1)]; return 'Book ' + st[0]
+        return f"Book {st[0]}, Ch. {t.split()[1]}"
+    return f
+def sura(t):
+    m = re.match(r'SURA\d*\s+([IVXLC]+)\.?\d*\s*-?\s*\d*\s*-?\s*(.*?)\s*(\[.*)?$', t)
+    if not m: return nice(t)
+    return f"Sura {m.group(1)} · " + (nice(re.sub(r'\d+', '', m.group(2)).strip(' .-')) or 'The Opening')
 CAES = r'^(CAIUS JULIUS CAESAR|CAIUS JULIUS CASAR|D\. OCTAVIUS CAESAR AUGUSTUS|TIBERIUS NERO CAESAR|CAIUS CAESAR CALIGULA|TIBERIUS CLAUDIUS DRUSUS CAESAR|NERO CLAUDIUS CAESAR|SERGIUS SULPICIUS GALBA|A\.  SALVIUS OTHO|AULUS VITELLIUS|T\. FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS DOMITIANUS)\.'
 BOOKS = [
 # ---- Epics & plays
@@ -271,6 +315,28 @@ dict(id='on-liberty', pg=34901, file='34901.txt', title='On Liberty', author='Jo
 # ---- Novels
 dict(id='tale-of-two-cities', pg=98, file='98.txt', title='A Tale of Two Cities', author='Charles Dickens', year='1859', shelf='Novels',
      blurb='London and Paris before and during the French Revolution.', start=107, head=r'^('+R+r'\. [A-Z]|Book the )', merge=20000),
+# ---- Religion
+dict(id='bible-ot', pg=10, file='10.txt', title='The Bible: Old Testament', author='King James Version', year='1611', shelf='Religion',
+     blurb='Genesis to Malachi: creation, the patriarchs, the law, the prophets, the Psalms and Daniel.', start=39, stop=r'^The New Testament of the King James', marks=KJV_MARKS, keep_mark_line=True, groupmerge=40000),
+dict(id='bible-nt', pg=10, file='10.txt', title='The Bible: New Testament', author='King James Version', year='1611', shelf='Religion',
+     blurb="The Gospels, Acts, Paul's letters (Romans, Ephesians, Colossians on 'principalities and powers') and Revelation.", start=76644, marks=KJV_MARKS, keep_mark_line=True, groupmerge=30000),
+dict(id='city-of-god-1', pg=45304, file='45304.txt', title='The City of God, Vol. 1', author='Augustine of Hippo', year='426', tr='Marcus Dods', shelf='Religion',
+     blurb='Books I–XIII: after Rome is sacked, Augustine answers those who blame Christianity, and contrasts the city of man with the city of God.', start=605, head=r'^\s*BOOK [A-Z-]+(ST|ND|RD|TH)\.', drop=r'^FOOTNOTES:', tf=lambda t: nice(t.split('[')[0])),
+dict(id='city-of-god-2', pg=45305, file='45305.txt', title='The City of God, Vol. 2', author='Augustine of Hippo', year='426', tr='Marcus Dods', shelf='Religion',
+     blurb='Books XIV–XXII: the two cities through history, the last judgement, and the end of time.', start=236, head=r'^\s*BOOK [A-Z-]+(ST|ND|RD|TH)\.', drop=r'^FOOTNOTES:', tf=lambda t: nice(t.split('[')[0])),
+dict(id='imitation', pg=1653, file='1653.txt', title='The Imitation of Christ', author='Thomas à Kempis', year='c. 1420', tr='William Benham', shelf='Religion',
+     blurb='Short chapters of quiet advice on humility, prayer and the inner life; one of the most read Christian books.', start=319, head=r'^(THE [A-Z]+ BOOK|CHAPTER [IVXL]+)\s*$', tf=imit(), merge=15000, skip=r'^\(\d+\) '),
+dict(id='pilgrims-progress', pg=131, file='131.txt', title="The Pilgrim's Progress", author='John Bunyan', year='1678', shelf='Religion',
+     blurb='Christian leaves the City of Destruction for the Celestial City, an allegory told as a dream.', start=346, first="The Pilgrim's Progress", cap=30000),
+dict(id='gita', colon_speakers=True, pg=2388, file='2388.txt', title='The Bhagavad Gita', author='Anonymous', year='c. 200 BC', tr='Edwin Arnold', shelf='Religion', verse=True,
+     blurb='On a battlefield, the prince Arjuna asks the god Krishna about duty, action and the self.', start=168, head=r'^\s*CHAPTER [IVXL]+\s*$', merge=9000),
+dict(id='dhammapada', pg=2017, file='2017.txt', title='The Dhammapada', author='Attributed to the Buddha', year='c. 250 BC', tr='F. Max Müller', shelf='Religion',
+     blurb='Short sayings of the Buddha on the mind, desire and the path to peace.', start=93, head=r'^Chapter [IVXL]+\.', merge=9000),
+dict(id='tao-te-ching', pg=216, file='216.txt', title='Tao Te Ching', author='Laozi', year='c. 400 BC', tr='James Legge', shelf='Religion',
+     blurb='Eighty-one short chapters on the Way, softness and doing by not-doing.', start=45, head=r'^PART', tf=lambda t: 'Chapters 1–37' if '1' in t else 'Chapters 38–81', cap=20000),
+dict(id='koran', pg=2800, file='2800.txt', title="The Qur'an", author='Muhammad (revealed text)', year='c. 632', tr='J. M. Rodwell', shelf='Religion',
+     blurb="Islam's holy book. This translation arranges the suras in the order scholars of the 1800s thought they were revealed.", start=1278, head=r'^SURA', drop=r'^_{5,}', fnum=True,
+     tf=sura),
 ]
 
 ORIGINAL_SHELVES = {'republic': 'Philosophy', 'meditations': 'Philosophy', 'art-of-war': 'Politics', 'prince': 'Politics',
@@ -290,7 +356,7 @@ if __name__ == '__main__':
         old = {c['id']: c for c in cat}
         for c in cat: c.setdefault('shelf', ORIGINAL_SHELVES.get(c['id'], 'Other'))
         old.update(metas)
-        order = ['Epics & Plays', 'Philosophy', 'Oratory & Rhetoric', 'History', 'Politics', 'Novels', 'Other']
+        order = ['Epics & Plays', 'Philosophy', 'Religion', 'Oratory & Rhetoric', 'History', 'Politics', 'Novels', 'Other']
         allb = sorted(old.values(), key=lambda c: order.index(c['shelf']))
         open(OUT + 'catalog.json', 'w').write(json.dumps(allb, ensure_ascii=False, indent=0))
         print(len(allb), 'books in catalog')
