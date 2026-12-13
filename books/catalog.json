@@ -374,6 +374,28 @@
 "chars": 824841
 },
 {
+"id": "dionysius",
+"title": "The Celestial and Ecclesiastical Hierarchy",
+"author": "Pseudo-Dionysius the Areopagite",
+"year": "c. 500",
+"blurb": "The classic Christian account of the nine orders of angels: seraphim, cherubim, thrones, dominions, powers, principalities and more.",
+"translator": "John Parker",
+"shelf": "Religion",
+"chapters": 22,
+"chars": 228340
+},
+{
+"id": "enoch",
+"title": "The Book of Enoch",
+"author": "Anonymous (ancient Jewish text)",
+"year": "c. 200 BC",
+"blurb": "The Watchers, fallen angels who teach forbidden arts, and Enoch's journeys through heaven, with the names of the archangels.",
+"translator": "R. H. Charles",
+"shelf": "Religion",
+"chapters": 12,
+"chars": 204477
+},
+{
 "id": "poetics",
 "title": "Poetics",
 "author": "Aristotle",
@@ -482,6 +504,17 @@
 "shelf": "Oratory & Rhetoric",
 "chapters": 8,
 "chars": 193428
+},
+{
+"id": "quintilian",
+"title": "Institutes of Oratory",
+"author": "Quintilian",
+"year": "c. 95",
+"blurb": "Rome's great textbook on how to train a speaker, from a child's first lessons to the perfect orator.",
+"translator": "H. E. Butler",
+"shelf": "Oratory & Rhetoric",
+"chapters": 46,
+"chars": 1812114
 },
 {
 "id": "herodotus",

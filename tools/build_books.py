@@ -82,7 +82,7 @@ def build(b):
         elif head and re.search(head, l):
             t = l.strip()
             t = b['tf'](t) if b.get('tf') else nice(t)
-            cur = {'title': t, 'lines': [], 'drop': False}; secs.append(cur)
+            cur = {'title': t, 'lines': [l] if b.get('keep_head') else [], 'drop': False}; secs.append(cur)
         else:
             cur['lines'].append(l)
     chapters = []
@@ -90,6 +90,7 @@ def build(b):
         if s['drop']: continue
         p = paras(s['lines'], verse)
         if b.get('english'): p = [x for x in p if english(x)]
+        if b.get('strip'): p = [re.sub(r'\s+', ' ', re.sub(b['strip'], '', x)).strip() if not b.get('verse') else re.sub(b['strip'], '', x) for x in p]
         if b.get('fnum'): p = [re.sub(r"(?<=[A-Za-z!?.,;:'\"])\d+\b", '', x) for x in p]
         if b.get('colon_speakers'): p = [re.sub(r"^([A-Z][a-z]+):\n", r"\1\n", x) for x in p]
         if b.get('linenums'): p = [re.sub(r'(?m)^\s*\d+ ', '', x) for x in p]
@@ -363,6 +364,9 @@ dict(id='martyrdom-of-man', pg=None, file='mom.txt', title='The Martyrdom of Man
      tf=lambda t: {'I':'War','II':'Religion','III':'Liberty','IV':'Intellect'}[t.split()[1].rstrip('.')], cap=40000),
 dict(id='herodotus-2', pg=2456, file='2456.txt', title='The Histories, Books V–IX', author='Herodotus', year='c. 430 BC', tr='G. C. Macaulay', shelf='History',
      blurb='The Ionian Revolt, Marathon, Thermopylae, Salamis and Plataea.', start=68, head=r'^BOOK '+R+r'\. ', drop=r'^NOTES TO BOOK', tf=lambda t: nice(t.split('.')[0])+' · '+nice(t.split('CALLED')[-1])),
+dict(id='enoch', pg=77935, file='77935.txt', title='The Book of Enoch', author='Anonymous (ancient Jewish text)', year='c. 200 BC', tr='R. H. Charles', shelf='Religion',
+     blurb='The Watchers, fallen angels who teach forbidden arts, and Enoch\'s journeys through heaven, with the names of the archangels.',
+     start=952, head=r'^[IVXLC]+\. ', tf=lambda t: t.split('.')[0], merge=15000, unit='Chapters ', stop=r'^PRINTED IN GREAT BRITAIN', strip=r'[〚〛⌜⌝=]', keep_head=True),
 ]
 
 ORIGINAL_SHELVES = {'republic': 'Philosophy', 'meditations': 'Philosophy', 'art-of-war': 'Politics', 'prince': 'Politics',
