@@ -163,6 +163,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .leaf .orn{text-align:center;color:var(--gold);letter-spacing:.6em;margin:.4em 0 1.2em}
 .leaf p{margin:0 0 .9em;text-align:justify;hyphens:auto}
 .leaf p.verse{text-align:left;white-space:pre-line}
+.defn{line-height:1.5}.defn div{margin-top:4px}.askai{flex-wrap:wrap;gap:8px;margin-top:12px}.askai select{font:inherit;padding:4px;border-radius:6px}
+.leaf p.poem{white-space:pre-wrap;margin:14px 0 14px 1.2em;font-style:italic}
 .leaf p.note{font-size:.82em;color:var(--ink-soft);border-left:2px solid var(--vellum-edge);padding-left:.8em;text-align:left}
 .leaf p.first::first-letter{font-family:var(--font-initial);float:left;font-size:3.6em;line-height:.8;padding:.06em .1em 0 0;color:var(--rubric);text-shadow:1px 1px 0 var(--gold-hi)}
 .leaf p.seen{}
@@ -309,6 +311,7 @@ h3.sec:first-child{margin-top:0}
   .scene{height:118px}
   .crest .who{font-size:17px}
   .hbtn .lbl{display:none}
+  #btnRain .lbl{display:inline;font-size:11px}
   .wardrobe{grid-template-columns:1fr}
   .wardrobe>div:first-child{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin:-16px -18px 0;padding:10px 18px 8px;border-bottom:1px solid var(--vellum-edge);box-shadow:0 6px 10px -8px rgba(0,0,0,.5)}
   .wardrobe .preview{width:120px;max-width:120px;margin:0;padding:6px}
@@ -390,7 +393,7 @@ h3.sec:first-child{margin-top:0}
       <div class="hud-btns">
         <button class="hbtn" id="btnLibrary" title="Open the library"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h3v12H2zM6 3h3v11H6zM10.2 3.4l2.8-.8 2.2 10.6-2.8.8z" fill="currentColor"/></svg><span class="lbl">Library</span></button>
         <button class="hbtn" id="btnWardrobe" title="Change your scholar and familiar"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="currentColor"/><path d="M2 15c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5z" fill="currentColor"/></svg><span class="lbl">Wardrobe</span></button>
-        <button class="hbtn" id="btnRain" aria-pressed="false" title="Rain on the windows"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 9a3 3 0 0 1 .4-6A4 4 0 0 1 12 4a2.5 2.5 0 0 1 0 5z" fill="currentColor"/><path d="M5 11l-1 3M8 11l-1 3M11 11l-1 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="lbl">Rain</span></button>
+        <button class="hbtn" id="btnRain" aria-pressed="false" title="Rain sounds: tap to turn on or off"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 9a3 3 0 0 1 .4-6A4 4 0 0 1 12 4a2.5 2.5 0 0 1 0 5z" fill="currentColor"/><path d="M5 11l-1 3M8 11l-1 3M11 11l-1 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="lbl" id="rainLbl">Rain: off</span></button>
       </div>
     </div>
   </section>
@@ -402,6 +405,7 @@ h3.sec:first-child{margin-top:0}
         <div class="nm" id="pName">Scholar</div>
         <div class="ord" id="pOrder">Order of the Lantern</div>
         <button class="btn" id="pDress" type="button">Change my look</button>
+        <button class="btn" id="pBackup" type="button" title="Keep a copy of your progress, or move it to another device">Back up my progress</button>
       </div>
       <div class="familiar-spot">
         <div class="bubble" id="bubble" aria-live="polite"></div>
@@ -863,7 +867,7 @@ function showChapter(i,top=0){
   const leaf=$("#leaf");leaf.textContent="";
   leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
   const frag=document.createDocumentFragment();let first=true;DLG=NARRATED[BOOK.id]?{narr:NARRATED[BOOK.id],last:null,other:null}:null;
-  c.paras.forEach((t,k)=>{const cls=[];if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
+  c.paras.forEach((t,k)=>{const cls=[];if(BOOK.poems&&!BOOK.verse&&t.includes("\n")){frag.append(el("p",{class:"verse poem","data-i":k,text:t}));return}if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
   leaf.append(frag);
   leaf.append(el("div",{class:"endmark",text:i<BOOK.chapters.length-1?"Here ends “"+c.title+"”.":"Finis."}),el("div",{style:"text-align:center;margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Quiz me on this",onclick:startQuiz}),i<BOOK.chapters.length-1?el("button",{class:"btn",text:"Next part ›",onclick:()=>showChapter(i+1)}):null));
   const pages=$("#pages");
@@ -1145,13 +1149,34 @@ function runQuiz(body,quiz,upto,chTitle){
   };
   draw();
 }
+/* offline help: definitions + "Ask your AI" */
+const GLOSS={eleatic:"Eleatic: belonging to the school of philosophers from Elea, a Greek town in southern Italy (Parmenides, Zeno). They argued that change and motion are illusions and that reality is one, unchanging whole.",sophist:"Sophist: a paid teacher of rhetoric and 'virtue' in ancient Greece. Plato portrays them as clever arguers more interested in winning than in truth.",dialectic:"Dialectic: finding the truth through question and answer, testing ideas against each other (Socrates' method).",logos:"Logos: Greek for 'word', 'reason' or 'account'; the rational order behind things.",polis:"Polis: a Greek city-state such as Athens or Sparta, both the city and its community of citizens.",eudaimonia:"Eudaimonia: Greek for happiness or flourishing; living well and doing well, the goal of a good life for Aristotle.",stoic:"Stoic: a follower of the Stoic school (Zeno of Citium, Seneca, Epictetus, Marcus Aurelius): live by reason and virtue, and accept calmly what you cannot control.",stoics:"Stoics: followers of the Stoic school (Zeno of Citium, Seneca, Epictetus, Marcus Aurelius): live by reason and virtue, and accept calmly what you cannot control.",epicurean:"Epicurean: a follower of Epicurus, who taught that the good life is a calm pleasure: freedom from pain and fear, simple living and friendship.",peripatetic:"Peripatetic: a follower of Aristotle (his school walked about while teaching).",academy:"The Academy: Plato's school in Athens, founded around 387 BC.",lyceum:"The Lyceum: Aristotle's school in Athens.",forum:"The Forum: the main public square of Rome, centre of law courts, speeches and politics.",senate:"The Senate: Rome's council of leading men, who advised magistrates and guided policy.",consul:"Consul: one of the two highest officials of the Roman Republic, elected each year.",tribune:"Tribune (of the plebs): a Roman official elected to protect ordinary citizens, who could veto other officials.",patrician:"Patrician: a member of Rome's old noble families.",plebeian:"Plebeian: an ordinary Roman citizen, not of the patrician families.",exordium:"Exordium: the opening of a speech, meant to win the audience's goodwill.",peroration:"Peroration: the closing part of a speech, summing up and stirring the emotions.",trivium:"Trivium: the first three liberal arts of a medieval education: grammar, logic (dialectic) and rhetoric.",quadrivium:"Quadrivium: the four higher liberal arts: arithmetic, geometry, music and astronomy.",muses:"The Muses: nine Greek goddesses of poetry, music, history and the arts, called on by poets for inspiration.",fortune:"Fortune (Fortuna): the Roman goddess of luck, often shown turning a wheel that raises people up and casts them down.",providence:"Providence: God's wise care and plan for the world.",hades:"Hades: the Greek underworld where the dead go, and the god who rules it.",olympus:"Olympus: the mountain home of the Greek gods.",oracle:"Oracle: a shrine where a god was believed to answer questions through a priestess, like Apollo's at Delphi.",delphi:"Delphi: the site of Apollo's famous oracle in Greece.",tyrant:"Tyrant: in Greek usage, a ruler who seized power outside the law, whether cruel or not.",demagogue:"Demagogue: a popular leader who sways the crowd with emotion and flattery.",virtue:"Virtue: excellence of character (Greek areté, Latin virtus), such as courage, justice, wisdom and self-control.",principality:"Principality: a state ruled by a prince.",principalities:"Principalities: in Paul's letters, spiritual rulers or powers (Ephesians 6:12); in Machiavelli, states ruled by a prince."};
+const AIS={claude:["Claude","https://claude.ai/new?q="],chatgpt:["ChatGPT","https://chatgpt.com/?q="],gemini:["Gemini","https://gemini.google.com/app",1],perplexity:["Perplexity","https://www.perplexity.ai/search?q="],copilot:["Copilot","https://copilot.microsoft.com/?q="]};
+function aiPrompt(passage){return `I'm reading "${BOOK.title}" by ${BOOK.author} (${BOOK.chapters[CH].title}). Please explain this passage in plain modern English for a curious student: what it means, any difficult words or references, and how it fits the argument or story around it.\n\n"${passage.slice(0,1500)}"`}
+async function askYourAI(passage){const k=S.settings.ai||"claude";const[name,url,noPrefill]=AIS[k]||AIS.claude;const q=aiPrompt(passage);let copied=false;try{await navigator.clipboard.writeText(q);copied=true}catch(e){}
+  window.open(noPrefill?url:url+encodeURIComponent(q),"_blank","noopener");toast(noPrefill?(copied?"Question copied. Paste it into "+name+".":"Opening "+name+"."):"Opening "+name+" with your question.")}
+function offlineExplain(passage,body,ans){
+  ans.textContent="";const words=passage.trim().replace(/[^A-Za-z'\- ]/g," ").trim().split(/\s+/).filter(Boolean);
+  const def=el("div",{class:"defn"});ans.append(def);
+  const key=words.length&&words.length<=3?words.join(" ").toLowerCase().replace(/'s$/,""):"";
+  const hit=key&&(GLOSS[key]||GLOSS[key.replace(/s$/,"")]);
+  if(hit){def.append(el("b",{text:"Scholar's glossary. "}),hit)}
+  else if(key&&words.length===1){def.textContent="Looking it up…";
+    fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(key)).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{def.textContent="";const e=d[0];def.append(el("b",{text:e.word+(e.phonetic?" "+e.phonetic:"")}));(e.meanings||[]).slice(0,3).forEach(m=>def.append(el("div",{},el("i",{text:m.partOfSpeech+": "}),m.definitions[0].definition)))}).catch(st=>{def.textContent=st===404?"I couldn't find that word in the dictionary. Try asking your AI below.":"I couldn't reach the dictionary right now (are you offline?). Try asking your AI below."})}
+  else def.textContent=words.length>3?"For a whole passage, ask your AI below. To get a quick definition, select just one word.":"";
+  const sel=el("select",{"aria-label":"Which AI to ask",onchange:e=>{S.settings.ai=e.target.value;save();btn.textContent="Ask "+AIS[e.target.value][0]}});
+  for(const[k,[n]]of Object.entries(AIS))sel.append(el("option",{value:k,text:n}));sel.value=S.settings.ai||"claude";
+  const btn=el("button",{class:"btn primary",text:"Ask "+AIS[sel.value][0],onclick:()=>askYourAI(passage)});
+  body.append(el("div",{class:"qfoot askai"},el("label",{class:"small"},"Ask with ",sel),btn),el("p",{class:"small",style:"margin:6px 0 0;color:var(--ink-soft)",text:"Opens your own AI with the passage and a question already written in, so it doesn't cost anything here."}));
+  body.append(el("div",{class:"qfoot"},el("span"),el("button",{class:"btn",text:"Save to notebook",onclick:e=>{S.notes.unshift({id:uid(),book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle:BOOK.chapters[CH].title,quote:passage,text:def.textContent&&!/^(Looking|For a whole|I couldn't)/.test(def.textContent)?def.textContent:"",ts:Date.now()});day().notes++;renderNotes();renderQuests();save();e.target.disabled=true;e.target.textContent="Saved"}})));
+}
 async function askAbout(passage){
   const body=el("div",{});const head=el("div",{class:"thinking"});head.innerHTML=famSVG(S.familiar.kind);const status=el("div",{},el("span",{text:S.familiar.name+" is thinking it over"}),el("span",{class:"dots"}));head.append(status);
   body.append(el("blockquote",{style:"font-family:var(--font-read);font-style:italic;color:var(--ink-soft);border-left:3px solid var(--gold);padding-left:10px;margin:0 0 8px;max-height:140px;overflow:auto",text:passage}),head);
   const ans=el("div",{class:"answer"});body.append(ans);
   const ctrl=new AbortController();let cancelled=false;modal(S.familiar.name+" explains",body,()=>{cancelled=true;ctrl.abort()});
   const s=await sampler();
-  if(!s||aiDenied){head.remove();ans.textContent=s?"You chose not to let this page use Claude, so I can't explain passages this time. You can still copy it to your notebook.":"Explanations need this page open in Claude. You can still copy the passage into your notebook.";return}
+  if(!s||aiDenied){head.remove();offlineExplain(passage,body,ans);return}
   const ps=BOOK.chapters[CH].paras;
   try{
     const r=await s(`You are ${S.familiar.name}, a wise, warm ${FAMS[S.familiar.kind].toLowerCase()} familiar on a student's desk in a cozy scriptorium. The student is reading "${BOOK.title}" by ${BOOK.author} (${BOOK.chapters[CH].title}) and selected this passage:\n\n"""${passage}"""\n\nExplain it in plain modern English for a curious student: what it means, any difficult words or references, and how it fits the argument or story around it. Keep it under 170 words. A single light in-character touch is fine; no headings, no markdown.`,{signal:ctrl.signal,modelTier:"default",onText:({text})=>{head.remove();ans.textContent=text}});
@@ -1183,7 +1208,8 @@ function rain(on){
     const src=a.createBufferSource();src.buffer=buf;src.loop=true;const lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2400;const hp=a.createBiquadFilter();hp.type="highpass";hp.frequency.value=180;const g=a.createGain();g.gain.value=0;g.gain.linearRampToValueAtTime(.5,a.currentTime+1.5);src.connect(hp).connect(lp).connect(g).connect(a.destination);src.start();rainNode={src,g}}
   else if(!on&&rainNode){const{src,g}=rainNode;g.gain.linearRampToValueAtTime(0,a.currentTime+.8);setTimeout(()=>src.stop(),900);rainNode=null}
 }
-$("#btnRain").addEventListener("click",()=>{const on=!(S.settings.rain&&rainNode);S.settings.rain=on;$("#btnRain").setAttribute("aria-pressed",String(on));document.querySelectorAll("#wall .rain").forEach(g=>g.style.display=on?"inline":"none");rain(on);save()});
+function rainLabel(on){$("#rainLbl").textContent="Rain: "+(on?"on":"off");$("#btnRain").title=on?"Rain sounds are on. Tap to turn them off.":"Rain sounds are off. Tap to hear rain on the windows."}
+$("#btnRain").addEventListener("click",()=>{const on=!(S.settings.rain&&rainNode);S.settings.rain=on;$("#btnRain").setAttribute("aria-pressed",String(on));rainLabel(on);if(on)toast("Rain sounds on 🌧");document.querySelectorAll("#wall .rain").forEach(g=>g.style.display=on?"inline":"none");rain(on);save()});
 
 /* ================= back button ================= */
 let backArmed=0;
@@ -1197,13 +1223,26 @@ addEventListener("popstate",e=>{
 
 /* ================= wiring ================= */
 $("#btnLibrary").addEventListener("click",openLibrary);
+/* save backup: file + code (works anywhere, no account) */
+async function packSave(){const json=JSON.stringify(S);try{const cs=new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"));const buf=new Uint8Array(await new Response(cs).arrayBuffer());let b="";for(let i=0;i<buf.length;i+=8192)b+=String.fromCharCode(...buf.subarray(i,i+8192));return "LS1:"+btoa(b)}catch(e){return "LS0:"+btoa(unescape(encodeURIComponent(json)))}}
+async function unpackSave(code){code=code.trim();if(code.startsWith("{"))return JSON.parse(code);const[tag,b64]=[code.slice(0,4),code.slice(4).replace(/\s+/g,"")];const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));if(tag==="LS1:"){const ds=new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));return JSON.parse(await new Response(ds).text())}if(tag==="LS0:")return JSON.parse(decodeURIComponent(escape(String.fromCharCode(...bin))));throw new Error("bad code")}
+function restoreSave(data,box){if(!data||typeof data!=="object"||!data.profile||data.ink==null){box.textContent="That doesn't look like a Lantern Scriptorium save.";return}
+  box.textContent="";box.append(el("p",{text:`This save belongs to ${data.profile.name||"a scholar"} with ${data.ink} ink. Loading it replaces the progress on this device.`}),el("button",{class:"btn primary",text:"Yes, load this save",onclick:()=>{S=merge(data);flush();closeModal();renderAll();openBook(S.lastBook||"republic",true);chime();toast("Welcome back! Your progress is restored.",true)}}))}
+function openBackup(){const box=el("div",{class:"small",style:"margin-top:10px"});const ta=el("textarea",{rows:"3",style:"width:100%;font:12px monospace",placeholder:"Paste a save code here"});const file=el("input",{type:"file",accept:".json,.txt,application/json",hidden:true,onchange:async e=>{const f=e.target.files[0];if(!f)return;try{restoreSave(await unpackSave(await f.text()),box)}catch(err){box.textContent="I couldn't read that file."}}});
+  const body=el("div",{},el("p",{text:"Your progress is saved in this browser. Make a backup so you never lose it, or to move to another phone or computer."}),
+    el("div",{class:"qfoot",style:"gap:8px;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Download save file",onclick:async()=>{const a=el("a",{href:URL.createObjectURL(new Blob([await packSave()],{type:"text/plain"})),download:"lantern-scriptorium-save-"+today()+".txt"});document.body.append(a);a.click();a.remove();S.lastBackup=Date.now();save();toast("Save file downloaded. Keep it somewhere safe!",true)}}),
+      el("button",{class:"btn",text:"Copy save code",onclick:async()=>{const c=await packSave();ta.value=c;try{await navigator.clipboard.writeText(c);toast("Save code copied. Paste it somewhere safe, like a note to yourself.")}catch(e){ta.select();toast("Here's your code: copy it from the box.")}S.lastBackup=Date.now();save()}})),
+    el("h4",{text:"Load a save",style:"margin:16px 0 6px"}),
+    el("div",{class:"qfoot",style:"gap:8px;flex-wrap:wrap"},el("button",{class:"btn",text:"Open a save file",onclick:()=>file.click()}),el("button",{class:"btn",text:"Use pasted code",onclick:async()=>{try{restoreSave(await unpackSave(ta.value),box)}catch(e){box.textContent="That code didn't work. Check it was copied whole."}}})),ta,file,box);
+  modal("Back up my progress",body)}
+$("#pBackup").addEventListener("click",openBackup);
 $("#btnWardrobe").addEventListener("click",openWardrobe);$("#pDress").addEventListener("click",openWardrobe);
 $("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("click",pet);
 
 function renderAll(){
   document.documentElement.style.setProperty("--read-size",(S.settings.readSize||20)+"px");
   renderHud();renderGoal();renderPortrait();renderFamiliar();renderTrinkets();renderQuests();drawCandle(1);
-  $("#btnRain").setAttribute("aria-pressed","false");S.settings.rain=false;drawWall();greet();
+  $("#btnRain").setAttribute("aria-pressed","false");S.settings.rain=false;rainLabel(false);drawWall();greet();
 }
 (async function boot(){
   const saved=lsGet("lantern-save");try{if(saved)S=merge(JSON.parse(saved))}catch{}
