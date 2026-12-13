@@ -270,6 +270,9 @@ h3.sec:first-child{margin-top:0}
 .bookrow[aria-pressed="true"]{border-color:var(--rubric);box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 35%,transparent)}
 .bookrow .pxs{position:relative;flex:none;width:18px;height:48px}
 .bookrow .bt{display:flex;flex-direction:column;min-width:0}.bookrow b{font-family:var(--font-head);font-weight:400;font-size:16px;line-height:1.15}.bookrow i{font-size:12.5px;color:var(--ink-soft)}
+.libsearch{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:9px 12px;margin:0 0 8px;border-radius:8px;border:1px solid var(--vellum-edge);background:var(--paper);color:var(--ink)}.libsearch:focus{outline:2px solid var(--verdigris);outline-offset:1px}
+.findhit{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--vellum-edge);padding:8px 4px;color:var(--ink);font-family:var(--font-read);font-size:15.5px}.findhit small{display:block;font-family:var(--font-ui);font-size:12px;color:var(--ink-faint)}.findhit mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;border-radius:2px}
+.leaf p.flash{animation:flashp 2.6s ease-out}@keyframes flashp{0%,35%{background:color-mix(in srgb,var(--gold) 30%,transparent)}100%{background:transparent}}
 .libtop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}.libview{display:flex;gap:4px;padding:4px 0 8px}
 .spine.add{background:repeating-linear-gradient(45deg,var(--vellum-edge) 0 6px,transparent 6px 12px);color:var(--ink);border:2px dashed var(--ink-faint)}
 .shelftabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 2px 8px}
@@ -480,6 +483,7 @@ h3.sec:first-child{margin-top:0}
         <button class="btn small" id="prevCh" title="Previous chapter" aria-label="Previous chapter">‹</button>
         <select id="chSel" aria-label="Chapter"></select>
         <button class="btn small" id="nextCh" title="Next chapter" aria-label="Next chapter">›</button>
+        <button class="btn small" id="findBtn" title="Search this book" aria-label="Search this book">⌕</button>
         <button class="btn small" id="fontDown" aria-label="Smaller text">A−</button>
         <button class="btn small" id="fontUp" aria-label="Larger text">A+</button>
         <button class="btn primary small" id="quizBtn">Quiz me</button>
@@ -827,11 +831,15 @@ function openLibrary(){
   const tabs=el("div",{class:"shelftabs",role:"group","aria-label":"Subjects"});
   const drawTabs=()=>{tabs.textContent="";shelves.forEach(n=>tabs.append(el("button",{class:"pill","aria-pressed":String(n===room),text:n,onclick:()=>{room=n;const f=CATALOG.find(c=>inShelf(c,n));if(f&&!inShelf(CATALOG.find(c=>c.id===picked)||{},n))picked=f.id;drawTabs();draw()}})))};
   drawTabs();
-  const draw=()=>{shelf.textContent="";shelf.classList.toggle("asList",S.settings.libList===true);CATALOG.forEach((b,i)=>{if(!inShelf(b,room))return;const seed=seedOf(b.id),col=b.upload?"#8a7a62":SPINE_COLORS[(seed>>>3)%SPINE_COLORS.length],isP=b.id===picked;const pr=S.progress[b.id],dn=pr?Object.keys(pr.done||{}).length:0;
-      if(S.settings.libList===true){const it=el("button",{class:"bookrow","aria-pressed":String(isP),onclick:()=>{picked=b.id;draw()}});it.innerHTML=spineSVG(seed,col,9,24);it.append(el("span",{class:"bt"},el("b",{text:b.title}),el("i",{text:b.author+(dn?` · ${dn}/${b.chapters} parts`:"")})));shelf.append(it);return}
+  let q="";const norm=t=>(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+  const hit=b=>{if(!q)return true;const hay=norm([b.title,b.author,b.translator,b.shelf,(b.tags||[]).join(" "),b.blurb,b.year].join(" "));return norm(q).split(/\s+/).every(w=>hay.includes(w))};
+  const search=el("input",{type:"search",class:"libsearch",placeholder:"Search books, authors or subjects…","aria-label":"Search the library",oninput:e=>{q=e.target.value.trim();const m=CATALOG.filter(hit);if(q&&m.length&&!m.some(c=>c.id===picked))picked=m[0].id;draw()}});
+  const draw=()=>{shelf.textContent="";const listMode=S.settings.libList===true||!!q;shelf.classList.toggle("asList",listMode);tabs.style.display=q?"none":"";let shown=0;CATALOG.forEach((b,i)=>{if(q?!hit(b):!inShelf(b,room))return;shown++;const seed=seedOf(b.id),col=b.upload?"#8a7a62":SPINE_COLORS[(seed>>>3)%SPINE_COLORS.length],isP=b.id===picked;const pr=S.progress[b.id],dn=pr?Object.keys(pr.done||{}).length:0;
+      if(listMode){const it=el("button",{class:"bookrow","aria-pressed":String(isP),onclick:()=>{picked=b.id;draw()}});it.innerHTML=spineSVG(seed,col,9,24);it.append(el("span",{class:"bt"},el("b",{text:b.title}),el("i",{text:b.author+(dn?` · ${dn}/${b.chapters} parts`:"")})));shelf.append(it);return}
       const H=Math.min(62,48+Math.round((b.chars||300000)/1e6*6)+(seed%3)*2),W=18;const sp=el("button",{class:"spine px","aria-pressed":String(isP),title:b.title,"aria-label":b.title,onclick:()=>{picked=b.id;draw()}});sp.innerHTML=spineSVG(seed,col,W,H);sp.style.height=H*3+"px";sp.append(el("span",{class:"st",text:shortTitle(b.title)}));
       if(isP){for(let k=0;k<3;k++)sp.append(el("i",{class:"spk"+k}))}shelf.append(sp)});
-    shelf.append(el("button",{class:"spine add",title:"Add your own text",onclick:()=>$("#fileIn").click(),style:"height:150px"},el("span",{class:"st",text:"+ Add your own"})));
+    if(q&&!shown)shelf.append(el("p",{class:"small",style:"padding:8px;color:var(--ink-soft)",text:`No books match “${q}”. Try an author's surname or a subject like History.`}));
+    if(!q)shelf.append(el("button",{class:"spine add",title:"Add your own text",onclick:()=>$("#fileIn").click(),style:"height:150px"},el("span",{class:"st",text:"+ Add your own"})));
     if(!S.settings.libList)requestAnimationFrame(()=>{const sel=shelf.querySelector('.spine[aria-pressed="true"]');if(sel)sel.scrollIntoView({block:"nearest",inline:"center"})});
     const b=CATALOG.find(c=>c.id===picked)||CATALOG[0];card.textContent="";if(!b)return;
     const p=S.progress[b.id];const done=p?Object.keys(p.done||{}).length:0;
@@ -842,7 +850,7 @@ function openLibrary(){
   const up=el("div",{class:"uploader"});up.innerHTML=`<b>Bring your own text.</b> Add a book you own or a public-domain text as a .txt, .md or .pdf file. It is read and kept in this browser only, and chapters are found automatically.`;
   up.append(el("div",{style:"margin-top:8px"},el("button",{class:"btn",text:"Choose a file…",onclick:()=>$("#fileIn").click()})));
   const view=el("div",{class:"libview",role:"group","aria-label":"How to show the books"},...[["shelf","▥ Shelf"],["list","☰ List"]].map(([k,t])=>el("button",{class:"pill","aria-pressed":String((k==="list")===(S.settings.libList===true)),text:t,onclick:e=>{S.settings.libList=k==="list";save();view.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===e.currentTarget)));draw()}})));
-  modal("The Library",el("div",{},el("div",{class:"libtop"},tabs,view),shelf,card,up));
+  modal("The Library",el("div",{},search,el("div",{class:"libtop"},tabs,view),shelf,card,up));
 }
 
 /* uploads: IndexedDB, kept in this browser */
@@ -1253,6 +1261,16 @@ async function askAbout(passage){
     body.append(el("div",{class:"qfoot"},el("span"),el("button",{class:"btn primary",text:"Save to notebook",onclick:e=>{S.notes.unshift({id:uid(),book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle:BOOK.chapters[CH].title,quote:passage,text:S.familiar.name+" explains: "+r.text,ts:Date.now()});day().notes++;renderNotes();renderQuests();save();e.target.disabled=true;e.target.textContent="Saved"}})));
   }catch(e){if(cancelled)return;head.remove();if(e?.code==="not_granted")aiDenied=true;ans.textContent=e?.text||(e?.code==="rate_limited"?S.familiar.name+" needs a short rest. Try again in a minute.":"Something went wrong while asking. Try again.")}
 }
+/* search inside the open book */
+function openFind(){if(!BOOK)return;const out=el("div",{});const inp=el("input",{type:"search",class:"libsearch",placeholder:"Find a word or phrase in "+BOOK.title+"…","aria-label":"Search this book"});
+  const esc2=t=>t.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+  const run=()=>{const q=inp.value.trim();out.textContent="";if(q.length<2)return;const ql=q.toLowerCase();let n=0;const hits=[];
+    BOOK.chapters.forEach((c,ci)=>c.paras.forEach((t,pi)=>{const k=t.toLowerCase().indexOf(ql);if(k>=0){n++;if(hits.length<60)hits.push([ci,pi,t,k])}}));
+    out.append(el("p",{class:"small",style:"margin:4px 0 8px;color:var(--ink-soft)",text:n?`${n} place${n>1?"s":""} found${n>60?" (showing the first 60)":""}`:"Not found in this book."}));
+    hits.forEach(([ci,pi,t,k])=>{const a=Math.max(0,k-60);const b=el("button",{class:"findhit",onclick:()=>{closeModal();setView("read");showChapter(ci,pi);setTimeout(()=>{const pe=$("#leaf").querySelector(`p[data-i="${pi}"]`);if(pe){pe.classList.add("flash");pe.scrollIntoView({block:"center"})}},300)}});b.innerHTML=(a?"…":"")+esc2(t.slice(a,k))+"<mark>"+esc2(t.slice(k,k+q.length))+"</mark>"+esc2(t.slice(k+q.length,k+q.length+80))+"…";b.prepend(el("small",{text:BOOK.chapters[ci].title}));out.append(b)})};
+  let tm;inp.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(run,200)});
+  modal("Search this book",el("div",{},inp,out));setTimeout(()=>inp.focus(),50)}
+$("#findBtn").addEventListener("click",openFind);
 $("#quizBtn").addEventListener("click",startQuiz);$("#quizBtn2").addEventListener("click",()=>{setView("read");startQuiz()});
 
 /* ================= candle focus timer ================= */
