@@ -84,7 +84,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .crest{background:color-mix(in srgb,var(--vellum) 92%,transparent);border:1px solid var(--vellum-edge);border-radius:6px;padding:8px 12px;box-shadow:0 2px 8px var(--shadow);min-width:0;max-width:340px}
 .crest .who{font-family:var(--font-display);font-size:20px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .crest .rank{font-size:13px;color:var(--ink-soft);letter-spacing:.04em}
-.ranklink{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--ink-soft) 50%,transparent);text-underline-offset:3px}.ranklink::after{content:" ▸";opacity:.6}#hudInkBar{cursor:pointer}
+.ranklink{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;display:block;background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--ink-soft) 50%,transparent);text-underline-offset:3px}.ranklink::after{content:" ▸";opacity:.6}#hudInkBar{cursor:pointer}
 .ranks{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ranks li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;border:1px solid var(--vellum-edge);border-radius:8px}
 .ranks li.now{border-color:var(--rubric);box-shadow:0 0 0 2px color-mix(in srgb,var(--rubric) 30%,transparent);background:color-mix(in srgb,var(--gold-hi) 14%,transparent)}.ranks li.locked{opacity:.62}.ranks li.locked .ricon{filter:saturate(.7)}
 .ranks li{grid-template-columns:56px minmax(0,1fr)!important}.ricwrap{display:block;margin:0 auto 4px;width:48px;height:48px;position:relative}.ricon{width:48px;height:48px;image-rendering:pixelated;display:block}.ranks li.now .ricwrap{animation:sprBob 1.6s steps(2) infinite}.ranks li.now .ricwrap::after{content:"";position:absolute;inset:-4px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,170,.45),transparent 70%);z-index:-1}
@@ -632,7 +632,7 @@ const starTxt=i=>i.top?"★"+(i.stars>1?"×"+i.stars:""):"★".repeat(i.stars)+"
 function renderHud(){
   const si=starInfo(S.ink),r=si.r,nxtRank=RANKS[r+1];
   $("#hudName").textContent=S.profile.name;
-  $("#hudRank").textContent=RANKS[r][1]+" "+starTxt(si)+" · Level "+(r+1);
+  $("#hudRank").textContent=RANKS[r][1]+" "+starTxt(si)+" · Lv "+(r+1);$("#hudRank").title="Level "+(r+1)+": tap to see all the ranks";
   $("#hudInk").style.width=Math.min(100,(S.ink-si.from)/(si.to-si.from)*100)+"%";
   $("#hudInkTxt").textContent=S.ink.toLocaleString()+" ink";
   const left=si.to-S.ink;$("#hudNext").textContent=si.stars<3||si.top?left+" to next star":left+" to "+nxtRank[1];
@@ -786,7 +786,10 @@ function pet(){
   say(`<b>${famName()}</b> · ${lines[S.familiar.affection%lines.length]}`,0);
 }
 function renderFamiliar(){$("#famSvg").innerHTML=famSVG(S.familiar.kind);$("#quizBtn").textContent="Quiz me";$("#selAsk").textContent="Ask "+S.familiar.name;$("#familiarBtn").title="Pet "+S.familiar.name}
-function renderPortrait(){$("#portraitSvg").innerHTML=scholarSVG(S.profile);$("#pName").textContent=S.profile.name;$("#pOrder").textContent=(ORDERS[S.profile.order]||ORDERS.lantern).name}
+/* highlights follow the player's Order, toned for the warm dark gilt look */
+const ORDER_ACCENT={lantern:["#b97a24","#d39a3e","#1c1208"],moth:["#7d5288","#9a6aa6","#fbf0ff"],oak:["#4a7342","#5f8f55","#f4f0e0"],tide:["#3c6a88","#4f82a3","#f2f6f8"]};
+function applyOrder(){const a=ORDER_ACCENT[S.profile.order]||ORDER_ACCENT.lantern,r=document.documentElement.style;r.setProperty("--verdigris",a[0]);r.setProperty("--verdigris-hi",a[1]);r.setProperty("--on-accent",a[2])}
+function renderPortrait(){applyOrder();$("#portraitSvg").innerHTML=scholarSVG(S.profile);$("#pName").textContent=S.profile.name;$("#pOrder").textContent=(ORDERS[S.profile.order]||ORDERS.lantern).name}
 
 /* ================= library ================= */
 let CATALOG=[];const bookCache={};
