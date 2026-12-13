@@ -7,7 +7,89 @@
 "blurb": "A Danish prince, a ghost, and a revenge he cannot bring himself to take.",
 "chapters": 20,
 "chars": 169736,
-"shelf": "Epics & Plays"
+"shelf": "Epics & Plays",
+"contents": [
+[
+"Act I, Scene I · Elsinore. A platform before the Castle",
+0
+],
+[
+"Act I, Scene II · Elsinore. A room of state in the Castle",
+1
+],
+[
+"Act I, Scene III · A room in Polonius's house",
+2
+],
+[
+"Act I, Scene IV · The platform",
+3
+],
+[
+"Act I, Scene V · A more remote part of the Castle",
+4
+],
+[
+"Act II, Scene I · A room in Polonius's house",
+5
+],
+[
+"Act II, Scene II · A room in the Castle",
+6
+],
+[
+"Act III, Scene I · A room in the Castle",
+7
+],
+[
+"Act III, Scene II · A hall in the Castle",
+8
+],
+[
+"Act III, Scene III · A room in the Castle",
+9
+],
+[
+"Act III, Scene IV · Another room in the castle",
+10
+],
+[
+"Act IV, Scene I · A room in the Castle",
+11
+],
+[
+"Act IV, Scene II · Another room in the Castle",
+12
+],
+[
+"Act IV, Scene III · Another room in the Castle",
+13
+],
+[
+"Act IV, Scene IV · A plain in Denmark",
+14
+],
+[
+"Act IV, Scene V · Elsinore. A room in the Castle",
+15
+],
+[
+"Act IV, Scene VI · Another room in the Castle",
+16
+],
+[
+"Act IV, Scene VII · Another room in the Castle",
+17
+],
+[
+"Act V, Scene I · A churchyard",
+18
+],
+[
+"Act V, Scene II · A hall in the Castle",
+19
+]
+]
 },
 {
 "id": "paradise-lost",
@@ -70,6 +152,20 @@
 "chars": 207546,
 "tags": [
 "Red Rising's Roots"
+],
+"contents": [
+[
+"Oedipus the King",
+0
+],
+[
+"Oedipus at Colonus",
+2
+],
+[
+"Antigone",
+4
+]
 ]
 },
 {
@@ -95,7 +191,77 @@
 "translator": "Henry Wadsworth Longfellow",
 "shelf": "Epics & Plays",
 "chapters": 17,
-"chars": 205837
+"chars": 205837,
+"contents": [
+[
+"Canto I – Canto II",
+0
+],
+[
+"Canto III – Canto IV",
+1
+],
+[
+"Canto V – Canto VI",
+2
+],
+[
+"Canto VII – Canto VIII",
+3
+],
+[
+"Canto IX – Canto X",
+4
+],
+[
+"Canto XI – Canto XII",
+5
+],
+[
+"Canto XIII – Canto XIV",
+6
+],
+[
+"Canto XV – Canto XVI",
+7
+],
+[
+"Canto XVII – Canto XVIII",
+8
+],
+[
+"Canto XIX – Canto XX",
+9
+],
+[
+"Canto XXI – Canto XXII",
+10
+],
+[
+"Canto XXIII – Canto XXIV",
+11
+],
+[
+"Canto XXV – Canto XXVI",
+12
+],
+[
+"Canto XXVII – Canto XXVIII",
+13
+],
+[
+"Canto XXIX – Canto XXX",
+14
+],
+[
+"Canto XXXI – Canto XXXII",
+15
+],
+[
+"Canto XXXIII – Canto XXXIV",
+16
+]
+]
 },
 {
 "id": "beowulf",
@@ -106,7 +272,93 @@
 "translator": "J. Lesslie Hall",
 "shelf": "Epics & Plays",
 "chapters": 21,
-"chars": 178804
+"chars": 178804,
+"contents": [
+[
+"Fitts I – III",
+0
+],
+[
+"Fitts IV – V",
+1
+],
+[
+"Fitts VI – VII",
+2
+],
+[
+"Fitts VIII – X",
+3
+],
+[
+"Fitts XI – XII",
+4
+],
+[
+"Fitts XIII – XIV",
+5
+],
+[
+"Fitts XV – XVI",
+6
+],
+[
+"Fitts XVII – XVIII",
+7
+],
+[
+"Fitts XIX – XX",
+8
+],
+[
+"Fitts XXI – XXII",
+9
+],
+[
+"Fitts XXIII – XXIV",
+10
+],
+[
+"Fitts XXV – XXVI",
+11
+],
+[
+"Fitts XXVII – XXVIII",
+12
+],
+[
+"Fitts XXIX – XXX",
+13
+],
+[
+"Fitts XXXI – XXXII",
+14
+],
+[
+"Fitts XXXIII – XXXIV",
+15
+],
+[
+"Fitt XXXV",
+16
+],
+[
+"Fitts XXXVI – XXXVII",
+17
+],
+[
+"Fitts XXXVIII – XXXIX",
+18
+],
+[
+"Fitts XL – XLI",
+19
+],
+[
+"Fitts XLII – XLIII",
+20
+]
+]
 },
 {
 "id": "roland",
@@ -117,7 +369,89 @@
 "translator": "Charles Scott Moncrieff",
 "shelf": "Epics & Plays",
 "chapters": 20,
-"chars": 180509
+"chars": 180509,
+"contents": [
+[
+"Laisses I – XIV",
+0
+],
+[
+"Laisses XV – XXXI",
+1
+],
+[
+"Laisses XXXII – XLVII",
+2
+],
+[
+"Laisses XLVIII – LXV",
+3
+],
+[
+"Laisses LXVI – LXXIX",
+4
+],
+[
+"Laisses LXXX – XCIV",
+5
+],
+[
+"Laisses XCV – CX",
+6
+],
+[
+"Laisses CXI – CXXV",
+7
+],
+[
+"Laisses CXXVI – CXXXVIII",
+8
+],
+[
+"Laisses CXXXIX – CLII",
+9
+],
+[
+"Laisses CLIII – CLXVII",
+10
+],
+[
+"Laisses CLXVIII – CLXXX",
+11
+],
+[
+"Laisses CLXXXI – CXCIII",
+12
+],
+[
+"Laisses CXCIV – CCVI",
+13
+],
+[
+"Laisses CCVII – CCXXV",
+14
+],
+[
+"Laisses CCXXVI – CCXXXVII",
+15
+],
+[
+"Laisses CCXXXVIII – CCLIII",
+16
+],
+[
+"Laisses CCLIV – CCLXVIII",
+17
+],
+[
+"Laisses CCLXIX – CCLXXXV",
+18
+],
+[
+"Laisses CCLXXXVI – CCXCI",
+19
+]
+]
 },
 {
 "id": "republic",
@@ -140,7 +474,57 @@
 "blurb": "Private notes of a Roman emperor on patience, duty and the shortness of life.",
 "chapters": 12,
 "chars": 313959,
-"shelf": "Philosophy"
+"shelf": "Philosophy",
+"contents": [
+[
+"The First Book",
+0
+],
+[
+"The Second Book",
+1
+],
+[
+"The Third Book",
+2
+],
+[
+"The Fourth Book",
+3
+],
+[
+"The Fifth Book",
+4
+],
+[
+"The Sixth Book",
+5
+],
+[
+"The Seventh Book",
+6
+],
+[
+"The Eighth Book",
+7
+],
+[
+"The Ninth Book",
+8
+],
+[
+"The Tenth Book",
+9
+],
+[
+"The Eleventh Book",
+10
+],
+[
+"The Twelfth Book",
+11
+]
+]
 },
 {
 "id": "walden",
@@ -150,7 +534,85 @@
 "blurb": "Two years in a cabin by a pond, and what living simply taught him.",
 "chapters": 19,
 "chars": 630344,
-"shelf": "Philosophy"
+"shelf": "Philosophy",
+"contents": [
+[
+"Economy",
+0
+],
+[
+"Where I Lived, and What I Lived For",
+1
+],
+[
+"Reading",
+2
+],
+[
+"Sounds",
+3
+],
+[
+"Solitude",
+4
+],
+[
+"Visitors",
+5
+],
+[
+"The Bean-Field",
+6
+],
+[
+"The Village",
+7
+],
+[
+"The Ponds",
+8
+],
+[
+"Baker Farm",
+9
+],
+[
+"Higher Laws",
+10
+],
+[
+"Brute Neighbors",
+11
+],
+[
+"House-Warming",
+12
+],
+[
+"Former Inhabitants and Winter Visitors",
+13
+],
+[
+"Winter Animals",
+14
+],
+[
+"The Pond in Winter",
+15
+],
+[
+"Spring",
+16
+],
+[
+"Conclusion",
+17
+],
+[
+"On the Duty of Civil Disobedience",
+18
+]
+]
 },
 {
 "id": "apology",
@@ -205,7 +667,33 @@
 "translator": "Thomas W. Higginson",
 "shelf": "Philosophy",
 "chapters": 6,
-"chars": 38178
+"chars": 38178,
+"contents": [
+[
+"Sayings I – X",
+0
+],
+[
+"Sayings XI – XXIV",
+1
+],
+[
+"Sayings XXV – XXXI",
+2
+],
+[
+"Sayings XXXII – XXXIV",
+3
+],
+[
+"Sayings XXXV – XLVIII",
+4
+],
+[
+"Sayings XLIX – LI",
+5
+]
+]
 },
 {
 "id": "lucretius",
@@ -248,7 +736,125 @@
 "blurb": "Why people give up some freedom to a strong state, to escape a war of all against all.",
 "shelf": "Philosophy",
 "chapters": 33,
-"chars": 1189130
+"chars": 1189130,
+"contents": [
+[
+"Chapter I. Of Sense – Chapter III. Of the Consequence or Trayne of Imaginations",
+0
+],
+[
+"Chapter IV. Of Speech – Chapter V. Of Reason, and Science",
+1
+],
+[
+"Chapter VI. Of the Interiour Beginnings of Voluntary Motions",
+2
+],
+[
+"Chapter VII. Of the Ends or Resolutions of Discourse – Chapter VIII. Of the Vertues Commonly Called Intellectual",
+3
+],
+[
+"Chapter IX. Of the Severall Subjects of Knowledge – Chapter X. Of Power, Worth, Dignity, Honour and Worthiness",
+4
+],
+[
+"Chapter XI. Of the Difference of Manners – Chapter XII. Of Religion",
+5
+],
+[
+"Chapter XIII. Of the Naturall Condition of Mankind – Chapter XIV. Of the First and Second Naturall Lawes, and of Contracts",
+6
+],
+[
+"Chapter XV. Of Other Lawes of Nature",
+7
+],
+[
+"Chapter XVI. Of Persons, Authors, and Things Personated – Chapter XVIII. Of the Rights of Soveraignes by Institution",
+8
+],
+[
+"Chapter XIX. Of the Severall Kinds of Common-Wealth by Institution",
+9
+],
+[
+"Chapter XX. Of Dominion Paternall and Despoticall – Chapter XXI. Of the Liberty of Subjects",
+10
+],
+[
+"Chapter XXII. Of Systemes Subject, Politicall, and Private",
+11
+],
+[
+"Chapter XXIII. Of the Publique Ministers of Soveraign Power – Chapter XXIV. Of the Nutrition, and Procreation of a Common-Wealth",
+12
+],
+[
+"Chapter XXV. Of Counsell – Chapter XXVI. Of Civill Lawes",
+13
+],
+[
+"Chapter XXVII. Of Crimes, Excuses, and Extenuations",
+15
+],
+[
+"Chapter XXVIII. Of Punishments, and Rewards – Chapter XXIX. Of Those Things That Weaken, or Tend to the Dissolution of",
+16
+],
+[
+"Chapter XXX. Of the Office of the Soveraign Representative",
+17
+],
+[
+"Chapter XXXI. Of the Kingdome of God by Nature",
+18
+],
+[
+"Chapter XXXII. Of the Principles of Christian Politiques – Chapter XXXIII. Of the Number, Antiquity, Scope, Authority",
+19
+],
+[
+"Chapter XXXIV. Of the Signification of Spirit, Angel, and Inspiration in",
+20
+],
+[
+"Chapter XXXV. Of the Signification in Scripture of Kingdome of God, of – Chapter XXXVI. Of the Word of God, and of Prophets",
+21
+],
+[
+"Chapter XXXVII. Of Miracles, and Their Use – Chapter XXXVIII. Of the Signification in Scripture of Eternall Life",
+22
+],
+[
+"Chapter XXXIX. Of the Signification in Scripture of the Word Church",
+23
+],
+[
+"Chapter XLI. Of the Office of Our Blessed Saviour – Chapter XLII. Of Power Ecclesiasticall",
+24
+],
+[
+"Chapter XLIII. Of What Is Necessary for a Mans Reception Into the",
+28
+],
+[
+"Chapter XLIV. Of Spirituall Darknesse from Misinterpretation of",
+29
+],
+[
+"Chapter XLV. Of Daemonology, and Other Reliques of the Religion of the",
+30
+],
+[
+"Chapter XLVI. Of Darknesse from Vain Philosophy, and Fabulous Traditions",
+31
+],
+[
+"Chapter XLVII. Of the Benefit That Proceedeth from Such Darknesse",
+32
+]
+]
 },
 {
 "id": "new-atlantis",
@@ -269,7 +875,45 @@
 "translator": "James Legge",
 "shelf": "Philosophy",
 "chapters": 10,
-"chars": 160077
+"chars": 160077,
+"contents": [
+[
+"Books I – III",
+0
+],
+[
+"Books IV – V",
+1
+],
+[
+"Books VI – VII",
+2
+],
+[
+"Books VIII – IX",
+3
+],
+[
+"Books X – XI",
+4
+],
+[
+"Books XII – XIII",
+5
+],
+[
+"Books XV – XVI",
+7
+],
+[
+"Books XVII – XVIII",
+8
+],
+[
+"Books XIX – XX",
+9
+]
+]
 },
 {
 "id": "origin-of-species",
@@ -279,7 +923,61 @@
 "blurb": "Darwin's 'one long argument' for evolution by natural selection.",
 "shelf": "Philosophy",
 "chapters": 24,
-"chars": 891824
+"chars": 891824,
+"contents": [
+[
+"Variation Under Domestication",
+1
+],
+[
+"Variation Under Nature",
+3
+],
+[
+"Struggle for Existence",
+4
+],
+[
+"Laws of Variation",
+7
+],
+[
+"Difficulties on Theory",
+9
+],
+[
+"Instinct",
+11
+],
+[
+"Hybridism",
+13
+],
+[
+"On the Imperfection of the Geological Record",
+15
+],
+[
+"On the Geological Succession of Organic Beings",
+16
+],
+[
+"Geographical Distribution",
+18
+],
+[
+"GEOGRAPHICAL DISTRIBUTION--continued",
+20
+],
+[
+"Mutual Affinities of Organic Beings: Morphology",
+21
+],
+[
+"Recapitulation and Conclusion",
+23
+]
+]
 },
 {
 "id": "bible-ot",
@@ -289,7 +987,249 @@
 "blurb": "Genesis to Malachi: creation, the patriarchs, the law, the prophets, the Psalms and Daniel.",
 "shelf": "Religion",
 "chapters": 98,
-"chars": 3294091
+"chars": 3294091,
+"contents": [
+[
+"Genesis 1–13",
+0
+],
+[
+"Genesis 14–24",
+1
+],
+[
+"Genesis 25–32",
+2
+],
+[
+"Genesis 33–42",
+3
+],
+[
+"Genesis 43–50",
+4
+],
+[
+"Exodus 1–10",
+5
+],
+[
+"Exodus 11–20",
+6
+],
+[
+"Exodus 21–29",
+7
+],
+[
+"Exodus 30–38",
+8
+],
+[
+"Exodus 39–40",
+9
+],
+[
+"Leviticus 1–10",
+10
+],
+[
+"Leviticus 11–17",
+11
+],
+[
+"Leviticus 18–26",
+12
+],
+[
+"Leviticus 27",
+13
+],
+[
+"Numbers 1–7",
+14
+],
+[
+"Numbers 8–16",
+15
+],
+[
+"Numbers 17–26",
+16
+],
+[
+"Numbers 27–35",
+17
+],
+[
+"Numbers 36",
+18
+],
+[
+"Deuteronomy 1–8",
+19
+],
+[
+"Deuteronomy 9–18",
+20
+],
+[
+"Deuteronomy 19–28",
+21
+],
+[
+"Deuteronomy 29–34",
+22
+],
+[
+"Joshua 1–10",
+23
+],
+[
+"Joshua 11–21",
+24
+],
+[
+"Joshua 22–24",
+25
+],
+[
+"Judges 1–9",
+26
+],
+[
+"Judges 10–19",
+27
+],
+[
+"Judges 20–21",
+28
+],
+[
+"Ruth 1–4",
+29
+],
+[
+"1 Samuel 1–11",
+30
+],
+[
+"1 Samuel 12–19",
+31
+],
+[
+"1 Samuel 21–30",
+32
+],
+[
+"1 Samuel 31",
+33
+],
+[
+"2 Samuel 1–11",
+34
+],
+[
+"2 Samuel 12–18",
+35
+],
+[
+"2 Samuel 20–24",
+36
+],
+[
+"1 Kings 1–7",
+37
+],
+[
+"1 Kings 8–14",
+38
+],
+[
+"1 Kings 15–22",
+39
+],
+[
+"2 Kings 1–9",
+40
+],
+[
+"2 Kings 10–18",
+41
+],
+[
+"2 Kings 19–25",
+42
+],
+[
+"1 Chronicles 1–9",
+43
+],
+[
+"1 Chronicles 10–21",
+44
+],
+[
+"1 Chronicles 22–29",
+45
+],
+[
+"2 Chronicles 1–11",
+46
+],
+[
+"2 Chronicles 12–23",
+47
+],
+[
+"2 Chronicles 24–32",
+48
+],
+[
+"2 Chronicles 33–36",
+49
+],
+[
+"Ezra 1–10",
+50
+],
+[
+"Nehemiah 1–10",
+51
+],
+[
+"Nehemiah 11–13",
+52
+],
+[
+"Esther 1–10",
+53
+],
+[
+"Job 1–18",
+54
+],
+[
+"Job 19–36",
+55
+],
+[
+"Job 37–42",
+56
+],
+[
+"Psalms 1–31",
+57
+],
+[
+"Psalms 32–55",
+58
+],
+[
+"Psalms 56–78",
+59
+]
+]
 },
 {
 "id": "bible-nt",
@@ -299,7 +1239,209 @@
 "blurb": "The Gospels, Acts, Paul's letters (Romans, Ephesians, Colossians on 'principalities and powers') and Revelation.",
 "shelf": "Religion",
 "chapters": 50,
-"chars": 984814
+"chars": 984814,
+"contents": [
+[
+"Matthew 1–9",
+0
+],
+[
+"Matthew 10–15",
+1
+],
+[
+"Matthew 16–22",
+2
+],
+[
+"Matthew 23–27",
+3
+],
+[
+"Matthew 28",
+4
+],
+[
+"Mark 1–7",
+5
+],
+[
+"Mark 8–13",
+6
+],
+[
+"Mark 14–16",
+7
+],
+[
+"Luke 1–5",
+8
+],
+[
+"Luke 6–10",
+9
+],
+[
+"Luke 11–16",
+10
+],
+[
+"Luke 17–22",
+11
+],
+[
+"Luke 23–24",
+12
+],
+[
+"John 1–5",
+13
+],
+[
+"John 7–12",
+14
+],
+[
+"John 13–20",
+15
+],
+[
+"John 21",
+16
+],
+[
+"Acts 1–7",
+17
+],
+[
+"Acts 8–13",
+18
+],
+[
+"Acts 14–20",
+19
+],
+[
+"Acts 21–27",
+20
+],
+[
+"Acts 28",
+21
+],
+[
+"Romans 1–9",
+22
+],
+[
+"Romans 10–16",
+23
+],
+[
+"1 Corinthians 1–11",
+24
+],
+[
+"1 Corinthians 12–16",
+25
+],
+[
+"2 Corinthians 1–12",
+26
+],
+[
+"2 Corinthians 13",
+27
+],
+[
+"Galatians 1–6",
+28
+],
+[
+"Ephesians 1–6",
+29
+],
+[
+"Philippians 1–4",
+30
+],
+[
+"Colossians 1–4",
+31
+],
+[
+"1 Thessalonians 1–5",
+32
+],
+[
+"2 Thessalonians 1–3",
+33
+],
+[
+"1 Timothy 1–6",
+34
+],
+[
+"2 Timothy 1–4",
+35
+],
+[
+"Titus 1–3",
+36
+],
+[
+"Philemon 1",
+37
+],
+[
+"Hebrews 1–11",
+38
+],
+[
+"Hebrews 12–13",
+39
+],
+[
+"James 1–5",
+40
+],
+[
+"1 Peter 1–5",
+41
+],
+[
+"2 Peter 1–3",
+42
+],
+[
+"1 John 1–5",
+43
+],
+[
+"2 John 1",
+44
+],
+[
+"3 John 1",
+45
+],
+[
+"Jude 1",
+46
+],
+[
+"Revelation 1–11",
+47
+],
+[
+"Revelation 12–21",
+48
+],
+[
+"Revelation 22",
+49
+]
+]
 },
 {
 "id": "city-of-god-1",
@@ -321,7 +1463,17 @@
 "translator": "Marcus Dods",
 "shelf": "Religion",
 "chapters": 23,
-"chars": 1195669
+"chars": 1195669,
+"contents": [
+[
+"Book Twenty-First",
+17
+],
+[
+"Book Twenty-Second",
+20
+]
+]
 },
 {
 "id": "imitation",
@@ -332,7 +1484,89 @@
 "translator": "William Benham",
 "shelf": "Religion",
 "chapters": 20,
-"chars": 329823
+"chars": 329823,
+"contents": [
+[
+"Book 1, Ch. I – Book 1, Ch. IX",
+0
+],
+[
+"Book 1, Ch. X – Book 1, Ch. XVII",
+1
+],
+[
+"Book 1, Ch. XVIII – Book 1, Ch. XXI",
+2
+],
+[
+"Book 1, Ch. XXII – Book 1, Ch. XXV",
+3
+],
+[
+"Book 2, Ch. I – Book 2, Ch. VII",
+4
+],
+[
+"Book 2, Ch. VIII – Book 2, Ch. XII",
+5
+],
+[
+"Book 3, Ch. I – Book 3, Ch. VI",
+6
+],
+[
+"Book 3, Ch. VII – Book 3, Ch. XII",
+7
+],
+[
+"Book 3, Ch. XIII – Book 3, Ch. XX",
+8
+],
+[
+"Book 3, Ch. XXI – Book 3, Ch. XXVI",
+9
+],
+[
+"Book 3, Ch. XXVII – Book 3, Ch. XXXIII",
+10
+],
+[
+"Book 3, Ch. XXXIV – Book 3, Ch. XLI",
+11
+],
+[
+"Book 3, Ch. XLII – Book 3, Ch. XLVIII",
+12
+],
+[
+"Book 3, Ch. XLIX – Book 3, Ch. LIII",
+13
+],
+[
+"Book 3, Ch. LIV – Book 3, Ch. LVII",
+14
+],
+[
+"Book 3, Ch. LVIII – Book 4, Ch. I",
+15
+],
+[
+"Book 4, Ch. II – Book 4, Ch. VI",
+16
+],
+[
+"Book 4, Ch. VII – Book 4, Ch. XI",
+17
+],
+[
+"Book 4, Ch. XII – Book 4, Ch. XVII",
+18
+],
+[
+"Book 4, Ch. XVIII",
+19
+]
+]
 },
 {
 "id": "pilgrims-progress",
@@ -353,7 +1587,37 @@
 "translator": "Edwin Arnold",
 "shelf": "Religion",
 "chapters": 8,
-"chars": 109895
+"chars": 109895,
+"contents": [
+[
+"Chapter I – Chapter II",
+0
+],
+[
+"Chapter III – Chapter IV",
+1
+],
+[
+"Chapter V – Chapter VI",
+2
+],
+[
+"Chapter VII – Chapter IX",
+3
+],
+[
+"Chapter X – Chapter XI",
+4
+],
+[
+"Chapter XII – Chapter XIV",
+5
+],
+[
+"Chapter XV – Chapter XVII",
+6
+]
+]
 },
 {
 "id": "dhammapada",
@@ -364,7 +1628,33 @@
 "translator": "F. Max Müller",
 "shelf": "Religion",
 "chapters": 6,
-"chars": 63940
+"chars": 63940,
+"contents": [
+[
+"Chapter I. The Twin-Verses – Chapter IV. Flowers",
+0
+],
+[
+"Chapter V. The Fool – Chapter IX. Evil",
+1
+],
+[
+"Chapter X. Punishment – Chapter XIV. The Buddha (The Awakened)",
+2
+],
+[
+"Chapter XV. Happiness – Chapter XIX. The Just",
+3
+],
+[
+"Chapter XX. The Way – Chapter XXIII. The Elephant",
+4
+],
+[
+"Chapter XXIV. Thirst – Chapter XXVI. The Brahmana (Arhat)",
+5
+]
+]
 },
 {
 "id": "tao-te-ching",
@@ -375,7 +1665,17 @@
 "translator": "James Legge",
 "shelf": "Religion",
 "chapters": 4,
-"chars": 57492
+"chars": 57492,
+"contents": [
+[
+"Chapters 1–37",
+0
+],
+[
+"Chapters 38–81",
+2
+]
+]
 },
 {
 "id": "koran",
@@ -386,7 +1686,249 @@
 "translator": "J. M. Rodwell",
 "shelf": "Religion",
 "chapters": 113,
-"chars": 824841
+"chars": 824841,
+"contents": [
+[
+"Sura XCVI · Thick Blood, or Clots of Blood",
+0
+],
+[
+"Sura LXXIV · The Enwrapped",
+1
+],
+[
+"Sura LXXIII · The Enfolded",
+2
+],
+[
+"Sura XCIII · The Brightness",
+3
+],
+[
+"Sura XCIV · The Opening",
+4
+],
+[
+"Sura CXIII · The Daybreak",
+5
+],
+[
+"Sura CXIV · Men",
+6
+],
+[
+"Sura I · The Opening",
+7
+],
+[
+"Sura CIX · Unbelievers",
+8
+],
+[
+"Sura CXI · Abu Lahab",
+9
+],
+[
+"Sura CIV · The Backbiter",
+10
+],
+[
+"Sura CVII · Religion",
+11
+],
+[
+"Sura CII · Desire",
+12
+],
+[
+"Sura XCII · The Night",
+13
+],
+[
+"Sura LXVIII · The Pen",
+14
+],
+[
+"Sura XC · The Soil",
+15
+],
+[
+"Sura CV · The Elephant",
+16
+],
+[
+"Sura CVI · The Koreisch",
+17
+],
+[
+"Sura XCVII · Power",
+18
+],
+[
+"Sura LXXXVI · The Night-Comer",
+19
+],
+[
+"Sura XCI · The Sun",
+20
+],
+[
+"Sura LXXX · He Frowned",
+21
+],
+[
+"Sura LXXXVII · The Most High",
+22
+],
+[
+"Sura XCV · The Fig",
+23
+],
+[
+"Sura CIII · The Afternoon",
+24
+],
+[
+"Sura LXXXV · The Starry",
+25
+],
+[
+"Sura CI · The Blow",
+26
+],
+[
+"Sura XCIX · The Earthquake",
+27
+],
+[
+"Sura LXXXII · The Cleaving",
+28
+],
+[
+"Sura LXXXI · The Folded Up",
+29
+],
+[
+"Sura LXXXIV · The Splitting Asunder",
+30
+],
+[
+"Sura C · The Chargers",
+31
+],
+[
+"Sura LXXIX · Those Who Drag Forth",
+32
+],
+[
+"Sura LXXVII · The Sent",
+33
+],
+[
+"Sura LXXVIII · The News",
+34
+],
+[
+"Sura LXXXVIII · The Overshadowing",
+35
+],
+[
+"Sura LXXXIX · The Daybreak",
+36
+],
+[
+"Sura LXXV · The Resurrection",
+37
+],
+[
+"Sura LXXXIII · Those Who Stint",
+38
+],
+[
+"Sura LXIX · The Inevitable",
+39
+],
+[
+"Sura LI · The Scattering",
+40
+],
+[
+"Sura LII · The Mountain",
+41
+],
+[
+"Sura LVI · The Inevitable",
+42
+],
+[
+"Sura1-LIII. The Star [XLVI.]",
+43
+],
+[
+"Sura LXX · The Steps or Ascents",
+44
+],
+[
+"Sura LV · The Merciful",
+45
+],
+[
+"Sura LIV · The Moon",
+46
+],
+[
+"Sura XXXVII · The Ranks",
+47
+],
+[
+"Sura LXXI · Noah",
+48
+],
+[
+"Sura LXXVI · Man",
+49
+],
+[
+"Sura XLIV · Smoke",
+50
+],
+[
+"Sura L · Kaf",
+51
+],
+[
+"Sura XX · Ta. Ha",
+52
+],
+[
+"Sura XXVI · The Poets",
+53
+],
+[
+"Sura XV · Hedjr",
+54
+],
+[
+"Sura XIX · Mary",
+55
+],
+[
+"Sura XXXVIII · Sad",
+56
+],
+[
+"Sura XXXVI · Ya. Sin",
+57
+],
+[
+"Sura XLIII · Ornaments of Gold",
+58
+],
+[
+"Sura LXXII · Djinn",
+59
+]
+]
 },
 {
 "id": "dionysius",
@@ -397,7 +1939,97 @@
 "translator": "John Parker",
 "shelf": "Religion",
 "chapters": 22,
-"chars": 228340
+"chars": 228340,
+"contents": [
+[
+"Celestial Hierarchy · Ch. I",
+0
+],
+[
+"Celestial Hierarchy · Ch. II",
+1
+],
+[
+"Celestial Hierarchy · Ch. III",
+2
+],
+[
+"Celestial Hierarchy · Ch. IV",
+3
+],
+[
+"Celestial Hierarchy · Ch. V",
+4
+],
+[
+"Celestial Hierarchy · Ch. VI",
+5
+],
+[
+"Celestial Hierarchy · Ch. VII",
+6
+],
+[
+"Celestial Hierarchy · Ch. VIII",
+7
+],
+[
+"Celestial Hierarchy · Ch. IX",
+8
+],
+[
+"Celestial Hierarchy · Ch. X",
+9
+],
+[
+"Celestial Hierarchy · Ch. XI",
+10
+],
+[
+"Celestial Hierarchy · Ch. XII",
+11
+],
+[
+"Celestial Hierarchy · Ch. XIII",
+12
+],
+[
+"Celestial Hierarchy · Ch. XIV",
+13
+],
+[
+"Celestial Hierarchy · Ch. XV",
+14
+],
+[
+"Ecclesiastical Hierarchy · Ch. I",
+15
+],
+[
+"Ecclesiastical Hierarchy · Ch. II",
+16
+],
+[
+"Ecclesiastical Hierarchy · Ch. III",
+17
+],
+[
+"Ecclesiastical Hierarchy · Ch. IV",
+18
+],
+[
+"Ecclesiastical Hierarchy · Ch. V",
+19
+],
+[
+"Ecclesiastical Hierarchy · Ch. VI",
+20
+],
+[
+"Ecclesiastical Hierarchy · Ch. VII",
+21
+]
+]
 },
 {
 "id": "enoch",
@@ -408,7 +2040,57 @@
 "translator": "R. H. Charles",
 "shelf": "Religion",
 "chapters": 12,
-"chars": 204477
+"chars": 204477,
+"contents": [
+[
+"Chapters I – XII",
+0
+],
+[
+"Chapters XIII – XXII",
+1
+],
+[
+"Chapters XXIII – XXXIX",
+2
+],
+[
+"Chapters XL – LII",
+3
+],
+[
+"Chapters LIII – LXI",
+4
+],
+[
+"Chapters LXII – LXIX",
+5
+],
+[
+"Chapters LXX – LXXV",
+6
+],
+[
+"Chapters LXXVI – LXXXII",
+7
+],
+[
+"Chapters LXXXIII – LXXXIX",
+8
+],
+[
+"Chapters XC – XCIII",
+9
+],
+[
+"Chapters XCVII – CIII",
+10
+],
+[
+"Chapters CIV – CVIII",
+11
+]
+]
 },
 {
 "id": "poetics",
@@ -419,7 +2101,41 @@
 "translator": "S. H. Butcher",
 "shelf": "Oratory & Rhetoric",
 "chapters": 9,
-"chars": 84109
+"chars": 84109,
+"contents": [
+[
+"Section I – Section IV",
+0
+],
+[
+"Section V – Section VII",
+1
+],
+[
+"Section VIII – Section XII",
+2
+],
+[
+"Section XIII – Section XV",
+3
+],
+[
+"Section XVI – Section XVIII",
+4
+],
+[
+"Section XIX – Section XXI",
+5
+],
+[
+"Section XXII – Section XXIII",
+6
+],
+[
+"Section XXIV – Section XXV",
+7
+]
+]
 },
 {
 "id": "cicero-orator",
@@ -430,7 +2146,17 @@
 "translator": "E. Jones",
 "shelf": "Oratory & Rhetoric",
 "chapters": 13,
-"chars": 455355
+"chars": 455355,
+"contents": [
+[
+"Brutus, or the History of Eloquence",
+0
+],
+[
+"The Orator",
+7
+]
+]
 },
 {
 "id": "cicero-duties",
@@ -452,7 +2178,17 @@
 "translator": "E. S. Shuckburgh",
 "shelf": "Oratory & Rhetoric",
 "chapters": 6,
-"chars": 156042
+"chars": 156042,
+"contents": [
+[
+"On Friendship",
+0
+],
+[
+"On Old Age",
+3
+]
+]
 },
 {
 "id": "cicero-tusculan",
@@ -463,7 +2199,65 @@
 "translator": "C. D. Yonge",
 "shelf": "Oratory & Rhetoric",
 "chapters": 24,
-"chars": 966438
+"chars": 966438,
+"contents": [
+[
+"Tusculan Disputations · Book I",
+0
+],
+[
+"Tusculan Disputations · Book II",
+2
+],
+[
+"Tusculan Disputations · Book III",
+3
+],
+[
+"Tusculan Disputations · Book IV",
+5
+],
+[
+"Tusculan Disputations · Book V",
+7
+],
+[
+"On the Nature of the Gods · Book I",
+9
+],
+[
+"On the Nature of the Gods · Book II",
+11
+],
+[
+"On the Nature of the Gods · Book III",
+14
+],
+[
+"On the Commonwealth · Book I",
+16
+],
+[
+"On the Commonwealth · Book II",
+18
+],
+[
+"On the Commonwealth · Book III",
+20
+],
+[
+"On the Commonwealth · Book IV",
+21
+],
+[
+"On the Commonwealth · Book V",
+22
+],
+[
+"On the Commonwealth · Book VI",
+23
+]
+]
 },
 {
 "id": "cicero-letters",
@@ -474,7 +2268,49 @@
 "translator": "E. S. Shuckburgh",
 "shelf": "Oratory & Rhetoric",
 "chapters": 12,
-"chars": 223764
+"chars": 223764,
+"contents": [
+[
+"Letter I – Letter III",
+0
+],
+[
+"Letter V – Letter VI",
+1
+],
+[
+"Letter VII – Letter VIII",
+2
+],
+[
+"Letter IX – Letter X",
+3
+],
+[
+"Letter XII – Letter XLV",
+4
+],
+[
+"Letter XVI – Letter XVIII",
+6
+],
+[
+"Letter XX – Letter XXIII",
+8
+],
+[
+"Letter XXIV – Letter XXVI",
+9
+],
+[
+"Letter XXVII – Letter XXIX",
+10
+],
+[
+"Letter XXX – Letter XXXVI",
+11
+]
+]
 },
 {
 "id": "demosthenes-1",
@@ -485,7 +2321,53 @@
 "translator": "A. W. Pickard-Cambridge",
 "shelf": "Oratory & Rhetoric",
 "chapters": 14,
-"chars": 415599
+"chars": 415599,
+"contents": [
+[
+"On the Naval Boards",
+0
+],
+[
+"For the Megalopolitans",
+1
+],
+[
+"For the Freedom of the Rhodians",
+2
+],
+[
+"The First Philippic",
+3
+],
+[
+"The Olynthiac Orations",
+4
+],
+[
+"The First Olynthiac",
+5
+],
+[
+"The Second Olynthiac",
+6
+],
+[
+"The Third Olynthiac",
+7
+],
+[
+"On the Peace",
+8
+],
+[
+"The Second Philippic",
+9
+],
+[
+"On the Embassy",
+10
+]
+]
 },
 {
 "id": "demosthenes-2",
@@ -496,7 +2378,21 @@
 "translator": "A. W. Pickard-Cambridge",
 "shelf": "Oratory & Rhetoric",
 "chapters": 6,
-"chars": 260343
+"chars": 260343,
+"contents": [
+[
+"On the Chersonese",
+0
+],
+[
+"The Third Philippic",
+1
+],
+[
+"On the Crown",
+2
+]
+]
 },
 {
 "id": "tacitus-oratory",
@@ -540,7 +2436,25 @@
 "translator": "G. C. Macaulay",
 "shelf": "History",
 "chapters": 16,
-"chars": 801736
+"chars": 801736,
+"contents": [
+[
+"Book I · Clio",
+0
+],
+[
+"Book II · Euterpe",
+5
+],
+[
+"Book III · Thaleia",
+9
+],
+[
+"Book IV · Melpomene",
+12
+]
+]
 },
 {
 "id": "thucydides",
@@ -551,7 +2465,21 @@
 "translator": "Richard Crawley",
 "shelf": "History",
 "chapters": 29,
-"chars": 1174147
+"chars": 1174147,
+"contents": [
+[
+"Chapters I – II",
+0
+],
+[
+"Chapters XVII – XVIII",
+19
+],
+[
+"Chapters XXII – XXIII",
+24
+]
+]
 },
 {
 "id": "caesar",
@@ -562,7 +2490,53 @@
 "translator": "W. A. McDevitte",
 "shelf": "History",
 "chapters": 18,
-"chars": 794346
+"chars": 794346,
+"contents": [
+[
+"Gallic War · Book I",
+0
+],
+[
+"Gallic War · Book II",
+2
+],
+[
+"Gallic War · Book III",
+3
+],
+[
+"Gallic War · Book IV",
+4
+],
+[
+"Gallic War · Book V",
+5
+],
+[
+"Gallic War · Book VI",
+7
+],
+[
+"Gallic War · Book VII",
+8
+],
+[
+"Gallic War · Book VIII",
+10
+],
+[
+"Civil War · Book I",
+12
+],
+[
+"Civil War · Book II",
+14
+],
+[
+"Civil War · Book III",
+15
+]
+]
 },
 {
 "id": "plutarch",
@@ -573,7 +2547,89 @@
 "translator": "Aubrey Stewart and George Long",
 "shelf": "History",
 "chapters": 31,
-"chars": 991958
+"chars": 991958,
+"contents": [
+[
+"Life of Theseus",
+0
+],
+[
+"Life of Romulus",
+2
+],
+[
+"Comparison of Theseus and Romulus",
+4
+],
+[
+"Life of Lykurgus",
+5
+],
+[
+"Life of Numa",
+7
+],
+[
+"Comparison of Numa with Lykurgus",
+8
+],
+[
+"Life of Solon",
+9
+],
+[
+"Life of Poplicola",
+11
+],
+[
+"Comparison of Solon and Poplicola",
+12
+],
+[
+"Life of Themistokles",
+13
+],
+[
+"Life of Camillus",
+15
+],
+[
+"Life of Perikles",
+17
+],
+[
+"Life of Fabius Maximus",
+19
+],
+[
+"Comparison of Perikles and Fabius Maximus",
+20
+],
+[
+"Life of Alkibiades",
+21
+],
+[
+"Life of Caius Marcius Coriolanus",
+23
+],
+[
+"Comparison of Alkibiades and Coriolanus",
+25
+],
+[
+"Life of Timoleon",
+26
+],
+[
+"Life of Aemilius",
+28
+],
+[
+"Comparison of Paulus Aemilius and Timoleon",
+30
+]
+]
 },
 {
 "id": "suetonius",
@@ -584,7 +2640,57 @@
 "translator": "Alexander Thomson, revised by T. Forester",
 "shelf": "History",
 "chapters": 24,
-"chars": 1038106
+"chars": 1038106,
+"contents": [
+[
+"Caius Julius Caesar",
+0
+],
+[
+"D. Octavius Caesar Augustus",
+3
+],
+[
+"Tiberius Nero Caesar",
+8
+],
+[
+"Caius Caesar Caligula",
+11
+],
+[
+"Tiberius Claudius Drusus Caesar",
+13
+],
+[
+"Nero Claudius Caesar",
+15
+],
+[
+"Sergius Sulpicius Galba",
+18
+],
+[
+"A. Salvius Otho",
+19
+],
+[
+"Aulus Vitellius",
+20
+],
+[
+"T. Flavius Vespasianus Augustus",
+21
+],
+[
+"Titus Flavius Vespasianus Augustus",
+22
+],
+[
+"Titus Flavius Domitianus",
+23
+]
+]
 },
 {
 "id": "tacitus-germany",
@@ -595,7 +2701,17 @@
 "translator": "Oxford translation",
 "shelf": "History",
 "chapters": 3,
-"chars": 131776
+"chars": 131776,
+"contents": [
+[
+"Germany",
+0
+],
+[
+"The Life of Agricola",
+1
+]
+]
 },
 {
 "id": "gibbon",
@@ -605,7 +2721,217 @@
 "blurb": "The great history of how Rome fell, starting with the age of the Antonines.",
 "shelf": "History",
 "chapters": 52,
-"chars": 1052470
+"chars": 1052470,
+"contents": [
+[
+"Chapter I: The Extent Of The Empire In The Age Of The Antonines · Part I",
+0
+],
+[
+"Chapter I: The Extent Of The Empire In The Age Of The Antonines · Part II",
+1
+],
+[
+"Chapter I: The Extent Of The Empire In The Age Of The Antonines · Part III",
+2
+],
+[
+"Chapter II: The Internal Prosperity In The Age Of The Antonines · Part I",
+3
+],
+[
+"Chapter II: The Internal Prosperity In The Age Of The Antonines · Part II",
+4
+],
+[
+"Chapter II: The Internal Prosperity In The Age Of The Antonines · Part III",
+5
+],
+[
+"Chapter II: The Internal Prosperity In The Age Of The Antonines. Part IV",
+6
+],
+[
+"Chapter III: The Constitution In The Age Of The Antonines · Part I",
+7
+],
+[
+"Chapter III: The Constitution In The Age Of The Antonines · Part II",
+8
+],
+[
+"Chapter IV: The Cruelty, Follies And Murder Of Commodus · Part I",
+9
+],
+[
+"Chapter IV: The Cruelty, Follies And Murder Of Commodus · Part II",
+10
+],
+[
+"Chapter V: Sale Of The Empire To Didius Julianus · Part I",
+11
+],
+[
+"Chapter V: Sale Of The Empire To Didius Julianus · Part II",
+12
+],
+[
+"Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus · Part I",
+13
+],
+[
+"Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus · Part II",
+14
+],
+[
+"Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus · Part III",
+15
+],
+[
+"Chapter VI: Death Of Severus, Tyranny Of Caracalla, Usurpation Of Marcinus · Part IV",
+16
+],
+[
+"Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin · Part I",
+17
+],
+[
+"Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin · Part II",
+18
+],
+[
+"Chapter VII: Tyranny Of Maximin, Rebellion, Civil Wars, Death Of Maximin · Part III",
+19
+],
+[
+"Chapter VIII: State Of Persia And Restoration Of The Monarchy · Part I",
+20
+],
+[
+"Chapter VIII: State Of Persia And Restoration Of The Monarchy · Part II",
+21
+],
+[
+"Chapter IX: State Of Germany Until The Barbarians · Part I",
+22
+],
+[
+"Chapter IX: State Of Germany Until The Barbarians · Part II",
+23
+],
+[
+"Chapter IX: State Of Germany Until The Barbarians · Part III",
+24
+],
+[
+"Chapter X: Emperors Decius, Gallus, Aemilianus, Valerian And Gallienus · Part I",
+25
+],
+[
+"Chapter X: Emperors Decius, Gallus, Aemilianus, Valerian And Gallienus · Part II",
+26
+],
+[
+"Chapter X: Emperors Decius, Gallus, Aemilianus, Valerian And Gallienus · Part III",
+27
+],
+[
+"Chapter X: Emperors Decius, Gallus, Aemilianus, Valerian And Gallienus · Part IV",
+28
+],
+[
+"Chapter XI: Reign Of Claudius, Defeat Of The Goths · Part I",
+29
+],
+[
+"Chapter XI: Reign Of Claudius, Defeat Of The Goths · Part II",
+30
+],
+[
+"Chapter XI: Reign Of Claudius, Defeat Of The Goths · Part III",
+31
+],
+[
+"Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons · Part I",
+32
+],
+[
+"Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons · Part II",
+33
+],
+[
+"Chapter XII: Reigns Of Tacitus, Probus, Carus And His Sons · Part III",
+34
+],
+[
+"Chapter XIII: Reign Of Diocletian And His Three Associates · Part I",
+35
+],
+[
+"Chapter XIII: Reign Of Diocletian And His Three Associates · Part II",
+36
+],
+[
+"Chapter XIII: Reign Of Diocletian And His Three Associates · Part III",
+37
+],
+[
+"Chapter XIII: Reign Of Diocletian And His Three Associates · Part IV",
+38
+],
+[
+"Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire · Part I",
+39
+],
+[
+"Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire · Part II",
+40
+],
+[
+"Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire · Part III",
+41
+],
+[
+"Chapter XIV: Six Emperors At The Same Time, Reunion Of The Empire · Part IV",
+42
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part I",
+43
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part II",
+44
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part III",
+45
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part IV",
+46
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part V",
+47
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part VI",
+48
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part VII",
+49
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part VIII",
+50
+],
+[
+"Chapter XV: Progress Of The Christian Religion · Part IX",
+51
+]
+]
 },
 {
 "id": "bede",
@@ -646,7 +2972,125 @@
 "blurb": "Florence from its founding to the death of Lorenzo de' Medici, told by its most famous civil servant.",
 "shelf": "History",
 "chapters": 29,
-"chars": 928127
+"chars": 928127,
+"contents": [
+[
+"Book I, Ch. I – Book I, Ch. II",
+0
+],
+[
+"Book I, Ch. III – Book I, Ch. IV",
+1
+],
+[
+"Book I, Ch. V – Book I, Ch. VI",
+2
+],
+[
+"Book I, Ch. VII – Book II, Ch. I",
+3
+],
+[
+"Book II, Ch. II – Book II, Ch. III",
+4
+],
+[
+"Book II, Ch. IV – Book II, Ch. V",
+5
+],
+[
+"Book II, Ch. VI – Book II, Ch. VII",
+6
+],
+[
+"Book II, Ch. VIII",
+7
+],
+[
+"Book II, Ch. IX – Book III, Ch. I",
+8
+],
+[
+"Book III, Ch. II – Book III, Ch. III",
+9
+],
+[
+"Book III, Ch. IV – Book III, Ch. V",
+10
+],
+[
+"Book III, Ch. VI – Book III, Ch. VII",
+11
+],
+[
+"Book IV, Ch. I – Book IV, Ch. II",
+12
+],
+[
+"Book IV, Ch. III – Book IV, Ch. IV",
+13
+],
+[
+"Book IV, Ch. V – Book IV, Ch. VI",
+14
+],
+[
+"Book IV, Ch. VII – Book V, Ch. I",
+15
+],
+[
+"Book V, Ch. II – Book V, Ch. III",
+16
+],
+[
+"Book V, Ch. IV – Book V, Ch. V",
+17
+],
+[
+"Book V, Ch. VI – Book V, Ch. VII",
+18
+],
+[
+"Book VI, Ch. I – Book VI, Ch. II",
+19
+],
+[
+"Book VI, Ch. III – Book VI, Ch. IV",
+20
+],
+[
+"Book VI, Ch. V – Book VI, Ch. VI",
+21
+],
+[
+"Book VI, Ch. VII – Book VII, Ch. I",
+22
+],
+[
+"Book VII, Ch. II – Book VII, Ch. III",
+23
+],
+[
+"Book VII, Ch. IV – Book VII, Ch. V",
+24
+],
+[
+"Book VII, Ch. VI – Book VIII, Ch. I",
+25
+],
+[
+"Book VIII, Ch. II – Book VIII, Ch. III",
+26
+],
+[
+"Book VIII, Ch. IV – Book VIII, Ch. V",
+27
+],
+[
+"Book VIII, Ch. VI – Book VIII, Ch. VII",
+28
+]
+]
 },
 {
 "id": "herodotus-2",
@@ -657,7 +3101,29 @@
 "translator": "G. C. Macaulay",
 "shelf": "History",
 "chapters": 16,
-"chars": 756056
+"chars": 756056,
+"contents": [
+[
+"Book V · Terpsichore",
+0
+],
+[
+"Book VI · Erato",
+3
+],
+[
+"Book VII · Polymnia",
+6
+],
+[
+"Book VIII · Urania",
+10
+],
+[
+"Book IX · Calliope",
+13
+]
+]
 },
 {
 "id": "martyrdom-of-man",
@@ -667,7 +3133,25 @@
 "blurb": "A sweeping history of civilisation told in four chapters: War, Religion, Liberty and Intellect.",
 "shelf": "History",
 "chapters": 25,
-"chars": 939492
+"chars": 939492,
+"contents": [
+[
+"War",
+0
+],
+[
+"Religion",
+7
+],
+[
+"Liberty",
+13
+],
+[
+"Intellect",
+18
+]
+]
 },
 {
 "id": "art-of-war",
@@ -677,7 +3161,61 @@
 "blurb": "Thirteen short chapters on strategy, planning and winning without fighting.",
 "chapters": 13,
 "chars": 229060,
-"shelf": "Politics"
+"shelf": "Politics",
+"contents": [
+[
+"I. Laying Plans",
+0
+],
+[
+"II. Waging War",
+1
+],
+[
+"III. Attack By Stratagem",
+2
+],
+[
+"IV. Tactical Dispositions",
+3
+],
+[
+"V. Energy",
+4
+],
+[
+"VI. Weak Points And Strong",
+5
+],
+[
+"VII. Maneuvering",
+6
+],
+[
+"VIII. Variation In Tactics",
+7
+],
+[
+"IX. The Army On The March",
+8
+],
+[
+"X. Terrain",
+9
+],
+[
+"XI. The Nine Situations",
+10
+],
+[
+"XII. The Attack By Fire",
+11
+],
+[
+"XIII. The Use Of Spies",
+12
+]
+]
 },
 {
 "id": "prince",
@@ -687,7 +3225,113 @@
 "blurb": "A blunt handbook on how rulers gain power and keep it.",
 "chapters": 26,
 "chars": 252308,
-"shelf": "Politics"
+"shelf": "Politics",
+"contents": [
+[
+"Chapter I · How many kinds of principalities there are, and by what",
+0
+],
+[
+"Chapter II · Concerning hereditary principalities",
+1
+],
+[
+"Chapter III · Concerning mixed principalities",
+2
+],
+[
+"Chapter IV · Why the kingdom of darius, conquered by alexander, did not",
+3
+],
+[
+"Chapter V · Concerning the way to govern cities or principalities which",
+4
+],
+[
+"Chapter VI · Concerning new principalities which are acquired by one's",
+5
+],
+[
+"Chapter VII · Concerning new principalities which are acquired either",
+6
+],
+[
+"Chapter VIII · Concerning those who have obtained a principality by",
+7
+],
+[
+"Chapter IX · Concerning a civil principality",
+8
+],
+[
+"Chapter X · Concerning the way in which the strength of all",
+9
+],
+[
+"Chapter XI · Concerning ecclesiastical principalities",
+10
+],
+[
+"Chapter XII · How many kinds of soldiery there are, and concerning",
+11
+],
+[
+"Chapter XIII · Concerning auxiliaries, mixed soldiery, and one's own",
+12
+],
+[
+"Chapter XIV · That which concerns a prince on the subject of the art of",
+13
+],
+[
+"Chapter XV · Concerning things for which men, and especially princes,",
+14
+],
+[
+"Chapter XVI · Concerning liberality and meanness",
+15
+],
+[
+"Chapter XVII · Concerning cruelty and clemency, and whether it is",
+16
+],
+[
+"Chapter XVIII(*) · Concerning the way in which princes should keep",
+17
+],
+[
+"Chapter XIX · That one should avoid being despised and hated",
+18
+],
+[
+"Chapter XX · Are fortresses, and many other things to which princes",
+19
+],
+[
+"Chapter XXI · How a prince should conduct himself so as to gain renown",
+20
+],
+[
+"Chapter XXII · Concerning the secretaries of princes",
+21
+],
+[
+"Chapter XXIII · How flatterers should be avoided",
+22
+],
+[
+"Chapter XXIV · Why the princes of italy have lost their states",
+23
+],
+[
+"Chapter XXV · What fortune can effect in human affairs and how to",
+24
+],
+[
+"Chapter XXVI · An exhortation to liberate italy from the barbarians",
+25
+]
+]
 },
 {
 "id": "utopia",
@@ -698,7 +3342,45 @@
 "translator": "Gilbert Burnet",
 "shelf": "Politics",
 "chapters": 10,
-"chars": 229011
+"chars": 229011,
+"contents": [
+[
+"Hythloday's Discourse",
+0
+],
+[
+"Of Their Towns, Particularly of Amaurot",
+2
+],
+[
+"Of Their Magistrates",
+3
+],
+[
+"Of Their Trades, and Manner of Life",
+4
+],
+[
+"Of Their Traffic",
+5
+],
+[
+"Of the Travelling of the Utopians",
+6
+],
+[
+"Of Their Slaves, and of Their Marriages",
+7
+],
+[
+"Of Their Military Discipline",
+8
+],
+[
+"Of the Religions of the Utopians",
+9
+]
+]
 },
 {
 "id": "locke",
@@ -708,7 +3390,33 @@
 "blurb": "Natural rights, consent of the governed, and when people may resist a ruler.",
 "shelf": "Politics",
 "chapters": 11,
-"chars": 306166
+"chars": 306166,
+"contents": [
+[
+"Chapter I – Chapter II",
+0
+],
+[
+"Chapter III – Chapter V",
+1
+],
+[
+"Chapter IX – Chapter XI",
+5
+],
+[
+"Chapter XII – Chapter XIII",
+6
+],
+[
+"Chapter XIV – Chapter XV",
+7
+],
+[
+"Chapter XVII – Chapter XVIII",
+9
+]
+]
 },
 {
 "id": "social-contract",
@@ -729,7 +3437,25 @@
 "blurb": "The pamphlet that persuaded Americans to break from Britain.",
 "shelf": "Politics",
 "chapters": 6,
-"chars": 120784
+"chars": 120784,
+"contents": [
+[
+"Of the Origin and Design of Government in General",
+1
+],
+[
+"Of Monarchy and Hereditary Succession",
+2
+],
+[
+"Thoughts on the Present State of American Affairs",
+3
+],
+[
+"Of the Present Ability of America, with Some",
+4
+]
+]
 },
 {
 "id": "rights-of-man",
@@ -739,7 +3465,37 @@
 "blurb": "Paine defends the French Revolution and argues for rights and representative government.",
 "shelf": "Politics",
 "chapters": 12,
-"chars": 486674
+"chars": 486674,
+"contents": [
+[
+"Rights of Man. Part the First",
+0
+],
+[
+"Rights of Man. Part Second",
+4
+],
+[
+"Chapter I. Of Society and Civilisation",
+5
+],
+[
+"Chapter II. Of the Origin of the Present Old Governments",
+6
+],
+[
+"Chapter III. Of the Old and New Systems of Government",
+7
+],
+[
+"Chapter IV. Of Constitutions",
+8
+],
+[
+"Chapter V. Ways and Means of Improving the Condition of Europe",
+9
+]
+]
 },
 {
 "id": "burke",
@@ -759,7 +3515,145 @@
 "blurb": "85 essays arguing for the new United States Constitution.",
 "shelf": "Politics",
 "chapters": 34,
-"chars": 1142241
+"chars": 1142241,
+"contents": [
+[
+"Federalist No. 1 – No. 3",
+0
+],
+[
+"Federalist No. 4 – No. 6",
+1
+],
+[
+"Federalist No. 7 – No. 8",
+2
+],
+[
+"Federalist No. 9 – No. 10",
+3
+],
+[
+"Federalist No. 11 – No. 12",
+4
+],
+[
+"Federalist No. 13 – No. 15",
+5
+],
+[
+"Federalist No. 16 – No. 18",
+6
+],
+[
+"Federalist No. 19 – No. 21",
+7
+],
+[
+"Federalist No. 22 – No. 23",
+8
+],
+[
+"Federalist No. 24 – No. 26",
+9
+],
+[
+"Federalist No. 27 – No. 29",
+10
+],
+[
+"Federalist No. 30 – No. 32",
+11
+],
+[
+"Federalist No. 33 – No. 35",
+12
+],
+[
+"Federalist No. 36 – No. 37",
+13
+],
+[
+"Federalist No. 38 – No. 39",
+14
+],
+[
+"Federalist No. 40 – No. 41",
+15
+],
+[
+"Federalist No. 42 – No. 43",
+16
+],
+[
+"Federalist No. 44 – No. 45",
+17
+],
+[
+"Federalist No. 46 – No. 47",
+18
+],
+[
+"Federalist No. 48 – No. 50",
+19
+],
+[
+"Federalist No. 51 – No. 53",
+20
+],
+[
+"Federalist No. 54 – No. 56",
+21
+],
+[
+"Federalist No. 57 – No. 58",
+22
+],
+[
+"Federalist No. 59 – No. 61",
+23
+],
+[
+"Federalist No. 62 – No. 63",
+24
+],
+[
+"Federalist No. 64 – No. 65",
+25
+],
+[
+"Federalist No. 66 – No. 68",
+26
+],
+[
+"Federalist No. 69 – No. 70",
+27
+],
+[
+"Federalist No. 71 – No. 73",
+28
+],
+[
+"Federalist No. 74 – No. 76",
+29
+],
+[
+"Federalist No. 77 – No. 78",
+30
+],
+[
+"Federalist No. 79 – No. 81",
+31
+],
+[
+"Federalist No. 82 – No. 83",
+32
+],
+[
+"Federalist No. 84 – No. 85",
+33
+]
+]
 },
 {
 "id": "tocqueville",
@@ -770,7 +3664,177 @@
 "translator": "Henry Reeve",
 "shelf": "Politics",
 "chapters": 42,
-"chars": 958895
+"chars": 958895,
+"contents": [
+[
+"Chapter I: Exterior Form Of North America",
+0
+],
+[
+"Chapter II: Origin Of The Anglo-Americans · Part I",
+1
+],
+[
+"Chapter II: Origin Of The Anglo-Americans · Part II",
+2
+],
+[
+"Chapter III: Social Conditions Of The Anglo-Americans",
+3
+],
+[
+"Chapter IV: The Principle Of The Sovereignty Of The People In America",
+4
+],
+[
+"Chapter V: Necessity Of Examining The Condition Of The States · Part I",
+5
+],
+[
+"Chapter V: Necessity Of Examining The Condition Of The States · Part II",
+6
+],
+[
+"Chapter V: Necessity Of Examining The Condition Of The States · Part III",
+7
+],
+[
+"Chapter VI: Judicial Power In The United States",
+8
+],
+[
+"Chapter VII: Political Jurisdiction In The United States",
+9
+],
+[
+"Chapter VIII: The Federal Constitution · Part I",
+10
+],
+[
+"Chapter VIII: The Federal Constitution · Part II",
+11
+],
+[
+"Chapter VIII: The Federal Constitution · Part III",
+12
+],
+[
+"Chapter VIII: The Federal Constitution · Part IV",
+13
+],
+[
+"Chapter VIII: The Federal Constitution · Part V",
+14
+],
+[
+"Chapter IX: Why The People May Strictly Be Said To Govern In The United",
+15
+],
+[
+"Chapter X: Parties In The United States",
+16
+],
+[
+"Chapter XI: Liberty Of The Press In The United States",
+17
+],
+[
+"Chapter XII: Political Associations In The United States",
+18
+],
+[
+"Chapter XIII: Government Of The Democracy In America · Part I",
+19
+],
+[
+"Chapter XIII: Government Of The Democracy In America · Part II",
+20
+],
+[
+"Chapter XIII: Government Of The Democracy In America · Part III",
+21
+],
+[
+"Chapter XIV: Advantages American Society Derive From Democracy · Part I",
+22
+],
+[
+"Chapter XIV: Advantages American Society Derive From Democracy · Part II",
+23
+],
+[
+"Chapter XV: Unlimited Power Of Majority, And Its Consequences · Part I",
+24
+],
+[
+"Chapter XV: Unlimited Power Of Majority, And Its Consequences · Part II",
+25
+],
+[
+"Chapter XVI: Causes Mitigating Tyranny In The United States · Part I",
+26
+],
+[
+"Chapter XVI: Causes Mitigating Tyranny In The United States · Part II",
+27
+],
+[
+"Chapter XVII: Principal Causes Maintaining The Democratic Republic · Part I",
+28
+],
+[
+"Chapter XVII: Principal Causes Maintaining The Democratic Republic · Part II",
+29
+],
+[
+"Chapter XVII: Principal Causes Maintaining The Democratic Republic · Part III",
+30
+],
+[
+"Chapter XVII: Principal Causes Maintaining The Democratic Republic · Part IV",
+31
+],
+[
+"Chapter XVIII: Future Condition Of Three Races In The United States · Part I",
+32
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part II",
+33
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part III",
+34
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part IV",
+35
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part V",
+36
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part VI",
+37
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part VII",
+38
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part VIII",
+39
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part IX",
+40
+],
+[
+"Chapter XVIII: Future Condition Of Three Races · Part X",
+41
+]
+]
 },
 {
 "id": "on-liberty",
@@ -791,7 +3855,117 @@
 "translator": "Ninian Hill Thomson",
 "shelf": "Politics",
 "chapters": 27,
-"chars": 766495
+"chars": 766495,
+"contents": [
+[
+"Book I – Book I, Ch. III",
+0
+],
+[
+"Book I, Ch. IV – Book I, Ch. VII",
+1
+],
+[
+"Book I, Ch. VIII – Book I, Ch. XI",
+2
+],
+[
+"Book I, Ch. XII – Book I, Ch. XVI",
+3
+],
+[
+"Book I, Ch. XVII – Book I, Ch. XXIII",
+4
+],
+[
+"Book I, Ch. XXIV – Book I, Ch. XXXI",
+5
+],
+[
+"Book I, Ch. XXXII – Book I, Ch. XXXVII",
+6
+],
+[
+"Book I, Ch. XXXVIII – Book I, Ch. XLIII",
+7
+],
+[
+"Book I, Ch. XLIV – Book I, Ch. L",
+8
+],
+[
+"Book I, Ch. LI – Book I, Ch. LV",
+9
+],
+[
+"Book I, Ch. LVI – Book II",
+10
+],
+[
+"Book II, Ch. I – Book II, Ch. III",
+11
+],
+[
+"Book II, Ch. IV – Book II, Ch. VIII",
+12
+],
+[
+"Book II, Ch. IX – Book II, Ch. XIII",
+13
+],
+[
+"Book II, Ch. XIV – Book II, Ch. XVII",
+14
+],
+[
+"Book II, Ch. XVIII – Book II, Ch. XXI",
+15
+],
+[
+"Book II, Ch. XXII – Book II, Ch. XXIV",
+16
+],
+[
+"Book II, Ch. XXV – Book II, Ch. XXX",
+17
+],
+[
+"Book II, Ch. XXXI – Book III, Ch. II",
+18
+],
+[
+"Book III, Ch. III – Book III, Ch. VI",
+19
+],
+[
+"Book III, Ch. VII – Book III, Ch. XI",
+20
+],
+[
+"Book III, Ch. XII – Book III, Ch. XVI",
+21
+],
+[
+"Book III, Ch. XVII – Book III, Ch. XXI",
+22
+],
+[
+"Book III, Ch. XXIII – Book III, Ch. XXX",
+23
+],
+[
+"Book III, Ch. XXXI – Book III, Ch. XXXV",
+24
+],
+[
+"Book III, Ch. XXXVI – Book III, Ch. XLIII",
+25
+],
+[
+"Book III, Ch. XLIV – Book III, Ch. XLIX",
+26
+]
+]
 },
 {
 "id": "on-war",
@@ -802,7 +3976,97 @@
 "translator": "J. J. Graham",
 "shelf": "Politics",
 "chapters": 22,
-"chars": 564117
+"chars": 564117,
+"contents": [
+[
+"Book I · What Is War?",
+0
+],
+[
+"Book I · End and Means in War",
+1
+],
+[
+"Book I · The Genius for War",
+2
+],
+[
+"Book I · Of Danger in War – Book I · Friction in War",
+3
+],
+[
+"Book I · Concluding Remarks, Book I – Book II · Branches of the Art of War",
+4
+],
+[
+"Book II · On the Theory of War",
+5
+],
+[
+"Book II · Art or Science of War – Book II · Methodicism",
+6
+],
+[
+"Book II · Criticism",
+7
+],
+[
+"Book II · On Examples",
+8
+],
+[
+"Book III · Strategy",
+9
+],
+[
+"Book III · Elements of Strategy – Book III · Military Virtue of an Army",
+10
+],
+[
+"Book III · Boldness – Book III · Superiority of Numbers",
+11
+],
+[
+"Book III · The Surprise – Book III · Stratagem",
+12
+],
+[
+"Book III · Assembly of Forces in Space – Book III · Assembly of Forces in Time",
+13
+],
+[
+"Book III · Strategic Reserve – Book III · On the Suspension of the Act in Warfare",
+14
+],
+[
+"Book III · On the Character of Modern War – Book IV · The Combat in General",
+15
+],
+[
+"Book IV · The Combat in General (Continuation)",
+16
+],
+[
+"Book IV · On the Signification of the Combat – Book IV · Decision of the Combat",
+17
+],
+[
+"Book IV · Mutual Understanding As to a Battle – Book IV · The Battle(*)",
+18
+],
+[
+"Book IV · EFFECTS OF VICTORY (continuation) – Book IV · THE USE OF THE BATTLE (continued)",
+19
+],
+[
+"Book IV · Strategic Means of Utilising Victory",
+20
+],
+[
+"Book IV · Retreat After a Lost Battle – Book IV · Night Fighting",
+21
+]
+]
 },
 {
 "id": "frankenstein",
@@ -832,7 +4096,53 @@
 "blurb": "A girl follows a rabbit underground into a world of riddles and nonsense logic.",
 "chapters": 11,
 "chars": 141088,
-"shelf": "Novels"
+"shelf": "Novels",
+"contents": [
+[
+"Chapter I. Down the Rabbit-Hole",
+0
+],
+[
+"Chapter II. The Pool of Tears",
+1
+],
+[
+"Chapter III. A Caucus-Race and a Long Tale",
+2
+],
+[
+"Chapter IV. The Rabbit Sends in a Little Bill",
+3
+],
+[
+"Chapter V. Advice from a Caterpillar",
+4
+],
+[
+"Chapter VI. Pig and Pepper",
+5
+],
+[
+"Chapter VII. A Mad Tea-Party",
+6
+],
+[
+"Chapter VIII. The Queen's Croquet-Ground",
+7
+],
+[
+"Chapter IX. The Mock Turtle's Story",
+8
+],
+[
+"Chapter X. The Lobster Quadrille",
+9
+],
+[
+"Chapter XI. Who Stole the Tarts?",
+10
+]
+]
 },
 {
 "id": "tale-of-two-cities",
@@ -842,7 +4152,133 @@
 "blurb": "London and Paris before and during the French Revolution.",
 "shelf": "Novels",
 "chapters": 31,
-"chars": 747266
+"chars": 747266,
+"contents": [
+[
+"I. The Period – III. The Night Shadows",
+0
+],
+[
+"IV. The Preparation",
+1
+],
+[
+"V. The Wine-shop",
+2
+],
+[
+"VI. The Shoemaker",
+3
+],
+[
+"I. Five Years Later – II. A Sight",
+4
+],
+[
+"III. A Disappointment",
+5
+],
+[
+"IV. Congratulatory – V. The Jackal",
+6
+],
+[
+"VI. Hundreds of People",
+7
+],
+[
+"VII. Monseigneur in Town – VIII. Monseigneur in the Country",
+8
+],
+[
+"IX. The Gorgon's Head",
+9
+],
+[
+"X. Two Promises – XI. A Companion Picture",
+10
+],
+[
+"XII. The Fellow of Delicacy – XIII. The Fellow of No Delicacy",
+11
+],
+[
+"XIV. The Honest Tradesman",
+12
+],
+[
+"XV. Knitting",
+13
+],
+[
+"XVI. Still Knitting",
+14
+],
+[
+"XVII. One Night – XVIII. Nine Days",
+15
+],
+[
+"XIX. An Opinion – XX. A Plea",
+16
+],
+[
+"XXI. Echoing Footsteps",
+17
+],
+[
+"XXII. The Sea Still Rises – XXIII. Fire Rises",
+18
+],
+[
+"XXIV. Drawn to the Loadstone Rock",
+19
+],
+[
+"I. In Secret",
+20
+],
+[
+"II. The Grindstone – III. The Shadow",
+21
+],
+[
+"IV. Calm in Storm – V. The Wood-Sawyer",
+22
+],
+[
+"VI. Triumph – VII. A Knock at the Door",
+23
+],
+[
+"VIII. A Hand at Cards",
+24
+],
+[
+"IX. The Game Made",
+25
+],
+[
+"X. The Substance of the Shadow",
+26
+],
+[
+"XI. Dusk – XII. Darkness",
+27
+],
+[
+"XIII. Fifty-two",
+28
+],
+[
+"XIV. The Knitting Done",
+29
+],
+[
+"XV. The Footsteps Die Out For Ever",
+30
+]
+]
 },
 {
 "id": "monte-cristo",
@@ -855,6 +4291,208 @@
 "chars": 2584684,
 "tags": [
 "Red Rising's Roots"
+],
+"contents": [
+[
+"Chapters 1 – 2",
+0
+],
+[
+"Chapters 3 – 4",
+1
+],
+[
+"Chapters 6 – 7",
+3
+],
+[
+"Chapters 8 – 10",
+4
+],
+[
+"Chapters 11 – 12",
+5
+],
+[
+"Chapters 13 – 14",
+6
+],
+[
+"Chapters 15 – 16",
+7
+],
+[
+"Chapters 18 – 19",
+9
+],
+[
+"Chapters 20 – 21",
+10
+],
+[
+"Chapters 22 – 23",
+11
+],
+[
+"Chapters 24 – 25",
+12
+],
+[
+"Chapters 27 – 28",
+14
+],
+[
+"Chapters 29 – 30",
+15
+],
+[
+"Chapters 32 – 33",
+17
+],
+[
+"Chapters 35 – 36",
+21
+],
+[
+"Chapters 38 – 39",
+24
+],
+[
+"Chapters 41 – 42",
+26
+],
+[
+"Chapters 43 – 44",
+27
+],
+[
+"Chapters 45 – 46",
+28
+],
+[
+"Chapters 47 – 48",
+29
+],
+[
+"Chapters 49 – 51",
+30
+],
+[
+"Chapters 54 – 55",
+33
+],
+[
+"Chapters 56 – 57",
+34
+],
+[
+"Chapters 58 – 59",
+35
+],
+[
+"Chapters 60 – 61",
+36
+],
+[
+"Chapters 62 – 63",
+37
+],
+[
+"Chapters 64 – 65",
+38
+],
+[
+"Chapters 66 – 67",
+39
+],
+[
+"Chapters 68 – 70",
+40
+],
+[
+"Chapters 71 – 72",
+41
+],
+[
+"Chapters 74 – 75",
+43
+],
+[
+"Chapters 76 – 77",
+44
+],
+[
+"Chapters 79 – 80",
+47
+],
+[
+"Chapters 82 – 83",
+49
+],
+[
+"Chapters 84 – 85",
+50
+],
+[
+"Chapters 86 – 87",
+51
+],
+[
+"Chapters 88 – 89",
+52
+],
+[
+"Chapters 90 – 91",
+53
+],
+[
+"Chapters 92 – 93",
+54
+],
+[
+"Chapters 94 – 95",
+55
+],
+[
+"Chapters 96 – 97",
+56
+],
+[
+"Chapters 98 – 99",
+57
+],
+[
+"Chapters 100 – 102",
+58
+],
+[
+"Chapters 103 – 104",
+59
+],
+[
+"Chapters 105 – 106",
+60
+],
+[
+"Chapters 107 – 108",
+61
+],
+[
+"Chapters 109 – 111",
+62
+],
+[
+"Chapters 112 – 113",
+63
+],
+[
+"Chapters 114 – 115",
+64
+],
+[
+"Chapters 116 – 117",
+65
+]
 ]
 }
 ]

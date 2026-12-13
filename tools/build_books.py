@@ -1,5 +1,6 @@
 """Builds the study-book JSON files from Project Gutenberg plain-text files.
 Usage: python3 tools/build_books.py <folder with NNNN.txt files> <books folder> [book ids...]
+       python3 tools/build_books.py - books --contents   (only refresh the "contents" lists in catalog.json)
 The text files are the plain-text Project Gutenberg editions (see "pg" below), fetched from the
 GITenberg mirrors on GitHub, e.g. https://raw.githubusercontent.com/GITenberg/The-Iliad_2199/master/2199.txt
 All of these works and translations are in the public domain in the United States.
@@ -387,16 +388,30 @@ ORIGINAL_SHELVES = {'republic': 'Philosophy', 'meditations': 'Philosophy', 'art-
 RR = "Red Rising's Roots"
 TAGS = {'sophocles': [RR], 'republic': [RR], 'iliad': [RR], 'odyssey': [RR], 'monte-cristo': [RR], 'metamorphoses': [RR]}
 
+GENERIC = re.compile(r'(?i)^(book|chapter|part|canto|letter|section|act|scene|song|essay|lecture|volume|vol|preface|introduction|contents|index|notes?|appendix|prologue|epilogue|psalm|sura|tablet)\b[\s\w.,:;()\-]{0,12}$')
+def contents(bid):
+    """Named works inside a book (e.g. Antigone inside The Oedipus Plays), with the part each starts at, so Library search can find them."""
+    try: chs = json.load(open(OUT + bid + '.json'))['chapters']
+    except Exception: return None
+    out, seen = [], set()
+    for i, c in enumerate(chs):
+        t = re.sub(r'\s*·\s*part \d+$', '', c['title']).strip()
+        if t in seen or GENERIC.match(t) or re.fullmatch(r'[\dIVXLC .]+', t): continue
+        seen.add(t); out.append([t, i])
+    return out[:60] if len(out) >= 2 else None
+
 if __name__ == '__main__':
     only = sys.argv[3:]; metas = {}
-    for b in BOOKS:
+    if only == ['--contents']: only = []; BOOKS_RUN = False
+    else: BOOKS_RUN = True
+    for b in (BOOKS if BOOKS_RUN else []):
         if only and b['id'] not in only: continue
         m, s = build(b); metas[m['id']] = m
         ts = [c['title'] for c in json.loads(s)['chapters']]
         print(f"{b['id']:22} {m['chapters']:3} ch {len(s)//1024:5} KB | {ts[:4]} ... {ts[-2:]}")
 
     # Update catalog.json: keep the books already there and add or refresh the ones just built.
-    if metas:
+    if metas or not BOOKS_RUN:
         cat = json.load(open(OUT + 'catalog.json'))
         old = {c['id']: c for c in cat}
         for c in cat: c.setdefault('shelf', ORIGINAL_SHELVES.get(c['id'], 'Other'))
@@ -405,5 +420,8 @@ if __name__ == '__main__':
         allb = sorted(old.values(), key=lambda c: order.index(c['shelf']))
         for c in allb:
             if c['id'] in TAGS: c['tags'] = TAGS[c['id']]
+            ct = contents(c['id'])
+            if ct: c['contents'] = ct
+            else: c.pop('contents', None)
         open(OUT + 'catalog.json', 'w').write(json.dumps(allb, ensure_ascii=False, indent=0))
         print(len(allb), 'books in catalog')
