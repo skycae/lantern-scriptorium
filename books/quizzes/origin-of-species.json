@@ -1,0 +1,75 @@
+{
+ "intro": "Pigeons, Malthus, and one very long argument. What stayed with you from Darwin's book, scholar?",
+ "questions": [
+  {
+   "q": "Why did reading Malthus on population matter so much to Darwin's theory?",
+   "choices": [
+    "Malthus showed that species never change over time",
+    "Malthus proved that food supply grows faster than population",
+    "If organisms multiply geometrically while resources do not, a struggle for existence follows — and in that struggle, favourable variations tend to be preserved and unfavourable ones destroyed",
+    "Malthus demonstrated that breeders could create new species"
+   ],
+   "answer": 2,
+   "explain": "Darwin applies Malthus's ratio to all nature: every species produces far more offspring than can survive, so there must be a struggle for existence. That struggle is the arena in which natural selection works, preserving slight advantages with what Darwin calls a power of selection far beyond man's.",
+   "quote": "This is the doctrine of Malthus, applied to the whole animal and vegetable kingdoms.",
+   "anchor": "Introduction, and Chapter III, \"Struggle for Existence\"",
+   "part": 0
+  },
+  {
+   "q": "Why does the book open with variation under domestication — pigeons, dogs and cattle — rather than with nature?",
+   "choices": [
+    "Because Darwin needed to fill space before his evidence arrived",
+    "Because breeders' artificial selection shows, on a small and visible scale, how selection accumulating slight variations over generations can remake a form — the key to natural selection",
+    "Because domestic species are the only ones that vary",
+    "Because he wished to avoid offending religious readers"
+   ],
+   "answer": 1,
+   "explain": "Man has produced enormously different races of pigeon from a single stock by selecting small differences, generation on generation. Darwin uses this familiar, checkable case as the entering wedge: if man's selection can do this much, nature's selection, acting on all beings over geological time, can do far more.",
+   "quote": "Believing that it is always best to study some special group, I have, after deliberation, taken up domestic pigeons.",
+   "anchor": "Chapter I, \"Variation under Domestication\"",
+   "part": 1
+  },
+  {
+   "q": "In what sense does Darwin use the phrase \"struggle for existence\"?",
+   "choices": [
+    "Only for literal combat between animals of the same species",
+    "Only for competition between predator and prey",
+    "Only for man's struggle against disease",
+    "In a large and metaphorical sense: dependence of one being on another, competition, and above all success in leaving offspring"
+   ],
+   "answer": 3,
+   "explain": "Darwin warns the reader explicitly that he uses the term broadly: a plant at the edge of a desert struggles against drought, and a seedling struggles against the plants already clothing the ground. The real measure is not survival of the individual but leaving progeny.",
+   "quote": "I use the term Struggle for Existence in a large and metaphorical sense",
+   "anchor": "Chapter III, \"Struggle for Existence\"",
+   "part": 4
+  },
+  {
+   "q": "Critics objected that the fossil record shows no finely graded transitions between species. How does Darwin answer?",
+   "choices": [
+    "He argues the geological record is extremely imperfect — a history of the world imperfectly kept, of which we possess only a few scattered chapters",
+    "He claims fossils are not remains of real organisms",
+    "He says transitions exist but are all in private collections",
+    "He concedes that species must have appeared suddenly"
+   ],
+   "answer": 0,
+   "explain": "Darwin devotes two chapters to turning the objection around: geological formations capture only brief, widely separated snapshots, and soft-bodied or intermediate forms are rarely preserved. The absence of transitional fossils, he argues, is exactly what an imperfect record would lead us to expect.",
+   "quote": "a history of the world imperfectly kept, and written in a changing dialect",
+   "anchor": "Chapters IX–X, on the imperfection of the geological record",
+   "part": 15
+  },
+  {
+   "q": "The book closes with its most famous sentence. From what, according to Darwin's final paragraph, have \"endless forms most beautiful\" been evolved?",
+   "choices": [
+    "From a separate creation for every species",
+    "From a few forms, or from one — life breathed into a single beginning and unfolded by natural laws ever since",
+    "From forms arriving on meteors from other worlds",
+    "From the continual spontaneous generation of new species"
+   ],
+   "answer": 1,
+   "explain": "The conclusion gathers the whole argument: laws acting around us — growth with reproduction, inheritance, variability, selection — have produced all living forms from so simple a beginning. Darwin pointedly says almost nothing about man in the book, only that light will be thrown on his origin.",
+   "quote": "from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.",
+   "anchor": "Chapter XIV, \"Recapitulation and Conclusion\" — the final paragraph",
+   "part": 23
+  }
+ ]
+}

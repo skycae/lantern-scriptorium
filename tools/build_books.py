@@ -178,6 +178,14 @@ def bookch(fmt):
         n = re.match(r'CHAPTER ([IVXL]+)', t.strip()).group(1)
         return fmt.format(b=st[0], c=n)
     return f
+def booktitled():
+    # "BOOK I. ON THE NATURE OF WAR" / "CHAPTER III. THE GENIUS FOR WAR" -> "Book I · The Genius for War"
+    st = ['']
+    def f(t):
+        m = re.match(r'BOOK ([IVXL]+)', t.strip())
+        if m: st[0] = m.group(1); return 'Book ' + st[0]
+        return 'Book ' + st[0] + ' · ' + nice(re.sub(r'^CHAPTER [IVXL]+\.\s*', '', t.strip()))
+    return f
 KJV = ['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings',
  '1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon','Isaiah','Jeremiah',
  'Lamentations','Ezekiel','Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah',
@@ -337,6 +345,19 @@ dict(id='tao-te-ching', pg=216, file='216.txt', title='Tao Te Ching', author='La
 dict(id='koran', pg=2800, file='2800.txt', title="The Qur'an", author='Muhammad (revealed text)', year='c. 632', tr='J. M. Rodwell', shelf='Religion',
      blurb="Islam's holy book. This translation arranges the suras in the order scholars of the 1800s thought they were revealed.", start=1278, head=r'^SURA', drop=r'^_{5,}', fnum=True,
      tf=sura),
+# ---- Added 2026-12-13 for Muse's quiz bank (batch 1)
+dict(id='gorgias', pg=1672, file='1672.txt', title='Gorgias', author='Plato', year='c. 380 BC', tr='Benjamin Jowett', shelf='Oratory & Rhetoric',
+     blurb='Socrates asks what rhetoric really is, and whether it is better to suffer wrong than to do it.', start=2130, first='Gorgias', cap=25000),
+dict(id='new-atlantis', pg=2434, file='2434.txt', title='New Atlantis', author='Francis Bacon', year='1627', shelf='Philosophy',
+     blurb="Sailors land on a hidden island run by a college of scientists, Salomon's House.", start=86, first='New Atlantis', cap=25000),
+dict(id='analects', pg=3330, file='3330.txt', title='The Analects', author='Confucius', year='c. 475 BC', tr='James Legge', shelf='Philosophy',
+     blurb='Short sayings of the Master on goodness, ritual, learning and government.', start=398, head=r'^BOOK [IVXL]+\.', tf=lambda t: t.split('.')[0].split()[1], merge=12000, unit='Books '),
+dict(id='on-war', pg=1946, file='1946.txt', title='On War, Books I–IV', author='Carl von Clausewitz', year='1832', tr='J. J. Graham', shelf='Politics',
+     blurb='A Prussian general asks what war is: friction, genius, and war as policy by other means.', start=938, head=r'^(BOOK [IVX]+[ .]|CHAPTER [IVXL]+\. )', tf=booktitled(), merge=15000),
+dict(id='origin-of-species', pg=1228, file='1228.txt', title='On the Origin of Species', author='Charles Darwin', year='1859', shelf='Philosophy',
+     blurb="Darwin's 'one long argument' for evolution by natural selection.", start=306, head=r'^(INTRODUCTION\.|\d+\. [A-Z])', tf=lambda t: nice(re.sub(r'^\d+\.\s*', '', t)), stop=r'^INDEX\.'),
+dict(id='herodotus-2', pg=2456, file='2456.txt', title='The Histories, Books V–IX', author='Herodotus', year='c. 430 BC', tr='G. C. Macaulay', shelf='History',
+     blurb='The Ionian Revolt, Marathon, Thermopylae, Salamis and Plataea.', start=68, head=r'^BOOK '+R+r'\. ', drop=r'^NOTES TO BOOK', tf=lambda t: nice(t.split('.')[0])+' · '+nice(t.split('CALLED')[-1])),
 ]
 
 ORIGINAL_SHELVES = {'republic': 'Philosophy', 'meditations': 'Philosophy', 'art-of-war': 'Politics', 'prince': 'Politics',
@@ -350,8 +371,8 @@ if __name__ == '__main__':
         ts = [c['title'] for c in json.loads(s)['chapters']]
         print(f"{b['id']:22} {m['chapters']:3} ch {len(s)//1024:5} KB | {ts[:4]} ... {ts[-2:]}")
 
-    # Rebuild catalog.json: keep the original ten books (from parse.py) and add or refresh these.
-    if not only:
+    # Update catalog.json: keep the books already there and add or refresh the ones just built.
+    if metas:
         cat = json.load(open(OUT + 'catalog.json'))
         old = {c['id']: c for c in cat}
         for c in cat: c.setdefault('shelf', ORIGINAL_SHELVES.get(c['id'], 'Other'))

@@ -236,6 +236,37 @@
 "chars": 1189130
 },
 {
+"id": "new-atlantis",
+"title": "New Atlantis",
+"author": "Francis Bacon",
+"year": "1627",
+"blurb": "Sailors land on a hidden island run by a college of scientists, Salomon's House.",
+"shelf": "Philosophy",
+"chapters": 4,
+"chars": 83706
+},
+{
+"id": "analects",
+"title": "The Analects",
+"author": "Confucius",
+"year": "c. 475 BC",
+"blurb": "Short sayings of the Master on goodness, ritual, learning and government.",
+"translator": "James Legge",
+"shelf": "Philosophy",
+"chapters": 10,
+"chars": 160077
+},
+{
+"id": "origin-of-species",
+"title": "On the Origin of Species",
+"author": "Charles Darwin",
+"year": "1859",
+"blurb": "Darwin's 'one long argument' for evolution by natural selection.",
+"shelf": "Philosophy",
+"chapters": 24,
+"chars": 891824
+},
+{
 "id": "bible-ot",
 "title": "The Bible: Old Testament",
 "author": "King James Version",
@@ -442,6 +473,17 @@
 "chars": 124719
 },
 {
+"id": "gorgias",
+"title": "Gorgias",
+"author": "Plato",
+"year": "c. 380 BC",
+"blurb": "Socrates asks what rhetoric really is, and whether it is better to suffer wrong than to do it.",
+"translator": "Benjamin Jowett",
+"shelf": "Oratory & Rhetoric",
+"chapters": 8,
+"chars": 193428
+},
+{
 "id": "herodotus",
 "title": "The Histories, Books I–IV",
 "author": "Herodotus",
@@ -557,6 +599,17 @@
 "shelf": "History",
 "chapters": 29,
 "chars": 928127
+},
+{
+"id": "herodotus-2",
+"title": "The Histories, Books V–IX",
+"author": "Herodotus",
+"year": "c. 430 BC",
+"blurb": "The Ionian Revolt, Marathon, Thermopylae, Salamis and Plataea.",
+"translator": "G. C. Macaulay",
+"shelf": "History",
+"chapters": 16,
+"chars": 756056
 },
 {
 "id": "art-of-war",
@@ -681,6 +734,17 @@
 "shelf": "Politics",
 "chapters": 27,
 "chars": 766495
+},
+{
+"id": "on-war",
+"title": "On War, Books I–IV",
+"author": "Carl von Clausewitz",
+"year": "1832",
+"blurb": "A Prussian general asks what war is: friction, genius, and war as policy by other means.",
+"translator": "J. J. Graham",
+"shelf": "Politics",
+"chapters": 22,
+"chars": 564117
 },
 {
 "id": "frankenstein",

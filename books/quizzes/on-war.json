@@ -1,0 +1,47 @@
+{
+ "intro": "Friction, fog, and war's strange trinity. Clausewitz is dense country, scholar — let's see what you carried out.",
+ "questions": [
+  {
+   "q": "In Clausewitz's \"wonderful trinity\" (often translated \"remarkable trinity\"), war is composed of three tendencies. Which one does he assign chiefly to the people?",
+   "choices": [
+    "The play of chance and probability",
+    "Subordination to reason and policy",
+    "Primordial violence, hatred and enmity — a blind natural force",
+    "The talent and courage of the commander"
+   ],
+   "answer": 2,
+   "explain": "The trinity balances three poles: the people's passion (original violence, hatred and animosity, a blind instinct), the general and his army working amid probability and chance, and the government's reason, which keeps war a political instrument. A theory that ignores any pole, Clausewitz says, would be useless.",
+   "quote": "The first of these three phases concerns more the people",
+   "anchor": "Book I, Chapter 1, section 28: the trinity",
+   "part": 0
+  },
+  {
+   "q": "Clausewitz's most famous claim is that war is a continuation of something by other means. Of what — and what follows from it?",
+   "choices": [
+    "Of policy: war must remain subordinate to its political purpose, since it has its own grammar but not its own logic",
+    "Of economics: war must always pay for itself in plunder",
+    "Of religion: war must serve the faith of the state",
+    "Of diplomacy's failure: once war begins, politics must fall silent"
+   ],
+   "answer": 0,
+   "explain": "War is a mere continuation of policy by other means: the political object is the goal, war only the instrument, and the instrument must never be considered apart from its purpose. That is why Clausewitz insists the statesman and the soldier must understand each other's business.",
+   "quote": "WAR IS A MERE CONTINUATION OF POLICY BY OTHER MEANS.",
+   "anchor": "Book I, Chapter 1, section 24",
+   "part": 0
+  },
+  {
+   "q": "Why does Clausewitz give the name \"friction\" to the force that makes real war so different from war on paper?",
+   "choices": [
+    "Because armies literally wear out their equipment through use",
+    "Because generals and their staffs quarrel over plans",
+    "Because allies disagree about the object of the war",
+    "Because countless small incidents — weather, fear, error, chance — combine to lower performance, so that everything simple becomes difficult"
+   ],
+   "answer": 3,
+   "explain": "Friction is the accumulation of the countless minor hindrances that never appear in theory: danger, exertion, imperfect information and chance. It is, Clausewitz says, the only concept that roughly corresponds to what distinguishes real war from war on paper.",
+   "quote": "Everything is very simple in War, but the simplest thing is difficult.",
+   "anchor": "Book I, Chapter 7: Friction in War",
+   "part": 3
+  }
+ ]
+}
