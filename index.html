@@ -231,6 +231,7 @@ h3.sec:first-child{margin-top:0}
 
 /* wardrobe */
 .wardrobe{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px}
+.wardrobe>div:first-child{position:sticky;top:57px;align-self:start;z-index:1;background:var(--vellum)}
 .wardrobe .preview{background:var(--paper);border-radius:110px 110px 10px 10px;border:3px solid var(--gold);padding:10px}
 .wardrobe .preview svg{width:100%}
 .opts{display:grid;gap:12px}
@@ -294,7 +295,9 @@ h3.sec:first-child{margin-top:0}
   .crest .who{font-size:17px}
   .hbtn .lbl{display:none}
   .wardrobe{grid-template-columns:1fr}
-  .wardrobe .preview{max-width:200px;margin:0 auto}
+  .wardrobe>div:first-child{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin:-16px -18px 0;padding:10px 18px 8px;border-bottom:1px solid var(--vellum-edge);box-shadow:0 6px 10px -8px rgba(0,0,0,.5)}
+  .wardrobe .preview{width:120px;max-width:120px;margin:0;padding:6px}
+  .wardrobe>div:first-child>div:last-child{width:76px!important;margin:0!important}
 }
 @media (max-width:560px){
   .crest{max-width:200px;padding:6px 9px}
