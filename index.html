@@ -231,6 +231,8 @@ h3.sec:first-child{margin-top:0}
 
 /* wardrobe */
 .wardrobe{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px}
+.wardrobe .fpreview{width:140px;margin:10px auto 0}
+.wardrobe>div:first-child{position:sticky;top:57px;align-self:start;z-index:1;background:var(--vellum)}
 .wardrobe .preview{background:var(--paper);border-radius:110px 110px 10px 10px;border:3px solid var(--gold);padding:10px}
 .wardrobe .preview svg{width:100%}
 .opts{display:grid;gap:12px}
@@ -294,7 +296,9 @@ h3.sec:first-child{margin-top:0}
   .crest .who{font-size:17px}
   .hbtn .lbl{display:none}
   .wardrobe{grid-template-columns:1fr}
-  .wardrobe .preview{max-width:200px;margin:0 auto}
+  .wardrobe>div:first-child{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin:-16px -18px 0;padding:10px 18px 8px;border-bottom:1px solid var(--vellum-edge);box-shadow:0 6px 10px -8px rgba(0,0,0,.5)}
+  .wardrobe .preview{width:120px;max-width:120px;margin:0;padding:6px}
+  .wardrobe .preview.fpreview{width:92px;max-width:92px;margin:0;padding:6px 4px}
 }
 @media (max-width:560px){
   .crest{max-width:200px;padding:6px 9px}
@@ -951,7 +955,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
 /* ================= wardrobe ================= */
 function openWardrobe(){
   const p=JSON.parse(JSON.stringify(S.profile));const f=JSON.parse(JSON.stringify(S.familiar));const lv=level();
-  const prev=el("div",{class:"preview"});const fprev=el("div",{style:"width:110px;margin:8px auto 0"});
+  const prev=el("div",{class:"preview"});const fprev=el("div",{class:"preview fpreview"});
   const upd=()=>{prev.innerHTML=scholarSVG(p);fprev.innerHTML=famSVG(f.kind);rebuild()};
   const opts=el("div",{class:"opts"});
   const row=(label,...c)=>el("div",{class:"opt"},el("label",{class:"l",text:label}),...c);
