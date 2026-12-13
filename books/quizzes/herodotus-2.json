@@ -1,0 +1,75 @@
+{
+ "intro": "Revolt, invasion, and three of the most famous battles ever fought. Steady, scholar — Persia is coming.",
+ "questions": [
+  {
+   "q": "Why does Herodotus call the twenty Athenian ships sent to aid the Ionian Revolt \"the beginning of evils\" for Greeks and barbarians alike?",
+   "choices": [
+    "Because the ships were lost in a storm, bankrupting Athens",
+    "Because the Athenians and Ionians burned Sardis, a Persian royal city — an insult Darius never forgot, which set the path toward the great invasions",
+    "Because the ships carried a plague back to Greece",
+    "Because Athens broke a treaty with Sparta by sending them"
+   ],
+   "answer": 1,
+   "explain": "Athens and Eretria sent ships to help the Ionians, and the expedition burned Sardis, including a temple — Herodotus says these ships were the beginning of evils. Darius, told of the burning, asked who the Athenians were and ordered a servant to remind him daily at dinner: \"Master, remember the Athenians.\"",
+   "quote": "These ships proved to be the beginning of evils for the Hellenes and the Barbarians.",
+   "anchor": "Book V, 97 — Athens joins the Ionian Revolt",
+   "part": 2
+  },
+  {
+   "q": "Why did the Spartans arrive at Athens only after the battle of Marathon was already won?",
+   "choices": [
+    "Their army was fighting a helot revolt in Messenia",
+    "They were delayed by contrary winds on the march",
+    "They would not march out before the full moon, because their law forbade it, and so came only in time to view the Persian dead",
+    "They waited for their allies from Corinth to join them"
+   ],
+   "answer": 2,
+   "explain": "The runner Pheidippides reached Sparta the day after leaving Athens, and the Spartans were willing, but it was the ninth day of the month and their custom forbade marching before the moon was full. Two thousand of them arrived after the battle, went out to Marathon to see the Medes, praised the Athenians, and went home.",
+   "quote": "for it was the ninth day of the month, and on the ninth day they said they would not go forth, nor until the circle of the moon should be full.",
+   "anchor": "Book VI, 106 and 120 — the Spartan delay",
+   "part": 5
+  },
+  {
+   "q": "How was Leonidas' position at Thermopylae turned, after days of successful defence of the pass?",
+   "choices": [
+    "A local Greek, Ephialtes, showed the Persians the Anopaea mountain path that led behind the Greek lines, and Hydarnes' force marched by night to descend on them",
+    "The Persian fleet landed troops behind the pass by sea",
+    "The Phocians guarding the pass mutinied and went home",
+    "Xerxes' engineers dug a tunnel under the Middle Gate"
+   ],
+   "answer": 0,
+   "explain": "The narrow pass neutralised Persia's numbers until Epialtes (Ephialtes) of Malis, hoping for a reward, revealed the mountain track. The Phocian guard on the path was brushed aside, and Leonidas, learning the Persians were coming down behind him, dismissed most of his army and stayed with his three hundred — and the Thespians who would not leave.",
+   "quote": "Epialtes the son of Eurydemos, a Malian, came to speech with him, supposing that he would win a very great reward from the king",
+   "anchor": "Book VII, 213–218 — Ephialtes and the Anopaea path",
+   "part": 9
+  },
+  {
+   "q": "What stratagem did Themistocles use to make sure the decisive sea battle was fought in the narrow straits of Salamis?",
+   "choices": [
+    "He bribed the Phoenician admirals to change sides",
+    "He set fire to the Persian fleet's supply depot at Phalerum",
+    "He challenged Xerxes to single combat before both fleets",
+    "He sent his slave Sikinnos (Sicinnus) to Xerxes with a false message — that the Greeks were about to slip away — luring the Persian fleet to seal the exits and fight where its numbers could not be used"
+   ],
+   "answer": 3,
+   "explain": "The Greek council wanted to withdraw to the Isthmus, which Themistocles believed would scatter the fleet and lose the war. His secret message forced Xerxes' hand: the Persians blocked the straits overnight, and the battle was fought in confined water where Greek seamanship, not Persian numbers, told.",
+   "quote": "Sikinnos went up to Xerxes and spoke these words",
+   "anchor": "Book VIII, 75 — the message of Sicinnus",
+   "part": 12
+  },
+  {
+   "q": "At Plataea, the final land battle of the invasion, who commanded the Greek army, and which Persian commander fell there?",
+   "choices": [
+    "Themistocles of Athens; the Persian admiral Ariabignes fell",
+    "Pausanias, the Spartan regent; Mardonius, Xerxes' general left in Greece, was killed in the fighting",
+    "Miltiades of Athens; Datis the Mede was killed",
+    "Aristides of Athens; Artaphernes was taken prisoner"
+   ],
+   "answer": 1,
+   "explain": "Pausanias the son of Cleombrotos, guardian of Leonidas' young son, led the Greeks. Mardonios fought on a white horse among a thousand picked Persians, and when he was slain by the Spartan Arimnestos the Persians broke. Herodotus adds that on the same day the Greeks also won at Mycale in Ionia.",
+   "quote": "Now Mardonios was slain by Arimnestos",
+   "anchor": "Book IX, 53–70 — the battle of Plataea",
+   "part": 14
+  }
+ ]
+}

@@ -1065,6 +1065,25 @@ function localQuiz(text){
     qs.push({q:"Fill in the missing word: “"+s.trim().replace(new RegExp("\\b"+ans+"\\b"),"_____")+"”",choices,answer:choices.indexOf(ans),explain:"The passage reads: “"+s.trim()+"”",quote:""})}
   return qs.length?{intro:"I copied out some lines from what you read. Which word is missing?",questions:qs,local:true}:null;
 }
+// pre-written question banks (books/quizzes/<id>.json): work offline, used when AI quizzes aren't available
+const bankCache={};
+async function loadBank(id){if(!(id in bankCache)){try{const r=await fetch("books/quizzes/"+id+".json");bankCache[id]=r.ok?await r.json():null}catch(e){bankCache[id]=null}}return bankCache[id]}
+async function bankQuiz(text){
+  const bank=await loadBank(BOOK.id);if(!bank||!Array.isArray(bank.questions))return null;
+  const p=prog(BOOK.id);const asked=p.bankAsked||(p.bankAsked={});
+  // only parts already reached (no spoilers); questions asked least often first (saved, so no repeats across visits), then the current part
+  const ready=bank.questions.map((q,i)=>({q,i})).filter(x=>(x.q.part??0)<=CH)
+    .sort((a,b)=>((asked[a.i]||0)-(asked[b.i]||0))||((a.q.part===CH?0:1)-(b.q.part===CH?0:1))||(Math.random()-.5));
+  const pool=ready.slice(0,5);if(!pool.length)return null;
+  // always include at least one "why" question when the bank has one
+  const isWhy=x=>/\bwhy\b/i.test(x.q.q);
+  if(!pool.some(isWhy)){const w=ready.slice(5).find(isWhy);if(w)pool[pool.length-1]=w}
+  const qs=pool.map(({q,i})=>{asked[i]=(asked[i]||0)+1;const order=q.choices.map((_,j)=>j).sort(()=>Math.random()-.5);
+    return {q:q.q,choices:order.map(j=>q.choices[j]),answer:order.indexOf(q.answer),explain:q.explain||"",quote:q.quote||""}});
+  // a short set gets topped up with a couple of fill-in-the-blank lines from the passage
+  if(qs.length<3){const extra=localQuiz(text);if(extra)qs.push(...extra.questions.slice(0,3-qs.length))}
+  return {intro:bank.intro||"",questions:qs,bank:true};
+}
 async function startQuiz(){
   if(!BOOK)return;
   const {text,upto}=passageForQuiz();const ch=BOOK.chapters[CH];
@@ -1086,9 +1105,10 @@ PASSAGE:
 ${text}
 """`;
     try{quiz=validQuiz(await s.json(prompt,{signal:ctrl.signal,modelTier:"default",cache:false}))}
-    catch(e){if(cancelled)return;console.warn("quiz",e);if(e?.code==="not_granted")aiDenied=true;tline.firstChild.textContent=e?.code==="rate_limited"?S.familiar.name+" is out of ink for a moment. Here are some fill-in-the-blank questions instead":"Copying out some lines instead";}
+    catch(e){if(cancelled)return;console.warn("quiz",e);if(e?.code==="not_granted")aiDenied=true;tline.firstChild.textContent=e?.code==="rate_limited"?S.familiar.name+" is out of ink for a moment. Here are some other questions instead":"Copying out some lines instead";}
   }
   if(cancelled)return;
+  if(!quiz){quiz=await bankQuiz(text);if(cancelled)return;if(quiz&&!s)quiz.note="Questions from the Scriptorium's scholars. For questions on exactly the page you just read, open the game in Claude."}
   if(!quiz){quiz=localQuiz(text);if(quiz&&!s)quiz.note="AI-written quizzes need this page open in Claude. These come straight from your text."}
   if(!quiz){body.textContent="";body.append(el("p",{class:"intro",text:"Read a little further first, then I'll have questions for you."}));return}
   runQuiz(body,quiz,upto,ch.title);

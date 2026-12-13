@@ -1,0 +1,75 @@
+{
+ "intro": "Short sayings, deep roots. The Master is economical with words, scholar — let's see if you were not.",
+ "questions": [
+  {
+   "q": "What is ren, the quality Confucius' disciples ask about more than any other?",
+   "choices": [
+    "Ritual propriety in court ceremonies",
+    "Filial obedience to one's parents",
+    "Humaneness or benevolence — the supreme virtue of loving others and perfecting oneself in relationship with them",
+    "Cleverness in speech and argument"
+   ],
+   "answer": 2,
+   "explain": "Ren (Legge translates it \"perfect virtue\" or \"benevolence\") is the crowning virtue of the Analects and is deliberately hard to pin down: the Master answers each disciple differently. To Fan Ch'ih he says it is \"to love all men\"; to Yen Yuan, to subdue oneself and return to propriety.",
+   "quote": "To subdue one's self and return to propriety, is perfect virtue.",
+   "anchor": "Book XII, 1 and 22 (Yen Yuan and Fan Ch'ih ask about perfect virtue)",
+   "part": 5
+  },
+  {
+   "q": "Why does Confucius treat filial piety — reverence for parents and elders — as foundational to all virtue?",
+   "choices": [
+    "Because the family is the root from which ren and social order grow; a man rooted in reverence at home rarely rebels against order abroad",
+    "Because ancestors grant rain and harvests to obedient sons",
+    "Because parents are legally responsible for their sons' crimes",
+    "Because old men make the wisest rulers"
+   ],
+   "answer": 0,
+   "explain": "It is the disciple Yu (Youzi) who says it, in Book I, and the Master's teaching builds on it: reverence learned in the household is the root from which benevolence and social order grow. Yu adds that such a man is seldom inclined to offend against his superiors.",
+   "quote": "Filial piety and fraternal submission!-- are they not the root of all benevolent actions?",
+   "anchor": "Book I, 2 — Youzi on the root of ren",
+   "part": 0
+  },
+  {
+   "q": "Asked whether one word could guide a whole life, Confucius named shu — reciprocity. What does the rule say?",
+   "choices": [
+    "Do unto others before they do unto you",
+    "What you do not want done to yourself, do not do to others",
+    "Never refuse a request from a friend",
+    "Speak only when spoken to"
+   ],
+   "answer": 1,
+   "explain": "Shu, reciprocity, is Confucius' silver rule: use yourself as the measure for treating others. Zigong is told it is the one word that may be practised for a whole life — the practical, everyday face of ren.",
+   "quote": "What you do not want done to yourself, do not do to others.",
+   "anchor": "Book XV, 23 (Legge's numbering): Tsze-kung asks for one word",
+   "part": 7
+  },
+  {
+   "q": "What, in a famous contrast, distinguishes the junzi (the gentleman, or exemplary person) from the xiaoren (the small man)?",
+   "choices": [
+    "The gentleman is born noble; the small man is born common",
+    "The gentleman loves study; the small man loves pleasure",
+    "The gentleman seeks wealth honourably; the small man seeks it quickly",
+    "The gentleman understands what is right; the small man understands what is profitable"
+   ],
+   "answer": 3,
+   "explain": "The Analects return again and again to this contrast of orientations: the junzi's mind is set on righteousness, the xiaoren's on advantage. Junzi is an achievement of character, not a birth — anyone may become one by learning.",
+   "quote": "The mind of the superior man is conversant with righteousness; the mind of the mean man is conversant with gain.",
+   "anchor": "Book IV, 16: the superior man and the mean man",
+   "part": 1
+  },
+  {
+   "q": "Why does Confucius insist on the \"rectification of names\" as the first business of government?",
+   "choices": [
+    "Because if names do not match reality, words lose their meaning, affairs cannot be carried out, rites and order decay, and the people no longer know how to act",
+    "Because tax registers must list every subject correctly",
+    "Because foreign envoys are confused by Chinese titles",
+    "Because a ruler's own name must be kept sacred"
+   ],
+   "answer": 0,
+   "explain": "Asked what he would do first in government, Confucius answers: rectify names — let a ruler be a ruler, a minister a minister, a father a father, a son a son. If titles drift from conduct, language fails, and with it every practical and moral order built on language.",
+   "quote": "If names be not correct, language is not in accordance with the truth of things.",
+   "anchor": "Book XIII, 3: Tsze-lu asks about government",
+   "part": 5
+  }
+ ]
+}

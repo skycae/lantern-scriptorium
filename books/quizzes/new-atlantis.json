@@ -1,0 +1,75 @@
+{
+ "intro": "A hidden island, a house of wonders, and very polite strangers. What did Bensalem leave with you?",
+ "questions": [
+  {
+   "q": "How do the narrator and his companions come to Bensalem at the start of the story?",
+   "choices": [
+    "They are shipwrecked while fleeing pirates in the Atlantic",
+    "They are blown off course sailing from Peru toward China and Japan, and with provisions failing they sight an unknown island",
+    "They are sent by the King of Spain to find a southern continent",
+    "They follow a map bought from a Portuguese merchant"
+   ],
+   "answer": 1,
+   "explain": "The ship sails from Peru for China and Japan, is driven off course by winds, and the crew, sick and nearly out of food, come upon Bensalem — an island unknown to the rest of the world. The accidental arrival is the point: Bensalem is found only by chance.",
+   "quote": "We sailed from Peru, (where we had continued for the space of one whole year) for China and Japan, by the South Sea",
+   "anchor": "The opening voyage and landfall",
+   "part": 0
+  },
+  {
+   "q": "By what other name is Salomon's House, the island's great research foundation, also called?",
+   "choices": [
+    "The College of the Six Days' Works",
+    "The House of Wisdom",
+    "The Royal Society of Bensalem",
+    "The Temple of Solomon"
+   ],
+   "answer": 0,
+   "explain": "Salomon's House is also styled the College of the Six Days' Works — the six days of Creation — because its work is the study of God's works in nature. Bacon modelled the name on Solomon's reputed natural knowledge.",
+   "quote": "sometimes called Salomon's House, and sometimes the College of the Six Days Works",
+   "anchor": "The account of Salomon's House",
+   "part": 1
+  },
+  {
+   "q": "In his great speech, the Father of Salomon's House states the foundation's purpose. What is it?",
+   "choices": [
+    "To preserve ancient learning unchanged for future ages",
+    "To train priests and magistrates for the island",
+    "The knowledge of causes and the secret motions of things, enlarging human power over nature",
+    "To discover new trade routes and colonies for Bensalem"
+   ],
+   "answer": 2,
+   "explain": "The Father defines the end of the foundation as knowledge of causes joined to power: understanding nature in order to extend what human beings can do. It is Bacon's whole programme of science in one sentence.",
+   "quote": "The end of our foundation is the knowledge of causes, and secret motions of things; and the enlarging of the bounds of human empire, to the effecting of all things possible.",
+   "anchor": "The Father of Salomon's House, his speech on the foundation's end",
+   "part": 3
+  },
+  {
+   "q": "Bensalem is hidden from the world, yet knows everything about it. How does the island gather foreign knowledge?",
+   "choices": [
+    "By interrogating every shipwrecked crew that reaches its shores",
+    "By a network of allied kings who send reports",
+    "By buying books from travelling merchants at its one open port",
+    "Fellows of Salomon's House travel abroad in disguise — the \"Merchants of Light\" — and return with books, instruments and accounts of other nations' knowledge"
+   ],
+   "answer": 3,
+   "explain": "Twelve of the fellows sail into foreign countries under the names of other nations, concealing their own, and bring home books, abstracts and patterns of experiments. Bensalem stays hidden while importing the world's learning: knowledge flows one way.",
+   "quote": "These we call Merchants of Light.",
+   "anchor": "The Father's account of the foundation's travellers",
+   "part": 3
+  },
+  {
+   "q": "Why do the fellows of Salomon's House keep some of their inventions secret, revealing others only to the state and some not at all?",
+   "choices": [
+    "Because they judge that some discoveries would be dangerous or harmful if published, and they take oaths to decide together what may be revealed",
+    "Because unfinished inventions would embarrass the foundation",
+    "Because the king forbids any invention to leave the island",
+    "Because each inventor owns his discovery and sells it privately"
+   ],
+   "answer": 0,
+   "explain": "The fellows swear an oath of secrecy and hold consultations on which inventions may be published, which given to the state, and which withheld entirely. Bacon builds moral gatekeeping into the heart of his scientific utopia — power over nature comes with the duty to judge its use.",
+   "quote": "take all an oath of secrecy, for the concealing of those which we think fit to keep secret",
+   "anchor": "The close of the Father's speech",
+   "part": 3
+  }
+ ]
+}

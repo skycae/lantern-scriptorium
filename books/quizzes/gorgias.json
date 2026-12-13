@@ -1,0 +1,75 @@
+{
+ "intro": "Three challengers, one stubborn old man, and the question of what words can do. Ready, scholar?",
+ "questions": [
+  {
+   "q": "What does Socrates argue rhetoric actually is, against Gorgias' claim that it is a great art?",
+   "choices": [
+    "A true art of the soul, equal to medicine for the body",
+    "Not an art at all but a knack or routine — a branch of flattery that aims at pleasure, not at the good",
+    "A branch of mathematics applied to speech",
+    "A divine gift that cannot be taught or analysed"
+   ],
+   "answer": 1,
+   "explain": "Socrates denies rhetoric the title of technē, a real art, because it can give no rational account of what it does. He classes it as a practised knack for producing gratification — one quarter of the larger business of flattery.",
+   "quote": "Not an art at all, Polus.",
+   "anchor": "Socrates with Gorgias and Polus, on rhetoric as flattery (c. 463a–466a)",
+   "part": 1
+  },
+  {
+   "q": "Why does Socrates compare rhetoric to cookery in his scheme of true and counterfeit arts?",
+   "choices": [
+    "Because both are practised indoors by servants",
+    "Because both require long apprenticeships in Athens",
+    "Because cookery counterfeits medicine by pleasing the body without knowing its good, just as rhetoric counterfeits justice by pleasing the soul without improving it",
+    "Because both were invented by the Sophists"
+   ],
+   "answer": 2,
+   "explain": "Socrates sets out a fourfold scheme: as cookery pretends to be medicine for the body, rhetoric pretends to be justice for the soul. Both flatter by aiming at what is pleasant instead of what is best — the analogy is the engine of the whole dialogue.",
+   "quote": "Cookery simulates the disguise of medicine, and pretends to know what food is the best for the body",
+   "anchor": "The fourfold scheme of arts and flatteries (c. 464b–465d)",
+   "part": 1
+  },
+  {
+   "q": "Against Polus, Socrates defends a shocking ranking of evils. Which is worse, in his argument?",
+   "choices": [
+    "Suffering injustice is worse, because the victim loses property and honour",
+    "They are exactly equal, and only the law distinguishes them",
+    "Neither is an evil; only being caught matters",
+    "Doing injustice is worse than suffering it, because it corrupts the doer's soul"
+   ],
+   "answer": 3,
+   "explain": "Socrates argues that doing wrong is more shameful and more harmful than suffering it, because the harm lands in the wrongdoer's own soul. Polus' example of the happy tyrant Archelaus is turned on its head: the unpunished tyrant is the most miserable of men.",
+   "quote": "for to do injustice is the greater evil of the two.",
+   "anchor": "Socrates with Polus, on doing and suffering wrong (c. 474b–479e)",
+   "part": 2
+  },
+  {
+   "q": "What is Callicles' doctrine of \"justice according to nature\"?",
+   "choices": [
+    "By nature the stronger and better should rule and have more; conventional laws are made by the weak majority to shackle them",
+    "By nature all men are equal and should share property in common",
+    "By nature the eldest should rule, as in a household",
+    "By nature justice is whatever the gods reward in the afterlife"
+   ],
+   "answer": 0,
+   "explain": "Callicles turns Socrates' world upside down: nature herself, shown in animals and in conquering cities, teaches that the superior man should have more than his inferiors. Ordinary justice, he says, is a trick of the weak, who praise equality out of fear.",
+   "quote": "nature herself intimates that it is just for the better to have more than the worse, the more powerful than the weaker",
+   "anchor": "Callicles' great speech (c. 482c–484c)",
+   "part": 3
+  },
+  {
+   "q": "Why, in the myth Socrates tells at the end, are the dead judged naked — stripped of body, wealth, family and fine appearance?",
+   "choices": [
+    "Because the judges of the dead are blind",
+    "So that judgment falls on the soul itself, whose scars and deformities from injustice are visible with nothing to disguise them",
+    "Because Zeus wished to save the judges time",
+    "Because the dead must be weighed against a feather"
+   ],
+   "answer": 1,
+   "explain": "In the old dispensation the living were judged in their finery and the wicked escaped; Zeus reforms the court so souls are judged naked and dead by naked, dead judges. The myth gives the dialogue's argument its final image: a life of injustice leaves readable marks on the soul.",
+   "quote": "they shall be entirely stripped before they are judged, for they shall be judged when they are dead",
+   "anchor": "The closing myth of judgment (c. 523a–527a)",
+   "part": 7
+  }
+ ]
+}
