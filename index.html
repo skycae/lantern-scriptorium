@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,6 +7,17 @@
 <meta name="claude:search" content="A cozy reading and study game set in a candlelit scriptorium. You read classic books at an oak desk, earn ink, take quizzes from a pet familiar, keep notes and quests, and run a candle focus timer. Moody pixel art of a candlelit gothic stone library with arched night windows, a sleeping cat and shelves of books; installable on a phone home screen.">
 <meta name="description" content="A cozy study game: read classic books by candlelight, earn ink, and take quizzes from your familiar.">
 <meta name="theme-color" content="#160d08">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Lantern Scriptorium">
+<meta property="og:title" content="The Lantern Scriptorium">
+<meta property="og:description" content="A cozy study game for reading the great books: read by candlelight, earn ink, quiz with your familiar and rise through the ranks.">
+<meta property="og:url" content="https://skycae.github.io/lantern-scriptorium/">
+<meta property="og:image" content="https://skycae.github.io/lantern-scriptorium/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A cute pixel scholar and owl in a candlelit scriptorium, with the title The Lantern Scriptorium in gold">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://skycae.github.io/lantern-scriptorium/icons/og-image.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -16,7 +27,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=UnifrakturMaguntia&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 [hidden]{display:none!important}
 body{margin:0}
@@ -31,11 +42,11 @@ body{margin:0}
   --rubric:#9a2f22; --gold:#b48a32; --gold-hi:#d8b25a;
   --verdigris:#2f6b5b; --verdigris-hi:#3d8572; --on-accent:#f6efe0;
   --ok:#3f7a3a; --bad:#a63a2a; --shadow:rgba(44,28,12,.28);
-  --font-display:"IM Fell English SC","Cormorant SC",Georgia,serif;
-  --font-head:"IM Fell English",Georgia,serif;
+  --font-display:"Cinzel","Cinzel Decorative",Georgia,serif;
+  --font-head:"Cormorant Garamond",Georgia,serif;
   --font-read:"EB Garamond",Garamond,Georgia,serif;
   --font-ui:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
-  --font-initial:"UnifrakturMaguntia","IM Fell English",serif;
+  --font-initial:"Cinzel Decorative","Cinzel",serif;
   --read-size:20px;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
@@ -45,7 +56,7 @@ body{margin:0}
   --vellum:#2e261c; --vellum-edge:#3b3124; --paper:#29231b; --paper-line:#3a3a3a;
   --ink:#ecdfc4; --ink-soft:#c4b293; --ink-faint:#8f7f66;
   --rubric:#e0735c; --gold:#d6aa4e; --gold-hi:#f0cc77;
-  --verdigris:#4a9a83; --verdigris-hi:#5db39a; --on-accent:#14110c;
+  --verdigris:#3f5fa6; --verdigris-hi:#5374c0; --on-accent:#fbf4e4;
   --ok:#7fbf6f; --bad:#e2725e; --shadow:rgba(0,0,0,.5); color-scheme:dark}}
 :root[data-theme="dark"]{
   --wall:#2b2620; --wall-deep:#1f1b16; --stone-line:#3a332a;
@@ -54,7 +65,7 @@ body{margin:0}
   --vellum:#2e261c; --vellum-edge:#3b3124; --paper:#29231b; --paper-line:#3a3a3a;
   --ink:#ecdfc4; --ink-soft:#c4b293; --ink-faint:#8f7f66;
   --rubric:#e0735c; --gold:#d6aa4e; --gold-hi:#f0cc77;
-  --verdigris:#4a9a83; --verdigris-hi:#5db39a; --on-accent:#14110c;
+  --verdigris:#3f5fa6; --verdigris-hi:#5374c0; --on-accent:#fbf4e4;
   --ok:#7fbf6f; --bad:#e2725e; --shadow:rgba(0,0,0,.5); color-scheme:dark}
 
 html,body{height:100%}
@@ -174,7 +185,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .defn{line-height:1.5}.defn div{margin-top:4px}.askai{flex-wrap:wrap;gap:8px;margin-top:12px}.askai select{font:inherit;padding:4px;border-radius:6px}
 .leaf p.poem{white-space:pre-wrap;margin:14px 0 14px 1.2em;font-style:italic}
 .leaf p.note{font-size:.82em;color:var(--ink-soft);border-left:2px solid var(--vellum-edge);padding-left:.8em;text-align:left}
-.leaf p.first::first-letter{font-family:var(--font-initial);float:left;font-size:3.6em;line-height:.8;padding:.06em .1em 0 0;color:var(--rubric);text-shadow:1px 1px 0 var(--gold-hi)}
+.leaf p.first::first-letter{font-family:var(--font-initial);float:left;font-size:2.9em;line-height:1;padding:.08em .16em .02em;margin:.08em .14em 0 0;color:#fbf4e4;background:#2f4f8f;border:2px solid var(--gold);box-shadow:inset 0 0 0 2px #2f4f8f,inset 0 0 0 3px var(--gold-hi)}
 .leaf p.seen{}
 .leaf .endmark{text-align:center;margin:2em 0 0;color:var(--ink-soft);font-style:italic}
 .readprog{height:3px;background:var(--vellum-edge)}
@@ -233,7 +244,10 @@ h3.sec:first-child{margin-top:0}
 .veil{position:fixed;inset:0;background:rgba(20,12,4,.55);z-index:50;display:grid;place-items:center;padding:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .modal{background:var(--vellum);color:var(--ink);border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);width:min(760px,100%);max-height:min(88vh,100%);overflow:auto;position:relative;border:1px solid var(--vellum-edge)}
 .modal header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;border-bottom:1px solid var(--vellum-edge);position:sticky;top:0;background:var(--vellum);z-index:2}
-.modal header h2{font-family:var(--font-display);font-weight:400;font-size:22px;margin:0;color:var(--rubric)}
+.modal header h2{font-family:var(--font-display);font-weight:600;font-size:20px;letter-spacing:.04em;margin:0;color:var(--gold-hi)}
+.modal{border:1px solid var(--gold)!important;box-shadow:inset 0 0 0 3px var(--vellum),inset 0 0 0 4px color-mix(in srgb,var(--gold) 55%,transparent),0 20px 60px rgba(0,0,0,.5)!important}
+.crest{border-color:color-mix(in srgb,var(--gold) 70%,transparent)!important;box-shadow:inset 0 0 0 2px var(--vellum),inset 0 0 0 3px color-mix(in srgb,var(--gold) 40%,transparent),0 2px 8px var(--shadow)!important}
+.btn.primary{border-color:var(--gold)!important}
 .modal .x{background:none;border:0;font-size:24px;line-height:1;color:var(--ink-soft);padding:2px 6px}
 .modal .inner{padding:16px 18px 20px}
 
@@ -244,8 +258,8 @@ h3.sec:first-child{margin-top:0}
 .spine .st{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--font-head);font-size:14.5px;line-height:1.05;max-height:130px;overflow:hidden;text-align:left}
 .spine .band{width:100%;height:3px;background:var(--gold-hi);opacity:.8}
 .spine.px{width:54px;padding:0;position:relative;background:none;box-shadow:none;justify-content:center;filter:drop-shadow(2px 0 0 rgba(0,0,0,.35))}
-.spine .pxs,.bookrow .pxs,.bk .pxs{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
-.spine.px{justify-content:flex-start;padding-top:18px}.spine.px .st{position:relative;max-height:calc(100% - 66px);font-size:13.5px;color:#fff6e4;text-shadow:1px 0 #2a1c22,-1px 0 #2a1c22,0 1px #2a1c22,0 -1px #2a1c22}
+.spine .pxs,.bookrow .pxs,.bk .pxs{position:absolute;inset:0;width:100%;height:100%}
+.spine.px{justify-content:flex-start;padding-top:18px}.spine.px .st{position:relative;max-height:calc(100% - 70px);font-size:15px;font-weight:600;color:#fbf0d8;text-shadow:0 1px 2px rgba(0,0,0,.7)}
 .spine.px[aria-pressed="true"]{transform:translateY(-12px);filter:drop-shadow(0 0 6px rgba(246,214,130,.8)) drop-shadow(2px 0 0 rgba(0,0,0,.35))}
 .spine .pop{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#2a1c22;color:#fff3d6;font-family:var(--font-head);font-size:13px;padding:3px 8px;border-radius:4px;white-space:nowrap;max-width:240px;overflow:hidden;text-overflow:ellipsis;pointer-events:none;z-index:2}
 .spine [class^="spk"]{position:absolute;width:6px;height:6px;background:#fff1b8;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle 1.6s infinite}
@@ -359,9 +373,13 @@ h3.sec:first-child{margin-top:0}
 .steam{animation:steam 3.2s ease-in-out infinite}
 @keyframes steam{0%,100%{opacity:.15;transform:translateY(2px)}50%{opacity:.6;transform:translateY(-3px)}}
 .splash .card{position:relative;text-align:center;color:#f3e8cf;padding:0 24px calc(40px + env(safe-area-inset-bottom,0px));width:100%;}
-.splash h1{font-family:var(--font-display);font-weight:400;font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 6px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.splash h1{font-family:"Cinzel Decorative",var(--font-display);font-weight:700;color:#f0d27a;letter-spacing:.02em;font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 6px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
 .splash p{font-family:var(--font-read);font-style:italic;font-size:18px;margin:0 0 18px;color:#e9d9b8}
-.splash .go{font-family:var(--font-head);font-size:20px;padding:12px 34px;border-radius:999px;border:0;background:linear-gradient(180deg,#f0cc77,#b48a32);color:#2a1d08;box-shadow:0 6px 24px rgba(242,181,65,.35);min-height:48px}
+.splash .go{font-family:var(--font-display);font-weight:600;letter-spacing:.03em;font-size:19px;outline:1px solid #f0d27a;outline-offset:3px;padding:12px 34px;border-radius:999px;border:0;background:linear-gradient(180deg,#f0cc77,#b48a32);color:#2a1d08;box-shadow:0 6px 24px rgba(242,181,65,.35);min-height:48px}
+.splash .crew{position:relative;width:max-content;margin:-150px auto 8px;display:flex;align-items:flex-end;gap:4px;z-index:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.splash .crew .sch svg{width:112px;height:auto;display:block}.splash .crew .fam svg{width:64px;height:auto;display:block}
+.splash .crew i{position:absolute;font-style:normal;color:#ffe6a3;text-shadow:0 0 8px #f2b541;animation:twinkle 2.2s infinite}.splash .crew .sp1{left:-18px;top:6px;font-size:18px}.splash .crew .sp2{right:-14px;top:-8px;font-size:22px;animation-delay:.7s}.splash .crew .sp3{left:44%;top:-22px;font-size:14px;animation-delay:1.3s}
+.splash .orn{color:#d4ae4a;letter-spacing:.5em;font-size:14px;margin-bottom:6px}
 .splash .hint{display:block;margin-top:14px;font-size:13.5px;color:#cbb791;font-family:var(--font-ui)}
 /* ---------- desk still life ---------- */
 .still{display:block;width:100%;max-width:360px;image-rendering:pixelated;margin:4px auto 0;opacity:.95}
@@ -395,6 +413,8 @@ h3.sec:first-child{margin-top:0}
 <img class="sart" src="art/splash.png" alt="">
 
   <div class="card">
+    <div class="crew" id="splashCrew" aria-hidden="true"><i class="sp1">✦</i><i class="sp2">✧</i><i class="sp3">✦</i></div>
+    <div class="orn">✦ ❦ ✦</div>
     <h1>The Lantern Scriptorium</h1>
     <p>Pull up a chair. The candle is lit.</p>
     <button class="go" id="splashGo">Open the book</button>
@@ -780,15 +800,16 @@ async function getBook(id){
   if(meta?.upload||id.startsWith("up-")){const b=await idbGet(id);if(b){bookCache[id]=b;return b}throw new Error("missing")}
   const r=await fetch("books/"+id+".json");if(!r.ok)throw new Error("fetch "+r.status);const b=await r.json();bookCache[id]=b;return b;
 }
-const SPINE_COLORS=["#a8667a","#6f8a6a","#7f70a8","#5e3f63","#4f7778","#8f5a74","#5d6b42","#3e4a72","#7a3444","#a5803f","#5f7398","#6b4a3a"];
+const SPINE_COLORS=["#2f4f8f","#7a2a24","#3e7d6e","#5a3a6a","#8a5a2a","#2a3a4a","#6b2f4a","#3d5a2f","#1f3d6a","#8a3a2a","#4a3a5e","#2f5a5a"];
 /* cozy pixel-art book spine: dark outline, light and shadow columns, gold pixel bands, a little emblem */
 const EMBLEMS=[["..#..",".###.","#####",".###.","..#.."],[".##..","#....","#....","#....",".##.."],[".#.#.","#####","#####",".###.","..#.."],["..##.",".###.","###..","#....","....."],["#...#",".#.#.","..#..",".#.#.","#...#"],["..#..","..#..","#####","..#..","..#.."]];
-function spineSVG(seed,c,W,H){const OL="#2a1c22",hi=shadeC(c,1.28),sh=shadeC(c,.72),dk=shadeC(c,.55),G="#e8c46a",Gd="#9a6b22",cr="#f6e7c8";let r="";const R=(x,y,w,h,f)=>{r+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`};
-  R(1,0,W-2,1,OL);R(0,1,W,H-1,OL);R(1,1,W-2,H-1,c);R(2,1,1,H-1,hi);R(W-3,1,1,H-1,sh);R(W-2,1,1,H-1,dk);R(1,1,W-2,1,hi);
-  const band=y=>{R(1,y,W-2,1,G);R(1,y+1,W-2,1,Gd);for(let x=3;x<W-3;x+=3)R(x,y-1,1,1,G)};band(3);band(H-6);
-  for(let k=0;k<4;k++){const x=3+((seed>>>(k*3))%(W-6)),y=9+((seed>>>(k*2+5))%Math.max(1,H-20));R(x,y,1,1,(k&1)?sh:hi)}
-  if(H>=40){const em=EMBLEMS[(seed>>>7)%EMBLEMS.length],ex=Math.floor((W-5)/2),ey=H-13;em.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch==="#")R(ex+i,ey+j,1,1,j<2?cr:G)}))}
-  return `<svg class="pxs" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
+/* illuminated book spine: leather with soft light and shadow, gilt double rules and a small gold ornament */
+let spineN=0;
+function spineSVG(seed,c,W,H){const id="sg"+(spineN++),G="#e8cd7a",Gd="#b08a3a",rx=Math.max(.6,W*.07);
+  const rules=y=>`<rect x="${W*.12}" y="${y}" width="${W*.76}" height="${H*.006+.18}" fill="${G}"/><rect x="${W*.12}" y="${y+H*.022}" width="${W*.76}" height="${H*.006+.18}" fill="${G}"/>`;
+  let orn="";if(H>=40){const cx=W/2,cy=H*.8,r=W*.14;orn=`<path d="M${cx} ${cy-r*1.5}L${cx+r} ${cy}L${cx} ${cy+r*1.5}L${cx-r} ${cy}Z" fill="${G}" stroke="${Gd}" stroke-width=".25"/><circle cx="${cx}" cy="${cy}" r="${r*.35}" fill="${shadeC(c,.6)}"/>`}
+  const band=(seed>>>5)%2?`<rect x="0" y="${H*.2}" width="${W}" height="${H*.05}" fill="${shadeC(c,.7)}"/><rect x="0" y="${H*.2}" width="${W}" height="${H*.008+.1}" fill="${G}" opacity=".8"/>`:"";
+  return `<svg class="pxs" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${shadeC(c,.62)}"/><stop offset=".22" stop-color="${shadeC(c,1.12)}"/><stop offset=".45" stop-color="${c}"/><stop offset="1" stop-color="${shadeC(c,.5)}"/></linearGradient></defs><rect x="0" y="0" width="${W}" height="${H}" rx="${rx}" fill="url(#${id})"/><rect x="0" y="${H-rx}" width="${W}" height="${rx}" fill="${shadeC(c,.55)}"/>${rules(H*.06)}${band}${rules(H*.86)}${orn}</svg>`}
 function seedOf(id){let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;return h}
 function shortTitle(t){t=t.replace(/^(The|A|An) /,"").replace(/[:(].*$/,"").trim();return t.length>24?t.slice(0,22).replace(/\s+\S*$/,"")+"…":t}
 function openLibrary(){
@@ -1233,7 +1254,16 @@ $("#quizBtn").addEventListener("click",startQuiz);$("#quizBtn2").addEventListene
 
 /* ================= candle focus timer ================= */
 const candle={running:false,end:0,len:25*60,t:null};
-function drawCandle(frac){const h=Math.max(4,52*frac);const top=78-h;$("#candleSvg").innerHTML=`<ellipse cx="22" cy="80" rx="20" ry="4" fill="#8a6a2a"/><rect x="13" y="${top}" width="18" height="${h}" rx="2" fill="#efe3c4"/><path d="M13 ${top+2}q4 6 0 12" stroke="#d9caa4" stroke-width="2" fill="none"/><line x1="22" y1="${top}" x2="22" y2="${top-4}" stroke="#3a2a1a" stroke-width="1.4"/>${candle.running?`<circle cx="22" cy="${top-12}" r="14" fill="#f6c76a" opacity=".18"/><path class="flame" d="M22 ${top-22}q7 9 0 18q-7-9 0-18z" fill="#f2b541"/><path d="M22 ${top-14}q3 4 0 8q-3-4 0-8z" fill="#fff3c4"/>`:""}`}
+/* gilt candlestick: ivory candle with a soft drip in a gold cup and dish, warm glow when lit */
+function giltCandle(h,lit,id="cdl"){const top=72-h;return `<defs><linearGradient id="${id}g" x1="0" x2="1"><stop offset="0" stop-color="#9a6b22"/><stop offset=".35" stop-color="#f0d27a"/><stop offset=".6" stop-color="#d4ae4a"/><stop offset="1" stop-color="#7a5218"/></linearGradient><linearGradient id="${id}w" x1="0" x2="1"><stop offset="0" stop-color="#d9c59b"/><stop offset=".3" stop-color="#fff8e6"/><stop offset="1" stop-color="#cdb58a"/></linearGradient><radialGradient id="${id}r"><stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>`+
+  (lit?`<circle cx="22" cy="${top-10}" r="20" fill="url(#${id}r)"/>`:"")+
+  `<ellipse cx="22" cy="79" rx="19" ry="4" fill="url(#${id}g)"/><ellipse cx="22" cy="78.2" rx="15.5" ry="2.6" fill="none" stroke="#fff1b8" stroke-width=".5" opacity=".7"/><ellipse cx="22" cy="78.2" rx="13" ry="2" fill="none" stroke="#7a5218" stroke-width=".5"/>`+
+  `<path d="M19 78l1-5h4l1 5z" fill="url(#${id}g)"/>`+
+  `<rect x="15" y="${top}" width="14" height="${h}" rx="2" fill="url(#${id}w)"/><path d="M15 ${top+1}h14v2q-2 0-2 3t-1.4 0q-.6-3-2-1.5t-1.6 3q-.6 1.5-1.2-1t-2 -1.2q-1.4 0-1.6 -1.3z" fill="#fffaf0"/>`+
+  `<path d="M14 73h16v3q-1 1.5-8 1.5t-8-1.5z" fill="url(#${id}g)"/><path d="M14.5 74.2h15" stroke="#fff1b8" stroke-width=".5" opacity=".8"/>`+
+  `<line x1="22" y1="${top}" x2="22" y2="${top-3.5}" stroke="#3a2a1a" stroke-width="1.2" stroke-linecap="round"/>`+
+  (lit?`<path class="flame" d="M22 ${top-20}q6.5 8 3.5 14.5q-1.5 3-3.5 3t-3.5-3q-3-6.5 3.5-14.5z" fill="#f2a541"/><path d="M22 ${top-13}q3 4 1.6 7.5q-.8 1.4-1.6 1.4t-1.6-1.4q-1.4-3.5 1.6-7.5z" fill="#fff3c4"/>`:"")}
+function drawCandle(frac){const h=Math.max(4,48*frac);$("#candleSvg").innerHTML=giltCandle(h,candle.running)}
 function tickCandle(){const left=Math.max(0,candle.end-Date.now());const m=Math.floor(left/60000),s=Math.floor(left/1000)%60;$("#candleTime").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");drawCandle(left/(candle.len*1000));if(left<=0){stopCandle(true)}}
 function startCandle(){candle.len=+$("#candleLen").value*60;candle.end=Date.now()+candle.len*1000;candle.running=true;$("#candleBtn").textContent="Snuff";$("#candleState").textContent="Focus. The candle burns until you're done.";candle.t=setInterval(tickCandle,1000);tickCandle();say(`<b>${famName()}</b> settles down quietly to watch the flame.`,0)}
 function stopCandle(done){clearInterval(candle.t);candle.running=false;$("#candleBtn").textContent="Light";
@@ -1324,6 +1354,7 @@ function renderAll(){
   await loadCatalog();
   await openBook(S.lastBook||"republic",true);
   loadState();
+  {const crew=document.getElementById("splashCrew");if(crew){crew.insertAdjacentHTML("afterbegin",`<span class="sch">${scholarSVG(S.profile)}</span><span class="fam">${famSVG(S.familiar.kind)}</span>`)}}
 })();
 })();
 </script>
