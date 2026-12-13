@@ -612,6 +612,16 @@
 "chars": 756056
 },
 {
+"id": "martyrdom-of-man",
+"title": "The Martyrdom of Man",
+"author": "Winwood Reade",
+"year": "1872",
+"blurb": "A sweeping history of civilisation told in four chapters: War, Religion, Liberty and Intellect.",
+"shelf": "History",
+"chapters": 25,
+"chars": 939492
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",

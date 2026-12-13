@@ -1071,10 +1071,13 @@ async function loadBank(id){if(!(id in bankCache)){try{const r=await fetch("book
 async function bankQuiz(text){
   const bank=await loadBank(BOOK.id);if(!bank||!Array.isArray(bank.questions))return null;
   const p=prog(BOOK.id);const asked=p.bankAsked||(p.bankAsked={});
-  // only parts already reached (no spoilers); this part first, then questions asked least often
-  const pool=bank.questions.map((q,i)=>({q,i})).filter(x=>(x.q.part??0)<=CH)
-    .sort((a,b)=>((a.q.part===CH?0:1)-(b.q.part===CH?0:1))||((asked[a.i]||0)-(asked[b.i]||0))||(Math.random()-.5)).slice(0,5);
-  if(!pool.length)return null;
+  // only parts already reached (no spoilers); questions asked least often first (saved, so no repeats across visits), then the current part
+  const ready=bank.questions.map((q,i)=>({q,i})).filter(x=>(x.q.part??0)<=CH)
+    .sort((a,b)=>((asked[a.i]||0)-(asked[b.i]||0))||((a.q.part===CH?0:1)-(b.q.part===CH?0:1))||(Math.random()-.5));
+  const pool=ready.slice(0,5);if(!pool.length)return null;
+  // always include at least one "why" question when the bank has one
+  const isWhy=x=>/\bwhy\b/i.test(x.q.q);
+  if(!pool.some(isWhy)){const w=ready.slice(5).find(isWhy);if(w)pool[pool.length-1]=w}
   const qs=pool.map(({q,i})=>{asked[i]=(asked[i]||0)+1;const order=q.choices.map((_,j)=>j).sort(()=>Math.random()-.5);
     return {q:q.q,choices:order.map(j=>q.choices[j]),answer:order.indexOf(q.answer),explain:q.explain||"",quote:q.quote||""}});
   // a short set gets topped up with a couple of fill-in-the-blank lines from the passage

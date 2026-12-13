@@ -3,6 +3,8 @@ Usage: python3 tools/build_books.py <folder with NNNN.txt files> <books folder> 
 The text files are the plain-text Project Gutenberg editions (see "pg" below), fetched from the
 GITenberg mirrors on GitHub, e.g. https://raw.githubusercontent.com/GITenberg/The-Iliad_2199/master/2199.txt
 All of these works and translations are in the public domain in the United States.
+The Martyrdom of Man (not on Gutenberg) comes from the Internet Archive scan of the 1872 first edition
+(archive.org/details/martyrdomofman72read), cleaned with tools/clean_ocr.py <djvu.txt> mom.txt 363 23029.
 Each entry in BOOKS says where the real text starts, what a chapter heading
 looks like, and which sections (notes, indexes) to leave out."""
 import re, json, sys
@@ -356,6 +358,9 @@ dict(id='on-war', pg=1946, file='1946.txt', title='On War, Books I–IV', author
      blurb='A Prussian general asks what war is: friction, genius, and war as policy by other means.', start=938, head=r'^(BOOK [IVX]+[ .]|CHAPTER [IVXL]+\. )', tf=booktitled(), merge=15000),
 dict(id='origin-of-species', pg=1228, file='1228.txt', title='On the Origin of Species', author='Charles Darwin', year='1859', shelf='Philosophy',
      blurb="Darwin's 'one long argument' for evolution by natural selection.", start=306, head=r'^(INTRODUCTION\.|\d+\. [A-Z])', tf=lambda t: nice(re.sub(r'^\d+\.\s*', '', t)), stop=r'^INDEX\.'),
+dict(id='martyrdom-of-man', pg=None, file='mom.txt', title='The Martyrdom of Man', author='Winwood Reade', year='1872', shelf='History',
+     blurb='A sweeping history of civilisation told in four chapters: War, Religion, Liberty and Intellect.', start=1, head=r'^CHAPTER [IVX]+\.$',
+     tf=lambda t: {'I':'War','II':'Religion','III':'Liberty','IV':'Intellect'}[t.split()[1].rstrip('.')], cap=40000),
 dict(id='herodotus-2', pg=2456, file='2456.txt', title='The Histories, Books V–IX', author='Herodotus', year='c. 430 BC', tr='G. C. Macaulay', shelf='History',
      blurb='The Ionian Revolt, Marathon, Thermopylae, Salamis and Plataea.', start=68, head=r'^BOOK '+R+r'\. ', drop=r'^NOTES TO BOOK', tf=lambda t: nice(t.split('.')[0])+' · '+nice(t.split('CALLED')[-1])),
 ]

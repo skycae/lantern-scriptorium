@@ -1,0 +1,47 @@
+{
+ "intro": "Reade marches through war, religion, liberty and intellect. Let's see what marched home with you, scholar.",
+ "questions": [
+  {
+   "q": "Why does Reade treat war, for all its horror, as an agent of progress rather than a pure evil?",
+   "choices": [
+    "Because war broke up small, stagnant communities, united peoples into nations and spread civilisation, so its suffering bought later gains",
+    "Because he believed soldiers were morally superior to civilians",
+    "Because war kept populations small enough for farmland to feed them",
+    "Because he thought conquered peoples were always happier under new rulers"
+   ],
+   "answer": 0,
+   "explain": "Reade's hard argument is that war did necessary work: it destroyed weaker polities, forced peoples together and carried customs and knowledge across the world. The progress was real, but it was paid for by the suffering of those who never lived to enjoy it — hence the book's title.",
+   "quote": "Even in recent times the action of War has been useful in condensing scattered elements of nationality, and in liberating subject populations.",
+   "anchor": "Chapter IV, \"Intellect\": Reade's look back at what War achieved",
+   "part": 23
+  },
+  {
+   "q": "What does Reade argue about distinctively Christian doctrines such as the Atonement?",
+   "choices": [
+    "That they were borrowed directly from Greek philosophy",
+    "That they were invented by medieval monks",
+    "That they prove Christianity had no connection to earlier religions",
+    "That they grew out of much older sacrificial practices, including human sacrifice, rather than arriving as a unique revelation"
+   ],
+   "answer": 3,
+   "explain": "Reade reads doctrine historically: sacrifice, and eventually the idea of a god dying for mankind, developed gradually from primitive sacrificial rites found across cultures. For Reade, Christianity is a product of religious evolution, not an exception to it.",
+   "quote": "It was believed by the Jews that the death of such a man was accepted by God as a human sacrifice, an atonement for the sins of the people",
+   "anchor": "Chapter II, \"Religion\"",
+   "part": 9
+  },
+  {
+   "q": "In the closing chapter, \"Intellect,\" what future does Reade foresee for humanity?",
+   "choices": [
+    "A return to simple agricultural life once empires fall",
+    "Through science, humanity will abolish disease, pain and poverty and rise toward a godlike mastery over nature",
+    "An endless cycle in which every civilisation decays back into barbarism",
+    "A single world religion uniting all peoples in peace"
+   ],
+   "answer": 1,
+   "explain": "The book ends in prophecy: intellect, the last of the four powers, will let mankind conquer nature itself, ending the long martyrdom of suffering that produced him. It is one of the most famous optimistic perorations of the Victorian age.",
+   "quote": "Disease will be extirpated; the causes of decay will be removed; immortality will be invented.",
+   "anchor": "Chapter IV, \"Intellect\"",
+   "part": 23
+  }
+ ]
+}
