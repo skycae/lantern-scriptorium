@@ -1136,16 +1136,36 @@ function passageForQuiz(){
   return {text:txt.slice(-16000),upto};
 }
 function validQuiz(d){if(!d||!Array.isArray(d.questions))return null;const qs=d.questions.filter(q=>q&&typeof q.q==="string"&&Array.isArray(q.choices)&&q.choices.length>=2&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.choices.length).slice(0,6).map(q=>({q:String(q.q),choices:q.choices.map(String).slice(0,5),answer:q.answer,explain:String(q.explain||""),quote:String(q.quote||"")}));return qs.length?{intro:String(d.intro||""),questions:qs}:null}
+/* offline questions made from the text itself: recall and context only, never fill-in-the-blank.
+   Kinds: what comes next, which part is it from, which line did you read, who is speaking (plays), and a "why" question from a reason given in the text. */
 function localQuiz(text){
-  // fill-in-the-blank from the passage itself, used when AI quizzes are unavailable
-  const sents=text.replace(/\s+/g," ").match(/[^.!?]{50,240}[.!?]/g)||[];const words=[...new Set(text.match(/\b[a-z]{6,13}\b/g)||[])];
-  const stop=new Set("therefore themselves because whatever without another between nothing something however through should though rather whether before against things itself".split(" "));
-  const pool=words.filter(w=>!stop.has(w));const qs=[];const used=new Set();
-  const shuffled=sents.map(s=>[Math.random(),s]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
-  for(const s of shuffled){if(qs.length>=5)break;const cands=(s.match(/\b[a-z]{6,13}\b/g)||[]).filter(w=>!stop.has(w)&&!used.has(w));if(!cands.length)continue;const ans=cands.sort((a,b)=>b.length-a.length)[0];used.add(ans);
-    const dis=pool.filter(w=>w!==ans&&Math.abs(w.length-ans.length)<4).sort(()=>Math.random()-.5).slice(0,3);if(dis.length<3)continue;const choices=[ans,...dis].sort(()=>Math.random()-.5);
-    qs.push({q:"Fill in the missing word: “"+s.trim().replace(new RegExp("\\b"+ans+"\\b"),"_____")+"”",choices,answer:choices.indexOf(ans),explain:"The passage reads: “"+s.trim()+"”",quote:""})}
-  return qs.length?{intro:"I copied out some lines from what you read. Which word is missing?",questions:qs,local:true}:null;
+  const clean=t=>t.replace(/^[A-Z][A-Za-z' ]{0,22}\.?\n/gm,"").replace(/\s+/g," ").trim();const cut=(t,n=150)=>t.length>n?t.slice(0,n).replace(/\s+\S*$/,"")+"…":t;
+  const sentsOf=t=>clean(t).split(/(?<=[.!?]["”’]?)\s+(?=["“‘(]?[A-Z])/).map(x=>x.trim()).filter(x=>x.length>=40&&x.length<=240&&/^["“‘(]?[A-Z]/.test(x));
+  const sh=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+  const mk=(q,right,wrong,explain,quote)=>{const w=[...new Set(wrong.filter(x=>x&&x!==right))].slice(0,3);if(w.length<3)return null;const choices=sh([right,...w]);return {q,choices,answer:choices.indexOf(right),explain,quote:quote||""}};
+  const here=sentsOf(text);if(here.length<4)return null;
+  const done=prog(BOOK.id).done||{};const others=[];BOOK.chapters.forEach((c,ci)=>{if(ci!==CH)c.paras.slice(0,40).forEach(t=>others.push(...sentsOf(t).map(x=>[ci,x])))});
+  const qs=[];const used=new Set();const take=x=>{if(x){qs.push(x)}};
+  // why: a sentence that gives a reason
+  const why=sh(here).find(x=>/\b(because|for this reason|since|so that|in order that)\b/i.test(x)&&x.length<220);
+  if(why){const m=why.match(/^(.{20,}?)\s*,?\s*\b(because|for this reason|since|so that|in order that)\b\s*(.{8,})$/i);
+    if(m){const reasons=here.filter(x=>x!==why).map(x=>x.match(/\b(?:because|since|so that|in order that)\b\s*(.{8,})$/i)).filter(Boolean).map(x=>cut(x[1],90));
+      const filler=sh(here.filter(x=>x!==why)).map(x=>cut(x.replace(/^\W+/,""),90));
+      take(mk(`Why? In what you read: “${cut(m[1],120)}…” What reason is given?`,cut(m[3],90),[...sh(reasons),...filler],"The text says: “"+cut(why,220)+"”"));used.add(why)}}
+  // who is speaking (plays with speaker labels)
+  const lab=BOOK.chapters[CH].paras.map(t=>/^([A-Z][A-Za-z' ]{0,22})\.?\n([\s\S]{30,})/.exec(t)).filter(Boolean);const names=[...new Set(lab.map(x=>x[1]))];
+  if(names.length>=4){const x=sh(lab)[0];take(mk(`Who says this? “${cut(clean(x[2]),140)}”`,x[1],sh(names),"It's "+x[1]+" who says it in this part."))}
+  // what comes next
+  for(let k=0;k<6&&qs.length<3;k++){const n=Math.floor(Math.random()*(here.length-1));const a=here[n],b=here[n+1];if(used.has(a)||used.has(b))continue;used.add(a);
+    take(mk(`What comes next? “${cut(a,160)}”`,cut(b,110),sh(here.filter(x=>x!==a&&x!==b)).map(x=>cut(x,110)),"Next the text says: “"+cut(b,200)+"”"))}
+  // which part is this from
+  const titles=[...new Set(BOOK.chapters.map(c=>c.title))];
+  if(titles.length>=4&&others.length){const pick=sh(others.filter(([ci])=>done[ci]))[0];if(pick){const [ci,x]=pick;take(mk(`Which part of ${BOOK.title} is this line from? “${cut(x,150)}”`,BOOK.chapters[ci].title,sh(titles),"It's from “"+BOOK.chapters[ci].title+"”."))}}
+  // which line did you just read
+  if(others.length>=3){const real=sh(here.filter(x=>!used.has(x)))[0];if(real)take(mk("Which of these lines is from the part you just read?",cut(real,140),sh(others).map(x=>cut(x[1],140)),"This one: “"+cut(real,220)+"”"))}
+  while(qs.length<5){const n=Math.floor(Math.random()*(here.length-1));const a=here[n],b=here[n+1];if(used.has(a)){if(used.size>=here.length-1)break;continue}used.add(a);const q=mk(`What comes next? “${cut(a,160)}”`,cut(b,110),sh(here.filter(x=>x!==a&&x!==b)).map(x=>cut(x,110)),"Next the text says: “"+cut(b,200)+"”");if(!q)break;qs.push(q)}
+  const out=sh(qs).slice(0,5);if(out.length<2)return null;
+  return {intro:"I've been reading along with you. Let's see what stuck!",questions:out,local:true};
 }
 // pre-written question banks (books/quizzes/<id>.json): work offline, used when AI quizzes aren't available
 const bankCache={};
@@ -1162,7 +1182,7 @@ async function bankQuiz(text){
   if(!pool.some(isWhy)){const w=ready.slice(5).find(isWhy);if(w)pool[pool.length-1]=w}
   const qs=pool.map(({q,i})=>{asked[i]=(asked[i]||0)+1;const order=q.choices.map((_,j)=>j).sort(()=>Math.random()-.5);
     return {q:q.q,choices:order.map(j=>q.choices[j]),answer:order.indexOf(q.answer),explain:q.explain||"",quote:q.quote||""}});
-  // a short set gets topped up with a couple of fill-in-the-blank lines from the passage
+  // a short set gets topped up with a couple of recall questions from the passage
   if(qs.length<3){const extra=localQuiz(text);if(extra)qs.push(...extra.questions.slice(0,3-qs.length))}
   return {intro:bank.intro||"",questions:qs,bank:true};
 }
@@ -1174,7 +1194,7 @@ async function startQuiz(){
   const tline=el("div",{},el("span",{text:S.familiar.name+" is rummaging through your pages and inking some questions"}),el("span",{class:"dots"}));thinking.append(tline);
   body.append(thinking);
   let cancelled=false;const ctrl=new AbortController();
-  modal("Questions from "+S.familiar.name,body,()=>{cancelled=true;ctrl.abort()});
+  modal("Questions on "+BOOK.title,body,()=>{cancelled=true;ctrl.abort()});
   let quiz=null;const s=await sampler();
   if(s&&!aiDenied){
     const prompt=`You are ${S.familiar.name}, a friendly ${FAMS[S.familiar.kind].toLowerCase()} familiar who sits on a student's desk in a cozy scriptorium study game. The student has just read the passage below from "${BOOK.title}" by ${BOOK.author} (${ch.title}). Write 5 multiple-choice questions that check real understanding of THIS passage: its main ideas, arguments, events, who said what, and key terms. Mix recall with comprehension, and include at least one "why" question. Do not ask about anything outside the passage. Each question has exactly 4 short choices with one correct answer; vary which position is correct; make wrong choices plausible.
@@ -1191,7 +1211,7 @@ ${text}
   }
   if(cancelled)return;
   if(!quiz){quiz=await bankQuiz(text);if(cancelled)return;if(quiz&&!s)quiz.note="Questions from the Scriptorium's scholars. For questions on exactly the page you just read, open the game in Claude."}
-  if(!quiz){quiz=localQuiz(text);if(quiz&&!s)quiz.note="AI-written quizzes need this page open in Claude. These come straight from your text."}
+  if(!quiz){quiz=localQuiz(text);if(quiz&&!s)quiz.note="Made from what you just read. The Scriptorium's scholars are still writing questions for this book."}
   if(!quiz){body.textContent="";body.append(el("p",{class:"intro",text:"Read a little further first, then I'll have questions for you."}));return}
   runQuiz(body,quiz,upto,ch.title);
 }
