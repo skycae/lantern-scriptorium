@@ -1,0 +1,1851 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Down to the Piraeus, then. Thrasymachus is already shouting — let's see what stayed with you.",
+  "1": "Glaucon refuses to let Thrasymachus' defeat stand. The challenge is rebuilt — answer carefully.",
+  "2": "Now the guardians' schooling: which stories may be told, and which must never reach young ears.",
+  "3": "The city is built. Now we hunt its virtues — then turn the same map onto the soul.",
+  "4": "Polemarchus has grabbed Adeimantus' cloak: Socrates will not escape the questions about women, children — and kings.",
+  "5": "Book VI asks who the true philosopher is, and why the city keeps mistaking him for a star-gazing fool.",
+  "6": "Book VII opens the cave door. Count what the prisoner sees at each stage of the climb, and what it costs him.",
+  "7": "Book VIII watches the best city fall, step by step, into timocracy, oligarchy and democracy — each with its own kind of man.",
+  "8": "Book IX looks inside the tyrant, counts the pleasures, and builds a little model of the soul you will not forget.",
+  "9": "Book X banishes the poets, proves the soul immortal, and ends with Er, who came back from the dead to tell the tale."
+ },
+ "questions": [
+  {
+   "q": "Where does the conversation of Book I take place, and in whose house?",
+   "choices": [
+    "In the Piraeus, at the house of Cephalus",
+    "In the Athenian agora, at the house of Glaucon",
+    "In Sparta, at the house of a visiting ambassador",
+    "In the Academy, at Plato's school"
+   ],
+   "answer": 0,
+   "explain": "Socrates has gone down to the Piraeus for the festival of Bendis and is detained at the home of the wealthy metic Cephalus, whose son Polemarchus persuades him to stay.",
+   "quote": "",
+   "anchor": "Book I · the opening scene",
+   "part": 0
+  },
+  {
+   "q": "How does Cephalus, the old man, define justice?",
+   "choices": [
+    "Doing good to friends and harm to enemies",
+    "Obeying whatever laws the city lays down",
+    "Speaking the truth and paying your debts",
+    "Each class keeping to its own work"
+   ],
+   "answer": 2,
+   "explain": "Cephalus, drawing on a life of business, says justice is truthfulness and returning what you have received — paying debts and not cheating anyone, even unintentionally.",
+   "quote": "",
+   "anchor": "Book I · Cephalus' definition",
+   "part": 0
+  },
+  {
+   "q": "Why does Socrates say Cephalus' definition fails?",
+   "choices": [
+    "Because debts are sometimes owed to the city, not to men",
+    "Because old men only fear death and so cannot judge",
+    "Because truth-telling is a virtue of rulers, not of everyone",
+    "Because returning a borrowed weapon to a friend who has gone mad would be paying a debt, yet no one would call it just"
+   ],
+   "answer": 3,
+   "explain": "If a friend lends you weapons while sane and demands them back when mad, returning them is 'paying a debt' but plainly unjust — so the definition cannot stand as it is.",
+   "quote": "",
+   "anchor": "Book I · the mad friend counterexample",
+   "part": 0
+  },
+  {
+   "q": "Why does Cephalus leave the argument, and who takes it up?",
+   "choices": [
+    "He is offended by Socrates and storms out; Thrasymachus takes over",
+    "He leaves to attend to a sacrifice, and his son Polemarchus inherits the argument",
+    "He goes blind and must be led away; Glaucon takes over",
+    "He falls asleep; Adeimantus takes over"
+   ],
+   "answer": 1,
+   "explain": "Cephalus laughs, says he must look after the sacrifices, and hands the argument to Polemarchus as his heir — a small joke about inheritance that sets up the next definition.",
+   "quote": "",
+   "anchor": "Book I · Cephalus departs",
+   "part": 0
+  },
+  {
+   "q": "Polemarchus defends a saying of the poet Simonides. What is the definition?",
+   "choices": [
+    "Justice is the interest of the stronger",
+    "Justice is a compromise between doing and suffering wrong",
+    "Justice is giving every man his due",
+    "Justice is harmony of the soul"
+   ],
+   "answer": 2,
+   "explain": "Polemarchus takes Simonides to mean that justice renders to each what is due — which he interprets as doing good to friends and harm to enemies.",
+   "quote": "",
+   "anchor": "Book I · Polemarchus and Simonides",
+   "part": 0
+  },
+  {
+   "q": "Why does Socrates argue that the just man harms no one, not even his enemies?",
+   "choices": [
+    "Because harming a man makes him worse in human virtue, and it is no more the work of justice to produce injustice than of heat to produce cold",
+    "Because enemies might one day become useful allies",
+    "Because the gods have forbidden all violence",
+    "Because enemies are only mistaken friends"
+   ],
+   "answer": 0,
+   "explain": "To harm a man is to make him more unjust; but justice cannot produce its own opposite, just as heat cannot cool. So harming even enemies cannot be the work of a just man.",
+   "quote": "",
+   "anchor": "Book I · the refutation of Polemarchus",
+   "part": 0
+  },
+  {
+   "q": "Thrasymachus bursts into the discussion. What is his famous definition of justice?",
+   "choices": [
+    "Justice is whatever the majority votes for",
+    "Justice is nothing else than the interest of the stronger",
+    "Justice is the virtue of the soul by nature",
+    "Justice is fear of punishment dressed up as virtue"
+   ],
+   "answer": 1,
+   "explain": "Thrasymachus holds that in every city the ruling element makes laws to its own advantage and calls obedience to them 'just' — justice is the stronger party's interest.",
+   "quote": "justice is nothing else than the interest of the stronger",
+   "anchor": "Book I · Thrasymachus' definition",
+   "part": 0
+  },
+  {
+   "q": "Why does Thrasymachus say rulers, strictly speaking, never make mistakes about their own interest?",
+   "choices": [
+    "Because the gods guide every true ruler",
+    "Because subjects are too frightened to point out errors",
+    "Because laws are revised too quickly for errors to matter",
+    "Because a ruler who errs is, at the moment of erring, not a ruler in the precise sense — as a physician who errs is then not acting as a physician"
+   ],
+   "answer": 3,
+   "explain": "Pressed by Socrates, Thrasymachus retreats to the 'precise' sense: insofar as a man is truly a craftsman of ruling, he does not err; error means he has failed in knowledge and so is not, at that moment, a ruler.",
+   "quote": "",
+   "anchor": "Book I · the ruler in the strict sense",
+   "part": 0
+  },
+  {
+   "q": "Thrasymachus compares rulers to shepherds. What point is he making?",
+   "choices": [
+    "That a shepherd fattens and cares for his sheep not for the sheep's good but for his own and his master's profit",
+    "That rulers, like shepherds, must protect the flock from wolves at all costs",
+    "That shepherds are the happiest of men and rulers should envy them",
+    "That sheep willingly obey, so subjects should too"
+   ],
+   "answer": 0,
+   "explain": "Thrasymachus argues the shepherd's art of tending is really aimed at wool, milk and meat for the owner — ruling, he says, is likewise exploitation of the ruled.",
+   "quote": "",
+   "anchor": "Book I · the shepherd analogy",
+   "part": 0
+  },
+  {
+   "q": "How does Socrates answer the shepherd argument?",
+   "choices": [
+    "By denying that shepherds exist in well-run cities",
+    "By claiming shepherds are in fact the most miserable of men",
+    "By insisting that sheep choose their shepherds freely",
+    "By saying each art, strictly considered, benefits its object — medicine the body, shepherding the sheep — while profit belongs to the separate art of wage-earning"
+   ],
+   "answer": 3,
+   "explain": "Socrates distinguishes the art itself from wage-earning: the shepherd qua shepherd seeks the good of the flock; money comes from a different art that accompanies every craft.",
+   "quote": "",
+   "anchor": "Book I · art and wage-earning",
+   "part": 0
+  },
+  {
+   "q": "Why does Socrates say even a band of thieves or pirates cannot act together without some justice among themselves?",
+   "choices": [
+    "Because thieves fear the gods more than other men",
+    "Because pirates always swear oaths to Poseidon",
+    "Because complete injustice makes men divide, hate one another and fight, so any common action requires at least some justice between the partners",
+    "Because stolen goods must be divided by lot"
+   ],
+   "answer": 2,
+   "explain": "Against Thrasymachus' claim that injustice is strength, Socrates argues injustice breeds faction and hatred wherever it appears — in a city, an army, or a gang — and disables common action.",
+   "quote": "",
+   "anchor": "Book I · injustice and faction",
+   "part": 0
+  },
+  {
+   "q": "In the argument from 'outdoing' (pleonexia), why does Socrates say the just man resembles the musician rather than the unjust man?",
+   "choices": [
+    "Because both just men and musicians love festivals",
+    "Because a musician tuning a lyre seeks the right tension and does not try to outdo another musician, while the unmusical man grabs at more — the just likewise do not outdo the just",
+    "Because musicians are paid wages and so are rulers",
+    "Because music, like justice, is learned in childhood"
+   ],
+   "answer": 1,
+   "explain": "The knowledgeable person aims at the correct measure and does not try to exceed his fellow expert; only the ignorant grasp for more. The just man, who does not outdo other just men, belongs with the wise and good.",
+   "quote": "",
+   "anchor": "Book I · outdoing and the musician",
+   "part": 0
+  },
+  {
+   "q": "Book I ends with Socrates' 'function' argument. What is it?",
+   "choices": [
+    "Everything has a function assigned by the gods, and prayer is the soul's",
+    "The function of a city is war, and of a man, obedience",
+    "A thing's function is whatever its owner uses it for",
+    "The soul's function is living and ruling itself; justice is the soul's virtue, so the just soul lives well and is happy, and the unjust soul lives ill"
+   ],
+   "answer": 3,
+   "explain": "As eyes have seeing and a pruning-knife cutting, the soul has its own work — deliberating, ruling, living. With its proper virtue it performs well: the just soul lives well, and living well is happiness.",
+   "quote": "",
+   "anchor": "Book I · the function of the soul",
+   "part": 0
+  },
+  {
+   "q": "Why does Socrates call the whole of Book I a failure at the end, comparing it to a feast?",
+   "choices": [
+    "Because, like a glutton snatching at each new dish before enjoying the last, he rushed to ask whether justice pays before discovering what justice is",
+    "Because the wine ran out before the argument ended",
+    "Because Cephalus' cook had served the courses in the wrong order",
+    "Because Thrasymachus ate and drank but refused to pay his share"
+   ],
+   "answer": 0,
+   "explain": "Socrates reproaches himself: having asked about justice's origin, its wisdom and its rewards without first learning what it is, he has, he says, learned nothing — the inquiry must start again, which is what Book II does.",
+   "quote": "",
+   "anchor": "Book I · the closing self-reproach",
+   "part": 0
+  },
+  {
+   "q": "Glaucon divides goods into three classes. What are they?",
+   "choices": [
+    "Harmless pleasures welcomed for themselves alone; things like health prized for themselves and their results; and burdensome things like exercise or medical treatment valued only for their results",
+    "Goods of the body, goods of the soul, and external goods",
+    "Things good in themselves, things good in their consequences, and things good in both",
+    "Natural goods, conventional goods, and goods of fortune"
+   ],
+   "answer": 0,
+   "explain": "Glaucon's three classes are: goods welcomed only for themselves, goods valued both for themselves and their consequences (the finest class, where Socrates puts justice), and onerous goods valued only for what they bring.",
+   "quote": "",
+   "anchor": "Book II · the three classes of goods",
+   "part": 1
+  },
+  {
+   "q": "Why is Glaucon dissatisfied with how Book I ended?",
+   "choices": [
+    "He thinks Cephalus was treated rudely and wants an apology",
+    "He believes Socrates cheated by asking too many questions",
+    "Thrasymachus gave in too easily, like a snake charmed by an incantation, and Glaucon wants the case for injustice stated at full strength before it is answered",
+    "He wants to defend Cephalus' definition instead"
+   ],
+   "answer": 2,
+   "explain": "Glaucon says Thrasymachus was tamed too soon; he will renew the argument in Thrasymachus' spirit so Socrates must prove justice is good in itself, not merely better reputed.",
+   "quote": "",
+   "anchor": "Book II · Glaucon renews the challenge",
+   "part": 1
+  },
+  {
+   "q": "According to the account Glaucon reports, how did justice originate among men?",
+   "choices": [
+    "It was handed down by Zeus on golden tablets",
+    "It was invented by priests to protect temple treasure",
+    "It arose when the first king divided his kingdom among his sons",
+    "Men, having tasted both doing injustice with impunity and suffering it helplessly, agreed together neither to do injustice nor to suffer it — a compromise between the best and the worst"
+   ],
+   "answer": 3,
+   "explain": "In the popular account Glaucon retells, justice is a mean between the best outcome — doing injustice unpunished — and the worst — suffering it without redress; men made laws and covenants to secure it.",
+   "quote": "",
+   "anchor": "Book II · the origin of justice",
+   "part": 1
+  },
+  {
+   "q": "Who was Gyges, and what did he find?",
+   "choices": [
+    "A Spartan lawgiver who found golden tablets of law",
+    "A shepherd in the service of the king of Lydia, who found a gold ring in a bronze horse inside a chasm opened by an earthquake",
+    "A Corinthian tyrant who found a treasure fleet",
+    "A priest of Delphi who found a spring of prophecy"
+   ],
+   "answer": 1,
+   "explain": "Gyges, a shepherd of the Lydian king, descended into a chasm after an earthquake and storm, found a hollow bronze horse containing a corpse, and took the ring from its finger.",
+   "quote": "",
+   "anchor": "Book II · the ring of Gyges",
+   "part": 1
+  },
+  {
+   "q": "What did Gyges' ring do, and what did Gyges do with it?",
+   "choices": [
+    "It made its wearer invincible in battle; he conquered Lydia in open war",
+    "It let him hear the thoughts of others; he became the king's chief counsellor",
+    "Turning its bezel inward made the wearer invisible; Gyges used it to seduce the queen and, with her help, murder the king and seize the throne",
+    "It turned base metal to gold; he bought the kingdom peacefully"
+   ],
+   "answer": 2,
+   "explain": "The ring grants invisibility, and Gyges uses it for adultery and regicide — Glaucon's point being that no one, just or unjust, would resist such licence.",
+   "quote": "",
+   "anchor": "Book II · Gyges' use of the ring",
+   "part": 1
+  },
+  {
+   "q": "Why does Glaucon tell the Gyges story?",
+   "choices": [
+    "To argue that no one is just willingly: given impunity, the supposedly just man would do exactly what the unjust man does, so justice is practised only under compulsion",
+    "To prove that magic rings are a danger to the state",
+    "To show that shepherds should never be trusted with treasure",
+    "To explain why Lydia fell to Persia"
+   ],
+   "answer": 0,
+   "explain": "Glaucon sets two statues side by side: give both men rings, and their conduct will converge. Justice, on this view, is valued only because we are too weak to be unjust safely.",
+   "quote": "",
+   "anchor": "Book II · the purpose of the Gyges story",
+   "part": 1
+  },
+  {
+   "q": "Glaucon's final test asks Socrates to compare two men. Which two?",
+   "choices": [
+    "A rich unjust man and a poor just man in the same city",
+    "A perfectly unjust man with a reputation for perfect justice, and a perfectly just man with a reputation for the greatest injustice — scourged, tortured and finally crucified, yet just throughout",
+    "A philosopher in exile and a tyrant in his palace",
+    "A young soldier and an old merchant"
+   ],
+   "answer": 1,
+   "explain": "Stripping away reputation and rewards, Glaucon demands the extreme case: the unjust man honoured as just, the just man disgraced as unjust — then let Socrates show the just life is still better for the soul itself.",
+   "quote": "",
+   "anchor": "Book II · the two statues",
+   "part": 1
+  },
+  {
+   "q": "Adeimantus adds his own complaint about how justice is usually praised. What is it?",
+   "choices": [
+    "Poets praise justice too highly and make young men soft",
+    "No one has ever praised justice at all, so there is nothing to answer",
+    "The laws praise justice but the poets ignore it entirely",
+    "Fathers and poets praise justice only for the reputations, offices, marriages and rewards it brings — never for itself — and they teach that the gods can be bought off with sacrifices and rites"
+   ],
+   "answer": 3,
+   "explain": "Adeimantus says the whole tradition — Hesiod, Homer, Musaeus and Orpheus — commends justice for its wages and even lets wrongdoers atone cheaply, so a clever young man rationally chooses the appearance of justice over the thing.",
+   "quote": "",
+   "anchor": "Book II · Adeimantus on rewards and the gods",
+   "part": 1
+  },
+  {
+   "q": "What exactly do the brothers ask Socrates to prove?",
+   "choices": [
+    "That justice itself, by its own power in the soul of its possessor, benefits him, and injustice harms him — apart from all wages and reputations",
+    "That just men earn more money over a lifetime",
+    "That the gods always punish the unjust in this life",
+    "That Athens has better laws than Sparta"
+   ],
+   "answer": 0,
+   "explain": "Both brothers insist on the intrinsic question Book I never reached: what justice and injustice each do to the soul that has them, whether seen or unseen by gods and men.",
+   "quote": "",
+   "anchor": "Book II · the terms of the challenge",
+   "part": 1
+  },
+  {
+   "q": "Why does Socrates propose building a city in speech to answer the challenge?",
+   "choices": [
+    "Because he secretly wishes to found a colony",
+    "Because cities are easier to rule than souls",
+    "Because Adeimantus refuses to discuss individuals",
+    "Because justice exists in a city on a larger scale than in a man, like large letters that are easier to read; they can study it there first, then look for it in the individual"
+   ],
+   "answer": 3,
+   "explain": "Socrates compares it to being told to read small letters from a distance and finding the same text written large nearby: read justice writ large in the city, then compare the individual soul.",
+   "quote": "",
+   "anchor": "Book II · the city as larger letters",
+   "part": 1
+  },
+  {
+   "q": "What is the first, simplest city Socrates founds, and what does it contain?",
+   "choices": [
+    "A war camp of soldiers living on plunder",
+    "A trading port with sailors, merchants and bankers",
+    "A small city of basic needs — farmers, builders, weavers, shoemakers and a few others — living simply on barley cakes, wine and song",
+    "A temple city ruled by priests of Apollo"
+   ],
+   "answer": 2,
+   "explain": "The city of utmost necessity arises because no man is self-sufficing: a handful of craftsmen exchange the basics, feast modestly, sing hymns and live in peace and health.",
+   "quote": "",
+   "anchor": "Book II · the first city",
+   "part": 1
+  },
+  {
+   "q": "Why does Glaucon call the first city a 'city of pigs', and what follows from his objection?",
+   "choices": [
+    "Because its citizens keep pigs but no cattle; Socrates adds herdsmen",
+    "Because men, unlike pigs, want relishes, couches and luxuries; Socrates accepts the 'feverish' luxurious city, which needs more land, encroaches on neighbours, and so gives rise to war — and hence to guardians",
+    "Because the citizens eat acorns like swine; Socrates adds cooks only",
+    "Because pigs are sacred to Bendis and may not be eaten"
+   ],
+   "answer": 1,
+   "explain": "Glaucon demands a city fit for men, with comforts. The fevered city swells with luxuries, seizes neighbouring land, and war appears — which is why a guardian class must now be found.",
+   "quote": "",
+   "anchor": "Book II · the feverish city and the origin of war",
+   "part": 1
+  },
+  {
+   "q": "What natural qualities does Socrates require in the guardian, and what animal is his model?",
+   "choices": [
+    "Slowness and caution; the tortoise",
+    "Silence and secrecy; the owl",
+    "Cunning and deceit; the fox",
+    "Keen senses, speed, strength and great spirit — and, like a noble dog, gentleness to friends and fierceness to strangers"
+   ],
+   "answer": 3,
+   "explain": "The guardian must be spirited yet gentle — the paradox Socrates resolves with the well-bred dog, which is fierce to the unknown and gentle to the familiar, distinguishing by knowledge and ignorance.",
+   "quote": "",
+   "anchor": "Book II · the guardian's nature",
+   "part": 1
+  },
+  {
+   "q": "Why must the tales of Homer and Hesiod about the gods be censored for the young guardians?",
+   "choices": [
+    "Because stories of gods fighting, plotting and deceiving teach falsehood about the divine and bad examples; god is good and the cause only of good, so such tales misrepresent him",
+    "Because the metres are too difficult for children",
+    "Because Homer was not an Athenian citizen",
+    "Because the tales are too long for the school day"
+   ],
+   "answer": 0,
+   "explain": "Book III opens the censorship: whatever is told to future guardians must model truth and goodness. Tales of Uranus, Cronus and the wars of the gods fail that test and are banned, however allegorically defended.",
+   "quote": "",
+   "anchor": "Book III · censorship of the poets",
+   "part": 2
+  },
+  {
+   "q": "Why are frightening stories about Hades — wailing ghosts, Cocytus and Styx — to be removed?",
+   "choices": [
+    "Because they are geographically inaccurate",
+    "Because Hades might be offended by them",
+    "Because guardians who fear death will not stand firm in battle; death must not be made terrible to men who must face it",
+    "Because children prefer stories about heroes"
+   ],
+   "answer": 2,
+   "explain": "A guardian terrified of the underworld will flinch from death in battle. The poets' dreadful names and lamentations are struck out so the young learn to endure slavery less willingly than death — and death not at all fearfully.",
+   "quote": "",
+   "anchor": "Book III · tales of Hades",
+   "part": 2
+  },
+  {
+   "q": "What two patterns ('typoi') about the gods govern all permitted storytelling?",
+   "choices": [
+    "God is many-shaped and God is distant",
+    "God loves sacrifice and God hates war",
+    "God rewards the just and God punishes cities",
+    "God is good and the cause only of good things, never of evil; and god is unchanging and never deceives in word or sign"
+   ],
+   "answer": 3,
+   "explain": "Socrates lays down the laws of theology for the city: the divine is good, so it can cause only good; and being perfect, it does not alter, wander in disguises, or lie — unlike the gods of the poets.",
+   "quote": "",
+   "anchor": "Book III · the patterns of theology",
+   "part": 2
+  },
+  {
+   "q": "Why may guardians not imitate women lamenting, slaves, cowards, madmen, or animals in their dramatic training?",
+   "choices": [
+    "Because imitation is physically exhausting for the young",
+    "Because imitations practised from childhood settle into habits and nature, in body, voice and thought — a guardian must imitate only the steadfast, temperate good man",
+    "Because actors' guilds have forbidden it",
+    "Because such roles are reserved for professional players"
+   ],
+   "answer": 1,
+   "explain": "Socrates argues mimesis is formative: what you repeatedly enact, you become. The guardian's single, serious work requires a single, good model, not a versatile actor's repertoire.",
+   "quote": "",
+   "anchor": "Book III · imitation and character",
+   "part": 2
+  },
+  {
+   "q": "Which musical modes does Socrates keep, and why those?",
+   "choices": [
+    "All modes, since variety delights the ear",
+    "Only the Lydian, as the most relaxing for soldiers off duty",
+    "Only the Dorian and Phrygian — the one imitating the tones of the brave man in war, the other of the temperate man in peace; the lamenting and soft modes are banished",
+    "Only the Ionian, because it is Greek"
+   ],
+   "answer": 2,
+   "explain": "Following Damon, Socrates keeps the modes of courage and of peaceful persuasion and expels the wailing and drunken-soft modes; likewise the flute and many-stringed instruments go, leaving lyre and cithara.",
+   "quote": "",
+   "anchor": "Book III · modes and instruments",
+   "part": 2
+  },
+  {
+   "q": "Why is the guardian compared to a dog in a way that makes him 'philosophical'?",
+   "choices": [
+    "Because a dog distinguishes friend from enemy by nothing but knowledge and ignorance — it loves what it knows and hates what it does not — which is the mark of a lover of learning",
+    "Because dogs are loyal to their masters unto death",
+    "Because dogs can be trained to track spies",
+    "Because guardians, like dogs, must live outdoors"
+   ],
+   "answer": 0,
+   "explain": "Carrying Book II's image further: the dog's friend–foe distinction rests on knowing, so the gentle-yet-fierce guardian nature is, charmingly, a philosophical one — it loves knowledge.",
+   "quote": "",
+   "anchor": "Book III · the philosophical dog",
+   "part": 2
+  },
+  {
+   "q": "What kind of medicine does Socrates approve for the city, and what does he say of Herodicus?",
+   "choices": [
+    "Elaborate regimens for every ailment; Herodicus is his model",
+    "The Asclepiad way: cure those who can return to their work, and do not prolong a life that can neither serve the city nor itself; Herodicus, who mixed gymnastic with medicine and lingered in dying, is a warning",
+    "No medicine at all; nature heals everything",
+    "Medicine only for rulers, never for craftsmen"
+   ],
+   "answer": 1,
+   "explain": "Socrates praises the old Asclepiad practice — quick cures for the basically sound — and condemns valetudinarian medicine that makes invalidism a career, unfit for men with work to do.",
+   "quote": "",
+   "anchor": "Book III · medicine and Herodicus",
+   "part": 2
+  },
+  {
+   "q": "Why must the city's judges and doctors be chosen and trained as Socrates describes — doctors who have known illness, judges who have not known evil closely?",
+   "choices": [
+    "Because both professions are hereditary castes",
+    "Because judges must be young and doctors old by law",
+    "Because evil is contagious through touch but disease is not",
+    "Because a doctor treats bodies and is better for having suffered diseases, while a judge rules souls and must learn evil late and from observation, not carry it in his own soul"
+   ],
+   "answer": 3,
+   "explain": "The asymmetry is deliberate: bodily experience sharpens the physician, but a judge whose soul was reared among evils will measure others by himself and judge badly; goodness must meet evil as a stranger.",
+   "quote": "",
+   "anchor": "Book III · doctors and judges",
+   "part": 2
+  },
+  {
+   "q": "How are the guardians to be tested as they grow, in Socrates' image of testing gold?",
+   "choices": [
+    "By watching them under labour, fear, pleasure and enchantment — like gold tried in the fire — to see who keeps his conviction that he must do what is best for the city",
+    "By single combat each year",
+    "By examinations in mathematics alone",
+    "By lot, so that no one can prepare"
+   ],
+   "answer": 0,
+   "explain": "Children and youths are exposed, under supervision, to terrors and pleasures; whoever emerges unbewitched, keeping his lawful conviction intact, is fit to be a guardian.",
+   "quote": "",
+   "anchor": "Book III · testing the guardians",
+   "part": 2
+  },
+  {
+   "q": "What is the 'noble lie' (the myth of the metals), and what is it meant to achieve?",
+   "choices": [
+    "A tale that the city was founded by a god, to frighten invaders",
+    "A story that gold is cursed, to keep guardians poor",
+    "A myth that the rulers descend from Heracles, to secure their bloodline",
+    "A Phoenician tale: all citizens are autochthonous, born of the earth their mother, but god mixed gold into the rulers, silver into the auxiliaries, and iron and bronze into the farmers and craftsmen — to make citizens love the city and accept their station, while children are moved up or down as their metal shows"
+   ],
+   "answer": 3,
+   "explain": "Socrates proposes one 'noble' falsehood: earthborn brotherhood plus the metals. It binds all classes as kin while justifying the hierarchy — and, crucially, it is meritocratic: a golden child of iron parents must rise, and vice versa.",
+   "quote": "",
+   "anchor": "Book III · the noble lie",
+   "part": 2
+  },
+  {
+   "q": "Why does Socrates say the first generation may not believe the noble lie, and what does he hope for their descendants?",
+   "choices": [
+    "The lie is too complicated for adults but easy for children",
+    "Only foreigners will believe it, which is enough",
+    "The rulers themselves will hardly be persuaded, but their sons and later generations, reared on the tale, may come to believe it",
+    "Belief is unnecessary; fear of exposure keeps it working"
+   ],
+   "answer": 2,
+   "explain": "Socrates is candid: the founders and the first guardians will scarcely credit the myth, but educated into it from childhood, their descendants might — and an oracle promises the city will fall when iron or bronze guards it.",
+   "quote": "",
+   "anchor": "Book III · believing the lie",
+   "part": 2
+  },
+  {
+   "q": "At the end of Book III the guardians are divided. Which guardians become rulers, and which auxiliaries?",
+   "choices": [
+    "The strongest become rulers; the cleverest become auxiliaries",
+    "From the tested guardians, the eldest and best — those most steadfast in their conviction — are chosen as rulers; the younger, spirited ones serve as auxiliaries, the rulers' helpers in war",
+    "Rulership rotates monthly by lot among all guardians",
+    "The rulers are chosen from the producing class for their wealth"
+   ],
+   "answer": 1,
+   "explain": "Book III closes the guardian scheme: complete guardians (rulers) are the proven elders; the rest are their auxiliaries. Both classes live in common, without private property, as Book IV will assume.",
+   "quote": "",
+   "anchor": "Book III · rulers and auxiliaries",
+   "part": 2
+  },
+  {
+   "q": "How must the guardians live, according to the arrangements at the end of Book III?",
+   "choices": [
+    "In fine houses, as a reward for their service",
+    "In temples, supported by offerings",
+    "Each on a farm outside the walls, visiting the city for assemblies",
+    "In common barracks open to all, with common meals, owning no private property and touching no gold or silver, receiving their keep from the citizens as wages for guarding"
+   ],
+   "answer": 3,
+   "explain": "Guardians get housing and food from the producers as their pay, hold nothing privately, and may not touch precious metal — they have the divine gold in their souls. Corruption through wealth is designed out.",
+   "quote": "",
+   "anchor": "Book III · the guardians' way of life",
+   "part": 2
+  },
+  {
+   "q": "Adeimantus objects that the guardians are not happy, living without property or private life. How does Socrates answer?",
+   "choices": [
+    "The aim is not the exceptional happiness of one class but the happiness of the whole city — as in painting a statue, you do not paint the eyes so beautifully that they cease to be eyes",
+    "He agrees, and promises them estates in the next generation",
+    "Guardians are happier because misery builds character",
+    "Happiness is irrelevant to justice and should not be discussed"
+   ],
+   "answer": 0,
+   "explain": "Socrates insists the lawgiver aims at the whole: each class receives the share of happiness its nature allows. The statue analogy answers the objection — a part made too splendid destroys the beauty of the whole.",
+   "quote": "",
+   "anchor": "Book IV · the happiness of the whole city",
+   "part": 3
+  },
+  {
+   "q": "Why are both wealth and poverty said to corrupt the craftsman?",
+   "choices": [
+    "Wealth makes him riotous at festivals; poverty makes him emigrate",
+    "Wealth attracts thieves; poverty attracts disease",
+    "Wealth makes the potter idle and careless, lounging by his fire; poverty leaves him without tools or materials and unable to train his sons — in both cases the work and the worker grow worse",
+    "Both make men too proud to pay taxes"
+   ],
+   "answer": 2,
+   "explain": "Luxury and want are twin enemies of craft: the rich potter stops working well, the poor one cannot work at all. The city must keep both out if each man is to remain a real craftsman.",
+   "quote": "",
+   "anchor": "Book IV · wealth and poverty",
+   "part": 3
+  },
+  {
+   "q": "What does Socrates call the one great safeguard that makes detailed law-making about markets and contracts largely unnecessary?",
+   "choices": [
+    "A standing army loyal to the rulers",
+    "A written constitution engraved on bronze",
+    "Annual elections of magistrates",
+    "Education and upbringing: if citizens are well educated, they will readily find out such rules for themselves; if not, no laws will save them"
+   ],
+   "answer": 3,
+   "explain": "Socrates refuses to legislate minutiae. Guard the education, and the rest follows; neglect it, and the finest code is useless — a principle the whole dialogue keeps returning to.",
+   "quote": "",
+   "anchor": "Book IV · education as the safeguard",
+   "part": 3
+  },
+  {
+   "q": "Where does Socrates find the city's wisdom?",
+   "choices": [
+    "In the farmers' knowledge of seasons",
+    "In the smallest class — the rulers — whose knowledge is not of any one craft but of the whole city and its relations, internal and external",
+    "In the auxiliaries' knowledge of war",
+    "Wisdom is spread equally through all citizens"
+   ],
+   "answer": 1,
+   "explain": "A city is called wise not for its carpenters' or farmers' knowledge but for the deliberative knowledge in its ruling guardians — the smallest part, on whose judgment the whole is well governed.",
+   "quote": "",
+   "anchor": "Book IV · wisdom in the city",
+   "part": 3
+  },
+  {
+   "q": "Where is the city's courage found, and what is it?",
+   "choices": [
+    "In the rulers' decrees; it is obedience to them",
+    "In the producers' willingness to pay war taxes",
+    "In the auxiliaries: the power to preserve, through pains and pleasures and fears, the lawful belief about what is and is not to be feared",
+    "In every citizen equally, as a natural instinct"
+   ],
+   "answer": 2,
+   "explain": "Courage is located in the soldier class and defined as preservation of right belief — Socrates will refine this in Book IV's argument that such belief, implanted by education, is a kind of civic courage.",
+   "quote": "",
+   "anchor": "Book IV · courage in the city",
+   "part": 3
+  },
+  {
+   "q": "Why does Socrates compare the auxiliaries' educated belief to dyed wool?",
+   "choices": [
+    "Because wool takes dye permanently only if first prepared and cleansed; so education prepares the soul, and the belief about what to fear is dyed fast, not washed out by pleasure, pain, fear or desire",
+    "Because soldiers wear dyed cloaks in winter",
+    "Because dyes, like beliefs, are imported from Lydia",
+    "Because wool, like courage, softens with age"
+   ],
+   "answer": 0,
+   "explain": "The image makes the definition concrete: courage is colour-fast conviction. The solvents that might strip the dye — pleasure above all — are named, foreshadowing the psychology of the soul that follows.",
+   "quote": "",
+   "anchor": "Book IV · the dyed wool",
+   "part": 3
+  },
+  {
+   "q": "What is temperance (sophrosyne) in the city, and how does it differ in location from wisdom and courage?",
+   "choices": [
+    "It lives in the rulers alone; it is their self-denial",
+    "Unlike wisdom and courage, which live in single classes, temperance runs through all: it is the agreement of rulers and ruled about who should rule, and the mastery of pleasures — 'master of oneself'",
+    "It lives in the producers; it is contentment with wages",
+    "It is not a virtue of the city but only of individuals"
+   ],
+   "answer": 1,
+   "explain": "Temperance is a harmony spread through the whole scale: the better ruling the worse, by consent of both. That is why it resembles a concord, and why the phrase 'master of himself' points to order within a soul.",
+   "quote": "",
+   "anchor": "Book IV · temperance in the city",
+   "part": 3
+  },
+  {
+   "q": "Having found three virtues, what remains as the city's justice?",
+   "choices": [
+    "Revenge proportioned to injury",
+    "Equal shares of all goods for all citizens",
+    "Obedience to unwritten custom",
+    "Each class — rulers, auxiliaries, producers — doing its own work and not meddling in the work of the others; this, Socrates says, is what made the other virtues possible"
+   ],
+   "answer": 3,
+   "explain": "By the method of residues, justice is the condition the whole search assumed: one man, one work, each class minding its own business. Meddlesomeness and class-interference are then injustice.",
+   "quote": "",
+   "anchor": "Book IV · justice as each doing his own",
+   "part": 3
+  },
+  {
+   "q": "Why does Socrates now turn from the city to the soul, and what must hold for the inquiry to succeed?",
+   "choices": [
+    "The virtues found in the city must also exist in the individual, since the city got its character from its citizens; the soul must therefore have the same three forms in it",
+    "The city inquiry was a failure and must be abandoned",
+    "Cities are too large to understand, so souls are easier",
+    "Because Adeimantus demands a change of subject"
+   ],
+   "answer": 0,
+   "explain": "This is the hinge of the Republic: as letters large and small must spell the same word, the just city implies a correspondingly structured soul. Socrates now has to prove the soul has three parts.",
+   "quote": "",
+   "anchor": "Book IV · from city to soul",
+   "part": 3
+  },
+  {
+   "q": "What principle does Socrates use to prove the soul has distinct parts?",
+   "choices": [
+    "The principle that like knows like",
+    "The principle that the soul is immortal and so indivisible",
+    "The principle that every desire has its own organ",
+    "The principle of opposites: the same thing cannot do or suffer opposites in the same respect, in relation to the same thing, at the same time — so a man who thirsts yet refuses to drink must have one part bidding him drink and another forbidding"
+   ],
+   "answer": 3,
+   "explain": "The thirsty man who will not drink is the test case: appetite drives toward drink as such, while something else — reason, calculating the good — pulls back. Contradictory motions in the same respect require distinct parts.",
+   "quote": "",
+   "anchor": "Book IV · the principle of opposites",
+   "part": 3
+  },
+  {
+   "q": "Who is Leontius, and what does his story prove?",
+   "choices": [
+    "A general whose courage proved spirit rules appetite",
+    "A sophist who argued that anger is an illusion",
+    "A man who longed to look at corpses by the execution ground, was disgusted at himself, and finally ran to gaze, cursing his own eyes — showing spirit (anger) fighting against appetite, as a third thing",
+    "A ruler of Corinth whose temper ruined his city"
+   ],
+   "answer": 2,
+   "explain": "Leontius, son of Aglaion, rebukes his own eyes as he surrenders to his morbid desire: his anger is at war with his appetite, which shows spirit is distinct from appetite — and, Socrates adds, spirit normally allies with reason.",
+   "quote": "",
+   "anchor": "Book IV · Leontius and the corpses",
+   "part": 3
+  },
+  {
+   "q": "Why is spirit (thumos) not the same as reason, on Socrates' evidence?",
+   "choices": [
+    "Because spirit is located in the belly and reason in the head",
+    "Because children and animals are full of spirit from birth but have no share of calculation — and because Odysseus 'smote his breast and rebuked his heart', one part chastising another",
+    "Because reason never feels anger at all",
+    "Because spirited men are always bad at mathematics"
+   ],
+   "answer": 1,
+   "explain": "Spirit appears without reason in children and beasts, and Homer's Odysseus shows reason addressing spirit as something other than itself. The soul's three forms — rational, spirited, appetitive — are now established.",
+   "quote": "",
+   "anchor": "Book IV · spirit distinct from reason",
+   "part": 3
+  },
+  {
+   "q": "What, finally, is justice in the individual man?",
+   "choices": [
+    "Paying all one's debts before death, as Cephalus held",
+    "Never feeling anger or desire",
+    "Obeying the city's laws whether one agrees or not",
+    "The inner counterpart of the city's justice: each part of the soul doing its own work — reason ruling with knowledge of the good of the whole, spirit as its ally, appetite obeying — producing a harmonised soul, one instead of many"
+   ],
+   "answer": 3,
+   "explain": "Book IV answers Glaucon's challenge in form: justice is not external conduct but psychic order, and injustice a civil war among the parts — which is why, like health in the body, justice is good for its possessor in itself.",
+   "quote": "",
+   "anchor": "Book IV · justice in the soul",
+   "part": 3
+  },
+  {
+   "q": "Why does Book V open with an interruption, and who causes it?",
+   "choices": [
+    "Polemarchus whispers to Adeimantus and they insist Socrates go back and explain what he had only touched on in Book IV — the community of wives and children among the guardians",
+    "Thrasymachus returns with armed friends",
+    "Glaucon demands a discussion of mathematics",
+    "Cephalus wakes and asks for a summary"
+   ],
+   "answer": 0,
+   "explain": "Socrates had passed quickly over the shared wives and children; the company refuses to let it go. The detour becomes Book V — and leads, wave by wave, to the philosopher-king.",
+   "quote": "",
+   "anchor": "Book V · the interruption",
+   "part": 4
+  },
+  {
+   "q": "What is the 'first wave' of Book V?",
+   "choices": [
+    "That guardians should marry foreign wives",
+    "That women should be excluded from the city in wartime",
+    "That female guardians must share all the pursuits of the males — the same education in music, gymnastic and war, and the same guarding duties",
+    "That children should be sent to sea at age seven"
+   ],
+   "answer": 2,
+   "explain": "Socrates calls it the paradox of the female: the guardian women are to be 'fellow-guardians' in everything, trained and exercised alongside the men, since they share the guardian nature.",
+   "quote": "",
+   "anchor": "Book V · the first wave: female guardians",
+   "part": 4
+  },
+  {
+   "q": "Why does the difference between male and female not bar women from guardianship, on Socrates' argument?",
+   "choices": [
+    "Because there is no real difference between the sexes at all",
+    "Because the law of the city simply declares them equal",
+    "Because women are naturally superior in war",
+    "Because only differences relevant to a pursuit matter: a bald and a long-haired cobbler are both cobblers, and the sex difference bears on begetting and bearing, not on guarding, medicine or ruling, for which women show the same kinds of natures, though generally weaker"
+   ],
+   "answer": 3,
+   "explain": "The relevant-difference principle does the work: natures are the same in kind across the sexes for the city's tasks, differing in degree of strength — so the best women must be selected and educated like the best men.",
+   "quote": "",
+   "anchor": "Book V · relevant differences",
+   "part": 4
+  },
+  {
+   "q": "How does Socrates handle the objection that women exercising naked alongside men will be ridiculous?",
+   "choices": [
+    "He concedes the point and clothes them in heavy robes",
+    "He notes that the Greeks themselves once thought male nakedness shameful and learned otherwise from the Cretans and Spartans; ridicule yields to usefulness, and only the foolish laugh at what is beneficial",
+    "He says ridicule is a sign the proposal is wrong",
+    "He postpones the question to Book X"
+   ],
+   "answer": 1,
+   "explain": "Custom, Socrates argues, is a poor measure: what is useful is noble, what harmful is base, and the eye of reason must overrule the laugh of the moment.",
+   "quote": "",
+   "anchor": "Book V · naked exercise and ridicule",
+   "part": 4
+  },
+  {
+   "q": "What is the 'second wave', greater than the first?",
+   "choices": [
+    "That guardians should hold their property in common",
+    "That the city should build a fleet",
+    "That all wives and children are to be held in common: no parent shall know his own offspring, nor any child his parent, and private marriages are abolished among the guardians",
+    "That producers too must share their households"
+   ],
+   "answer": 2,
+   "explain": "The second and greater wave dissolves the private family for the guardian class, so that the whole class says 'mine' and 'not mine' about the same things — the unity argument that follows depends on it.",
+   "quote": "",
+   "anchor": "Book V · the second wave: community of wives and children",
+   "part": 4
+  },
+  {
+   "q": "How are the mating festivals arranged, and why are the lots rigged?",
+   "choices": [
+    "The best men and women are brought together most often at sacred festivals, with lots secretly fixed by the rulers, so that inferior men blame chance rather than the rulers for their fewer unions",
+    "By open competition, so the strongest win brides",
+    "By the priests of Bendis, according to omens",
+    "Marriages are arranged by parents as in Athens"
+   ],
+   "answer": 0,
+   "explain": "Socrates applies the breeding logic of hunting dogs and birds to the guardians: excellence must reproduce most. The fraudulent lottery is a 'necessary lie' of the same family as the myth of the metals.",
+   "quote": "",
+   "anchor": "Book V · the rigged lots",
+   "part": 4
+  },
+  {
+   "q": "What happens to the children born under this system?",
+   "choices": [
+    "They are returned to their mothers at age seven",
+    "The offspring of the good are taken to a common nursery with nurses, mothers suckling infants they cannot identify as their own; the offspring of the inferior, and any deformed child, are hidden away in a secret place",
+    "They are sent to allied cities as hostages",
+    "They are raised by the producing class for pay"
+   ],
+   "answer": 1,
+   "explain": "Parentage is deliberately untraceable: children call everyone of the parental generation father and mother, and all of their own, brother and sister — extending family feeling to the whole guardian class.",
+   "quote": "",
+   "anchor": "Book V · the common nursery",
+   "part": 4
+  },
+  {
+   "q": "Why does Socrates call this unity the greatest good of the city?",
+   "choices": [
+    "Because a united city pays its taxes more willingly",
+    "Because unity makes the army march in step",
+    "Because the gods delight in round numbers",
+    "Because when all citizens rejoice and grieve at the same births, deaths, victories and losses — as one body feels the hurt of a finger — the city is bound together; the opposite, each man dragging pleasure and pain to his own private corner, is the greatest evil"
+   ],
+   "answer": 3,
+   "explain": "The finger analogy carries Book IV's justice to its conclusion: private families privatise feeling, so abolishing them makes the guardian body — and ideally the city — a single sentient whole.",
+   "quote": "",
+   "anchor": "Book V · unity as the greatest good",
+   "part": 4
+  },
+  {
+   "q": "Glaucon presses Socrates on whether such a city is possible. What condition does Socrates finally name — the 'third wave'?",
+   "choices": [
+    "Unless philosophers become kings, or kings and princes genuinely take up philosophy, so that political power and wisdom meet in one, cities will never rest from their evils",
+    "Unless the city doubles its territory, it cannot be",
+    "Unless all citizens memorise the laws by age ten",
+    "Unless gold is abolished as currency"
+   ],
+   "answer": 0,
+   "explain": "The third and greatest wave is the philosopher-king. Only when the love of truth rules can the pattern sketched in speech be realised on earth — which forces Socrates to define the philosopher.",
+   "quote": "Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy",
+   "anchor": "Book V · the third wave: philosopher-kings",
+   "part": 4
+  },
+  {
+   "q": "Why does Socrates say the true philosopher can be told from the 'sight-lovers' by a dream test?",
+   "choices": [
+    "Because philosophers never sleep",
+    "Because dreams are prophecies sent only to philosophers",
+    "Because sight-lovers refuse to attend the theatre",
+    "Because a man who takes the likeness for the thing itself — beautiful sounds and colours for the beautiful itself — lives in a dream, while the man who knows the beautiful itself is awake"
+   ],
+   "answer": 3,
+   "explain": "The lovers of sights and sounds embrace every beautiful thing but cannot endure the thought of beauty itself, one and unchanging. Mistaking resemblance for reality is dreaming, waking or asleep.",
+   "quote": "",
+   "anchor": "Book V · philosophers and sight-lovers",
+   "part": 4
+  },
+  {
+   "q": "How does Socrates distinguish knowledge from opinion at the end of Book V?",
+   "choices": [
+    "Knowledge is written down; opinion is spoken",
+    "Opinion belongs to the many, knowledge to priests alone",
+    "They are powers of the soul distinguished by their objects: knowledge is set over what wholly is and is infallible; ignorance over what is not; opinion, fallible, over what both is and is not — the many beautiful things that also appear ugly",
+    "Knowledge concerns the future; opinion the past"
+   ],
+   "answer": 2,
+   "explain": "Book V closes with the metaphysical groundwork for Books VI and VII: distinct faculties have distinct objects, and the shifting world of the many conventions can only be opined — which is why the philosopher, who knows, must rule.",
+   "quote": "",
+   "anchor": "Book V · knowledge and opinion",
+   "part": 4
+  },
+  {
+   "q": "Why does Socrates insist the philosopher loves all learning, not just a part of it?",
+   "choices": [
+    "Because partial learning is forbidden by law",
+    "Because the philosopher is defined by desire for the whole of wisdom and truth — as the lover loves not one part of beauty but all, and the ambitious man all honour — his eros is for being itself, entire",
+    "Because examinations cover the whole syllabus",
+    "Because Glaucon demands a definition that includes himself"
+   ],
+   "answer": 1,
+   "explain": "Glaucon's own erotic and ambitious nature is used as the model: desire is known by its whole object. The philosopher's desire is for truth in its entirety, not a taste for arguments — that is what fits him to guard the laws.",
+   "quote": "",
+   "anchor": "Book V · the philosopher's love of the whole",
+   "part": 4
+  },
+  {
+   "q": "Why does Socrates resist stating the third wave for so long, and what does he predict when he says it?",
+   "choices": [
+    "He fears the rulers will exile him",
+    "He has forgotten the argument and stalls for time",
+    "He is waiting for Adeimantus to leave the room",
+    "He expects to be drowned by laughter and contempt, like a man swept off by a great wave — the proposal seems the most paradoxical of all, yet he says it because the argument compels it"
+   ],
+   "answer": 3,
+   "explain": "The wave imagery runs through Book V: each proposal is a wave of ridicule, and the third is the greatest. Socrates' reluctance, and his insistence that possibility must be examined rather than assumed impossible, set up Books VI and VII.",
+   "quote": "",
+   "anchor": "Book V · the greatest wave",
+   "part": 4
+  },
+  {
+   "q": "At the opening of Book VI, how does Socrates define the philosopher's love?",
+   "choices": [
+    "He desires all wisdom, not one part of it and not another, like a lover of every kind of learning",
+    "He loves only the mathematical studies and leaves the rest to poets",
+    "He loves learning only when it leads to honour or office",
+    "He loves arguments for their own sake, whether true or false"
+   ],
+   "answer": 0,
+   "explain": "Picking up Book V's definition, Socrates says the philosopher is a lover of the whole of wisdom, eager for every study that reveals being, not a chooser of favourite parts.",
+   "quote": "",
+   "anchor": "Book VI · the philosopher defined (474b–475e)",
+   "part": 5
+  },
+  {
+   "q": "Why, according to Socrates, do so many people born with a philosophical nature turn out badly?",
+   "choices": [
+    "Because philosophers refuse to marry and so leave no heirs",
+    "The philosophical nature is too weak to survive any opposition",
+    "Philosophy itself corrupts anyone who studies it for long",
+    "A rare, well-endowed nature is ruined precisely by flattery, wealth and bad rearing — the best nature fares worst under the wrong nurture, like a seed in alien soil"
+   ],
+   "answer": 3,
+   "explain": "Socrates argues corruption is not philosophy's fault: the finest nature, praised and pampered by the crowd, is twisted by its own gifts, while ordinary natures do no great good or harm.",
+   "quote": "",
+   "anchor": "Book VI · corruption of the best nature (491a–495b)",
+   "part": 5
+  },
+  {
+   "q": "In the image of the great beast, what is the sophist actually studying?",
+   "choices": [
+    "The movements of the stars, in order to predict the city's fortunes",
+    "The writings of earlier philosophers, which he copies without change",
+    "The laws of other cities, to find which constitution lasts longest",
+    "The moods and desires of the assembled multitude — he calls what it likes good and what angers it bad, with no knowledge of what is really fine or shameful"
+   ],
+   "answer": 3,
+   "explain": "The beast is the crowd. The sophist learns its tempers the way a keeper learns an animal's, and dignifies that knack as wisdom, though he knows nothing of good and bad in themselves.",
+   "quote": "",
+   "anchor": "Book VI · the great beast (493a–c)",
+   "part": 5
+  },
+  {
+   "q": "In the parable of the ship, why do the sailors think the true pilot is useless?",
+   "choices": [
+    "Because he will only sail to cities where philosophers already rule",
+    "Because he spends his time studying the stars and seasons, so they call him a star-gazer and good-for-nothing while they fight over the steering",
+    "Because he refuses ever to take the helm when asked",
+    "Because he demands wages higher than the shipowner can pay"
+   ],
+   "answer": 1,
+   "explain": "The sailors drug the shipowner and scramble for the helm, praising whoever helps them seize it. The one man who studies navigation itself looks idle to them — that, says Socrates, is the philosopher in the present city.",
+   "quote": "",
+   "anchor": "Book VI · the ship of state (487e–489a)",
+   "part": 5
+  },
+  {
+   "q": "Why does Socrates say the uselessness of philosophers is the fault of the cities, not of philosophy?",
+   "choices": [
+    "Because in an alien soil the philosophic seed grows stunted — a philosopher in a corrupt city keeps quiet to save himself, like a man sheltering from a storm behind a wall",
+    "Because no city has yet offered philosophers a salary",
+    "Because philosophers are forbidden by law from speaking in the assembly",
+    "Because cities always choose their rulers by lot"
+   ],
+   "answer": 0,
+   "explain": "Adeimantus objects that philosophers are useless or vicious. Socrates answers that the few genuine ones withdraw because the city gives their nature nothing fit to grow in; the blame lies with those who will not use them.",
+   "quote": "",
+   "anchor": "Book VI · Adeimantus' objection answered (496a–497a)",
+   "part": 5
+  },
+  {
+   "q": "When Adeimantus presses him to describe the Good itself, what does Socrates offer instead?",
+   "choices": [
+    "Nothing at all; he changes the subject to the education of the guardians",
+    "A list of the virtues in their correct order",
+    "The offspring of the Good — the sun — saying he must leave the parent aside for now and speak of the child, which resembles it most",
+    "A definition of the Good as pleasure rightly measured"
+   ],
+   "answer": 2,
+   "explain": "Socrates pleads that the Good itself is beyond his present reach and offers its 'interest' or offspring, the sun, as the closest likeness — the strategy that produces the three great images of Books VI and VII.",
+   "quote": "",
+   "anchor": "Book VI · the offspring of the Good (506c–507a)",
+   "part": 5
+  },
+  {
+   "q": "In the analogy of the sun, what does the Good give to the objects of knowledge?",
+   "choices": [
+    "Motion, growth and nourishment, as the sun gives to plants",
+    "Truth, and their very being and essence — though the Good itself is beyond being in dignity and power",
+    "Their visibility to the eye of the body",
+    "Their names and the words used to describe them"
+   ],
+   "answer": 1,
+   "explain": "As the sun lets visible things be seen and also causes their generation, the Good lets intelligible things be known and is the cause of their being — while itself exceeding being, which is why it is called the greatest study.",
+   "quote": "",
+   "anchor": "Book VI · the sun (507b–509c)",
+   "part": 5
+  },
+  {
+   "q": "On the divided line, what occupies the lowest of the four segments?",
+   "choices": [
+    "The forms themselves, grasped by dialectic",
+    "Physical objects such as animals, plants and manufactured things",
+    "Images — shadows, and reflections in water and polished surfaces",
+    "The objects of mathematical reasoning"
+   ],
+   "answer": 2,
+   "explain": "The line is cut first into the visible and the intelligible. Within the visible, images stand lowest, below the things they copy; within the intelligible, mathematical reasoning stands below dialectic, which needs no hypotheses left standing.",
+   "quote": "",
+   "anchor": "Book VI · the divided line (509d–511e)",
+   "part": 5
+  },
+  {
+   "q": "Why do mathematicians, on Socrates' account, fall short of true dialectic?",
+   "choices": [
+    "Because they refuse to write anything down",
+    "Because their conclusions are usually false",
+    "Because they use diagrams and images of the things they study, and treat their hypotheses as self-evident starting points instead of rising above them to the first principle",
+    "Because mathematics studies becoming rather than being"
+   ],
+   "answer": 2,
+   "explain": "The geometer draws a square but reasons about the Square itself, and never questions his own hypotheses. Dialectic does away with hypotheses, ascending to the unhypothetical first principle — the Good — which is why mathematics is only a prelude.",
+   "quote": "",
+   "anchor": "Book VI · mathematics versus dialectic (510b–511e)",
+   "part": 5
+  },
+  {
+   "q": "Which qualities must the philosophic nature have, besides love of learning?",
+   "choices": [
+    "Skill in rhetoric and a talent for pleasing crowds",
+    "Truthfulness and hatred of falsehood, moderation, courage, a good memory, and a sense of measure and grace",
+    "Indifference to honour and a taste for solitude alone",
+    "Wealth, good birth and a commanding presence"
+   ],
+   "answer": 1,
+   "explain": "Socrates lists the philosopher's endowments early in the book: he must be truthful, temperate, courageous, just, quick to learn, with memory and a mind naturally measured — the same nature whose corruption the book then laments.",
+   "quote": "",
+   "anchor": "Book VI · the philosopher's nature (485a–487a)",
+   "part": 5
+  },
+  {
+   "q": "Why does Socrates insist that the greatest study (megiston mathēma) is the idea of the Good?",
+   "choices": [
+    "Because knowledge of the Good is required before anyone can pass the guardians' examinations",
+    "Because the Good, unlike other forms, can also be seen with the eyes",
+    "Because the Good is the easiest form to define",
+    "Because it is by reference to the Good that just and other things become useful and beneficial — without it, no other knowledge profits us"
+   ],
+   "answer": 3,
+   "explain": "Socrates argues that we may know many things, but if we do not know in what way they are good, the knowledge is worthless — as useless as owning everything without the good. This sets up the sun, line and cave.",
+   "quote": "",
+   "anchor": "Book VI · the greatest study (504d–505b)",
+   "part": 5
+  },
+  {
+   "q": "How does Socrates answer the charge that the multitude will never accept a philosopher as ruler?",
+   "choices": [
+    "He says the crowd's anger comes from never having seen a true philosopher; shown one — gentle, and drawn accurately — they will soften, as they did when the portrait was painted fairly",
+    "He argues that force alone should be used until the people submit",
+    "He proposes that philosophers rule in secret, without the people's knowledge",
+    "He concedes the point and abandons the just city as impossible"
+   ],
+   "answer": 0,
+   "explain": "The multitude hates a caricature painted by flatterers. Socrates holds that if they met philosophy itself, moderately and truly described, their judgement would change — persuasion, not compulsion, is the city's instrument here.",
+   "quote": "",
+   "anchor": "Book VI · reconciling the multitude (499b–502a)",
+   "part": 5
+  },
+  {
+   "q": "What does the divided line's proportion tell us about the segments?",
+   "choices": [
+    "The line is divided in the same ratio at each level: as opinion stands to knowledge, so each subdivision stands to its counterpart — the segments pair off in equal proportions",
+    "The visible section is longer than the intelligible, because most men live by sight",
+    "Each higher segment contains exactly twice as many objects as the one below",
+    "The four segments are equal, showing all cognition is of equal worth"
+   ],
+   "answer": 0,
+   "explain": "Socrates cuts the line unevenly, then cuts each part in the same ratio, so images stand to visible things as mathematical objects stand to forms. The proportion expresses degrees of clearness and truth, not quantities of things.",
+   "quote": "",
+   "anchor": "Book VI · the line's proportions (509d–510b)",
+   "part": 5
+  },
+  {
+   "q": "In the cave, what have the prisoners been watching all their lives?",
+   "choices": [
+    "Real animals and tools carried openly before their eyes",
+    "Paintings made by the city's best artists",
+    "Their own reflections in a pool of still water",
+    "Shadows cast on the wall by a fire, from artifacts carried along a raised way behind them"
+   ],
+   "answer": 3,
+   "explain": "Chained from childhood so they can only look forward, the prisoners take shadows of puppets and vessels — cast by firelight — for the whole of reality, and give names and honours accordingly.",
+   "quote": "",
+   "anchor": "Book VII · the cave described (514a–515c)",
+   "part": 6
+  },
+  {
+   "q": "Why is the prisoner's release painful rather than joyful at first?",
+   "choices": [
+    "Because the climb is too steep for any human legs",
+    "Because he knows the other prisoners will mock him",
+    "Because the guards beat him for standing up",
+    "Because he is compelled to stand, turn and look at the light, and the glare dazzles him so that the shadows seem truer than the things now shown to him"
+   ],
+   "answer": 3,
+   "explain": "Socrates stresses compulsion and pain: the freed man must be dragged up the ascent, and at each stage — reflections, then things, then the heavens by night, then the sun — his eyes need time to adjust.",
+   "quote": "",
+   "anchor": "Book VII · the ascent (515c–516c)",
+   "part": 6
+  },
+  {
+   "q": "If the freed prisoner went back down into the cave, how would his former companions receive him?",
+   "choices": [
+    "They would ridicule his ruined eyesight, say the ascent only harms a man, and kill anyone who tried to free them, if they could lay hands on him",
+    "They would refuse to believe he had ever left",
+    "They would beg him to lead them all out immediately",
+    "They would make him their king at once"
+   ],
+   "answer": 0,
+   "explain": "Returning with eyes still full of darkness, he would stumble in their shadow-contests and become a laughing-stock — and Socrates' grim aside about killing the liberator points at Athens and the fate of Socrates himself.",
+   "quote": "",
+   "anchor": "Book VII · the return (516e–517a)",
+   "part": 6
+  },
+  {
+   "q": "What does Socrates say education really is, against the claim that teachers can put knowledge into a soul that lacks it?",
+   "choices": [
+    "The art of turning the whole soul around — the eye of the soul already has sight; it must be turned from becoming toward being",
+    "Removing all false opinions and leaving the soul empty",
+    "Pouring facts into memory until the soul is full",
+    "Training the body so the mind can follow"
+   ],
+   "answer": 0,
+   "explain": "Education is not putting sight into blind eyes. The capacity to learn is present in every soul; the whole soul must be turned, as the eye can only turn with the whole body — the famous image of periagōgē, conversion.",
+   "quote": "",
+   "anchor": "Book VII · education as turning (518b–d)",
+   "part": 6
+  },
+  {
+   "q": "Why does arithmetic stand first among the studies that turn the soul?",
+   "choices": [
+    "Because it is the easiest study and encourages beginners",
+    "Because it teaches guardians to keep the city's accounts",
+    "Because number compels the soul to reason about what is: a single finger never confuses sense, but number forces thought to separate unity from the many appearances",
+    "Because generals need it for counting troops"
+   ],
+   "answer": 2,
+   "explain": "Socrates looks for studies that 'summon' thought. Sense reports the same finger as both one and many, hard and soft; arithmetic resolves the contradiction by pure reasoning about number itself, drawing the soul toward being.",
+   "quote": "",
+   "anchor": "Book VII · the summoners and arithmetic (523a–525c)",
+   "part": 6
+  },
+  {
+   "q": "What is the correct order of the mathematical studies in the guardians' education?",
+   "choices": [
+    "Astronomy, harmonics, geometry, arithmetic",
+    "Arithmetic, plane geometry, solid geometry, astronomy, harmonics",
+    "Geometry, arithmetic, harmonics, astronomy, solid geometry",
+    "Harmonics, arithmetic, astronomy, solid geometry"
+   ],
+   "answer": 1,
+   "explain": "Number first, then surfaces, then — Socrates corrects himself for nearly skipping it — solids, then solids in motion (astronomy), then the sister science of harmonics. Dialectic crowns them all.",
+   "quote": "",
+   "anchor": "Book VII · the five studies (522c–531d)",
+   "part": 6
+  },
+  {
+   "q": "Why does Socrates rebuke Glaucon's practical defence of astronomy, and what is the study really for?",
+   "choices": [
+    "Astronomy matters because the stars are gods who must be worshipped correctly",
+    "Astronomy is useless and should be dropped from the curriculum",
+    "Astronomy is only for selecting the days of religious festivals",
+    "Its use for calendars and campaigns is real but petty; true astronomy studies the real motions of real number and speed, using the starry heavens as a pattern — and in a sense lets the visible heavens alone"
+   ],
+   "answer": 3,
+   "explain": "Glaucon praises astronomy for farming, sailing and generalship, and Socrates calls the defence charmingly vulgar. The guardian studies the intelligible motions behind the visible ones, treating the sky as a diagram.",
+   "quote": "",
+   "anchor": "Book VII · true astronomy (528e–530c)",
+   "part": 6
+  },
+  {
+   "q": "What makes the dialectician different from the mathematician, at the summit of the studies?",
+   "choices": [
+    "He alone is allowed to write books",
+    "He can give and receive an account of the being of each thing, and views all the studies together — synoptically — rising to the Good itself",
+    "He memorizes more theorems than anyone else",
+    "He no longer needs sleep or food while reasoning"
+   ],
+   "answer": 1,
+   "explain": "Dialectic destroys the hypotheses of the lower sciences and ascends to the first principle. Socrates adds that the dialectical nature must be synoptic: able to see the studies and the forms in their kinship, as the divided line promised.",
+   "quote": "",
+   "anchor": "Book VII · dialectic (531d–535a)",
+   "part": 6
+  },
+  {
+   "q": "Why must dialectic be withheld until the guardians are about thirty?",
+   "choices": [
+    "Because young men given arguments too early misuse them like puppies tearing at rags, refuting for sport, falling into disbelief and lawlessness — and bringing philosophy into disrepute",
+    "Because younger students cannot learn the mathematical studies first",
+    "Because the law of the city forbids teaching anyone under thirty",
+    "Because dialectic requires a beard as a sign of wisdom"
+   ],
+   "answer": 0,
+   "explain": "Socrates warns that a taste of refutation makes the young contradict everything, including the laws and beliefs they were raised in. Steady, tested natures study dialectic from thirty to thirty-five, after the mathematics.",
+   "quote": "",
+   "anchor": "Book VII · the danger of early dialectic (537c–539d)",
+   "part": 6
+  },
+  {
+   "q": "Why must the philosophers who have seen the Good be compelled to go back down into the cave and rule?",
+   "choices": [
+    "Because if they refuse, the auxiliaries will rebel",
+    "Because ruling is the greatest pleasure and they have earned it",
+    "Because the city bred and educated them, so they owe it their service; the law aims at the happiness of the whole city, not the exceptional bliss of one class",
+    "Because contemplation becomes boring after fifteen years"
+   ],
+   "answer": 2,
+   "explain": "The philosophers would rather stay above. Socrates answers that they are the city's workmanship: having received the best education, they must repay it by ruling in turn, so the city is governed by men who do not crave power.",
+   "quote": "",
+   "anchor": "Book VII · the return to rule (519c–520e)",
+   "part": 6
+  },
+  {
+   "q": "What is the full timetable Socrates lays out for the guardian's life of study and service?",
+   "choices": [
+    "Dialectic from childhood, military service at forty, retirement at sixty",
+    "Mathematics until twenty, dialectic until twenty-five, then rule for life",
+    "Chosen at twenty for ten years of synoptic mathematics, the best chosen again at thirty for five years of dialectic, then fifteen years of practical command, and at fifty, those who survive every test rule while spending most of their time in philosophy",
+    "Five years of each study in turn, ending with harmonics at fifty"
+   ],
+   "answer": 2,
+   "explain": "The scheme of Book VII is exact: selection at twenty, a decade of mathematics brought into unity, dialectic from thirty to thirty-five, fifteen years 'down in the cave' of office and war, and rule from fifty by those who have seen the Good.",
+   "quote": "",
+   "anchor": "Book VII · the timetable (536d–540c)",
+   "part": 6
+  },
+  {
+   "q": "How does the cave complete the work of the sun and the divided line from Book VI?",
+   "choices": [
+    "It replaces them, since images are easier than arguments",
+    "It shows the same ascent in the form of a life: shadows for images, the world outside for the intelligible realm, and the sun itself for the Good — last seen and hardest to look at",
+    "It applies only to prisoners, not to the guardians' education",
+    "It contradicts the line by making the visible world wholly unreal"
+   ],
+   "answer": 1,
+   "explain": "Socrates explicitly fits the cave to the earlier images: the prison is the visible region, the fire the sun's power, and the journey upward the soul's ascent to the intelligible, ending in the Good — seen last, and the cause of all that is right and beautiful.",
+   "quote": "",
+   "anchor": "Book VII · the images joined (517a–b)",
+   "part": 6
+  },
+  {
+   "q": "Why does Socrates say the other so-called virtues of the soul are 'nearly akin to the body', while understanding is different?",
+   "choices": [
+    "Because habits and exercises can implant the other virtues later in life, but the power of understanding is something more divine that never loses its potency — it only turns to good or harm depending on the soul's direction",
+    "Because the body can be trained but the soul cannot",
+    "Because courage and temperance belong to the lower parts of the soul",
+    "Because understanding is inborn in philosophers alone and absent in everyone else"
+   ],
+   "answer": 0,
+   "explain": "This is why education is a turning rather than an implanting: the eye of the soul is never destroyed, only misdirected — even the clever rogue's sharp little soul sees keenly, but toward evil.",
+   "quote": "",
+   "anchor": "Book VII · the eye of the soul (518d–519b)",
+   "part": 6
+  },
+  {
+   "q": "Why, on Socrates' account, must even the perfectly ordered city eventually decline?",
+   "choices": [
+    "Because neighbouring cities will always conquer it in the end",
+    "Because the producers will demand a share in rule",
+    "Because the guardians will grow tired of holding property in common",
+    "Because everything that has come into being decays; the rulers, for all their wisdom, will err in the breeding of children, missing the number that governs better and worse births"
+   ],
+   "answer": 3,
+   "explain": "Invoking the Muses, Socrates says the guardians will unite couples at the wrong times through failure to calculate the geometrical or nuptial number. Children of mixed and lesser metal then unravel the city from within.",
+   "quote": "",
+   "anchor": "Book VIII · the nuptial number (545c–547a)",
+   "part": 7
+  },
+  {
+   "q": "How does timocracy — the Cretan and Laconian constitution — first arise from aristocracy?",
+   "choices": [
+    "The producers revolt and install a general",
+    "The philosophers vote to retire and hand power to the soldiers",
+    "When discord enters the ruling class, the iron and bronze natures pull toward money-making and private land while the gold and silver pull toward virtue, and they compromise on a middle way: private property, but rule by the warlike and honour-loving",
+    "A foreign king imposes it after a war"
+   ],
+   "answer": 2,
+   "explain": "The metals of Books III–IV return as the mechanism of decay. The compromise keeps the guardians' common messes and training but surrenders common property — the first crack through which wealth and ambition enter.",
+   "quote": "",
+   "anchor": "Book VIII · birth of timocracy (547a–548d)",
+   "part": 7
+  },
+  {
+   "q": "What is the timocratic man's ruling love, and which part of the soul governs him?",
+   "choices": [
+    "Money; the appetitive part",
+    "Pleasure; whichever appetite is strongest that day",
+    "Truth; the rational part",
+    "Honour and victory; the spirited part, thumos"
+   ],
+   "answer": 3,
+   "explain": "Book VIII maps each regime onto the soul of Book IV. The timocratic man is ruled by spirit: ambitious, fond of honour and command, respectful of rulers, and a keen lover of gymnastics and the hunt.",
+   "quote": "",
+   "anchor": "Book VIII · the timocratic man (548d–550c)",
+   "part": 7
+  },
+  {
+   "q": "How is the timocratic man formed in his own household?",
+   "choices": [
+    "He is raised by the state in the guardians' nurseries",
+    "He is the son of a good man in a badly governed city: his father shuns office and lawsuits, his mother complains that the husband is no money-maker and she is slighted among the wives, and the servants whisper the same — so the son enthrones the spirited part between his father's reason and their ambition",
+    "His father loses a fortune and teaches him to hoard",
+    "His mother is a philosopher who despises his quiet father"
+   ],
+   "answer": 1,
+   "explain": "The psychology is domestic: pulled one way by his father's reason and the other by his mother's resentment and the household's talk, the young man hands the government of his soul to the middle part — ambition.",
+   "quote": "",
+   "anchor": "Book VIII · son of the good man (549c–550b)",
+   "part": 7
+  },
+  {
+   "q": "What single feature turns a city into an oligarchy?",
+   "choices": [
+    "The election of rulers by lot",
+    "A property qualification fixed by law: the rich rule and the poor man has no share in government",
+    "Rule by the eldest citizens",
+    "The abolition of coined money"
+   ],
+   "answer": 1,
+   "explain": "Oligarchy is defined by wealth: offices are assessed on property, so the city becomes not one city but two — a city of the rich and a city of the poor, dwelling together and always plotting against each other.",
+   "quote": "",
+   "anchor": "Book VIII · oligarchy defined (550c–551d)",
+   "part": 7
+  },
+  {
+   "q": "Why does Socrates call the oligarchic city 'two cities' at war?",
+   "choices": [
+    "Because rich and poor live in the same place but share nothing of rule, fear each other, and cannot even make war properly, since the rulers dread arming the poor more than the enemy",
+    "Because the oligarchs keep a second home in the country",
+    "Because half the city follows one set of laws and half another",
+    "Because it is literally divided by a wall, like Sparta's villages"
+   ],
+   "answer": 0,
+   "explain": "The image follows from oligarchy's definition: a property-based regime cannot trust its own majority. Socrates lists its defects — it cannot wage war, it breeds drones, and it values wealth above virtue in choosing rulers, like a pilot chosen for his estate.",
+   "quote": "",
+   "anchor": "Book VIII · defects of oligarchy (551d–552a)",
+   "part": 7
+  },
+  {
+   "q": "Who are the 'drones' that oligarchy breeds, and why do some of them have stings?",
+   "choices": [
+    "Men ruined into beggary — spendthrifts and the disenfranchised poor — some harmless, but others criminals with 'stings', whom the city must hold down by force",
+    "The sons of guardians who refuse military training",
+    "Poets and flatterers who live off the rich",
+    "Foreign merchants who settle in the city and trade"
+   ],
+   "answer": 0,
+   "explain": "Borrowing the beehive of Book VIII's imagery, Socrates says oligarchy's freedom to sell and squander lets a class of penniless, resentful men grow inside the city — stingless beggars and stinging wrongdoers alike, tinder for revolution.",
+   "quote": "",
+   "anchor": "Book VIII · drones (552a–e)",
+   "part": 7
+  },
+  {
+   "q": "Why does oligarchy fall, on Socrates' diagnosis?",
+   "choices": [
+    "The timocrats invade from a neighbouring city",
+    "The rich voluntarily share power out of shame",
+    "Its insatiable pursuit of its own defining good — wealth — forces it to let men squander estates and grow rich by lending, multiplying paupers and drones until the poor, seeing the rich grown soft, take the city",
+    "A plague destroys the ruling families"
+   ],
+   "answer": 2,
+   "explain": "Each regime is destroyed by the excess of its own principle. Oligarchy must let wealth change hands freely to honour wealth at all — and so manufactures the lean, sunburnt poor men who one day stand in battle beside the bloated rich and lose all respect for them.",
+   "quote": "",
+   "anchor": "Book VIII · the fall of oligarchy (555b–557a)",
+   "part": 7
+  },
+  {
+   "q": "Why does Socrates call democracy the fairest of the inferior regimes, like an embroidered robe?",
+   "choices": [
+    "Because, containing every kind of man and constitution, it is spangled with all characters — and, with its licence, is the best place to shop for a constitution, though it tramples the qualifications for rule underfoot",
+    "Because it is the most stable and longest-lived of regimes",
+    "Because its laws are written by the finest craftsmen",
+    "Because democrats wear brightly coloured clothing at festivals"
+   ],
+   "answer": 0,
+   "explain": "Democracy is a bazaar of constitutions: anyone founding a city should go there for choice of models. Its beauty is real but superficial — it distributes equality alike to equals and unequals and makes office a matter of lot and liking.",
+   "quote": "",
+   "anchor": "Book VIII · democracy praised and blamed (557a–558c)",
+   "part": 7
+  },
+  {
+   "q": "What does Socrates identify as democracy's defining good — and its fatal excess?",
+   "choices": [
+    "Honour; until the citizens fight duels over insults",
+    "Equality; until all property is held in common",
+    "Freedom; until licence infects everything — sons equal to fathers, teachers fearing pupils, slaves as free as their owners, until the citizens will not endure the least control and anarchy prepares the tyrant",
+    "Wealth; and the greed that follows"
+   ],
+   "answer": 2,
+   "explain": "As oligarchy fell by insatiable wealth, democracy falls by insatiable freedom. Socrates traces the rot through family, school and street: a soul that calls insolence good breeding and anarchy freedom is ready to welcome a master.",
+   "quote": "",
+   "anchor": "Book VIII · excess of freedom (562a–564a)",
+   "part": 7
+  },
+  {
+   "q": "How does the democratic man live, day by day?",
+   "choices": [
+    "He pursues money by day and pleasure only at festivals",
+    "He gratifies whichever desire happens to present itself — drinking, austerity, exercise, idleness, politics, philosophy by turns — as if by lot, calling this equality of pleasures a free and happy life",
+    "He obeys his strongest desire and suppresses all the rest",
+    "By a strict rotation of pleasures fixed in childhood"
+   ],
+   "answer": 1,
+   "explain": "The democratic soul mirrors its city: no ruling principle, all pleasures admitted as equals. Socrates says he lives 'from day to day', indulging the appetite of the hour — charming, manifold, and ungoverned.",
+   "quote": "",
+   "anchor": "Book VIII · the democratic man (561a–e)",
+   "part": 7
+  },
+  {
+   "q": "In the fall of democracy, what role does the people's 'protector' play?",
+   "choices": [
+    "He persuades the people to recall the philosophers",
+    "He divides power equally among the three classes and retires",
+    "He restores the property qualification and saves the city",
+    "The people set one man over themselves as their champion against the rich; having tasted kindred blood — through prosecutions, exiles and confiscations — he must, like the man in the fable who tasted human entrails, turn wolf: that is, tyrant"
+   ],
+   "answer": 3,
+   "explain": "Book VIII ends where Book IX begins: the protector who sheds citizens' blood at the shrine of Lycaean Zeus becomes a wolf. Democracy's own champion, armed with a bodyguard the people grant him, ripens into the tyrant.",
+   "quote": "",
+   "anchor": "Book VIII · the protector becomes a wolf (564a–566d)",
+   "part": 7
+  },
+  {
+   "q": "Why does Socrates treat the three classes of the city — money-makers, auxiliaries, councillors — as decisive for the whole argument of Book VIII?",
+   "choices": [
+    "Because every regime and every soul in the book is a different answer to the question of which element rules: where the money-loving part dominates you get oligarchy in the city and the oligarchic man, and so on through the series",
+    "Because the classes must be kept equal in size for the city to survive",
+    "Because each class worships a different god",
+    "Because the census depends on counting them accurately"
+   ],
+   "answer": 0,
+   "explain": "Book VIII is Book IV's tripartition set in motion. The decline is a sequence of coups inside both city and soul, as rule passes from reason to spirit to appetite in its necessary, then unnecessary, then lawless forms.",
+   "quote": "",
+   "anchor": "Book VIII · the programme of decline (543c–545c)",
+   "part": 7
+  },
+  {
+   "q": "What are the 'lawless desires' that Socrates says exist in everyone?",
+   "choices": [
+    "The ambitions of young men to surpass their fathers",
+    "The wishes poets put into the mouths of heroes",
+    "Wild appetites that wake in sleep when the rational part rests — dreaming of incest, murder and any food or deed — which in most men are starved or tamed, but in the tyrannical man rule his waking life",
+    "Desires for forbidden foods in times of famine"
+   ],
+   "answer": 2,
+   "explain": "Socrates locates the tyrant's seed in the dream life of ordinary men. The difference is government: the decent man quiets the beast before sleep, while the tyrannical nature lets Eros itself become the tyrant within.",
+   "quote": "",
+   "anchor": "Book IX · lawless desires and dreams (571a–572b)",
+   "part": 8
+  },
+  {
+   "q": "How is the tyrannical man made, out of the democratic man's son?",
+   "choices": [
+    "He inherits a throne from his grandfather",
+    "Seduced by the drone-like desires and by flatterers who plant a master passion in him, he enthrones Eros — love turned to madness — as a tyrant inside his soul, purging shame and moderation as if they were enemies",
+    "He is driven mad by grief after losing his fortune at sea",
+    "He wins the tyranny in a single throw of dice"
+   ],
+   "answer": 1,
+   "explain": "The making is staged like a coup in the soul: the young man's new companions call moderation cowardice and shame simplicity, expel them, and install Eros with a bodyguard of frenzies — the inner pattern of the outer tyranny.",
+   "quote": "",
+   "anchor": "Book IX · the making of the tyrannical man (572d–575a)",
+   "part": 8
+  },
+  {
+   "q": "Why does the actual tyrant keep making war, according to Socrates?",
+   "choices": [
+    "Because the auxiliaries demand employment abroad",
+    "Because foreign conquest is the only source of wealth left",
+    "Because the gods commanded it in an oracle",
+    "So that the people, always in need of a leader, stay poor, busy with daily bread, and in no condition to conspire against him"
+   ],
+   "answer": 3,
+   "explain": "The tyrant's necessities are relentless: he must purge the bravest citizens, live off confiscations and temple treasures, and keep the city at war so his subjects remain dependent — the freest men end as the greatest slaves.",
+   "quote": "",
+   "anchor": "Book IX · the tyrant's necessities (566d–569c)",
+   "part": 8
+  },
+  {
+   "q": "Socrates compares the tyrant's purge of the city to a doctor's purge — with what twist?",
+   "choices": [
+    "The tyrant, like the doctor, acts only with the patient's consent",
+    "The tyrant purges the city more gently than any doctor",
+    "The doctor removes the worst humours and leaves the best; the tyrant does the opposite, removing the best — the brave, wise and rich — and keeping the worst",
+    "Both purge only once, at the beginning of the treatment"
+   ],
+   "answer": 2,
+   "explain": "It is one of Book IX's sharpest images: the tyrant must destroy exactly those citizens a good ruler would preserve, since courage, wisdom and wealth in others are all threats to him.",
+   "quote": "",
+   "anchor": "Book IX · the reverse purge (567b–c)",
+   "part": 8
+  },
+  {
+   "q": "Why is the tyrant, of all men, the most enslaved and the least free?",
+   "choices": [
+    "Because in his soul the best and most divine element is enslaved to the worst and most frenzied; full of fear, regret and unsatisfied craving, he cannot travel, cannot trust, and dares not do what he wishes",
+    "Because his bodyguard watches him at all times",
+    "Because the laws of the city bind rulers more than subjects",
+    "Because he must obey the priests in all religious matters"
+   ],
+   "answer": 0,
+   "explain": "Socrates completes the city–soul parallel: as the tyrannized city is least able to do what it wishes, so the tyrannical soul is poor, fearful and insatiate — and the man who actually holds power is worse off than the merely tyrannical private citizen.",
+   "quote": "",
+   "anchor": "Book IX · the tyrant most wretched (576c–580c)",
+   "part": 8
+  },
+  {
+   "q": "What are the three kinds of pleasure, and to what do they correspond?",
+   "choices": [
+    "Lawful, unnecessary and lawless pleasures, corresponding to three laws of the city",
+    "The pleasures of gain, of honour and victory, and of learning the truth — corresponding to the appetitive, spirited and rational parts of the soul",
+    "Pleasures of youth, of middle age and of old age",
+    "Pleasures of the table, of the ear and of the eye, corresponding to the senses"
+   ],
+   "answer": 1,
+   "explain": "Book IX's first proof turns Book IV's tripartition into three lives: the money-lover, the honour-lover and the wisdom-lover each call their own pleasure sweetest, so a judge is needed who has tasted all three.",
+   "quote": "",
+   "anchor": "Book IX · the three pleasures (580d–582a)",
+   "part": 8
+  },
+  {
+   "q": "Why must the philosopher be the judge between the three lives?",
+   "choices": [
+    "Because the gods appointed philosophers as judges in an ancient law",
+    "Because philosophers are impartial by profession and take no pleasure themselves",
+    "Because the other two lives are too busy to attend the contest",
+    "Because he alone judges with experience, wisdom and reason together: he has tasted the pleasures of gain and honour since childhood, while the money-lover and honour-lover have never tasted the pleasure of knowing what truly is"
+   ],
+   "answer": 3,
+   "explain": "The verdict is epistemic: judgement must be made by experience, intelligence and argument, and only the philosopher possesses all three. The contest of lives is decided by the one man who has lived, in part, all of them.",
+   "quote": "",
+   "anchor": "Book IX · the philosopher as judge (582a–583b)",
+   "part": 8
+  },
+  {
+   "q": "What is Socrates' second proof — that the philosopher's pleasure alone is true pleasure?",
+   "choices": [
+    "Pleasure is a filling of a lack with what is fitting; what is filled with things that more truly exist — knowledge rather than food or reputation — is more truly filled, so the other pleasures are mere images, mixed with pain",
+    "Most people, when surveyed, report that learning is pleasant",
+    "The gods take pleasure only in contemplation",
+    "Pleasure and pain are opposites, so the wise man feels neither"
+   ],
+   "answer": 0,
+   "explain": "Socrates argues from being itself: hunger is an emptiness of the body, ignorance of the soul. Food fills less truly than truth, and the part filled by truth is the more real part — hence inferior pleasures are shadow-paintings of the true one.",
+   "quote": "",
+   "anchor": "Book IX · true and illusory pleasure (583b–587b)",
+   "part": 8
+  },
+  {
+   "q": "Why do the many mistake relief from pain for pleasure itself?",
+   "choices": [
+    "Because they have never experienced the true 'above': they judge by the middle state of rest between pain below and pleasure above, as a man who has never seen white judges grey to be white against black",
+    "Because the senses report all middle states as pleasures",
+    "Because poets have taught them to confuse the two",
+    "Because pleasure and rest are in fact the same thing"
+   ],
+   "answer": 0,
+   "explain": "The grey-and-white comparison explains the error: contrast masquerades as nature. Those who have never risen to real pleasure call mere cessation of pain by its name — which is why appetite's pleasures are 'phantoms' of the true one.",
+   "quote": "",
+   "anchor": "Book IX · the middle state (583c–584a)",
+   "part": 8
+  },
+  {
+   "q": "In the famous reckoning, how many times happier is the kingly man than the tyrant?",
+   "choices": [
+    "Three times",
+    "Nine times",
+    "A thousand times",
+    "Seven hundred and twenty-nine times — three raised through its multiplications, a number Socrates notes belongs to nights and days, months and years"
+   ],
+   "answer": 3,
+   "explain": "Counting the intervals between king and tyrant through the intervening lives, Socrates produces 729 — offered half in play, but sealing the argument: the just man's advantage is not marginal but beyond measure.",
+   "quote": "",
+   "anchor": "Book IX · the number 729 (587c–e)",
+   "part": 8
+  },
+  {
+   "q": "Describe the image Socrates moulds to sum up the soul in Book IX.",
+   "choices": [
+    "A cave, a fire and a row of prisoners",
+    "A ship, a pilot and a mutinous crew",
+    "A many-headed beast of tame and wild heads, a lion, and a man, all fused in a human shape — so that we can see justice as the inner man ruling, feeding the tame heads, starving the wild ones, and making the lion his ally",
+    "A charioteer driving two winged horses"
+   ],
+   "answer": 2,
+   "explain": "The composite creature makes Book IV's psychology visible: appetite the many-headed beast, spirit the lion, reason the man. Injustice is letting the beast and lion starve or master the man; justice is the man's husbandry of the whole.",
+   "quote": "",
+   "anchor": "Book IX · the beast, the lion and the man (588b–590d)",
+   "part": 8
+  },
+  {
+   "q": "Why, in that image, should the lion be made an ally rather than crushed?",
+   "choices": [
+    "Because spirit — anger, ambition, the love of victory — is reason's natural auxiliary, as in Book IV: rightly reared, it enforces the inner man's rule over the beast instead of joining it",
+    "Because the many-headed beast fears the lion's roar alone",
+    "Because the lion is the strongest part and always wins in the end",
+    "Because spirit is naturally evil and must be weakened by appetite"
+   ],
+   "answer": 0,
+   "explain": "The image preserves Book IV's politics of the soul: thumos is the guardian class within. Fed on noble things it serves reason; corrupted by bad rearing it can be bought by appetite — which is why education in music and gymnastics mattered in Books II–III.",
+   "quote": "",
+   "anchor": "Book IX · spirit as ally (590a–b; cf. Book IV)",
+   "part": 8
+  },
+  {
+   "q": "How does Book IX finally answer Glaucon's challenge from Book II — to praise justice for itself alone?",
+   "choices": [
+    "By showing that the just man is always richer than the unjust",
+    "By the verdict on the lives themselves: judged by experience, reason and reality, the just soul is ordered and happy in itself, and the tyrannical soul — justice's opposite — is the most miserable, apart from any reputation or reward",
+    "By pointing out that unjust men are always caught eventually",
+    "By proving that the gods punish every unjust act in this life"
+   ],
+   "answer": 1,
+   "explain": "The three proofs close the ring opened in Book II: justice is the soul's health and order, desirable in itself, as the tyrant's wretchedness shows even when he escapes every external penalty. Book X will add the rewards back, but the case no longer needs them.",
+   "quote": "",
+   "anchor": "Book IX · the challenge answered (576b–592b)",
+   "part": 8
+  },
+  {
+   "q": "Why does Socrates say he is now gladder than ever that the city refused imitative poetry?",
+   "choices": [
+    "Because the poets had begun charging admission to their performances",
+    "Because now that the parts of the soul have been distinguished, it is clear that imitation feeds the inferior part and can corrupt even decent men",
+    "Because Homer had insulted the city in a recent recitation",
+    "Because poetry had become too difficult for the guardians to memorize"
+   ],
+   "answer": 1,
+   "explain": "Book X reopens the censorship of Books II–III with Book IV's psychology in hand: the exclusion is no longer just about false tales told to children, but about which part of the adult soul poetry nourishes.",
+   "quote": "",
+   "anchor": "Book X · poetry reconsidered (595a–b)",
+   "part": 9
+  },
+  {
+   "q": "In the example of the three beds, who stands at each remove from the truth?",
+   "choices": [
+    "God makes the form or idea of the bed; the carpenter makes a particular bed looking to the form; the painter imitates the appearance of the carpenter's bed — so the imitator is third from the truth",
+    "The god makes the couch men sleep on; the carpenter copies it; the painter copies the carpenter",
+    "Nature makes all three beds at once, and men merely name them",
+    "The carpenter makes the form; the painter makes the bed; the poet describes both"
+   ],
+   "answer": 0,
+   "explain": "The three beds restate the divided line as a workshop: one bed in nature, one in wood, one in paint. The painter knows neither the making nor the right use of the thing — only how it looks from a point of view.",
+   "quote": "",
+   "anchor": "Book X · the three beds (596a–598d)",
+   "part": 9
+  },
+  {
+   "q": "Why does Socrates press Homer with questions about wars, laws and inventions?",
+   "choices": [
+    "To show that poets should be examined like witnesses in court",
+    "To prove Homer never existed",
+    "Because Homer is praised as the educator of Greece: if he truly knew the things he imitated, some city would have been better governed by him, some war won by his counsel, some invention credited to him — as with Lycurgus, Solon or Thales",
+    "Because the guardians must know Homer's biography for their examinations"
+   ],
+   "answer": 2,
+   "explain": "It is the knowledge test of imitation: legislators and sages leave deeds behind them, but Homer leaves only poems. The imitator, Socrates concludes, has neither knowledge nor right opinion about the goodness of what he copies.",
+   "quote": "",
+   "anchor": "Book X · Homer examined (598d–600e)",
+   "part": 9
+  },
+  {
+   "q": "For any implement — a bridle, say — Socrates distinguishes three arts. Which are they?",
+   "choices": [
+    "The arts of the general, the craftsman and the slave",
+    "The art of the user, who has knowledge; the art of the maker, who has right opinion from listening to the user; and the art of the imitator, who has neither",
+    "The arts of buying, selling and repairing",
+    "The arts of war, of peace and of festival"
+   ],
+   "answer": 1,
+   "explain": "The horseman knows the bridle, the leather-cutter believes him rightly, and the painter of bridles neither knows nor believes. The hierarchy quietly ranks every imitation — painting and poetry alike — at the bottom of cognition.",
+   "quote": "",
+   "anchor": "Book X · user, maker, imitator (601c–602b)",
+   "part": 9
+  },
+  {
+   "q": "Why does imitative poetry corrupt even good men, on Socrates' psychological argument?",
+   "choices": [
+    "Because its verses are too beautiful to resist",
+    "Because in the theatre we surrender to a hero's grief and praise as fine what we would be ashamed of in our own suffering — the lamenting part, starved in our own lives, is fed and strengthened until it becomes hard to rule at home",
+    "Because listening to tragedy makes men unable to do arithmetic",
+    "Because poets secretly teach false doctrines about the gods"
+   ],
+   "answer": 1,
+   "explain": "The charge is habit-formation in the soul: pleasures taken in others' passions loosen reason's guard over our own. Only hymns to the gods and praises of famous men survive the ban — the 'ancient quarrel' between philosophy and poetry ends this round in philosophy's favour.",
+   "quote": "",
+   "anchor": "Book X · poetry and the irrational part (602c–606d)",
+   "part": 9
+  },
+  {
+   "q": "What is Socrates' argument that the soul is immortal?",
+   "choices": [
+    "Everything is destroyed by its own evil; injustice is the soul's own evil, yet injustice does not destroy or kill the soul — unjust men live on — so nothing can destroy the soul, and it must always exist",
+    "The soul weighs nothing, and what has no weight cannot decay",
+    "The soul is made of the same stuff as the stars, which never perish",
+    "The gods have promised in oracles that souls survive"
+   ],
+   "answer": 0,
+   "explain": "The argument runs by elimination: disease kills the body because it is the body's evil; food's badness harms the body only through the body. The soul's evils — injustice, ignorance, cowardice — corrupt but never annihilate it, so the soul is indestructible and the number of souls constant.",
+   "quote": "",
+   "anchor": "Book X · the soul's immortality (608c–611a)",
+   "part": 9
+  },
+  {
+   "q": "Why does Socrates compare the soul as we see it to the sea-god Glaucus?",
+   "choices": [
+    "Because both the soul and Glaucus live beneath the waves",
+    "Because the soul, like Glaucus, can prophesy the future",
+    "Because Glaucus was the first philosopher",
+    "Because the soul's original nature is hidden by accretions — shells, seaweed and stone from its commerce with the body — just as Glaucus's ancient form can barely be made out beneath what the sea has grown on him"
+   ],
+   "answer": 3,
+   "explain": "We must not judge the soul's true nature from its maimed, embodied condition. Look instead to its love of wisdom, Socrates says, and its kinship with the divine — the image prepares the rewards and the myth that follow.",
+   "quote": "",
+   "anchor": "Book X · Glaucus (611b–612a)",
+   "part": 9
+  },
+  {
+   "q": "Having praised justice for itself through nine books, why does Socrates now restore its rewards and reputation?",
+   "choices": [
+    "Because it was always part of the bargain: the rewards were lent for the argument's sake, and now, the case won, they are given back — the just man is shown to be loved by the gods, and to win even the prizes of reputation in the end, like a runner who receives the crown after the race",
+    "Because Glaucon demands payment before he will agree",
+    "Because the myth of Er requires believers to expect payment",
+    "Because the argument for justice itself had failed"
+   ],
+   "answer": 0,
+   "explain": "Socrates is explicit about the bookkeeping: at Book II's challenge he borrowed the rewards to test justice naked, and now returns them with interest — in this life the just man ends honoured, and what follows death is the tale of Er.",
+   "quote": "",
+   "anchor": "Book X · the rewards restored (612a–614a)",
+   "part": 9
+  },
+  {
+   "q": "Who was Er, and what happened to him?",
+   "choices": [
+    "The ferryman who carries souls across the river of Forgetfulness",
+    "A tyrant condemned to watch his victims choose their next lives",
+    "A poet who descended alive into Hades and returned by a secret door",
+    "A Pamphylian soldier, son of Armenius, slain in battle, whose body was found uncorrupted ten days later and who revived on the funeral pyre on the twelfth day to report what his soul had seen"
+   ],
+   "answer": 3,
+   "explain": "Er is Plato's witness from beyond death: his revival makes him a messenger to mankind, and his report — judgement, rewards and punishments tenfold, and the choosing of new lives — closes the Republic's case about justice.",
+   "quote": "",
+   "anchor": "Book X · the tale of Er (614b–d)",
+   "part": 9
+  },
+  {
+   "q": "Why does the very first soul to choose — a man who had lived virtuously in a well-ordered city — choose disastrously?",
+   "choices": [
+    "Because he had been virtuous by habit, without philosophy, so he snatched at the greatest tyranny without examining it, not seeing that it held the fate of eating his own children — and beat his breast when the choice could not be undone",
+    "Because he had been a tyrant before and could choose nothing else",
+    "Because a god deceived him with a false description of the life",
+    "Because the lot forced the greatest tyranny on him against his will"
+   ],
+   "answer": 0,
+   "explain": "Habit without knowledge fails at the one moment that matters. The cautionary tale argues for philosophy itself: only the man who has learned to distinguish the good life from the bad can be trusted at the choosing — in this world or the next.",
+   "quote": "",
+   "anchor": "Book X · the first chooser (619b–d)",
+   "part": 9
+  },
+  {
+   "q": "Which life does Odysseus choose, and why is his choice the myth's quiet triumph?",
+   "choices": [
+    "The life of a king, to make up for his years of wandering",
+    "The life of a famous athlete, for the honour he once loved",
+    "Last in the lots, remembering his former sufferings, he searches long and gladly finds the neglected life of a private man who minds his own business — saying he would have chosen it even with the first lot",
+    "The life of a swan, so that he may sing at death"
+   ],
+   "answer": 2,
+   "explain": "The lover of honour of the Iliad and Odyssey has been cured by experience: ambition spent, he picks obscurity and justice's own definition — minding one's own business — from the corner where the other souls passed it by.",
+   "quote": "",
+   "anchor": "Book X · Odysseus chooses (620c–d)",
+   "part": 9
+  },
+  {
+   "q": "What happens at the plain of Forgetfulness before the souls are reborn?",
+   "choices": [
+    "They choose the bodies of animals according to their former characters",
+    "They camp by the river of Unmindfulness, whose water no vessel can hold, and every soul must drink a measure — those not saved by wisdom drink beyond the measure, and forget everything",
+    "Each soul receives a new name from the Fates and forgets the old one by choice",
+    "They are judged a second time by the three sons of Zeus"
+   ],
+   "answer": 1,
+   "explain": "The drinking explains why the lesson must be learned in this life: memory of the choosing is washed away, and only the habit of philosophy — which the first chooser lacked — can protect a soul that no longer remembers why it chose.",
+   "quote": "",
+   "anchor": "Book X · the river of Forgetfulness (620e–621b)",
+   "part": 9
+  },
+  {
+   "q": "Why does Socrates end the whole dialogue by urging Glaucon to 'hold fast to the upward road' and practise justice with wisdom?",
+   "choices": [
+    "Because the myth has frightened him into abandoning philosophy",
+    "Because wisdom without justice is sufficient, and he wishes to correct Book IX",
+    "Because if the tale is believed and justice is practised, we shall fare well here and in the thousand-year journey — the myth gathers the whole argument: justice is the soul's health, its own reward, and finally the gods' reward too",
+    "Because the upward road leads to office in the just city"
+   ],
+   "answer": 2,
+   "explain": "The closing words fold myth back into argument: 'we shall believe it, and thereby shall we cross the river of Lethe in safety.' The Republic ends where the challenge began, with justice praised in itself and in all that follows from it.",
+   "quote": "",
+   "anchor": "Book X · the close (621c–d)",
+   "part": 9
+  }
+ ]
+}
