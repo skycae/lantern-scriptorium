@@ -956,8 +956,9 @@ function dialogueSpeaker(t){
 const VOICES=[0,1,2,3,4,5,6,7].map(i=>"var(--v"+i+")");
 function voiceOf(name){let h=0;for(const c of name.toLowerCase().replace(/[^a-z]/g,""))h=(h*31+c.charCodeAt(0))>>>0;return VOICES[h%VOICES.length]}
 const SAID=/(?:said|replied|cried|asked|answered|returned|continued|added|exclaimed|whispered|observed)\s+((?:Mr|Mrs|Miss|Lady|Sir|Dr)\.?\s+)?([A-Z][a-z]+)|([A-Z][a-z]+)\s+(?:said|replied|cried|asked|answered|returned|continued|added|exclaimed|whispered|observed)\b/;
+const SPK=/^([A-Z][A-Za-z' -]{0,22}\.?)\n/; // a speaker's name on its own line starts a speech
 function voicePara(pEl,t){
-  const play=/^([A-Z][A-Za-z' ]{0,22}\.?)\n/.exec(t);
+  const play=SPK.exec(t);
   if(play&&!/^\s*\[/.test(t)){const name=play[1].replace(/\.$/,"");pEl.style.color=voiceOf(name);pEl.classList.add("spoken");pEl.append(el("span",{class:"spk",text:name}),document.createTextNode(t.slice(play[0].length)));return pEl}
   if(DLG&&!/[“"]/.test(t)&&!/^\s*\[/.test(t)){const who=dialogueSpeaker(t);if(who){pEl.style.color=voiceOf(who);pEl.classList.add("spoken");pEl.append(el("span",{class:"spk",text:who}),document.createTextNode(t));return pEl}}
   if(!/[“"]/.test(t)){pEl.textContent=t;return pEl}
@@ -972,7 +973,7 @@ function showChapter(i,top=0){
   const leaf=$("#leaf");leaf.textContent="";
   leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
   const frag=document.createDocumentFragment();let first=true;DLG=NARRATED[BOOK.id]?{narr:NARRATED[BOOK.id],last:null,other:null}:null;
-  c.paras.forEach((t,k)=>{const cls=[];if(BOOK.poems&&!BOOK.verse&&t.includes("\n")){frag.append(el("p",{class:"verse poem","data-i":k,text:t}));return}if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
+  c.paras.forEach((t,k)=>{const cls=[];if(BOOK.poems&&!BOOK.verse&&t.includes("\n")&&!(SPK.test(t)&&t.split("\n").length==2)){frag.append(el("p",{class:"verse poem","data-i":k,text:t}));return}if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
   leaf.append(frag);
   leaf.append(el("div",{class:"endmark",text:i<BOOK.chapters.length-1?"Here ends “"+c.title+"”.":"Finis."}),el("div",{style:"text-align:center;margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Quiz me on this",onclick:startQuiz}),i<BOOK.chapters.length-1?el("button",{class:"btn",text:"Next part ›",onclick:()=>showChapter(i+1)}):null));
   const pages=$("#pages");
