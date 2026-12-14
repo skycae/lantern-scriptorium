@@ -883,10 +883,24 @@ function splitText(text){
 let pdfLoading=null;
 function loadPdfJs(){if(window.pdfjsLib)return Promise.resolve();if(pdfLoading)return pdfLoading;const add=src=>new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.append(s)});
   pdfLoading=add("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js").then(()=>add("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"));return pdfLoading}
+/* some PDFs use subset fonts whose character codes are shifted from real letters (e.g. "7KH" for "The", code = letter − 29).
+   For each font, try shifting its characters and keep whichever reading looks most like English. */
+const COMMON_W=new Set("the of and to in a is that for it as was with be by on not he i this are or his from at which but have an they you were her she there one all we their been has would when who will more no if out so said what up its about into than them can only other time new some could these two may first then do any like my now over such our man me even most made after also did many before must through back years where much your way well down should because each just those people how too good very make world still own see men work long here get both between life being under never day same another know while last might us great old year off come since against go came right used take three".split(" "));
+function engScore(t){const w=t.toLowerCase().match(/[a-z]{2,}/g)||[];let c=0;for(const x of w)if(COMMON_W.has(x))c++;
+  const letters=(t.match(/[A-Za-z]/g)||[]).length,bad=(t.match(/[\u0000-\u0008\u000e-\u001f\u007f-\u009f]/g)||[]).length;
+  return (c*4+letters/Math.max(1,t.length))*(bad/Math.max(1,t.length)>.02?0.1:1)}
+function shiftStr(t,k){let o="";for(const ch of t){const c=ch.codePointAt(0);o+=c===32||c===10?ch:String.fromCodePoint(Math.max(1,c+k))}return o}
+function fixShiftedFonts(items){
+  const by={};for(const it of items){if(!it.str)continue;(by[it.fontName]=by[it.fontName]||[]).push(it)}
+  for(const f in by){const sample=by[f].map(x=>x.str).join(" ").slice(0,4000);if(sample.replace(/\s/g,"").length<12)continue;
+    const base=engScore(sample);let best=0,bs=base;
+    for(let k=-64;k<=64;k++){if(!k)continue;const sc=engScore(shiftStr(sample,k));if(sc>bs){bs=sc;best=k}}
+    if(best&&bs>base*1.5+2)for(const it of by[f])it.str=shiftStr(it.str,best)}
+}
 async function pdfToText(file,onProg){
   await loadPdfJs();const lib=window.pdfjsLib;
   const doc=await lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),disableWorker:true,isEvalSupported:false}).promise;
-  let out=[];for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i);const tc=await pg.getTextContent();let lastY=null,line="",lines=[];for(const it of tc.items){const y=it.transform?.[5];if(lastY!==null&&Math.abs(y-lastY)>2){lines.push(line);line=""}line+=it.str;if(it.hasEOL){lines.push(line);line=""}lastY=y}lines.push(line);out.push(lines.join("\n"));if(onProg)onProg(i,doc.numPages)}
+  let out=[];for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i);const tc=await pg.getTextContent();fixShiftedFonts(tc.items);let lastY=null,line="",lines=[];for(const it of tc.items){const y=it.transform?.[5];if(lastY!==null&&Math.abs(y-lastY)>2){lines.push(line);line=""}line+=it.str;if(it.hasEOL){lines.push(line);line=""}lastY=y}lines.push(line);out.push(lines.join("\n"));if(onProg)onProg(i,doc.numPages)}
   // pages become paragraphs separated by blank lines; join hyphenated breaks
   return out.join("\n\n").replace(/-\n(?=[a-z])/g,"").replace(/([^\n.!?:;])\n(?=[a-z])/g,"$1 ");
 }
