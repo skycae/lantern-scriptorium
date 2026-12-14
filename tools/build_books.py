@@ -103,7 +103,7 @@ def build(b):
         if b.get('linenums'): p = [re.sub(r'(?m)^\s*\d+ ', '', x) for x in p]
         if b.get('speakers'):
             # plays: show "OEDIPUS" as "Oedipus" on its own first line, which the reader turns into a speaker label
-            p = [(lambda ls: '\n'.join([ls[0].title()] + ls[1:]) if re.fullmatch(r"[A-Z][A-Z' ]{1,22}", ls[0]) else x)(x.split('\n')) for x in p]
+            p = [(lambda ls: '\n'.join([ls[0].title()] + ls[1:]) if re.fullmatch(r"[A-Z][A-Z' ]{1,22}\.?", ls[0]) else x)(x.split('\n')) for x in p]
             p = [x for x in p if '\n' in x or not re.fullmatch(r"[A-Z][A-Za-z' ]{1,22}", x)]
         p = [x for x in p if not JUNK.match(x) and not (b.get('skip') and re.search(b['skip'], x))]
         norm = lambda x: re.sub(r'[^a-z]', '', x.lower())
@@ -229,6 +229,27 @@ def sura(t):
     m = re.match(r'SURA\d*\s+([IVXLC]+)\.?\d*\s*-?\s*\d*\s*-?\s*(.*?)\s*(\[.*)?$', t)
     if not m: return nice(t)
     return f"Sura {m.group(1)} · " + (nice(re.sub(r'\d+', '', m.group(2)).strip(' .-')) or 'The Opening')
+def shk_start(f):
+    """First line of the play itself: "THE PROLOGUE" or "ACT I" just before the first "SCENE I." (the contents list uses "Scene I.")."""
+    if not __import__('os').path.exists(SRC + f): return 1
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    sc = next(i for i, l in enumerate(L) if re.match(r'SCENE I\.', l))
+    act = max(i for i in range(sc) if re.match(r'ACT I\.?\s*$', L[i]))
+    pro = [i for i in range(act) if re.match(r'THE PROLOGUE\s*$', L[i])]
+    return (pro[-1] if pro and act - pro[-1] < 40 else act) + 1
+def shk_tf():
+    st = ['']
+    def f(t):
+        t = t.strip()
+        m = re.match(r'ACT ([IVX]+)', t)
+        if m: st[0] = m.group(1); return 'Act ' + st[0]
+        m = re.match(r'SCENE ([IVX]+)\.\s*(.*)', t)
+        if m: return f"Act {st[0]}, Scene {m.group(1)}" + (f" · {m.group(2).rstrip('.')}" if m.group(2) else '')
+        return t.title().replace('The ', '').rstrip('.')
+    return f
+SHK = dict(author='William Shakespeare', shelf='Epics & Plays', verse=True, speakers=True, head=r'^(ACT [IVX]+\.?\s*$|SCENE [IVX]+\.|EPILOGUE\.?\s*$|THE PROLOGUE\.?\s*$)')
+def play(id, pg, title, year, blurb):
+    return dict(SHK, id=id, pg=pg, file=f's{pg}.txt', title=title, year=year, blurb=blurb, start=shk_start(f's{pg}.txt'), tf=shk_tf(), skip=r'^heard\.$')
 CAES = r'^(CAIUS JULIUS CAESAR|CAIUS JULIUS CASAR|D\. OCTAVIUS CAESAR AUGUSTUS|TIBERIUS NERO CAESAR|CAIUS CAESAR CALIGULA|TIBERIUS CLAUDIUS DRUSUS CAESAR|NERO CLAUDIUS CAESAR|SERGIUS SULPICIUS GALBA|A\.  SALVIUS OTHO|AULUS VITELLIUS|T\. FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS DOMITIANUS)\.'
 BOOKS = [
 # ---- Epics & plays
@@ -248,6 +269,16 @@ dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', a
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
      blurb="Charlemagne's rear guard makes its last stand in the Pyrenees.", start=48, head=r'^\s*'+R+r'\s*$', merge=9000, unit='Laisses '),
+play('tempest', 1540, 'The Tempest', '1611', 'A magician on an island raises a storm to bring his old enemies to him; spirits, a monster and young love follow.'),
+play('midsummer', 1514, "A Midsummer Night's Dream", '1595', 'Lovers lost in an enchanted wood, quarrelling fairies, and some very bad actors.'),
+play('much-ado', 1519, 'Much Ado About Nothing', '1599', 'Beatrice and Benedick swear they will never marry; their friends trick them into love.'),
+play('twelfth-night', 1526, 'Twelfth Night', '1601', 'A shipwrecked girl disguises herself as a boy, and everyone falls for the wrong person.'),
+play('as-you-like-it', 1523, 'As You Like It', '1599', 'Exiles, disguises and love letters on trees in the Forest of Arden.'),
+play('romeo-and-juliet', 1513, 'Romeo and Juliet', '1597', "Two young lovers from feuding families in Verona."),
+play('macbeth', 1533, 'Macbeth', '1606', 'Three witches, a prophecy, and a Scottish lord who murders his way to the crown.'),
+play('othello', 1531, 'Othello', '1604', 'A great general is poisoned with jealousy by the man he trusts most.'),
+play('king-lear', 1532, 'King Lear', '1606', 'An old king divides his kingdom by flattery and loses everything.'),
+play('julius-caesar', 1522, 'Julius Caesar', '1599', "The plot to kill Caesar, Brutus's doubts, and Mark Antony's famous speech."),
 # ---- Philosophy
 dict(id='apology', pg=1656, file='1656.txt', title='Apology', author='Plato', year='c. 399 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='Socrates defends his life and his questioning at his trial in Athens.', start=470, first='The Defence of Socrates', cap=25000),
