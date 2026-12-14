@@ -412,6 +412,26 @@ h3.sec:first-child{margin-top:0}
   @media (max-width:980px){.scene{height:calc(118px + env(safe-area-inset-top,0px))}}
 }
 
+/* phone turned sideways: little height, so keep the page for reading */
+@media (max-height:520px) and (orientation:landscape){
+  .scene,html .scene{height:calc(54px + env(safe-area-inset-top,0px))!important;border-bottom-width:3px}
+  .hud{padding:6px max(10px,env(safe-area-inset-left,0px)) 0!important;align-items:center}
+  .crest{display:flex;align-items:center;gap:10px;padding:4px 10px;max-width:none}
+  .crest .who{font-size:16px}
+  .crest .inkbar{width:70px;margin:0}
+  .crest .inkline,.crest .goal{display:none}
+  .hbtn{min-height:38px;padding:4px 10px}
+  .desk{padding-block:4px!important}
+  .bookbar{flex-wrap:nowrap;padding:4px 10px!important;gap:6px}
+  .bookbar .ttl{flex:1 1 auto!important}
+  .bookbar .ttl b{font-size:15px}
+  .bookbar .ttl span{display:none}
+  .bookbar select{max-width:34%!important}
+  .bookbar .btn.small{min-height:32px!important;padding:2px 8px}
+  .pages{padding-block:12px 40px}
+  .mobtabs button{min-height:0!important;padding:4px;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px}
+  .mobtabs button svg{width:18px;height:18px;margin:0}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
