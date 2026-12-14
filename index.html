@@ -915,7 +915,8 @@ async function openBook(id,quiet){
   const sel=$("#chSel");sel.textContent="";BOOK.chapters.forEach((c,i)=>sel.append(el("option",{value:i,text:(p.done[i]?"✓ ":"")+c.title})));
   showChapter(clamp(p.ch||0,0,BOOK.chapters.length-1),p.top||0);
   renderNotes();save();
-  if(!quiet)say(`<b>${famName()}:</b> ${esc(BOOK.title)}! ${BOOK.chapters.length} parts. I'll have questions ready when you are.`);
+  if(!quiet){const left=bookGoals().filter(g=>g.pr<g.target).length;say(`<b>${famName()}:</b> ${esc(BOOK.title)}! ${BOOK.chapters.length} parts. I'll have questions ready when you are.${left?` ${left} goal${left>1?"s":""} for this book wait in your Quests.`:""}`)}
+  renderQuests();
 }
 const NARRATED={republic:"Socrates"};let DLG=null;
 const TAGV="said|replied|answered|asked|added|rejoined|continued|retorted|exclaimed";
@@ -1042,8 +1043,27 @@ function questProgress(q){
 }
 function questKey(q){return q.scope==="daily"?today():"once"}
 function questDone(q){return questProgress(q)>=(q.kind==="chapter"||q.kind==="manual"?1:q.target)}
+/* goals made automatically for whichever book is open: from its parts, quizzes and notebook */
+function bookGoals(b=BOOK){
+  if(!b)return [];const n=b.chapters.length,p=prog(b.id),done=p.done||{};
+  const passes=S.stats.quizzes.filter(x=>x.book===b.id&&x.score/x.total>=.6).length;
+  const quotes=S.notes.filter(x=>x.book===b.id&&x.quote).length;const nd=Object.keys(done).length;
+  const g=[{key:"first",title:`Finish “${b.chapters[0].title}”`,pr:done[0]?1:0,target:1,reward:30},
+    {key:"quote",title:`Copy a favourite line from ${b.title} into your notebook`,pr:Math.min(quotes,1),target:1,reward:15}];
+  const qn=Math.min(3,n);g.push({key:"quiz",title:`Pass ${qn>1?qn+" quizzes":"a quiz"} on ${b.title}`,pr:Math.min(passes,qn),target:qn,reward:20*qn,unit:"quizzes"});
+  if(n>=4){const h=Math.ceil(n/2);g.push({key:"half",title:`Read half of ${b.title}`,pr:Math.min(nd,h),target:h,reward:10*h,unit:"parts"})}
+  if(n>=2)g.push({key:"all",title:`Finish all of ${b.title}`,pr:Math.min(nd,n),target:n,reward:Math.min(400,50+15*n),unit:"parts"});
+  return g;
+}
 function renderQuests(){
   const box=$("#questList");box.textContent="";let newly=[];
+  if(BOOK){const p=prog(BOOK.id);p.goals=p.goals||{};const goals=bookGoals();
+    box.append(el("h3",{class:"sec",text:"Goals for "+BOOK.title}));
+    for(const q of goals){const done=q.pr>=q.target;if(done&&!p.goals[q.key]){p.goals[q.key]=true;newly.push(q)}
+      box.append(el("div",{class:"quest"+(done?" done":"")},el("span",{class:"seal",title:done?"Sealed":"In progress",text:done?"✦":""}),
+        el("div",{},el("div",{class:"qt",text:q.title}),
+          el("div",{class:"qm"},el("span",{class:"chip once",text:"this book"}),el("span",{text:q.unit?`${q.pr} / ${q.target} ${q.unit}`:(done?"done":"not yet")}),el("span",{text:"· "+q.reward+" ink"})),
+          q.unit?el("div",{class:"qbar"},el("i",{style:`width:${q.pr/q.target*100}%`})):null)))}}
   const daily=S.quests.filter(q=>q.scope==="daily"),once=S.quests.filter(q=>q.scope!=="daily");
   const section=(title,list)=>{if(!list.length)return;box.append(el("h3",{class:"sec",text:title}));for(const q of list){
     const target=(q.kind==="chapter"||q.kind==="manual")?1:q.target;const pr=Math.min(questProgress(q),target);const done=pr>=target;
@@ -1056,7 +1076,7 @@ function renderQuests(){
         unit?el("div",{class:"qbar"},el("i",{style:`width:${pr/target*100}%`})):null)));
   }};
   section("Today's quests",daily);section("Long quests",once);
-  if(!S.quests.length)box.append(el("div",{class:"empty",text:"No quests yet. Set one below: a reading target, a chapter to finish, or anything on your study plan."}));
+  if(!S.quests.length)box.append(el("div",{class:"empty",text:(BOOK?"No other quests yet":"No quests yet")+". Set one below: a reading target, a chapter to finish, or anything on your study plan."}));
   if(newly.length&&loaded){const sum=newly.reduce((a,q)=>a+q.reward,0);setTimeout(()=>{gainInk(sum,"quest complete: "+newly.map(q=>q.title).join(", "));say(`<b>${famName()}</b> stamps a wax seal: “${esc(newly[0].title)}” is done!`)},50)}
 }
 $("#qKind").addEventListener("change",e=>{const k=e.target.value;$("#qTarget").disabled=k==="chapter"||k==="manual";$("#qTarget").value={minutes:30,quizzes:2,notes:3,focus:2}[k]||1});
