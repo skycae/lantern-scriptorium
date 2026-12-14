@@ -454,6 +454,854 @@
 ]
 },
 {
+"id": "tempest",
+"title": "The Tempest",
+"author": "William Shakespeare",
+"year": "1611",
+"blurb": "A magician on an island raises a storm to bring his old enemies to him; spirits, a monster and young love follow.",
+"shelf": "Epics & Plays",
+"chapters": 10,
+"chars": 95301,
+"contents": [
+[
+"Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+0
+],
+[
+"Act I, Scene II · The Island. Before the cell of Prospero",
+1
+],
+[
+"Act II, Scene I · Another part of the island",
+2
+],
+[
+"Act II, Scene II · Another part of the island",
+3
+],
+[
+"Act III, Scene I · Before Prospero’s cell",
+4
+],
+[
+"Act III, Scene II · Another part of the island",
+5
+],
+[
+"Act III, Scene III · Another part of the island",
+6
+],
+[
+"Act IV, Scene I · Before Prospero’s cell",
+7
+],
+[
+"Act V, Scene I · Before the cell of Prospero",
+8
+]
+]
+},
+{
+"id": "midsummer",
+"title": "A Midsummer Night's Dream",
+"author": "William Shakespeare",
+"year": "1595",
+"blurb": "Lovers lost in an enchanted wood, quarrelling fairies, and some very bad actors.",
+"shelf": "Epics & Plays",
+"chapters": 9,
+"chars": 93498,
+"contents": [
+[
+"Act I, Scene I · Athens. A room in the Palace of Theseus",
+0
+],
+[
+"Act I, Scene II · The Same. A Room in a Cottage",
+1
+],
+[
+"Act II, Scene I · A wood near Athens",
+2
+],
+[
+"Act II, Scene II · Another part of the wood",
+3
+],
+[
+"Act III, Scene I · The Wood",
+4
+],
+[
+"Act III, Scene II · Another part of the wood",
+5
+],
+[
+"Act IV, Scene I · The Wood",
+6
+],
+[
+"Act IV, Scene II · Athens. A Room in Quince’s House",
+7
+],
+[
+"Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+8
+]
+]
+},
+{
+"id": "much-ado",
+"title": "Much Ado About Nothing",
+"author": "William Shakespeare",
+"year": "1599",
+"blurb": "Beatrice and Benedick swear they will never marry; their friends trick them into love.",
+"shelf": "Epics & Plays",
+"chapters": 13,
+"chars": 118778,
+"contents": [
+[
+"Act I, Scene I · Before Leonato’s House",
+0
+],
+[
+"Act I, Scene II · A room in Leonato’s house",
+1
+],
+[
+"Act I, Scene III · Another room in Leonato’s house",
+2
+],
+[
+"Act II, Scene I · A hall in Leonato’s house",
+3
+],
+[
+"Act II, Scene II · Another room in Leonato’s house",
+4
+],
+[
+"Act II, Scene III · Leonato’s Garden",
+5
+],
+[
+"Act III, Scene I · Leonato’s Garden",
+6
+],
+[
+"Act III, Scene II · A Room in Leonato’s House",
+7
+],
+[
+"Act IV, Scene I · The Inside of a Church",
+8
+],
+[
+"Act V, Scene I · Before Leonato’s House",
+9
+],
+[
+"Act V, Scene II · Leonato’s Garden",
+10
+],
+[
+"Act V, Scene III · The Inside of a Church",
+11
+],
+[
+"Act V, Scene IV · A Room in Leonato’s House",
+12
+]
+]
+},
+{
+"id": "twelfth-night",
+"title": "Twelfth Night",
+"author": "William Shakespeare",
+"year": "1601",
+"blurb": "A shipwrecked girl disguises herself as a boy, and everyone falls for the wrong person.",
+"shelf": "Epics & Plays",
+"chapters": 18,
+"chars": 110887,
+"contents": [
+[
+"Act I, Scene I · An Apartment in the Duke’s Palace",
+0
+],
+[
+"Act I, Scene II · The sea-coast",
+1
+],
+[
+"Act I, Scene III · A Room in Olivia’s House",
+2
+],
+[
+"Act I, Scene IV · A Room in the Duke’s Palace",
+3
+],
+[
+"Act I, Scene V · A Room in Olivia’s House",
+4
+],
+[
+"Act II, Scene I · The sea-coast",
+5
+],
+[
+"Act II, Scene II · A street",
+6
+],
+[
+"Act II, Scene III · A Room in Olivia’s House",
+7
+],
+[
+"Act II, Scene IV · A Room in the Duke’s Palace",
+8
+],
+[
+"Act II, Scene V · Olivia’s garden",
+9
+],
+[
+"Act III, Scene I · Olivia’s garden",
+10
+],
+[
+"Act III, Scene II · A Room in Olivia’s House",
+11
+],
+[
+"Act III, Scene III · A street",
+12
+],
+[
+"Act III, Scene IV · Olivia’s garden",
+13
+],
+[
+"Act IV, Scene I · The Street before Olivia’s House",
+14
+],
+[
+"Act IV, Scene II · A Room in Olivia’s House",
+15
+],
+[
+"Act IV, Scene III · Olivia’s Garden",
+16
+],
+[
+"Act V, Scene I · The Street before Olivia’s House",
+17
+]
+]
+},
+{
+"id": "as-you-like-it",
+"title": "As You Like It",
+"author": "William Shakespeare",
+"year": "1599",
+"blurb": "Exiles, disguises and love letters on trees in the Forest of Arden.",
+"shelf": "Epics & Plays",
+"chapters": 23,
+"chars": 121937,
+"contents": [
+[
+"Act I, Scene I · An Orchard near Oliver’s house",
+0
+],
+[
+"Act I, Scene II · A Lawn before the Duke’s Palace",
+1
+],
+[
+"Act I, Scene III · A Room in the Palace",
+2
+],
+[
+"Act II, Scene I · The Forest of Arden",
+3
+],
+[
+"Act II, Scene II · A Room in the Palace",
+4
+],
+[
+"Act II, Scene III · Before Oliver’s House",
+5
+],
+[
+"Act II, Scene IV · The Forest of Arden",
+6
+],
+[
+"Act II, Scene V · Another part of the Forest",
+7
+],
+[
+"Act II, Scene VI · Another part of the Forest",
+8
+],
+[
+"Act II, Scene VII · Another part of the Forest",
+9
+],
+[
+"Act III, Scene I · A Room in the Palace",
+10
+],
+[
+"Act III, Scene II · The Forest of Arden",
+11
+],
+[
+"Act III, Scene III · Another part of the Forest",
+12
+],
+[
+"Act III, Scene IV · Another part of the Forest. Before a Cottage",
+13
+],
+[
+"Act III, Scene V · Another part of the Forest",
+14
+],
+[
+"Act IV, Scene I · The Forest of Arden",
+15
+],
+[
+"Act IV, Scene II · Another part of the Forest",
+16
+],
+[
+"Act IV, Scene III · Another part of the Forest",
+17
+],
+[
+"Act V, Scene I · The Forest of Arden",
+18
+],
+[
+"Act V, Scene II · Another part of the Forest",
+19
+],
+[
+"Act V, Scene III · Another part of the Forest",
+20
+],
+[
+"Act V, Scene IV · Another part of the Forest",
+21
+]
+]
+},
+{
+"id": "romeo-and-juliet",
+"title": "Romeo and Juliet",
+"author": "William Shakespeare",
+"year": "1597",
+"blurb": "Two young lovers from feuding families in Verona.",
+"shelf": "Epics & Plays",
+"chapters": 26,
+"chars": 136996,
+"contents": [
+[
+"Act I, Scene I · A public place",
+1
+],
+[
+"Act I, Scene II · A Street",
+2
+],
+[
+"Act I, Scene III · Room in Capulet’s House",
+3
+],
+[
+"Act I, Scene IV · A Street",
+4
+],
+[
+"Act I, Scene V · A Hall in Capulet’s House",
+5
+],
+[
+"Act II, Scene I · An open place adjoining Capulet’s Garden",
+7
+],
+[
+"Act II, Scene II · Capulet’s Garden",
+8
+],
+[
+"Act II, Scene III · Friar Lawrence’s Cell",
+9
+],
+[
+"Act II, Scene IV · A Street",
+10
+],
+[
+"Act II, Scene V · Capulet’s Garden",
+11
+],
+[
+"Act II, Scene VI · Friar Lawrence’s Cell",
+12
+],
+[
+"Act III, Scene I · A public Place",
+13
+],
+[
+"Act III, Scene II · A Room in Capulet’s House",
+14
+],
+[
+"Act III, Scene III · Friar Lawrence’s cell",
+15
+],
+[
+"Act III, Scene IV · A Room in Capulet’s House",
+16
+],
+[
+"Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+17
+],
+[
+"Act IV, Scene I · Friar Lawrence’s Cell",
+18
+],
+[
+"Act IV, Scene II · Hall in Capulet’s House",
+19
+],
+[
+"Act IV, Scene III · Juliet’s Chamber",
+20
+],
+[
+"Act IV, Scene IV · Hall in Capulet’s House",
+21
+],
+[
+"Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+22
+],
+[
+"Act V, Scene I · Mantua. A Street",
+23
+],
+[
+"Act V, Scene II · Friar Lawrence’s Cell",
+24
+],
+[
+"Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+25
+]
+]
+},
+{
+"id": "macbeth",
+"title": "Macbeth",
+"author": "William Shakespeare",
+"year": "1606",
+"blurb": "Three witches, a prophecy, and a Scottish lord who murders his way to the crown.",
+"shelf": "Epics & Plays",
+"chapters": 28,
+"chars": 99020,
+"contents": [
+[
+"Act I, Scene I · An open Place",
+0
+],
+[
+"Act I, Scene II · A Camp near Forres",
+1
+],
+[
+"Act I, Scene III · A heath",
+2
+],
+[
+"Act I, Scene IV · Forres. A Room in the Palace",
+3
+],
+[
+"Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+4
+],
+[
+"Act I, Scene VI · The same. Before the Castle",
+5
+],
+[
+"Act I, Scene VII · The same. A Lobby in the Castle",
+6
+],
+[
+"Act II, Scene I · Inverness. Court within the Castle",
+7
+],
+[
+"Act II, Scene II · The same",
+8
+],
+[
+"Act II, Scene III · The same",
+9
+],
+[
+"Act II, Scene IV · The same. Without the Castle",
+10
+],
+[
+"Act III, Scene I · Forres. A Room in the Palace",
+11
+],
+[
+"Act III, Scene II · The same. Another Room in the Palace",
+12
+],
+[
+"Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+13
+],
+[
+"Act III, Scene IV · The same. A Room of state in the Palace",
+14
+],
+[
+"Act III, Scene V · The heath",
+15
+],
+[
+"Act III, Scene VI · Forres. A Room in the Palace",
+16
+],
+[
+"Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+17
+],
+[
+"Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+18
+],
+[
+"Act IV, Scene III · England. Before the King’s Palace",
+19
+],
+[
+"Act V, Scene I · Dunsinane. A Room in the Castle",
+20
+],
+[
+"Act V, Scene II · The Country near Dunsinane",
+21
+],
+[
+"Act V, Scene III · Dunsinane. A Room in the Castle",
+22
+],
+[
+"Act V, Scene IV · Country near Dunsinane: a Wood in view",
+23
+],
+[
+"Act V, Scene V · Dunsinane. Within the castle",
+24
+],
+[
+"Act V, Scene VI · The same. A Plain before the Castle",
+25
+],
+[
+"Act V, Scene VII · The same. Another part of the Plain",
+26
+],
+[
+"Act V, Scene VIII · The same. Another part of the field",
+27
+]
+]
+},
+{
+"id": "othello",
+"title": "Othello",
+"author": "William Shakespeare",
+"year": "1604",
+"blurb": "A great general is poisoned with jealousy by the man he trusts most.",
+"shelf": "Epics & Plays",
+"chapters": 15,
+"chars": 149173,
+"contents": [
+[
+"Act I, Scene I · Venice. A street",
+0
+],
+[
+"Act I, Scene II · Venice. Another street",
+1
+],
+[
+"Act I, Scene III · Venice. A council chamber",
+2
+],
+[
+"Act II, Scene I · A seaport in Cyprus. A Platform",
+3
+],
+[
+"Act II, Scene II · A street",
+4
+],
+[
+"Act II, Scene III · A Hall in the Castle",
+5
+],
+[
+"Act III, Scene I · Cyprus. Before the Castle",
+6
+],
+[
+"Act III, Scene II · Cyprus. A Room in the Castle",
+7
+],
+[
+"Act III, Scene III · Cyprus. The Garden of the Castle",
+8
+],
+[
+"Act III, Scene IV · Cyprus. Before the Castle",
+9
+],
+[
+"Act IV, Scene I · Cyprus. Before the Castle",
+10
+],
+[
+"Act IV, Scene II · Cyprus. A Room in the Castle",
+11
+],
+[
+"Act IV, Scene III · Cyprus. Another Room in the Castle",
+12
+],
+[
+"Act V, Scene I · Cyprus. A Street",
+13
+],
+[
+"Act V, Scene II · Cyprus. A Bedchamber in the castle",
+14
+]
+]
+},
+{
+"id": "king-lear",
+"title": "King Lear",
+"author": "William Shakespeare",
+"year": "1606",
+"blurb": "An old king divides his kingdom by flattery and loses everything.",
+"shelf": "Epics & Plays",
+"chapters": 26,
+"chars": 149229,
+"contents": [
+[
+"Act I, Scene I · A Room of State in King Lear’s Palace",
+0
+],
+[
+"Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+1
+],
+[
+"Act I, Scene III · A Room in the Duke of Albany’s Palace",
+2
+],
+[
+"Act I, Scene IV · A Hall in Albany’s Palace",
+3
+],
+[
+"Act I, Scene V · Court before the Duke of Albany’s Palace",
+4
+],
+[
+"Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+5
+],
+[
+"Act II, Scene II · Before Gloucester’s Castle",
+6
+],
+[
+"Act II, Scene III · The open Country",
+7
+],
+[
+"Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+8
+],
+[
+"Act III, Scene I · A Heath",
+9
+],
+[
+"Act III, Scene II · Another part of the heath",
+10
+],
+[
+"Act III, Scene III · A Room in Gloucester’s Castle",
+11
+],
+[
+"Act III, Scene IV · A part of the Heath with a Hovel",
+12
+],
+[
+"Act III, Scene V · A Room in Gloucester’s Castle",
+13
+],
+[
+"Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+14
+],
+[
+"Act III, Scene VII · A Room in Gloucester’s Castle",
+15
+],
+[
+"Act IV, Scene I · The heath",
+16
+],
+[
+"Act IV, Scene II · Before the Duke of Albany’s Palace",
+17
+],
+[
+"Act IV, Scene III · The French camp near Dover",
+18
+],
+[
+"Act IV, Scene IV · The French camp. A Tent",
+19
+],
+[
+"Act IV, Scene V · A Room in Gloucester’s Castle",
+20
+],
+[
+"Act IV, Scene VI · The country near Dover",
+21
+],
+[
+"Act IV, Scene VII · A Tent in the French Camp",
+22
+],
+[
+"Act V, Scene I · The Camp of the British Forces near Dover",
+23
+],
+[
+"Act V, Scene II · A field between the two Camps",
+24
+],
+[
+"Act V, Scene III · The British Camp near Dover",
+25
+]
+]
+},
+{
+"id": "julius-caesar",
+"title": "Julius Caesar",
+"author": "William Shakespeare",
+"year": "1599",
+"blurb": "The plot to kill Caesar, Brutus's doubts, and Mark Antony's famous speech.",
+"shelf": "Epics & Plays",
+"chapters": 18,
+"chars": 111809,
+"contents": [
+[
+"Act I, Scene I · Rome. A street",
+0
+],
+[
+"Act I, Scene II · The same. A public place",
+1
+],
+[
+"Act I, Scene III · The same. A street",
+2
+],
+[
+"Act II, Scene I · Rome. Brutus’ orchard",
+3
+],
+[
+"Act II, Scene II · A room in Caesar’s palace",
+4
+],
+[
+"Act II, Scene III · A street near the Capitol",
+5
+],
+[
+"Act II, Scene IV · Another part of the same street, before the house of Brutus",
+6
+],
+[
+"Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+7
+],
+[
+"Act III, Scene II · The same. The Forum",
+8
+],
+[
+"Act III, Scene III · The same. A street",
+9
+],
+[
+"Act IV, Scene I · Rome. A room in Antony’s house",
+10
+],
+[
+"Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+11
+],
+[
+"Act IV, Scene III · Within the tent of Brutus",
+12
+],
+[
+"Act V, Scene I · The plains of Philippi",
+13
+],
+[
+"Act V, Scene II · The same. The field of battle",
+14
+],
+[
+"Act V, Scene III · Another part of the field",
+15
+],
+[
+"Act V, Scene IV · Another part of the field",
+16
+],
+[
+"Act V, Scene V · Another part of the field",
+17
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
