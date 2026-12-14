@@ -1,0 +1,1091 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A cell, a prisoner, and a tall lady with burning eyes. Let us see what stayed with you.",
+  "1": "Now Fortune herself gets a hearing, and she is not sorry. Listen closely to her defence.",
+  "2": "The path turns upward now: first the counterfeit happiness, piece by piece, so the true can be known.",
+  "3": "Now the true good itself, the One at the centre of the book, and a warning sung through Orpheus.",
+  "4": "The hardest question at last: if God is good, why do the wicked flourish? Philosophy stops being gentle.",
+  "5": "One knot left: if God knows all beforehand, how is any man free? The answer turns on what eternity is."
+ },
+ "questions": [
+  {
+   "q": "In his opening song, what contrast does the prisoner draw between his past and his present?",
+   "choices": [
+    "He once advised kings and now advises no one",
+    "He once wrote joyful songs in happier days and now is forced to raise a mournful strain in tears",
+    "He once studied the stars and now studies only his chains",
+    "He once trusted Fortune and now trusts her more than ever"
+   ],
+   "answer": 1,
+   "explain": "The Consolation opens in verse: the poet who composed 'studious numbers smoothly' in prosperity now weeps his way through song. The whole work grows out of that reversal.",
+   "quote": "",
+   "anchor": "Book I, metre 1",
+   "part": 0
+  },
+  {
+   "q": "Why does Lady Philosophy drive the Muses of poetry away from the prisoner's bedside?",
+   "choices": [
+    "Because poetry belongs to Fortune, not to philosophy",
+    "Because they interrupted her examination of the prisoner",
+    "Because they feed his grief with sweet poisons and offer no remedy for it",
+    "Because they had already finished the song he needed"
+   ],
+   "answer": 2,
+   "explain": "She calls them harlots of the stage who nourish his sorrow with the sweet poison of sentiment and accustom his mind to its disease. Her own Muses, she says, will dictate words that heal instead.",
+   "quote": "",
+   "anchor": "Book I, prose 1",
+   "part": 0
+  },
+  {
+   "q": "What do the Greek letters on Philosophy's robe, joined by steps like a ladder, signify?",
+   "choices": [
+    "Practice and theory, the lower and higher reaches of philosophy",
+    "Poetry and prose, the two halves of her book",
+    "Pity and terror, the emotions she cures",
+    "Past and future, the two directions of her sight"
+   ],
+   "answer": 0,
+   "explain": "The robe is woven with a Pi below and a Theta above, with steps between them: practical philosophy rising into theoretical contemplation. The ladder she offers the prisoner is the path the dialogue itself will climb.",
+   "quote": "",
+   "anchor": "Book I, prose 1",
+   "part": 0
+  },
+  {
+   "q": "Why does Philosophy first wipe the prisoner's eyes with a fold of her robe?",
+   "choices": [
+    "To test whether his tears are genuine",
+    "Because weeping is forbidden in her presence",
+    "To mark him as her patient before the Muses return",
+    "Because his sight is dimmed by the mist of grief, and he must see clearly to recognise her"
+   ],
+   "answer": 3,
+   "explain": "His eyes are 'dim from the mist of grief,' and only once she wipes them does he know her as his old nurse, Philosophy. Recognition has to precede remedy: he cannot be taught until he can see who is teaching.",
+   "quote": "",
+   "anchor": "Book I, prose 2",
+   "part": 0
+  },
+  {
+   "q": "In her first song, Philosophy describes a mind that has surrendered to grief. What has happened to it?",
+   "choices": [
+    "It has been struck blind by Fortune's wheel",
+    "It has forgotten its own light and sunk into darkness of its own making",
+    "It has lost the power of speech entirely",
+    "It has traded its light for the Muses' songs"
+   ],
+   "answer": 1,
+   "explain": "The song says the mind, once free to range the heavens, has bowed its neck to grief's chains and forgotten its native light. Philosophy's diagnosis throughout Book I is forgetfulness, not Fortune.",
+   "quote": "",
+   "anchor": "Book I, metre 2",
+   "part": 0
+  },
+  {
+   "q": "Why does Philosophy begin her examination by asking whether the world is governed by chance or by reason?",
+   "choices": [
+    "Because if he says chance, she can leave him to Fortune",
+    "Because his answer about the stars will settle his legal case",
+    "Because everything else depends on it, and a man who believed in mere chance would be beyond argument",
+    "Because she wants to catch him contradicting Plato"
+   ],
+   "answer": 2,
+   "explain": "She says she could not be moved by pity if she thought the world ran on random chance rather than a Creator's governance. His firm answer, that God rules, is the foothold from which the whole cure proceeds.",
+   "quote": "",
+   "anchor": "Book I, prose 4",
+   "part": 0
+  },
+  {
+   "q": "The prisoner still believes God governs the world. What, according to Philosophy, has he forgotten?",
+   "choices": [
+    "The names of the friends who betrayed him",
+    "That Fortune's gifts were ever his to keep",
+    "The arguments of his own defence at trial",
+    "What the goal and end of all things is, and what he himself is"
+   ],
+   "answer": 3,
+   "explain": "Asked what man is, he can only say 'a rational and mortal animal,' and he has forgotten the end toward which all things move. Philosophy calls this the deeper cause of his sickness: he has ceased to know himself.",
+   "quote": "",
+   "anchor": "Book I, prose 4",
+   "part": 0
+  },
+  {
+   "q": "In the song 'Whoever is serene and steadfast,' what has the wise man done about fate?",
+   "choices": [
+    "He has trodden fate underfoot and looks on both of Fortune's faces with unmoved gaze",
+    "He has fled to the mountains where fate cannot follow",
+    "He has bargained with fate for a longer life",
+    "He has persuaded Fortune to stop her wheel"
+   ],
+   "answer": 0,
+   "explain": "The steadfast man is unshaken by hope and fear alike and meets Fortune's threatening and flattering faces with the same look. The song holds up, early, the very state Philosophy means to restore in the prisoner.",
+   "quote": "",
+   "anchor": "Book I, metre 4",
+   "part": 0
+  },
+  {
+   "q": "In his great prayer-song, the prisoner addresses the Creator who governs by perpetual reason. What is he really asking?",
+   "choices": [
+    "Why his accusers were allowed to speak first at his trial",
+    "Why the stars he once studied no longer answer him",
+    "Why the seasons keep their order while human affairs are left to Fortune's tossing",
+    "Why the Muses were sent away before finishing his song"
+   ],
+   "answer": 2,
+   "explain": "He grants that sea, sky and seasons obey fixed law, then asks why man alone seems exempt from that order and surrendered to Fortune. Book IV's teaching on Providence and Fate is the long answer to this song.",
+   "quote": "",
+   "anchor": "Book I, metre 5",
+   "part": 0
+  },
+  {
+   "q": "Why does Philosophy sing, in reply, about seeds, seasons and the measured order of nature?",
+   "choices": [
+    "To prove that farming is better than philosophy",
+    "To show that the disorder is in the prisoner's mind, not in a cosmos that keeps its measures faithfully",
+    "To remind him of the country estate he has lost",
+    "To delay the harder questions until he is asleep"
+   ],
+   "answer": 1,
+   "explain": "Her song answers his: the elements hold their appointed times and places, so the turbulence he feels is a sickness of perception. The ordered world is evidence his grief has misread.",
+   "quote": "",
+   "anchor": "Book I, metre 6",
+   "part": 0
+  },
+  {
+   "q": "Why does Philosophy announce she will use gentler remedies first and stronger ones later?",
+   "choices": [
+    "Because the stronger remedies are against the law in prison",
+    "Because she has not yet decided what is wrong with him",
+    "Because the gentler remedies are Fortune's, and Fortune must be heard first",
+    "Because a weakened patient must be built up with the sweets of rhetoric and music before he can bear philosophy's full strength"
+   ],
+   "answer": 3,
+   "explain": "Like a physician, she grades the treatment to the patient's strength: first the persuasions of rhetoric and the sweetness of music, then the sterner arguments. Books II and III are largely the gentler medicine at work.",
+   "quote": "",
+   "anchor": "Book I, prose 5",
+   "part": 0
+  },
+  {
+   "q": "What does Philosophy identify as the chief cause of the prisoner's disease?",
+   "choices": [
+    "That he has ceased to know what he himself is",
+    "That he trusted his accusers too readily",
+    "That he studied astronomy instead of law",
+    "That he let the Muses write his songs for him"
+   ],
+   "answer": 0,
+   "explain": "His exile from his true country, she says, is self-forgetfulness: opinion drove him out, not any sentence of men. If he can be brought to know himself again, the rest of the cure can follow.",
+   "quote": "",
+   "anchor": "Book I, prose 6",
+   "part": 0
+  },
+  {
+   "q": "How does Book I leave the prisoner's complaint about injustice standing, for later books to answer?",
+   "choices": [
+    "Philosophy denies that anything unjust has happened to him",
+    "She proves his accusers acted from pure motives",
+    "She lets his charge stand, that the good suffer while the wicked prosper, and reserves its full answer until he is stronger",
+    "She promises to overturn his sentence by spring"
+   ],
+   "answer": 2,
+   "explain": "Book I diagnoses rather than resolves: the bitter question of why a good governor permits evil is acknowledged and deliberately postponed. It returns in full force at the start of Book IV, when the patient can bear it.",
+   "quote": "",
+   "anchor": "Book I, prose 4 and 6",
+   "part": 0
+  },
+  {
+   "q": "Why does Boethius at first find Philosophy's beautiful arguments almost unbearable?",
+   "choices": [
+    "Because they are sung too loudly for a prison cell",
+    "Because he suspects the Muses wrote them",
+    "Because their sweetness reminds him of the happiness he has lost, and the memory sharpens the pain",
+    "Because they contradict what she said in Book I"
+   ],
+   "answer": 2,
+   "explain": "He says her words are lovely in themselves but cut deeper for a man in misery, since they summon back the good he remembers. Philosophy takes the confession as a sign the gentler remedies are working.",
+   "quote": "",
+   "anchor": "Book II, prose 1",
+   "part": 1
+  },
+  {
+   "q": "Why does Philosophy next speak in the person of Fortune herself?",
+   "choices": [
+    "So that Fortune can plead her own case and Boethius can see her nature from her own mouth",
+    "Because Fortune has entered the cell and demands a hearing",
+    "Because Philosophy is not allowed to criticise Fortune directly",
+    "So that the Muses can have their revenge"
+   ],
+   "answer": 0,
+   "explain": "The device is prosopopoeia: let the accused speak. Fortune's own defence, that change is simply what she is, will prove more persuasive than any attack on her.",
+   "quote": "",
+   "anchor": "Book II, prose 2",
+   "part": 1
+  },
+  {
+   "q": "What is the heart of Fortune's defence against Boethius's complaint?",
+   "choices": [
+    "That she never gave him anything in the first place",
+    "That his accusers bribed her wheel",
+    "That she plans to restore everything within the year",
+    "That mutability is her very nature and right: she has only taken back what was hers, lent for a while"
+   ],
+   "answer": 3,
+   "explain": "Fortune insists she wrongs no one by revolving: riches, honours and power were her property on loan, and reclaiming them is her sport and law. A man who courted a changeable mistress cannot complain that she changed.",
+   "quote": "",
+   "anchor": "Book II, prose 2",
+   "part": 1
+  },
+  {
+   "q": "Why does Fortune say Boethius has less right to complain than other men?",
+   "choices": [
+    "Because he complained louder than anyone else in Rome",
+    "Because while she smiled on him he treated her gifts as permanent, though he knew her ways",
+    "Because he once wrote a treatise proving she does not exist",
+    "Because his fall was smaller than most men's rise"
+   ],
+   "answer": 1,
+   "explain": "She reminds him that he knew her double face perfectly well when he enjoyed her favour, and even describes her wheel in his own learning. Knowledge of her nature, she argues, forfeits the complaint of surprise.",
+   "quote": "",
+   "anchor": "Book II, prose 2",
+   "part": 1
+  },
+  {
+   "q": "What does Philosophy point to that Fortune has NOT taken from Boethius?",
+   "choices": [
+    "His library and his estates in the country",
+    "His reputation among the Gothic court",
+    "His wife Symmachus's daughter, his father-in-law, and his sons, goods bound to him by nature and virtue rather than by loan",
+    "The consulship he held in happier years"
+   ],
+   "answer": 2,
+   "explain": "She bids him count what remains: a wife of rare modesty, the great Symmachus as father-in-law, sons who reached the consulship. These cling to him still, proof that Fortune's inventory of his goods was never the whole inventory.",
+   "quote": "",
+   "anchor": "Book II, prose 4",
+   "part": 1
+  },
+  {
+   "q": "Why, in Philosophy's striking paradox, is bad fortune better for a man than good fortune?",
+   "choices": [
+    "Because bad fortune is rarer and therefore more precious",
+    "Because good fortune deceives and binds men to false goods, while bad fortune teaches, and reveals which friends were true",
+    "Because bad fortune frightens away flatterers and tax collectors alike",
+    "Because suffering automatically makes a man virtuous"
+   ],
+   "answer": 1,
+   "explain": "Prosperity, she argues, is the more dangerous gift: it lulls men into loving what can be lost. Adversity instructs, strips away false friends, and leaves the true ones visible, which is knowledge good fortune never gives.",
+   "quote": "",
+   "anchor": "Book II, prose 8",
+   "part": 1
+  },
+  {
+   "q": "In the song of the golden age, why are the first men portrayed as happier than the present age?",
+   "choices": [
+    "Because, content with acorns and stream water, they knew no greed for trade, no trumpets of war, no luxury to enslave them",
+    "Because they lived longer and built with stronger timber",
+    "Because Fortune had not yet invented her wheel",
+    "Because they had philosophers to rule them"
+   ],
+   "answer": 0,
+   "explain": "The golden-age song is an argument, not nostalgia: desire for superfluities is what delivers men to Fortune. Those who wanted only what nature required had almost nothing she could take.",
+   "quote": "",
+   "anchor": "Book II, metre 5",
+   "part": 1
+  },
+  {
+   "q": "Why does Philosophy argue that riches cannot make their possessor precious or worthy?",
+   "choices": [
+    "Because gold loses value whenever an emperor mints more of it",
+    "Because riches belong to Fortune, and she forbids it",
+    "Because the rich are always envied, and envy cancels worth",
+    "Because worth cannot be transferred from a thing to a man: riches keep their own nature, and a base man with gold is a base man still"
+   ],
+   "answer": 3,
+   "explain": "Things do not lend their qualities to their owners; if anything the traffic runs the other way, and it is the man's baseness that disgraces the gold. True worth, she insists, must arise from what a man is, not what he holds.",
+   "quote": "",
+   "anchor": "Book II, prose 5",
+   "part": 1
+  },
+  {
+   "q": "What does Philosophy say public honours and high office actually confer on a wicked man?",
+   "choices": [
+    "They slowly reform him by the dignity of the role",
+    "They make his wickedness more visible and more despised, since honour follows the man's worth, not the other way round",
+    "They protect him from Fortune for the term of office",
+    "They transfer his guilt to the people who elected him"
+   ],
+   "answer": 1,
+   "explain": "Dignities get their lustre from the virtue of their holders; set a bad man in a high seat and the seat does not ennoble him, he exposes himself. This prepares Book III's fuller case that rank is a false good.",
+   "quote": "",
+   "anchor": "Book II, prose 6",
+   "part": 1
+  },
+  {
+   "q": "Why does Fortune insist that if her wheel stood still, she would cease to be Fortune?",
+   "choices": [
+    "Because the gods decreed her wheel must turn once a year",
+    "Because Boethius's weight on the wheel keeps it moving",
+    "Because rising and falling is her game and her nature; a Fortune who kept men permanently high or low would be something else entirely",
+    "Because stillness belongs to Philosophy's robe, not to her"
+   ],
+   "answer": 2,
+   "explain": "Her sport is the turning itself: raising the lowly and casting down the proud in one motion. To demand the benefits of her rising without the risk of her falling is to demand that Fortune not be Fortune.",
+   "quote": "",
+   "anchor": "Book II, prose 2 and metre 1",
+   "part": 1
+  },
+  {
+   "q": "The song of the man who would be safe advises building low and shunning the mountain top. What lesson does it carry for Boethius?",
+   "choices": [
+    "That the man who pitches his life at Fortune's heights exposes himself to every wind, while humble contentment stands firm",
+    "That kings are safer in valleys during wartime",
+    "That his country estate was badly sited",
+    "That Philosophy prefers small houses for her visits"
+   ],
+   "answer": 0,
+   "explain": "The mountain-top house is battered by every storm while the lowly dwelling endures. The song translates Fortune's defence into counsel: the height Boethius mourns was itself the danger.",
+   "quote": "",
+   "anchor": "Book II, metre 4",
+   "part": 1
+  },
+  {
+   "q": "Why does Book II end with the great song about love binding the elements and the seasons?",
+   "choices": [
+    "To give the Muses a final chance to perform",
+    "To persuade Fortune to love Boethius again",
+    "Because Philosophy always ends a book with a hymn to the stars",
+    "To turn the argument from Fortune's chaos to the deeper truth: the cosmos is held in concord by love, and human hearts are wretched only because they refuse that same rule"
+   ],
+   "answer": 3,
+   "explain": "The closing song lifts the whole discussion: sea and land, day and night keep their covenant because love governs them. 'O happy race of men,' it ends, if the love that rules the stars ruled their hearts too, which is the Consolation's destination in miniature.",
+   "quote": "",
+   "anchor": "Book II, metre 8",
+   "part": 1
+  },
+  {
+   "q": "How has Philosophy's strategy changed by the end of Book II, looking back at Book I?",
+   "choices": [
+    "She has abandoned argument for pure song",
+    "She has shown, first, that what Boethius lost was never really his and never truly good, clearing the ground to ask what the true good is",
+    "She has decided Fortune is stronger than she first admitted",
+    "She has promised to argue his case before the king"
+   ],
+   "answer": 1,
+   "explain": "Books I and II are the gentler remedies: they loosen grief's grip by dissolving the supposed loss. Only with Fortune's gifts devalued can Book III ask its real question, what happiness actually is.",
+   "quote": "",
+   "anchor": "Book II, prose 4 and 8",
+   "part": 1
+  },
+  {
+   "q": "At the opening of Book III, why does Boethius ask Philosophy to show him the false forms of happiness before the true one?",
+   "choices": [
+    "Because knowing the counterfeit first will make the true happiness easier to recognise when it appears",
+    "Because he hopes one of the false forms can still be recovered",
+    "Because the true form cannot be described in words",
+    "Because Fortune demanded her goods be discussed first"
+   ],
+   "answer": 0,
+   "explain": "He asks to see the false image first so that, when she turns to the true, he may know it by contrast. The order is deliberate pedagogy: Books II and III first strip away, then build.",
+   "quote": "",
+   "anchor": "Book III, prose 1",
+   "part": 2
+  },
+  {
+   "q": "The opening song compares Philosophy's teaching to a farmer clearing his field. Why must the thorns come out before the seed goes in?",
+   "choices": [
+    "Because Boethius's cell has no room for both grief and doctrine",
+    "Because the harvest of happiness comes only in autumn",
+    "Because Philosophy was raised on a farm",
+    "Because the false goods must be cleared from his mind before the truth about happiness can take root in it"
+   ],
+   "answer": 3,
+   "explain": "The farmer who would sow fruitful grain first cuts back brambles and thorns. So the mind clogged with greed, rank and pleasure must be weeded before it can receive the seed of true good.",
+   "quote": "",
+   "anchor": "Book III, metre 1",
+   "part": 2
+  },
+  {
+   "q": "Why does Philosophy say that all mortals, however different their paths, are striving toward one and the same end?",
+   "choices": [
+    "Because all men secretly desire to please Fortune",
+    "Because happiness is the one thing every appetite, craft and ambition is really aiming at, even when it misses",
+    "Because all roads in the empire eventually reach Rome",
+    "Because the stars assign each man the same fate"
+   ],
+   "answer": 1,
+   "explain": "The miser's gold, the courtier's office, the voluptuary's pleasure are all guesses at the same target: happiness, the supreme good. Error lies in the route, never in the destination, which is why false goods can be argued about at all.",
+   "quote": "",
+   "anchor": "Book III, prose 2",
+   "part": 2
+  },
+  {
+   "q": "How does Philosophy define happiness itself, before testing any of its counterfeits?",
+   "choices": [
+    "As the longest possible run of good fortune",
+    "As the approval of the best men in the state",
+    "As a state made perfect by the gathering together of all goods, lacking nothing",
+    "As freedom from prison, exile and disgrace"
+   ],
+   "answer": 2,
+   "explain": "Happiness is the state complete through the aggregation of all goods: self-sufficient, powerful, revered, renowned and joyful at once. Each false good will now be measured against that definition and found to supply only a fragment.",
+   "quote": "",
+   "anchor": "Book III, prose 2",
+   "part": 2
+  },
+  {
+   "q": "What five things does Philosophy say men are really seeking through wealth, office, power, fame and pleasure?",
+   "choices": [
+    "Sufficiency, reverence, power, renown and joy",
+    "Health, long life, children, friends and safety",
+    "Gold, land, armies, monuments and feasts",
+    "Justice, wisdom, courage, temperance and piety"
+   ],
+   "answer": 0,
+   "explain": "Each counterfeit promises one genuine ingredient of happiness: wealth promises sufficiency, rank reverence, kingship power, glory renown, pleasure joy. The tragedy is that the counterfeits cannot deliver even their own ingredient, as the following chapters show one by one.",
+   "quote": "",
+   "anchor": "Book III, prose 2",
+   "part": 2
+  },
+  {
+   "q": "Why does wealth fail at the very thing it promises, self-sufficiency?",
+   "choices": [
+    "Because coins wear out with handling",
+    "Because taxes rise with every harvest",
+    "Because the rich man needs ever more to guard and maintain what he has, so possession multiplies his needs instead of ending them",
+    "Because Fortune forbids any man to be sufficient"
+   ],
+   "answer": 2,
+   "explain": "A heap of gold does not remove want; it creates new wants, guards, locks, anxieties. Nature is content with little, Philosophy says, but greed is never content at all, so wealth delivers dependence, not sufficiency.",
+   "quote": "",
+   "anchor": "Book III, prose 3",
+   "part": 2
+  },
+  {
+   "q": "The song of the covetous man asks why he heaps up treasure he must leave behind. What is its sharpest point?",
+   "choices": [
+    "That Fortune lends money only at high interest",
+    "That gold is heavier than a man can carry to heaven",
+    "That thieves prefer misers to spendthrifts",
+    "That death, the leveller, takes the miser's gold as readily as the poor man's rags, so the hoard was never a defence against loss"
+   ],
+   "answer": 3,
+   "explain": "The metre presses mortality against accumulation: the gathering took a lifetime, the leaving takes a moment. Wealth cannot secure its owner against the one loss that is certain.",
+   "quote": "",
+   "anchor": "Book III, metre 3",
+   "part": 2
+  },
+  {
+   "q": "Why can't high office and honours confer the reverence men seek through them?",
+   "choices": [
+    "Because elections are decided by lot",
+    "Because reverence must be earned by the man's own virtue: if a base man holds the office, men despise the office in him rather than revere him for it",
+    "Because honours last only a single year",
+    "Because Philosophy herself was never offered office"
+   ],
+   "answer": 1,
+   "explain": "Honours do not make men worthy of respect; worthy men make honours respectable. Set the unworthy in the seat and the dignity drains out of the seat, a point Book II made with Boethius's own career and Book III now generalises.",
+   "quote": "",
+   "anchor": "Book III, prose 4",
+   "part": 2
+  },
+  {
+   "q": "Why does Philosophy bring Nero into the argument about power?",
+   "choices": [
+    "Because supreme power in the hands of a monster did not make him happy or good, proving power itself is no part of the supreme good",
+    "To show that even emperors must die",
+    "Because Nero was Boethius's ancestor",
+    "To warn Boethius against writing poetry like Nero's"
+   ],
+   "answer": 0,
+   "explain": "If power were a true good, the greatest power would make the greatest happiness; instead Nero's throne displayed cruelty at its most miserable. Power also cannot free its holder from fear, since the powerful tremble before their own guards.",
+   "quote": "",
+   "anchor": "Book III, prose 5",
+   "part": 2
+  },
+  {
+   "q": "Why does Philosophy shrink fame to almost nothing by bringing in the astronomer's view of the earth?",
+   "choices": [
+    "Because the stars foretell that all fame ends at death",
+    "Because fame travels slower than light from the stars",
+    "Because astronomers are forbidden to praise living men",
+    "Because the whole earth is a mere point beside the heavens, the inhabited part a fraction of that, and a man's name covers a fraction of the fraction"
+   ],
+   "answer": 3,
+   "explain": "Borrowing the geographer's measures, she shows glory's stage is vanishingly small and its duration, against eternity, less than a moment. Renown fails happiness's test because it depends entirely on others' talk within a speck of space and time.",
+   "quote": "",
+   "anchor": "Book III, prose 6",
+   "part": 2
+  },
+  {
+   "q": "Why does Philosophy rank bodily pleasure lowest among the false goods?",
+   "choices": [
+    "Because only farmers and soldiers enjoy it",
+    "Because pleasure was invented by Fortune to sell tickets",
+    "Because it is shared with the beasts, is followed by satiety, disease and regret, and its joys are inseparable from pains",
+    "Because the prisoner's diet contains none of it"
+   ],
+   "answer": 2,
+   "explain": "Pleasure aims at joy but delivers its opposite: the body's delights end in disgust, sickness and sorrow, and man shares them with cattle. A good that degrades its seeker toward the beast cannot be the good that completes a rational nature.",
+   "quote": "",
+   "anchor": "Book III, prose 7",
+   "part": 2
+  },
+  {
+   "q": "Why does Philosophy examine the false goods one at a time instead of dismissing them together?",
+   "choices": [
+    "Because Boethius owned each kind and must surrender them separately",
+    "Because each counterfeit fails in its own instructive way, and together the failures map exactly what the true good must supply",
+    "Because the Muses demanded equal time for each",
+    "Because Roman law required five separate charges"
+   ],
+   "answer": 1,
+   "explain": "The serial refutation is a diagnostic chart: wealth fails sufficiency, rank fails reverence, power fails security, fame fails extent, pleasure fails joy. Read the failures together and they describe, by their gaps, the shape of the happiness that lacks nothing.",
+   "quote": "",
+   "anchor": "Book III, proses 3 to 7",
+   "part": 2
+  },
+  {
+   "q": "How does Book III's first half complete the work Book II began?",
+   "choices": [
+    "Book II showed Fortune took her gifts back; Book III shows the gifts were never the true good even while he held them, so the loss itself shrinks",
+    "Book II praised Fortune's gifts and Book III retracts the praise",
+    "Book II blamed Boethius and Book III apologises to him",
+    "Book II was prose and Book III is mostly song"
+   ],
+   "answer": 0,
+   "explain": "The gentler remedies work in stages: first the gifts are shown to be loans, then the loans are shown to be worthless as happiness. A man cannot grieve coherently for the loss of what would not have made him happy anyway.",
+   "quote": "",
+   "anchor": "Book III, proses 1 to 7",
+   "part": 2
+  },
+  {
+   "q": "Why does Philosophy argue that imperfect goods prove a perfect good exists?",
+   "choices": [
+    "Because Boethius once possessed the perfect good in office",
+    "Because craftsmen always copy a perfect model",
+    "Because the imperfect goods outnumber the perfect ones",
+    "Because anything imperfect is understood as a falling short of something complete, and the complete must exist for the falling short to be measured"
+   ],
+   "answer": 3,
+   "explain": "Whatever is imperfect is a diminution of something perfect; take away the perfect entirely and the imperfect could not even be conceived. So the fragmentary goods of part 1 point beyond themselves to a good that is whole.",
+   "quote": "",
+   "anchor": "Book III, prose 10",
+   "part": 3
+  },
+  {
+   "q": "Where does Philosophy finally locate the supreme good?",
+   "choices": [
+    "In the virtuous man's own soul, independent of heaven",
+    "In God, who is not merely a possessor of goodness but goodness itself",
+    "In the memory of a well-spent life",
+    "In the concord of the four elements"
+   ],
+   "answer": 1,
+   "explain": "The argument climbs until goodness and God coincide: God is the supreme good itself, containing happiness rather than receiving it. Hence the blessed man, later in the chapter, is said to become a god by participation.",
+   "quote": "",
+   "anchor": "Book III, prose 10",
+   "part": 3
+  },
+  {
+   "q": "Why can't there be two supreme goods, each complete in itself?",
+   "choices": [
+    "Because two supremes would differ from each other, and each would then lack what the other has, so neither would be perfect",
+    "Because the heavens have room for only one throne",
+    "Because Plato forbade it in the Timaeus",
+    "Because Fortune would set them fighting"
+   ],
+   "answer": 0,
+   "explain": "Difference implies deficiency: whatever distinguishes one supreme good from another is something one has and the other lacks. Perfection therefore cannot be doubled; the supreme good must be one, which sets up the identification of the Good with the One.",
+   "quote": "",
+   "anchor": "Book III, prose 10",
+   "part": 3
+  },
+  {
+   "q": "Why does Philosophy pause, before the highest stretch of argument, to sing the great hymn beginning 'O Thou who dost govern the world'?",
+   "choices": [
+    "Because the argument has reached a point where only song is permitted",
+    "Because Boethius asked for a rest from prose",
+    "Because she must invoke the Father's help to lift the mind toward Him: knowledge of God is itself a gift to be prayed for, not only proved",
+    "Because the hymn was written by Plato and must be quoted whole"
+   ],
+   "answer": 2,
+   "explain": "The hymn, woven from Plato's Timaeus, is the centrepiece of the whole Consolation. It asks the Creator, who binds the cosmos in number and harmony, to grant the mind ascent to its source, and the prose that follows attempts exactly that ascent.",
+   "quote": "",
+   "anchor": "Book III, metre 9",
+   "part": 3
+  },
+  {
+   "q": "What picture of the cosmos does that hymn present?",
+   "choices": [
+    "A battlefield where the elements war without a ruler",
+    "A prison built to hold fallen souls",
+    "A wheel on which the gods ride up and down",
+    "A world built by its Creator in mathematical harmony, with a soul spread through its limbs, binding all things in concord"
+   ],
+   "answer": 3,
+   "explain": "The hymn sings of God binding earth, water, air and fire in due proportion and setting the world-soul through the whole in harmonious motion. It is Book II's closing song about love, now raised into doctrine.",
+   "quote": "",
+   "anchor": "Book III, metre 9",
+   "part": 3
+  },
+  {
+   "q": "Why does Philosophy say that all things seek to remain one?",
+   "choices": [
+    "Because a thing exists only so long as it holds together as one; dissolution into parts is its destruction",
+    "Because unity is the fashion among the stars",
+    "Because Fortune cannot strike a single target",
+    "Because the One is easier to count than the many"
+   ],
+   "answer": 0,
+   "explain": "A living body, a stone, a soul: each persists by the concord of its parts and perishes when that concord fails. Since everything by nature seeks its own continuance, everything seeks unity, and so the One is desired by all that exists.",
+   "quote": "",
+   "anchor": "Book III, prose 11",
+   "part": 3
+  },
+  {
+   "q": "How does the argument join the One and the Good into a single conclusion?",
+   "choices": [
+    "Because 'one' and 'good' rhyme in the hymn",
+    "Plato used the words interchangeably, so Boethius may too",
+    "All things seek unity to survive, and all things seek the good; since the goal of both seekings is the same, the One and the Good are the same",
+    "Because Fortune fears them equally"
+   ],
+   "answer": 2,
+   "explain": "Two roads, one destination: nature's universal drive toward self-preserving unity and its universal drive toward the good must terminate in the same reality. Hence God, the supreme Good, is also the One toward which the whole creation strains.",
+   "quote": "",
+   "anchor": "Book III, prose 11",
+   "part": 3
+  },
+  {
+   "q": "Why would it be impossible for God to receive His happiness from something outside Himself?",
+   "choices": [
+    "Because nothing exists outside the prison walls of the world",
+    "Because whatever supplied it would be greater than God, and nothing can be greater than the supreme good",
+    "Because gifts from outside are Fortune's department",
+    "Because He has no hands to receive with"
+   ],
+   "answer": 1,
+   "explain": "If God's happiness were imported, its source would surpass Him, which contradicts supremacy. God must therefore be happiness by His own substance, not by participation in something else's, though men become blessed by participating in Him.",
+   "quote": "",
+   "anchor": "Book III, prose 10",
+   "part": 3
+  },
+  {
+   "q": "What startling conclusion does Philosophy draw about the blessed man himself?",
+   "choices": [
+    "That he will be remembered on monuments forever",
+    "That Fortune must ask his permission before turning her wheel",
+    "That he no longer needs to eat or sleep",
+    "That since happiness is God, everyone who possesses happiness becomes a god by participation, though God is one by nature"
+   ],
+   "answer": 3,
+   "explain": "If happiness and God are identical, the happy man does not merely imitate divinity, he shares in it. The claim crowns Book III: the good Boethius sought in offices and estates was, all along, a share in God Himself.",
+   "quote": "",
+   "anchor": "Book III, prose 10",
+   "part": 3
+  },
+  {
+   "q": "Why does Book III close with the song of Orpheus and Eurydice?",
+   "choices": [
+    "Because Boethius once wrote an opera on the myth",
+    "Because Philosophy wants to frighten him with ghosts",
+    "Because Orpheus, who nearly led his beloved out of the underworld and lost her by looking back, is the figure of any mind that turns back toward earthly things while rising toward the good",
+    "Because the Muses demanded one song of their own"
+   ],
+   "answer": 2,
+   "explain": "Philosophy says the fable is meant for the reader: whoever bends his mind down to the pit while bearing the supreme good loses it at the very threshold of light. After the doctrine of ascent, the song is its warning label.",
+   "quote": "",
+   "anchor": "Book III, metre 12",
+   "part": 3
+  },
+  {
+   "q": "How do the five ingredients of happiness, scattered among the false goods in part 1, reappear in part 2?",
+   "choices": [
+    "They are found united in God: truly self-sufficient, truly powerful, worthy of reverence, most renowned and full of joy, because in Him they are one thing, not five",
+    "They are each assigned to a different god",
+    "They are declared illusions and dropped from the argument",
+    "They are promised to Boethius in the next life only"
+   ],
+   "answer": 0,
+   "explain": "Men tear happiness into pieces and chase the pieces through wealth, rank, power, fame and pleasure. In the supreme good the pieces were never separate: sufficiency, power, reverence, renown and joy are one simple good, which is why the fragments kept failing.",
+   "quote": "",
+   "anchor": "Book III, proses 10 and 11",
+   "part": 3
+  },
+  {
+   "q": "Why does Philosophy insist that the good is the aim even of the wicked man's striving?",
+   "choices": [
+    "Because the wicked secretly admire her arguments",
+    "Because no one acts except for the sake of what seems good to him; error corrupts the aim's object, never the aim itself",
+    "Because the wicked are punished into goodness",
+    "Because Fortune pays them to seek it"
+   ],
+   "answer": 1,
+   "explain": "Even the tyrant and the miser are reaching for happiness; they are wrong about where it lives. This principle, established here, becomes the engine of Book IV, where the wicked are shown to fail at the very thing all men seek.",
+   "quote": "",
+   "anchor": "Book III, prose 2 and 11",
+   "part": 3
+  },
+  {
+   "q": "What has changed in the prisoner's condition by the end of Book III?",
+   "choices": [
+    "His sentence has been commuted",
+    "He has decided to become a poet again",
+    "He has forgotten his wife and sons",
+    "The gentler remedies have done their work: he now knows what happiness is and where it lives, and is strong enough for the hardest question, why the wicked prosper"
+   ],
+   "answer": 3,
+   "explain": "Book III completes the positive doctrine: the true good found, the false goods dismantled. The stage is set for Book IV's assault on the complaint that started everything, and Philosophy will need the stronger remedies she promised.",
+   "quote": "",
+   "anchor": "Book III, prose 12",
+   "part": 3
+  },
+  {
+   "q": "What objection does Boethius raise, with some heat, at the start of Book IV?",
+   "choices": [
+    "That Philosophy's songs are too difficult to memorise",
+    "That if a good God rules the world, it is monstrous that the wicked should prosper and go unpunished while the good are crushed",
+    "That Fortune has broken her promise to return his estates",
+    "That the supreme good should have been discussed before the false goods"
+   ],
+   "answer": 1,
+   "explain": "This is the complaint that has underlain the whole dialogue, now stated at full strength because he is finally strong enough to hear its answer. Philosophy calls it the greatest cause of his grief and takes it up directly.",
+   "quote": "",
+   "anchor": "Book IV, prose 1",
+   "part": 4
+  },
+  {
+   "q": "What does Philosophy mean by power, such that the good always have it and the wicked never do?",
+   "choices": [
+    "The ability to command armies and offices",
+    "The ability to make Fortune's wheel stop",
+    "The ability to escape prison by force",
+    "The ability to attain the end one seeks: since all men seek the good, and only the good attain it, the wicked, who miss it, are powerless in the only sense that matters"
+   ],
+   "answer": 3,
+   "explain": "Power is measured by attainment, not by apparatus. The tyrant piles up means but fails at the one end every human act aims at, happiness, so his apparent strength is real weakness wearing armour.",
+   "quote": "",
+   "anchor": "Book IV, prose 2",
+   "part": 4
+  },
+  {
+   "q": "Why are the wicked more unhappy when they succeed in their wickedness than when they are thwarted?",
+   "choices": [
+    "Because success adds the accomplished evil to the evil will: they become worse, and to be worse is to be more miserable",
+    "Because success attracts informers",
+    "Because Fortune charges interest on her loans",
+    "Because the gods envy successful men"
+   ],
+   "answer": 0,
+   "explain": "Unhappiness tracks what a man is, not what he holds. The thwarted villain has only the corrupt desire; the successful one has the corrupt desire fulfilled and his nature further ruined by the deed.",
+   "quote": "",
+   "anchor": "Book IV, prose 4",
+   "part": 4
+  },
+  {
+   "q": "Why does Philosophy say the wicked are happier being punished than escaping punishment?",
+   "choices": [
+    "Because prison gives them time to read",
+    "Because the executioner is a kind of physician of the state",
+    "Because punishment adds a good, justice, to their condition and restrains their evil, while impunity adds the further evil of licence",
+    "Because Boethius himself is being punished and needs comfort"
+   ],
+   "answer": 2,
+   "explain": "Justice is a good, and its presence improves even the criminal's lot compared with unpunished success, which leaves him both wicked and unrestrained. The paradox answers Boethius's outrage at unpunished wickedness from an unexpected direction.",
+   "quote": "",
+   "anchor": "Book IV, prose 4",
+   "part": 4
+  },
+  {
+   "q": "In what sense, according to Philosophy, do the wicked cease to be human?",
+   "choices": [
+    "Their names are struck from the citizen rolls",
+    "Whoever abandons goodness falls from his nature: the violent man is a wolf, the deceitful a fox, the lustful a sow, since vice degrades a man to the beast he resembles",
+    "They are legally dead in Roman law",
+    "They lose the power of speech"
+   ],
+   "answer": 1,
+   "explain": "Man's nature is to be rational and good; desert it, and the form of life drops to the animal level its habits imitate. This is why the wicked are weak as well as base: they have traded away the nature in which human strength consists.",
+   "quote": "",
+   "anchor": "Book IV, prose 3",
+   "part": 4
+  },
+  {
+   "q": "Why is the transformation worked by vice worse than the transformation in the song of Circe?",
+   "choices": [
+    "Because Circe changed men's bodies while their minds stayed human, but vice leaves the body and destroys the mind, the better part",
+    "Because Circe's island was pleasanter than a prison",
+    "Because Circe apologised afterward and vice never does",
+    "Because Ulysses escaped and Boethius cannot"
+   ],
+   "answer": 0,
+   "explain": "The song makes the comparison explicit: the poisoned crew kept human hearts inside swine's shapes, a lesser evil. Vice's cup is deadlier because it corrupts the very faculty by which a man is a man.",
+   "quote": "",
+   "anchor": "Book IV, metre 3",
+   "part": 4
+  },
+  {
+   "q": "What is the difference between Providence and Fate, the distinction at the centre of Book IV?",
+   "choices": [
+    "Providence is for the good and Fate for the wicked",
+    "Providence is God's plan and Fate is Fortune's wheel, wholly separate from it",
+    "Providence governs the heavens and Fate only the weather",
+    "Providence is the divine reason itself, embracing all things together in simplicity; Fate is that same order unfolded in time, distributed among moving particulars"
+   ],
+   "answer": 3,
+   "explain": "One order, two standpoints: as it rests in the divine mind it is Providence; as it is worked out through the chain of causes in time it is Fate. The distinction lets Philosophy affirm both a simple good ruler and a complicated, sometimes dark, unfolding.",
+   "quote": "",
+   "anchor": "Book IV, prose 6",
+   "part": 4
+  },
+  {
+   "q": "Why does the great song before this teaching sing of God binding the elements with concord and number?",
+   "choices": [
+    "To give Boethius a lullaby before hard doctrine",
+    "Because the elements were Boethius's accusers",
+    "To ground the argument in the visible cosmos: the same ordering love that holds sea and sky in their bounds is the Providence that orders human events",
+    "To prove that weather is more just than kings"
+   ],
+   "answer": 2,
+   "explain": "The metre restates Book II's closing song as cosmology: if warring elements keep their covenant under God's rule, then human history is not abandoned to chance either. The song is the premise of the prose that follows.",
+   "quote": "",
+   "anchor": "Book IV, metre 6",
+   "part": 4
+  },
+  {
+   "q": "Why, on Philosophy's account, do men misjudge Providence so badly?",
+   "choices": [
+    "Because the gods deliberately hide the accounts",
+    "Because men see only a fragment of the order and, ignorant of the whole design, call good evil and evil good, like a layman puzzling over a physician's prescription",
+    "Because Fortune falsifies the records",
+    "Because language has no word for order"
+   ],
+   "answer": 1,
+   "explain": "Judging a whole from a part guarantees error. The same event that looks like the wicked prospering may be medicine, exercise or restraint within a design whose reasons are hidden from inside time.",
+   "quote": "",
+   "anchor": "Book IV, prose 5 and 6",
+   "part": 4
+  },
+  {
+   "q": "What does Philosophy conclude about fortune itself, good and bad alike, by the end of Book IV?",
+   "choices": [
+    "That bad fortune is an illusion and good fortune is real",
+    "That Boethius's fortune was an exception to the rule",
+    "That fortune should be worshipped alongside God",
+    "That all fortune is good: it either rewards or exercises the good, and punishes or amends the wicked, so for the wise there is no evil fortune"
+   ],
+   "answer": 3,
+   "explain": "Since every turn of events serves the moral order, as reward, training, correction or restraint, nothing that arrives is simply evil. This is Book II's paradox about bad fortune, now proved from the doctrine of Providence rather than merely asserted.",
+   "quote": "",
+   "anchor": "Book IV, prose 7",
+   "part": 4
+  },
+  {
+   "q": "Why can the good man never truly be overthrown by adversity, on this teaching?",
+   "choices": [
+    "Because his good is internal and his own, not held on Fortune's loan, and adversity itself becomes his exercise ground",
+    "Because his friends will always ransom him",
+    "Because kings fear to harm philosophers",
+    "Because suffering is too brief to matter"
+   ],
+   "answer": 0,
+   "explain": "The wise man's wealth is virtue, which no confiscation reaches; the arena of hardship is where that virtue is trained and displayed. Hence Philosophy's repeated image of the good man as a soldier whose warfare is his glory, not his ruin.",
+   "quote": "",
+   "anchor": "Book IV, prose 7",
+   "part": 4
+  },
+  {
+   "q": "How does Book IV answer the prayer-song of Book I, where the prisoner asked why men alone seem abandoned to Fortune?",
+   "choices": [
+    "By denying that the seasons are orderly either",
+    "By blaming the prisoner's astronomy for the question",
+    "By showing that men are not abandoned: what looked like Fortune's anarchy is Fate, the temporal unfolding of a Providence that orders human affairs to good ends",
+    "By promising him a sign before winter"
+   ],
+   "answer": 2,
+   "explain": "The question of Book I metre 5 receives its answer two books later, when the patient can bear it: human affairs have the same governor as the stars, seen from within time as Fate, and nothing in them escapes the design.",
+   "quote": "",
+   "anchor": "Book IV, prose 6",
+   "part": 4
+  },
+  {
+   "q": "Why does Philosophy compare the good man's life under Providence to a soldier's warfare in the closing song?",
+   "choices": [
+    "Because Boethius served in the Gothic army",
+    "Because Hercules and the heroes won their heaven through labours: hardship borne greatly is the road, not the obstacle, to glory",
+    "Because soldiers are paid in gold",
+    "Because war is Fortune's favourite game"
+   ],
+   "answer": 1,
+   "explain": "The song of Hercules' labours turns doctrine into exhortation: scorn pleasure, scorn wealth, and tread the steep road the heroes trod. Book IV ends not in resignation but in a call to arms.",
+   "quote": "",
+   "anchor": "Book IV, metre 7",
+   "part": 4
+  },
+  {
+   "q": "Why does the discussion of chance come first in Book V, before the great problem of foreknowledge?",
+   "choices": [
+    "Because clearing chance away first shows that even 'accidents' have causes inside the order, leaving the real difficulty, God's knowledge versus human freedom, standing alone",
+    "Because Boethius changes the subject to escape Book IV",
+    "Because chance is Fortune's last argument",
+    "Because Aristotle demanded the order of topics"
+   ],
+   "answer": 0,
+   "explain": "Chance, following Aristotle, is not a cause but the name for an unexpected meeting of causes, as when a man digging finds buried gold. With randomness dissolved into causation, the book can face its true problem cleanly.",
+   "quote": "",
+   "anchor": "Book V, prose 1",
+   "part": 5
+  },
+  {
+   "q": "How does Philosophy define chance itself?",
+   "choices": [
+    "An event with no cause at all",
+    "A gap in Providence where Fate takes over",
+    "An unexpected outcome produced by a concurrence of causes that were aiming at other ends",
+    "Fortune's name when she works at night"
+   ],
+   "answer": 2,
+   "explain": "The farmer who buries treasure and the later digger who finds it each acted for his own purpose; the find is chance because neither purpose aimed at it. Chance describes our ignorance of the meeting, not an absence of causes.",
+   "quote": "",
+   "anchor": "Book V, prose 1",
+   "part": 5
+  },
+  {
+   "q": "State the dilemma Boethius presses about divine foreknowledge.",
+   "choices": [
+    "If God is eternal, He cannot have created the world in time",
+    "If God foreknows all things and cannot be deceived, all things must happen as foreknown, and freedom vanishes; if men are free, God's knowledge of the future seems uncertain, which is impious to suppose",
+    "If the wicked are punished, they cannot also be weak",
+    "If Fate is fixed, prayer must change it, but prayer cannot change God"
+   ],
+   "answer": 1,
+   "explain": "Boethius states the fork himself and trembles at both horns: necessity swallowing freedom, or freedom swallowing providence. The whole of Book V is Philosophy's escape between the horns.",
+   "quote": "",
+   "anchor": "Book V, prose 3",
+   "part": 5
+  },
+  {
+   "q": "Why is the simple reply, 'my seeing you act does not force you to act,' not by itself enough?",
+   "choices": [
+    "Because men can hide their actions from each other",
+    "Because Boethius refuses all analogies from vision",
+    "Because sight is the least reliable sense",
+    "Because God's knowledge is of the future, not the present: the puzzle is how knowledge of what has not yet happened can leave it unnecessitated"
+   ],
+   "answer": 3,
+   "explain": "Present sight imposes no necessity, granted; but God is not a present spectator of our future, or so it seems from inside time. Dissolving that 'seems' requires the doctrine of eternity, which is why Philosophy climbs toward it.",
+   "quote": "",
+   "anchor": "Book V, prose 4",
+   "part": 5
+  },
+  {
+   "q": "Why does Philosophy parade the faculties, sense, imagination, reason and intelligence, before defining eternity?",
+   "choices": [
+    "To establish that a thing is known not by its own nature alone but by the mode of the knower, so God's mode of knowing must not be measured by ours",
+    "To show that animals are nearly human",
+    "To rank the faculties for the guardians' curriculum",
+    "To prove that reason is the highest human power and therefore infallible"
+   ],
+   "answer": 0,
+   "explain": "Sense grasps the shape in matter, imagination the shape alone, reason the universal, intelligence the form itself. If lower and higher knowers know the same object differently, we cannot assume God's knowledge works like human foresight stretched longer.",
+   "quote": "",
+   "anchor": "Book V, prose 4 and 5",
+   "part": 5
+  },
+  {
+   "q": "The song in Book V about the clouded mind says the seeker of truth must do what, echoing Plato?",
+   "choices": [
+    "Travel to the places where the events happened",
+    "Turn inward and recollect: the seed of truth lies stamped within, and learning is its awakening",
+    "Ask the Muses to sing the answer",
+    "Wait for Fortune to reveal it"
+   ],
+   "answer": 1,
+   "explain": "The metre teaches recollection: the mind that once saw the truth has not lost it but buried it under the body's clouds. Philosophy sings it here because the coming doctrine, that God's knowing differs in kind from ours, must be found by looking up the scale of mind, not out at events.",
+   "quote": "",
+   "anchor": "Book V, metre 3",
+   "part": 5
+  },
+  {
+   "q": "Why does that definition dissolve the foreknowledge problem?",
+   "choices": [
+    "Because God chooses not to look at human actions",
+    "Because eternity erases the past, so choices cannot be foreseen",
+    "Because God, being eternal, does not fore-know anything: He beholds all times in one present gaze, as a watcher on a height sees a whole road at once, without compelling the travellers",
+    "Because free actions occur outside time"
+   ],
+   "answer": 2,
+   "explain": "Foreknowledge implies a before and after that eternity does not contain. God's knowledge is an eternal present beholding; and as your sight of a present act does not cause it, His sight of all acts in His present does not cause them either.",
+   "quote": "",
+   "anchor": "Book V, prose 6",
+   "part": 5
+  },
+  {
+   "q": "Why does Philosophy prefer to call God's knowledge providence rather than foreknowledge?",
+   "choices": [
+    "Because He does not receive knowledge beforehand from events still to come; He looks forth over all things from the height of His own simplicity, in an ever-present now",
+    "Because 'foreknowledge' was a word used by heretics",
+    "Because providence sounds grander in Latin verse",
+    "Because foreknowledge belongs to Fate, not to God"
+   ],
+   "answer": 0,
+   "explain": "The word matters: praevidentia would put God in time, waiting on the future. Providentia, a looking-out from above, names knowledge that is present to all times at once and dependent on none of them.",
+   "quote": "",
+   "anchor": "Book V, prose 6",
+   "part": 5
+  },
+  {
+   "q": "What work does the distinction between simple and conditional necessity do in the argument?",
+   "choices": [
+    "It proves that the sun's rising is a free act",
+    "It shows that all human acts are simply necessary",
+    "It separates what is necessary by its own nature from what is necessary only on a condition: a man seen walking must be walking while he is seen, yet he walks freely, and so with God's beholding",
+    "It excuses the wicked from blame"
+   ],
+   "answer": 2,
+   "explain": "Conditional necessity attaches to the knowing, not to the act's own nature. God's eternal beholding makes our deeds necessary in that conditional sense only, leaving their simple nature, free choice, untouched.",
+   "quote": "",
+   "anchor": "Book V, prose 6",
+   "part": 5
+  },
+  {
+   "q": "Why, on this account, are prayer and hope not in vain, as Boethius feared they must be?",
+   "choices": [
+    "Because God changes His mind when enough men pray",
+    "Because prayer, virtue and repentance are themselves woven into the eternal order God beholds: they have real effects within it, and righteousness is answered by the Judge who sees all",
+    "Because Fortune listens to prayer even if God cannot",
+    "Because the future is blank until men write it"
+   ],
+   "answer": 1,
+   "explain": "If all were fixed by an external chain, prayer would be theatre; instead prayer is one of the causes inside the design, eternally known and eternally effective. Philosophy therefore ends the book by commanding hope and prayer, not excusing their abandonment.",
+   "quote": "",
+   "anchor": "Book V, prose 6",
+   "part": 5
+  },
+  {
+   "q": "How does Book V complete the Providence and Fate teaching of Book IV?",
+   "choices": [
+    "It replaces Fate with chance as the governor of events",
+    "It demotes Providence to a part of Fate",
+    "It admits the two doctrines cannot be reconciled",
+    "It explains how Providence can be simple: its simplicity is eternity itself, and Fate is what that timeless, all-embracing knowledge looks like when unrolled in the sequence of time"
+   ],
+   "answer": 3,
+   "explain": "Book IV distinguished the order in God's mind from the order in time; Book V says what God's mind is: an eternal present. The two books together form one doctrine, and the dialogue's last problem falls with it.",
+   "quote": "",
+   "anchor": "Book V, prose 6",
+   "part": 5
+  },
+  {
+   "q": "Why does the Consolation end not with a summary but with an exhortation to virtue, humility and prayer?",
+   "choices": [
+    "Because the doctrine must be lived: freedom stands, an all-seeing Judge beholds every act, so the fitting response to the whole argument is to act greatly and pray rightly",
+    "Because Philosophy has run out of arguments",
+    "Because Boethius's gaoler called her away",
+    "Because the Muses were promised the last word"
+   ],
+   "answer": 0,
+   "explain": "The final lines gather the entire work into practice: shun vice, cherish virtue, lift the mind to righteous hopes and prayers. A consolation that ended in theory alone would have failed its prisoner, who must now live, and die, by what he has learned.",
+   "quote": "",
+   "anchor": "Book V, prose 6",
+   "part": 5
+  }
+ ]
+}

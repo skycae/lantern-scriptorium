@@ -1,0 +1,3869 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Machiavelli opens by sorting every state into kinds. Let us see how his map of power settled.",
+  "1": "The easy case first: the prince born to his throne. Why is his chair so much steadier?",
+  "2": "Now the hard case: new territory bolted onto an old state, and Louis of France getting it wrong.",
+  "3": "Two shapes of kingdom — the Turk's servants and France's barons — and why Alexander's conquest stayed conquered.",
+  "4": "What do you do with a city that remembers being free? Machiavelli gives three courses — and only hard ones work.",
+  "5": "The founders: Moses, Cyrus, Romulus, Theseus. What did fortune hand them, and what did they supply themselves?",
+  "6": "Cesare Borgia's chapter: everything done right, on borrowed power — and the one night it all ran out.",
+  "7": "Agathocles and Oliverotto: thrones taken by crime. When does cruelty work, and what can it never buy?",
+  "8": "A private citizen raised by his own city — but raised by whom, the nobles or the people? It changes everything.",
+  "9": "How strong is a state, really? Machiavelli offers one test — and the free German cities as the model answer.",
+  "10": "The strange case: states kept without being governed or defended — and the one subject Machiavelli declines to argue about.",
+  "11": "The foundations speech: good laws and good arms — and why Italy's hired swords ruined her.",
+  "12": "Borrowed armies, David's sling, and Borgia's education in soldiers — ending at the book's hardest rule: your own arms or nothing.",
+  "13": "A prince at his maps and muster-rolls. Tell me what this chapter says should fill his mind, even in peace.",
+  "14": "Here Machiavelli turns from other writers and looks at how men actually live. Show me you caught the turn.",
+  "15": "To give or to hold back — Machiavelli counts the cost of a generous name. What did the counting show?",
+  "16": "Better loved or feared? Machiavelli weighs Cesare's severity against an army's discipline. Mind how the scale tips.",
+  "17": "Lion or fox, or somehow both? This is the chapter everyone argues about. Read its reasoning closely.",
+  "18": "Emperors rise and fall through this chapter like a warning frieze. Watch what actually destroys each of them.",
+  "19": "Fortresses, factions, and disarmed subjects — Machiavelli grades a whole toolbox of princely habits. Which ones pass?",
+  "20": "Ferdinand of Spain takes the stage — renown built enterprise by enterprise. How did he keep all eyes on him?",
+  "21": "A prince is known by the men around him. What does his choice of ministers quietly announce?",
+  "22": "Courts swarm with flatterers, and this chapter is the fly-whisk. How does a prince hear truth without losing majesty?",
+  "23": "Now the reckoning: Naples and Milan are gone, and Machiavelli refuses to blame the stars. Whose fault was it?",
+  "24": "The river is rising. This is the great fortune chapter — dikes, impetuous popes, and a notorious ending. Keep hold of the argument.",
+  "25": "The last chapter lifts its voice: Italy enslaved, a redeemer awaited. What exactly is Machiavelli asking for, and why now?"
+ },
+ "questions": [
+  {
+   "q": "Into what two kinds does Machiavelli divide all dominions that have held rule over men?",
+   "choices": [
+    "Empires and kingdoms",
+    "Republics and principalities",
+    "Hereditary and new states",
+    "Free cities and tyrannies"
+   ],
+   "answer": 1,
+   "explain": "The book's very first distinction is between republics and principalities; everything after it concerns principalities only, since he treats republics elsewhere.",
+   "quote": "All states, all powers, that have held and hold rule over men have been and are either republics or principalities.",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "How are principalities themselves divided at the outset?",
+   "choices": [
+    "Into those ruled by one man and those ruled by barons",
+    "Into great states and small states",
+    "Into hereditary principalities and new principalities",
+    "Into Italian and foreign principalities"
+   ],
+   "answer": 2,
+   "explain": "A principality is either hereditary, where the ruler's family has long held it, or new — and the new ones are where all the difficulty lies.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "What are the two ways a new principality can relate to a prince's older dominions?",
+   "choices": [
+    "It is either wholly new, or a member added to a hereditary state he already possesses",
+    "It is either won in war or bought with money",
+    "It is either near his borders or overseas",
+    "It is either governed by him directly or left to a viceroy"
+   ],
+   "answer": 0,
+   "explain": "New principalities are either entirely new, as Milan was to Francesco Sforza, or annexed limbs joined to an existing state, as Naples was joined to Spain.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "By what four means, in Machiavelli's summary, are dominions acquired?",
+   "choices": [
+    "By inheritance, election, purchase, or marriage",
+    "By the arms of others or one's own arms, by fortune or by ability",
+    "By treaty, by siege, by bribery, or by assassination",
+    "By the people's favour, the nobles' favour, the Church, or the army"
+   ],
+   "answer": 1,
+   "explain": "This fourfold scheme — others' arms or one's own, fortune or ability (virtù) — is the skeleton key for the whole first half of the book.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "What two conditions, Machiavelli says, are states accustomed to living under?",
+   "choices": [
+    "Wealth or poverty",
+    "War or peace",
+    "A prince, or freedom",
+    "Their own laws, or a conqueror's laws"
+   ],
+   "answer": 2,
+   "explain": "States are used either to a prince's rule or to being free under their own laws — the distinction that later decides how a conquered free city must be handled.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why does Machiavelli say the difficulties of rule lie almost entirely in new principalities?",
+   "choices": [
+    "Because new princes are always younger and less experienced",
+    "Because hereditary states are held by custom and affection, while a new prince must make his rule hold where it has no roots",
+    "Because new principalities are usually larger",
+    "Because old states have better laws written down"
+   ],
+   "answer": 1,
+   "explain": "A hereditary prince is carried by habit and his subjects' affection; the new prince must create obedience from nothing, which is why the book spends its force on him.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why does Machiavelli set republics aside in this work?",
+   "choices": [
+    "He thinks republics are unnatural",
+    "He has already discussed them at length in another place",
+    "No republics remained in Italy",
+    "His patron forbade the topic"
+   ],
+   "answer": 1,
+   "explain": "He remarks that he has written of republics elsewhere — a nod to the Discourses on Livy — and will speak here only of principalities.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Which pairing does Machiavelli use to show a wholly new principality?",
+   "choices": [
+    "Naples under the King of Spain",
+    "Milan under Francesco Sforza",
+    "Florence under the Medici",
+    "Venice under its doge"
+   ],
+   "answer": 1,
+   "explain": "Milan was wholly new to Sforza, a private citizen who made himself duke; Naples, by contrast, is his example of a member added to an existing crown.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "In Machiavelli's vocabulary, what does 'ability' (virtù) mean as a means of acquiring a state?",
+   "choices": [
+    "Moral goodness and piety",
+    "Wealth inherited from one's father",
+    "A man's own energy, skill, and force of character, as against luck",
+    "The favour of the Church"
+   ],
+   "answer": 2,
+   "explain": "Virtù here is not virtue in the moral sense but personal capability — the quality that, set against fortune, decides whether a founder keeps what he wins.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why does the distinction between acquiring by one's own arms and by others' arms matter so much to the chapters ahead?",
+   "choices": [
+    "Because soldiers must be paid differently in each case",
+    "Because a prince who owes his state to others' arms and fortune has no foundation of his own and holds it precariously",
+    "Because foreign soldiers are always braver",
+    "Because the Church forbids foreign troops"
+   ],
+   "answer": 1,
+   "explain": "Chapter I plants the book's central test: what a prince wins by his own arms and ability rests on himself; what fortune and others hand him can be taken away as quickly.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "What does Chapter I promise to examine about each kind of principality?",
+   "choices": [
+    "Its revenues and tax system",
+    "How it may be held and preserved",
+    "Its laws and courts",
+    "Its religion and ceremonies"
+   ],
+   "answer": 1,
+   "explain": "The announced subject is practical throughout: how each kind of dominion is acquired, and then how it can be kept — the question the next chapters take up kind by kind.",
+   "quote": "",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why, according to Machiavelli, is a hereditary principality far easier to maintain than a new one?",
+   "choices": [
+    "Hereditary princes are richer",
+    "The subjects are accustomed to the ruling family, and the prince has far fewer causes to give offence",
+    "Hereditary states have stronger fortresses",
+    "Old families are feared more than new ones"
+   ],
+   "answer": 1,
+   "explain": "Custom does the work: a people used to the prince's line is naturally disposed to love him, and he need only avoid extraordinary vices to keep that affection.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "What is the one thing that can make a hereditary prince hated by his people?",
+   "choices": [
+    "Raising new taxes once",
+    "Losing a battle abroad",
+    "Extraordinary vices",
+    "Marrying a foreign wife"
+   ],
+   "answer": 2,
+   "explain": "Short of extraordinary vices making him hated, the hereditary prince's subjects' natural affection carries him; he need not innovate or injure as a new prince must.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "What must a hereditary prince of ordinary ability do to maintain his state?",
+   "choices": [
+    "Conquer new territory every year",
+    "Not depart from the order established by his ancestors, and temporize with unforeseen events",
+    "Disarm all his subjects",
+    "Keep a foreign bodyguard"
+   ],
+   "answer": 1,
+   "explain": "Ordinary prudence suffices: keep to ancestral custom, bend with accidents as they come, and the state holds — and if he is ever driven out, he regains it on the usurper's first stumble.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Why does the antiquity of a ruling house protect it?",
+   "choices": [
+    "Old families have more castles",
+    "Length of time blots out the memory of the changes and innovations that once gave cause for revolt",
+    "Old princes know more languages",
+    "Their subjects have forgotten how to fight"
+   ],
+   "answer": 1,
+   "explain": "Every change wounds someone, but in an old principality the wounds are ancient history; in a new one they are fresh, which is why new princes face rebellion and old ones do not.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "What does Machiavelli mean by saying one change always leaves 'the toothing for another'?",
+   "choices": [
+    "Every reform requires higher taxes",
+    "Each innovation gives men a handle and a precedent for demanding further change",
+    "Builders must repair castle walls every generation",
+    "A prince who changes one law must change them all at once"
+   ],
+   "answer": 1,
+   "explain": "The mason's image: a new stone is toothed so the next can grip it. Innovation is self-propagating, so the hereditary prince, who changes nothing, denies rebels their starting point.",
+   "quote": "One change always leaves the toothing for another.",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Which example does Machiavelli give of an old house surviving attacks by Venice and the Pope?",
+   "choices": [
+    "The Medici of Florence",
+    "The Duke of Ferrara",
+    "The King of Naples",
+    "The Sforza of Milan"
+   ],
+   "answer": 1,
+   "explain": "The Duke of Ferrara withstood Venice in 1484 and Pope Julius in 1510 not by brilliance but because his government was ancient and rooted in the state.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "If a hereditary prince is deprived of his state by some extraordinary force, what does Machiavelli predict?",
+   "choices": [
+    "He will never return",
+    "He will regain it as soon as the usurper meets with any mischance",
+    "His subjects will prefer the usurper",
+    "He must buy it back"
+   ],
+   "answer": 1,
+   "explain": "The usurper carries all the burdens of a new prince — fresh injuries, fresh resentments — so the slightest mishap opens the door for the old line's return.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Why does Chapter II open by again refusing to discuss republics?",
+   "choices": [
+    "Republics no longer exist in Europe",
+    "Machiavelli has treated them at length in another work",
+    "Republics cannot be conquered",
+    "The Pope forbade it"
+   ],
+   "answer": 1,
+   "explain": "As in Chapter I, he points to his other writing on republics and confines this book to principalities, beginning with the hereditary kind.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Why does a new prince, unlike a hereditary one, necessarily injure his subjects at the start?",
+   "choices": [
+    "New princes are crueler by nature",
+    "Taking possession requires arms and impositions, and men resent the new order they did not choose",
+    "New princes must always raise taxes",
+    "Hereditary princes never use soldiers"
+   ],
+   "answer": 1,
+   "explain": "This is the hinge into Chapter III: conquest itself wounds, and those wounds — not the prince's character — are what make new principalities fragile.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Why is 'the order of his ancestors' such an advantage to a hereditary prince?",
+   "choices": [
+    "Ancestors wrote better laws than anyone can now",
+    "Institutions already fitted to the people require no risky innovation and provoke no new grievances",
+    "It frightens neighbouring states",
+    "It guarantees the Church's support"
+   ],
+   "answer": 1,
+   "explain": "Inherited institutions are already worn smooth against the people's habits. The hereditary prince inherits consent; the new prince must manufacture it.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Which contrast does Chapter II set up for the rest of the book?",
+   "choices": [
+    "Rich states versus poor states",
+    "The security of inherited rule versus the dangers awaiting whoever acquires a state anew",
+    "Monarchy versus tyranny",
+    "Italian versus foreign government"
+   ],
+   "answer": 1,
+   "explain": "Hereditary rule is the calm baseline. Everything that follows — mixed principalities, founders, Borgia, Agathocles — measures how much harder acquisition is than inheritance.",
+   "quote": "",
+   "anchor": "Chapter II",
+   "part": 1
+  },
+  {
+   "q": "Why do men willingly change their ruler, and why does that willingness deceive them?",
+   "choices": [
+    "They love novelty for its own sake, and are never disappointed",
+    "They hope to better themselves, but experience shows them they have gone from bad to worse",
+    "They are bribed by the invader, then regret taking the money",
+    "They fear the old ruler's army more than the new one"
+   ],
+   "answer": 1,
+   "explain": "Hope of improvement makes subjects open the gates — and then the new prince, forced to injure them in taking possession, turns their hope into the resentment that undoes him.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "Why must a prince who acquires a mixed principality injure his new subjects whether he wants to or not?",
+   "choices": [
+    "New subjects always rebel first",
+    "He must quarter his arms on them, and conquest brings a train of impositions and offences",
+    "Custom requires a massacre",
+    "The Church demands punishment of the conquered"
+   ],
+   "answer": 1,
+   "explain": "Occupation itself is the injury: soldiers lodged, property taken, men offended. Those injured become enemies, while those who helped him in cannot be rewarded as they expected.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "Why do the very people who helped a prince acquire a state become a problem for him?",
+   "choices": [
+    "They always demand the throne itself",
+    "He cannot satisfy their inflated expectations, yet cannot treat them as enemies either",
+    "They secretly serve the old prince",
+    "They refuse to pay taxes"
+   ],
+   "answer": 1,
+   "explain": "He is bound to them but cannot give them all they hoped; disappointed helpers cool into critics, while the injured are outright enemies — the new prince is squeezed from both sides.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "When a new province shares the conqueror's language and customs, what two things preserve it?",
+   "choices": [
+    "Build fortresses and raise taxes",
+    "Extinguish the line of the old prince, and alter neither the laws nor the taxes",
+    "Send colonies and expel the nobles",
+    "Reside there and disarm the people"
+   ],
+   "answer": 1,
+   "explain": "With language and customs in common, removing the old ruling house and otherwise leaving everything untouched lets the province settle quietly into the new state.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "When the new province differs in language, customs, and laws, why does Machiavelli urge the prince to go and live there himself?",
+   "choices": [
+    "To learn the language faster",
+    "Residence lets him see disorders arising and remedy them at once, and his presence deters officials from plundering the subjects",
+    "To escape enemies at home",
+    "Because fortresses cannot be built abroad"
+   ],
+   "answer": 1,
+   "explain": "Distance breeds disorder: officials rob, rebels invite foreign help. A resident prince detects trouble at its birth and makes his new subjects feel ruled, not merely raided.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "Why are colonies a better instrument than keeping soldiers in a new province?",
+   "choices": [
+    "Colonists pay higher taxes",
+    "Colonies cost far less, injure only the few whose land is taken, and those injured are poor, scattered, and unable to harm",
+    "Soldiers refuse to serve abroad",
+    "Colonies frighten neighbouring princes more"
+   ],
+   "answer": 1,
+   "explain": "A garrison consumes the province's whole revenue and offends everyone; colonies offend a small, powerless minority and turn the rest into stakeholders in the new order.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "What rule does Machiavelli lay down for a prince's conduct toward neighbouring lesser powers?",
+   "choices": [
+    "Crush them all before they grow",
+    "Become their protector and leader, while weakening the powerful and keeping out any foreigner as powerful as himself",
+    "Ignore them entirely",
+    "Buy their friendship with tribute"
+   ],
+   "answer": 1,
+   "explain": "The new prince should make himself head of the weaker neighbours — they will cling to him — while humbling the strong nearby and barring the gate to outside great powers.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "Why does Machiavelli hold up the Romans in Greece as the model for holding new territory?",
+   "choices": [
+    "They were the richest conquerors",
+    "They did all of these things: sent colonies, protected the weaker states, crushed the powerful, and let no foreign power gain standing",
+    "They never fought battles there",
+    "They shared the Greek language"
+   ],
+   "answer": 1,
+   "explain": "Rome practised Chapter III's whole doctrine in Greece — and foresaw troubles from far off, remedying them early rather than letting them grow.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "Why, in Machiavelli's maxim, should troubles be remedied as soon as they are foreseen?",
+   "choices": [
+    "Because subjects admire speed",
+    "Because political disorders, like a consumption, are easy to cure early and impossible to cure once advanced",
+    "Because enemies always strike first",
+    "Because fortune favours the bold"
+   ],
+   "answer": 1,
+   "explain": "He compares statecraft to medicine: a fever is hard to detect and easy to cure at the start, easy to detect and impossible to cure later. Rome's foresight is the healthy pattern.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "Which of these was one of Louis XII's great errors in Italy?",
+   "choices": [
+    "He resided too long in Milan",
+    "He sent too many colonies",
+    "He increased the power of the Church, already powerful, and brought in Spain, a foreign power as great as himself",
+    "He extinguished the Venetian republic at once"
+   ],
+   "answer": 2,
+   "explain": "Louis broke every rule of the chapter: he destroyed minor powers, strengthened the Church, imported Spain, neither lived in Italy nor planted colonies — and so lost Milan twice.",
+   "quote": "",
+   "anchor": "Chapter III",
+   "part": 2
+  },
+  {
+   "q": "What are the two differing ways, Machiavelli says, in which principalities have been governed?",
+   "choices": [
+    "By a prince with elected magistrates, or by a council of priests",
+    "By a prince whose ministers are all his servants, or by a prince ruling among barons who hold rank by birth",
+    "By hereditary kings, or by usurpers",
+    "By law, or by force alone"
+   ],
+   "answer": 1,
+   "explain": "Every principality is either run through dependent servants, as the Turk's is, or through hereditary barons with their own standing, as France's is — and the shape decides how it can be taken and held.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "How does the Turk's government work, in Machiavelli's description?",
+   "choices": [
+    "The provinces elect their own governors",
+    "One lord divides his kingdom into sanjaks and sends administrators who hold office purely by his grace and favour",
+    "Hereditary nobles rule their districts and pay tribute",
+    "The army chooses the sultan"
+   ],
+   "answer": 1,
+   "explain": "The sultan's officials owe everything to him and can be changed at his pleasure, so none of them has an independent root in the country or a following of his own.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "What gives the French barons their strength against their own king?",
+   "choices": [
+    "They command the royal army",
+    "They hold their rank by antiquity of blood, not the king's favour, and are recognised and loved by their own subjects",
+    "They are richer than the crown",
+    "They control the Church in France"
+   ],
+   "answer": 1,
+   "explain": "A baron's subjects are attached to him by birth and custom; the king cannot remove him without danger. France is a web of little hereditary loyalties inside one crown.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why is the Turk's state so hard for an invader to attack?",
+   "choices": [
+    "Its territory is too large to cross",
+    "No discontented prince can be called in, the servants cannot be corrupted, and the people, having no other lords, give an invader no opening",
+    "Its soldiers are the best in the world",
+    "Its religion forbids surrender"
+   ],
+   "answer": 1,
+   "explain": "Conquest usually enters through a door opened from inside. In a servants-state there is no door: no baron to invite you, no minister who can be bought, so the invader must rely on his own arms alone.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why, once the Turk's army is destroyed in the field, is his state easy to hold?",
+   "choices": [
+    "The people are used to foreign rule",
+    "With the prince's line extinguished, there is no one left whom the people credit, and the conqueror has nothing to fear from revolt",
+    "The servants will serve any master for pay",
+    "The provinces prefer independence"
+   ],
+   "answer": 1,
+   "explain": "Total dependence cuts both ways: defeat the prince utterly and the whole structure has no second head. Nobody remains around whom rebellion can gather.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why is France, by contrast, easy to enter?",
+   "choices": [
+    "Its frontiers are open plains",
+    "A dissatisfied baron can always be found to open a province to the invader and give him a footing",
+    "The French king is usually a minor",
+    "France has no fortresses"
+   ],
+   "answer": 1,
+   "explain": "Among so many proud, hereditary lords, some are always malcontent; one invitation is enough to get a foreign army inside the kingdom.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why is France then so hard to hold once entered?",
+   "choices": [
+    "The French people are unusually warlike",
+    "Even with the king's line extinguished, the barons remain and can put themselves at the head of new revolts",
+    "The climate ruins occupying armies",
+    "The Church excommunicates occupiers"
+   ],
+   "answer": 1,
+   "explain": "The invader cannot satisfy all the barons nor safely destroy them; each surviving lord is a ready-made standard for the next rising. Entry is cheap; possession is endless trouble.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why did Darius's kingdom not rebel against Alexander's successors after Alexander's death?",
+   "choices": [
+    "Because the Persians loved the Greeks",
+    "Because Persia was governed like the Turk's state — through the king's servants — so with Darius's line extinct there was no one to raise revolt",
+    "Because Alexander left enormous garrisons everywhere",
+    "Because Persia was divided among many kings"
+   ],
+   "answer": 1,
+   "explain": "This is the chapter's title question. Persia's unity under servant-ministers meant Alexander had only to win battles and end the royal line; the structure itself prevented rebellion.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why does a prince ruling through servants possess greater authority than one ruling among barons?",
+   "choices": [
+    "His servants are better educated",
+    "His subjects recognise no superior but him, and obey his ministers only as his delegates",
+    "He has a larger treasury",
+    "Servants cannot inherit, so they never marry"
+   ],
+   "answer": 1,
+   "explain": "Where every official is the prince's creature, all obedience flows to one source. Among barons, obedience is divided at birth, and the prince shares authority whether he likes it or not.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "Why can an invader place little hope in the subjects of a servants-state rising to help him?",
+   "choices": [
+    "They are disarmed from childhood",
+    "Being wholly dependent on the prince, they have no attachment to any other leader the invader could use",
+    "They speak too many languages",
+    "They are scattered across deserts"
+   ],
+   "answer": 1,
+   "explain": "Revolt needs a rallying point. Servants hold no independent credit with the people, so a foreign conqueror finds no lever inside the state and must break it by main force.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "How does Chapter IV qualify the lessons of Chapter III about holding new territory?",
+   "choices": [
+    "It says colonies are useless after all",
+    "It shows the difficulty of holding depends on the conquered state's structure — servant-states and baron-states fail in opposite ways",
+    "It says language matters more than structure",
+    "It withdraws the advice to reside in the province"
+   ],
+   "answer": 1,
+   "explain": "Chapter III gave rules for annexed provinces; Chapter IV adds that the internal constitution of the target — one master with servants, or a king among barons — decides which dangers a conqueror will face.",
+   "quote": "",
+   "anchor": "Chapter IV",
+   "part": 3
+  },
+  {
+   "q": "What are the three courses Machiavelli lists for holding cities that lived under their own laws before being occupied?",
+   "choices": [
+    "Tax them, garrison them, or sell them",
+    "Ruin them, reside in them personally, or let them live under their own laws with a tribute and a friendly government of a few",
+    "Disarm them, colonise them, or exile their nobles",
+    "Fortify them, marry into them, or give them to the Church"
+   ],
+   "answer": 1,
+   "explain": "Destroy, inhabit, or leave their laws standing under tribute and an oligarchy of friends — every other handling of a formerly free city is a half-measure the chapter proceeds to test against history.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why is the third course — letting a free city keep its laws under tribute and a government of a few — still risky?",
+   "choices": [
+    "The tribute is never paid",
+    "The friendly oligarchy holds the city only while the prince's power backs it, and the memory of freedom works against it the moment he weakens",
+    "The citizens will emigrate",
+    "Other cities will demand the same terms"
+   ],
+   "answer": 1,
+   "explain": "Sparta held Athens and Thebes exactly this way, through oligarchies of its friends — and lost them both. The arrangement lasts only as long as the power behind it is feared.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why did Sparta lose Athens and Thebes despite setting up governments of its friends there?",
+   "choices": [
+    "Its oligarchs were corrupt",
+    "Cities accustomed to freedom are not durably held by proxies; the desire for liberty outlives the arrangement",
+    "Athens bought Spartan garrisons off",
+    "Sparta was too far away to send help"
+   ],
+   "answer": 1,
+   "explain": "Sparta's failure is the chapter's warning against the comfortable option: a free city's own citizens, given any opening, rally to the name of liberty and their ancient institutions.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why did Rome, in Greece, end up destroying many cities after first trying Sparta's method?",
+   "choices": [
+    "Greek gold ran out",
+    "Experience taught the Romans that holding free cities through friendly governments failed, so they were driven to destruction",
+    "The Greeks asked to be destroyed",
+    "Roman law required it"
+   ],
+   "answer": 1,
+   "explain": "Rome began with the Spartan method in Greece and learned from its failure — the chapter's proof that the destructive course is not cruelty but necessity learned by the most successful conquerors.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why, Machiavelli says, can neither length of time nor benefits received erase a free city's desire for liberty?",
+   "choices": [
+    "Free citizens are taught ingratitude",
+    "The name of liberty and the memory of ancient institutions are never forgotten, and citizens rally to them at every chance",
+    "Benefits always create envy",
+    "Time makes all cities rebellious"
+   ],
+   "answer": 1,
+   "explain": "In quiet times and in revolt alike, the old order's name is a standing summons. A century of good government does not buy it out — as Pisa proved against Florence.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "What does the example of Pisa demonstrate?",
+   "choices": [
+    "That colonies work better than garrisons",
+    "That a city can rebel in the name of liberty after a hundred years of subjection",
+    "That Florence was a poor ruler",
+    "That tribute systems always fail"
+   ],
+   "answer": 1,
+   "explain": "Pisa rose against Florence after a century of servitude — Machiavelli's evidence that the memory of freedom does not decay on any schedule a conqueror can wait out.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why is a city accustomed to living under a prince so much easier to hold than a free city, once the old prince's line is extinct?",
+   "choices": [
+    "Its people are poorer",
+    "Being used to obedience and having no prince left, its citizens have no banner for revolt and can agree in obeying the new ruler",
+    "Its walls are weaker",
+    "It has no laws of its own"
+   ],
+   "answer": 1,
+   "explain": "This is the contrast that organises Chapters III–V: subjects of a prince, deprived of their line, settle; citizens of a republic carry their lost state inside them forever.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why does Machiavelli say there is 'greater life, greater hatred, and more desire for vengeance' in republics?",
+   "choices": [
+    "Republics are richer and can hire armies",
+    "Freedom gives every citizen a share in the lost state, so the injury of conquest is felt by all and avenged by all",
+    "Republics have better historians",
+    "Princes are usually foreigners"
+   ],
+   "answer": 1,
+   "explain": "In a principality, conquest injures a court; in a republic, it injures a whole people's way of life. That is why the same conquest that settles quietly in one place burns for generations in another.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why does residing personally in a conquered free city count as one of the only two sure courses?",
+   "choices": [
+    "The prince can collect taxes in person",
+    "His presence, like destruction, removes the space in which the old order can reorganise against him",
+    "Citizens enjoy royal pageantry",
+    "It prevents other princes from visiting"
+   ],
+   "answer": 1,
+   "explain": "Destruction removes the city; residence removes the opportunity. Half-measures — tribute and friendly oligarchies — leave both the city and the opportunity intact.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "How does Chapter V complete the argument begun in Chapter III?",
+   "choices": [
+    "It repeats that colonies are cheap",
+    "Chapter III treated annexed provinces generally; Chapter V isolates the special, hardest case — cities that were free — where ordinary rules fail",
+    "It changes the subject to religion",
+    "It praises Sparta over Rome"
+   ],
+   "answer": 1,
+   "explain": "The sequence is deliberate: hereditary states, mixed provinces, kinds of government, and finally the free city — the one acquisition whose own past is an active enemy.",
+   "quote": "",
+   "anchor": "Chapter V",
+   "part": 4
+  },
+  {
+   "q": "Why does Machiavelli treat the great founders — Moses, Cyrus, Romulus, Theseus — as the highest examples for a new prince?",
+   "choices": [
+    "They were all kings by birth",
+    "They owed their states to their own ability and arms, and least of all to fortune",
+    "They never lost a battle",
+    "They were all Italians"
+   ],
+   "answer": 1,
+   "explain": "Chapter VI is Chapter I's 'own arms and ability' made flesh: men who became princes by virtù, and whose foundations therefore lasted.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why does Machiavelli include Moses, though Moses was the executor of God's commands?",
+   "choices": [
+    "To flatter the Pope",
+    "Because Moses is still to be admired for the grace that made him worthy to speak with God, and his case shows what opportunity requires",
+    "Because Moses conquered Egypt",
+    "Because Moses wrote his own laws unaided"
+   ],
+   "answer": 1,
+   "explain": "He sets Moses's divine guidance respectfully aside and still finds the pattern: a people enslaved and oppressed — matter ready for a founder's form.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "What, in Machiavelli's analysis, did fortune contribute to the founders' success?",
+   "choices": [
+    "Armies and treasure",
+    "Nothing at all",
+    "Opportunity — the raw material into which their ability could introduce a form",
+    "Victory in their first battles"
+   ],
+   "answer": 2,
+   "explain": "Fortune gave the occasion only: Israel enslaved, the Persians restless under the Medes, the Athenians scattered. Without that matter, their virtù would have had nothing to work on — and without virtù, the occasion would have passed unused.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Which founder found his opportunity in a people dissatisfied with the rule of the Medes?",
+   "choices": [
+    "Romulus",
+    "Theseus",
+    "Cyrus",
+    "Moses"
+   ],
+   "answer": 2,
+   "explain": "Cyrus found the Persians discontented under Median empire and the Medes grown soft by long peace — opportunity and ability meeting, as with Moses in Egypt and Theseus among the dispersed Athenians.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why do armed prophets succeed, Machiavelli says, while unarmed ones fail?",
+   "choices": [
+    "Because prophets are always popular at first",
+    "Because the nature of peoples is variable: easy to persuade, hard to keep persuaded — so a founder must be able to compel belief when it cools",
+    "Because religion requires armies",
+    "Because unarmed prophets lack intelligence"
+   ],
+   "answer": 1,
+   "explain": "Moses, Cyrus, Theseus, and Romulus could enforce their orders when faith wavered. Persuasion opens the door; only arms keep a new order standing once enthusiasm fades.",
+   "quote": "All armed prophets have conquered, and the unarmed ones have been destroyed.",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Who is Machiavelli's example of the unarmed prophet who was ruined?",
+   "choices": [
+    "Savonarola",
+    "Agathocles",
+    "Oliverotto",
+    "Hiero"
+   ],
+   "answer": 0,
+   "explain": "Savonarola's new order in Florence collapsed the moment the multitude ceased to believe, and he had no means to hold the wavering or compel the unbelieving.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why is introducing a new order of things, Machiavelli warns, the most dangerous and doubtful undertaking?",
+   "choices": [
+    "New laws are expensive to print",
+    "The innovator makes enemies of everyone who prospered under the old order, and only lukewarm defenders of those who might prosper under the new",
+    "Subjects dislike all change equally",
+    "Neighbouring princes always intervene"
+   ],
+   "answer": 1,
+   "explain": "The losers fight with the passion of men defending real gains; the gainers defend doubtfully, from fear of the laws' enemies and from men's natural incredulity toward things untried.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why are the prospective beneficiaries of a new order only lukewarm in its defence?",
+   "choices": [
+    "They are cowards by nature",
+    "Partly fear of their adversaries, partly disbelief — men do not truly believe in new things until they have long experience of them",
+    "They expect the founder to do everything",
+    "They are secretly bribed by the old order"
+   ],
+   "answer": 1,
+   "explain": "This asymmetry — zealous enemies, tepid friends — is why a founder must depend on himself and on force, not on the gratitude of those he liberates.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "What did Hiero of Syracuse do on becoming prince that Machiavelli praises?",
+   "choices": [
+    "He built a fleet and conquered Sicily",
+    "He abolished the old army and created a new one, abandoned old friendships and formed new ones, building foundations of his own",
+    "He divided his state among his sons",
+    "He made Syracuse a republic again"
+   ],
+   "answer": 1,
+   "explain": "Hiero, raised from private life, methodically replaced everything borrowed with things of his own — soldiers and alliances alike — so his power stood on foundations he had laid himself.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why do princes of the founders' kind have great difficulty in rising but little in maintaining themselves once established?",
+   "choices": [
+    "Because old age brings wisdom",
+    "Because all their dangers lie in the founding itself; once the new order is set and rivals extinguished, they are honoured and secure",
+    "Because subjects forget quickly",
+    "Because fortune tires of opposing them"
+   ],
+   "answer": 1,
+   "explain": "The pattern reverses Chapter VII's fortune-princes in advance: virtù pays its costs up front, in the founding, and then rests — fortune pays nothing up front and everything later.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why must an innovator be able to depend on himself rather than on entreaties?",
+   "choices": [
+    "Entreaties are undignified",
+    "Those who can compel succeed; those who must beg their way are ruined when support wavers",
+    "Prayer offends the people",
+    "Allies always arrive too late"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli's cold summary of the founders' lesson: men who rose by their own strength could force the issue; suppliants, however gifted, fell with the first defection.",
+   "quote": "",
+   "anchor": "Chapter VI",
+   "part": 5
+  },
+  {
+   "q": "Why do states acquired by fortune alone rise quickly but fail to last, in Machiavelli's image?",
+   "choices": [
+    "Their rulers are always young",
+    "Like things that spring up rapidly in nature, they have neither roots nor branches, and the first adverse weather destroys them",
+    "Their subjects are ungrateful",
+    "Fortune deliberately betrays her favourites"
+   ],
+   "answer": 1,
+   "explain": "A prince handed a state has had no chance to lay foundations. Unless he is a man of great ability who builds them after the gift, the first storm tears the plant up.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "How does Francesco Sforza's rise contrast with Cesare Borgia's?",
+   "choices": [
+    "Sforza was elected; Borgia was hereditary",
+    "Sforza, a private citizen, became Duke of Milan by his own arms and ability; Borgia became a prince by his father's fortune",
+    "Sforza used only diplomacy; Borgia used only armies",
+    "Sforza failed; Borgia succeeded"
+   ],
+   "answer": 1,
+   "explain": "The chapter's two poles: Sforza toiled and kept Milan; Borgia received the Romagna from Pope Alexander's fortune and had to manufacture foundations under a gift he had not earned.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "Why does Machiavelli say he cannot give a better example to a new prince than Borgia's actions, even though Borgia fell?",
+   "choices": [
+    "Because Borgia was Italian",
+    "Because Borgia did everything a prudent man should do to root himself in a state given him by fortune; his fall came from fortune's extraordinary malignity, not his error",
+    "Because Borgia never lost a battle",
+    "Because Borgia founded a dynasty"
+   ],
+   "answer": 1,
+   "explain": "The judgment is startling and deliberate: the model new prince is a failure — because his failure proves the limits of even perfect prudence against fortune, not any defect in the prudence.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "What were Borgia's first concerns on taking the Romagna?",
+   "choices": [
+    "Building churches and palaces",
+    "Weakening the Orsini and Colonna factions and winning over their followers and the Roman nobility",
+    "Raising taxes and coining money",
+    "Marrying into the French royal house"
+   ],
+   "answer": 1,
+   "explain": "The Romagna was full of petty lords and the great Roman baronial parties. Borgia bought, pensioned, and divided his way through their followings before striking at the lords themselves.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "Why did Borgia appoint Remirro de Orco, a cruel and ready man, over the Romagna?",
+   "choices": [
+    "Remirro was his brother-in-law",
+    "The province was full of robberies and disorder, and only a swift, severe hand could reduce it to peace and obedience",
+    "To frighten the French",
+    "Remirro had conquered it himself"
+   ],
+   "answer": 1,
+   "explain": "Remirro's rigour did in short time what no gentle government could: the Romagna became peaceful and united. The cruelty was instrumental — which set up Borgia's next problem, the hatred it had earned.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "Why did Borgia then have Remirro cut in two pieces and displayed in the piazza at Cesena?",
+   "choices": [
+    "Remirro had plotted against him",
+    "To show the people that the cruelties were the minister's, not his own will — purging their hatred and leaving them satisfied and stupefied",
+    "As a warning to France",
+    "Because Remirro demanded more pay"
+   ],
+   "answer": 1,
+   "explain": "The spectacle did double work: it gratified the people's resentment and distanced Borgia from it. The minister absorbed the odium of the severity Borgia had ordered.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "What four preparations had Borgia made, before Alexander's death, to secure himself against the future?",
+   "choices": [
+    "Fortresses, treasure, a French alliance, and a will",
+    "Extinguishing the lines of the lords he had despoiled, winning the Roman gentlemen, gaining control of the College of Cardinals, and acquiring enough power to withstand a first attack",
+    "An army of Germans, a fleet, hostages, and a marriage",
+    "Retiring to Spain, bribing the cardinals, disarming Rome, and freeing the Romagna"
+   ],
+   "answer": 1,
+   "explain": "The checklist shows a man converting borrowed power into his own on every front at once — military, aristocratic, and ecclesiastical. Three and a half of the four were complete when Alexander died.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "Why did Borgia fall despite those preparations?",
+   "choices": [
+    "His army mutinied",
+    "At the very moment of his father's death he was himself gravely ill and near death, so he could not execute his plans",
+    "The Romagna rose in revolt",
+    "France invaded Italy again"
+   ],
+   "answer": 1,
+   "explain": "Two deaths were scheduled for one night, and one of them was nearly his own. Machiavelli calls it an extraordinary and extreme malignity of fortune — the one contingency Borgia admitted he had not foreseen.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "What was Borgia's single real error, in Machiavelli's judgment?",
+   "choices": [
+    "Trusting Remirro too long",
+    "Consenting to the election of Pope Julius II, a cardinal he had injured and who had cause to fear him",
+    "Spending too much on his court",
+    "Refusing the French alliance"
+   ],
+   "answer": 1,
+   "explain": "In creating the new pope he broke his own rule. Julius, the former Cardinal of San Pietro in Vincoli, had fled Borgia and feared him — and as pope he set about Borgia's ruin.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "What general rule about creating great men does Machiavelli draw from Borgia's error?",
+   "choices": [
+    "Never promote a soldier",
+    "A prince should never make great a man he has injured, or one who, once great, must fear him",
+    "Always choose the eldest cardinal",
+    "Never allow an election while you are ill"
+   ],
+   "answer": 1,
+   "explain": "Men revenge themselves for light injuries, and a man who has been wronged or lives in fear of you will use new power against you. Borgia's illness explains his weakness, not the choice's wisdom.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "Why does Machiavelli contrast Borgia's fall with the fortune-princes who collapse at the first difficulty?",
+   "choices": [
+    "Borgia was luckier than they",
+    "Borgia laid real foundations and foresaw every danger except his own simultaneous illness; ordinary fortune-princes lay none and are exposed to everything",
+    "Borgia had a larger state",
+    "Borgia's enemies were weaker"
+   ],
+   "answer": 1,
+   "explain": "The chapter's lesson is double: fortune's gifts are insecure by nature, and yet the gap between Borgia and a merely lucky prince is the whole science of foundations.",
+   "quote": "",
+   "anchor": "Chapter VII",
+   "part": 6
+  },
+  {
+   "q": "What are the two remaining ways of becoming a prince that Chapter VIII adds to those already treated?",
+   "choices": [
+    "Election and inheritance",
+    "Wickedness — nefarious and criminal means — and the favour of one's fellow citizens",
+    "Purchase and marriage",
+    "Conquest and treaty"
+   ],
+   "answer": 1,
+   "explain": "After virtù and fortune comes the dark third road: men who rise by crime, and — treated next chapter — men raised by their fellow citizens' favour.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "Who was Agathocles, and from what origin did he rise?",
+   "choices": [
+    "A Roman senator who seized Syracuse",
+    "A Sicilian, the son of a potter, who rose through the ranks of the army to become king of Syracuse",
+    "A Carthaginian general",
+    "A priest of Syracuse"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli stresses the baseness of the start — a potter's son, living a life of crime at every stage — to sharpen the question of what his success does and does not prove.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "How did Agathocles make himself prince of Syracuse?",
+   "choices": [
+    "He won a popular election",
+    "He assembled the senate and people as if to deliberate, and at a signal his soldiers killed all the senators and richest citizens",
+    "He poisoned the king",
+    "He bought the city from Carthage"
+   ],
+   "answer": 1,
+   "explain": "The massacre was a single stroke, prepared in secret with the military chiefs of the Carthaginian alliance — the whole ruling class removed in one morning, leaving no one to organise resistance.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "How did Oliverotto of Fermo seize his city?",
+   "choices": [
+    "By bribing the garrison",
+    "He invited his uncle Giovanni Fogliani and Fermo's leading citizens to a banquet and had them murdered, then rode through the city and besieged the magistrates in the palace",
+    "By winning a siege",
+    "By marrying the ruler's daughter"
+   ],
+   "answer": 1,
+   "explain": "Raised and educated by the uncle he murdered, Oliverotto used hospitality as the trap — a private, Agathoclean stroke that made him prince in a day.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "Why does Oliverotto's end matter to the argument of Chapter VIII?",
+   "choices": [
+    "He repented and abdicated",
+    "Within a year Borgia strangled him at Sinigaglia — crime unbacked by lasting foundations meets a greater criminal",
+    "He was killed by his own soldiers",
+    "He died of plague"
+   ],
+   "answer": 1,
+   "explain": "Oliverotto held Fermo only a year. His fall, engineered by the very Borgia of Chapter VII, shows a seizure without Agathocles' subsequent statecraft is a loan, not a possession.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "What does Machiavelli mean by cruelties 'well used'?",
+   "choices": [
+    "Cruelties approved by the Church",
+    "Those done at a stroke, from the necessity of securing oneself, then not persisted in but converted to the subjects' benefit",
+    "Cruelties done by ministers rather than princes",
+    "Cruelties done only in wartime"
+   ],
+   "answer": 1,
+   "explain": "Well-used cruelty is a single, necessary dose at the founding, after which the prince governs so that subjects daily feel benefits instead. Its defining feature is that it ends.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "What are cruelties 'badly used'?",
+   "choices": [
+    "Those done too quickly",
+    "Those which, though few at first, grow and multiply with time instead of disappearing",
+    "Those done in public",
+    "Those done against foreigners"
+   ],
+   "answer": 1,
+   "explain": "Badly used cruelty teaches subjects to expect more of it; fear compounds instead of fading, and the prince must forever keep his knife in hand.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "Why should injuries be done all at once, and benefits given little by little?",
+   "choices": [
+    "Because treasuries cannot afford benefits in bulk",
+    "Injuries done together are tasted less and offend less; benefits dripped out are savoured and remembered longer",
+    "Because subjects have short memories for pain only",
+    "Because the Church teaches gradual charity"
+   ],
+   "answer": 1,
+   "explain": "It is a psychology of dosage: compress the pain into one moment that recedes, and stretch the pleasure so gratitude is continually renewed.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "Why could Agathocles hold Syracuse securely despite his crimes, when other cruel princes cannot?",
+   "choices": [
+    "His subjects were unusually timid",
+    "His cruelty was committed once, at the stroke, and afterwards he defended the state brilliantly against Carthage and kept his subjects' standing",
+    "He executed everyone who might object",
+    "Carthage protected him"
+   ],
+   "answer": 1,
+   "explain": "Agathocles fits the 'well used' pattern: one necessary massacre, then able government and heroic defence. The crime opened the door; it was not his manner of ruling.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "Why must a prince who seizes a state decide on all his cruelties at the outset?",
+   "choices": [
+    "Because later he will be too busy",
+    "Because cruelties improvised later look like habit and tyranny, while a single founding stroke can be attributed to necessity — and he must not have to renew injuries daily",
+    "Because the law allows crimes only in the first year",
+    "Because his soldiers expect it"
+   ],
+   "answer": 1,
+   "explain": "A prince who must injure afresh every day can never settle his subjects or be trusted by them. The chapter's rule is as much about the prince's future freedom as the victims' fate.",
+   "quote": "",
+   "anchor": "Chapter VIII",
+   "part": 7
+  },
+  {
+   "q": "What defines a civil principality?",
+   "choices": [
+    "A state governed by its laws rather than a prince",
+    "A private citizen made prince by the favour of his fellow citizens, neither by crime nor by intolerable violence",
+    "A republic with a strong executive",
+    "A principality shared between two brothers"
+   ],
+   "answer": 1,
+   "explain": "The civil prince rises neither by virtù alone nor by crime, but by his city's favour, with an astuteness backed by fortune — the second of the two roads announced in Chapter VIII.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "What two opposing 'humours' does Machiavelli find in every city?",
+   "choices": [
+    "The clergy and the laity",
+    "The people, who desire not to be commanded or oppressed, and the great, who desire to command and oppress",
+    "Merchants and soldiers",
+    "Old families and new men"
+   ],
+   "answer": 1,
+   "explain": "This is the engine of the chapter and of Machiavelli's politics generally: the great want to dominate; the people want only not to be dominated. Every civil outcome is a product of their collision.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "What three results can the clash between the people and the great produce?",
+   "choices": [
+    "War, peace, or tribute",
+    "Principality, liberty, or anarchy (licence)",
+    "Empire, republic, or federation",
+    "Prosperity, decline, or stagnation"
+   ],
+   "answer": 1,
+   "explain": "When one humour gets the upper hand with a leader, a principality results; when they balance or resist, liberty; when neither can master the other, licence and disorder.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "Why is a prince founded by the great harder to maintain than one founded by the people?",
+   "choices": [
+    "The great are richer and can hire armies",
+    "He is surrounded by men who consider themselves his equals, whom he can neither command nor manage as he wishes",
+    "The great always conspire on principle",
+    "The people pay taxes more willingly"
+   ],
+   "answer": 1,
+   "explain": "A nobles' prince is a first among proud equals who helped make him and expect repayment in autonomy. A people's prince stands alone at the top, with no rival claims around him.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "Why does Machiavelli judge the people's aim 'more honest' than the great's?",
+   "choices": [
+    "The people are more religious",
+    "The people wish only not to be oppressed, while the great wish to oppress — a prince can satisfy the first without injuring anyone",
+    "The people are more numerous",
+    "The people never rebel"
+   ],
+   "answer": 1,
+   "explain": "A defensive desire can be met honourably; an appetite for domination cannot. Hence a prince can keep faith with the people's end of the bargain in a way he never can with the nobles'.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "Why can a prince never be secure against a hostile people, though he can against hostile nobles?",
+   "choices": [
+    "The people control the food supply",
+    "The people are too many — the worst a hostile people does is abandon him, which in adversity is fatal — while the nobles are few and can be watched, punished, or ruined",
+    "Nobles are bound by honour",
+    "The people elect the prince"
+   ],
+   "answer": 1,
+   "explain": "Numbers decide it. A prince can make and unmake individual nobles, but against the multitude he has no instrument — and in a crisis their mere desertion destroys him.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "What should a prince who came to power through the nobles do first?",
+   "choices": [
+    "Exile the people's leaders",
+    "Win the people to himself before anything else, which is easy if he takes them under his protection",
+    "Double the nobles' privileges",
+    "Hold a coronation festival"
+   ],
+   "answer": 1,
+   "explain": "Since the nobles' support is the weaker foundation, the chapter's practical command is conversion: secure the people, and the prince exchanges an unstable base for a solid one.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "What does the example of Nabis of Sparta prove?",
+   "choices": [
+    "That tyrants always fall",
+    "That a prince who has the people friendly can withstand any siege — Nabis held off all Greece and a victorious Roman army",
+    "That Sparta had the best walls in Greece",
+    "That nobles are useless in war"
+   ],
+   "answer": 1,
+   "explain": "Besieged by Rome at the height of its power, Nabis needed only to secure the people and a few of the great. Popular friendship is presented as a military asset, not a sentiment.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "Why must a prince arrange things so that his citizens always, in every circumstance, need the state and himself?",
+   "choices": [
+    "To keep taxes flowing",
+    "Because then they will always be faithful — dependence in good times and bad is the only permanent foundation on the people",
+    "To prevent emigration",
+    "Because citizens are naturally lazy"
+   ],
+   "answer": 1,
+   "explain": "Fair-weather friendship is bought cheap by everyone. The civil prince's art is to make his usefulness structural, so loyalty survives the adversity in which purchased loyalty evaporates.",
+   "quote": "",
+   "anchor": "Chapter IX",
+   "part": 8
+  },
+  {
+   "q": "What is the single criterion by which Chapter X measures the strength of a principality?",
+   "choices": [
+    "The size of its treasury",
+    "Whether the prince can maintain himself by his own resources — putting a properly equipped army into the field — or must always shelter behind walls and depend on others",
+    "The number of its fortresses",
+    "The antiquity of its ruling house"
+   ],
+   "answer": 1,
+   "explain": "All the chapter's advice sorts princes by this one line: those who can meet an enemy in open battle, and those who must retire into their towns and defend them.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "What must a prince be able to do to count as self-sufficient?",
+   "choices": [
+    "Pay double wages to mercenaries",
+    "Raise and sustain an army from his own men and resources sufficient to give battle to any who assail him",
+    "Call on the Pope for aid",
+    "Feed his capital for a month"
+   ],
+   "answer": 1,
+   "explain": "Self-sufficiency is defined militarily and from one's own substance — the same 'own arms' doctrine of Chapters I and VI, now used as a measuring rod for states.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "What course remains for the prince who cannot meet an enemy in the field?",
+   "choices": [
+    "Surrender the countryside and buy peace",
+    "Fortify his town strongly, provision it, and take no heed of the surrounding country",
+    "Hire auxiliaries at any price",
+    "Abandon the capital and fight as a guerrilla"
+   ],
+   "answer": 1,
+   "explain": "The second-best prince concentrates everything on the defended town: walls, stores, and the people's loyalty, accepting the loss of the countryside as the price of survival.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "What stores do the free cities of Germany keep in public hands, in Machiavelli's admiring account?",
+   "choices": [
+    "Gold for bribing besiegers",
+    "A full year's provision of food, drink, and fuel, with work materials to keep the commons employed",
+    "Powder only",
+    "Relics and church treasure"
+   ],
+   "answer": 1,
+   "explain": "The German cities are the chapter's working model: deep magazines remove hunger as a besieger's weapon, and public stocks of raw materials let the populace earn its living through a long siege.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "Why do the German cities keep materials on hand to employ the commons during a siege?",
+   "choices": [
+    "To build siege engines",
+    "So the people can be kept at work, at small cost to the public, on the trades that are the city's life — preventing the idleness and want that breed surrender",
+    "To pay soldiers in kind",
+    "To trade with the besieger"
+   ],
+   "answer": 1,
+   "explain": "A siege is lost politically before it is lost militarily. Employment and food keep the multitude content, and contented subjects are the real wall.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "Why will a well-fortified town whose prince is not hated rarely be attacked at all?",
+   "choices": [
+    "Attackers fear German artillery in particular",
+    "Men are never eager for enterprises they see to be difficult, and a siege of a prepared, loyal town promises a long, fruitless labour",
+    "International law protects free cities",
+    "Besiegers prefer open battle for glory"
+   ],
+   "answer": 1,
+   "explain": "Deterrence by visible difficulty: the enemy calculates the siege's length and the defenders' spirit, and usually decides the prize is not worth the season it would consume.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "Why does the prince's not being hated matter as much as his walls during a siege?",
+   "choices": [
+    "Hated princes pay more for supplies",
+    "A hated prince faces enemies inside and outside at once; a loved one can animate his people to endure until the besieger tires",
+    "The people maintain the walls themselves",
+    "Hatred weakens fortifications"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli closes the chapter on the human factor: after the enemy has burned the countryside, a prince with his people's goodwill can keep hope alive — and besiegers, short of supplies themselves, rarely stay.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "Why should a besieged prince not despair when the enemy ravages and burns the countryside around his town?",
+   "choices": [
+    "The countryside is worthless anyway",
+    "The damage comes early, before subjects' minds cool toward him, and the enemy — having done his worst — will in time be forced to raise the siege",
+    "Insurance from allies will repay it",
+    "His subjects will blame the enemy's gods"
+   ],
+   "answer": 1,
+   "explain": "Timing consoles: devastation happens while loyalty is still warm from the attack's injustice, and a besieger who cannot take the town quickly consumes his own supplies and leaves.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "How do the German cities stay free despite having little territory and obeying the Emperor only as they please?",
+   "choices": [
+    "They are protected by mountains",
+    "They are strongly fortified, well provisioned, and their military orders are held in high account",
+    "The Emperor is too weak to notice them",
+    "They pay enormous tribute"
+   ],
+   "answer": 1,
+   "explain": "Smallness is no weakness when defence is complete. The cities show Chapter X's second class of state at its best — unable to take the field, yet practically unconquerable at home.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "How does Chapter X connect back to the book's earlier argument about a prince's foundations?",
+   "choices": [
+    "It contradicts Chapter III on colonies",
+    "It turns the question from acquiring to capacity: a state is strong in proportion as it depends on its own resources — men, stores, walls, and loyalty — rather than on others",
+    "It introduces taxation for the first time",
+    "It abandons the subject of armies"
+   ],
+   "answer": 1,
+   "explain": "Whether the resource is soldiers, food, or affection, the measure is the same one Chapter I announced: what is your own will bear weight; what is borrowed will not.",
+   "quote": "",
+   "anchor": "Chapter X",
+   "part": 9
+  },
+  {
+   "q": "Why do ecclesiastical principalities alone, Machiavelli says, possess states and not defend them, rule subjects and not govern them, yet lose nothing?",
+   "choices": [
+    "Because their subjects are unusually obedient by nature",
+    "Because they are sustained by the ancient ordinances of religion, which hold subjects in their allegiance regardless of how the prince lives or rules",
+    "Because neighbouring princes are all weaker",
+    "Because their territories are too small to covet"
+   ],
+   "answer": 1,
+   "explain": "Every other principality rests on the prince's arms or ability. These rest on religion itself — the one foundation a ruler can neither earn nor, once established, easily squander.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "Why are ecclesiastical principalities acquired by ability or fortune but maintained without either?",
+   "choices": [
+    "Because popes are elected, not hereditary",
+    "Because the religious ordinances that uphold them are so powerful that they keep their princes in place whatever their conduct",
+    "Because the Church forbids war against them",
+    "Because their revenues are the largest in Europe"
+   ],
+   "answer": 1,
+   "explain": "The anomaly is the point: in every other chapter, keeping requires what acquiring required. Here the institution carries the man, reversing the book's normal physics.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "Why does Machiavelli say he will not reason about ecclesiastical principalities in the usual way?",
+   "choices": [
+    "He fears excommunication",
+    "Because they are exalted and maintained by God, and it would be presumptuous and rash for man to discuss them",
+    "Because he lacks information about them",
+    "Because they are too unimportant"
+   ],
+   "answer": 1,
+   "explain": "The refusal is formal and a little ironic — he immediately proceeds to explain, in purely political terms, how the Church acquired its temporal power in Italy.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "Why was the Church's temporal power in Italy so small before Alexander VI?",
+   "choices": [
+    "The emperors confiscated its lands",
+    "Short pontificates — about ten years on average — meant no pope could root out the Roman barons or accumulate lasting gains against them",
+    "Italy was united against it",
+    "The popes disdained worldly power"
+   ],
+   "answer": 1,
+   "explain": "A pope reigned barely a decade: too short to crush the Orsini and Colonna, too short even to finish what a predecessor began. Institutional brevity kept the papacy weak.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "What role did the Orsini and Colonna factions play in the Church's weakness?",
+   "choices": [
+    "They financed the popes",
+    "Their continual quarrels and arms kept the popes in subjection and prevented any pope from consolidating temporal power",
+    "They elected every pope",
+    "They defended the Church against France"
+   ],
+   "answer": 1,
+   "explain": "Rome's baronial parties were a permanent internal check — the same factions Borgia, in Chapter VII, had to break before the Church's instrument could act in the Romagna.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "What did Alexander VI demonstrate about the papacy, according to Machiavelli?",
+   "choices": [
+    "That a pope should avoid all wars",
+    "How much a pope could do with money and with arms — working through his son, the Duke Valentino",
+    "That the Church should sell its Italian lands",
+    "That France would always protect Rome"
+   ],
+   "answer": 1,
+   "explain": "Alexander was the first pope to show the temporal sword's real length. Borgia's campaigns, treated as statecraft in Chapter VII, are here credited as the Church's turning point.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "Why does Julius II matter in this chapter's brief history?",
+   "choices": [
+    "He reformed the Church's doctrine",
+    "He found the Church great through Alexander's work and kept it in that position by his own vigorous policy",
+    "He was the first Italian pope",
+    "He abolished the Colonna"
+   ],
+   "answer": 1,
+   "explain": "Julius consolidated what Alexander began — the warrior pope whose election, Chapter VII showed, was Borgia's fatal mistake and whose energy made the papacy a great Italian power.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "What does Machiavelli say of Leo X, the reigning pope to whom the book is connected?",
+   "choices": [
+    "That he will lose the Church's gains",
+    "That he found the pontificate most powerful, and it is hoped he will make it greater and more venerable by his goodness and virtues, as others did by arms",
+    "That he should disband the Church's armies",
+    "That he is too young to matter"
+   ],
+   "answer": 1,
+   "explain": "The compliment closes the chapter's arc: Alexander and Julius raised the Church by money and arms; Leo, a Medici, is invited to crown the work by opposite means.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "Why did the Italian powers — Venice, Naples, Milan, Florence — hold the papacy in low esteem before Alexander's time?",
+   "choices": [
+    "Because popes were often foreigners",
+    "Because no pope had lived long enough, or had the means, to make the Church a temporal force they needed to reckon with",
+    "Because the Church had no territory at all",
+    "Because Italy was largely pagan"
+   ],
+   "answer": 1,
+   "explain": "Even a small Roman baron could defy a pope then. The chapter measures the Church's rise by the contempt that preceded it — power, as always in this book, is what others must calculate with.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "How does Chapter XI prepare the ground for the chapters on armies that follow?",
+   "choices": [
+    "It lists the Church's regiments",
+    "By showing that even the Church only became great in Italy when it acquired money and arms, it confirms the next topic: good arms as the foundation of every state",
+    "It does not connect at all",
+    "It argues religion replaces armies"
+   ],
+   "answer": 1,
+   "explain": "The exception proves the rule with precision: the one state exempt from needing a good prince still needed good arms to become great. Chapters XII–XIII take up arms directly.",
+   "quote": "",
+   "anchor": "Chapter XI",
+   "part": 10
+  },
+  {
+   "q": "What does Machiavelli name as the principal foundations of all states, new, old, or mixed?",
+   "choices": [
+    "Treasure and fortresses",
+    "Good laws and good arms",
+    "Religion and custom",
+    "Alliances and marriages"
+   ],
+   "answer": 1,
+   "explain": "The two are linked: there cannot be good laws where there are not good arms, and where there are good arms there must be good laws. The book now turns wholly to the arms half of the pair.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "What four kinds of troops does a prince use to defend his state, across Chapters XII and XIII?",
+   "choices": [
+    "Infantry, cavalry, artillery, and engineers",
+    "His own, mercenary, auxiliary, and mixed",
+    "Citizens, allies, subjects, and slaves",
+    "Professionals, militia, volunteers, and guards"
+   ],
+   "answer": 1,
+   "explain": "Chapter XII condemns the mercenary kind, Chapter XIII the auxiliary, and both build toward the conclusion that only a prince's own arms are a foundation at all.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "How does Machiavelli sum up mercenary soldiers?",
+   "choices": [
+    "Expensive but loyal",
+    "Disunited, ambitious, without discipline, unfaithful — brave among friends, cowardly before enemies",
+    "Excellent in defence, poor in attack",
+    "Reliable if paid on time"
+   ],
+   "answer": 1,
+   "explain": "Their trade is your money or your ruin: no love and no cause holds them in the field beyond a modest stipend, which is not motive enough to die for you.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "Why is a capable mercenary captain more dangerous to his employer than an incapable one?",
+   "choices": [
+    "He charges higher wages",
+    "The incapable one merely loses your battles; the capable one wins them and then aspires to his own greatness at your expense",
+    "Capable captains refuse orders",
+    "Incapable captains desert sooner"
+   ],
+   "answer": 1,
+   "explain": "The dilemma has no good horn: with a valiant condottiere you fear his ambition, with a cowardly one your own defeat. Francesco Sforza, hired by Milan, is the standing example of the first.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "What did Alexander VI mean, in the saying Machiavelli reports, about the French taking Italy 'with chalk'?",
+   "choices": [
+    "The French mapped Italy before invading",
+    "Charles VIII's men needed only chalk to mark the lodgings they would occupy — Italian mercenary resistance was that feeble",
+    "The French used chalk to signal their ships",
+    "Italian fortresses were built of soft stone"
+   ],
+   "answer": 1,
+   "explain": "An army whose advance party marks billets instead of fighting battles has met no real opponent. The gibe measures how completely mercenary Italy had disarmed herself in spirit.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "What lesson does Machiavelli draw from Carthage after the first Punic war?",
+   "choices": [
+    "Sea power decides wars",
+    "Even a state that bred great captains was nearly oppressed and destroyed by its own mercenary soldiers when the war ended",
+    "Mercenaries fight better abroad",
+    "Carthage should have hired Romans"
+   ],
+   "answer": 1,
+   "explain": "Hamilcar's veterans turned on their employer the moment peace came. If Carthage, with citizens commanding, barely escaped, states whose mercenaries are also foreign-led have no escape at all.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "Why did the Thebans' appointment of Philip of Macedon as their captain cost them their liberty?",
+   "choices": [
+    "Philip lost their war",
+    "Victory made their hired captain master of them — he took away their liberty once he had won their battles",
+    "Philip converted them to monarchy by law",
+    "The Thebans could not pay him"
+   ],
+   "answer": 1,
+   "explain": "The pattern of the capable captain: the employer wins the campaign and loses the state. Thebes hired the man who became its master.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "How does Francesco Sforza's career appear differently in Chapter XII than in Chapter VII?",
+   "choices": [
+    "It does not; the accounts are identical",
+    "Chapter VII praised his rise by his own ability; Chapter XII shows the same man, hired as Milan's captain against Venice, defeating his employers and making himself their duke",
+    "Chapter XII denies he ever ruled Milan",
+    "Chapter XII blames his sons instead"
+   ],
+   "answer": 1,
+   "explain": "Both views are true and both are the lesson: Sforza's virtù made him a model founder and, from Milan's side of the contract, the textbook mercenary catastrophe.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "What did Venice do about its mercenary captain Carmagnola, and why?",
+   "choices": [
+    "Made him doge, to bind his loyalty",
+    "Seeing him slacken in war once his reputation was made, the Venetians felt compelled to execute him to be rid of him",
+    "Sent him to fight the Turks",
+    "Bought his contract out"
+   ],
+   "answer": 1,
+   "explain": "Venice's dilemma in one life: a victorious captain becomes a danger, a slackening one a liability, and the state ends by cutting off the head it hired. Mercenary service corrupts every outcome.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "Why, at root, will mercenaries not stand and die for an employer?",
+   "choices": [
+    "They are forbidden by contract",
+    "They have no love for him and no reason to keep the field except a slight stipend — too small a cause for a man to die for",
+    "They lack training",
+    "They are always outnumbered"
+   ],
+   "answer": 1,
+   "explain": "This is the chapter's deepest cut, and it is psychological, not technical: arms follow affection and interest. A wage buys presence; it cannot buy the willingness to be killed.",
+   "quote": "",
+   "anchor": "Chapter XII",
+   "part": 11
+  },
+  {
+   "q": "What are auxiliary troops, and why does Machiavelli call them even more dangerous than mercenaries?",
+   "choices": [
+    "Troops lent by a monastery; they may refuse to fight on holy days",
+    "An ally's whole army sent to your aid: united, disciplined, and obedient — to another prince, so victory makes you their master's prisoner",
+    "Foreign volunteers; they are unreliable in retreat",
+    "Troops hired for a single battle; they leave too soon"
+   ],
+   "answer": 1,
+   "explain": "Mercenaries at least are disunited and slow to harm you. Auxiliaries arrive as one body under another's command: if they lose, you are ruined; if they win, you are captured by your deliverer.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "What example does Machiavelli give of a ruler ruined by calling in auxiliaries?",
+   "choices": [
+    "The King of Naples and the Swiss",
+    "The Emperor of Constantinople, who brought ten thousand Turks into Greece to defend him and could not make them leave after the war",
+    "Florence and the French",
+    "Venice and the Germans"
+   ],
+   "answer": 1,
+   "explain": "The Turks, invited as defenders, stayed as masters — the auxiliary problem in its purest form, since a united foreign army inside your country answers to its own lord.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "Why was Pope Julius II's use of Spanish auxiliaries against Ferrara a near-disaster rather than a refutation of the rule?",
+   "choices": [
+    "The Spaniards refused to march",
+    "His auxiliaries were routed at Ravenna and he was saved only by an unexpected third party — the Swiss descending on the French",
+    "Ferrara surrendered immediately",
+    "Spain annexed Ferrara"
+   ],
+   "answer": 1,
+   "explain": "Julius was rescued by luck, not by the wisdom of his choice. Machiavelli insists the episode confirms the rule: borrowed arms failed him, and fortune, not his auxiliaries, preserved him.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "What progression in Borgia's armies does Chapter XIII trace, and what does it show?",
+   "choices": [
+    "He moved from his own troops to mercenaries as he grew richer",
+    "He began with French auxiliaries, shifted to Orsini and Colonna mercenaries when the French proved unreliable, then destroyed those and built arms of his own",
+    "He never changed his forces",
+    "He disbanded his army entirely"
+   ],
+   "answer": 1,
+   "explain": "Borgia's military education recapitulates both chapters: each borrowed instrument was tested, found faithless, and discarded, until his reputation rose precisely when his arms became his own.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "Why does Machiavelli tell the story of David refusing Saul's armour?",
+   "choices": [
+    "To praise slings as weapons",
+    "Borrowed arms either fall off your back, weigh you down, or bind you tight — a prince must fight with his own, as David fought with his sling and knife",
+    "To show kings should not lend armour",
+    "To prove David was a prophet"
+   ],
+   "answer": 1,
+   "explain": "The scriptural image carries the whole doctrine: another's equipment does not fit, and a man earns no honour winning in it. David's refusal is the prince's refusal of auxiliaries.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "How did Hiero of Syracuse rid himself of his mercenaries, and why does Machiavelli approve?",
+   "choices": [
+    "He paid them off and exiled them",
+    "Seeing them useless in peace and dangerous in war, he led them out against the enemy and let them be cut to pieces, then built his own army",
+    "He converted them into farmers",
+    "He sent them to Carthage"
+   ],
+   "answer": 1,
+   "explain": "Hiero's ruthlessness repeats his Chapter VI portrait: a founder clearing borrowed foundations. Machiavelli cites it as the act of a man who understood mercenaries could neither be trusted nor reformed.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "What contrast does Machiavelli draw between Charles VII and Louis XI of France?",
+   "choices": [
+    "Charles conquered England; Louis lost it",
+    "Charles, having freed France by his own arms, created permanent French forces; Louis abolished the French infantry and took Swiss into pay, beginning France's dependence",
+    "Charles hired Swiss; Louis dismissed them",
+    "Charles trusted auxiliaries; Louis trusted no one"
+   ],
+   "answer": 1,
+   "explain": "One reign founded national arms, the next unmade them — and Machiavelli traces France's later dangers in Italy to Louis's economy, which taught French armies to lean on Swiss infantry.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "How do mixed troops — a prince's own combined with mercenaries or auxiliaries — rank in Machiavelli's judgement?",
+   "choices": [
+    "They are the best of all",
+    "Much better than wholly mercenary or auxiliary forces, but far inferior to troops entirely one's own",
+    "Worse than pure mercenaries",
+    "Equal to one's own in every way"
+   ],
+   "answer": 1,
+   "explain": "The ranking is a ladder down from self-reliance: own arms, then mixed, then the borrowed kinds. Borgia's mixed force of his own men and French was serviceable — but his standing rose when it became his own.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "Why would a prudent prince, in Machiavelli's maxim, rather lose with his own troops than win with another's?",
+   "choices": [
+    "Because defeat is glorious",
+    "Because a victory won by foreign arms is no true victory — it makes him the debtor and prisoner of the arms that won it",
+    "Because his own troops are cheaper to replace",
+    "Because foreign troops demand triumphal honours"
+   ],
+   "answer": 1,
+   "explain": "The maxim prices independence above outcomes. Losing with your own leaves you a prince with an army; winning with another's leaves you a client with a master.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "What is the conclusion of Chapter XIII about a prince without his own arms?",
+   "choices": [
+    "He should rely on fortresses instead",
+    "No principality is secure without them; such a prince is wholly dependent on fortune, having no ability that can be relied on in adversity",
+    "He can compensate with diplomacy",
+    "He is safe if his neighbours are weak"
+   ],
+   "answer": 1,
+   "explain": "The arms section closes where Chapter I began: fortune rules wherever virtù has no instrument. Own arms are the form virtù takes in war, and there is no substitute for them.",
+   "quote": "",
+   "anchor": "Chapter XIII",
+   "part": 12
+  },
+  {
+   "q": "What does Machiavelli say ought to be a prince's only aim, thought, and study?",
+   "choices": [
+    "War, and its rules and discipline",
+    "The administration of justice in his courts",
+    "The accumulation of treasure for the state",
+    "The study of philosophy and letters"
+   ],
+   "answer": 0,
+   "explain": "The chapter opens with this claim: a prince should take up nothing else for his study but war and its organisation, because that art is the one expected of rulers.",
+   "quote": "A prince ought to have no other aim or thought",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "Why, according to Machiavelli, have princes who thought more of their ease and luxuries than of arms lost their states?",
+   "choices": [
+    "Because luxury emptied their treasuries and forced ruinous taxes",
+    "Because neglecting arms is the first cause of a prince's fall, leaving him dependent and despised",
+    "Because their subjects rebelled against court extravagance",
+    "Because fortune always punishes pleasure in the end"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli's reasoning is military, not moral: mastering the art of war is how states are acquired, and neglecting it is the first cause of losing them.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "What double lesson does Francesco Sforza and his family provide in this chapter?",
+   "choices": [
+    "He lost Milan by trusting mercenaries, and his sons recovered it by building fortresses",
+    "He built the strongest fortress in Italy, and his sons neglected its upkeep",
+    "He rose from private citizen to Duke of Milan by being armed, while his sons, avoiding the hardships of arms, fell back to private life",
+    "He won Milan through liberality, and his sons lost it through meanness"
+   ],
+   "answer": 2,
+   "explain": "Sforza is the positive and negative example in one family: skill in arms raised him, and his descendants' dislike of military hardship undid them.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "How did Philopoemen, prince of the Achaeans, spend his time in seasons of peace?",
+   "choices": [
+    "Hunting and feasting with his captains",
+    "Writing treatises on agriculture and law",
+    "Fortifying the cities of the league",
+    "Walking the countryside with friends, discussing how a battle could be fought on that ground"
+   ],
+   "answer": 3,
+   "explain": "Even in peacetime Philopoemen never let his mind rest from war: on country walks he would stop and work through hypothetical engagements with his companions.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "Why does Machiavelli recommend that a prince go hunting?",
+   "choices": [
+    "To keep his body hardened to hardship and to learn the nature of the localities he may have to fight over",
+    "To impress foreign ambassadors with his vigour",
+    "To provision his court without burdening the people",
+    "To display liberality to the nobles of his court"
+   ],
+   "answer": 0,
+   "explain": "Hunting serves two military purposes: it inures the body to hardship, and it teaches how mountains rise, valleys open out, and rivers and marshes lie — knowledge needed to encamp, march, and engage an enemy.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "What does Machiavelli say about the knowledge of terrain gained in one province?",
+   "choices": [
+    "It is useless elsewhere, since every province is different",
+    "It must be supplemented by hiring foreign guides in each new country",
+    "It transfers, because provinces have a general resemblance in their mountains, valleys, plains, rivers, and marshes",
+    "It matters only for defence, never for attack"
+   ],
+   "answer": 2,
+   "explain": "A prince who understands the country he knows can readily understand new countries, because the features of terrain resemble one another everywhere.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "Machiavelli says Scipio's victories and reputation were credited to his imitating which earlier figure?",
+   "choices": [
+    "Alexander the Great",
+    "Cyrus, as Xenophon describes him",
+    "Achilles",
+    "Hannibal"
+   ],
+   "answer": 1,
+   "explain": "The chapter gives a chain of imitation: Alexander imitated Achilles, Caesar imitated Alexander, and Scipio modelled himself on Cyrus — a prince should likewise study and copy a celebrated model.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "What reading does Machiavelli prescribe for a prince, and what should he look for in it?",
+   "choices": [
+    "The poets, to learn how to move men's hearts",
+    "The laws of Rome, to learn how to frame his own",
+    "Scripture, to learn humility and patience",
+    "Histories, studying how great men conducted themselves in war and examining the causes of their victories and defeats"
+   ],
+   "answer": 3,
+   "explain": "A wise prince reads histories and studies the actions of illustrious men, so he can imitate their victories and avoid their defeats.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "Besides losing his state, what does being unarmed bring upon a prince, according to this chapter?",
+   "choices": [
+    "Contempt, since an armed man has no reason to obey an unarmed one willingly, and an unarmed prince cannot be secure among armed servants",
+    "Poverty, since he cannot collect taxes without soldiers",
+    "The hatred of the Church",
+    "Pressure from neighbouring powers to disarm further"
+   ],
+   "answer": 0,
+   "explain": "Being unarmed makes a prince contemptible: obedience between armed and unarmed men is unnatural, and suspicion between master and servants destroys security.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "How should a prince use seasons of peace, according to the chapter's closing argument?",
+   "choices": [
+    "Rest his armies entirely, so they are fresh when war comes",
+    "Never let his mind rest from military exercises, and practise war more in peace than in war itself, by exercise and by study",
+    "Devote himself to building fortresses along his borders",
+    "Spend the time winning goodwill through feasts and gifts"
+   ],
+   "answer": 1,
+   "explain": "Peace is when preparation happens: the prince exercises his forces and trains his mind on histories and hypothetical battles, so he is ready when fortune turns.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "How does this chapter connect with the earlier teaching about mercenary and auxiliary arms (Chapters XII–XIII)?",
+   "choices": [
+    "It reverses it, advising princes to hire the best foreign captains",
+    "It replaces it, saying personal skill matters more than the kind of army",
+    "It completes it: the prince must not only rely on his own arms but personally master the art those arms serve",
+    "It is unrelated, since those chapters concern soldiers and this one concerns hunting"
+   ],
+   "answer": 2,
+   "explain": "Chapters XII–XIII argued a state must rest on its own arms; Chapter XIV adds that the prince himself must know the military art, or his foundation is built on a skill he does not possess.",
+   "quote": "",
+   "anchor": "Chapter XIV",
+   "part": 13
+  },
+  {
+   "q": "Why does Machiavelli say he departs from the methods of others in this chapter?",
+   "choices": [
+    "Because earlier writers lacked experience of courts",
+    "Because he intends to write something useful, following the effective truth of the matter rather than imagined states that have never existed",
+    "Because the ancients wrote only about republics, not princes",
+    "Because his patron demanded a wholly new kind of book"
+   ],
+   "answer": 1,
+   "explain": "This is the book's methodological manifesto: many have imagined republics and principalities that were never seen, but Machiavelli follows how men actually live, not how they ought to live.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "What, precisely, must a prince who wishes to maintain the state learn to do?",
+   "choices": [
+    "To be able not to be good, and to use this knowledge or not according to necessity",
+    "To conceal his vices behind religious ceremony",
+    "To delegate cruel acts to his ministers",
+    "To win every war without breaking his word"
+   ],
+   "answer": 0,
+   "explain": "The famous formula: a prince must learn how to be able not to be good — goodness remains available, but so does its opposite, and necessity decides which is used.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "Which of these pairs of qualities does Machiavelli list among those for which men, and especially princes, are praised or blamed?",
+   "choices": [
+    "Just and unjust",
+    "Held liberal and held mean",
+    "Wise and foolish",
+    "Legitimate and usurping"
+   ],
+   "answer": 1,
+   "explain": "His catalogue runs: liberal/rapacious, giver/grasping, cruel/compassionate, faith-breaker/faithful, bold/effeminate, grave/frivolous, religious/unbelieving — the chapters that follow work through them one by one.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "Why can a prince not simply possess and observe all the qualities considered good?",
+   "choices": [
+    "Because his courtiers will corrupt any virtue he has",
+    "Because human conditions do not permit it, so he must instead be prudent enough to avoid the infamy of the vices that would take his state from him",
+    "Because the people cannot recognise true virtue",
+    "Because fortune randomly strips princes of their virtues"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli lowers the demand to something achievable: avoid the scandal of state-losing vices, and do not fear the reputation of vices without which the state can hardly be saved.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "Of which vices does Machiavelli say a prince should not fear incurring the reputation?",
+   "choices": [
+    "Those the people happen to enjoy",
+    "Those his confessor advises him to keep secret",
+    "Those without which his state can hardly be saved",
+    "Those practised by all the neighbouring princes"
+   ],
+   "answer": 2,
+   "explain": "Some things that appear vices produce security and prosperity if followed, and some apparent virtues produce ruin — the prince judges by the effect on the state, not by the name.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "How does Chapter XV set up the chapters that immediately follow it?",
+   "choices": [
+    "It lists the qualities in the order the following chapters will examine them — liberality, cruelty and clemency, faith-keeping, hatred and contempt",
+    "It abandons the qualities and turns to foreign policy instead",
+    "It promises a separate treatise on each virtue",
+    "It ranks the qualities so the prince can ignore the lower ones"
+   ],
+   "answer": 0,
+   "explain": "XV states the general rule; XVI through XIX apply it case by case, asking of each celebrated quality whether practising it actually preserves the state.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "With what does Machiavelli contrast his 'effective truth' approach?",
+   "choices": [
+    "The teaching of the Church on kingship",
+    "Imagined republics and principalities which have never been seen or known to exist in truth",
+    "The histories of Livy, which he considers unreliable",
+    "The practice of the Swiss cantons"
+   ],
+   "answer": 1,
+   "explain": "Earlier writers described how a prince ought to live in states that exist only in imagination; Machiavelli insists the gap between that and real life is exactly where princes are ruined.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "What does Machiavelli say a prince should guard against 'with the utmost care' regarding vice?",
+   "choices": [
+    "Committing any vice in public view",
+    "The scandal and infamy of those vices that would deprive him of the state",
+    "Letting his ministers learn of his vices",
+    "Confessing his vices to his enemies"
+   ],
+   "answer": 1,
+   "explain": "Not all vices are equal in his accounting: the dangerous ones are those whose reputation costs the prince his state; the rest he may incur if the state requires it.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "Why is it ruinous, in this chapter's logic, to abandon what is done for what ought to be done?",
+   "choices": [
+    "Because the people despise idealists",
+    "Because other men are not good, and the man who acts well in all things comes to ruin among them",
+    "Because God does not reward earthly virtue",
+    "Because ideal government requires more money than any state has"
+   ],
+   "answer": 1,
+   "explain": "The argument is sociological, not theological: the prince lives among men who will not reciprocate his goodness, so unconditional goodness is a policy for destruction.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "What standard does this chapter give for judging a prince's apparent virtues and vices?",
+   "choices": [
+    "Whether they conform to the teaching of the ancients",
+    "Whether they win him praise in foreign courts",
+    "Whether following them brings security and prosperity, or ruin, to him and the state",
+    "Whether they were also found in his ancestors"
+   ],
+   "answer": 2,
+   "explain": "Machiavelli inverts the usual ledger: some apparent virtues, followed, will ruin a prince, and some apparent vices, followed, will let him attain security and prosperity.",
+   "quote": "",
+   "anchor": "Chapter XV",
+   "part": 14
+  },
+  {
+   "q": "What is Machiavelli's surprising verdict on a prince who accepts a reputation for meanness (parsimony)?",
+   "choices": [
+    "It will provoke rebellion within a year",
+    "In time he will be accounted more than liberal, since his revenues will suffice to defend him and to undertake enterprises without burdening the people",
+    "It is safe only for hereditary princes, never for new ones",
+    "It matters little either way"
+   ],
+   "answer": 1,
+   "explain": "The 'mean' prince keeps his income, so he can meet attacks and launch enterprises without extraordinary taxes — in effect he is liberal to the many he does not tax, and mean only to the few he does not give to.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "Why does maintaining a reputation for liberality turn harmful to a prince?",
+   "choices": [
+    "Because gifts create rivals at court",
+    "Because to keep up the name he must spend splendidly on everything, exhaust his resources, and then burden the people with taxes until he is hated",
+    "Because liberality encourages his soldiers to demand higher pay",
+    "Because other princes will ask him for loans"
+   ],
+   "answer": 1,
+   "explain": "Liberality as a reputation is self-consuming: display requires spending, spending requires revenue, and revenue squeezed from subjects produces the hatred that ruins princes.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "How did Pope Julius II handle the reputation for liberality, according to this chapter?",
+   "choices": [
+    "He kept it up throughout his pontificate and it won him Italy",
+    "He used liberality to attain the papacy, but did not trouble himself to maintain the reputation afterwards, so that he could make war",
+    "He was never considered liberal at all",
+    "He gave away the Church's treasure and was ruined by it"
+   ],
+   "answer": 1,
+   "explain": "Julius is the model of using a liberal name instrumentally: useful for acquiring the papacy, quietly dropped once it would have prevented his wars.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "What kind of liberality does Machiavelli say does a prince no harm and even wins him reputation?",
+   "choices": [
+    "Liberality with his own ancestral treasure",
+    "Liberality practised secretly, so no one can praise it",
+    "Liberality with what belongs to others — distributing the spoils of war, as Cyrus, Caesar, and Alexander did",
+    "Liberality toward the Church"
+   ],
+   "answer": 2,
+   "explain": "Giving away other people's property costs the prince nothing and buys gratitude; the harmful kind is spending his own and his subjects' substance.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "What must a prince do when he is on campaign with his army, living on plunder and booty?",
+   "choices": [
+    "Hoard the spoils to refill his treasury",
+    "Be liberal with them, because otherwise his soldiers will not follow him",
+    "Send the spoils home to reward his people",
+    "Divide the spoils equally among his allies"
+   ],
+   "answer": 1,
+   "explain": "With an army living off the enemy, generosity with spoils is a necessity of command; this is liberality with others' property, the harmless and useful kind.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "Machiavelli says the present King of France was able to carry on so many wars without imposing extraordinary taxes on his people because of what?",
+   "choices": [
+    "His alliance with the Swiss",
+    "The wealth of his newly conquered Italian provinces",
+    "His long-continued economy — the very meanness this chapter defends",
+    "His seizure of Church revenues"
+   ],
+   "answer": 2,
+   "explain": "Louis XII of France, and likewise the King of Spain, accomplished great things precisely because their supposed meanness left their revenues intact for war.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "Why does Machiavelli say liberality used virtuously — as it ought to be used — fails a prince politically?",
+   "choices": [
+    "Because quiet, proper giving will not be recognised, and he will incur the infamy of the opposite quality anyway",
+    "Because virtue is impossible for rulers by definition",
+    "Because the people prefer open-handed display to real benefit",
+    "Because his ministers will intercept the gifts"
+   ],
+   "answer": 0,
+   "explain": "Proper liberality is invisible, so it buys no reputation; to be *known* as liberal a prince must spend ostentatiously, which is the ruinous path. Either way the reputation game is rigged, so he should stop playing it.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "To whom, in Machiavelli's reckoning, is the supposedly mean prince actually liberal?",
+   "choices": [
+    "To his soldiers, whom he pays punctually",
+    "To all those innumerable people from whom he takes nothing, being mean only to the few to whom he gives nothing",
+    "To foreign princes, whom he does not plunder",
+    "To the Church, whose lands he spares"
+   ],
+   "answer": 1,
+   "explain": "The arithmetic reverses the labels: the 'liberal' prince taxes the many to give to the few, while the 'mean' prince leaves the many untouched.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "What should a prince not care about, Machiavelli concludes, if he wishes neither to plunder his people nor to become poor and contemptible?",
+   "choices": [
+    "Being thought a tyrant by foreign historians",
+    "Incurring the reputation of meanness",
+    "Losing the friendship of neighbouring princes",
+    "Being criticised by his own courtiers"
+   ],
+   "answer": 1,
+   "explain": "The name for meanness is one of those reputations Chapter XV said a prince should not fear, because the alternative — financing a liberal name out of his subjects — leads to hatred.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "How does this chapter's conclusion feed into the argument of Chapters XVII and XIX?",
+   "choices": [
+    "It introduces the soldiers, whose satisfaction dominates those chapters",
+    "It shows taxation as a road to being hated, and avoiding hatred becomes the central rule for cruelty and for security alike",
+    "It proves that money matters more than arms",
+    "It sets up the discussion of fortresses in Chapter XX"
+   ],
+   "answer": 1,
+   "explain": "Liberality financed by the people makes the prince odious; XVII and XIX both build on the same foundation — whatever else a prince does, he must not make himself hated.",
+   "quote": "",
+   "anchor": "Chapter XVI",
+   "part": 15
+  },
+  {
+   "q": "Why does Machiavelli say Cesare Borgia's reputation for cruelty did him good rather than harm?",
+   "choices": [
+    "Because it frightened the Pope into supporting him",
+    "Because his cruelty re-united the Romagna, brought it peace and obedience, and made it loyal",
+    "Because the French king admired severity",
+    "Because it deterred the Orsini from ever conspiring again"
+   ],
+   "answer": 1,
+   "explain": "Cesare was considered cruel, yet that cruelty restored a disordered province to peace and unity — Machiavelli judges the cruelty by its fruits, as Chapter XV prescribed.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "What counter-example do the Florentines provide about avoiding a name for cruelty?",
+   "choices": [
+    "They executed Savonarola and lost the people's love",
+    "To escape the charge of cruelty they allowed Pistoia to be torn to pieces by faction, which was more truly cruel in its effects",
+    "They hired Cesare Borgia to discipline their own city",
+    "They showed clemency to the Pazzi and were overthrown"
+   ],
+   "answer": 1,
+   "explain": "Florence's tender conscience let faction destroy Pistoia. A prince who orders a few exemplary punishments is, Machiavelli argues, more merciful than one whose clemency lets disorders grow into murder and plunder for everyone.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "What is the chapter's answer to whether it is better to be loved or feared?",
+   "choices": [
+    "Loved, because love lasts longer than fear",
+    "Feared, always and without exception",
+    "It is best to be both, but because the two are hard to join, it is much safer to be feared than loved if one must be dispensed with",
+    "Neither, since both breed conspiracy"
+   ],
+   "answer": 2,
+   "explain": "Machiavelli would choose both together; forced to choose, he picks fear — while insisting, as later questions show, that fear must be kept separate from hatred.",
+   "quote": "it is much safer to be feared than loved",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "Why is fear, on Machiavelli's account of men, more reliable than love?",
+   "choices": [
+    "Because men are ungrateful, fickle, and ready to break the chain of obligation when it serves their turn, while dread of punishment never abandons them",
+    "Because fear requires no expenditure",
+    "Because love depends on the prince's personal charm, which fades with age",
+    "Because the ancients all taught that fear is stronger"
+   ],
+   "answer": 0,
+   "explain": "Love is held by obligation, which men break whenever their interest prompts; fear is held by dread of punishment, which never fails. A wise prince relies on what is in his own control.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "A prince who cannot be both loved and feared must above all avoid what, and how?",
+   "choices": [
+    "Avoid being despised, by never showing emotion",
+    "Avoid being hated, by keeping his hands off his subjects' property and their women",
+    "Avoid being envied, by hiding his wealth",
+    "Avoid being conspired against, by executing suspects early"
+   ],
+   "answer": 1,
+   "explain": "Fear without hatred is achievable: men can dread a prince's severity and still not hate him, provided their property and honour are safe from him.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "What did Hannibal's 'inhuman cruelty' accomplish in his army?",
+   "choices": [
+    "It provoked the mutiny that ended his campaign in Italy",
+    "Together with his other virtues, it made his vast army — a mixture of many nations — reverent toward him, with no dissension among the soldiers or against himself",
+    "It frightened Rome into offering peace terms",
+    "It won over the Spanish tribes to Carthage"
+   ],
+   "answer": 1,
+   "explain": "Hannibal is the standing refutation of the idea that cruelty cannot hold men: his severity, joined to his other qualities, kept a multinational host united for years in enemy country.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "What went wrong for Scipio, Hannibal's great opponent, because of his excessive leniency?",
+   "choices": [
+    "His soldiers in Spain took so much licence that they mutinied, and his legate's sack of Locri went unpunished, earning him Fabius Maximus's charge of corrupting the Roman military",
+    "He was recalled to Rome and tried for treason",
+    "His troops deserted to Hannibal in large numbers",
+    "He lost the battle of Zama through hesitation"
+   ],
+   "answer": 0,
+   "explain": "Scipio is the mirror image of Hannibal: too little severity dissolved discipline. Machiavelli pairs them to show clemency, like cruelty, is judged by its effects.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "When a prince is at the head of his army and has multitudes of soldiers under him, what reputation must he on no account shrink from?",
+   "choices": [
+    "A reputation for personal bravery in single combat",
+    "A reputation for cruelty, without which he can never keep an army united or prepared for any action",
+    "A reputation for unpredictable favour",
+    "A reputation for harsh taxation"
+   ],
+   "answer": 1,
+   "explain": "What might be a vice in civil government is a necessity in camp: severity is the discipline that holds an army together.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "Why can a new prince in a new principality hardly escape a reputation for cruelty?",
+   "choices": [
+    "Because new subjects always exaggerate",
+    "Because new states are full of dangers, and harsh necessity — Dido's excuse in Virgil — compels severe measures",
+    "Because he must outbid his predecessor's punishments",
+    "Because his ministers will act cruelly in his name"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli quotes Dido: the hardness of her circumstances and the newness of her kingdom forced her to severity. Founding and securing a state generates the occasions for it.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "What caution does Machiavelli add about how a prince should proceed in believing accusations and punishing?",
+   "choices": [
+    "He should punish first and investigate afterwards",
+    "He should be slow to believe and slow to act, proceeding temperately with prudence and humanity, since too much confidence makes him incautious and too much suspicion makes him intolerable",
+    "He should delegate all punishments to judges and never intervene",
+    "He should punish only on festival days, for maximum effect"
+   ],
+   "answer": 1,
+   "explain": "Severity is a tool, not a temperament: the prince who uses it deliberately and with manifest cause gains its benefits without its dangers.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "When does Machiavelli say a prince may inflict executions and injuries without the harm that usually follows?",
+   "choices": [
+    "When the Church approves them",
+    "When they are done in wartime only",
+    "When there is proper justification and manifest cause for them — though even then he must above all keep his hands off his subjects' property",
+    "When the victims are foreigners"
+   ],
+   "answer": 2,
+   "explain": "Injury with a visible, legitimate cause does not breed the hatred that arbitrary seizure does; property remains the thing a prince must never touch.",
+   "quote": "",
+   "anchor": "Chapter XVII",
+   "part": 16
+  },
+  {
+   "q": "What are the two methods of fighting Machiavelli distinguishes, and to whom does each belong?",
+   "choices": [
+    "By land, proper to republics, and by sea, proper to princes",
+    "By law, which is proper to man, and by force, which is proper to beasts — and since the first often does not suffice, a prince must know how to use both",
+    "By open battle, proper to the ancients, and by siege, proper to the moderns",
+    "By arms, proper to soldiers, and by money, proper to merchants"
+   ],
+   "answer": 1,
+   "explain": "Law is man's way and force is the beast's; a prince who can only fight by law will often lose, so he must be able to use the beast's nature as well as his own.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "What is taught, Machiavelli says, by the ancient writers' allegory of Achilles being raised by Chiron the centaur, half man and half beast?",
+   "choices": [
+    "That a prince should employ tutors from foreign lands",
+    "That a prince must know how to make use of both natures — the man's and the beast's — since one without the other is not durable",
+    "That princes should be educated away from their courts",
+    "That brute strength matters more than learning"
+   ],
+   "answer": 1,
+   "explain": "Chiron's double nature is the chapter in emblem form: the prince's education must equip him for both law and force.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "Why, according to Machiavelli, need a prudent prince not keep faith when keeping it would harm him?",
+   "choices": [
+    "Because oaths are binding only between equals",
+    "Because men are bad and would not keep faith with him, and the reasons that made him promise no longer exist",
+    "Because the Pope can release any prince from his oaths",
+    "Because faith matters only in private life"
+   ],
+   "answer": 1,
+   "explain": "Faith-keeping is conditional in his system: promises bind while their causes last and while the other party is trustworthy; neither condition, he argues, reliably holds among men.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "What does Machiavelli say of Pope Alexander VI as a practitioner of deception?",
+   "choices": [
+    "He deceived only the French, and only once",
+    "He never did anything else and never thought of anything else than deceiving men, and always found subjects for his deceptions, since no man was ever better at asseverating and promising",
+    "He was deceived himself by Cesare Borgia",
+    "He kept faith scrupulously and lost the Romagna for it"
+   ],
+   "answer": 1,
+   "explain": "Alexander VI is the chapter's master of the fox: his promises were believed precisely because he understood men's readiness to be deceived by their present desires.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "Does the prince need actually to possess the qualities of mercy, faith, humanity, sincerity, and religion?",
+   "choices": [
+    "Yes, all of them, at all times",
+    "No — he must appear to have them; actually having and always observing them is harmful, while appearing to have them is useful",
+    "Only religion is truly necessary",
+    "He needs none of them, not even in appearance"
+   ],
+   "answer": 1,
+   "explain": "This is Chapter XV's rule applied to character: be so prepared in mind that you can act against the virtues when necessity commands, while everyone believes you possess them.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "How, Machiavelli says, do men in general judge a prince?",
+   "choices": [
+    "By the reports of his oldest servants",
+    "By his lineage and education",
+    "More by the eyes than by the hands: everyone sees what he appears to be, few really know what he is",
+    "By the verdict of foreign ambassadors"
+   ],
+   "answer": 2,
+   "explain": "Appearance is available to the whole crowd; reality is experienced by only a few, and those few dare not oppose the opinion of the many, defended by the majesty of the state.",
+   "quote": "Every one sees what you appear to be, few really know what you are",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "How are the actions of princes finally judged, in Machiavelli's blunt formulation?",
+   "choices": [
+    "By the intentions behind them",
+    "By their conformity to ancient custom",
+    "By the result — in the actions of men, and especially of princes, where there is no court of appeal, one looks to the end",
+    "By the judgement of the Church"
+   ],
+   "answer": 2,
+   "explain": "A prince who succeeds in winning and keeping the state will always have his means judged honourable and praised — the crowd is taken by appearances and by outcomes.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "What does Machiavelli say of the contemporary prince 'whom it is not well to name'?",
+   "choices": [
+    "He never preaches anything but peace and good faith, and is the greatest enemy to both",
+    "He never speaks in public at all",
+    "He preaches war and practises peace",
+    "He preaches religion but secretly funds heretics"
+   ],
+   "answer": 0,
+   "explain": "The unnamed prince — generally taken to be Ferdinand of Spain — shows seeming at its purest: had he truly practised the peace and faith he preached, his reputation and authority would have been taken from him more than once.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "What flexibility of mind must a prince cultivate, according to this chapter's close?",
+   "choices": [
+    "He must fix on one policy and never vary it",
+    "His mind must be disposed to turn as the winds and variations of fortune command — not departing from good when he can, but knowing how to enter into evil when necessity commands",
+    "He must alternate cruelty and clemency by a fixed calendar",
+    "He must always do the opposite of what his counsellors advise"
+   ],
+   "answer": 1,
+   "explain": "The fox-lion teaching ends in adaptability: the qualities are instruments, and the prince's real virtue is knowing when necessity requires each.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "How does this chapter relate to the general rule laid down in Chapter XV?",
+   "choices": [
+    "It contradicts XV, restoring faith-keeping as an absolute duty",
+    "It is XV's rule applied to the specific case of promises and appearances: learn to be able not to be good, here in the form of seeming good while acting as necessity requires",
+    "It replaces XV with a purely religious standard",
+    "It concerns only relations with the Church"
+   ],
+   "answer": 1,
+   "explain": "XV said the prince must learn to be able not to be good; XVIII shows the technique — hold the reputation of the virtues, deploy their opposites when the state requires.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "Looking ahead to Chapter XIX, which Roman emperor is praised there as knowing how to use both the lion and the fox?",
+   "choices": [
+    "Marcus Aurelius",
+    "Commodus",
+    "Septimius Severus",
+    "Pertinax"
+   ],
+   "answer": 2,
+   "explain": "Severus is Chapter XIX's model new prince precisely because he embodied this chapter's double nature, using the lion to astonish and the fox to deceive his rivals.",
+   "quote": "",
+   "anchor": "Chapter XVIII",
+   "part": 17
+  },
+  {
+   "q": "What, above all things, makes a prince hated by his subjects?",
+   "choices": [
+    "Being rapacious — seizing their property and their women",
+    "Imposing taxes for foreign wars",
+    "Refusing to attend public festivals",
+    "Promoting low-born men to office"
+   ],
+   "answer": 0,
+   "explain": "Hatred has a specific source in Machiavelli's analysis: a prince is hated chiefly when he is held rapacious and a usurper of his subjects' property and honour.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What makes a prince contemptible — held despicable — in his subjects' eyes?",
+   "choices": [
+    "Being of low birth",
+    "Being held variable, light, effeminate, pusillanimous, and irresolute",
+    "Being too learned in philosophy",
+    "Being sparing with public money"
+   ],
+   "answer": 1,
+   "explain": "Contempt comes from a reputation for fickleness and feebleness; the prince must make his actions seem great, courageous, grave, and firm, so that no one dreams of deceiving or circumventing him.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "Why need a prince who has the goodwill of his people fear conspiracies only slightly?",
+   "choices": [
+    "Because conspirators always betray one another",
+    "Because a conspirator cannot act alone, and among a satisfied people he finds no one willing to join him, while the prince has the majesty of the laws and his friends to defend him",
+    "Because conspiracies are illegal in all states",
+    "Because the people will inform on any plot for the reward"
+   ],
+   "answer": 1,
+   "explain": "Conspiracy requires accomplices and expectation of popular support after the blow; a contented people removes both, which is why popular goodwill is the prince's real bodyguard.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What happened at Bologna after the Canneschi conspirators murdered Annibale Bentivoglio?",
+   "choices": [
+    "The city surrendered to the Pope",
+    "The people, hearing of the murder, rose at once and massacred the Canneschi, and the Bentivogli remained beloved rulers of the city",
+    "The conspirators ruled Bologna for a generation",
+    "The Bentivogli fled and never returned"
+   ],
+   "answer": 1,
+   "explain": "The episode is Machiavelli's proof: the people's love avenged the prince before any conspiracy could consolidate, because the Bentivogli were not hated by the populace.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What peculiar difficulty did the Roman emperors face that other princes largely did not?",
+   "choices": [
+    "They had to satisfy both the people and the soldiers, whose desires were opposed — the people loved peace, the soldiers loved a warlike prince and were rapacious and insolent",
+    "They had to be elected by the Senate every year",
+    "They could not legally tax Italy",
+    "They were forbidden to command armies in person"
+   ],
+   "answer": 0,
+   "explain": "The empire's armed constituency made imperial politics a balancing act: the soldiers' licence and greed had to be fed, which tended to make emperors odious to the people.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "Why did Marcus Aurelius alone among the emperors discussed live honoured and die unlamented by no army plot?",
+   "choices": [
+    "Because he bought the soldiers with constant donatives",
+    "Because he succeeded by hereditary right, owing the empire to neither soldiers nor people, and his many virtues made him so revered that he was never hated or despised",
+    "Because he never left Rome",
+    "Because he abolished the Praetorian Guard"
+   ],
+   "answer": 1,
+   "explain": "Marcus is the hereditary model: legitimate succession removed the need to court either constituency with crimes, and his character kept both hatred and contempt away.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What destroyed Pertinax, who was made emperor against the soldiers' will?",
+   "choices": [
+    "He tried to reduce to honest discipline soldiers grown licentious under Commodus, earning their hatred, and his old age added their contempt, so he was killed at the very start of his reign",
+    "He emptied the treasury with public games",
+    "He persecuted the Senate",
+    "He lost a war against the Germans"
+   ],
+   "answer": 0,
+   "explain": "Pertinax shows that good intentions cannot survive the combination of hatred and contempt: reforming a corrupt army all at once gave the soldiers both motives at once.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "Why was Alexander Severus ruined despite being, in Machiavelli's words, of so excellent a disposition?",
+   "choices": [
+    "He raised taxes until the people revolted",
+    "He was thought effeminate and governed by his mother, so the army held him in contempt, conspired, and killed him",
+    "He lost the Persian war disastrously",
+    "He executed his best generals"
+   ],
+   "answer": 1,
+   "explain": "Fourteen years of blameless rule ended because contempt is as fatal as hatred: an emperor seen as womanish and mother-ruled could not command soldiers' respect.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "How did Septimius Severus, a new man, maintain himself against both people and soldiers?",
+   "choices": [
+    "By dividing his empire among his sons",
+    "By keeping the soldiers his friends and, knowing how to use the lion and the fox, so astonishing the people with his valour that their hatred of his oppressions never ripened into action",
+    "By restoring the republic's forms",
+    "By retiring from public view"
+   ],
+   "answer": 1,
+   "explain": "Severus is the chapter's model for a new prince: his reputation for valour stupefied and satisfied the people even as he oppressed them, and the army was his.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What brought Caracalla (Antoninus) to his death at a centurion's hand?",
+   "choices": [
+    "He was betrayed by his brother Geta",
+    "His excessive cruelty — massacres in Rome and Alexandria and the killing of his brother — made him hated by the whole world, so that even among his guard a killer found his chance",
+    "He was defeated and captured by the Parthians",
+    "He bankrupted the empire with building works"
+   ],
+   "answer": 1,
+   "explain": "Caracalla illustrates the limit of fear: cruelty practised on everyone, without discrimination, converts fear into the universal hatred that no bodyguard can keep out.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "Why does Machiavelli praise the Parlement of Paris in this chapter?",
+   "choices": [
+    "Because it elected the kings of France",
+    "Because it represses the insolence of the great and defends the people, sparing the king the odium of acting against either party himself",
+    "Because it collected taxes more efficiently than any other body",
+    "Because it kept the French army under civilian control"
+   ],
+   "answer": 1,
+   "explain": "The founders of the French kingdom placed a third party as judge over nobles and people, so blame for restraining the powerful and favour for protecting the weak never fall on the king directly.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What rule of imitation does Machiavelli give at the chapter's end for new and established princes?",
+   "choices": [
+    "Imitate no one; fortune makes all models useless",
+    "A new prince should take from Severus the modes necessary for founding his state, and an established one from Marcus those fitting and glorious for preserving it",
+    "Imitate Marcus in all things and Severus in none",
+    "Imitate whichever emperor reigned longest"
+   ],
+   "answer": 1,
+   "explain": "The two emperors divide the labour of rule between them: Severus shows how a state is seized and secured, Marcus how it is kept in honour once secure.",
+   "quote": "",
+   "anchor": "Chapter XIX",
+   "part": 18
+  },
+  {
+   "q": "What is Machiavelli's verdict on a prince's disarming his subjects?",
+   "choices": [
+    "It is the surest way to prevent rebellion",
+    "It offends them by showing distrust and breeds hatred; when a prince arms his subjects, those arms become his own, and men he suspected become faithful",
+    "It is wise in cities but foolish in the countryside",
+    "It matters only in newly conquered states"
+   ],
+   "answer": 1,
+   "explain": "Disarmament announces that the prince distrusts his people from cowardice or suspicion, and either impression makes him hated; arming them converts their strength into his.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "What did the Venetians do in their subject cities, and why does Machiavelli condemn it?",
+   "choices": [
+    "They built citadels in every city, which bankrupted them",
+    "They fostered the Guelph and Ghibelline factions to keep the cities occupied, but after their defeat at Vailà the divisions let their whole state be taken boldly and at once",
+    "They disarmed the cities and were praised for it by their subjects",
+    "They appointed foreign governors, who proved loyal"
+   ],
+   "answer": 1,
+   "explain": "Keeping subject cities divided works only in quiet times and shows the prince's weakness; in adversity the factions he nourished become the enemy's doorway.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "Why might fortune, Machiavelli says, deliberately raise up enemies against a new prince?",
+   "choices": [
+    "To test his piety",
+    "So that he may overcome them and climb higher in reputation on the ladder his enemies provide — a great prince's renown grows by surmounting difficulties",
+    "To punish him for his predecessor's sins",
+    "To force him to spend his treasure"
+   ],
+   "answer": 1,
+   "explain": "Hence some have held that a wise prince should cunningly foster enmities, so that crushing them increases his greatness — reputation feeds on visible obstacles overcome.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "How will Machiavelli's prince find men who were hostile to him at the beginning of his rule, if they are of a kind that needs his support to maintain themselves?",
+   "choices": [
+    "Permanently unreliable, fit only for exile",
+    "More faithful than early supporters, because they serve zealously to cancel the bad impression their earlier opposition created",
+    "Useful only as soldiers, never as counsellors",
+    "No different from anyone else"
+   ],
+   "answer": 1,
+   "explain": "Former opponents who need the prince have a debt to work off, while men who supported him from security grow negligent in his service — loyalty follows interest and necessity.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "What did Niccolò Vitelli do at Città di Castello, and what does the example show?",
+   "choices": [
+    "He built two fortresses there, which saved his state twice",
+    "He demolished two fortresses in order to hold the state, showing that fortresses are not always the way to keep a city",
+    "He surrendered the city to the Pope in exchange for a cardinal's hat",
+    "He divided the city between two factions"
+   ],
+   "answer": 1,
+   "explain": "Vitelli's demolition opens the fortress discussion: experienced captains have both built and razed fortresses, so the practice cannot be judged in the abstract.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "What did Guidobaldo, Duke of Urbino, do when he recovered his state after being driven out by Cesare Borgia?",
+   "choices": [
+    "He rebuilt every fortress stronger than before",
+    "He destroyed all the fortresses in the province, judging he could hold the state better without them",
+    "He handed the fortresses to the Church",
+    "He garrisoned them with Swiss mercenaries"
+   ],
+   "answer": 1,
+   "explain": "Guidobaldo had learned from experience: the fortresses had not saved him the first time, and the people's goodwill was the surer defence on his return.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "What contrast in the career of Caterina Sforza, Countess of Forlì, does Machiavelli draw about her citadel?",
+   "choices": [
+    "It saved her from her husband's murderers when the people were not against her, but it did not save her from Cesare Borgia once the people were hostile",
+    "It was betrayed by its castellan on both occasions",
+    "It protected her treasure but never her person",
+    "It was useful against the French but useless against the Pope"
+   ],
+   "answer": 0,
+   "explain": "The same fortress, two outcomes: the variable is the people's disposition, which is why Machiavelli concludes the fortress question cannot be separated from hatred and love.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "According to the chapter's final judgement, which prince ought to build fortresses, and which ought to leave them alone?",
+   "choices": [
+    "New princes should build them; hereditary princes should not",
+    "He who fears the people more than foreigners should build them; he who fears foreigners more than the people should leave them alone",
+    "Rich princes should build them; poor princes cannot",
+    "Princes with small states should build them; great ones need none"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli neither praises nor blames the practice in itself: a fortress is a refuge against one's own subjects, useless against a foreign invader welcomed by a hostile people.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "What does Machiavelli note about the Bentivogli's return to rule in Bologna?",
+   "choices": [
+    "They returned behind the strongest artillery in Italy",
+    "They were restored and sustained without fortresses, by the favour of the people — the living proof of the chapter's maxim",
+    "They ruled through a French garrison",
+    "They bought the city back from the Pope"
+   ],
+   "answer": 1,
+   "explain": "Coming right after the Bentivoglio conspiracy story of Chapter XIX, their restoration without fortresses confirms that popular goodwill outperforms masonry.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "How does this chapter's advice on arming subjects connect with the doctrine of Chapters XII–XIII?",
+   "choices": [
+    "It contradicts it, since subjects in arms are a danger",
+    "It extends it: a prince's own arms include his armed subjects, while disarming them forces him back on the mercenary and auxiliary arms already condemned",
+    "It concerns only hunting and civic militias",
+    "It applies only to republics, not principalities"
+   ],
+   "answer": 1,
+   "explain": "The theme of one's own arms runs through the whole middle of the book — an armed, attached population is the only foundation that is truly the prince's.",
+   "quote": "",
+   "anchor": "Chapter XX",
+   "part": 19
+  },
+  {
+   "q": "How did Ferdinand of Aragon rise, in Machiavelli's account, from a weak king to the foremost king in Christendom?",
+   "choices": [
+    "By marrying into the Empire",
+    "By a continuous succession of great enterprises, each arising out of the last, which kept his subjects' minds occupied and filled with admiration",
+    "By crushing the Cortes in a single coup",
+    "By discovering the wealth of the Indies"
+   ],
+   "answer": 1,
+   "explain": "Ferdinand is the chapter's model of renown: Granada, then Africa, Italy, and France — his subjects never had leisure to move against him because his next undertaking always absorbed them.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "What did Ferdinand's first enterprise, the attack on Granada, accomplish for him at home?",
+   "choices": [
+    "It bankrupted Castile and forced new taxes",
+    "It kept the barons of Castile occupied with the war so they never thought of innovations, while he gained reputation and authority over them almost without their noticing",
+    "It united Spain and Portugal under one crown",
+    "It ended the power of the Church in Spain"
+   ],
+   "answer": 1,
+   "explain": "The Granada war is presented as political management as much as conquest: a long, absorbing enterprise that domesticated the great nobles while Ferdinand's power grew.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "Under cover of what did Ferdinand expel the Marranos from his kingdom and move against Africa?",
+   "choices": [
+    "A crusading tax granted by the Cortes",
+    "Religion — he made use of it as a cloak, turning to a 'pious cruelty' that left his people amazed and stupefied",
+    "A treaty with the Sultan",
+    "The authority of the Inquisition alone"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli's Ferdinand always works 'under the cloak of religion' — an exact illustration of Chapter XVIII's doctrine that seeming religious is among the most useful appearances.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "What kind of internal example does Machiavelli say gives a prince renown at home, citing Bernabò of Milan?",
+   "choices": [
+    "Public works and aqueducts",
+    "Extraordinary examples in civil government — remarkable rewards and punishments that give everyone something to talk about",
+    "Sumptuary laws against luxury",
+    "Regular progresses through his provinces"
+   ],
+   "answer": 1,
+   "explain": "As great enterprises impress abroad, striking acts of justice at home — a subject extraordinarily rewarded or punished — keep the prince's name on every tongue.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "What must a prince be in the quarrels of neighbouring powers, according to this chapter?",
+   "choices": [
+    "A careful neutral, preserving himself for either outcome",
+    "A true friend or a true enemy — he must declare himself without reserve in favour of one side",
+    "A mediator, whose good offices both sides will remember",
+    "An arms dealer to both sides"
+   ],
+   "answer": 1,
+   "explain": "Declaration is always more useful than neutrality: the victor wants resolute friends, and even a losing ally is bound to you by the obligation your stand created.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "Why is neutrality ruinous for a prince caught between two warring powers?",
+   "choices": [
+    "Because neutral states must pay tribute to both sides",
+    "Because he becomes the prey of the victor and is despised by the vanquished, who sees he would not share the danger",
+    "Because his own soldiers will desert to one side or the other",
+    "Because the Church forbids neutrality"
+   ],
+   "answer": 1,
+   "explain": "The neutral prince gains no gratitude and keeps no protection: whichever side wins treats him as an enemy who stood aside, and the loser holds him in contempt.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "What argument did the Roman legate make to the Achaeans when Antiochus entered Greece to expel the Romans?",
+   "choices": [
+    "That Greece should arm both sides against each other",
+    "That if they did not declare for Rome they would, without favour or consideration, be the prize of whichever army conquered",
+    "That Rome would withdraw if the Achaeans paid an indemnity",
+    "That neutrality had saved Greece in the Persian Wars"
+   ],
+   "answer": 1,
+   "explain": "The Achaean debate is the chapter's historical proof, brought by the Aetolians' invitation to Antiochus: neutrality was urged on them, and Rome's answer was that the uncommitted are simply the victor's spoils.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "What should a prince expect from a victorious ally for whom he declared himself openly?",
+   "choices": [
+    "Immediate annexation of his border provinces",
+    "That the victor will not want doubtful friends who did not help him in adversity — and will respect and be bound to the one who shared his danger",
+    "That he will be asked to disband his army",
+    "Nothing at all; victors forget services at once"
+   ],
+   "answer": 1,
+   "explain": "Even if the prince's chosen side loses, the obligation of shared fortune binds the loser to him; men, Machiavelli says, are never so dishonourable as to repay such a stand with ingratitude.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "How should a prince encourage his citizens in their callings, according to this chapter?",
+   "choices": [
+    "By taking a share in every successful workshop",
+    "By showing himself a lover of merit, honouring excellence in every art, and encouraging citizens to follow trade and agriculture quietly, without fear that their property will be taken or their taxes raised",
+    "By forbidding foreign imports",
+    "By requiring citizens to serve in his household in rotation"
+   ],
+   "answer": 1,
+   "explain": "Renown has an economic side: a prince who rewards improvement and lets men enjoy their property in security fills his state with prosperity that reflects on him.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "How should a prince behave toward the people's festivals, guilds, and assemblies?",
+   "choices": [
+    "He should suppress them as occasions of conspiracy",
+    "He should keep the people occupied with feasts and spectacles in their seasons, and attend the gatherings of the guilds and tribes, showing humanity and munificence while always keeping the majesty of his rank",
+    "He should attend in disguise to hear honest opinions",
+    "He should tax them to pay for his wars"
+   ],
+   "answer": 1,
+   "explain": "The prince descends among his people without descending in dignity — present, generous, and recognising the orders of the city, yet never compromising his majesty.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "Why do Ferdinand's constant great enterprises make his state secure internally, in Machiavelli's analysis?",
+   "choices": [
+    "Because war abroad empties the kingdom of malcontents",
+    "Because one enterprise always arises out of another, keeping his subjects astonished and occupied, so they have neither time nor leisure to plot against him",
+    "Because his victories bring in plunder that buys loyalty",
+    "Because foreign wars frighten his nobles into obedience"
+   ],
+   "answer": 1,
+   "explain": "Renown is not vanity in this chapter — it is a security system, occupying the minds that might otherwise turn to conspiracy.",
+   "quote": "",
+   "anchor": "Chapter XXI",
+   "part": 20
+  },
+  {
+   "q": "Why is a prince's choice of servants (ministers) of the first importance, according to this chapter?",
+   "choices": [
+    "Because ministers command the army in his absence",
+    "Because the first impression of a prince's intelligence is formed from the men he has around him — able and faithful servants make him reputed wise, and the opposite choice is the first error imputed to him",
+    "Because ministers negotiate all foreign marriages",
+    "Because the people elect the ministers"
+   ],
+   "answer": 1,
+   "explain": "The prince cannot display his judgement more directly than in choosing his instruments; his servants are read as the measure of his brain.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "What are the three classes of intellects Machiavelli distinguishes?",
+   "choices": [
+    "The theoretical, the practical, and the poetic",
+    "One which comprehends by itself, another which appreciates what others have comprehended, and a third which neither comprehends by itself nor appreciates the comprehension of others",
+    "The priestly, the military, and the mercantile",
+    "The bold, the cautious, and the fortunate"
+   ],
+   "answer": 1,
+   "explain": "The first class is excellent, the second good, the third useless — and a prince needs at least the second, the ability to recognise and judge good work and good counsel when others produce it.",
+   "quote": "there are three classes of intellects",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "What did Pandolfo Petrucci's choice of Antonio da Venafro as his minister demonstrate?",
+   "choices": [
+    "That Petrucci was lucky rather than wise",
+    "That Petrucci himself possessed judgement, since no one who chose so able and renowned a minister could be held unwise — he knew how to recognise merit",
+    "That Siena's government belonged to Venafro in fact",
+    "That princes should always hire Sienese secretaries"
+   ],
+   "answer": 1,
+   "explain": "Venafro was universally accounted a most able man; choosing him proved Petrucci had the second kind of intellect at least — the capacity to discern the able from the unable.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "How does a prince keep a good minister good, and attached to him?",
+   "choices": [
+    "By spying on him constantly",
+    "By honouring him, enriching him, and binding him with obligations, sharing honours and burdens, so that the minister sees he cannot stand without the prince and does not desire a change of government",
+    "By rotating ministers every year",
+    "By marrying him into the prince's family"
+   ],
+   "answer": 1,
+   "explain": "The minister's loyalty is engineered: loaded with honours and riches, he must feel that more honour and wealth are neither needed nor safe to seek elsewhere.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "What is the unmistakable sign of a minister a prince must guard against and never trust?",
+   "choices": [
+    "He contradicts the prince in council",
+    "He thinks more of himself than of the prince, and in all his actions goes about seeking his own profit",
+    "He comes from a foreign city",
+    "He is richer than other courtiers"
+   ],
+   "answer": 1,
+   "explain": "A minister whose calculations centre on himself will serve himself at the prince's expense whenever the chance comes; self-forgetfulness in the prince's service is the test of the good servant.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "What reciprocal duty falls on the minister who has been honoured and loaded with benefits?",
+   "choices": [
+    "To build the prince a fortress at his own expense",
+    "To think of the prince in all things and never of himself, and to understand that, having honour and wealth enough, he should fear change rather than desire it",
+    "To report weekly on the other courtiers",
+    "To refuse all gifts from foreign ambassadors"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli describes a closed circuit of obligation: benefits flow down, exclusive devotion flows up, and both sides are made secure by the exchange.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "How does this chapter's doctrine prepare for the argument about counsel in Chapter XXIII?",
+   "choices": [
+    "It shows ministers are useless, so counsel should be ignored",
+    "It establishes that using others' abilities well requires the prince to possess at least the second class of intellect — the capacity to recognise merit — which XXIII will make the condition of being well advised",
+    "It argues princes should govern entirely through one minister",
+    "It ranks secretaries above generals"
+   ],
+   "answer": 1,
+   "explain": "XXII grades the brains; XXIII draws the consequence: good counsel is usable only by a prince wise enough to judge it, so the quality of advice flows from the prince, not to him.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "When servants are capable and faithful, what conclusion do observers draw about the prince?",
+   "choices": [
+    "That he is fortunate in his birth",
+    "That he is reputed wise, because he has recognised their capacity and kept their fidelity",
+    "That the state is really a republic",
+    "That his ancestors chose well for him"
+   ],
+   "answer": 1,
+   "explain": "Credit and blame both travel upward: the minister's quality is treated as evidence of the prince's, which is why the choice cannot be left to chance or favour.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "What must a minister be able to expect, in Machiavelli's arrangement, so that he does not 'desire change'?",
+   "choices": [
+    "A written constitution limiting the prince",
+    "Honours and burdens shared with the prince, riches sufficient that he wants no more state and no more wealth, and the knowledge that he cannot stand without the prince",
+    "Permission to build his own faction at court",
+    "A guaranteed succession for his children"
+   ],
+   "answer": 1,
+   "explain": "Desire for change is the seed of ministerial treason; Machiavelli's remedy is satiety plus dependence — the minister's whole position must hang on the prince's survival.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "Why does Machiavelli treat the minister question as a test of the prince rather than of the minister?",
+   "choices": [
+    "Because ministers are interchangeable",
+    "Because a prince's selection reveals whether he can discern men — and discerning men is the skill on which counsel, command, and government all depend",
+    "Because ministers have no independent importance",
+    "Because the law holds princes responsible for their servants' crimes"
+   ],
+   "answer": 1,
+   "explain": "Choosing is judging: the same faculty that picks a Venafro also weighs advice and reads character, so the court a prince gathers is a portrait of his own intellect.",
+   "quote": "",
+   "anchor": "Chapter XXII",
+   "part": 21
+  },
+  {
+   "q": "What does Machiavelli call the plague with which courts are full, and why is it so hard to guard against?",
+   "choices": [
+    "Spies, because they cannot be identified",
+    "Flatterers, because men are so pleased with their own affairs and so easily deceived in them that they can barely defend themselves",
+    "Debt, because princes always overspend",
+    "Ambition, because every courtier wants the throne"
+   ],
+   "answer": 1,
+   "explain": "Self-love is the flatterer's ally inside the prince himself; the danger is not merely that flatterers exist but that the prince is disposed to believe them.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What is the only way, Machiavelli says, for a prince to guard himself against flattery?",
+   "choices": [
+    "To banish all courtiers above a certain age",
+    "To make men understand that they do not offend him by telling him the truth",
+    "To consult only foreign advisers",
+    "To take all decisions in writing"
+   ],
+   "answer": 1,
+   "explain": "Truth must be made safe at court — but the chapter immediately adds the counterweight, because unrestricted licence to speak destroys reverence.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What danger arises if every man is free to tell the prince the truth?",
+   "choices": [
+    "The prince will hear too many contradictory plans",
+    "Respect and reverence for the prince are diminished, so he must take a third course between the two extremes",
+    "The ministers will resign",
+    "Foreign powers will learn his secrets"
+   ],
+   "answer": 1,
+   "explain": "Truth-telling must be rationed by selection: a chosen few, on chosen subjects, so that honesty survives without the prince's majesty dissolving into a debating society.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What procedure does Machiavelli recommend for taking counsel?",
+   "choices": [
+    "Open council where any subject may speak",
+    "The prince selects wise men in his state and gives them alone freedom to tell the truth, only about the things he asks — but he should ask about everything, listen patiently, and then decide by himself in his own manner",
+    "Written memoranda, read by the prince in private and never discussed",
+    "Counsel only from his oldest hereditary servants"
+   ],
+   "answer": 1,
+   "explain": "The design combines candour with control: wide inquiry, narrow licence, and a decision that is visibly the prince's own.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "How should a prince treat a counsellor who, from any motive, withholds the truth from him?",
+   "choices": [
+    "Promote him for his discretion",
+    "Show himself angry with him, so that honesty is known to be safe and concealment dangerous",
+    "Ignore the omission",
+    "Ask the other counsellors to vote on the matter"
+   ],
+   "answer": 1,
+   "explain": "The incentive structure must run against flattery: men speak truth when silence and soft answers are what get punished.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "When should a prince take counsel, and whose wish should govern the timing?",
+   "choices": [
+    "Whenever his counsellors wish, since they know the business",
+    "Only when he wishes, not when others wish — he should discourage anyone from advising him unasked, while being himself a constant and patient inquirer",
+    "Only in emergencies",
+    "Only on fixed council days"
+   ],
+   "answer": 1,
+   "explain": "Unasked advice is an encroachment on majesty; asked advice is an instrument of rule. The initiative must stay with the prince.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What was the defect in the Emperor Maximilian's way of proceeding, as Machiavelli tells it?",
+   "choices": [
+    "He consulted everyone and followed the majority",
+    "He never communicated his designs to anyone and never took counsel, yet when his plans emerged in execution and were contradicted by those about him, he was easily diverted from them — so nothing he did stood firm",
+    "He took counsel only from astrologers",
+    "He delegated all government to one minister"
+   ],
+   "answer": 1,
+   "explain": "Maximilian combined the worst of both systems: no counsel beforehand, no firmness afterwards. Secrecy without resolution left his intentions unknown even to himself.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What is the chapter's famous conclusion about the source of good advice?",
+   "choices": [
+    "Good counsels, whencesoever they come, are born of the wisdom of the prince, and not the wisdom of the prince from good counsels",
+    "Good advice comes only from long experience",
+    "A prince is wise in proportion to the number of his counsellors",
+    "Good counsels are heaven's gift and cannot be arranged"
+   ],
+   "answer": 0,
+   "explain": "The direction of causation is the point: because a prince must recognise, reconcile, and act on advice, its goodness depends on the judgement of the man receiving it.",
+   "quote": "good counsels, whencesoever they come, are born of the wisdom of the prince",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "Why can a prince who is not wise himself not simply collect good advisers and pick their best advice?",
+   "choices": [
+    "Because advisers refuse to serve unwise princes",
+    "Because he will not know how to recognise good advice from bad, nor how to correct or reconcile differing counsellors, so their disagreements will leave him confused",
+    "Because good advisers are too expensive",
+    "Because the law forbids delegating judgement"
+   ],
+   "answer": 1,
+   "explain": "Using counsel is itself an act of judgement; without wisdom of his own the prince cannot operate the machine, however excellent its parts.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What is the single exception Machiavelli allows, in which a prince not wise himself may nevertheless be well governed?",
+   "choices": [
+    "If he inherits his father's counsellors intact",
+    "If he gives himself up entirely to being governed by one single man of surpassing prudence — though that man may in time deprive him of the state",
+    "If he rules by lot among his advisers' opinions",
+    "If he is guided by the Church"
+   ],
+   "answer": 1,
+   "explain": "Total delegation can substitute for wisdom but at a price: the indispensable governor stands close enough to the throne to take it.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "How does Chapter XXIII's counsel procedure protect against the danger identified in Chapter XIX?",
+   "choices": [
+    "It prevents conspiracies by keeping plans secret",
+    "By keeping advice selective and the decision visibly the prince's own, it preserves the gravity and firmness whose absence makes a prince contemptible",
+    "It ensures the soldiers are always consulted",
+    "It removes the need for ministers altogether"
+   ],
+   "answer": 1,
+   "explain": "XIX warned that a prince held irresolute becomes despised; XXIII's design — hear the chosen few, then decide alone — manufactures the appearance and reality of resolution.",
+   "quote": "",
+   "anchor": "Chapter XXIII",
+   "part": 22
+  },
+  {
+   "q": "What would the rules given in the preceding chapters accomplish for a new prince who observed them carefully?",
+   "choices": [
+    "They would make him loved by all foreign powers",
+    "They would make him appear ancient — well established — and render him more secure and firm in the state than if he had been long settled in it",
+    "They would guarantee him victory in every war",
+    "They would exempt him from fortune's power entirely"
+   ],
+   "answer": 1,
+   "explain": "The chapter opens by gathering the whole book: conduct, not pedigree, is what makes a prince seem and be established.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "Why are the actions of a new prince observed more closely than those of a hereditary one, and with what effect?",
+   "choices": [
+    "Because spies report on him more often",
+    "Because when his actions are recognised as virtuous they win and bind men to him more than ancient blood does",
+    "Because hereditary princes are protected by law from criticism",
+    "Because new princes must publish accounts of their deeds"
+   ],
+   "answer": 1,
+   "explain": "Novelty is an opportunity: the new prince is watched, and watched virtue converts into a loyalty stronger than inherited legitimacy.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "Which rulers does Machiavelli name as Italian princes who lost their states in his own time?",
+   "choices": [
+    "The Duke of Urbino and the Countess of Forlì",
+    "The King of Naples and the Duke of Milan",
+    "The Pope and the King of France",
+    "The Marquis of Mantua and the Duke of Ferrara"
+   ],
+   "answer": 1,
+   "explain": "Frederick of Naples and Lodovico Sforza of Milan are the standing examples of the Italian collapse after 1494 that the whole book seeks to explain.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "What defects did those fallen princes share, on Machiavelli's diagnosis?",
+   "choices": [
+    "Excessive piety and small treasuries",
+    "A common defect in arms, and besides that, either the people were hostile to them or they could not secure themselves against the great",
+    "They trusted the Church too much",
+    "They built too many fortresses"
+   ],
+   "answer": 1,
+   "explain": "The diagnosis recapitulates the book: military unpreparedness first, then the domestic failures of hatred and insecurity treated in Chapters XVII and XIX.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "Why does Machiavelli refuse to let these princes blame fortune for their fall?",
+   "choices": [
+    "Because fortune does not exist",
+    "Because in quiet times they never imagined a change could come and made no provision against bad weather; when the storm arrived they thought of flight instead of defence — their indolence, not fortune, ruined them",
+    "Because the Pope had promised to protect them",
+    "Because their enemies were weaker than they were"
+   ],
+   "answer": 1,
+   "explain": "This is the bridge to Chapter XXV: fortune governs only the ground men have left unprepared, and the Italian princes left everything unprepared.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "What did the fallen princes do when adversity actually came?",
+   "choices": [
+    "They shut themselves in their fortresses and were starved out",
+    "They thought of flight rather than defence, hoping the people, disgusted with the insolence of the victors, would recall them",
+    "They called in the Turks against the French",
+    "They abdicated in favour of their sons"
+   ],
+   "answer": 1,
+   "explain": "Flight-plus-hope-of-recall is Machiavelli's contemptuous summary of their strategy: it depends entirely on others and fails precisely when it is needed.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "Why is hoping to be recalled by a disgusted people a bad last resort, even when it works?",
+   "choices": [
+    "Because recalled princes must pay double taxes",
+    "Because it does not rest with the prince himself, and even if it succeeds it leaves him insecure, resting on a foundation that is not his own",
+    "Because the people always recall the wrong man",
+    "Because foreign powers never permit it"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli's standard is self-dependence: a defence that depends on the enemy's misbehaviour and the people's mood is no defence at all.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "What are the only defences Machiavelli calls good, certain, and durable?",
+   "choices": [
+    "Those guaranteed by treaty with great powers",
+    "Those that depend on yourself and your own valour (virtù)",
+    "Those built of stone and artillery",
+    "Those provided by a large treasury"
+   ],
+   "answer": 1,
+   "explain": "The sentence is the book's thesis in miniature, and it sets up the fortune chapter: what depends on you is the half of the world fortune does not rule.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "What provision, by analogy, should the Italian princes have made in prosperous times?",
+   "choices": [
+    "Larger dowries for their daughters' marriages",
+    "The provision men make against foul weather and floods — preparation in calm times so that when fortune turns they are in a position to resist her",
+    "A permanent embassy at the French court",
+    "A store of relics to win heaven's favour"
+   ],
+   "answer": 1,
+   "explain": "The flood image appears here in seed and blooms in Chapter XXV's river: foresight is simply preparation made while preparation is still possible.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "How does this chapter answer the common excuse that fortune governs everything and men can do nothing?",
+   "choices": [
+    "By agreeing, and advising prayer",
+    "By showing that the princes who fell were the authors of their own ruin through indolence — they are not to blame fortune, but their own laziness and want of foresight",
+    "By arguing that republics, unlike princes, are immune to fortune",
+    "By claiming that Italy's geography made resistance impossible"
+   ],
+   "answer": 1,
+   "explain": "Before XXV concedes fortune her half, XXIV reclaims the other half for human responsibility: the Italian disaster was earned in peacetime.",
+   "quote": "",
+   "anchor": "Chapter XXIV",
+   "part": 23
+  },
+  {
+   "q": "What common opinion does Machiavelli set out to qualify at the start of this chapter?",
+   "choices": [
+    "That princes are chosen by God",
+    "That the affairs of the world are governed by fortune and by God in such a way that men cannot direct them or find any remedy",
+    "That republics are always superior to principalities",
+    "That war is decided by numbers alone"
+   ],
+   "answer": 1,
+   "explain": "Many in his age, he says, have surrendered to fatalism — especially after Italy's recent overturnings. He answers that free will is not destroyed.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "How much of human action does Machiavelli finally assign to fortune?",
+   "choices": [
+    "All of it",
+    "None of it",
+    "Fortune is the arbiter of about half of our actions, leaving the other half, or close to it, to our own control",
+    "A quarter, with the rest divided between God and men"
+   ],
+   "answer": 2,
+   "explain": "The famous fraction: fortune governs half the world, but she leaves the other half to us — which is why preparation and method matter.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "To what does Machiavelli compare fortune in this chapter's central image?",
+   "choices": [
+    "A wheel that raises and casts down men in turn",
+    "One of those raging rivers which, when in flood, everyone flees before and yields to, though in calm weather men can make provision against it with dikes and embankments",
+    "A woman spinning thread in the dark",
+    "A storm at sea that no pilot can read"
+   ],
+   "answer": 1,
+   "explain": "The river is irresistible in flood and manageable in calm — the whole doctrine of the chapter is in the timing of the dikes.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "Why does Machiavelli compare Italy to an open country without dikes or banks?",
+   "choices": [
+    "Because Italy has no natural mountain barriers",
+    "Because her princes made no preparations of valour in quiet times, and fortune shows her power where valour has not prepared to resist her",
+    "Because the French destroyed Italy's fortifications",
+    "Because Italy's rivers flood every spring"
+   ],
+   "answer": 1,
+   "explain": "Had some dike of virtù been raised — in Germany, Spain, or France, he notes, such provision existed — the great inundation of foreign invasion would not have made the changes it did.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "What, in the chapter's central doctrine, determines whether a prince prospers?",
+   "choices": [
+    "The size of his army relative to his neighbours'",
+    "Whether his mode of proceeding fits the quality of the times — agreement between method and circumstance",
+    "His descent from an ancient house",
+    "The advice of astrologers about fortunate days"
+   ],
+   "answer": 1,
+   "explain": "Men prosper while their methods accord with the times and fail when they discord — success is a match, not a fixed recipe of caution or boldness.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "Why can two princes who proceed in opposite ways — one cautiously, one impetuously — both succeed?",
+   "choices": [
+    "Because fortune is random and rewards anyone eventually",
+    "Because each may encounter times suited to his own method; the method is not right or wrong in itself, only fitted or unfitted to the moment",
+    "Because their subjects cannot tell the difference",
+    "Because caution and impetuosity produce identical results"
+   ],
+   "answer": 1,
+   "explain": "And the same logic explains why two princes using the same method can meet opposite fates: one had the times for it, the other did not.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "Why do men fail to change their methods when the times change?",
+   "choices": [
+    "Because their counsellors forbid it",
+    "Because they cannot deviate from the path nature inclines them to, and, having always prospered by one way of proceeding, they cannot persuade themselves to leave it",
+    "Because the law fixes a prince's style of rule",
+    "Because their armies would mutiny"
+   ],
+   "answer": 1,
+   "explain": "Character is the trap: the cautious man cannot become impetuous when impetuosity is needed, so his ruin is built into his consistency.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "How did Pope Julius II succeed in all his enterprises, and what would have destroyed him?",
+   "choices": [
+    "He proceeded cautiously and would have failed in bold times",
+    "He acted impetuously in everything and found the times and circumstances suited to that mode; had he lived until times required caution, he would have been ruined, for he could never have deviated from his impetuous nature",
+    "He bribed every opponent, and would have failed when the money ran out",
+    "He relied on Swiss infantry, and would have failed when they retired"
+   ],
+   "answer": 1,
+   "explain": "Julius is the doctrine embodied: not wisdom but fit. His short pontificate, Machiavelli adds, never gave the times a chance to turn against his method.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "Where does fortune turn her forces, according to the river passage?",
+   "choices": [
+    "Against the richest states first",
+    "Where she knows that barriers and defences have not been raised to constrain her",
+    "Against new princes before hereditary ones",
+    "Wherever rivers actually flow"
+   ],
+   "answer": 1,
+   "explain": "Fortune's power is opportunistic in a precise sense: she presses exactly where preparation is absent, which is why the unprepared half of life is hers.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "What does Machiavelli conclude from his claim that fortune is a woman?",
+   "choices": [
+    "That princes should distrust all female advisers",
+    "That she must be beaten and ill-used to be kept under, and that she favours the bold — being a lover of young men, who are less cautious, more violent, and command her with more audacity",
+    "That fortune is fickle and cannot be influenced at all",
+    "That she rewards those who flatter her with temples"
+   ],
+   "answer": 1,
+   "explain": "The notorious close follows the chapter's logic to its end: since fortune yields to force and fit, impetuosity is on balance the better bet — it is better to be impetuous than cautious.",
+   "quote": "Fortune is a woman, and if you wish to keep her under it is necessary to beat and ill-use her",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "How does this chapter complete the warning given to the Italian princes in Chapter XXIV?",
+   "choices": [
+    "It contradicts XXIV by restoring fortune's total power",
+    "XXIV blamed the princes for making no provision in quiet times; XXV supplies the theory — provision is the dikes, and the half of life governed by preparation is the half fortune does not rule",
+    "It repeats XXIV word for word",
+    "It shifts the blame to the Italian peoples"
+   ],
+   "answer": 1,
+   "explain": "Read together, the two chapters are one argument in two registers: history's indictment first, then the philosophy that explains it.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "What happens to the cautious prince when the times turn and demand impetuous action?",
+   "choices": [
+    "He hires impetuous captains and survives unchanged",
+    "He is ruined, because he does not know how to change and cannot act against the method that has always served him",
+    "He abdicates in favour of a younger man",
+    "He wins anyway, since caution is never wrong"
+   ],
+   "answer": 1,
+   "explain": "Machiavelli's examples run both ways: as Julius would have failed in cautious times, the cautious man fails in bold ones — ruin comes from the mismatch, not the method.",
+   "quote": "",
+   "anchor": "Chapter XXV",
+   "part": 24
+  },
+  {
+   "q": "To whom is this exhortation addressed, and what deed is urged?",
+   "choices": [
+    "To the Emperor, to restore the Roman Empire",
+    "To the illustrious house of Medici — that it should seize Italy and free her from the barbarians",
+    "To the Venetian Senate, to lead a league of all Italy",
+    "To the King of France, to withdraw his armies"
+   ],
+   "answer": 1,
+   "explain": "The book ends as a summons: the Medici, favoured by God and by the Church — a Medici sits on the papal throne — are called to the work no Italian prince has done.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "How does Machiavelli describe Italy's present condition?",
+   "choices": [
+    "Prosperous but disunited in religion",
+    "More enslaved than the Hebrews, more oppressed than the Persians, more scattered than the Athenians — without head, without order, beaten, despoiled, torn, and overrun",
+    "Poor but well governed by her local lords",
+    "United under foreign protection and content"
+   ],
+   "answer": 1,
+   "explain": "The triple comparison to the Hebrews, Persians, and Athenians is deliberate: each of those peoples, in extremity, found a redeemer — Moses, Cyrus, Theseus.",
+   "quote": "more enslaved than the Hebrews, more oppressed than the Persians, more scattered than the Athenians",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "Why is Italy's extremity itself the opportunity, in the logic Machiavelli established in Chapter VI?",
+   "choices": [
+    "Because desperate peoples pay higher taxes",
+    "Because a founder needs matter ready to receive his form: as Moses found Israel enslaved in Egypt and Cyrus found the Persians discontented under the Medes, Italy's leaderlessness makes her ready for a redeemer",
+    "Because foreign armies are about to leave on their own",
+    "Because the Church has promised to fund the war"
+   ],
+   "answer": 1,
+   "explain": "Chapter VI taught that the great founders were given their opportunity by fortune; XXVI argues the same occasion — a people crushed into readiness — now lies open in Italy.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "What signs does Machiavelli list that God has shown favour to the enterprise?",
+   "choices": [
+    "Comets and earthquakes across Italy",
+    "The sea has opened, a cloud has shown the way, water has gushed from the rock, and manna has rained — the Exodus signs repeated",
+    "The recovery of the Holy Sepulchre",
+    "A prophecy delivered at Loreto"
+   ],
+   "answer": 1,
+   "explain": "He borrows the miracles of Exodus wholesale: the same God who cleared a path for Moses has, he claims, already begun to clear one for Italy's deliverer.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "What has Italy, in Machiavelli's picture, been waiting and praying for?",
+   "choices": [
+    "A general council to reform the Church",
+    "A redeemer — one who should heal her wounds and end the ravaging and plundering of Lombardy and the kingdoms of Naples and Tuscany",
+    "Permission to hire Swiss armies permanently",
+    "The return of the Empire's capital to Rome"
+   ],
+   "answer": 1,
+   "explain": "After so many revolutions of war and so many sufferings, Italy prays God to send someone to redeem her from the barbarian cruelties and insolences — the role the chapter offers the Medici.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "Why, Machiavelli argues, has Italian valour failed in armies despite Italians excelling as individuals?",
+   "choices": [
+    "Because Italians lack horses and artillery",
+    "Because in duels and small combats Italians show superior strength, dexterity, and ingenuity, but in armies they fail through want of obedience — the defect lies in the heads, the commanders, not the members",
+    "Because the best Italian soldiers serve abroad",
+    "Because Italian soil is unsuited to large battles"
+   ],
+   "answer": 1,
+   "explain": "The diagnosis protects Italian honour while indicting its leadership: the raw material of a great army exists, lacking only the orders and the commander to shape it.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "What must the redeemer therefore introduce, beyond his own person?",
+   "choices": [
+    "Foreign alliances guaranteed by marriage",
+    "New orders — his own arms and a new military organisation — since the existing infantry systems and commanders have all failed Italy",
+    "A general tax reform",
+    "A crusade against the Turks first"
+   ],
+   "answer": 1,
+   "explain": "This is the practical core beneath the rhetoric, and it is Chapters XII–XIII returning: no redemption is possible on mercenary or auxiliary foundations.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "What does Machiavelli say of the present 'barbarian dominion' over Italy?",
+   "choices": [
+    "That it is mild and widely accepted",
+    "That it stinks to everyone — so that all are ready to follow a banner, if only someone will raise one",
+    "That it can be ended by diplomacy alone",
+    "That it is ordained by God as punishment"
+   ],
+   "answer": 1,
+   "explain": "Universal disgust is the political resource: the redeemer does not need to manufacture willingness, only to give it a standard to gather to.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "Why does Machiavelli single out the Medici house as favoured for this task?",
+   "choices": [
+    "Because Florence is the richest city in Italy",
+    "Because the house is favoured by God and by the Church, which it now governs — with a Medici pope — and by its own fortune and valour",
+    "Because the Medici descend from Roman emperors",
+    "Because the other Italian houses have all died out"
+   ],
+   "answer": 1,
+   "explain": "A Medici on the throne of St Peter (Leo X) plus Medici rule in Florence gives the family a combination of spiritual authority and territorial base no rival can match.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "What do the closing lines, quoted from Petrarch, promise?",
+   "choices": [
+    "That Italy's allies will arrive from beyond the Alps",
+    "That valour against fury will take up arms and the combat will be short, because the ancient valour in Italian hearts is not yet dead",
+    "That poetry will outlast all empires",
+    "That Florence will rule Italy within a year"
+   ],
+   "answer": 1,
+   "explain": "The book that began with a cold taxonomy of states ends in verse and exhortation — Petrarch's lines supply the prophecy Machiavelli's analysis has been building toward.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  },
+  {
+   "q": "How does this final chapter gather up the whole argument of The Prince?",
+   "choices": [
+    "It abandons analysis for pure prophecy",
+    "It presents the redeemer as the book's ideal reader made real: an armed prophet of Chapter VI, resting on his own arms of Chapters XII–XIII, practising the qualities of XV–XIX, and seizing the occasion fortune offers in XXV",
+    "It retracts the earlier chapters as too severe",
+    "It argues that republics, after all, are Italy's only hope"
+   ],
+   "answer": 1,
+   "explain": "XXVI is not an appendix but the destination: every doctrine of the treatise converges on the single figure who might act on all of them at once.",
+   "quote": "",
+   "anchor": "Chapter XXVI",
+   "part": 25
+  }
+ ]
+}

@@ -1186,7 +1186,7 @@ async function bankQuiz(text){
     return {q:q.q,choices:order.map(j=>q.choices[j]),answer:order.indexOf(q.answer),explain:q.explain||"",quote:q.quote||""}});
   // a short set gets topped up with a couple of recall questions from the passage
   if(qs.length<3){const extra=localQuiz(text);if(extra)qs.push(...extra.questions.slice(0,3-qs.length))}
-  return {intro:bank.intro||"",questions:qs,bank:true};
+  return {intro:(bank.intros&&bank.intros[CH])||bank.intro||"",questions:qs,bank:true};
 }
 async function startQuiz(){
   if(!BOOK)return;
