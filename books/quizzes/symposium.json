@@ -1,0 +1,922 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Apollodorus is retelling another man's evening. Let us check who heard what, and how the speeches began.",
+  "1": "Pausanias splits Love in two and tests every custom against the split. Watch which Love each rule belongs to.",
+  "2": "A doctor widens Love to all of nature; then a comic poet tells where we were cut in half.",
+  "3": "Agathon crowns Love with every beauty; Socrates asks a few small questions, and the crown quietly falls apart.",
+  "4": "A priestess rebuilds Love from lack and longing, rung by rung. Then the door bursts open: Alcibiades."
+ },
+ "questions": [
+  {
+   "q": "Who actually tells the story of Agathon's party in the dialogue's frame?",
+   "choices": [
+    "Aristodemus, who was at the party",
+    "Apollodorus, retelling what Aristodemus told him",
+    "Glaucon, who met Socrates the next day",
+    "Phaedrus, the host of the earlier celebration"
+   ],
+   "answer": 1,
+   "explain": "Apollodorus narrates to an unnamed companion. He was not present himself; he is repeating the account of Aristodemus, who was there, which makes the whole dialogue a story at several removes.",
+   "quote": "",
+   "anchor": "172a-173e · the frame narrative",
+   "part": 0
+  },
+  {
+   "q": "Why can Apollodorus claim his secondhand account is reliable?",
+   "choices": [
+    "He took notes during the party",
+    "Aristodemus wrote the speeches down for him",
+    "He checked some of the details with Socrates himself, who confirmed them",
+    "Glaucon had heard the same version from Agathon"
+   ],
+   "answer": 2,
+   "explain": "Apollodorus says he asked Socrates about some points Aristodemus had reported, and Socrates confirmed them. Plato builds the chain of transmission into the dialogue so the reader knows exactly how the report reached us.",
+   "quote": "",
+   "anchor": "173a-e · the frame narrative",
+   "part": 0
+  },
+  {
+   "q": "What strikes Aristodemus as unusual when he meets Socrates on the road?",
+   "choices": [
+    "Socrates is carrying a lyre and singing",
+    "Socrates has crowned himself with a victory wreath",
+    "Socrates is silent and will not answer questions",
+    "Socrates is freshly bathed and wearing fine sandals, which he rarely does"
+   ],
+   "answer": 3,
+   "explain": "Socrates is normally barefoot and careless of his appearance. The bath and sandals are a joke in themselves: he has beautified himself because he is going to dine with the beautiful Agathon.",
+   "quote": "",
+   "anchor": "174a · the road to Agathon's house",
+   "part": 0
+  },
+  {
+   "q": "How does the uninvited Aristodemus come to be at Agathon's dinner at all?",
+   "choices": [
+    "Socrates invites him along, joking with Homer's line about Menelaus coming uninvited to a feast",
+    "Agathon had sent him a written invitation that morning",
+    "He follows Socrates secretly and slips in with the servants",
+    "Phaedrus meets him at the door and brings him in"
+   ],
+   "answer": 0,
+   "explain": "Socrates himself proposes it, playfully worrying that he is reversing Homer: in the Iliad the better man, Menelaus, comes uninvited to the worse man's feast, whereas here the inferior Aristodemus would come to the better Agathon's.",
+   "quote": "",
+   "anchor": "174a-c · the invitation",
+   "part": 0
+  },
+  {
+   "q": "What had Agathon done the day before the party?",
+   "choices": [
+    "He had been acquitted in a famous trial",
+    "He had won first prize with his first tragedy",
+    "He had married and held the wedding feast",
+    "He had returned from an embassy to Sparta"
+   ],
+   "answer": 1,
+   "explain": "Agathon won the tragic competition the previous day and celebrated with his chorus and friends; this quieter dinner is the day after, for a smaller circle. That is also why the guests are in no state for heavy drinking.",
+   "quote": "",
+   "anchor": "173a, 176a · the victory celebration",
+   "part": 0
+  },
+  {
+   "q": "Why do the guests agree to drink only lightly this evening?",
+   "choices": [
+    "The wine has run out after yesterday's feast",
+    "Agathon has forbidden wine in his house",
+    "They are still worn out and hung over from yesterday's drinking",
+    "Socrates refuses to attend unless the drinking is moderate"
+   ],
+   "answer": 2,
+   "explain": "Pausanias opens by admitting they were all overcome by drink the day before, and Eryximachus the physician backs him: drunkenness is bad for men. Each man will drink only as much as he pleases, with no compulsion.",
+   "quote": "",
+   "anchor": "176a-e · the party's rules",
+   "part": 0
+  },
+  {
+   "q": "What happens to the flute-girl, and why?",
+   "choices": [
+    "She is sent away so the company can spend the evening in conversation instead",
+    "She is asked to play louder to cover the noise of the street",
+    "She is crowned and given the seat of honour",
+    "She leaves because Socrates arrives late and the music must restart"
+   ],
+   "answer": 0,
+   "explain": "Eryximachus proposes dismissing her — she may play to herself or to the women inside — so that the men entertain one another with speeches. The whole dialogue depends on this decision: talk replaces music and drinking.",
+   "quote": "",
+   "anchor": "176e · the flute-girl dismissed",
+   "part": 0
+  },
+  {
+   "q": "Whose complaint gives the evening its topic, the praise of Love?",
+   "choices": [
+    "Agathon complains that poets neglect tragedy",
+    "Pausanias complains that no one praises friendship",
+    "Eryximachus complains that medicine is never honoured in song",
+    "Phaedrus complains that no hymn or poem has ever honoured so ancient and mighty a god as Love"
+   ],
+   "answer": 3,
+   "explain": "Eryximachus reports Phaedrus' standing grievance: poets have composed hymns to gods far lesser than Eros, yet no one has ever made an encomium of Love. The company adopts his remedy — each man, in turn, will deliver the finest speech he can in Love's praise.",
+   "quote": "",
+   "anchor": "177a-d · the proposal of speeches",
+   "part": 0
+  },
+  {
+   "q": "Why does Phaedrus speak first of all the company?",
+   "choices": [
+    "He is the eldest man present",
+    "He is reclining first and is the 'father of the discussion,' since the idea was his",
+    "Agathon appoints him as a compliment to his family",
+    "Socrates refuses to begin and passes the turn to him"
+   ],
+   "answer": 1,
+   "explain": "Eryximachus calls Phaedrus the father of the discourse because the topic came from his complaint, and he happens to recline first on the couches. The order of speeches follows the seating around the room.",
+   "quote": "",
+   "anchor": "177d-e · the order of speakers",
+   "part": 0
+  },
+  {
+   "q": "What is the first great claim of Phaedrus' speech about Love?",
+   "choices": [
+    "Love is the youngest of the gods, fleeing old age",
+    "Love is not a god at all but a spirit between gods and men",
+    "Love is the oldest of the gods, and has no parents",
+    "Love was born of Resource and Poverty at Aphrodite's birthday feast"
+   ],
+   "answer": 2,
+   "explain": "Phaedrus insists Eros is among the very oldest beings: no poet or parent is ever assigned to him, and Hesiod, Acusilaus and Parmenides place him at the beginning of things. Later speakers will contradict this directly — Agathon makes Love the youngest, Diotima makes him no god at all.",
+   "quote": "",
+   "anchor": "178a-c · Phaedrus' speech",
+   "part": 0
+  },
+  {
+   "q": "Why, according to Phaedrus, would an army of lovers and their beloveds be nearly invincible?",
+   "choices": [
+    "Each man would be ashamed to be seen by his beloved doing anything cowardly, and would die many times over rather than be disgraced before him",
+    "Love gives soldiers prophetic dreams before battle",
+    "Lovers are physically stronger than other men",
+    "The gods fight openly on the side of lovers"
+   ],
+   "answer": 0,
+   "explain": "Phaedrus' core mechanism is shame and emulation: a man will endure being seen deserting by anyone except his beloved. A city or army bound by such ties would hold together as no other force could.",
+   "quote": "",
+   "anchor": "178e-179a · Phaedrus' speech",
+   "part": 0
+  },
+  {
+   "q": "Why does Phaedrus say the gods honoured Achilles even above Alcestis?",
+   "choices": [
+    "Achilles killed Hector, the greater enemy",
+    "Alcestis returned from the dead, which cheapened her sacrifice",
+    "Achilles was younger than Alcestis when he died",
+    "Achilles was the beloved, not the lover, yet still chose to die for Patroclus — and the gods prize the beloved's devotion to a lover most of all"
+   ],
+   "answer": 3,
+   "explain": "Alcestis, a lover, died for her husband Admetus and was allowed back from Hades. Achilles, though only the beloved, chose certain death to avenge Patroclus, so the gods sent him to the Islands of the Blest. Phaedrus also corrects Aeschylus, who wrongly made Achilles the lover: he was the younger, beardless beloved.",
+   "quote": "",
+   "anchor": "179e-180b · Phaedrus' speech",
+   "part": 0
+  },
+  {
+   "q": "In Phaedrus' telling, why was Orpheus sent back from Hades empty-handed?",
+   "choices": [
+    "He looked back at Eurydice too soon",
+    "He was only a harp-player and showed himself soft: he tried to get his wife back alive by cunning instead of dying for love as Alcestis did",
+    "He had offended Apollo, the god of music",
+    "He offered the gods a false sacrifice"
+   ],
+   "answer": 1,
+   "explain": "Phaedrus treats Orpheus as the counterexample: the gods showed him a phantom of his wife because he lacked the courage to die for love, and they later let him be torn apart by women. Devotion unto death is Phaedrus' measure throughout the speech.",
+   "quote": "",
+   "anchor": "179d-e · Phaedrus' speech",
+   "part": 0
+  },
+  {
+   "q": "Who speaks second, immediately after Phaedrus?",
+   "choices": [
+    "Eryximachus",
+    "Aristophanes",
+    "Pausanias",
+    "Agathon"
+   ],
+   "answer": 2,
+   "explain": "The order follows the couches: Phaedrus, then Pausanias, then — after an interruption — Eryximachus and Aristophanes, then Agathon, then Socrates. Pausanias begins by saying Phaedrus set the theme badly, because 'Love' is not one thing.",
+   "quote": "",
+   "anchor": "180c · the order of speakers",
+   "part": 1
+  },
+  {
+   "q": "Why does Pausanias say a simple praise of 'Love' is a mistake?",
+   "choices": [
+    "Love is a mortal, not a god, so praise does not apply",
+    "There are two Aphrodites, and Love is inseparable from Aphrodite, so there must be two Loves as well",
+    "The word 'love' means different things in different cities",
+    "Phaedrus has already said everything worth saying"
+   ],
+   "answer": 1,
+   "explain": "Pausanias' whole speech rests on this division. The elder Aphrodite, motherless daughter of Uranus (Heaven), gives the Heavenly Love; the younger, daughter of Zeus and Dione, gives the Common Love. Each must be praised — or blamed — separately.",
+   "quote": "",
+   "anchor": "180c-e · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "How does Pausanias characterise the Common Love?",
+   "choices": [
+    "It is indiscriminate: of women as much as of boys, of the body more than the soul, and it seeks only the act",
+    "It is felt only by the old and the wise",
+    "It lasts for life and aims at virtue",
+    "It is found only among philosophers"
+   ],
+   "answer": 0,
+   "explain": "The Common Love is random in its objects and brief in its duration: it fastens on the least intelligent partners and vanishes when the bloom of youth it wanted has passed. It is the love of the baser sort of man.",
+   "quote": "",
+   "anchor": "181a-c · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "What marks off the beloved of the Heavenly Love from the Common Love's objects?",
+   "choices": [
+    "He must be wealthy and well-born",
+    "He must be a foreigner rather than a citizen",
+    "He must be younger than twelve and kept from all study",
+    "He is male, and loved only when his mind is developing and his beard begins to grow — the age when love can be for life and for the soul"
+   ],
+   "answer": 3,
+   "explain": "The Heavenly Love turns to the stronger and more intelligent sex, and waits for the age of reason: such a union aims at a lifelong partnership in virtue, not at a passing use of a body. This patience is Pausanias' test of which Love is at work.",
+   "quote": "",
+   "anchor": "181c-d · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "Why does Pausanias call the Athenian custom about lovers 'complex' and hard to understand?",
+   "choices": [
+    "Athens has no written law on the subject at all",
+    "The custom seems to point both ways: lovers are encouraged and praised, yet fathers set attendants over boys to keep lovers away and schoolfellows taunt any boy who yields",
+    "Athenians change the law every year",
+    "The custom is copied word for word from Sparta"
+   ],
+   "answer": 1,
+   "explain": "Athens praises the lover's devotion and forgives his strange behaviour, yet surrounds the boy with guards and reproaches. Pausanias reads the contradiction as deliberate: the custom is a test that sorts honourable love from base, since only a love that survives delay and difficulty proves its aim is virtue.",
+   "quote": "",
+   "anchor": "182a-183e · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "How do the customs Pausanias surveys in other places differ?",
+   "choices": [
+    "In Elis and Boeotia custom simply calls it honourable to gratify a lover, while in Ionia and lands under the Persians it is counted disgraceful",
+    "Everywhere outside Athens the practice is simply forbidden",
+    "In Sparta lovers are put to death",
+    "In Ionia boys choose their own lovers by lot"
+   ],
+   "answer": 0,
+   "explain": "Pausanias contrasts the simple customs — unqualified approval in Elis and Boeotia, unqualified disgrace under barbarian rule, where tyrants fear the strong friendships and ambitions love breeds — with Athens' deliberately two-sided rule, which he takes to be the finest because it tests motives.",
+   "quote": "",
+   "anchor": "182b-d · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "In Pausanias' account, what makes it base for a beloved to gratify a lover?",
+   "choices": [
+    "Doing so at all, under any circumstances",
+    "Doing so before the lover has spoken in public",
+    "Doing so for money or political influence, or being deceived in a lover who proves base and poor in virtue — yielding to wealth or power rather than to goodness",
+    "Doing so when the lover is older than the beloved"
+   ],
+   "answer": 2,
+   "explain": "For Pausanias no act of this kind is honourable or disgraceful in itself: everything turns on the manner and the motive. To be cheated by promises of money or office is disgrace; to be deceived in a supposedly good man is no disgrace at all, because the intention was virtue.",
+   "quote": "",
+   "anchor": "184a-185b · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "What is the one kind of 'voluntary slavery' Pausanias declares entirely honourable?",
+   "choices": [
+    "Serving a general through a whole campaign",
+    "Serving the city as a magistrate's attendant",
+    "Serving a rich patron until he makes you wealthy",
+    "Serving a lover for the sake of wisdom and virtue — submitting to any service in order to become better"
+   ],
+   "answer": 3,
+   "explain": "Just as a lover may perform any service without disgrace, a beloved may serve a lover in return for education in wisdom and virtue. When the two rules meet — the lover able to teach, the beloved eager to learn — Pausanias says the union is wholly honourable and in accordance with the Heavenly Love.",
+   "quote": "",
+   "anchor": "184c-e · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "What does Pausanias note about the oaths lovers swear?",
+   "choices": [
+    "They are the most binding oaths in Athenian law",
+    "The gods themselves are said to forgive a lover's broken oath — 'an oath of love' is proverbially no oath at all",
+    "A lover who breaks an oath must pay a talent to the city",
+    "Only the beloved is bound by oaths, never the lover"
+   ],
+   "answer": 1,
+   "explain": "Custom lets lovers grovel at doors, make the most abject entreaties, and swear tremendous oaths — and popular saying holds that the gods pardon perjury in a lover. Pausanias cites this indulgence as further evidence that the custom is testing the lover's persistence and aim.",
+   "quote": "",
+   "anchor": "183b-c · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "Why, on Pausanias' reasoning, is the act of gratifying a lover neither noble nor base in itself?",
+   "choices": [
+    "Because its character comes entirely from how and why it is done: done for virtue it is noble, done for gain it is disgraceful",
+    "Because the gods have never ruled on the question",
+    "Because all customs agree about it",
+    "Because only the lover's feelings matter, not the act"
+   ],
+   "answer": 0,
+   "explain": "This is the hinge of the speech and the answer to Phaedrus' simpler praise: Pausanias makes motive, not the deed, the moral unit. The same pattern — judging by the aim rather than the act — is what Eryximachus will borrow when he divides loves in the body.",
+   "quote": "",
+   "anchor": "180e-181a, 184a · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "What does Pausanias say is absent from the Heavenly Love?",
+   "choices": [
+    "Desire",
+    "Affection for the young",
+    "Wantonness and outrage — the Heavenly Love has no share in lustful violence",
+    "All pleasure"
+   ],
+   "answer": 2,
+   "explain": "Because the Heavenly Aphrodite is motherless and has no female share, her love is free of wantonness: it does not fasten on children or on weakness, and it does not use force. That restraint is one of Pausanias' proofs that this Love aims at character rather than the body.",
+   "quote": "",
+   "anchor": "181c · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "What practical conclusion does Pausanias draw for the city's law?",
+   "choices": [
+    "All love of boys should be outlawed",
+    "Only men over forty should be allowed to love",
+    "Lovers should be registered by the magistrates",
+    "The law should encourage the love that improves the beloved and discourage the common, bodily kind — the opposite, he hints, of simply guarding boys from every lover"
+   ],
+   "answer": 3,
+   "explain": "Pausanias ends by aligning custom with his two Loves: legislation ought to favour the Heavenly Love, which makes the beloved better, and restrain the Common. His speech quietly criticises the paidagogue system, which keeps boys from the very lovers who might educate them.",
+   "quote": "",
+   "anchor": "185b-c · Pausanias' speech",
+   "part": 1
+  },
+  {
+   "q": "Which earlier claim of Phaedrus does Pausanias' division most directly undo?",
+   "choices": [
+    "That Alcestis died for Admetus",
+    "That Love, spoken of as one single thing, deserves unqualified praise",
+    "That Achilles was the beloved of Patroclus",
+    "That Orpheus was punished for softness"
+   ],
+   "answer": 1,
+   "explain": "Phaedrus praised Love as one god and one power. Pausanias opens by refusing that premise: until the two Loves are separated, praise will land on the base kind as often as on the noble. Socrates' speech later will undo the division differently — by denying Love is a god at all.",
+   "quote": "",
+   "anchor": "180c · Pausanias' speech, against 178a",
+   "part": 1
+  },
+  {
+   "q": "Why does Eryximachus speak out of the expected order, before Aristophanes?",
+   "choices": [
+    "Aristophanes has fallen asleep after dinner",
+    "Aristophanes is incapacitated by hiccups, and Eryximachus, as a physician, prescribes remedies and takes his turn meanwhile",
+    "Agathon asks the doctor to check the wine first",
+    "Pausanias refuses to be followed by a comic poet"
+   ],
+   "answer": 1,
+   "explain": "Aristophanes has the hiccups, from fullness or some other cause. Eryximachus offers three cures — hold the breath, gargle with water, or tickle the nose to force a sneeze — and speaks in Aristophanes' place while they are tried.",
+   "quote": "",
+   "anchor": "185c-e · the hiccups",
+   "part": 2
+  },
+  {
+   "q": "What is Eryximachus' profession, and how does it shape his speech?",
+   "choices": [
+    "He is a general, and treats love as warfare",
+    "He is a seer, and treats love as prophecy only",
+    "He is a physician, and extends Pausanias' two Loves from human souls to the body and to all of nature",
+    "He is a musician, and speaks only of harmony"
+   ],
+   "answer": 2,
+   "explain": "Eryximachus politely adopts Pausanias' distinction but complains it was left incomplete: the dual Love operates not just in souls but in animals, plants, the seasons — in everything. His speech is the doctor's version of the theme, and its confidence is part of Plato's comedy.",
+   "quote": "",
+   "anchor": "186a-b · Eryximachus' speech",
+   "part": 2
+  },
+  {
+   "q": "In the body, what does the physician actually do with the two Loves?",
+   "choices": [
+    "He implants and encourages the healthy love and removes the diseased one, reconciling the body's most hostile elements — hot and cold, bitter and sweet, wet and dry",
+    "He drives out love altogether so the body is at peace",
+    "He strengthens whichever love is stronger already",
+    "He waits for the fever to choose between them"
+   ],
+   "answer": 0,
+   "explain": "Medicine, for Eryximachus, is the knowledge of the body's loves: health is the friendship of opposites under the good Love, disease their rebellion under the bad. The Asclepiads' art is thus a branch of the science of Love.",
+   "quote": "",
+   "anchor": "186b-e · Eryximachus' speech",
+   "part": 2
+  },
+  {
+   "q": "How does Eryximachus use Heraclitus' saying that 'the one at variance with itself agrees with itself'?",
+   "choices": [
+    "He rejects it as nonsense about music",
+    "He applies it only to the weather",
+    "He says it proves doctors should not intervene",
+    "He accepts it but corrects it: harmony is produced when opposites like high and low cease their variance and are reconciled, as in the bow and the lyre"
+   ],
+   "answer": 3,
+   "explain": "Eryximachus is pedantic even with Heraclitus: opposites still at variance cannot yet agree; harmony and rhythm arise when the physician-like musician imposes agreement on them. The bow and the lyre — Heraclitus' own images — become examples of Love's reconciling work.",
+   "quote": "",
+   "anchor": "187a-c · Eryximachus' speech",
+   "part": 2
+  },
+  {
+   "q": "Which fields does Eryximachus finally claim for Love's government?",
+   "choices": [
+    "Only medicine and music",
+    "Medicine, music, the seasons and weather, astronomy, and sacrifice and divination — the whole intercourse of gods and men",
+    "Only the relations of lovers and beloveds",
+    "Seafaring and agriculture alone"
+   ],
+   "answer": 1,
+   "explain": "The speech swells until Love is a cosmic administrator: even divination, which oversees piety between gods and men, is under his rule. Diotima will later keep the cosmic reach but ground it in lack and desire rather than in a doctor's system.",
+   "quote": "",
+   "anchor": "187e-188e · Eryximachus' speech",
+   "part": 2
+  },
+  {
+   "q": "What finally cures Aristophanes' hiccups?",
+   "choices": [
+    "Holding his breath for a long count",
+    "Gargling with a little water",
+    "Sneezing, after he tickles his nose with a feather",
+    "A draught of unmixed wine"
+   ],
+   "answer": 2,
+   "explain": "The first two remedies fail; the sneeze works, and Aristophanes marvels that the good order of the body requires such a ridiculous thing as sneezing to restore it — a joke he aims at the doctor before beginning his own very different speech.",
+   "quote": "",
+   "anchor": "189a-b · the hiccups cured",
+   "part": 2
+  },
+  {
+   "q": "In Aristophanes' myth, what were human beings originally like?",
+   "choices": [
+    "Round and double: four arms, four legs, two faces on a single head, rolling swiftly on eight limbs",
+    "Winged, like the gods",
+    "Exactly as they are now, but immortal",
+    "Half human and half horse"
+   ],
+   "answer": 0,
+   "explain": "The original whole humans were spherical and self-sufficient, moving by tumbling. There were three kinds: the all-male, offspring of the sun; the all-female, of the earth; and the male-female Androgynous, of the moon, which shares in both.",
+   "quote": "",
+   "anchor": "189e-190b · Aristophanes' speech",
+   "part": 2
+  },
+  {
+   "q": "Why does Zeus cut the original humans in two rather than destroy them?",
+   "choices": [
+    "They had offered him a false sacrifice",
+    "He was following Apollo's advice about medicine",
+    "He wanted to punish Prometheus, not mankind",
+    "They were strong and ambitious and attacked the gods, but destroying them would end sacrifices and worship; splitting weakens them and doubles the number of worshippers"
+   ],
+   "answer": 3,
+   "explain": "Like the giants Otus and Ephialtes, the round humans threatened heaven. Zeus' solution is an economist's: keep the human race (and its offerings) but halve its strength. He even threatens a second cut, leaving us hopping on one leg, if we misbehave again.",
+   "quote": "",
+   "anchor": "190b-d · Aristophanes' speech",
+   "part": 2
+  },
+  {
+   "q": "What does Apollo do to the halved humans after the cut?",
+   "choices": [
+    "He gives them wings to search for each other",
+    "He turns their faces round toward the wound, draws the skin together, and ties it off at the navel, as a reminder",
+    "He makes them forget their other halves entirely",
+    "He teaches them language so they can call out"
+   ],
+   "answer": 1,
+   "explain": "Apollo acts as surgeon: the face is turned to contemplate the cut, and the gathered skin is knotted at the belly — the navel remains as a memorial of our ancient state. The myth explains both our anatomy and our longing in one image.",
+   "quote": "",
+   "anchor": "190e-191a · Aristophanes' speech",
+   "part": 2
+  },
+  {
+   "q": "What does Aristophanes imagine Hephaestus offering two lovers, standing over them with his tools?",
+   "choices": [
+    "To melt and weld them into a single being, one in life and one in death — and no lover, he says, would refuse",
+    "A golden house and immortal children",
+    "A potion to make them forget each other",
+    "Wings, so they can search the earth faster"
+   ],
+   "answer": 0,
+   "explain": "The smith-god's offer exposes the secret of love: what the soul of each lover wants is not the physical act but utter union — to grow together into one. This is Aristophanes' deepest point, and Diotima's ladder will answer it by redirecting the same longing toward Beauty itself.",
+   "quote": "",
+   "anchor": "192c-e · Aristophanes' speech",
+   "part": 2
+  },
+  {
+   "q": "What warning does Aristophanes end with, about our conduct toward the gods?",
+   "choices": [
+    "Love will be given to the animals instead",
+    "The gods will take away speech so we cannot praise Love",
+    "Zeus will restore us to wholeness whether we deserve it or not",
+    "If we are impious, we may be split once more and go hopping on a single leg, like the figures carved on tombstones"
+   ],
+   "answer": 3,
+   "explain": "Piety toward Love the healer is our protection: offend the gods again and the saw comes out a second time. The comic myth thus carries a serious moral — our present wholeness is fragile and our longing is the scar of an old wound.",
+   "quote": "",
+   "anchor": "193a-b · Aristophanes' speech",
+   "part": 2
+  },
+  {
+   "q": "Why is it fitting, in the economy of the dialogue, that Aristophanes — a comic poet — gives the myth of the split humans?",
+   "choices": [
+    "He is the only guest who believes in the gods",
+    "His speech is played for pure farce with no serious content",
+    "The myth is comic in form but offers the most humanly recognisable account of love yet: longing for one's missing half — the account Socrates must both honour and surpass",
+    "He had promised Agathon a joke at dinner"
+   ],
+   "answer": 2,
+   "explain": "Plato gives the comedian the evening's most memorable image, and Diotima's speech answers it point by point: love is indeed a lack and a seeking, but what we lack is not another half of ourselves — it is the good, and immortality through generation in beauty.",
+   "quote": "",
+   "anchor": "189c-193e · Aristophanes' speech, in context",
+   "part": 2
+  },
+  {
+   "q": "What fault does Agathon find with all the speeches before his own?",
+   "choices": [
+    "They were too short",
+    "They praised the blessings Love gives men, not Love himself; he will first describe what Love is, and only then his gifts",
+    "They ignored the gods of Olympus",
+    "They were spoken out of turn"
+   ],
+   "answer": 1,
+   "explain": "Agathon, the prize-winning tragedian, sets out a method the others lacked: first the nature of the god, then his works. The irony is that his own portrait — Love as youngest, softest, most beautiful — is exactly what Socrates' questions are about to dismantle.",
+   "quote": "",
+   "anchor": "194e-195a · Agathon's speech",
+   "part": 3
+  },
+  {
+   "q": "Against Phaedrus, what does Agathon claim about Love's age?",
+   "choices": [
+    "Love is the oldest of the gods, as Phaedrus said",
+    "Love has no age because he does not exist",
+    "Love is the youngest of the gods, ever consorting with the young and fleeing old age, which moves faster than it ought",
+    "Love is exactly as old as Aphrodite"
+   ],
+   "answer": 2,
+   "explain": "Agathon flatly reverses the first speech: Love is young and keeps youth company, and old age — which Love hates — is itself proof, since Love never willingly approaches it. The contradiction between the encomia is part of Plato's point: praise unchecked by truth can prove anything.",
+   "quote": "",
+   "anchor": "195a-c · Agathon's speech",
+   "part": 3
+  },
+  {
+   "q": "Where does Agathon's Love choose to dwell, being the most delicate of gods?",
+   "choices": [
+    "In flowers and in the softest souls of gods and men — never in anything hard or harsh",
+    "On the peaks of Olympus",
+    "In the agora, among the crowds",
+    "In the houses of the rich"
+   ],
+   "answer": 0,
+   "explain": "Love walks not on earth or skulls (which are not soft enough) but among flowers and the gentlest characters. The gorgeous imagery wins the room's applause — and Socrates will soon compare the speech to the Gorgon's head, beautiful and petrifying.",
+   "quote": "",
+   "anchor": "195e-196b · Agathon's speech",
+   "part": 3
+  },
+  {
+   "q": "Which virtues does Agathon assign to Love in the body of his speech?",
+   "choices": [
+    "The virtues of a good general: daring and discipline",
+    "Piety, thrift, silence, and endurance",
+    "Only beauty, since the other virtues belong to Zeus",
+    "Justice, temperance, courage, and wisdom — wronging no one, master of pleasures, stronger than Ares himself, and a poet who makes poets of others"
+   ],
+   "answer": 3,
+   "explain": "Agathon runs Love through the four cardinal virtues: he does and suffers no violence (justice), rules pleasures (temperance), enslaves even Ares (courage), and is so wise a poet that everyone he touches becomes one. It is the most rhetorically complete speech of the night — and the least examined.",
+   "quote": "",
+   "anchor": "196b-197c · Agathon's speech",
+   "part": 3
+  },
+  {
+   "q": "What does Socrates say Agathon's speech reminded him of, as he rises to reply?",
+   "choices": [
+    "A speech of Lysias read aloud",
+    "Gorgias — he feared Agathon would send the Gorgon's head of Gorgias' eloquence at him and turn him to stone",
+    "A chorus from Agathon's prize tragedy",
+    "The oracle at Delphi"
+   ],
+   "answer": 1,
+   "explain": "The compliment is double-edged: Gorgias was the great rhetorician whose style dazzled without regard to truth. Socrates says he nearly fled in shame at having agreed to praise Love when he knows nothing of praise — only of telling the truth.",
+   "quote": "",
+   "anchor": "198a-c · Socrates turns to speak",
+   "part": 3
+  },
+  {
+   "q": "Why does Socrates say he cannot deliver an encomium in the others' manner?",
+   "choices": [
+    "He had foolishly agreed in ignorance: he thought praise meant assigning the grandest attributes regardless, but he will only speak the truth about his subject, in his own plain way",
+    "He is too hoarse from the day's talking",
+    "Custom forbids a man to praise a god in another's house",
+    "He has forgotten the speech he prepared"
+   ],
+   "answer": 0,
+   "explain": "Socrates redefines the assignment before performing it: let the others keep their beautiful falsehoods; he will give a true account of Love, choosing his own words. The guests agree — Phaedrus insists he speak as he thinks best — and the dialogue shifts from rhetoric to philosophy.",
+   "quote": "",
+   "anchor": "198c-199b · Socrates turns to speak",
+   "part": 3
+  },
+  {
+   "q": "Socrates' examination of Agathon begins with which simple question?",
+   "choices": [
+    "Whether Love is a god or a man",
+    "Whether Love is older than Cronos",
+    "Whether Love is love of something, or of nothing",
+    "Whether Love prefers boys or women"
+   ],
+   "answer": 2,
+   "explain": "The elenchus starts from the grammar of the word: as 'father' and 'brother' are always of someone, so Love is always love of something. From this small, undeniable step the whole refutation of Agathon unfolds.",
+   "quote": "",
+   "anchor": "199c-e · the cross-examination of Agathon",
+   "part": 3
+  },
+  {
+   "q": "What does Socrates establish about Love and the object it desires?",
+   "choices": [
+    "Love desires only what it already securely possesses",
+    "Love desires whatever the beloved commands",
+    "Love desires nothing, being perfectly self-sufficient",
+    "Desire is of what one lacks, or, if one has it, of continuing to have it in the future — in either case of what is not present and assured"
+   ],
+   "answer": 3,
+   "explain": "Agathon concedes that a strong man does not desire to be strong in the present sense — only to remain strong hereafter. Desire thus always reaches toward an absence: this is the lever that will move Love from the 'most beautiful' column to the 'lacking beauty' column.",
+   "quote": "",
+   "anchor": "199e-200e · the cross-examination of Agathon",
+   "part": 3
+  },
+  {
+   "q": "Agathon had agreed that Love is love of beauty. What conclusion does Socrates draw?",
+   "choices": [
+    "Love must be the most beautiful of beings",
+    "Love lacks beauty, and therefore cannot himself be beautiful in the way Agathon praised",
+    "Beauty and love are the same thing",
+    "Agathon's speech is entirely confirmed"
+   ],
+   "answer": 1,
+   "explain": "If Love desires beauty, and desire implies lack, then Love is not beautiful but a seeker of beauty. Agathon, charmed and cornered, admits he must have known nothing of what he was saying — the tragedian's portrait dissolves under five minutes of questions.",
+   "quote": "",
+   "anchor": "201a-c · the cross-examination of Agathon",
+   "part": 3
+  },
+  {
+   "q": "What further step ruins Agathon's claim that Love is also good?",
+   "choices": [
+    "Beautiful things are also good, so a Love lacking beauty lacks good things too",
+    "Good things are not always loved",
+    "Goodness belongs only to mortals",
+    "Socrates denies that goodness exists"
+   ],
+   "answer": 0,
+   "explain": "Agathon accepts that the beautiful and the good go together; the conclusion follows at once. Socrates is careful to add that he suffered this same refutation himself, at Diotima's hands — which sets up the speech to come.",
+   "quote": "",
+   "anchor": "201c · the cross-examination of Agathon",
+   "part": 3
+  },
+  {
+   "q": "What does Agathon say as he yields, and how does Socrates answer him?",
+   "choices": [
+    "Agathon demands a second speech; Socrates refuses",
+    "Agathon leaves the room in anger; Socrates apologises",
+    "Agathon says he cannot contradict Socrates; Socrates replies that it is the truth he cannot contradict",
+    "Agathon asks Eryximachus to judge between them"
+   ],
+   "answer": 2,
+   "explain": "The exchange is the dialogue's motto in miniature: personalities drop away and the argument itself wins. Agathon takes the refutation gracefully, as Socrates once took it from Diotima.",
+   "quote": "",
+   "anchor": "201b-c · the cross-examination of Agathon",
+   "part": 3
+  },
+  {
+   "q": "Instead of inventing his own speech, what does Socrates do next?",
+   "choices": [
+    "He reads out a poem he composed that morning",
+    "He repeats Phaedrus' speech with corrections",
+    "He calls on Apollodorus to finish for him",
+    "He reports the teaching of Diotima, a woman of Mantineia, who instructed him in the art of love"
+   ],
+   "answer": 3,
+   "explain": "Socrates becomes the narrator inside the narration: Aristodemus reported Socrates, who now reports Diotima. The device lets Plato give the dialogue's deepest teaching to an absent priestess while Socrates plays the part of her slow pupil — the role Agathon has just played for him.",
+   "quote": "",
+   "anchor": "201d · Socrates introduces Diotima",
+   "part": 3
+  },
+  {
+   "q": "What credential does Socrates give for Diotima's wisdom?",
+   "choices": [
+    "She won a prize at the Pythian games",
+    "When the Athenians offered sacrifice before the plague, she obtained a ten years' delay of the pestilence for them",
+    "She was the teacher of Pericles in rhetoric",
+    "She wrote the hymns sung at Delphi"
+   ],
+   "answer": 1,
+   "explain": "Diotima is introduced as wise 'in this and in many other things,' with the plague-delay as her public proof. Her authority established, Socrates hands her the floor — and the refutation she once gave him begins.",
+   "quote": "",
+   "anchor": "201d · Socrates introduces Diotima",
+   "part": 3
+  },
+  {
+   "q": "What is Diotima's first correction to Socrates' assumption that Love is a god?",
+   "choices": [
+    "Love is a mortal hero of ancient times",
+    "Love is a great spirit, a daemon, intermediate between god and mortal, interpreting and carrying things between the two",
+    "Love is only a name for Aphrodite's power",
+    "Love is the eldest god after all"
+   ],
+   "answer": 1,
+   "explain": "Like Socrates, Diotima says, she once argued as Agathon did. Her answer dissolves the either/or: Eros belongs to the middle order of daemons, which is why prayer, sacrifice and divination can pass between heaven and earth at all.",
+   "quote": "",
+   "anchor": "202d-203a · Diotima's teaching",
+   "part": 4
+  },
+  {
+   "q": "Who are Love's parents, in Diotima's myth, and on what occasion was he conceived?",
+   "choices": [
+    "Poros (Resource), son of Metis, and Penia (Poverty), who begged at the door of Zeus' garden during the feast for Aphrodite's birth and lay with the drunken Poros",
+    "Zeus and Aphrodite, on Olympus",
+    "Cronos and Rhea, before the reign of Zeus",
+    "He has no parents, as Phaedrus claimed"
+   ],
+   "answer": 0,
+   "explain": "Penia, having nothing, plotted to have a child by the sleeping, nectar-drunk Poros. The parentage explains everything about Eros: from his mother he is poor and homeless, from his father resourceful, scheming, and forever hunting the beautiful and the good.",
+   "quote": "",
+   "anchor": "203b-e · Diotima's teaching",
+   "part": 4
+  },
+  {
+   "q": "What is Love's condition in life, as Diotima describes the child of Resource and Poverty?",
+   "choices": [
+    "He lives in luxury among the gods",
+    "He is a servant in Aphrodite's household only",
+    "He is poor, rough and shoeless, sleeping in doorways and streets, yet brave, eager, a mighty hunter and a philosopher all his days",
+    "He grows old and dies like other mortals"
+   ],
+   "answer": 2,
+   "explain": "The portrait is a deliberate sketch of Socrates himself — barefoot, indifferent to comfort, spending his life in pursuit. What comes into Eros' hands always slips away again, so he is neither resourceless nor resourceful for long: desire renews itself daily.",
+   "quote": "",
+   "anchor": "203c-e · Diotima's teaching",
+   "part": 4
+  },
+  {
+   "q": "Why, according to Diotima, is Love necessarily a philosopher?",
+   "choices": [
+    "Because philosophers invented the word 'love'",
+    "Because Diotima herself taught philosophy at Mantineia",
+    "Because all philosophers are poor",
+    "Because wisdom is among the most beautiful things and Love loves beauty; and being between wisdom and ignorance — neither god, who is wise already, nor fool, who is content — he must spend his life seeking it"
+   ],
+   "answer": 3,
+   "explain": "The ignorant do not philosophise, because their defect is precisely that they think themselves adequate; the gods do not, because they are wise. Philosophy belongs to the in-between state, which is Love's own. The definition quietly identifies Socrates' whole way of life as erotic.",
+   "quote": "",
+   "anchor": "203e-204b · Diotima's teaching",
+   "part": 4
+  },
+  {
+   "q": "Diotima corrects Socrates again: love is not, at bottom, love of the beautiful. Of what is it?",
+   "choices": [
+    "Of one's own missing half, as Aristophanes said",
+    "Of the good, and of having the good be one's own forever",
+    "Of honour among men",
+    "Of pleasure, rightly understood"
+   ],
+   "answer": 1,
+   "explain": "Men will cut off their own hands and feet if they think them bad: what everyone loves is his own good, and no one calls it love of 'the beautiful' unless the good is meant. Adding 'forever' gives the definition its final term — and points straight at immortality.",
+   "quote": "",
+   "anchor": "205e-206b · Diotima's teaching",
+   "part": 4
+  },
+  {
+   "q": "Why is love, in Diotima's formula, 'generation and birth in beauty'?",
+   "choices": [
+    "Because generation is the mortal creature's share in immortality: all are pregnant in body and soul, and can give birth only in beauty, never in ugliness",
+    "Because all lovers literally want children",
+    "Because Aphrodite was born from the sea",
+    "Because beautiful people have healthier children"
+   ],
+   "answer": 0,
+   "explain": "This is Diotima's answer to Aristophanes: the longing he described is real, but its object is not reunion with a lost half — it is creation. Lovers yearn to beget, in body or in soul, because begetting is how perishable beings reach toward the deathless.",
+   "quote": "",
+   "anchor": "206b-207a · Diotima's teaching",
+   "part": 4
+  },
+  {
+   "q": "What does the lover suddenly behold at the top of the ladder?",
+   "choices": [
+    "The goddess Aphrodite in person",
+    "His own other half, restored and made whole",
+    "The city of the gods on Olympus",
+    "Beauty itself: eternal, unborn and imperishable, not beautiful in one respect and ugly in another, not in a face or hands or any bodily thing, but existing alone by itself"
+   ],
+   "answer": 3,
+   "explain": "The vision is defined by negations against every earlier rung: not relative, not embodied, not mixed with flesh or mortal colour. Plato places the dialogue's whole weight here — everything the earlier speakers praised in Love is a step toward, or a falling short of, this object.",
+   "quote": "",
+   "anchor": "210e-211b · the ladder of love",
+   "part": 4
+  },
+  {
+   "q": "What is born when a man beholds Beauty itself, and what does he become?",
+   "choices": [
+    "Poems and songs in honour of the gods",
+    "True virtue rather than images of virtue, since he lays hold of the true and not of a phantom — and he becomes dear to the gods and, so far as any man can, immortal",
+    "Children who will rule the city",
+    "A reputation that outlasts his death"
+   ],
+   "answer": 1,
+   "explain": "Diotima's climax completes the argument from 'generation in beauty': union with real Beauty produces real virtue, the finest offspring of the soul. Whether Socrates himself believes he has attained it, Diotima leaves open — she says she is persuaded, and hopes he may be.",
+   "quote": "",
+   "anchor": "211e-212b · the ladder of love",
+   "part": 4
+  },
+  {
+   "q": "How does Alcibiades make his entrance, and for what purpose has he come?",
+   "choices": [
+    "Very drunk, crowned with ivy and violets and a tangle of ribbons, leaning on the flute-girl, coming to crown Agathon for his victory",
+    "Sober and alone, to apologise for missing the dinner",
+    "In armour, straight from the assembly",
+    "Disguised as a servant, to spy on Socrates"
+   ],
+   "answer": 0,
+   "explain": "The carefully ordered evening collapses into carnival: Alcibiades bursts in with a troop of revellers, demanding drink and determined to crown the victor. He does not notice Socrates on the couch beside Agathon until he has settled — and the discovery changes his speech entirely.",
+   "quote": "",
+   "anchor": "212c-e · the entrance of Alcibiades",
+   "part": 4
+  },
+  {
+   "q": "On what condition does Alcibiades agree to speak about Socrates?",
+   "choices": [
+    "That Agathon leave the room first",
+    "That no one repeat the speech outside the house",
+    "That Socrates may interrupt and correct him if he says anything that is not true — he intends to speak only the truth",
+    "That he be allowed to speak in verse"
+   ],
+   "answer": 2,
+   "explain": "Alcibiades' encomium is offered as evidence, not rhetoric: Socrates sits beside him as a living fact-checker. It is the counterpart to the evening's other speeches — a praise of a person, tested against truth, from the man who knows him best and resisted him most.",
+   "quote": "",
+   "anchor": "214e-215a · Alcibiades' speech",
+   "part": 4
+  },
+  {
+   "q": "To what does Alcibiades compare Socrates, to capture his outside and his inside?",
+   "choices": [
+    "To a chest of gold with a wooden lock",
+    "To a mirror that shows each man himself",
+    "To a ship that survives every storm",
+    "To the little Silenus figures that open in two and hold golden images of gods inside, and to Marsyas the satyr, whose playing charmed men — except that Socrates does it with bare words"
+   ],
+   "answer": 3,
+   "explain": "The ugly satyr-mask conceals divine images: that is Alcibiades' whole testimony in one figure. Marsyas needed the flute to enchant; Socrates, with words alone, leaves his hearers thunderstruck and possessed — Alcibiades says his heart leaps more than any Corybantic worshipper's.",
+   "quote": "",
+   "anchor": "215a-216c · Alcibiades' speech",
+   "part": 4
+  },
+  {
+   "q": "Why does Alcibiades say he stops his ears and flees from Socrates like a runaway slave?",
+   "choices": [
+    "Socrates' voice is painfully loud",
+    "Socrates alone makes him ashamed: he knows he ought to do as Socrates bids and care for himself, yet the honours of the crowd drag him away, so he runs like Odysseus past the Sirens",
+    "Socrates has threatened to expose him in public",
+    "He fears Socrates will ask him for money"
+   ],
+   "answer": 1,
+   "explain": "It is the most honest confession in the dialogue: philosophy has bitten Alcibiades 'more painfully than a snake,' and his defence is avoidance. The speech thus becomes evidence for Diotima's teaching from the negative side — a man who has seen the ladder's foot and will not climb.",
+   "quote": "",
+   "anchor": "216a-b · Alcibiades' speech",
+   "part": 4
+  },
+  {
+   "q": "What does Alcibiades testify about Socrates on campaign at Potidaea and in the retreat from Delium?",
+   "choices": [
+    "Socrates saved Alcibiades' life and armour and insisted the prize of valour go to him; endured a day and a night standing in thought; bore the winter barefoot on the ice; and at Delium retreated so calmly that he and Laches escaped unharmed",
+    "Socrates panicked and had to be carried from the field",
+    "Socrates served as a general and planned both battles",
+    "Socrates refused to fight and was fined by the city"
+   ],
+   "answer": 0,
+   "explain": "The soldier's evidence backs the Silenus image: the same man who seemed soft and strange in Athens out-endured the whole army in Thrace and kept his head in a rout. Alcibiades offers these deeds as the 'golden images' inside the satyr's case.",
+   "quote": "",
+   "anchor": "219e-221c · Alcibiades' speech",
+   "part": 4
+  },
+  {
+   "q": "At dawn, as the party finally breaks up, what is Socrates found arguing to the drowsy Agathon and Aristophanes?",
+   "choices": [
+    "That love is the oldest of the gods",
+    "That drinking should be forbidden at festivals",
+    "That the same man should have the knowledge to compose both comedy and tragedy — the true tragic poet is also a comic poet",
+    "That Alcibiades should be sent home in a cart"
+   ],
+   "answer": 2,
+   "explain": "Aristodemus wakes to catch only the conclusion: the tragedian and the comedian nodding along, half asleep, to a thesis that unites their two arts — Plato quietly claiming both for his own dialogue. Socrates then rises, bathes at the Lyceum, and spends the day as usual, resting only the following night.",
+   "quote": "",
+   "anchor": "223b-d · the close of the dialogue",
+   "part": 4
+  }
+ ]
+}

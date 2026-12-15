@@ -1,0 +1,1669 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Come, sit in my Antwerp garden — Raphael has tales of strange lands and sharper truths about England.",
+  "1": "Now the hard question: should a wise man serve a king at all? Raphael and I disagree — listen closely.",
+  "2": "One town stands for all — walk Amaurot's broad streets and garden doors with me.",
+  "3": "Thirty families, one Philarch, and no hasty votes — here is how Utopia chooses and checks its rulers.",
+  "4": "Six hours of work, lectures at dawn, and not a drone in sight — step into a Utopian working day.",
+  "5": "Come — the markets are open, and no one here pays for anything. Let us see how that can be.",
+  "6": "Pack nothing; Utopia feeds its travellers. But mind your passport — and wait until you see their gold.",
+  "7": "Hard laws and tender nursing live side by side here. Walk carefully, and remember the horse-dealer.",
+  "8": "They hate war and drill for it daily — both. Let us learn how Utopia fights without loving it.",
+  "9": "Many faiths, one temple quiet, and thirteen priests. Stay to the end — the last word belongs to More himself."
+ },
+ "questions": [
+  {
+   "q": "How does the character Thomas More first meet Raphael Hythloday?",
+   "choices": [
+    "Peter Giles introduces them after More sees Giles talking with a tanned, bearded stranger in Antwerp",
+    "Cardinal Morton introduces them at a dinner in London",
+    "Americus Vespucci introduces them aboard ship in New Castile",
+    "King Henry VIII presents Hythloday at court in Bruges"
+   ],
+   "answer": 0,
+   "explain": "More is on embassy in Flanders when his friend Peter Giles, of Antwerp, brings the traveller to him. The whole discourse that follows grows out of that garden conversation.",
+   "quote": "Do you see that man? I was just thinking to bring him to you.",
+   "anchor": "Hythloday's Discourse · part 1 — Peter Giles introduces Hythloday in Antwerp",
+   "part": 0
+  },
+  {
+   "q": "With which famous voyager had Hythloday sailed?",
+   "choices": [
+    "Christopher Columbus",
+    "Ferdinand Magellan",
+    "Americus Vespucci",
+    "Vasco da Gama"
+   ],
+   "answer": 2,
+   "explain": "Hythloday shared in three of Vespucci's four published voyages. That shared danger is what left him among the men stationed at the farthest point of the last voyage.",
+   "quote": "ran the same hazard as Americus Vesputius, and bore a share in three of his four voyages",
+   "anchor": "Hythloday's Discourse · part 1 — Hythloday's voyages with Vespucci",
+   "part": 0
+  },
+  {
+   "q": "Why did Hythloday stay behind when Vespucci sailed away on the last voyage?",
+   "choices": [
+    "He had been shipwrecked and could not be found",
+    "He loved travelling more than returning home to be buried in his own country",
+    "Vespucci ordered him to found a colony in New Castile",
+    "He was too ill to endure the voyage home"
+   ],
+   "answer": 1,
+   "explain": "Giles stresses that Hythloday was fond of travelling for its own sake, and often said the way to heaven was the same from all places. Being left behind gratified rather than distressed him.",
+   "quote": "one that was more fond of travelling than of returning home to be buried in his own country",
+   "anchor": "Hythloday's Discourse · part 1 — why Hythloday remained behind",
+   "part": 0
+  },
+  {
+   "q": "At Cardinal Morton's dinner, what does the English lawyer boast about?",
+   "choices": [
+    "That England hangs thieves so fast there are sometimes twenty on one gibbet",
+    "That England has abolished hanging for theft altogether",
+    "That the Polylerits never punish theft at all",
+    "That enclosures have ended theft in the countryside"
+   ],
+   "answer": 0,
+   "explain": "The lawyer praises the severe execution of justice on thieves, then wonders why so many thieves remain. His boast hands Hythloday the opening for his whole argument.",
+   "quote": "were then hanged so fast that there were sometimes twenty on one gibbet",
+   "anchor": "Hythloday's Discourse · part 1 — the lawyer at Cardinal Morton's table",
+   "part": 0
+  },
+  {
+   "q": "Why, according to Hythloday, is hanging for simple theft unjust?",
+   "choices": [
+    "Because theft is no crime at all in nature",
+    "Because stolen goods can always be recovered",
+    "Because simple theft is not so great a crime that it ought to cost a man his life",
+    "Because juries in England refuse to convict thieves"
+   ],
+   "answer": 2,
+   "explain": "Hythloday argues the punishment is out of all proportion to the offence, and also useless: no severity can restrain men who have no other way to live.",
+   "quote": "simple theft not being so great a crime that it ought to cost a man his life",
+   "anchor": "Hythloday's Discourse · part 1 — Hythloday replies to the lawyer",
+   "part": 0
+  },
+  {
+   "q": "What maxim does Hythloday quote against laws that make the smallest offences capital?",
+   "choices": [
+    "Mercy seasons justice",
+    "Extreme justice is an extreme injury",
+    "The law is a ass",
+    "Necessity knows no law"
+   ],
+   "answer": 1,
+   "explain": "He rejects the Stoic idea that all crimes are equal, insisting there is no likeness between killing a man and taking his purse. Disproportionate law, he says, is itself an injury.",
+   "quote": "extreme justice is an extreme injury",
+   "anchor": "Hythloday's Discourse · part 1 — Hythloday on capital punishment for theft",
+   "part": 0
+  },
+  {
+   "q": "Why does Hythloday say idle retainers kept by noblemen become a cause of theft?",
+   "choices": [
+    "They are taught to steal by their lords",
+    "They gamble away their wages at dice and cards",
+    "They are paid in stolen goods instead of money",
+    "Turned out when a lord dies or they fall sick, they have never learned any art by which to live"
+   ],
+   "answer": 3,
+   "explain": "Lords keep crowds of idle serving-men who learn no trade; dismissed, tattered and unemployable, they rob keenly when hunger grows keen. The cause is their upbringing, not born wickedness.",
+   "quote": "they carry about with them a great number of idle fellows, who never learned any art by which they may gain their living",
+   "anchor": "Hythloday's Discourse · part 1 — idle retainers as a cause of theft",
+   "part": 0
+  },
+  {
+   "q": "What happens to soldiers maimed in England's wars, on Hythloday's account?",
+   "choices": [
+    "They are given pensions and land by the king",
+    "Mutilated in their king's service, they can no more follow their old trades and are too old to learn new ones",
+    "They are sent to work in quarries and mines",
+    "They become the idle retainers of great noblemen"
+   ],
+   "answer": 1,
+   "explain": "Men who lost limbs in the Cornish rebellion or the French wars are left without a livelihood. Hythloday treats them as the clearest case of a commonwealth making the thieves it then hangs.",
+   "quote": "who, being thus mutilated in the service of their king and country, can no more follow their old trades",
+   "anchor": "Hythloday's Discourse · part 1 — maimed soldiers as a cause of theft",
+   "part": 0
+  },
+  {
+   "q": "What does Hythloday famously say England's sheep now do?",
+   "choices": [
+    "They feed the poor of every parish",
+    "They pay the king's taxes in wool",
+    "They may be said to devour men and unpeople villages and towns",
+    "They have driven wolves out of England"
+   ],
+   "answer": 2,
+   "explain": "Enclosing lords turn arable land to pasture, evicting tenants who then have nowhere to go. One shepherd can tend ground that once needed many hands to plough and reap.",
+   "quote": "your sheep, which are naturally mild, and easily kept in order, may be said now to devour men",
+   "anchor": "Hythloday's Discourse · part 1 — enclosures and sheep devouring men",
+   "part": 0
+  },
+  {
+   "q": "Among the Polylerits of Persia, what must a convicted thief first do?",
+   "choices": [
+    "Pay a fine to the prince",
+    "Make restitution to the owner of the stolen goods",
+    "Serve seven years in the Persian king's army",
+    "Lose a hand, as in other eastern nations"
+   ],
+   "answer": 1,
+   "explain": "The Polylerits reckon the prince has no more right to the stolen goods than the thief. If the goods are gone, restitution is made out of the thief's own estate, the remainder going to his family.",
+   "quote": "Those that are found guilty of theft among them are bound to make restitution to the owner",
+   "anchor": "Hythloday's Discourse · part 1 — the Polylerits' law of theft",
+   "part": 0
+  },
+  {
+   "q": "How are Polylerit thieves punished after restitution is made?",
+   "choices": [
+    "They are imprisoned in chains for life",
+    "They are hanged if they steal a second time",
+    "They are sold as slaves to another jurisdiction",
+    "They are condemned to serve in the public works, neither imprisoned nor chained"
+   ],
+   "answer": 3,
+   "explain": "They go about loose and free, working for the public, whipped only if idle, and travellers even use them as guides. Some win back liberty each year by good behaviour.",
+   "quote": "they themselves are condemned to serve in the public works, but are neither imprisoned nor chained",
+   "anchor": "Hythloday's Discourse · part 1 — Polylerit thieves at public works",
+   "part": 0
+  },
+  {
+   "q": "What sets off the jesting friar at Cardinal Morton's table?",
+   "choices": [
+    "The Fool says he knows no vagabonds like the friars, after the Cardinal's plan for setting vagabonds to work",
+    "The lawyer accuses the friars of enclosing common land",
+    "Hythloday proposes sending all beggars to monasteries",
+    "The Fool refuses to give the friar a penny"
+   ],
+   "answer": 0,
+   "explain": "The Fool's joke — prompted by his own plan to send beggars into monasteries — turns on the friars, and the grave friar falls into a passion, citing Scripture while the Cardinal stays amused. The scene shows table-talk, not doctrine, doing the stinging.",
+   "quote": "for I know no vagabonds like you",
+   "anchor": "Hythloday's Discourse · part 1 — the Fool and the friar at Morton's table",
+   "part": 0
+  },
+  {
+   "q": "What did the Achorians force their king to do after conquering a neighbouring kingdom?",
+   "choices": [
+    "Choose which of the two kingdoms he would keep, since he could not hold both",
+    "Divide the new kingdom among his soldiers",
+    "Swear never to keep more than a thousand pounds of gold",
+    "Abdicate in favour of his eldest son"
+   ],
+   "answer": 0,
+   "explain": "The conquered land brought rebellion, taxes, bloodshed and corrupted manners, while their king, distracted between two kingdoms, could attend to neither. Their humble address made him quit the new one.",
+   "quote": "they by joint counsels made an humble address to their king, desiring him to choose which of the two kingdoms",
+   "anchor": "Hythloday's Discourse · part 2 — the Achorians and their king",
+   "part": 1
+  },
+  {
+   "q": "What became of the Achorians' new kingdom once their king gave it up?",
+   "choices": [
+    "It was annexed by the Macarians",
+    "It was divided among the Utopians",
+    "He quit it to one of his friends, who was not long after dethroned",
+    "It became a free commonwealth like Utopia"
+   ],
+   "answer": 2,
+   "explain": "Hythloday adds the detail to sharpen the lesson: even handed to a friend, the extra kingdom did not stay held. Conquest, he argues, is trouble bought at full price.",
+   "quote": "the good prince was forced to quit his new kingdom to one of his friends",
+   "anchor": "Hythloday's Discourse · part 2 — the Achorians' king gives up his conquest",
+   "part": 1
+  },
+  {
+   "q": "What oath must a king of the Macarians swear on the day he begins to reign?",
+   "choices": [
+    "Never to make war on a neighbouring prince",
+    "Never to have at once above a thousand pounds of gold in his treasures",
+    "Never to tax his people without the senate's consent",
+    "Never to revive a law fallen into disuse"
+   ],
+   "answer": 1,
+   "explain": "The limit, confirmed by solemn sacrifices, was set by an excellent king who cared more for his country's riches than his own. A moderate reserve suffices for emergencies, Hythloday argues, but not for invading others' rights.",
+   "quote": "never to have at once above a thousand pounds of gold in his treasures",
+   "anchor": "Hythloday's Discourse · part 2 — the Macarians' king and his treasury oath",
+   "part": 1
+  },
+  {
+   "q": "Why was the Macarians' treasury limit thought good for the people?",
+   "choices": [
+    "It forced the king to borrow from his nobles",
+    "It kept coined money scarce and therefore valuable",
+    "It paid for a standing army in time of peace",
+    "It provided against heaping up so much treasure as might impoverish the people"
+   ],
+   "answer": 3,
+   "explain": "Surplus beyond the limit must be distributed, keeping money circulating for commerce. A king so restrained, Hythloday says, will be the terror of ill men and beloved by the good.",
+   "quote": "provided against the heaping up of so much treasure as might impoverish the people",
+   "anchor": "Hythloday's Discourse · part 2 — why the Macarian law was made",
+   "part": 1
+  },
+  {
+   "q": "In Plato's simile, quoted by Hythloday, what do the wise men do while the crowd runs out into the rain?",
+   "choices": [
+    "They follow the crowd and get wet with them",
+    "They keep within doors, preserving themselves since they cannot correct other people's folly",
+    "They stand in the doorway preaching to the crowd",
+    "They build shelters for the crowd in the street"
+   ],
+   "answer": 1,
+   "explain": "The simile explains why a philosopher should not meddle with government he cannot mend: going out only gets him wet. Hythloday uses it to defend staying out of courts.",
+   "quote": "it would be best for him to keep within doors",
+   "anchor": "Hythloday's Discourse · part 2 — Plato's simile of the rain",
+   "part": 1
+  },
+  {
+   "q": "Why does Hythloday say there is no hope of a just or happy nation while private property lasts?",
+   "choices": [
+    "Because property makes men refuse all manual labour",
+    "Because kings will always confiscate it in wartime",
+    "Because the best things will fall to the worst men, and all things will be divided among a few, leaving the rest miserable",
+    "Because property cannot be measured or taxed fairly"
+   ],
+   "answer": 2,
+   "explain": "Where money is the standard of all things, a few divide a nation's wealth however plentiful it is, and the industrious many fall into indigence. Hence his praise of Utopia's equality, where every man lives in plenty.",
+   "quote": "as long as there is any property, and while money is the standard of all other things",
+   "anchor": "Hythloday's Discourse · part 2 — Hythloday on property as the root evil",
+   "part": 1
+  },
+  {
+   "q": "What is the character More's counter-plea to Hythloday about serving princes?",
+   "choices": [
+    "A philosopher should lie boldly for the public good",
+    "A philosopher should wait until kings become philosophers themselves",
+    "A philosopher should refuse all contact with courts, as Plato did",
+    "There is a more pliable philosophy that knows its scene, and manages things so that, if they cannot go well, they go as little ill as possible"
+   ],
+   "answer": 3,
+   "explain": "More compares it to acting: you do not spoil the play in hand by reciting Seneca in a comedy of Plautus, and you do not forsake the ship in a storm because you cannot command the winds. Hythloday rejects the compromise as connivance.",
+   "quote": "if you are not able to make them go well, they may be as little ill as possible",
+   "anchor": "Hythloday's Discourse · part 2 — More's plea for the indirect approach",
+   "part": 1
+  },
+  {
+   "q": "Why does Hythloday insist there is no room for philosophy at court?",
+   "choices": [
+    "Because princes apply themselves more to war than to the useful arts of peace, and courtiers envy and flatter rather than listen",
+    "Because philosophers are forbidden by law to enter a palace",
+    "Because kings already employ too many learned counsellors",
+    "Because philosophy can only be written in Greek"
+   ],
+   "answer": 0,
+   "explain": "He says ministers think themselves too wise to need help, and would run down any proposal drawn from history or travel. Honest counsel, in such company, would signify nothing or make him share the blame.",
+   "quote": "there is no room for philosophy in the courts of princes",
+   "anchor": "Hythloday's Discourse · part 2 — Hythloday refuses court service",
+   "part": 1
+  },
+  {
+   "q": "Who was Utopus, and what was the island called before him?",
+   "choices": [
+    "Its first priest, and it was called Anider",
+    "The king who conquered it; it was first called Abraxa",
+    "A shipwrecked Roman, and it was called New Castile",
+    "The founder of Amaurot, and it was called Polyleria"
+   ],
+   "answer": 1,
+   "explain": "Utopus subdued the rude inhabitants and brought them to a civility that now, Hythloday claims, excels the rest of mankind. The island still carries his name.",
+   "quote": "Utopus, that conquered it (whose name it still carries, for Abraxa was its first name)",
+   "anchor": "Hythloday's Discourse · part 2 — Utopus conquers the land",
+   "part": 1
+  },
+  {
+   "q": "How did Utopus make the conquered land an island?",
+   "choices": [
+    "He built a wall of stone across the isthmus",
+    "He diverted a great river around it",
+    "He ordered a deep channel to be dug, fifteen miles long, setting both natives and his own soldiers to the work",
+    "He waited for the sea to rise and flood the low ground"
+   ],
+   "answer": 2,
+   "explain": "His own soldiers laboured alongside the inhabitants so the natives would not think themselves treated like slaves. Neighbours who first laughed at the undertaking ended in admiration and terror.",
+   "quote": "he ordered a deep channel to be dug, fifteen miles long",
+   "anchor": "Hythloday's Discourse · part 2 — Utopus cuts the channel",
+   "part": 1
+  },
+  {
+   "q": "How many cities are there in Utopia?",
+   "choices": [
+    "Thirty",
+    "Fifty-four",
+    "Two hundred",
+    "Twelve"
+   ],
+   "answer": 1,
+   "explain": "All are large and well built, with the same manners, customs and laws, and none lies so far from the next that a man cannot walk it in a day. Amaurot, near the centre, hosts their yearly assembly.",
+   "quote": "There are fifty-four cities in the island, all large and well built",
+   "anchor": "Hythloday's Discourse · part 2 — the fifty-four cities",
+   "part": 1
+  },
+  {
+   "q": "Does the book simply endorse Hythloday's communism? What does the character More say against it?",
+   "choices": [
+    "More agrees entirely and asks to emigrate to Utopia",
+    "More says men cannot live conveniently where all things are common, fearing idleness and sedition where nothing is one's own",
+    "More says the scheme failed among the Polylerits already",
+    "More refuses to hear any more of the island"
+   ],
+   "answer": 1,
+   "explain": "The frame keeps the argument open: More presses the objection, Hythloday answers from his five years in Utopia, and Peter Giles doubts any new-world nation outdoes Europe. The reader is left to judge between them.",
+   "quote": "it seems to me that men cannot live conveniently where all things are common",
+   "anchor": "Hythloday's Discourse · part 2 — More's objection to community of goods",
+   "part": 1
+  },
+  {
+   "q": "Why does Hythloday choose Amaurot to describe, out of all Utopia's towns?",
+   "choices": [
+    "It is the largest port and the only walled town",
+    "It is the most eminent, the seat of their supreme council, and he lived five years in it",
+    "It was the town Utopus himself founded first",
+    "It is the only town built on a river"
+   ],
+   "answer": 1,
+   "explain": "He that knows one town knows them all, they are so alike; Amaurot is simply the best-placed example. Its precedence comes from hosting the island's supreme council.",
+   "quote": "it is the seat of their supreme council",
+   "anchor": "Of Their Towns, Particularly of Amaurot — why Amaurot is described",
+   "part": 2
+  },
+  {
+   "q": "On what river does Amaurot stand, and how broad is it there?",
+   "choices": [
+    "The Anider, grown half a mile broad as it runs by the town",
+    "The Thames, a quarter of a mile broad",
+    "The Anider, eleven miles broad",
+    "A small unnamed brook, eighty yards broad"
+   ],
+   "answer": 0,
+   "explain": "The Anider rises eighty miles above Amaurot in a small spring, swells with other brooks, and after sixty miles below the town is lost in the ocean. Tides drive its fresh water back for miles.",
+   "quote": "as it runs by Amaurot it is grown half a mile broad",
+   "anchor": "Of Their Towns, Particularly of Amaurot — the river Anider at Amaurot",
+   "part": 2
+  },
+  {
+   "q": "What is notable about Amaurot's bridge over the Anider?",
+   "choices": [
+    "It is of timber, drawn up in wartime",
+    "It is cast over the river not of timber but of fair stone, with many stately arches, so ships lie along the town unhindered",
+    "It is the only toll bridge in Utopia",
+    "It is built of glass and iron"
+   ],
+   "answer": 1,
+   "explain": "The bridge stands at the part of town farthest from the sea. Stone, not timber, matches the town's other building: fronts faced with stone, plastering or brick.",
+   "quote": "There is a bridge cast over the river, not of timber, but of fair stone",
+   "anchor": "Of Their Towns, Particularly of Amaurot — Amaurot's stone bridge",
+   "part": 2
+  },
+  {
+   "q": "How broad are Amaurot's streets?",
+   "choices": [
+    "Ten feet",
+    "Twenty feet",
+    "Fifty feet",
+    "As broad as the river Anider"
+   ],
+   "answer": 1,
+   "explain": "The streets are convenient for carriage and sheltered from winds, and a whole side of a street looks like one house, so uniform is the building. Gardens lie behind every house.",
+   "quote": "The streets are twenty feet broad; there lie gardens behind all their houses.",
+   "anchor": "Of Their Towns, Particularly of Amaurot — Amaurot's streets and gardens",
+   "part": 2
+  },
+  {
+   "q": "Why may any man freely enter any house in Amaurot?",
+   "choices": [
+    "Because the Syphogrants inspect every house daily",
+    "Because the houses belong to the Prince",
+    "Because there is no property among them",
+    "Because all the families are related by marriage"
+   ],
+   "answer": 2,
+   "explain": "Doors of two leaves open easily and shut of their own accord, and nothing is locked away. Open houses are the architecture of a people without private property.",
+   "quote": "there being no property among them, every man may freely enter into any house whatsoever.",
+   "anchor": "Of Their Towns, Particularly of Amaurot — open doors and no property",
+   "part": 2
+  },
+  {
+   "q": "How do the doors of Amaurot's houses work?",
+   "choices": [
+    "They are barred with iron and opened by the Philarch",
+    "They have two leaves, easily opened — at a push — and they shut of their own accord",
+    "They are left off altogether in summer",
+    "Each door has three locks, one for each storey"
+   ],
+   "answer": 1,
+   "explain": "Every house has both a street door and a back door to its garden. The easy, self-shutting doors fit a town where entering another's house is no trespass.",
+   "quote": "Their doors have all two leaves, which, as they are easily opened, so they shut of their own accord",
+   "anchor": "Of Their Towns, Particularly of Amaurot — the doors of Amaurot",
+   "part": 2
+  },
+  {
+   "q": "How often do the people of Amaurot change houses, and how?",
+   "choices": [
+    "Every year, by choice of the Syphogrants",
+    "Every five years, by sale to the highest bidder",
+    "Never — a house passes from father to son",
+    "At every ten years' end, they shift their houses by lots"
+   ],
+   "answer": 3,
+   "explain": "Casting lots every decade stops any house becoming a family's possession in feeling as well as law. It is the domestic counterpart of having no property.",
+   "quote": "At every ten years' end they shift their houses by lots.",
+   "anchor": "Of Their Towns, Particularly of Amaurot — houses changed by lot",
+   "part": 2
+  },
+  {
+   "q": "Why are Amaurot's gardens kept so beautifully?",
+   "choices": [
+    "The Prince pays gardeners out of his treasury",
+    "A law fines any street whose garden is neglected",
+    "The priests bless the best garden each spring",
+    "Pleasure in gardening, and emulation between the streets, whose inhabitants vie with each other"
+   ],
+   "answer": 3,
+   "explain": "Hythloday says he never saw gardens so fruitful and beautiful anywhere, with vines, fruits, herbs and flowers. Rivalry between streets, not compulsion, keeps them so.",
+   "quote": "an emulation between the inhabitants of the several streets, who vie with each other",
+   "anchor": "Of Their Towns, Particularly of Amaurot — Amaurot's gardens and street rivalry",
+   "part": 2
+  },
+  {
+   "q": "Why have the inhabitants fortified the fountain-head of the small river above the town?",
+   "choices": [
+    "So that, if besieged, the enemy might not stop or divert the water, nor poison it",
+    "To keep townspeople from bathing in it",
+    "To power the town's mills in wartime",
+    "To mark the boundary of Amaurot's jurisdiction"
+   ],
+   "answer": 0,
+   "explain": "The river rises on the same hill as the town and is carried in earthen pipes to the lower streets. Guarding its source is siege-craft applied to the water supply.",
+   "quote": "the enemy might not be able to stop or divert the course of the water, nor poison it",
+   "anchor": "Of Their Towns, Particularly of Amaurot — Amaurot's guarded water source",
+   "part": 2
+  },
+  {
+   "q": "How are parts of Amaurot supplied where the small river's water cannot be conveyed?",
+   "choices": [
+    "By water carried in carts from the Anider",
+    "By wells dug in every garden",
+    "By great cisterns for receiving the rain-water",
+    "By pipes from the sea, desalinated"
+   ],
+   "answer": 2,
+   "explain": "Rain-water cisterns fill the gap the piped stream leaves. Between river, pipes and cisterns, every street is served.",
+   "quote": "they have great cisterns for receiving the rain-water, which supplies the want of the other.",
+   "anchor": "Of Their Towns, Particularly of Amaurot — cisterns supplement the water supply",
+   "part": 2
+  },
+  {
+   "q": "How have Amaurot's houses changed since the town's early days?",
+   "choices": [
+    "From palaces to cottages of mud and straw",
+    "From three storeys to one, for fear of fire",
+    "From low cottages of timber, mud walls and straw thatch to houses three storeys high",
+    "They have not changed in seventeen hundred years"
+   ],
+   "answer": 2,
+   "explain": "Their records run back seventeen hundred and sixty years, and show the improvement plainly. Roofs are now flat, laid with a cheap plaster that resists fire and weather better than lead.",
+   "quote": "But now their houses are three storeys high",
+   "anchor": "Of Their Towns, Particularly of Amaurot — Amaurot's houses, then and now",
+   "part": 2
+  },
+  {
+   "q": "How is a Syphogrant — now called the Philarch — chosen?",
+   "choices": [
+    "Thirty families choose one every year",
+    "The Prince appoints one for each street",
+    "Ten Tranibors elect one by lot",
+    "The whole island votes every third year"
+   ],
+   "answer": 0,
+   "explain": "The magistracy is built from the household up: each group of thirty families elects its officer annually. The older name, Syphogrant, gives way to Philarch in the newer usage Hythloday reports.",
+   "quote": "Thirty families choose every year a magistrate, who was anciently called the Syphogrant, but is now called the Philarch",
+   "anchor": "Of Their Magistrates — election of the Syphogrant",
+   "part": 3
+  },
+  {
+   "q": "Who stands over every ten Syphogrants and their families?",
+   "choices": [
+    "A Philarch",
+    "A Tranibor, of late called the Archphilarch",
+    "The Prince himself",
+    "A senator sent from Amaurot"
+   ],
+   "answer": 1,
+   "explain": "Ten Syphogrants make the next tier of rule. The layered structure — families, Syphogrants, Tranibors, Prince — is Utopia's whole ladder of authority.",
+   "quote": "was anciently called the Tranibore, but of late the Archphilarch",
+   "anchor": "Of Their Magistrates — the Tranibor over ten Syphogrants",
+   "part": 3
+  },
+  {
+   "q": "From what list is the Prince chosen, and by whom?",
+   "choices": [
+    "From four candidates named by the people of the four divisions of the city, chosen by all the Syphogrants",
+    "From the ten eldest Tranibors, chosen by the Prince's council",
+    "From the priests, chosen by lot at Amaurot",
+    "From four generals, chosen by the army"
+   ],
+   "answer": 0,
+   "explain": "Two hundred Syphogrants do the choosing, but the shortlist comes from below, one name from each quarter of the city. Popular nomination and select election are deliberately mixed.",
+   "quote": "choose the Prince out of a list of four who are named by the people of the four divisions of the city",
+   "anchor": "Of Their Magistrates — choosing the Prince",
+   "part": 3
+  },
+  {
+   "q": "How do the Syphogrants vote for the Prince?",
+   "choices": [
+    "Aloud, in order of seniority",
+    "By lot, after prayer",
+    "Secretly, after swearing an oath to choose him they think most fit",
+    "By raising their hands in the assembly of the whole people"
+   ],
+   "answer": 2,
+   "explain": "Secrecy follows the oath: no one knows for whom each Syphogrant voted. The design aims at conscience over faction or favour.",
+   "quote": "they give him their voices secretly, so that it is not known for whom every one gives his suffrage.",
+   "anchor": "Of Their Magistrates — the secret ballot for Prince",
+   "part": 3
+  },
+  {
+   "q": "On what condition may the Prince be removed, though he is chosen for life?",
+   "choices": [
+    "On reaching the age of sixty",
+    "On suspicion of some design to enslave the people — of tyranny",
+    "On losing a vote in the senate",
+    "On the demand of any ten Syphogrants"
+   ],
+   "answer": 1,
+   "explain": "Life tenure is balanced by a single, grave exception: suspected tyranny. All the chapter's other rules serve the same fear of rulers combining to enslave the people.",
+   "quote": "The Prince is for life, unless he is removed upon suspicion of some design to enslave the people.",
+   "anchor": "Of Their Magistrates — the Prince's tenure and removal",
+   "part": 3
+  },
+  {
+   "q": "How long do Tranibors serve?",
+   "choices": [
+    "For life, like the Prince",
+    "For ten years, like a house-lot",
+    "They are newly chosen every year, but for the most part are continued",
+    "For three days at a time, in rotation"
+   ],
+   "answer": 2,
+   "explain": "Annual election with usual re-election gives both accountability and continuity. All magistrates except the Prince are annual on the same pattern.",
+   "quote": "The Tranibors are new chosen every year, but yet they are, for the most part, continued",
+   "anchor": "Of Their Magistrates — the Tranibors' term",
+   "part": 3
+  },
+  {
+   "q": "How often do the Tranibors meet with the Prince?",
+   "choices": [
+    "Every day at daybreak",
+    "Every third day, and oftener if necessary",
+    "Once a year at Amaurot",
+    "Only when a war is declared"
+   ],
+   "answer": 1,
+   "explain": "They consult on the affairs of the State and on the rare private differences among the people. Two Syphogrants, changed every day, are always called into the council chamber with them.",
+   "quote": "The Tranibors meet every third day, and oftener if necessary, and consult with the Prince",
+   "anchor": "Of Their Magistrates — meetings of the Tranibors",
+   "part": 3
+  },
+  {
+   "q": "What fundamental rule governs decisions on public business?",
+   "choices": [
+    "Nothing may be decided in a year of scarcity",
+    "The Prince's vote counts for two",
+    "No conclusion can be made till the matter has been debated three several days in council",
+    "Every measure must pass all fifty-four cities"
+   ],
+   "answer": 2,
+   "explain": "Delay is built into the constitution as a safeguard. Great matters are also sent down to the Syphogrants and their families before the senate settles them.",
+   "quote": "no conclusion can be made in anything that relates to the public till it has been first debated three several days",
+   "anchor": "Of Their Magistrates — the three-days' debate rule",
+   "part": 3
+  },
+  {
+   "q": "What is the penalty for meeting to consult about the State outside the ordinary council or the people's assembly?",
+   "choices": [
+    "Exile to another city",
+    "Loss of one's house-lot",
+    "A fine paid to the public stock",
+    "Death"
+   ],
+   "answer": 3,
+   "explain": "Private cabals are treated as the seed of tyranny and faction. The rule exists so the Prince and Tranibors cannot conspire together to change the government.",
+   "quote": "It is death for any to meet and consult concerning the State, unless it be either in their ordinary council",
+   "anchor": "Of Their Magistrates — the capital ban on private political meetings",
+   "part": 3
+  },
+  {
+   "q": "Why must nothing be debated on the same day it is first proposed?",
+   "choices": [
+    "Because the Syphogrants cannot be assembled sooner",
+    "Because the records must first be consulted at Amaurot",
+    "Because men, engaging rashly in the heat of discourse, would afterwards defend their first opinions out of shame rather than consult the public good",
+    "Because the priests must first approve the agenda"
+   ],
+   "answer": 2,
+   "explain": "The senate fears the pride of consistency more than delay: a man who has spoken hastily will hazard his country rather than his reputation. Matters wait for the next meeting so motions are deliberate, not sudden.",
+   "quote": "never to debate a thing on the same day in which it is first proposed",
+   "anchor": "Of Their Magistrates — why proposals wait a day",
+   "part": 3
+  },
+  {
+   "q": "Why are great matters sent from the senate down to the Syphogrants and their families?",
+   "choices": [
+    "So the families can veto any tax",
+    "So that the Prince and Tranibors may not conspire together to change the government and enslave the people",
+    "Because the senate is too small to debate them",
+    "Because custom requires the priests to hear them first"
+   ],
+   "answer": 1,
+   "explain": "Widening consultation is the chapter's master-precaution against conspiracy at the top. On great occasions the matter goes further still, to the council of the whole island.",
+   "quote": "the Prince and the Tranibors may not conspire together to change the government and enslave the people",
+   "anchor": "Of Their Magistrates — why great matters go to the Syphogrants",
+   "part": 3
+  },
+  {
+   "q": "Who in Utopia understands agriculture?",
+   "choices": [
+    "Only the country families sent out from the towns",
+    "Only men, who learn it at school",
+    "No person, man or woman, is ignorant of it — all are instructed from childhood, at school and by practice in the fields",
+    "Only the slaves attached to each farmhouse"
+   ],
+   "answer": 2,
+   "explain": "Children are led out into the fields about the town, where they watch others work and are exercised in it themselves. Farming is the common foundation under every special trade.",
+   "quote": "no person, either man or woman, is ignorant of it",
+   "anchor": "Of Their Trades, and Manner of Life — agriculture known by all",
+   "part": 4
+  },
+  {
+   "q": "Besides agriculture, what does every Utopian learn?",
+   "choices": [
+    "One peculiar trade — wool or flax manufacture, masonry, smith's work or carpenter's work",
+    "Two foreign languages and navigation",
+    "The art of war, in case of invasion",
+    "Nothing — agriculture is enough"
+   ],
+   "answer": 0,
+   "explain": "No trade is in great esteem above others, and each person applies himself to his own alongside the farming all share. A man whose genius lies elsewhere is adopted into a family of that trade.",
+   "quote": "every man has some peculiar trade to which he applies himself; such as the manufacture of wool or flax",
+   "anchor": "Of Their Trades, and Manner of Life — each person's special trade",
+   "part": 4
+  },
+  {
+   "q": "What happens if a young Utopian's genius lies in a different trade from his father's?",
+   "choices": [
+    "He must follow his father's trade regardless",
+    "He is adopted into a family that deals in the trade to which he is inclined",
+    "He is sent to another city to learn it alone",
+    "He gives up trades and becomes a scholar"
+   ],
+   "answer": 1,
+   "explain": "Inclination often follows descent, but where it does not, adoption reassigns the learner, with magistrates ensuring he is placed with a discreet and good man. He may even learn a second trade later and choose between them.",
+   "quote": "if any man's genius lies another way he is, by adoption, translated into a family that deals in the trade",
+   "anchor": "Of Their Trades, and Manner of Life — changing trades by adoption",
+   "part": 4
+  },
+  {
+   "q": "Which trades do Utopian women mostly follow, and why?",
+   "choices": [
+    "Smith's work and masonry, as the heavier trades",
+    "Carpentry and building, near the home",
+    "Wool and flax, which suit best with their weakness, leaving the ruder trades to the men",
+    "No trades — women keep house only"
+   ],
+   "answer": 2,
+   "explain": "Unlike Europe, where Hythloday says women generally do little, Utopian women all work. Their working is one of his chief explanations for the six-hour day.",
+   "quote": "Women, for the most part, deal in wool and flax, which suit best with their weakness",
+   "anchor": "Of Their Trades, and Manner of Life — women's trades",
+   "part": 4
+  },
+  {
+   "q": "How long is the Utopian working day?",
+   "choices": [
+    "Ten hours, from sunrise to supper",
+    "Eight hours, with an hour for dinner",
+    "Six hours — three before dinner and three after",
+    "Four hours in summer, eight in winter"
+   ],
+   "answer": 2,
+   "explain": "The day and night are divided into twenty-four hours, with eight for sleep and the rest, beyond work and meals, left to each man's discretion. Leisure is for reading and improvement, not luxury.",
+   "quote": "they, dividing the day and night into twenty-four hours, appoint six of these for work",
+   "anchor": "Of Their Trades, and Manner of Life — the six-hour day",
+   "part": 4
+  },
+  {
+   "q": "What is the chief, almost the only, business of the Syphogrants?",
+   "choices": [
+    "To collect the harvest and store the corn",
+    "To take care that no man may live idle, but that every one follows his trade diligently",
+    "To inspect the gardens of every street",
+    "To choose the scholars exempted from labour"
+   ],
+   "answer": 1,
+   "explain": "Yet the Syphogrants do not wear the people out with perpetual toil like beasts of burden. Even they, though excused by law, work themselves, to excite the industry of the rest by example.",
+   "quote": "The chief, and almost the only, business of the Syphogrants is to take care that no man may live idle",
+   "anchor": "Of Their Trades, and Manner of Life — the Syphogrant's duty against idleness",
+   "part": 4
+  },
+  {
+   "q": "Why do six hours of work suffice in Utopia when they would not in Europe?",
+   "choices": [
+    "Utopian soil is so rich that little labour is needed",
+    "Utopians import most necessities from neighbours",
+    "In other nations a great part is quite idle — women doing little, idle priests, noblemen and gentlemen with their idle retinues, and sturdy beggars",
+    "Utopians eat and wear so little that they need almost nothing"
+   ],
+   "answer": 2,
+   "explain": "Count those who actually labour in Europe, Hythloday says, and they are far fewer than imagined — and many of those work at vain, superfluous trades serving luxury. In Utopia nearly everyone capable works, at useful things only.",
+   "quote": "how great a part of all other nations is quite idle",
+   "anchor": "Of Their Trades, and Manner of Life — why six hours suffice: Europe's idle classes",
+   "part": 4
+  },
+  {
+   "q": "When are public lectures held in Utopia, and who attends?",
+   "choices": [
+    "Every morning before daybreak; only those marked out for literature are obliged, but great numbers of all ranks come willingly",
+    "After supper, for the Syphogrants only",
+    "At noon on festival days, for children only",
+    "Lectures are not held — Utopians learn only by practice"
+   ],
+   "answer": 0,
+   "explain": "Those not made for contemplation may instead work at their trades at that hour, and are commended for serving their country. After supper comes an hour of music or discourse — and no dice.",
+   "quote": "It is ordinary to have public lectures every morning before daybreak",
+   "anchor": "Of Their Trades, and Manner of Life — lectures before daybreak",
+   "part": 4
+  },
+  {
+   "q": "What games do the Utopians not so much as know?",
+   "choices": [
+    "Chess and the battle of virtues and vices",
+    "Dice, and such foolish and mischievous games",
+    "Football, tennis and quoits",
+    "All games whatsoever"
+   ],
+   "answer": 1,
+   "explain": "They do play two chess-like games — numbers consuming numbers, and a battle between the virtues and the vices. Gambling games, which in England drain money and feed robbery, are simply unknown.",
+   "quote": "They do not so much as know dice, or any such foolish and mischievous games.",
+   "anchor": "Of Their Trades, and Manner of Life — games the Utopians do not know",
+   "part": 4
+  },
+  {
+   "q": "What is Utopian dress like?",
+   "choices": [
+    "Each trade wears its own colours and badges",
+    "Fashions change yearly, set by the Prince's court",
+    "The same sort of clothes throughout the island, the fashion never altering, distinguished only by sex and by married or unmarried",
+    "All wear silk in public and leather at work"
+   ],
+   "answer": 2,
+   "explain": "One upper garment, of the natural colour of the wool, often serves a man two years, and at work leather and skins last seven. With nothing to gain by more clothes, contentment itself cuts the labour bill.",
+   "quote": "Throughout the island they wear the same sort of clothes, without any other distinction except what is necessary to distinguish the two sexes",
+   "anchor": "Of Their Trades, and Manner of Life — one fashion of dress for all",
+   "part": 4
+  },
+  {
+   "q": "Who may be exempted from labour to study, and what if they disappoint?",
+   "choices": [
+    "The Prince's sons, permanently",
+    "Any man over fifty, without condition",
+    "No one is ever exempted in Utopia",
+    "Those recommended by the priests and chosen by the Syphogrants' secret votes; if they fall short of hopes, they are obliged to return to work"
+   ],
+   "answer": 3,
+   "explain": "The exemption is a public investment, revocable on failure — and the door swings both ways, for a mechanic who advances in learning in his leisure may be ranked among the learned. From the learned come ambassadors, priests, Tranibors and the Prince.",
+   "quote": "they are obliged to return to work",
+   "anchor": "Of Their Trades, and Manner of Life — scholars exempted from labour",
+   "part": 4
+  },
+  {
+   "q": "What happens when there is no public work needing hands in Utopia?",
+   "choices": [
+    "The people are set to building new houses for variety",
+    "Vast numbers are sent to mend the highways, and when no public undertaking remains, the hours of working are lessened",
+    "The Syphogrants invent tasks to keep everyone busy",
+    "Workers are sent to neighbouring nations for hire"
+   ],
+   "answer": 1,
+   "explain": "The constitution's chief end is to regulate labour by the necessities of the public and leave people time for improving their minds, in which, Hythloday says, they think the happiness of life consists. Unnecessary labour is never imposed.",
+   "quote": "the hours of working are lessened",
+   "anchor": "Of Their Trades, and Manner of Life — lessening hours when work runs out",
+   "part": 4
+  },
+  {
+   "q": "When a father goes to the storehouses where his city's goods are laid up by kind, what may he take?",
+   "choices": [
+    "Only what his family has itself deposited there",
+    "Whatsoever he or his family stand in need of, paying nothing and leaving nothing in exchange",
+    "A fixed ration set by the Syphogrant, the same for every family",
+    "Goods on credit, to be repaid in labour at the month's end"
+   ],
+   "answer": 1,
+   "explain": "Because all families bring what they make to common houses, each father simply takes what his household needs — there is no buying, selling, or account-keeping inside Utopia.",
+   "quote": "takes whatsoever he or his family stand in need of, without either paying for it or leaving anything in exchange",
+   "anchor": "Of Their Traffic — the common storehouses",
+   "part": 5
+  },
+  {
+   "q": "Why is no one ever refused anything he asks for at the storehouses?",
+   "choices": [
+    "Because refusal is punished by the Senate",
+    "Because the stewards keep no record of who takes what",
+    "Because there is such plenty of everything among them",
+    "Because each man may ask only once a year"
+   ],
+   "answer": 2,
+   "explain": "Plenty removes the point of refusal: with more than enough of everything, a denial would serve nobody, so goods are handed over freely.",
+   "quote": "There is no reason for giving a denial to any person, since there is such plenty of everything among them",
+   "anchor": "Of Their Traffic — plenty and free taking",
+   "part": 5
+  },
+  {
+   "q": "Why, according to Hythloday, do Utopians not ask for more than they need?",
+   "choices": [
+    "They are sure they shall always be supplied, and it is fear of want that makes creatures greedy or ravenous",
+    "They fear the shame of being seen carrying goods home",
+    "Their laws fix a maximum that no family may exceed",
+    "They dislike storing goods in their small houses"
+   ],
+   "answer": 0,
+   "explain": "Greed, in this account, grows out of insecurity. Because supply is certain, the fear of want — and with it hoarding — never arises; pride, the other root of excess, is likewise given no room by their laws.",
+   "quote": "it is the fear of want that makes any of the whole race of animals either greedy or ravenous",
+   "anchor": "Of Their Traffic — why there is no hoarding",
+   "part": 5
+  },
+  {
+   "q": "What do the Utopians do when, despite moving children between families and towns, the whole island still increases beyond its numbers?",
+   "choices": [
+    "They limit marriages by lot until numbers fall",
+    "They send the surplus to serve as soldiers abroad",
+    "They recall their ambassadors and close the island",
+    "They draw out citizens from the several towns and plant a colony on the neighbouring continent"
+   ],
+   "answer": 3,
+   "explain": "Colonies are the island's overflow valve: citizens drawn from the several towns settle on the mainland nearby, where land lies more plentifully.",
+   "quote": "they draw out a number of their citizens out of the several towns and send them over to the neighbouring continent",
+   "anchor": "Of Their Traffic — colonies for the island's increase",
+   "part": 5
+  },
+  {
+   "q": "How are the mainland natives treated when a Utopian colony is planted among them?",
+   "choices": [
+    "They are enslaved and set to clear the colony's land",
+    "They are taken into the Utopians' society if they are willing to live with them, and quickly conform to their rules",
+    "They are paid rent in gold for every acre used",
+    "They are left entirely alone behind a boundary wall"
+   ],
+   "answer": 1,
+   "explain": "Willing natives join the colony and adopt its method of life, which the text says proves a happiness to both nations, since the soil is made to feed both.",
+   "quote": "taking the inhabitants into their society if they are willing to live with them",
+   "anchor": "Of Their Traffic — natives joining a colony",
+   "part": 5
+  },
+  {
+   "q": "What happens to natives who refuse to conform to the colonists' laws?",
+   "choices": [
+    "They are taxed until they yield",
+    "They are sent as slaves to the island",
+    "Nothing — the colony withdraws to another shore",
+    "They are driven out of the bounds the Utopians mark out for themselves, and force is used if they resist"
+   ],
+   "answer": 3,
+   "explain": "Refusal brings expulsion from the marked-out bounds, backed by force if resisted — a hard edge to the colonial policy that sits uneasily beside its peaceful professions.",
+   "quote": "if the natives refuse to conform themselves to their laws they drive them out of those bounds which they mark out for themselves",
+   "anchor": "Of Their Traffic — natives who refuse the laws",
+   "part": 5
+  },
+  {
+   "q": "Why do the Utopians account it a very just cause of war when a nation keeps others off land it does not use?",
+   "choices": [
+    "Because unused land still pays no tribute to anyone",
+    "Because their Prince claims all waste land by ancient title",
+    "Because every man has by the law of nature a right to the waste portion of earth necessary for his subsistence",
+    "Because idle land breeds pestilence across borders"
+   ],
+   "answer": 2,
+   "explain": "Their reasoning is natural-law reasoning: land left idle and uncultivated, which others need to live, may justly be taken — hindering that possession is itself the injury.",
+   "quote": "a very just cause of war for a nation to hinder others from possessing a part of that soil",
+   "anchor": "Of Their Traffic — idle land and just war",
+   "part": 5
+  },
+  {
+   "q": "What limit is set on the size of a Utopian city?",
+   "choices": [
+    "No city may contain above six thousand families, besides those of the country around it",
+    "No city may contain above sixteen families in one hall",
+    "No city may grow once its four markets are full",
+    "No city may contain more families than Amaurot"
+   ],
+   "answer": 0,
+   "explain": "The six-thousand-family cap, with families kept between ten and sixteen adults, is how the island holds every city to a size its lands and halls can serve.",
+   "quote": "none of their cities may contain above six thousand families, besides those of the country around it",
+   "anchor": "Of Their Traffic — the size of cities",
+   "part": 5
+  },
+  {
+   "q": "At the market distribution, who is provided for before the halls receive their share?",
+   "choices": [
+    "The Prince and the Tranibors, before all others",
+    "The ambassadors and strangers in the town",
+    "The Syphogrants' own families",
+    "The sick — the hospital steward first takes whatsoever the physician prescribes"
+   ],
+   "answer": 3,
+   "explain": "Care of the sick outranks even ceremony: the hospitals are served first, and only then are the best of what remains divided among the halls in proportion to their numbers.",
+   "quote": "After the steward of the hospitals has taken for the sick whatsoever the physician prescribes, then the best things that are left in the market",
+   "anchor": "Of Their Traffic — the sick served first",
+   "part": 5
+  },
+  {
+   "q": "Why do the Utopians suffer none of their citizens to kill their cattle, leaving slaughter to slaves at places outside the towns?",
+   "choices": [
+    "Because butchering is too skilled a trade for ordinary citizens",
+    "Because they think pity and good-nature are much impaired by the butchering of animals",
+    "Because the priests have claimed slaughter as a sacred rite",
+    "Because citizens' hands must stay clean for the harvest"
+   ],
+   "answer": 1,
+   "explain": "The rule protects a moral affection, not a ritual: habitual killing, they think, dulls the pity and good-nature born in us — the same reasoning that later turns hunting over to butchers.",
+   "quote": "pity and good-nature, which are among the best of those affections that are born with us, are much impaired by the butchering of animals",
+   "anchor": "Of Their Traffic — why citizens do not slaughter",
+   "part": 5
+  },
+  {
+   "q": "Why are old and young deliberately mixed together at the tables in the common halls?",
+   "choices": [
+    "So the young can serve the old more quickly",
+    "So conversation stays lively through the meal",
+    "That the gravity of the old, and the reverence due to them, might restrain the younger from indecent words and gestures",
+    "So the old can report the young to the Syphogrant"
+   ],
+   "answer": 2,
+   "explain": "Seating is moral architecture: the young sit among their elders so that reverence does the work of discipline, without any officer needing to intervene.",
+   "quote": "that the gravity of the old people, and the reverence that is due to them, might restrain the younger from all indecent words and gestures",
+   "anchor": "Of Their Traffic — old and young at table",
+   "part": 5
+  },
+  {
+   "q": "How are old men treated at dinner and supper, compared with everyone else?",
+   "choices": [
+    "They are honoured with a particular respect — the best dishes first and distinguished seats — yet all the rest fare as well as they",
+    "They eat apart, in a hall reserved for elders",
+    "They receive double portions as a pension",
+    "They must wait until the young have finished"
+   ],
+   "answer": 0,
+   "explain": "Honour, not extra food, is the privilege of age: the best is set before the old first, and old men pass choice meats down to the younger when there is not enough for all alike.",
+   "quote": "Thus old men are honoured with a particular respect, yet all the rest fare as well as they",
+   "anchor": "Of Their Traffic — honour paid to old men",
+   "part": 5
+  },
+  {
+   "q": "A Utopian who wishes to visit friends in another town, or to see the country — how does he get leave?",
+   "choices": [
+    "He must wait for the annual council at Amaurot",
+    "He obtains leave very easily from the Syphogrant and Tranibors, when there is no particular occasion for him at home",
+    "He must find a substitute for his trade before applying",
+    "He needs the Prince's seal, which is seldom granted"
+   ],
+   "answer": 1,
+   "explain": "Travel is a normal liberty, not a favour: the local magistrates grant it readily unless his work at home genuinely needs him.",
+   "quote": "he obtains leave very easily from the Syphogrant and Tranibors, when there is no particular occasion for him at home",
+   "anchor": "Of the Travelling of the Utopians — leave to travel",
+   "part": 6
+  },
+  {
+   "q": "What does a travelling Utopian carry, and what does it fix?",
+   "choices": [
+    "A passport from the Prince, which certifies his licence to travel and limits the time of his return",
+    "A letter of credit drawn on the public treasury",
+    "A list of the towns where he may lodge, signed by his father",
+    "Nothing — his word is his passport"
+   ],
+   "answer": 0,
+   "explain": "The passport both authorises the journey and sets its term: the day of return is fixed before he sets out.",
+   "quote": "carry with them a passport from the Prince, which both certifies the licence that is granted for travelling, and limits the time of their return",
+   "anchor": "Of the Travelling of the Utopians — the passport",
+   "part": 6
+  },
+  {
+   "q": "How do travellers fare on the road, and what transport is provided for them?",
+   "choices": [
+    "They buy food at inns along the way",
+    "Each man carries a week's provisions on his back",
+    "They are furnished with a waggon and a slave to drive the oxen, carry no provisions, yet want for nothing, being treated everywhere as at home",
+    "They fast until they reach their destination"
+   ],
+   "answer": 2,
+   "explain": "Hospitality is built into the system — a public waggon is furnished (and sent back as a needless encumbrance if there are no women in the company), and every town feeds the traveller as its own.",
+   "quote": "they carry no provisions with them, yet they want for nothing",
+   "anchor": "Of the Travelling of the Utopians — the waggon and provisions",
+   "part": 6
+  },
+  {
+   "q": "What happens to a man found rambling outside his own city without leave and without a passport — and if he does it again?",
+   "choices": [
+    "He is fined once, and enslaved only at a third offence",
+    "He is banished to a colony on the mainland",
+    "He loses his passport for a year and no more",
+    "He is punished as a fugitive and sent home disgracefully; if he falls again into the like fault, he is condemned to slavery"
+   ],
+   "answer": 3,
+   "explain": "Unauthorised wandering is treated as desertion of one's place in the common order — disgrace the first time, slavery the second.",
+   "quote": "he is punished as a fugitive, and sent home disgracefully; and, if he falls again into the like fault, is condemned to slavery",
+   "anchor": "Of the Travelling of the Utopians — the fugitive traveller",
+   "part": 6
+  },
+  {
+   "q": "If a traveller stays in a place longer than a night, what is expected of him?",
+   "choices": [
+    "He must present himself to the Prince's steward for orders",
+    "He may rest — travel counts as his labour",
+    "Every one follows his proper occupation there, and is very well used by those of his own trade",
+    "He must work in the fields, whatever his trade"
+   ],
+   "answer": 2,
+   "explain": "There are no idle persons in Utopia, even on a journey: a guest works at his own trade wherever he lodges, which is also how he earns his welcome.",
+   "quote": "every one follows his proper occupation, and is very well used by those of his own trade",
+   "anchor": "Of the Travelling of the Utopians — working while travelling",
+   "part": 6
+  },
+  {
+   "q": "Why are there no taverns or alehouses anywhere in Utopia?",
+   "choices": [
+    "Because brewing is reserved to the hospitals",
+    "Because all men live in full view, and there are no occasions of corrupting each other, of getting into corners, or of forming parties",
+    "Because wine and ale are unknown on the island",
+    "Because the halls supply drink, so taverns failed for want of custom"
+   ],
+   "answer": 1,
+   "explain": "The absence is deliberate social design: with no private haunts, everyone lives in full view, obliged both to do his ordinary task and to use his spare hours well.",
+   "quote": "There are no taverns, no ale-houses, nor stews among them, nor any other occasions of corrupting each other",
+   "anchor": "Of the Travelling of the Utopians — no taverns",
+   "part": 6
+  },
+  {
+   "q": "Why does the vast treasure from Utopia's foreign trade mostly stay abroad in bonds, and what do they do with it when a neighbour is in need?",
+   "choices": [
+    "They call it all home and bury it against invasion",
+    "They spend it on jewels and plate for their temples",
+    "They divide it yearly among their citizens",
+    "They let the greatest part lie in the debtors' hands, and if other neighbours stand more in need of it, they call it in and lend it to them"
+   ],
+   "answer": 3,
+   "explain": "Money is useless at home, so their treasure works abroad as credit — recalled mainly to lend to a needier neighbour, or, in war, to hire foreign troops. Their exports also give a seventh part freely to the poor of the countries they trade with.",
+   "quote": "if they see that any of their other neighbours stand more in need of it, then they call it in and lend it to them",
+   "anchor": "Of the Travelling of the Utopians — treasure kept abroad and lent",
+   "part": 6
+  },
+  {
+   "q": "To what uses do the Utopians put gold and silver inside their own country?",
+   "choices": [
+    "They make their chamber-pots and close-stools of gold and silver, and chains and fetters for their slaves",
+    "They coin it for foreign merchants only",
+    "They plate the roofs of their temples with it",
+    "They reserve it for the Prince's table service"
+   ],
+   "answer": 0,
+   "explain": "Gold is deliberately put to the basest uses — chamber-pots at home and in the public halls, and fetters for slaves, some hung with a golden earring or coronet as a badge of infamy — so nobody can grow fond of it or grudge melting it down for war pay.",
+   "quote": "while they make their chamber-pots and close- stools of gold and silver, and that not only in their public halls but in their private houses",
+   "anchor": "Of the Travelling of the Utopians — gold made into chamber-pots and chains",
+   "part": 6
+  },
+  {
+   "q": "Why do grown Utopians lay aside the pearls and gems they wore as children?",
+   "choices": [
+    "The gems pass to the public treasury at their majority",
+    "They of their own accord, without being bid by their parents, lay them aside, ashamed to use what none but children wear",
+    "They trade them to foreign merchants for iron",
+    "They keep them, but only for festival days"
+   ],
+   "answer": 1,
+   "explain": "No law is needed: seeing that only children use such baubles, the grown child lays them aside himself, as our children are ashamed of puppets and toys.",
+   "quote": "they of their own accord, without being bid by their parents, lay them aside",
+   "anchor": "Of the Travelling of the Utopians — pearls and gems as children's toys",
+   "part": 6
+  },
+  {
+   "q": "The Anemolian ambassadors entered Amaurot in cloth-of-gold, chains, and jewels. How did the Utopians take them?",
+   "choices": [
+    "They reverenced them above all envoys for their magnificence",
+    "They refused them audience until they changed their dress",
+    "They paid reverence to the most meanly clad attendants as if they had been the ambassadors, and looked on the ambassadors themselves — so full of gold and chains — as slaves",
+    "They bought their ornaments for the public treasury"
+   ],
+   "answer": 2,
+   "explain": "The ambassadors had dressed themselves in exactly what Utopia reads as the badges of slavery, the marks of infamy, or the playthings of children — and after a day among the Utopians, ashamed, they laid the splendour aside.",
+   "quote": "all those things that among the Utopians were either the badges of slavery, the marks of infamy, or the playthings of children",
+   "anchor": "Of the Travelling of the Utopians — the Anemolian ambassadors",
+   "part": 6
+  },
+  {
+   "q": "Which Greek authors did Hythloday's own books bring to the Utopians?",
+   "choices": [
+    "Many of Plato's works and some of Aristotle's, and Theophrastus on Plants — the last sadly torn by a monkey at sea",
+    "Homer and Euripides only, in Aldus's edition",
+    "Lascares' grammar and Hesichius' dictionary, and no others",
+    "The histories of Herodotus and Thucydides above all"
+   ],
+   "answer": 0,
+   "explain": "Hythloday, who had sailed expecting never to return, gave them all his books; they also received poets and historians from his party, and in three years mastered Greek — a language perhaps akin to their own.",
+   "quote": "I gave them all my books, among which were many of Plato's and some of Aristotle's works: I had also Theophrastus on Plants",
+   "anchor": "Of the Travelling of the Utopians — Hythloday's Greek books",
+   "part": 6
+  },
+  {
+   "q": "Two arts, Hythloday says, the Utopians owe to his party. Which two?",
+   "choices": [
+    "Navigation and the making of iron",
+    "Gunpowder and the compass",
+    "Weaving silk and coining money",
+    "The manufacture of paper and the art of printing"
+   ],
+   "answer": 3,
+   "explain": "His party could only describe the arts crudely, never having practised them; the Utopians seized the hints, and by many essays corrected every error and set up paper-making and printing presses of their own.",
+   "quote": "Two things they owe to us, the manufacture of paper and the art of printing",
+   "anchor": "Of the Travelling of the Utopians — paper-making and printing",
+   "part": 6
+  },
+  {
+   "q": "Whom do the Utopians NOT make slaves of?",
+   "choices": [
+    "Foreigners condemned to die in their own countries",
+    "Their own citizens condemned for crimes",
+    "Prisoners of war, except those taken in battle — and not the sons of their slaves, nor the slaves of other nations",
+    "Poor neighbours who volunteer to serve them"
+   ],
+   "answer": 2,
+   "explain": "Slavery in Utopia is penal, not hereditary or a spoil of other men's wars: it falls on the condemned, never on a slave's child.",
+   "quote": "They do not make slaves of prisoners of war, except those that are taken in battle, nor of the sons of their slaves",
+   "anchor": "Of Their Slaves, and of Their Marriages — who is not enslaved",
+   "part": 7
+  },
+  {
+   "q": "Where does one large class of Utopian slaves come from?",
+   "choices": [
+    "From foreigners condemned to die in the countries their merchants trade to, whom they redeem at low rates — and in other places have for nothing",
+    "From debtors who cannot pay the public treasury",
+    "From children sold by poor mainland families",
+    "From prisoners taken in their colonies' wars"
+   ],
+   "answer": 0,
+   "explain": "Their merchants buy up the condemned abroad cheaply — a traffic the text presents as rescue from the gallows into labour, however hard the labour is.",
+   "quote": "whom they sometimes redeem at low rates, and in other places have them for nothing",
+   "anchor": "Of Their Slaves, and of Their Marriages — foreign condemned bought cheap",
+   "part": 7
+  },
+  {
+   "q": "Why are native Utopian slaves treated much worse than foreign ones?",
+   "choices": [
+    "Because foreigners must be encouraged to stay",
+    "Because, having had the advantages of so excellent an education and still offending, they are judged more profligate and worthy of harder usage",
+    "Because natives know the island and might escape",
+    "Because the law doubles every sentence passed at home"
+   ],
+   "answer": 1,
+   "explain": "Privilege aggravates guilt in their reasoning: the better a man's formation, the less excuse his crime has, and the harder his servitude.",
+   "quote": "since they could not be restrained by the advantages of so excellent an education, are judged worthy of harder usage",
+   "anchor": "Of Their Slaves, and of Their Marriages — native slaves treated worse",
+   "part": 7
+  },
+  {
+   "q": "Who are the voluntary slaves, and how are they treated?",
+   "choices": [
+    "Captured spies, who are treated as wild beasts",
+    "Utopians who have sold themselves for debt",
+    "Priests who have broken their vows",
+    "The poor of neighbouring countries who offer of their own accord to serve — treated in all respects like countrymen except for more labour, and never sent away empty-handed if they leave"
+   ],
+   "answer": 3,
+   "explain": "Voluntary servitude is a recognised escape from poverty abroad; it is so seldom regretted, the text says, that few who come ever choose to go back.",
+   "quote": "Another sort of slaves are the poor of the neighbouring countries, who offer of their own accord to come and serve them",
+   "anchor": "Of Their Slaves, and of Their Marriages — voluntary slaves",
+   "part": 7
+  },
+  {
+   "q": "When a Utopian is taken with a torturing, incurable disease, who comes to counsel him, and to what?",
+   "choices": [
+    "His family alone, to beg him to endure",
+    "The priests and magistrates, exhorting him that, being unable to go on with the business of life and outliving himself, he should choose to die rather than nourish such misery",
+    "The physicians, to prescribe a stronger opium",
+    "The Syphogrant, to release him from his labour"
+   ],
+   "answer": 1,
+   "explain": "The counsel is framed as religion and reason together: death so advised follows the expounders of God's will, and the man loses only the troubles of life, not its pleasures. The sick themselves are nursed with all possible tenderness and comfort.",
+   "quote": "the priests and magistrates come and exhort them, that, since they are now unable to go on with the business of life",
+   "anchor": "Of Their Slaves, and of Their Marriages — counsel to the incurably suffering",
+   "part": 7
+  },
+  {
+   "q": "What if the suffering man cannot be persuaded to end his life?",
+   "choices": [
+    "The magistrates may then act without his consent",
+    "He is moved out of the hospital to make room",
+    "No man is forced on this way of ending his life — and their attendance and care of him do not fail for his refusal",
+    "He loses the honours of a decent funeral"
+   ],
+   "answer": 2,
+   "explain": "Persuasion is the whole of it: refusal changes nothing in his care. Only self-killing without the priests' and senate's approbation is dishonoured, the body thrown into a ditch.",
+   "quote": "But no man is forced on this way of ending his life",
+   "anchor": "Of Their Slaves, and of Their Marriages — none compelled to die",
+   "part": 7
+  },
+  {
+   "q": "What custom before marriage struck Hythloday's party as absurd and indecent, but the Utopians account perfectly consistent with wisdom?",
+   "choices": [
+    "Some grave matron presents the bride naked to the bridegroom, and a grave man presents the bridegroom naked to the bride",
+    "The couple must live a year apart before the wedding",
+    "The bride's dowry is inspected by the Senate",
+    "The couple are betrothed in childhood by their parents"
+   ],
+   "answer": 0,
+   "explain": "On a choice that decides the happiness of a whole life, the Utopians refuse to buy unseen — the custom guards against a hidden deformity discovered only when it is too late to part.",
+   "quote": "Before marriage some grave matron presents the bride, naked, whether she is a virgin or a widow, to the bridegroom",
+   "anchor": "Of Their Slaves, and of Their Marriages — shown naked before marriage",
+   "part": 7
+  },
+  {
+   "q": "How do the Utopians defend that custom against the charge of indecency?",
+   "choices": [
+    "They say the body is God's work and cannot shame anyone",
+    "They say other nations secretly do the same",
+    "They say marriage is a contract like any other bargain",
+    "They say a horse-buyer strips saddle and tackle to look for a secret ulcer, yet men choosing a wife see only a handsbreadth of face and venture on trust"
+   ],
+   "answer": 3,
+   "explain": "The horse-dealer comparison turns the laughter back on Europe: men are cautious over a horse of small value, and reckless over the choice on which their whole happiness depends.",
+   "quote": "take off both his saddle and all his other tackle, that there may be no secret ulcer hid under any of them",
+   "anchor": "Of Their Slaves, and of Their Marriages — the horse-dealer comparison",
+   "part": 7
+  },
+  {
+   "q": "A married couple who do not agree wish to part and marry others. What must happen first?",
+   "choices": [
+    "It is not done without leave of the Senate, which admits a divorce only upon strict inquiry by the senators and their wives, and even then goes slowly",
+    "They need only the Prince's warrant, given on request",
+    "They must wait until one of them commits adultery",
+    "Nothing can part them — divorce is unknown in Utopia"
+   ],
+   "answer": 0,
+   "explain": "Divorce by mutual consent exists but is deliberately difficult: too great easiness in granting new marriages, they imagine, would shake the kindness of married people.",
+   "quote": "yet this is not done without obtaining leave of the Senate, which never admits of a divorce but upon a strict inquiry made",
+   "anchor": "Of Their Slaves, and of Their Marriages — divorce by the Senate's leave",
+   "part": 7
+  },
+  {
+   "q": "How is adultery punished in Utopia?",
+   "choices": [
+    "Both parties are put to death at once",
+    "The adulterer and the adulteress are condemned to slavery, and the injured persons are divorced and may marry again",
+    "The guilty are fined and publicly shamed",
+    "The guilty are banished to the colonies"
+   ],
+   "answer": 1,
+   "explain": "Slavery, not death, is the first sentence — and the unshaken kindness of an injured spouse has sometimes moved the Prince to pardon it.",
+   "quote": "the adulterer and the adulteress are condemned to slavery",
+   "anchor": "Of Their Slaves, and of Their Marriages — adultery punished with slavery",
+   "part": 7
+  },
+  {
+   "q": "What befalls adulterers who, once pardoned, relapse into the same offence?",
+   "choices": [
+    "They are enslaved a second time, for twice the term",
+    "They are divorced and forbidden the island",
+    "They are given over to the priests for penance",
+    "They are punished with death"
+   ],
+   "answer": 3,
+   "explain": "Mercy is offered once and is real — but it is not offered twice: the relapse after pardon closes the door that repentance and a spouse's love had opened.",
+   "quote": "but those that relapse after they are once pardoned are punished with death",
+   "anchor": "Of Their Slaves, and of Their Marriages — a second offence punished with death",
+   "part": 7
+  },
+  {
+   "q": "Why do Utopian wives not paint their faces, though they carefully preserve their natural beauty?",
+   "choices": [
+    "Because paint is taxed as a foreign luxury",
+    "Because their priests forbid all ornament in temples",
+    "Because it is infamous among them to use paint, and no beauty recommends a wife so much as the probity of her life and her obedience",
+    "Because paint is reserved for the priests' vestments"
+   ],
+   "answer": 2,
+   "explain": "Cosmetics are an incitement the whole culture discourages: natural beauty carefully kept is a duty, but painted beauty is a disgrace — charm is expected to come from character.",
+   "quote": "it is likewise infamous among them to use paint",
+   "anchor": "Of Their Slaves, and of Their Marriages — painted faces discouraged",
+   "part": 7
+  },
+  {
+   "q": "What is the Utopians' settled attitude to war itself?",
+   "choices": [
+    "They honour it as the school of all virtue",
+    "They detest war as a very brutal thing, more practised by men, to the reproach of human nature, than by any sort of beasts",
+    "They think it a necessary sport for their youth",
+    "They leave all judgement of it to their priests"
+   ],
+   "answer": 1,
+   "explain": "Glory in war is, for them, the most inglorious thing of all — the starting point from which all their strange military customs follow.",
+   "quote": "They detest war as a very brutal thing",
+   "anchor": "Of Their Military Discipline — war detested",
+   "part": 8
+  },
+  {
+   "q": "If they so detest war, why do they train for it daily — and who trains?",
+   "choices": [
+    "Only the Zapolets train; Utopians merely watch",
+    "Only men under twenty-two train, as a rite of passage",
+    "Training is a punishment assigned to slaves",
+    "Not only their men but their women likewise are trained up in military exercises, so that in necessity they may not be quite useless"
+   ],
+   "answer": 3,
+   "explain": "Detesting war does not mean being unready for it: constant discipline, women's included, is the price of a defence that others' aggression might make necessary.",
+   "quote": "they accustom themselves daily to military exercises and the discipline of war, in which not only their men, but their women likewise, are trained up",
+   "anchor": "Of Their Military Discipline — constant training, women too",
+   "part": 8
+  },
+  {
+   "q": "For what causes will the Utopians go to war?",
+   "choices": [
+    "To gain territory whenever the island grows crowded",
+    "Whenever a foreign prince insults their ambassadors",
+    "Only to defend themselves or their friends from unjust aggressors, or, in compassion, to free an oppressed people from tyranny",
+    "To seize treasure for their foreign wars"
+   ],
+   "answer": 2,
+   "explain": "Their just causes are defensive and liberating — they will also help friends offensively, but only if consulted before the breach and satisfied that reparation was refused.",
+   "quote": "they do not rashly engage in war, unless it be either to defend themselves or their friends from any unjust aggressors",
+   "anchor": "Of Their Military Discipline — just causes of war",
+   "part": 8
+  },
+  {
+   "q": "What ground drew the Utopians into the war of the Nephelogetes against the Aleopolitanes?",
+   "choices": [
+    "The merchants of the Nephelogetes had, as they thought, met with great injustice among the Aleopolitanes — injuries done under colour of laws",
+    "The Aleopolitanes had invaded the Nephelogetes' harbours",
+    "The Aleopolitanes refused Utopia's magistrates",
+    "A disputed island lay between the two peoples"
+   ],
+   "answer": 0,
+   "explain": "Wrongs done to merchants under pretence of law count, for Utopia, a juster cause than open plunder; the war ended in the entire conquest and slavery of the Aleopolitanes, though the Utopians took no share of the spoil.",
+   "quote": "for the merchants of the former having, as they thought, met with great injustice among the latter",
+   "anchor": "Of Their Military Discipline — the Nephelogetes war",
+   "part": 8
+  },
+  {
+   "q": "In which victory do the Utopians glory most?",
+   "choices": [
+    "The one won in a single pitched battle",
+    "The one that yields the most prisoners",
+    "The one their own citizens win unaided",
+    "That which is gained by dexterity and good conduct without bloodshed"
+   ],
+   "answer": 3,
+   "explain": "A bloody victory troubles and shames them; conquering by the strength of understanding — the one way no beast can conquer — is the triumph they celebrate with public trophies.",
+   "quote": "in no victory do they glory so much as in that which is gained by dexterity and good conduct without bloodshed",
+   "anchor": "Of Their Military Discipline — victory by craft over bloodshed",
+   "part": 8
+  },
+  {
+   "q": "As soon as war is declared, schedules sealed with the common seal are posted all over the enemy's country. What do they promise?",
+   "choices": [
+    "Safe conduct to any soldier who deserts",
+    "Great rewards to such as shall kill the enemy prince, and lesser in proportion for others chiefly blamed for the war — double for taking them alive",
+    "A general amnesty if the enemy lays down arms",
+    "Land in Utopia to the enemy's poor"
+   ],
+   "answer": 1,
+   "explain": "The schedules make the men marked in them distrust everyone around them; even the marked are offered indemnity and rewards if they will act against their own countrymen.",
+   "quote": "In these they promise great rewards to such as shall kill the prince, and lesser in proportion to such as shall kill any other persons",
+   "anchor": "Of Their Military Discipline — rewards against the enemy prince",
+   "part": 8
+  },
+  {
+   "q": "Why do the Utopians defend this practice of buying betrayal, which others call base and cruel?",
+   "choices": [
+    "They think it an act of mercy and love to mankind to end a war by the death of a few most guilty, preventing the great slaughter on both sides",
+    "They say all nations do it and none should blush",
+    "They say the enemy prince has no rights once war is declared",
+    "They say gold spent so is gold saved for the treasury"
+   ],
+   "answer": 0,
+   "explain": "Their calculus is explicit: the greater part of an enemy people are driven into war by their prince's passions, so sparing the many by removing the few is kindness even to the enemy.",
+   "quote": "They think it likewise an act of mercy and love to mankind to prevent the great slaughter",
+   "anchor": "Of Their Military Discipline — why rewards are counted merciful",
+   "part": 8
+  },
+  {
+   "q": "From whom do the Utopians chiefly hire soldiers for their wars?",
+   "choices": [
+    "From the Aleopolitanes, now their subjects",
+    "From their own colonies on the mainland",
+    "From the Zapolets, a rude, wild, and fierce nation five hundred miles east of Utopia, made as it were only for war",
+    "From the poor neighbours who serve them at home"
+   ],
+   "answer": 2,
+   "explain": "The Zapolets serve anyone for pay, will change sides for a penny a day more, and are often found killing their own relations in opposite armies — which is precisely why the Utopians spend them freely.",
+   "quote": "they hire soldiers from all places for carrying on their wars; but chiefly from the Zapolets, who live five hundred miles east of Utopia",
+   "anchor": "Of Their Military Discipline — the Zapolets",
+   "part": 8
+  },
+  {
+   "q": "What maxim explains the Utopians' readiness to expose hired Zapolets to every hazard?",
+   "choices": [
+    "That mercenaries fight best when they fight for their homes",
+    "That as they seek out the best sort of men for their own use at home, so they make use of this worst sort of men for the consumption of war",
+    "That a soldier's pay should always match his danger",
+    "That no hired man may be trusted with a camp's defence"
+   ],
+   "answer": 1,
+   "explain": "They reckon it a service to mankind if such a people is thinned by war, and they keep their promises to the survivors most religiously, so the supply never fails.",
+   "quote": "they make use of this worst sort of men for the consumption of war",
+   "anchor": "Of Their Military Discipline — the best at home, the worst for war",
+   "part": 8
+  },
+  {
+   "q": "Why do the Utopians part so easily with gold and silver when war comes?",
+   "choices": [
+    "Because they keep gold and silver only for such an occasion — it would be no convenience to them to reserve it",
+    "Because their mines replace it within a year",
+    "Because the priests command them to empty the treasury",
+    "Because mercenaries accept only land, never coin"
+   ],
+   "answer": 0,
+   "explain": "Here the contempt for gold drilled in by chamber-pots and chains pays off: a treasure held at home and a vast treasure abroad in others' debts exist precisely to hire troops and spare citizens.",
+   "quote": "But as they keep their gold and silver only for such an occasion, so, when that offers itself, they easily part with it",
+   "anchor": "Of Their Military Discipline — gold spent freely on war",
+   "part": 8
+  },
+  {
+   "q": "When Utopia fields troops of its own people for a foreign war, how are they raised?",
+   "choices": [
+    "By lot, equally from every family",
+    "The Syphogrants name the men, and refusal is slavery",
+    "Only unmarried men are taken, chosen by the priests",
+    "They take such out of every city as freely offer themselves, for none are forced to go against their wills"
+   ],
+   "answer": 3,
+   "explain": "A pressed coward, they think, will not only act faintly but dishearten others; women who wish to accompany their husbands are not hindered but praised, and stand often beside them in the front.",
+   "quote": "they take such out of every city as freely offer themselves, for none are forced to go against their wills",
+   "anchor": "Of Their Military Discipline — volunteers, none forced",
+   "part": 8
+  },
+  {
+   "q": "How do the Utopians keep a truce once they have agreed to one?",
+   "choices": [
+    "They keep it until their general judges it spent",
+    "They keep it only while the enemy's priests stand hostage",
+    "They observe it so religiously that no provocations will make them break it",
+    "They regard truces as mere pauses for ambush"
+   ],
+   "answer": 2,
+   "explain": "Their own faith is scrupulous — which sharpens the contrast, drawn in the preceding chapter, with their refusal to enter alliances at all, since other nations break leagues despite the most sacred ceremonies.",
+   "quote": "If they agree to a truce, they observe it so religiously that no provocations will make them break it",
+   "anchor": "Of Their Military Discipline — truces religiously observed",
+   "part": 8
+  },
+  {
+   "q": "Alongside the wiser sort, what do many Utopians worship?",
+   "choices": [
+    "The sun, others the moon or one of the planets, and some such men of former times as were eminent for virtue or glory",
+    "Their ancestors only, in household shrines",
+    "The sea and the winds that carry their ships",
+    "Nothing — every town follows one enforced cult"
+   ],
+   "answer": 0,
+   "explain": "Utopia begins from religious variety, not uniformity: sun, moon, planets, and deified heroes all have their worshippers, even within a single town.",
+   "quote": "some worshipping the sun, others the moon or one of the planets",
+   "anchor": "Of the Religions of the Utopians — the many faiths",
+   "part": 9
+  },
+  {
+   "q": "What do the greater and wiser sort worship, and by what name do all Utopians call that Supreme Being in their own tongue?",
+   "choices": [
+    "The eldest hero of their island's history, called Utopus",
+    "The sun, as the visible image of all gods",
+    "No being at all — they rest in philosophy",
+    "One eternal, invisible, infinite, and incomprehensible Deity, who made and governs the world — called, in the language of their country, Mithras"
+   ],
+   "answer": 3,
+   "explain": "Beneath the variety, all parties agree there is one Supreme Being; they differ only over whether their own god is that Being. In the temples, too, God is called by no other name but Mithras, and there are no images of Him.",
+   "quote": "whom they call, in the language of their country, Mithras",
+   "anchor": "Of the Religions of the Utopians — the one Being, called Mithras",
+   "part": 9
+  },
+  {
+   "q": "What is one of the most ancient laws of Utopia concerning religion?",
+   "choices": [
+    "That every man must attend the temples on festival days",
+    "That no man ought to be punished for his religion",
+    "That priests alone may interpret the laws",
+    "That no new religion may enter the island"
+   ],
+   "answer": 1,
+   "explain": "The one man punished in Hythloday's time was condemned not for disparaging their religion but for inflaming the people to sedition — the distinction the law itself draws.",
+   "quote": "that no man ought to be punished for his religion",
+   "anchor": "Of the Religions of the Utopians — none punished for religion",
+   "part": 9
+  },
+  {
+   "q": "Under Utopus' law, how may a man try to draw others to his religion?",
+   "choices": [
+    "By petitioning the Senate to silence rival sects",
+    "By refusing to trade with those who disagree",
+    "By argument and amicable, modest ways — using no other force but persuasion, without reproaches or violence",
+    "By preaching publicly against all other rites"
+   ],
+   "answer": 2,
+   "explain": "Force and railing are themselves the offences: whoever argues otherwise than modestly is condemned to banishment or slavery, whatever his creed.",
+   "quote": "he ought to use no other force but that of persuasion, and was neither to mix with it reproaches nor violence",
+   "anchor": "Of the Religions of the Utopians — persuasion only, no force or railing",
+   "part": 9
+  },
+  {
+   "q": "Why did Utopus make this law of religious liberty?",
+   "choices": [
+    "To please the priests of every sect equally",
+    "For preserving the public peace, which suffered much by daily contentions — and because he thought the interest of religion itself required it, doubting whether God might not be pleased with variety",
+    "To weaken the old inhabitants before conquering them",
+    "Because he held all religions equally false"
+   ],
+   "answer": 1,
+   "explain": "The law also grew from what conquest taught him: the old inhabitants' religious quarrels had divided them so that each party fought by itself, and made them easy to subdue.",
+   "quote": "This law was made by Utopus, not only for preserving the public peace, which he saw suffered much by daily contentions and irreconcilable heats",
+   "anchor": "Of the Religions of the Utopians — why Utopus made the law",
+   "part": 9
+  },
+  {
+   "q": "How are Utopians treated who deny providence and hold that the soul dies with the body?",
+   "choices": [
+    "They are not punished — a man cannot make himself believe — but they are never raised to honours or offices nor employed in any public trust",
+    "They are banished, as the Christians' zealot was",
+    "They are enslaved until they recant",
+    "They are forbidden to marry or hold property"
+   ],
+   "answer": 0,
+   "explain": "The reasoning is civic, not theological: a man afraid of nothing but the law, who apprehends nothing after death, will break the laws whenever he dares — yet even he is left free to argue his case in private with the priests.",
+   "quote": "They never raise any that hold these maxims, either to honours or offices, nor employ them in any public trust",
+   "anchor": "Of the Religions of the Utopians — deniers not punished, not trusted",
+   "part": 9
+  },
+  {
+   "q": "How many priests are there in a Utopian town, and why so few?",
+   "choices": [
+    "Thirty, one for every Syphogranty",
+    "One for every family, chosen yearly by lot",
+    "Seven, who double as magistrates",
+    "Only thirteen in every town, one for every temple — kept few lest numbers cheapen the dignity of the order"
+   ],
+   "answer": 3,
+   "explain": "Scarcity protects reverence: with so few, chosen in secret suffrage for eminent piety, a priest's summons alone is a reproach, and their severest act is exclusion from worship.",
+   "quote": "there are only thirteen in every town, one for every temple",
+   "anchor": "Of the Religions of the Utopians — priests very few",
+   "part": 9
+  },
+  {
+   "q": "Are women wholly excluded from the Utopian priesthood?",
+   "choices": [
+    "Yes — no woman may hold any sacred office",
+    "No — the wives of priests share their husbands' office",
+    "No — sometimes women themselves are made priests, though seldom, and none but ancient widows are chosen",
+    "Yes — women may only serve as nurses in temples"
+   ],
+   "answer": 2,
+   "explain": "Women are not wholly excluded, but the exception is narrow and rare: ancient widows only — while the priests' own wives are the most extraordinary women of the whole country.",
+   "quote": "sometimes the women themselves are made priests, though that falls out but seldom, nor are any but ancient widows chosen into that order",
+   "anchor": "Of the Religions of the Utopians — women priests",
+   "part": 9
+  },
+  {
+   "q": "What can Utopian priests do in the middle of a battle?",
+   "choices": [
+    "They command the reserve and decide the pursuit",
+    "Interpose between the armies and stop the fighting — they have separated enemies, stopped the effusion of more blood, and brought about peace on reasonable terms",
+    "They carry the schedules offering rewards",
+    "They bless the mercenaries before the charge"
+   ],
+   "answer": 1,
+   "explain": "Priests who accompany the army pray first for peace, then for victory without much blood; an enemy who touches their garments has his life and fortune secured, and no neighbouring nation, however fierce, treats their persons as other than sacred.",
+   "quote": "the priests by interposing have separated them from one another, and stopped the effusion of more blood",
+   "anchor": "Of the Religions of the Utopians — priests stopping a battle",
+   "part": 9
+  },
+  {
+   "q": "What striking petition stands in the Utopians' common form of prayer?",
+   "choices": [
+    "That their enemies' gods be confounded",
+    "That their island be kept hidden from all nations",
+    "That their priests be given power over the magistrates",
+    "That if they are mistaken — if there is a better government, or a religion more acceptable to God — He would let them know it, for they resolve to follow Him whithersoever He leads"
+   ],
+   "answer": 3,
+   "explain": "The set prayers are composed so that what the whole assembly pronounces, each man can apply to his own condition — thanksgiving for the happiest government in the world, held with this open hand.",
+   "quote": "if there is either a better government, or a religion more acceptable to God, they implore His goodness to let them know it",
+   "anchor": "Of the Religions of the Utopians — the common form of prayer",
+   "part": 9
+  },
+  {
+   "q": "At the close of his whole account, what does Hythloday name as the one thing that keeps the rest of the world from the Utopian order?",
+   "choices": [
+    "Pride — that infernal serpent that creeps into the breasts of mortals, measuring happiness by the miseries of others",
+    "Money, which men will not give up valuing",
+    "The ambition of princes for foreign glory",
+    "The multitude and darkness of the laws"
+   ],
+   "answer": 0,
+   "explain": "Pride, he says, would not be satisfied with being thought a goddess if none were left miserable for her to insult — it is the serpent the Utopians, alone, have rooted out along with ambition and faction.",
+   "quote": "This is that infernal serpent that creeps into the breasts of mortals",
+   "anchor": "Of the Religions of the Utopians — pride, the infernal serpent",
+   "part": 9
+  },
+  {
+   "q": "When Hythloday has finished, how does the character More answer him?",
+   "choices": [
+    "He agrees with everything and urges him to publish",
+    "He dismisses the island as a traveller's tale",
+    "He cannot perfectly agree to everything related — much seemed absurd, above all living in common without money — yet there are many things in Utopia he rather wishes, than hopes, to see followed in our governments",
+    "He asks to sail back with Hythloday at once"
+   ],
+   "answer": 2,
+   "explain": "The book closes on that measured note — commendation without surrender — and a wish for another time to examine the subject more particularly.",
+   "quote": "there are many things in the commonwealth of Utopia that I rather wish, than hope, to see followed in our governments",
+   "anchor": "Of the Religions of the Utopians — More's closing answer",
+   "part": 9
+  }
+ ]
+}

@@ -1,0 +1,2148 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Quill hops onto the household ledger. How does a city grow, and who, for Aristotle, is made to rule?",
+  "1": "Now Aristotle turns critic. Plato's city first — why does he say its unity would dissolve it?",
+  "2": "Hippodamus with his ruler-straight streets, then Sparta, Crete and Carthage under the lens.",
+  "3": "What makes a citizen? Aristotle starts by pulling that word apart — let's see what survives.",
+  "4": "The many, the best man, and the man too great for the city — Aristotle weighs them all here.",
+  "5": "Now the survey widens: every kind of democracy, oligarchy — and the mixture that steadies a city.",
+  "6": "Three moving parts make every city run — assembly, magistrates, courts. Let's see how each constitution arranges them.",
+  "7": "Now the storm chapter: why constitutions fall. It begins, almost always, with a quarrel over equality.",
+  "8": "Kings, tyrants, and how to keep either alive — plus a sharp word for Plato at the end.",
+  "9": "Book VI, friend — now we build: how democracies and oligarchies are actually put together to last.",
+  "10": "Book VII opens the best city — first, what happiness is, for a city as for a single soul.",
+  "11": "The city's ground is chosen — now its walls, its marriages, and the making of its children.",
+  "12": "Last, education — the city's own craft, for the citizen belongs not to himself but to the state."
+ },
+ "questions": [
+  {
+   "q": "Aristotle begins by tracing the city back to smaller associations. What are the stages by which a city comes to be?",
+   "choices": [
+    "Household, then village, then the self-sufficient city",
+    "Tribe, then kingdom, then city",
+    "Family, then army, then city",
+    "Village, then market, then city"
+   ],
+   "answer": 0,
+   "explain": "Households join into a village, and villages into a city, which is the first association to reach self-sufficiency — the end toward which the earlier ones grew.",
+   "quote": "And when many villages so entirely join themselves together as in every respect to form but one society, that society is a city",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Why does Aristotle say the city exists 'by nature' rather than by mere agreement?",
+   "choices": [
+    "Because kings founded the first cities by divine command",
+    "Because it is the completion of natural associations, and nature is an end",
+    "Because men voted to create it in the earliest assemblies",
+    "Because it alone can field an army and defend itself"
+   ],
+   "answer": 1,
+   "explain": "The city is the end or fulfilment of the household and village, and for Aristotle whatever a thing becomes when fully grown is its nature.",
+   "quote": "for to this as their end all subordinate societies tend, and the end of everything is the nature of it",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Why is man 'naturally a political animal' in a stronger sense than bees or cranes?",
+   "choices": [
+    "Because man alone builds walls and harbours",
+    "Because man alone feels pleasure and pain intensely",
+    "Because man alone has speech, which reveals the just and the unjust",
+    "Because man alone is ashamed to live alone"
+   ],
+   "answer": 2,
+   "explain": "Other animals have voice to signal pleasure and pain, but speech lets human beings declare what is expedient and harmful, just and unjust — the shared perception that makes a city.",
+   "quote": "but it is by speech that we are enabled to express what is useful for us, and what is hurtful",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "The man who is by nature unfit for society, or who needs nothing from it, must be what?",
+   "choices": [
+    "A king or a priest",
+    "A merchant or a slave",
+    "A poet or a prophet",
+    "A beast or a god"
+   ],
+   "answer": 3,
+   "explain": "Whoever cannot share in society, or is so self-complete as to need nothing, makes no part of a city — he is either below humanity or above it.",
+   "quote": "makes no part of a city, as a beast or a god",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Why is the city 'prior by nature' to the individual, as the whole is prior to the part?",
+   "choices": [
+    "A hand or foot only is what it is in relation to the whole body; separated, it is a hand in name only",
+    "Because cities were founded earlier in time than any family",
+    "Because the city's laws are older than any man's life",
+    "Because an individual cannot speak without an audience"
+   ],
+   "answer": 0,
+   "explain": "A severed hand is a hand only in name, since its function belongs to the whole body; likewise the individual is defined by his function within the city.",
+   "quote": "for the whole must necessarily be prior to the parts",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Within the household, Aristotle distinguishes three ruling relationships. Which pairing is correct?",
+   "choices": [
+    "Master over slave, priest over flock, general over soldiers",
+    "Master over slave, husband over wife, father over children",
+    "Father over children, elder over youth, citizen over resident alien",
+    "Husband over wife, king over subjects, master over slave"
+   ],
+   "answer": 1,
+   "explain": "The household contains despotic rule (master–slave), marital rule (husband–wife), and paternal rule (father–children) — three different kinds of rule in one house.",
+   "quote": "the first and smallest parts of a family are the master and slave, the husband and wife, the father and child",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "How does Aristotle define a slave in Book I?",
+   "choices": [
+    "A man bound by contract to serve for a term of years",
+    "A prisoner of war held for ransom",
+    "A living instrument — an article of property made for action",
+    "A citizen who has lost his vote through debt"
+   ],
+   "answer": 2,
+   "explain": "The slave is 'a living instrument' and a possession for action, not production: he belongs wholly to the master as a part belongs to a whole.",
+   "quote": "so a slave is an animated instrument",
+   "anchor": "Book I, ch. 2",
+   "part": 0
+  },
+  {
+   "q": "On what ground does Aristotle argue that some men are slaves by nature?",
+   "choices": [
+    "They were born in conquered cities and so lost their rights",
+    "They are stronger in body and so fitted for command",
+    "They chose slavery as the safest way of life",
+    "They can share in reason enough to apprehend it, but do not possess it themselves"
+   ],
+   "answer": 3,
+   "explain": "The natural slave can apprehend reason in another but lacks it in himself; rule over him is therefore, Aristotle argues, both expedient and right.",
+   "quote": "who has just reason enough to know that there is such a faculty, without being indued with the use of it",
+   "anchor": "Book I, ch. 2",
+   "part": 0
+  },
+  {
+   "q": "Why does Aristotle connect barbarians with natural slavery?",
+   "choices": [
+    "Because among barbarians, he says, the female and the slave hold the same rank, there being no naturally ruling element",
+    "Because barbarians sell their own children into slavery",
+    "Because barbarian languages have no word for freedom",
+    "Because barbarian cities have no laws at all"
+   ],
+   "answer": 0,
+   "explain": "Citing the poets' saying that Greeks should rule barbarians, he claims barbarian communities lack a naturally ruling part, so wife and slave are levelled together.",
+   "quote": "among the barbarians, a female and a slave are upon a level in the community",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Aristotle reports an opposing view of slavery in Book I. What is it?",
+   "choices": [
+    "That slavery is a divine punishment for sin",
+    "That slavery rests on force and convention alone, and is an injustice",
+    "That slavery should extend to women and children as well",
+    "That slavery was invented by the Egyptians and is foreign to Greece"
+   ],
+   "answer": 1,
+   "explain": "Others hold that mastery is contrary to nature, since the difference between slave and free is made by law and force alone — a view Aristotle argues against but treats seriously.",
+   "quote": "others think that herile government is contrary to nature, and that it is the law which makes one man a slave and another free",
+   "anchor": "Book I, ch. 2",
+   "part": 0
+  },
+  {
+   "q": "Why is usury — money breeding money — called the most unnatural way of acquiring wealth?",
+   "choices": [
+    "Because interest rates cannot be fixed by law",
+    "Because it enriches bankers rather than farmers",
+    "Because money was invented for exchange, and usury makes gain out of money itself",
+    "Because it was practised first by foreigners"
+   ],
+   "answer": 2,
+   "explain": "Natural acquisition serves the household's needs and has a limit; money was made to facilitate exchange, so using it to breed more money perverts its purpose.",
+   "quote": "For as offspring resemble their parents, so usury is money bred of money. Whence of all forms of money-making it is most against nature",
+   "anchor": "Book I, ch. 3",
+   "part": 0
+  },
+  {
+   "q": "At the end of Book I, why do the virtues of the ruler and the ruled differ?",
+   "choices": [
+    "Because the gods give more virtue to rulers",
+    "Because the ruled have no share in virtue at all",
+    "Because virtue is taught only in the gymnasium",
+    "Because each partakes of virtue only so far as its function requires — the ruler needs complete moral virtue, the others only enough to do their work"
+   ],
+   "answer": 3,
+   "explain": "Against Socrates' claim that the virtues of man and woman, ruler and slave are the same, Aristotle holds that each shares in virtue according to its role: temperance and courage mean different things in each.",
+   "quote": "while others want only that portion of it which may be sufficient for their station",
+   "anchor": "Book I, ch. 5 (end of Book I)",
+   "part": 0
+  },
+  {
+   "q": "Book II opens with a survey of proposed and existing constitutions. Why does Aristotle examine other men's schemes at all?",
+   "choices": [
+    "To find what is good in them and where they fail, so the inquiry into the best city can learn from both",
+    "To prove that all earlier thinkers were fools",
+    "Because law requires a speaker to refute opponents before proposing laws",
+    "To compile a history of Greek political thought for its own sake"
+   ],
+   "answer": 0,
+   "explain": "He reviews constitutions 'whether proposed by private persons or philosophers' so that what is rightly said can be kept and the errors avoided.",
+   "quote": "to note what is right and useful in them; and when we point out wherein they have failed",
+   "anchor": "Book II, ch. 1",
+   "part": 1
+  },
+  {
+   "q": "What is Aristotle's central objection to the unity Socrates seeks in Plato's Republic?",
+   "choices": [
+    "That it would make the guardians too poor to arm themselves",
+    "That what is common to the greatest number receives the least care, and a diluted 'all mine' is worse than real kinship",
+    "That women cannot in fact fight alongside men",
+    "That the scheme requires a larger territory than any Greek city has"
+   ],
+   "answer": 1,
+   "explain": "A city is by nature a plurality; pressing it toward total unity destroys it as a city. Better, he says, to be a real nephew in his private capacity than a son after Plato's fashion.",
+   "quote": "for what is common to many is taken least care of",
+   "anchor": "Book II, ch. 1–2",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle think holding wives and children in common will not produce Plato's harmony?",
+   "choices": [
+    "Because the rulers could not keep track of so many children",
+    "Because the birthdays of the children could not be concealed",
+    "Because affection spread over thousands becomes watery, and men will neglect what no one calls his own",
+    "Because the other classes would demand the same arrangement"
+   ],
+   "answer": 2,
+   "explain": "Friendship is the city's great bond, but held in common it thins to nothing; transfers of children between classes will also be found out, breeding the very discord Plato hoped to cure.",
+   "quote": "let the relation of father and child be common to them all, and they will all be neglected",
+   "anchor": "Book II, ch. 2",
+   "part": 1
+  },
+  {
+   "q": "On property, what middle course does Aristotle prefer to Plato's communism?",
+   "choices": [
+    "Private ownership with common use, as friends share what is theirs",
+    "Property should be abolished for farmers but kept by guardians",
+    "Property should belong to the city and be leased yearly",
+    "Equal lots redistributed by lot every generation"
+   ],
+   "answer": 0,
+   "explain": "Private property gives more care, more pleasure, and fewer quarrels; the lawgiver's task is to make citizens generous so that use is common though ownership is private.",
+   "quote": "It is evident then that it is best to have property private, but to make the use of it common",
+   "anchor": "Book II, ch. 2",
+   "part": 1
+  },
+  {
+   "q": "Why, according to Aristotle, does common ownership generate disputes even among equals?",
+   "choices": [
+    "Because men quarrel over the division of produce but never over labour",
+    "Because those who work much and get little blame those who work little and get much",
+    "Because common land cannot be fenced or measured",
+    "Because equals always envy the magistrates who audit the accounts"
+   ],
+   "answer": 1,
+   "explain": "Fellow-travellers quarrel over expenses and partners over shares; in common property the unequal ratio of work to enjoyment is a standing source of complaint.",
+   "quote": "those who labour hard and have but a small proportion of the produce, will certainly complain",
+   "anchor": "Book II, ch. 2",
+   "part": 1
+  },
+  {
+   "q": "Turning to Plato's Laws, what number of citizens does that city fix, and what does Aristotle question about it?",
+   "choices": [
+    "1,000 citizens; whether so few could resist invasion",
+    "10,000 citizens; whether the territory could feed them without trade",
+    "5,000 citizens; whether a territory the size of Babylonia could really support them while they live in idleness",
+    "504 citizens; whether so small a body could fill the magistracies"
+   ],
+   "answer": 2,
+   "explain": "The Laws settles on five thousand; Aristotle notes the land required to maintain them in leisure would need to be the country of Babylonia, or some one like it, and Plato says nothing about limiting population growth. (Ellis's text gives five thousand here; the 5,040 figure sometimes quoted for the Laws comes from outside this book.)",
+   "quote": "to support five thousand idle persons, besides a much greater number of women and servants",
+   "anchor": "Book II, ch. 3 (on the Laws)",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle criticise the Laws for making property inalienable but not limiting families?",
+   "choices": [
+    "Because inalienable land cannot be taxed",
+    "Because Plato forbade adoption as a remedy",
+    "Because large families make the army too strong",
+    "Because if children outnumber the lots, some citizens must become poor, and poverty breeds sedition"
+   ],
+   "answer": 3,
+   "explain": "With a fixed number of estates and unlimited births, excess children are left propertyless — the very condition Aristotle later blames for revolution.",
+   "quote": "they ought also to regulate the number of his children",
+   "anchor": "Book II, ch. 3 (on the Laws)",
+   "part": 1
+  },
+  {
+   "q": "What is Phaleas of Chalcedon's proposal, and what is it meant to cure?",
+   "choices": [
+    "Abolishing marriage, to cure faction between families",
+    "Equalising property among citizens, to cure sedition",
+    "Exiling the rich every ten years, to cure envy",
+    "Paying citizens to attend the assembly, to cure apathy"
+   ],
+   "answer": 1,
+   "explain": "Phaleas was the first to propose equal estates as the remedy for civil strife, since inequality of property seemed to him its chief cause.",
+   "quote": "Phaleas the Chalcedonian first proposed, that the fortunes of the citizens should be equal",
+   "anchor": "Book II, ch. 4 (Phaleas)",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle judge Phaleas' equalisation insufficient?",
+   "choices": [
+    "Because men's desires, not their estates, must be levelled by education — the greater crimes come from ambition, not want",
+    "Because equality must be applied to honours as well as land",
+    "Because Phaleas forgot to equalise slaves and cattle",
+    "Because equal lots cannot survive a single bad harvest"
+   ],
+   "answer": 0,
+   "explain": "Men commit the greatest crimes for excess, not necessity — no one makes himself a tyrant to escape the cold; the real cure is education that levels desires, plus laws limiting what can be accumulated.",
+   "quote": "Since then men are guilty of the greatest crimes from ambition, and not from necessity",
+   "anchor": "Book II, ch. 4 (Phaleas)",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle say the amount of property in a well-ordered city must be limited with an eye on neighbours?",
+   "choices": [
+    "So that no citizen can bribe the courts",
+    "So that merchants cannot corner the grain market",
+    "So that the citizens' wealth does not tempt stronger neighbouring powers to invade",
+    "So that the lots remain divisible among sons"
+   ],
+   "answer": 2,
+   "explain": "Closing this part, he warns that a city's property should be enough for a temperate life but not so great as to tempt more powerful neighbours to attack it.",
+   "quote": "not to possess enough to make it worth while for a more powerful neighbour to attack you",
+   "anchor": "Book II, end of part 1",
+   "part": 1
+  },
+  {
+   "q": "Book II also objects that Plato's guardians, farmers and artisans are treated unevenly in one key respect. What is it?",
+   "choices": [
+    "Socrates gives the guardians no happiness, yet the city's happiness must be the happiness of its parts",
+    "Socrates lets the farmers vote but not the guardians",
+    "Socrates arms the artisans but not the farmers",
+    "Socrates assigns the guardians property but the farmers none"
+   ],
+   "answer": 0,
+   "explain": "If the guardians are not happy, who is? A city cannot be called happy by looking only to a part of it — the happiness must belong to the whole, or at least to all its classes.",
+   "quote": "if the military are not happy, who else are so?",
+   "anchor": "Book II, ch. 2 (on the Republic)",
+   "part": 1
+  },
+  {
+   "q": "Who was Hippodamus of Miletus, and what is he credited with inventing?",
+   "choices": [
+    "The phalanx formation and the first written laws",
+    "The art of laying out towns, and the separation of the Pireus",
+    "The use of coinage in paying juries",
+    "The ostracism and the first census"
+   ],
+   "answer": 1,
+   "explain": "Hippodamus, son of Euruphon, contrived the art of laying out towns and separated the Pireus; he was also the first person not engaged in public affairs to inquire what sort of government was best.",
+   "quote": "Hippodamus, the son of Euruphon a Milesian, contrived the art of laying out towns, and separated the Pireus",
+   "anchor": "Book II, ch. 5 (Hippodamus)",
+   "part": 2
+  },
+  {
+   "q": "How does Hippodamus divide his city of 10,000 citizens?",
+   "choices": [
+    "Into husbandmen, artisans and warriors, with the land split into sacred, public and private portions",
+    "Into rich, middling and poor, each with its own assembly",
+    "Into sailors, soldiers and farmers, ruled by a council of elders",
+    "Into ten tribes, each furnishing a magistrate in turn"
+   ],
+   "answer": 0,
+   "explain": "His three classes are artisans, husbandmen and the military; the land is likewise threefold — sacred, public (to feed the warriors) and private.",
+   "quote": "he planned a state, consisting of ten thousand persons, divided into three parts, one consisting of artisans, another of husbandmen, and the third of soldiers",
+   "anchor": "Book II, ch. 5 (Hippodamus)",
+   "part": 2
+  },
+  {
+   "q": "Hippodamus proposed rewarding citizens who invent something useful to the city. Why does Aristotle object?",
+   "choices": [
+    "Because inventions belong to the gods, not men",
+    "Because useful inventions are always made by slaves",
+    "Because the reward would have to be paid from sacred funds",
+    "Because such a law invites informers and endless challenges to existing laws, and changing laws lightly weakens their force"
+   ],
+   "answer": 3,
+   "explain": "The proposal opens the door to sycophants and political disturbance; more deeply, law draws its strength from habit, so even beneficial change has a cost.",
+   "quote": "for it would encourage informers, and probably occasion commotions in the state",
+   "anchor": "Book II, ch. 5 (Hippodamus)",
+   "part": 2
+  },
+  {
+   "q": "Why does Aristotle criticise the Spartan treatment of women?",
+   "choices": [
+    "Spartan women are forbidden to own property, which starves the city",
+    "The women live without legal restraint, in luxury and licence, and nearly two-fifths of the land has come into their hands",
+    "Spartan women refuse to bear children for the city",
+    "The women elect the ephors and so control the state"
+   ],
+   "answer": 1,
+   "explain": "Lycurgus tried to subject the women to the laws and gave up; their intemperance and their accumulation of land through heiresses and dowries damage the constitution.",
+   "quote": "for they live without restraint in every improper indulgence and luxury",
+   "anchor": "Book II, ch. 6 (Sparta)",
+   "part": 2
+  },
+  {
+   "q": "What fault does Aristotle find in the Spartan ephorate?",
+   "choices": [
+    "The ephors are chosen from the kings' families and so are biased",
+    "The office is too weak to check the senate",
+    "Men of no means, sometimes poor and open to bribery, gain supreme power, and the election itself is childish",
+    "The ephors serve for life and cannot be removed"
+   ],
+   "answer": 2,
+   "explain": "The ephorate holds the constitution together because it comes from the people, but ephors are often ordinary poor men susceptible to bribes, deciding great causes by their own judgment rather than by written law.",
+   "quote": "it often happens that a very poor person is elected to that office, who, from that circumstance, is easily bought",
+   "anchor": "Book II, ch. 6 (Sparta)",
+   "part": 2
+  },
+  {
+   "q": "Why is Sparta's public finance, as Aristotle describes it, a failure?",
+   "choices": [
+    "The city has no common treasury while citizens are required to contribute to the common messes, and those too poor to pay lose their citizenship",
+    "The treasury is rich but the kings hoard it",
+    "Sparta taxes its allies so heavily that they revolt yearly",
+    "The helots pay all taxes and so hold the city hostage"
+   ],
+   "answer": 0,
+   "explain": "A citizen who cannot furnish his mess contribution forfeits citizenship — the opposite of the lawgiver's intent — while the state itself is penniless for war.",
+   "quote": "which if he could not do, there was a law which deprived him of the rights of a citizen",
+   "anchor": "Book II, ch. 6 (Sparta)",
+   "part": 2
+  },
+  {
+   "q": "Comparing Crete with Sparta, what does Aristotle say of their institutions?",
+   "choices": [
+    "Crete copied Athens in everything",
+    "The Cretan order is the older original of which the Spartan is a copy, though more rudely formed",
+    "Crete has no common meals, unlike Sparta",
+    "The Cretan kings are elected annually by the assembly"
+   ],
+   "answer": 1,
+   "explain": "Minos first established the Cretan constitution; its kosmoi answer to the ephors, its elders to the Spartan senate, and its common meals are better funded, being paid from public land and revenues.",
+   "quote": "the constitution of Lacedaemon was formed in imitation of that of Crete",
+   "anchor": "Book II, ch. 7 (Crete)",
+   "part": 2
+  },
+  {
+   "q": "Why does Aristotle praise the Carthaginian constitution?",
+   "choices": [
+    "Because Carthage keeps no standing army",
+    "Because Carthage excludes merchants from citizenship",
+    "Because Carthage has never had a tyrant or a sedition worth mentioning, though it mixes kingly, aristocratic and popular elements",
+    "Because Carthage elects all magistrates by lot"
+   ],
+   "answer": 2,
+   "explain": "The proof of its excellence is stability: under a mixed order of kings, senate and the tribunal of the Hundred and Four, Carthage has escaped both tyranny and faction.",
+   "quote": "the form of it remains unaltered, without any popular insurrections, worth notice",
+   "anchor": "Book II, ch. 8 (Carthage)",
+   "part": 2
+  },
+  {
+   "q": "Yet Carthage has one practice Aristotle calls an oligarchic deviation. What is it?",
+   "choices": [
+    "Choosing magistrates by lot from the whole people",
+    "Electing the same man to several offices and choosing rulers for wealth as well as merit",
+    "Allowing women to sit in the senate",
+    "Sending its poor abroad as colonists every year"
+   ],
+   "answer": 1,
+   "explain": "Carthage elects its kings and generals with an eye to wealth — on the theory that the poor lack leisure — and lets one man hold many offices; Aristotle says office should follow merit alone, and one man should do one work.",
+   "quote": "they have an eye to these two particulars when they elect their officers, particularly those of the highest rank, their kings and their generals",
+   "anchor": "Book II, ch. 8 (Carthage)",
+   "part": 2
+  },
+  {
+   "q": "Why does Aristotle say Carthage's stability is partly a matter of luck rather than good law?",
+   "choices": [
+    "Because its harbour silts up in stormy years",
+    "Because its enemies have always quarrelled among themselves",
+    "Because its kings have all happened to be virtuous",
+    "Because it vents popular discontent by sending the poor to subject cities to grow rich, instead of curing the cause at home"
+   ],
+   "answer": 3,
+   "explain": "A lawgiver should make sedition impossible by design; Carthage escapes it by an accident — enriching the discontented abroad — which fortune may one day withdraw.",
+   "quote": "Thus they consult this fault in their constitution and render it stable; but this is depending on chance",
+   "anchor": "Book II, ch. 8 (Carthage)",
+   "part": 2
+  },
+  {
+   "q": "This part closes with the early lawgivers. What is said of Draco's laws?",
+   "choices": [
+    "They were the first written laws in Greece",
+    "They were framed for an already existing constitution and are remarkable only for the severity of their punishments",
+    "They established democracy at Athens",
+    "They abolished debt-slavery and redistributed land"
+   ],
+   "answer": 1,
+   "explain": "Draco's code introduced nothing constitutionally new; its fame is the harshness of its penalties. Solon, Zaleucus, Charondas and Philolaus get fuller treatment in the same survey.",
+   "quote": "As for Draco's laws, they were published when the government was already established, and they have nothing particular in them worth mentioning, except their severity",
+   "anchor": "Book II, ch. 9 (lawgivers)",
+   "part": 2
+  },
+  {
+   "q": "Why does Aristotle say the inquiry into government should begin by asking what a citizen is?",
+   "choices": [
+    "Because a city is a collective body of citizens, so its nature depends on theirs",
+    "Because citizens are simply everyone who lives within the city walls",
+    "Because the legislator's only task is to count the population",
+    "Because citizenship is everywhere defined in exactly the same way"
+   ],
+   "answer": 0,
+   "explain": "A city is a whole composed of citizens as its parts, so defining the citizen comes first; the definition is in fact disputed and varies between constitutions.",
+   "quote": "for a city is a certain number of citizens",
+   "anchor": "Book III · part 1, Ch. I — opening inquiry",
+   "part": 3
+  },
+  {
+   "q": "Why is mere residence in a city not enough to make someone a citizen?",
+   "choices": [
+    "Because citizens must own the house they live in",
+    "Because residence is temporary by definition",
+    "Because sojourners and slaves reside there too, on an equality with the resident in that respect",
+    "Because only those born in the city can ever belong to it"
+   ],
+   "answer": 2,
+   "explain": "Residence is shared with sojourners and slaves, and even legal standing to plead in court can be granted by treaty, so neither marks off the citizen.",
+   "quote": "Now it is not residence which constitutes a man a citizen; for in this sojourners and slaves are upon an equality with him",
+   "anchor": "Book III · part 1, Ch. I — residence and legal rights",
+   "part": 3
+  },
+  {
+   "q": "How does Aristotle describe boys not yet enrolled and old men past service, as citizens?",
+   "choices": [
+    "They are citizens in some respects, but not completely so",
+    "They are not citizens at all, in any sense",
+    "They are the only complete citizens, being free of office",
+    "They are citizens of another city until enrolled or retired"
+   ],
+   "answer": 0,
+   "explain": "They are citizens with exceptions — the boys not yet mature, the old past service — whereas Aristotle is seeking the complete citizen with no deficiency to correct.",
+   "quote": "we admit that they are in some respects citizens, but not completely so",
+   "anchor": "Book III · part 1, Ch. I — incomplete citizens",
+   "part": 3
+  },
+  {
+   "q": "What, for Aristotle, most characterises a complete citizen?",
+   "choices": [
+    "Paying taxes and serving in the army when called",
+    "Having a share in the judicial and executive part of the government",
+    "Being sprung from citizens on both the father's and the mother's side",
+    "Holding one of the great magistracies for life"
+   ],
+   "answer": 1,
+   "explain": "Sharing in ruling — as juryman or member of the assembly, offices Aristotle calls 'indeterminate' — is the mark that comes nearest to covering everyone called a citizen.",
+   "quote": "There is nothing that more characterises a complete citizen than having a share in the judicial and executive part of the government.",
+   "anchor": "Book III · part 1, Ch. I — the citizen defined",
+   "part": 3
+  },
+  {
+   "q": "Why must the definition of a citizen differ from one constitution to another?",
+   "choices": [
+    "Because each city invents its own language for office",
+    "Because citizenship is a purely honorary title everywhere",
+    "Because in some states the people have no power and no general assembly, while in a democracy the citizen has every privilege",
+    "Because oligarchies have no citizens, only rulers"
+   ],
+   "answer": 2,
+   "explain": "Governments differ in form, some defective and some excellent, so who counts as a citizen — and with what share in ruling — differs with them.",
+   "quote": "Hence it is clear that the office of a citizen must differ as governments do from each other",
+   "anchor": "Book III · part 1, Ch. I — citizen relative to constitution",
+   "part": 3
+  },
+  {
+   "q": "What difficulty does Gorgias of Leontium's joke about 'citizen-makers' expose?",
+   "choices": [
+    "That citizens are manufactured goods, like mortars",
+    "That defining a citizen by citizen parents cannot explain the first founders or first inhabitants of a state",
+    "That Larissa had no citizens at all",
+    "That descent on the mother's side alone should be sufficient"
+   ],
+   "answer": 1,
+   "explain": "If a citizen must be sprung from citizens, the first citizens could never qualify; Gorgias, half in doubt and half in jest, compares citizens to mortars made by mortar-makers.",
+   "quote": "as a mortar is made by a mortar-maker, so a citizen is made by a citizen-maker, and a Larisssean by a Larisssean-maker",
+   "anchor": "Book III · part 1, Ch. II — Gorgias and the first citizens",
+   "part": 3
+  },
+  {
+   "q": "After the expulsion of the tyrants at Athens, Cleisthenes enrolled many foreigners and city-slaves among the tribes. What was the real doubt about such people, and Aristotle's answer?",
+   "choices": [
+    "Whether they were citizens at all — and Aristotle says they were not",
+    "Whether they could pay the census — and Aristotle says wealth decides it",
+    "Whether they were citizens legally or not — and an illegally created citizen still continues to be a citizen",
+    "Whether they should rule alone — and Aristotle says they should"
+   ],
+   "answer": 2,
+   "explain": "Since a citizen is defined by exercising certain offices, someone unjustly or illegally made a citizen still is one; whether it was done justly belongs to a different inquiry.",
+   "quote": "it is evident, that a citizen illegally created yet continues to be a citizen",
+   "anchor": "Book III · part 1, Ch. II — Cleisthenes' enrolments",
+   "part": 3
+  },
+  {
+   "q": "Why can the virtue of a good citizen not simply be the same as the virtue of a good man?",
+   "choices": [
+    "Because citizens are never good men in any state",
+    "Because the good citizen's virtue is relative to his particular state, while the good man's virtue is perfect and single",
+    "Because a good man has no duties to the community at all",
+    "Because virtue belongs only to rulers, never to citizens"
+   ],
+   "answer": 1,
+   "explain": "Using the sailors: each has his own task, but all share the ship's safety — so citizen-virtue aims at the community's safety and varies with the constitution, unlike the perfect virtue of the good man.",
+   "quote": "the safety of the community, for the community of the citizens composes the state",
+   "anchor": "Book III · part 1, Ch. IV — good citizen and good man",
+   "part": 3
+  },
+  {
+   "q": "What does the good citizen learn in 'political' government, the rule over free equals?",
+   "choices": [
+    "To command without ever having obeyed anyone",
+    "To perform every servile task personally, like a household slave",
+    "To rule only men of lower rank than himself",
+    "To command by first submitting to obey, ruling and being ruled in turn"
+   ],
+   "answer": 3,
+   "explain": "Unlike the master's rule, political government is over equals and freemen: a good cavalry general or commander learns his duty by having long served under another's command.",
+   "quote": "in which men learn to command by first submitting to obey",
+   "anchor": "Book III · part 1, Ch. IV — political government",
+   "part": 3
+  },
+  {
+   "q": "Why will the best-regulated state not admit a mechanic to citizenship, on Aristotle's account?",
+   "choices": [
+    "Because mechanics are always foreigners by birth",
+    "Because a life of manual labour leaves no room to acquire the practice of virtue",
+    "Because mechanics refuse to serve in the assembly",
+    "Because their work is unnecessary to the city's existence"
+   ],
+   "answer": 1,
+   "explain": "Mechanics and hired servants are necessary to a city without being citizens of it in the full sense; Aristotle notes the Theban law requiring ten years out of trade before sharing in government.",
+   "quote": "There was a law at Thebes that no one could have a share in the government till he had been ten years out of trade",
+   "anchor": "Book III · part 1, Ch. V — mechanics and citizenship",
+   "part": 3
+  },
+  {
+   "q": "What single test separates rightly established governments from their perversions?",
+   "choices": [
+    "Whether they aim at the common good, or only at the good of the rulers",
+    "Whether they are ruled by one person rather than many",
+    "Whether they have written laws rather than customs",
+    "Whether the rulers are wealthy rather than poor"
+   ],
+   "answer": 0,
+   "explain": "Governments aiming at the common good are strictly just; those consulting only the rulers' interest are a tyranny over slaves, whereas a city is a community of freemen.",
+   "quote": "all those governments which have a common good in view are rightly established and strictly just",
+   "anchor": "Book III · part 1, Ch. VI — true and perverted forms",
+   "part": 3
+  },
+  {
+   "q": "Why does Aristotle insist oligarchy and democracy differ by poverty and wealth, not by numbers?",
+   "choices": [
+    "Because numbers can never be counted accurately in a city",
+    "Because the rich are always few and the poor many only by accident — rule by the rich is oligarchy, by the poor democracy, however many or few they are",
+    "Because democracy is defined by wealth and oligarchy by poverty",
+    "Because a majority can never hold power in either state"
+   ],
+   "answer": 1,
+   "explain": "Fewness and manyness are accidents: everywhere there are many poor and few rich, but what makes the difference is that the rulers are rich in one case and poor in the other.",
+   "quote": "when the government is in the hands of the rich, be they few or be they more, it is an oligarchy",
+   "anchor": "Book III · part 1, Ch. VIII — oligarchy and democracy redefined",
+   "part": 3
+  },
+  {
+   "q": "What objection is raised against letting the many elect magistrates and call them to account?",
+   "choices": [
+    "That elections are too expensive for a poor city to hold",
+    "That choosing a proper person in any science belongs to those skilled in it — geometricians for geometry, steersmen for steering",
+    "That the many would always choose the richest candidate",
+    "That magistrates should be chosen by lot in every state"
+   ],
+   "answer": 1,
+   "explain": "The objection treats election like the arts: as a physician must answer to physicians, so, it is argued, judgment belongs to the expert — an argument Aristotle then qualifies.",
+   "quote": "for to elect a proper person in any science is the business of those who are skilful therein",
+   "anchor": "Book III · part 2, opening — the expert objection",
+   "part": 4
+  },
+  {
+   "q": "Why is the workman not always the best judge of his own work, on Aristotle's reply?",
+   "choices": [
+    "Because workmen are generally dishonest about their products",
+    "Because the user often judges better — the householder the house, the steersman the tiller, the guest the entertainment rather than the cook",
+    "Because only philosophers can judge any art at all",
+    "Because judgment belongs to whoever paid for the work"
+   ],
+   "answer": 1,
+   "explain": "In arts whose works are understood by non-practitioners, the one who uses the product may judge it best; so the many, collectively, may judge as well as or better than experts.",
+   "quote": "thus he who builds a house is not the only judge of it, for the master of the family who inhabits it is a better",
+   "anchor": "Book III · part 2, opening — the user as judge",
+   "part": 4
+  },
+  {
+   "q": "Where should the supreme power be lodged, according to the conclusion Aristotle draws here?",
+   "choices": [
+    "In laws duly made, with magistrates deciding only the cases the laws cannot particularly speak to",
+    "In the best single man, free of all legal restraint",
+    "In decrees of the assembly, revised daily",
+    "In whichever magistrate happens to hold office longest"
+   ],
+   "answer": 0,
+   "explain": "Laws speak in general language and cannot cover every case, so magistrates fill the gaps — but the laws themselves will be good or bad as the constitution is good or bad.",
+   "quote": "the supreme power should be lodged in laws duly made",
+   "anchor": "Book III · part 2 — law supreme",
+   "part": 4
+  },
+  {
+   "q": "Why does the flute example show that not every superiority gives a claim to office?",
+   "choices": [
+    "Because musical skill is the only qualification for ruling",
+    "Because the best flute goes to the best player, not the best-born — a claim must rest on superiority in what is relevant to the business in hand",
+    "Because family and beauty are worth nothing in any context",
+    "Because flutes, unlike offices, are private property"
+   ],
+   "answer": 1,
+   "explain": "Height, complexion or beauty no more qualify a man for office than noble birth qualifies him to play: distribution must follow the excellence that serves the activity itself.",
+   "quote": "the best instrument ought to be given to him who is the best artist",
+   "anchor": "Book III · part 2, Ch. XII — the flutes",
+   "part": 4
+  },
+  {
+   "q": "Why did democratic states establish ostracism, on Aristotle's account?",
+   "choices": [
+    "To punish citizens convicted of crimes against the city",
+    "To raise revenue by seizing the property of the rich",
+    "Because equality is their principal object, so they remove for a stated time anyone whose power, fortune or connections give him too great weight",
+    "To provide the city with ambassadors abroad"
+   ],
+   "answer": 2,
+   "explain": "Ostracism levels the outstanding — the same impulse Aristotle finds in the Argonauts leaving Hercules behind because the Argo could not carry his superior weight.",
+   "quote": "democratic states have established the ostracism; for an equality seems the principal object of their government",
+   "anchor": "Book III · part 2, Ch. XIII — ostracism and Hercules",
+   "part": 4
+  },
+  {
+   "q": "What did Thrasybulus understand from Periander's silent act of striking the tallest ears of corn?",
+   "choices": [
+    "That he should harvest his own crops earlier in the season",
+    "That he must take off all the principal men in the city",
+    "That corn should be distributed equally to all citizens",
+    "That Periander refused to advise him on government"
+   ],
+   "answer": 1,
+   "explain": "Periander answered the messenger with no word, only by levelling the crop; the device serves tyrants, oligarchies and democracies alike against men who grow too great.",
+   "quote": "striking off those ears of corn which were higher than the rest, reduced the whole crop to a level",
+   "anchor": "Book III · part 2, Ch. XIII — Periander and Thrasybulus",
+   "part": 4
+  },
+  {
+   "q": "What should be done, finally, with the man so eminent in virtue that he is 'like a god amongst men'?",
+   "choices": [
+    "He should be ostracised like any other over-great citizen",
+    "He should rule in turn, taking his share of being governed like everyone else",
+    "He should be made subject to the laws he surpasses",
+    "All should quietly submit to his government and let him be perpetually king"
+   ],
+   "answer": 3,
+   "explain": "Banishing or ruling such a man would be unjust — like claiming to govern Jupiter — so the remaining, natural course is that he be king continually.",
+   "quote": "for all persons quietly to submit to the government of those who are thus eminently virtuous",
+   "anchor": "Book III · part 2, Ch. XIII — the outstanding man",
+   "part": 4
+  },
+  {
+   "q": "Which kind of kingship did Sparta have, in Aristotle's classification?",
+   "choices": [
+    "An absolute monarchy over all things whatsoever",
+    "Chiefly an hereditary generalship for life, regulated by law, with religious affairs entrusted to the king",
+    "An elective tyranny chosen for a particular emergency",
+    "The heroic kingship of the earliest times, with the king as judge and high priest"
+   ],
+   "answer": 1,
+   "explain": "The Spartan king is not supreme in all circumstances: he commands in war abroad and presides over religion, a generalship for life rather than a full monarchy.",
+   "quote": "the kingly power with them is chiefly that of a general who cannot be called to an account for his conduct",
+   "anchor": "Book III · part 2, Ch. XIV — kinds of kingship",
+   "part": 4
+  },
+  {
+   "q": "What is an 'aesumnetes', the third kind of kingly government Aristotle lists?",
+   "choices": [
+    "A hereditary despotic government among the barbarians",
+    "A priest-king who only presides over sacrifices",
+    "An elective tyranny — as when Mitylene chose Pittacus against the exiles led by Antimenides and Alcaeus",
+    "A Spartan-style generalship shared between two kings"
+   ],
+   "answer": 2,
+   "explain": "The aesumnetes holds despotic power like a tyrant, but is elective and rules over a willing people, which also makes the office kingly.",
+   "quote": "another is that which in ancient Greece they called aesumnetes; which is nothing more than an elective tyranny",
+   "anchor": "Book III · part 2, Ch. XIV — the aesumnetes",
+   "part": 4
+  },
+  {
+   "q": "Why do supporters of law over the best man distrust giving a man supreme power?",
+   "choices": [
+    "Because laws can adapt themselves to every particular circumstance",
+    "Because any man may be the wisest judge of particulars",
+    "Because law is reason free from passion, while appetite and passion influence even the very best of men in power",
+    "Because written laws are older than any living ruler"
+   ],
+   "answer": 2,
+   "explain": "To entrust man with supreme power, Aristotle reports, is to give it to a wild beast; the same discussion notes the counter-case — laws speak only generally, as with the Egyptian physicians bound by rule until the fourth day.",
+   "quote": "for which reason law is reason without desire",
+   "anchor": "Book III · part 2, Chs. XV–XVI — law or the best man",
+   "part": 4
+  },
+  {
+   "q": "Why is absolute kingship called unnatural among citizens who are equals?",
+   "choices": [
+    "Because equals by nature require the same rank, taking command and submission by rotation — and that rotation is itself law",
+    "Because no king can physically guard a whole city alone",
+    "Because kingship is only ever found among barbarians",
+    "Because a city of equals has no need of any magistrates"
+   ],
+   "answer": 0,
+   "explain": "Among equals it is as unjust for one to rule continually as it would be harmful to give unlike bodies the same regimen; rulers among equals should be guardians and servants of the laws.",
+   "quote": "for order is law; and it is more proper that law should govern than any one of the citizens",
+   "anchor": "Book III · part 2, Ch. XVI — kingship among equals",
+   "part": 4
+  },
+  {
+   "q": "By the gymnastic analogy that opens Book IV, what must the political art be able to determine?",
+   "choices": [
+    "Only the single best government, the one most correspondent to our wish",
+    "The best government, the best suited to given circumstances, and the best fitting for all cities generally",
+    "Only the government a city happens already to have",
+    "Which exercises suit the most perfect body, and nothing about cities"
+   ],
+   "answer": 1,
+   "explain": "As the gymnastic master knows both the best training and the training suited to most bodies, the true politician must know the best absolutely, the best for particular peoples, and the best most cities can attain.",
+   "quote": "ought to be acquainted not only with that which is most perfect imaginable, but also that which is the best suited to any given circumstances",
+   "anchor": "Book IV · part 1, Ch. I — the scope of political science",
+   "part": 5
+  },
+  {
+   "q": "Why must laws be framed to suit the constitution, and not the constitution to the laws?",
+   "choices": [
+    "Because laws are older than every constitution",
+    "Because the same laws cannot serve all oligarchies or all democracies, there being many species of each",
+    "Because legislators are forbidden to alter constitutions",
+    "Because constitutions are merely lists of laws"
+   ],
+   "answer": 1,
+   "explain": "Government is the ordering of magistracies and the placing of supreme power; laws direct magistrates within that ordering, so they must be fitted to each form — and each form has several species.",
+   "quote": "laws are, and ought to be, framed agreeable to the state that is to be governed by them, and not the state to the laws",
+   "anchor": "Book IV · part 1, Ch. I — laws and constitutions",
+   "part": 5
+  },
+  {
+   "q": "Which perversion does Aristotle rank as the worst of all, and why?",
+   "choices": [
+    "Democracy, because it is the excess of the free state",
+    "Oligarchy, because aristocracy differs most from it",
+    "Tyranny, because it is the excess of kingship, the best and most holy government",
+    "Aristocracy, because few governments are harder to correct"
+   ],
+   "answer": 2,
+   "explain": "The corruption of the best must be the worst: tyranny is kingship's excess, oligarchy is next, and democracy — the free state's excess — is the least hurtful of the three.",
+   "quote": "tyranny will arise, the worst excess imaginable, a government the most contrary possible to a free state",
+   "anchor": "Book IV · part 1, Ch. II — ranking the perversions",
+   "part": 5
+  },
+  {
+   "q": "Why are there many different forms of government, on the argument of Book IV?",
+   "choices": [
+    "Because legislators disagree with one another out of pride",
+    "Because every city is composed of many differing parts — rich, poor and middle, husbandmen, market-men, artificers, nobles differing in wealth and merit",
+    "Because cities copy the constitutions of their neighbours",
+    "Because the winds and musical modes each impose a form"
+   ],
+   "answer": 1,
+   "explain": "As animal species arise from combinations of differing necessary parts, constitutions multiply with the ranks and parts of the city; the winds and the Doric and Phrygian modes are only comparisons.",
+   "quote": "some must be rich, some poor, and others in the middle station",
+   "anchor": "Book IV · part 1, Ch. III — why constitutions are many",
+   "part": 5
+  },
+  {
+   "q": "Why does Aristotle reject defining democracy simply as rule by the majority?",
+   "choices": [
+    "Because majorities never rule anywhere in practice",
+    "Because even in oligarchies the supreme power may be in a majority — as if a thousand rich out of thirteen hundred excluded three hundred poor freemen",
+    "Because the majority is always poor by definition",
+    "Because thirteen hundred is too large a number for any city"
+   ],
+   "answer": 1,
+   "explain": "Numbers mislead in both directions: a rich majority excluding the poor would not be a democracy, nor would a poor minority ruling the rich be an oligarchy.",
+   "quote": "for even in oligarchies the supreme power is in the majority",
+   "anchor": "Book IV · part 1, Ch. IV — democracy and oligarchy redefined",
+   "part": 5
+  },
+  {
+   "q": "What, then, makes a state a democracy rather than an oligarchy in Book IV's refined definition?",
+   "choices": [
+    "That the freemen and the poor, being the majority, hold the power — while oligarchy is the rich and well-born, being few, holding it",
+    "That offices are distributed by size or beauty, as they say it is in Ethiopia",
+    "That a few free families hold the honours, as at Apollonia and Thera",
+    "That the rich outnumber the poor, as formerly at Colophon"
+   ],
+   "answer": 0,
+   "explain": "Aristotle's counter-examples rule the near-misses out: founding families ruling the unfree is not democracy, and a rich majority, as at Colophon before the Lydian war, is not one either.",
+   "quote": "a democracy is a state where the freemen and the poor, being the majority, are invested with the power of the state",
+   "anchor": "Book IV · part 1, Ch. IV — the refined definitions",
+   "part": 5
+  },
+  {
+   "q": "Why does Aristotle criticise Socrates' account in Plato's Republic of the parts a city needs?",
+   "choices": [
+    "Because Socrates included soldiers, whom no city needs",
+    "Because Socrates counted too many parts, adding judges and senators",
+    "Because Socrates builds the city for necessity rather than happiness, and omits the military part until war is forced on it — and omits judge and council too",
+    "Because Socrates denied that husbandmen belong to the city"
+   ],
+   "answer": 2,
+   "explain": "Weavers, husbandmen, shoemakers and builders are not enough: a self-sufficient city also needs men-at-arms, those who distribute justice, and council — its more valuable, 'mind-like' parts.",
+   "quote": "as if a city was established for necessity, and not happiness, or as if a shoe-maker and a husbandman were equally useful",
+   "anchor": "Book IV · part 1, Ch. IV — parts of the city against Socrates",
+   "part": 5
+  },
+  {
+   "q": "What marks the last and most extreme species of democracy Aristotle describes?",
+   "choices": [
+    "Magistrates are elected by a small census, and the laws govern",
+    "Every citizen not infamous shares in government under stated laws",
+    "The people govern and not the law, everything being decided by votes under the influence of demagogues",
+    "Husbandmen hold power but rarely assemble, so the laws rule"
+   ],
+   "answer": 2,
+   "explain": "Where decrees replace law, the people rule with kingly, despotic power and demagogues play the flatterer's part — which is why Aristotle says such a state cannot properly be called a democracy at all.",
+   "quote": "where the power is not vested in the laws, there demagogues abound: for there the people rule with kingly power",
+   "anchor": "Book IV · part 1, Ch. IV — species of democracy",
+   "part": 5
+  },
+  {
+   "q": "What is a 'dynasty', the fourth species of oligarchy?",
+   "choices": [
+    "An oligarchy where offices follow a moderate census and law is supreme",
+    "An oligarchy where magistrates fill their own vacancies from the whole community",
+    "An hereditary nobility in which sons succeed fathers by law",
+    "The extreme oligarchy where men, not law, are supreme — corresponding to tyranny among monarchies and to the last species of democracy"
+   ],
+   "answer": 3,
+   "explain": "As property concentrates and offices become hereditary, the final step puts particular men above the law; each extreme form, in its own family, converges on rule by will.",
+   "quote": "this sort of oligarchy exactly corresponds to a tyranny in monarchies, and to that particular species of democracies which I last mentioned",
+   "anchor": "Book IV · part 1, Ch. V — species of oligarchy",
+   "part": 5
+  },
+  {
+   "q": "What is the 'free state' — the polity — in its nature?",
+   "choices": [
+    "Nothing more than a mixture of oligarchy and democracy",
+    "A monarchy moderated by a council of elders",
+    "An aristocracy in which only the virtuous may hold office",
+    "A democracy in which the rich are excluded by law"
+   ],
+   "answer": 0,
+   "explain": "States inclining to democracy are commonly called free states and those inclining to oligarchy aristocracies, because the polity is blended from both, aiming at a mixture of rich and poor, riches and liberty.",
+   "quote": "for a free state is indeed nothing more than a mixture of them",
+   "anchor": "Book IV · part 1, Ch. VIII — the polity as mixture",
+   "part": 5
+  },
+  {
+   "q": "Which of these is one of Aristotle's three ways of blending democracy and oligarchy into a polity?",
+   "choices": [
+    "Abolishing the courts so neither side's rules apply",
+    "Taking a medium between the two — for instance a census for the assembly set between democracy's none-or-small and oligarchy's high",
+    "Letting rich and poor hold office in alternate years only",
+    "Copying the laws of Lacedaemon in every particular"
+   ],
+   "answer": 1,
+   "explain": "The three ways are: adopt both states' rules together (fine the rich juror, pay the poor one), take a mean between them, or take some laws from each — election from oligarchy, no census from democracy.",
+   "quote": "a medium may be taken between the different methods which each state observes",
+   "anchor": "Book IV · part 1, Ch. IX — how the polity is blended",
+   "part": 5
+  },
+  {
+   "q": "What is the best proof that a polity's mixture has succeeded?",
+   "choices": [
+    "That its neighbours fear it and leave it alone",
+    "That the rich alone call it an oligarchy and the poor alone a democracy",
+    "That the same state can properly be called both a democracy and an oligarchy, and that no member of the community wishes the least alteration in it",
+    "That its laws are never changed for any reason"
+   ],
+   "answer": 2,
+   "explain": "Lacedaemon is Aristotle's example — democratic in upbringing, common tables and the ephorate, oligarchic in election by vote — and a well-blended state preserves itself from within, not by neighbours' forbearance.",
+   "quote": "when a person may properly call the same state a democracy and an oligarchy",
+   "anchor": "Book IV · part 1, Ch. IX — test of the mixture",
+   "part": 5
+  },
+  {
+   "q": "Aristotle says every government has three parts a careful legislator must consider. What are they?",
+   "choices": [
+    "The army, the treasury, and the priesthood",
+    "The public assembly, the officers of state, and the judicial department",
+    "The rich, the poor, and those in the middle rank",
+    "Kings, nobles, and the common people"
+   ],
+   "answer": 1,
+   "explain": "Chapter XIV opens the inquiry by dividing the state into the deliberative assembly, the magistrates, and the courts — the three parts this whole part of Book IV examines in turn.",
+   "quote": "now there are three things in all states which a careful legislator ought well to consider",
+   "anchor": "Book IV · part 2 — Ch. XIV, the three parts of government",
+   "part": 6
+  },
+  {
+   "q": "What business properly belongs to the public assembly, the deliberative part of the state?",
+   "choices": [
+    "Collecting taxes and commanding the army in the field",
+    "Trying murders and disputes between foreigners",
+    "War and peace, alliances, enacting laws, sentences of death or banishment, and calling magistrates to account",
+    "Appointing priests, heralds, and ambassadors"
+   ],
+   "answer": 2,
+   "explain": "The assembly decides the great questions of the whole community and audits its magistrates; trying particular cases belongs to the courts, the third part of government.",
+   "quote": "it is the proper business of the public assembly to determine concerning war and peace",
+   "anchor": "Book IV · part 2 — Ch. XIV, business of the assembly",
+   "part": 6
+  },
+  {
+   "q": "Why is entrusting all deliberative powers to all the citizens the mark of a democracy?",
+   "choices": [
+    "Because the people aim at equality",
+    "Because the people are always the best judges of war",
+    "Because magistrates are too corrupt to be trusted with anything",
+    "Because democracies have no laws to limit the assembly"
+   ],
+   "answer": 0,
+   "explain": "Democracy's ruling idea, from Book III onward, is equality: if all are equal citizens, all should share in every decision. Other arrangements parcel the powers out to some citizens only.",
+   "quote": "to entrust all to all is in the spirit of a democracy, for the people aim at equality",
+   "anchor": "Book IV · part 2 — Ch. XIV, democratic deliberation",
+   "part": 6
+  },
+  {
+   "q": "In the most pure democracy, the fourth method Aristotle describes, what can the magistrates do?",
+   "choices": [
+    "Veto any decree the people pass",
+    "Determine everything themselves between assemblies",
+    "Determine nothing of themselves; they only have the privilege of giving their opinions first",
+    "Choose their own successors by lot"
+   ],
+   "answer": 2,
+   "explain": "When everyone deliberates on everything, the magistrates shrink to mere proposers. Aristotle notes this extreme democracy mirrors a dynastic oligarchy and a tyranny — in each, one element rules without check.",
+   "quote": "this is the method of the most pure democracy, which is analogous to the proceedings in a dynastic oligarchy",
+   "anchor": "Book IV · part 2 — Ch. XIV, the purest democracy",
+   "part": 6
+  },
+  {
+   "q": "What makes an oligarchy a strict or extreme oligarchy in its deliberative arrangements?",
+   "choices": [
+    "The census for office is set very low",
+    "Those who hold the deliberative power elect each other, the son succeeds the father, and they can supersede the laws",
+    "The people are allowed to pardon but not to condemn",
+    "Magistrates are chosen by lot from the whole citizen body"
+   ],
+   "answer": 1,
+   "explain": "An oligarchy hardens into a dynasty when the ruling few become self-electing and hereditary and place themselves above the law — the same progression Book IV traced in the kinds of oligarchy.",
+   "quote": "When those who have the deliberative power elect each other, and the son succeeds to the father",
+   "anchor": "Book IV · part 2 — Ch. XIV, strict oligarchy",
+   "part": 6
+  },
+  {
+   "q": "In an oligarchy, what deliberative power does Aristotle advise giving the people, and what should be withheld?",
+   "choices": [
+    "They may condemn, but never pardon",
+    "They may propose bills, but not vote on them",
+    "They may elect magistrates, but not audit them",
+    "They should be allowed the power of pardoning, but not of condemning — condemnation goes back to the magistrates"
+   ],
+   "answer": 3,
+   "explain": "Letting the people pardon gives them a real share without letting them wreck the government; the dangerous power of condemnation stays with the magistrates. Republics, Aristotle notes, do the reverse.",
+   "quote": "the people should be allowed the power of pardoning, but not of condemning",
+   "anchor": "Book IV · part 2 — Ch. XIV, advice for oligarchies",
+   "part": 6
+  },
+  {
+   "q": "Who, strictly speaking, deserves the name of magistrate?",
+   "choices": [
+    "Anyone elected by vote or lot, including priests and heralds",
+    "Those who are members of the deliberative council, decide causes, or are in some command — command being most peculiar to magistrates",
+    "Only generals and those who command armies",
+    "Only those who manage the public finances"
+   ],
+   "answer": 1,
+   "explain": "Priests, choregi, heralds, and even ambassadors are elected but are not civil magistrates. Deliberating, judging, and above all commanding are what make an office a magistracy.",
+   "quote": "they are most properly called magistrates, who are members of the deliberative council, or decide causes, or are in some command",
+   "anchor": "Book IV · part 2 — Ch. XV, who counts as a magistrate",
+   "part": 6
+  },
+  {
+   "q": "Why must small states combine many offices in the hands of a few citizens?",
+   "choices": [
+    "Because small states are always oligarchies",
+    "Because their citizens refuse to serve more than once",
+    "Because their numbers are so small that many in office at once would leave no one to succeed them in turn",
+    "Because one magistrate with divided attention does everything better"
+   ],
+   "answer": 2,
+   "explain": "Large states can give one employment to one person, and everything is better done with undivided attention. Small states simply lack the people, so the same citizens must hold several charges that do not interfere.",
+   "quote": "in small states it is necessary that a few of the citizens should execute many employments",
+   "anchor": "Book IV · part 2 — Ch. XV, offices in small and large states",
+   "part": 6
+  },
+  {
+   "q": "Which body belongs to an oligarchy rather than a democracy, and why?",
+   "choices": [
+    "The senate, because it prepares business for the people",
+    "The pre-advisers, because they must always be few, while a democracy has a senate instead",
+    "The court of inspection, because it audits magistrates",
+    "The assembly, because it meets only rarely"
+   ],
+   "answer": 1,
+   "explain": "Pre-advisers deliberate beforehand so the people need not meet — a device for keeping power in few hands. Where both offices exist, the pre-adviser's oligarchic power outranks the senator's democratic one.",
+   "quote": "the pre-advisers are not proper in a democracy, but a senate is",
+   "anchor": "Book IV · part 2 — Ch. XV, pre-advisers and senate",
+   "part": 6
+  },
+  {
+   "q": "Which two methods of appointing magistrates are adapted to a democracy?",
+   "choices": [
+    "All chosen out of a propertied census, by vote",
+    "Some chosen by hereditary succession, some by lot",
+    "All chosen by the magistrates themselves, by vote",
+    "All the magistrates chosen out of all the people, either by vote or lot, or both — some by lot, some by vote"
+   ],
+   "answer": 3,
+   "explain": "Magistrate appointments vary by who appoints, who is eligible, and how — vote or lot. Democracy's version opens both the electorate and the eligibility to the whole people.",
+   "quote": "to have all the magistrates chosen out of all the people, either by vote or lot, or both",
+   "anchor": "Book IV · part 2 — Ch. XV, electing magistrates in a democracy",
+   "part": 6
+  },
+  {
+   "q": "How many different kinds of court does Aristotle say there ought to be?",
+   "choices": [
+    "Four",
+    "Six",
+    "Eight",
+    "Twelve"
+   ],
+   "answer": 2,
+   "explain": "Chapter XVI counts eight courts: for auditing magistrates, injuries to the public, cases where the state is a party, appeals from fines, important contracts, foreigners and murders, cases between strangers, and small claims.",
+   "quote": "Let us first determine how many different courts there ought to be. Now these are eight.",
+   "anchor": "Book IV · part 2 — Ch. XVI, the eight courts",
+   "part": 6
+  },
+  {
+   "q": "What cases does the Athenian Court of Phreattae decide?",
+   "choices": [
+    "Disputes between a stranger and a citizen",
+    "Small actions of one to five drachmae",
+    "Points relating to a murder committed by one who has run away — whether he shall return",
+    "Appeals by private persons from fines laid on them by magistrates"
+   ],
+   "answer": 2,
+   "explain": "The Phreattae judged the narrow question of an exiled killer's return. Aristotle remarks such cases happen seldom, and only in very large cities.",
+   "quote": "another court called at Athens the Court of Phreattae, which determines points relating to a murder",
+   "anchor": "Book IV · part 2 — Ch. XVI, the Court of Phreattae",
+   "part": 6
+  },
+  {
+   "q": "What mistaken supposition, according to Aristotle, gives rise to democracies — and lies at the root of sedition generally?",
+   "choices": [
+    "That those who are equal in one thing are equal in every other circumstance",
+    "That wealth is the only measure of a man's worth",
+    "That laws should never be changed once enacted",
+    "That the virtuous few should rule without any laws"
+   ],
+   "answer": 0,
+   "explain": "Democrats reason from equality in liberty to equality in everything; oligarchs reason from inequality in wealth to inequality in everything. Both have a partial notion of justice, and each party turns seditious when its share falls short of its expectation.",
+   "quote": "democracies have arisen from supposing that those who are equal in one thing are so in every other circumstance",
+   "anchor": "Book V · part 1 — Ch. I, the master cause of sedition",
+   "part": 7
+  },
+  {
+   "q": "Equality, Aristotle says, is twofold. In what two ways can things be equal?",
+   "choices": [
+    "In honour and in wealth",
+    "In number and in value — that is, arithmetically and by proportion",
+    "In liberty and in birth",
+    "In law and in custom"
+   ],
+   "answer": 1,
+   "explain": "Equality in number counts heads and amounts; equality in value apportions by proportion, as two is to four what one is to two. Everyone agrees on absolute justice but disputes proportionate value — the dispute from which democracy and oligarchy chiefly arise.",
+   "quote": "Equality is twofold, either in number or value.",
+   "anchor": "Book V · part 1 — Ch. I, the two equalities",
+   "part": 7
+  },
+  {
+   "q": "Why do haughty magistrates who profit from their office cause sedition?",
+   "choices": [
+    "Because the people envy anyone who holds office at all",
+    "Because their avarice reaches both private property and the property of the state, rousing sedition among themselves and against the state that empowered them",
+    "Because magistrates are forbidden by law to own any property",
+    "Because profits from office must always be shared with the poor"
+   ],
+   "answer": 1,
+   "explain": "Chapter III begins with ill-treatment and profiteering: rulers who use office to engross wealth — their own citizens' or the public's — make enemies both inside the government and outside it.",
+   "quote": "when the magistrates are haughty and endeavour to make greater profits than their office gives them, they not only occasion seditions amongst each other",
+   "anchor": "Book V · part 1 — Ch. III, arrogance and profiteering of rulers",
+   "part": 7
+  },
+  {
+   "q": "How does fear drive men to raise a revolution before anything has been done to them?",
+   "choices": [
+    "They fear the gods will punish an unjust city",
+    "They fear foreign invasion and arm themselves",
+    "Those guilty of crimes conspire from fear of punishment, and those who expect an injury conspire to prevent it — as the nobles at Rhodes conspired against the people",
+    "They fear losing their honour in the next election"
+   ],
+   "answer": 2,
+   "explain": "Fear works forward as well as backward: men strike first to escape a punishment they deserve or an injury they see coming. At Rhodes the nobles moved against the people because of the decrees they expected to pass against them.",
+   "quote": "Those who have been guilty of crimes will be the cause of sedition, through fear of punishment",
+   "anchor": "Book V · part 1 — Ch. III, fear as a cause",
+   "part": 7
+  },
+  {
+   "q": "Where does contempt most readily breed sedition and conspiracy?",
+   "choices": [
+    "In democracies, where the rich are taxed for public services",
+    "In aristocracies, where the best men hold all the honours",
+    "In monarchies, where the king is guarded by foreigners",
+    "In oligarchies, where there are many who have no share in the administration"
+   ],
+   "answer": 3,
+   "explain": "Men excluded from power come to despise the few who hold it. The rich in democracies likewise grow contemptuous of disorder and anarchy — contempt destroyed the democracies of Thebes and Megara.",
+   "quote": "Contempt also is a cause of sedition and conspiracies; as in oligarchies, where there are many who have no share in the administration",
+   "anchor": "Book V · part 1 — Ch. III, contempt as a cause",
+   "part": 7
+  },
+  {
+   "q": "Why does a disproportionate increase in one part of the state threaten the constitution?",
+   "choices": [
+    "Because a growing part always demands a tyrant",
+    "Because, as with a body whose parts must grow proportionably to preserve its symmetry, a part that grows out of proportion destroys the whole — as the poor may silently multiply in democracies",
+    "Because population growth always lowers the census",
+    "Because new citizens never share the city's customs"
+   ],
+   "answer": 1,
+   "explain": "Aristotle's image is a body with a four-cubit foot and a two-palm trunk: growth out of proportion changes the creature's form. In a city, one class — often the poor, unnoticed — can grow until the constitution no longer fits.",
+   "quote": "as the body consists of many parts, it ought to increase proportion-ably to preserve its symmetry",
+   "anchor": "Book V · part 1 — Ch. III, disproportionate increase",
+   "part": 7
+  },
+  {
+   "q": "Why do small, overlooked changes endanger a government, as at Ambracia, where the census shrank to nothing?",
+   "choices": [
+    "Because small changes are always made by fraud",
+    "Because great alterations silently take place when people overlook small matters, treating a little and nothing at all as nearly alike",
+    "Because any change in the census must produce a tyranny",
+    "Because the people notice small changes more than great ones"
+   ],
+   "answer": 1,
+   "explain": "A census that dwindles step by step ends by abolishing the qualification altogether, without anyone ever voting to abolish it. Negligence — admitting men unfriendly to the constitution to office — works the same slow way.",
+   "quote": "very often great alterations silently take place in the form of government from people's overlooking small matters",
+   "anchor": "Book V · part 1 — Ch. III, small changes unnoticed (Ambracia)",
+   "part": 7
+  },
+  {
+   "q": "How did an election intrigue change the government at Heraea without any sedition?",
+   "choices": [
+    "The people bribed the archons to resign",
+    "The nobles changed the mode of election from lot to vote",
+    "A combination of the meaner people changed the mode of election from votes to lots, and thus got themselves chosen",
+    "The magistrates extended their own terms of office indefinitely"
+   ],
+   "answer": 2,
+   "explain": "Not every revolution is violent or even seditious: changing how magistrates are chosen can quietly change who rules. Election intrigues head Aristotle's list of causes that work 'in a different manner.'",
+   "quote": "they changed the mode of election from votes to lots, and thus got themselves chosen",
+   "anchor": "Book V · part 1 — Ch. III, election intrigues at Heraea",
+   "part": 7
+  },
+  {
+   "q": "From what cause are democracies most subject to revolutions?",
+   "choices": [
+    "The dishonesty of their demagogues",
+    "The luxury of the rich",
+    "Defeat in war by a neighbouring oligarchy",
+    "A census that rises as the city grows rich"
+   ],
+   "answer": 0,
+   "explain": "Chapter V opens with the verdict: demagogues ruin democracies, partly by informing against men of property until the rich combine in self-defence, partly by setting the common people against them — as at Cos, Rhodes, Heraclea, and Megara.",
+   "quote": "Democracies will be most subject to revolutions from the dishonesty of their demagogues",
+   "anchor": "Book V · part 1 — Ch. V, how democracies fall",
+   "part": 7
+  },
+  {
+   "q": "Why is an oligarchy less safe from sedition than a democracy?",
+   "choices": [
+    "Because the few are always poorer than the many",
+    "Because sedition in an oligarchy may arise from two causes — the few in power conspiring against each other, or against the people — while in a democracy it arises only against the few",
+    "Because oligarchies have no courts to settle disputes",
+    "Because oligarchs are chosen by lot and so lack authority"
+   ],
+   "answer": 1,
+   "explain": "Democracy faces one front: the people against the few who aim at exclusive power; there is hardly an instance of the people rising against themselves. Oligarchy can split within its own ruling circle as well as against the excluded — a double cause of ruin.",
+   "quote": "in this latter it may arise from two causes, for either the few in power may conspire against each other or against the people",
+   "anchor": "Book V · part 1 — Ch. I, the oligarchy's double cause",
+   "part": 7
+  },
+  {
+   "q": "In preserving a well-tempered government, where must the law be guarded most carefully?",
+   "choices": [
+    "In matters of small consequence, because illegality approaches insensibly, like small expenses continually repeated consuming a man's income",
+    "Only in matters of war and peace",
+    "Only in the election of generals",
+    "In the wording of the oligarchs' oath"
+   ],
+   "answer": 0,
+   "explain": "Chapter VIII turns from destruction to preservation, and its first rule is vigilance in trifles: each small illegality looks negligible, but the whole made of small parts is large. The sophism 'every part is little, so the whole is little' deceives the understanding.",
+   "quote": "nothing be done contrary to law: and this ought chiefly to be attended to in matters of small consequence",
+   "anchor": "Book V · part 1 — Ch. VIII, keeping the law in small things",
+   "part": 7
+  },
+  {
+   "q": "How can a constitution be preserved by danger rather than by safety?",
+   "choices": [
+    "By hiring mercenaries to frighten the citizens into obedience",
+    "By keeping the means of corruption very near: those alarmed at an impending evil keep a stricter hand over the state",
+    "By exiling anyone who might become dangerous",
+    "By making the neighbouring states as hostile as possible"
+   ],
+   "answer": 1,
+   "explain": "Guardians of the constitution should make the distant danger appear at hand, so the people stay watchful like a night-guard that must not be remiss. Fear, which destroys governments when it drives conspiracy, can also preserve them when it drives vigilance.",
+   "quote": "Governments are sometimes preserved not only by having the means of their corruption at a great distance, but also by its being very near",
+   "anchor": "Book V · part 1 — Ch. VIII, keeping the danger near",
+   "part": 7
+  },
+  {
+   "q": "What three qualifications are necessary for those who fill the first departments of government?",
+   "choices": [
+    "Wealth, noble birth, and military experience",
+    "Affection for the established constitution, abilities completely equal to the business of the office, and virtue and justice correspondent to that particular state",
+    "Popularity with the people, eloquence, and a long term of office",
+    "Courage, prudence, and freedom from debt"
+   ],
+   "answer": 1,
+   "explain": "Chapter IX ranks loyalty to the constitution first, then competence, then the justice fitted to that regime — justice is not the same in all states, so neither is the virtue an office requires.",
+   "quote": "There are three qualifications necessary for those who fill the first departments in government; first of all, an affection for the established constitution",
+   "anchor": "Book V · part 2 — Ch. IX, qualifications for office",
+   "part": 8
+  },
+  {
+   "q": "What does Aristotle call the first and principal support of a constitution?",
+   "choices": [
+    "The number of those who desire to preserve it being greater than those who wish to destroy it",
+    "A strong treasury and a citizen army",
+    "Laws that can never be amended",
+    "A powerful class of men in the middle rank"
+   ],
+   "answer": 0,
+   "explain": "All the useful laws together contribute to preservation, but this outranks them: a constitution stands only while its supporters outnumber its enemies. It restates Book IV's maxim that the party wishing to keep the government must be the stronger.",
+   "quote": "its first and principal support is (as has been often insisted upon) to have the number of those who desire to preserve it greater",
+   "anchor": "Book V · part 2 — Ch. IX, the principal support",
+   "part": 8
+  },
+  {
+   "q": "Why can pushing a democracy's or an oligarchy's own principles too far destroy it?",
+   "choices": [
+    "Because foreign states always invade a state that changes",
+    "Because the people tire of any principle repeated too often",
+    "Because, like a nose bent too far from straightness until it is hardly a nose at all, a constitution extended beyond measure first becomes worse, and at last no government at all remains",
+    "Because excess of any kind always produces a tyranny directly"
+   ],
+   "answer": 2,
+   "explain": "The lawgiver must preserve a mean: many things seemingly favourable to a democracy destroy a democracy, and the same holds for oligarchy. A slight variation from the perfect form is tolerable; carry it to excess and the form itself is lost.",
+   "quote": "many things seemingly favourable to a democracy destroy a democracy, and many things seemingly favourable to an oligarchy destroy an oligarchy",
+   "anchor": "Book V · part 2 — Ch. IX, avoiding excess and disproportion",
+   "part": 8
+  },
+  {
+   "q": "Of all the means of preservation Aristotle mentions, which contributes most to preserving the state?",
+   "choices": [
+    "Keeping public money openly accounted for in every ward",
+    "Limiting every magistracy to six months",
+    "Adjusting the census as the city's wealth grows",
+    "Educating the citizens for the constitution — bringing them up in its principles, democratic if it is a democracy, oligarchic if an oligarchy"
+   ],
+   "answer": 3,
+   "explain": "The most useful laws are of no service if citizens are not habituated to the constitution. Aristotle calls this the thing 'now most despised' — and warns it does not mean training children merely to please those in power.",
+   "quote": "that which contributes most to preserve the state is, what is now most despised, to educate your children for the state",
+   "anchor": "Book V · part 2 — Ch. IX, education fitted to the constitution",
+   "part": 8
+  },
+  {
+   "q": "What mistake about liberty does Aristotle find in the purest democracies?",
+   "choices": [
+    "They define liberty as ruling and being ruled in turn",
+    "They think liberty means security of property",
+    "They define liberty as everyone doing what he pleases, living as he likes, instead of seeing subjection to government as protection",
+    "They refuse to let the people possess the supreme power"
+   ],
+   "answer": 2,
+   "explain": "Pure democracy defines freedom as everyone doing what he pleases, 'as his inclination guides,' in Euripides' words. Aristotle answers that subjection to government is not slavery but protection — a lesson education for the constitution must teach.",
+   "quote": "no one ought to think it slavery to live in subjection to government, but protection",
+   "anchor": "Book V · part 2 — Ch. IX, the false definition of liberty",
+   "part": 8
+  },
+  {
+   "q": "Why is a tyranny, for Aristotle, the worst government a man can submit to?",
+   "choices": [
+    "Because a tyranny is compounded of the worst species of oligarchy and democracy, retaining the corruptions and defects of both",
+    "Because it is always established by foreign conquest",
+    "Because tyrants alone levy taxes on their subjects",
+    "Because it has no laws at all, not even bad ones"
+   ],
+   "answer": 0,
+   "explain": "Kingdom partakes of aristocracy; tyranny fuses democracy's quarrel with the nobles and oligarchy's end of gain and distrust of the people. Being made of two bad governments, it keeps the faults of both.",
+   "quote": "for a kingdom partakes of an aristocracy, a tyranny of the worst species of an oligarchy and democracy",
+   "anchor": "Book V · part 2 — Ch. X, tyranny as a compound of two bad states",
+   "part": 8
+  },
+  {
+   "q": "Which two causes chiefly induce men to conspire against tyrants?",
+   "choices": [
+    "Ambition and love of glory",
+    "Poverty and foreign instigation",
+    "Hatred and contempt — hatred being inseparable from tyranny, and contempt destroying heirs who sink into an effeminate life",
+    "Fear of punishment and desire of gain"
+   ],
+   "answer": 2,
+   "explain": "Founders who seized power often kept it; their heirs, falling into pleasure, grew despicable and fell to conspiracies almost at once. Anger feeds plots too, but hatred is more powerful, being free of grief and untouched by reason.",
+   "quote": "As there are two causes which chiefly induce men to conspire against tyrants, hatred and contempt",
+   "anchor": "Book V · part 2 — Ch. X, plots against tyrants",
+   "part": 8
+  },
+  {
+   "q": "What did Periander's advice to Thrasybulus — to take off the tallest stalks — mean in practice?",
+   "choices": [
+    "That a tyrant should cut down the tallest crops to equalise harvests",
+    "That generals should be rotated before they grow too popular",
+    "That the city walls should be lowered so no faction could hold them",
+    "That it was necessary to make away with the eminent citizens, who are rivals and an impediment to the government"
+   ],
+   "answer": 3,
+   "explain": "The lopped ears of grain were a silent lesson: a tyranny, like an extreme democracy, destroys or banishes the eminent. Aristotle retells the story here as a cause of conspiracies — the eminent strike back, or are struck first.",
+   "quote": "hence arose Periander's advice to Thrasybulus to take off the tallest stalks",
+   "anchor": "Book V · part 2 — Ch. X, Periander's advice",
+   "part": 8
+  },
+  {
+   "q": "How did Theopompus lengthen the life of the Spartan kingdom, and what did he tell his wife about it?",
+   "choices": [
+    "He enlarged the kings' power and answered that a bigger kingdom lasts longer",
+    "He divided the kingship between two houses and refused all reform",
+    "He took something from the kings' power by establishing the ephori — answering that he handed the kingdom down not less, but more lasting",
+    "He made the kingship hereditary in one family and abolished the senate"
+   ],
+   "answer": 2,
+   "explain": "A kingdom endures in proportion as the king's power is kept within moderate bounds: less despotic, he is less envied. Theopompus' paradox — smaller power, bigger kingdom — is Aristotle's model for preserving monarchy.",
+   "quote": "by taking something from the power he increased the duration of the kingdom",
+   "anchor": "Book V · part 2 — Ch. XI, preserving kingdoms (Theopompus)",
+   "part": 8
+  },
+  {
+   "q": "The repressive way of preserving a tyranny aims at three objects. What are they?",
+   "choices": [
+    "That citizens be rich, united, and well armed",
+    "That citizens be of poor, abject dispositions; that they have no confidence in each other; and that they be totally without the means of doing anything",
+    "That taxes be high, wars frequent, and festivals splendid",
+    "That the nobles be flattered, the poor employed, and strangers admitted to the tyrant's table"
+   ],
+   "answer": 1,
+   "explain": "Chapter XI sums up the traditional tyrant's craft — no public meals or clubs, spies everywhere, poverty and mutual suspicion — under three heads: break the people's spirit, their trust, and their power, for no one attempts what he cannot perform.",
+   "quote": "there are three objects which a tyranny has in view; one of which is, that the citizens should be of poor abject dispositions",
+   "anchor": "Book V · part 2 — Ch. XI, the repressive preservation of tyranny",
+   "part": 8
+  },
+  {
+   "q": "What is the second, opposite way of preserving a tyranny?",
+   "choices": [
+    "To make the government nearly kingly in every particular while preserving only one thing — power — so the tyrant seems a guardian and steward rather than a plunderer",
+    "To double the foreign guard and multiply the taxes",
+    "To abdicate in favour of the nobles after a fixed term",
+    "To divide the tyranny among several colleagues, as at Sparta"
+   ],
+   "answer": 0,
+   "explain": "As a kingdom is destroyed by approaching a tyranny, a tyranny is saved by approaching a kingdom: account openly for revenues, honour merit, avoid insolence, adorn the city — and keep the power itself untouched, for if that is lost the tyranny is at an end.",
+   "quote": "the safety of a tyranny consists in making the government nearly kingly; preserving only one thing, namely power",
+   "anchor": "Book V · part 2 — Ch. XI, the kingly manner of preserving tyranny",
+   "part": 8
+  },
+  {
+   "q": "What is one of Aristotle's chief complaints against Plato's account of constitutional change in the Republic?",
+   "choices": [
+    "That Socrates never mentions tyranny at all",
+    "That, although there are many oligarchies and democracies, Socrates speaks of the changes they undergo as if there was but one of each sort",
+    "That Socrates derives every constitution from monarchy",
+    "That Socrates makes education the sole cause of every change"
+   ],
+   "answer": 1,
+   "explain": "Chapter XII closes Book V by faulting Plato's cycle: changes do not run in one fixed circle, tyrannies change into tyrannies, oligarchies, democracies, and aristocracies alike, and the causes are many — loss of honours and ill-treatment, not only fortunes wasted on luxury and interest.",
+   "quote": "Socrates, when he is treating of the changes they may undergo, speaks of them as if there was but one of each sort",
+   "anchor": "Book V · part 2 — Ch. XII, criticism of Plato's Republic",
+   "part": 8
+  },
+  {
+   "q": "What does Aristotle call the foundation of a democratical state, and what is one part of it?",
+   "choices": [
+    "Wealth, shared equally among all citizens",
+    "Liberty — in part, to govern and be governed alternately",
+    "Hereditary office, passed from father to son",
+    "Military strength, so the city fears no neighbour"
+   ],
+   "answer": 1,
+   "explain": "Democracy's foundation is liberty: democratic justice counts equality by numbers, and ruling and being ruled in turn is one of liberty's two marks, the other being to live as one likes.",
+   "quote": "one part of liberty is to govern and be governed alternately",
+   "anchor": "Book VI, Ch. II — liberty as democracy's foundation",
+   "part": 9
+  },
+  {
+   "q": "Why should a democracy, if it can, pay citizens for attending the assembly and serving as judges?",
+   "choices": [
+    "To make public office a profitable career for the ambitious",
+    "To buy the people's loyalty to the magistrates",
+    "So the poor, who cannot afford unpaid time away from work, can actually take part",
+    "To replace election by lot with election by vote"
+   ],
+   "answer": 2,
+   "explain": "Pay lets the poor share in assembly, courts and office; without it, Aristotle warns, the burdens fall on the rich through taxes and confiscations, which has destroyed many democracies.",
+   "quote": "there should, if possible, be a fund to pay all the citizens",
+   "anchor": "Book VI, Ch. II — pay for assembly, judges and magistrates",
+   "part": 9
+  },
+  {
+   "q": "Why are husbandmen the best people for the first and best kind of democracy?",
+   "choices": [
+    "They are busy with their farms, content to elect magistrates and call them to account, and do not covet office or others' goods",
+    "They are the richest citizens, so they can fund the assembly",
+    "They live in the city, so they can attend the assembly every day",
+    "They are natural soldiers who can defend the democracy by force"
+   ],
+   "answer": 0,
+   "explain": "Farmers' small property keeps them at their work and out of perpetual assemblies; election and the audit of magistrates satisfy their claim to honour, so the best men hold office with the people's consent.",
+   "quote": "as their property is but small, they will not be at leisure perpetually to hold public assemblies",
+   "anchor": "Book VI, Ch. IV — the agricultural democracy",
+   "part": 9
+  },
+  {
+   "q": "When founding a democracy, what should the legislator chiefly aim at?",
+   "choices": [
+    "Making it as purely democratical as possible",
+    "Enlarging the citizen body as fast as possible",
+    "Giving the assembly power over every decree and law alike",
+    "Making it last — framing laws, written and unwritten, that preserve the state"
+   ],
+   "answer": 3,
+   "explain": "Aristotle warns against measures that make a state 'more purely' democratic or oligarchic; the legislator's business is duration, using the causes of preservation set out in Book V.",
+   "quote": "but to aim only to render it stable",
+   "anchor": "Book VI, Ch. V — stability, not purity, as the legislator's aim",
+   "part": 9
+  },
+  {
+   "q": "Why does Aristotle condemn demagogues who simply divide the public surplus among the poor?",
+   "choices": [
+    "Because the poor will spend it on foreign goods",
+    "Because the gift never ends the want — it is like pouring water into a sieve; the poor should instead be set up with a little field or the tools of a trade",
+    "Because all public money ought to go to the temples",
+    "Because the rich alone are entitled to any surplus"
+   ],
+   "answer": 1,
+   "explain": "The true patriot in a democracy keeps the majority from chronic poverty: savings from revenue should be gathered and given in sums large enough to buy land or stock a trade, as at Carthage and Tarentum.",
+   "quote": "while the giving it is like pouring water into a sieve",
+   "anchor": "Book VI, Ch. V — relieving poverty permanently",
+   "part": 9
+  },
+  {
+   "q": "How does democratical justice measure equality?",
+   "choices": [
+    "By worth and merit",
+    "By the value of each man's property",
+    "By numbers, not by worth",
+    "By noble birth and education"
+   ],
+   "answer": 2,
+   "explain": "Democrats say what the majority approves is just; oligarchs say what the propertied approve. Aristotle notes both claims are partial — democratic equality itself is numerical.",
+   "quote": "according to democratical justice, equality is measured by numbers, and not by worth",
+   "anchor": "Book VI, Ch. II — democratic equality by number",
+   "part": 9
+  },
+  {
+   "q": "In the first and best-framed oligarchy, how should the property qualification (census) be arranged?",
+   "choices": [
+    "Two levels: a lower census for the ordinary offices, a higher one for the supreme magistrates",
+    "One single census, the same for every office",
+    "No census at all, so that anyone may serve",
+    "A census so high that only a handful of families qualify"
+   ],
+   "answer": 0,
+   "explain": "Grading the census by office lets the included commonalty outnumber those outside the government, while the highest posts still go to men of the greatest substance.",
+   "quote": "in which there ought to be two different census, the one high, the other low",
+   "anchor": "Book VI, Ch. VI — the best-framed oligarchy",
+   "part": 9
+  },
+  {
+   "q": "Why should magistrates in an oligarchy, on entering office, make magnificent sacrifices and erect public buildings?",
+   "choices": [
+    "To display their private wealth to rival families",
+    "To spend down the treasury so rivals cannot use it",
+    "To qualify themselves for re-election",
+    "So the people, sharing the feasts and seeing the city adorned, view the government's stability with pleasure and do not covet the offices"
+   ],
+   "answer": 3,
+   "explain": "Costly liturgies reconcile the people to oligarchy: they see what a price magistrates pay for their honours, and the nobles' generosity is recorded in temples and public works.",
+   "quote": "that the people partaking of the entertainment, and seeing the city ornamented with votive gifts in their temples",
+   "anchor": "Book VI, Ch. VII — reconciling the people to oligarchy",
+   "part": 9
+  },
+  {
+   "q": "Which office does Aristotle treat first among the magistrates a city cannot do without?",
+   "choices": [
+    "The general, who commands the army",
+    "The regulators of the markets, who inspect contracts and keep good order there",
+    "The priests, who care for the temples",
+    "The preadvisers, who preside over the people"
+   ],
+   "answer": 1,
+   "explain": "Buying and selling to supply mutual wants is found in almost every city, so market regulation comes first; city inspectors, revenue receivers and record-keepers follow.",
+   "quote": "The first thing necessary is to establish proper regulators in the markets",
+   "anchor": "Book VI, Ch. VIII — the necessary magistracies",
+   "part": 9
+  },
+  {
+   "q": "Why should the executing of sentences be kept separate from the passing of them?",
+   "choices": [
+    "Because judges are too busy to enforce their own rulings",
+    "Because execution must be done in secret",
+    "Because the same men doing both would draw general hatred on themselves, and the odium would weaken enforcement",
+    "Because sentences are passed by lot but executed by vote"
+   ],
+   "answer": 2,
+   "explain": "Execution is necessary — judgment without it cannot hold society together — but it attracts odium, so Aristotle divides it among officers of the different courts, as the Eleven at Athens held custody while others executed.",
+   "quote": "therefore for the same persons to pass the sentence and to execute it will subject them to general hatred",
+   "anchor": "Book VI, Ch. VIII — separating sentence from execution",
+   "part": 9
+  },
+  {
+   "q": "Which of the three supreme magistracies does Aristotle say suits an oligarchy best?",
+   "choices": [
+    "Guardians of the laws",
+    "A senate",
+    "The Eleven",
+    "Preadvisers"
+   ],
+   "answer": 3,
+   "explain": "Guardians of the laws suit an aristocracy, preadvisers an oligarchy, and a senate a democracy — each constitution gets the supervising body that matches its principle.",
+   "quote": "guardians of the laws suit best to an aristocracy, preadvisers to an oligarchy, and a senate to a democracy",
+   "anchor": "Book VI, Ch. VIII — magistracies matched to constitutions",
+   "part": 9
+  },
+  {
+   "q": "Into what three sorts does Aristotle divide the goods that belong to man?",
+   "choices": [
+    "External goods, goods of the body, and goods of the soul",
+    "Goods of fortune, goods of nature, and goods of habit",
+    "Pleasure, honour, and contemplation",
+    "Necessary, useful, and noble goods"
+   ],
+   "answer": 0,
+   "explain": "All three must conspire to make a man happy, but the goods of the soul rank highest — external goods have a limit and in excess are useless or hurtful, while virtue grows more useful the greater it is.",
+   "quote": "what is good, relative to man, may be divided into three sorts, what is external, what appertains to the body, and what to the soul",
+   "anchor": "Book VII · part 1, Ch. I — the three classes of goods",
+   "part": 10
+  },
+  {
+   "q": "Why can a rich city not simply be called a happy city?",
+   "choices": [
+    "Because riches always bring foreign wars",
+    "Because wealth belongs to fortune, not to the city itself",
+    "Because happiness follows virtue and wisdom acted upon — a man, or a city, enjoys happiness in proportion to these, not to possessions",
+    "Because the rich are always in the minority"
+   ],
+   "answer": 2,
+   "explain": "Good fortune differs from happiness: external goods come by chance, but no one is wise and just by fortune, and a city's deeds cannot be praiseworthy without virtue and wisdom.",
+   "quote": "every one enjoys as much happiness as he possesses virtue and wisdom, and acts according to their dictates",
+   "anchor": "Book VII · part 1, Ch. I — happiness as virtuous activity",
+   "part": 10
+  },
+  {
+   "q": "How should the legislator of the best city regard war?",
+   "choices": [
+    "As the city's highest and final end",
+    "As commendable only as a means — for securing peace and a good life — never as the end itself",
+    "As unlawful in every circumstance",
+    "As the proper occupation of citizens in peacetime too"
+   ],
+   "answer": 1,
+   "explain": "Sparta and Crete are Aristotle's warning: laws framed wholly for conquest mistake the means for the end. A well-governed city could be happy even in isolation, with no occasion for war at all.",
+   "quote": "the business of war is to be considered as commendable, not as a final end, but as the means of procuring it",
+   "anchor": "Book VII · part 1, Ch. II — war as means, not end",
+   "part": 10
+  },
+  {
+   "q": "Against those who would prefer a life of doing nothing, what does Aristotle insist?",
+   "choices": [
+    "That rest is the reward of slaves, not freemen",
+    "That contemplation is fit only for the gods",
+    "That supreme power is the best of all things",
+    "That happiness consists in virtuous activity — for the community as for the individual, the active life is happiest"
+   ],
+   "answer": 3,
+   "explain": "Both sides of the old debate err: the freeman's life is not slavery to office, but neither is idleness happiness. Even the gods' perfection is activity of a kind, and a city at peace still acts within itself.",
+   "quote": "happiness consists in virtuous activity, and that both with respect to the community as well as the individual an active life is the happiest",
+   "anchor": "Book VII · part 1, Ch. III — the active life",
+   "part": 10
+  },
+  {
+   "q": "What is the best boundary for the size of a city's population?",
+   "choices": [
+    "Exactly ten citizens, so all know each other perfectly",
+    "The greatest number that can still feed itself from its own territory, whatever the size",
+    "The greatest number consistent with self-sufficiency, while still small enough to be under the eye and government of the magistrates",
+    "As many as possible — a city's greatness is its head-count"
+   ],
+   "answer": 2,
+   "explain": "A city too small cannot defend itself; one too large is a nation, not a city — no herald but a Stentor could address it. Greatness is judged by strength for the city's work, not by raw numbers, which include slaves and sojourners.",
+   "quote": "the best boundary for a city is that wherein the numbers are the greatest possible",
+   "anchor": "Book VII · part 1, Ch. IV — the size of the city",
+   "part": 10
+  },
+  {
+   "q": "Why does an over-large population make just government impossible?",
+   "choices": [
+    "Because food cannot be imported fast enough",
+    "Because rulers and judges cannot know the characters of their fellow-citizens, so causes are decided hastily and strangers slip into citizenship undetected",
+    "Because large crowds are always factious",
+    "Because the assembly place cannot hold them"
+   ],
+   "answer": 1,
+   "explain": "Law is order, and too great a multitude is incapable of it: magistrates must direct officers and judge causes with propriety, which requires knowing the citizens.",
+   "quote": "they can neither determine causes with justice nor issue their orders with propriety without they know the characters of their fellow-citizens",
+   "anchor": "Book VII · part 1, Ch. IV — why citizens must be knowable",
+   "part": 10
+  },
+  {
+   "q": "What must the territory of the best city be able to do?",
+   "choices": [
+    "Supply all the necessaries of life in plenty, so the inhabitants want for nothing",
+    "Produce a surplus large enough to dominate foreign markets",
+    "Support a standing mercenary army",
+    "Remain uncultivated as a defensive wilderness"
+   ],
+   "answer": 0,
+   "explain": "Self-sufficiency is the territory's test, and its extent should let the inhabitants live at ease with freedom and temperance — difficult of access to an enemy, easy for its own people.",
+   "quote": "it is the having these in plenty, without any want, which makes them content",
+   "anchor": "Book VII · part 1, Ch. V — the territory",
+   "part": 10
+  },
+  {
+   "q": "What is the chief objection Aristotle reports against placing a city near the sea?",
+   "choices": [
+    "That sea air corrupts the health of the citizens",
+    "That harbours are too expensive to build",
+    "That naval warfare is dishonourable",
+    "That foreign traders and a multitude of merchants will impede the laws and hinder the well-governing of the city"
+   ],
+   "answer": 3,
+   "explain": "Aristotle weighs the objection but concludes sea access is on balance better — for safety and for importing what the country lacks — provided harbours are walled off and intercourse regulated by law.",
+   "quote": "a multitude of merchants must necessarily arise from their trafficking backward and forward upon the seas, which will hinder the well-governing of the city",
+   "anchor": "Book VII · part 1, Ch. VI — the sea-access debate",
+   "part": 10
+  },
+  {
+   "q": "Why, in Aristotle's geography of character, are the Greeks fit to sustain the best city?",
+   "choices": [
+    "Because they are deficient in courage and so obey readily",
+    "Because they blend both qualities — the spirit of Europe and the intelligence of Asia — being at once courageous and sensible",
+    "Because their climate makes them wealthy traders",
+    "Because they alone possess the arts of war"
+   ],
+   "answer": 1,
+   "explain": "Northern peoples are full of courage but wanting in understanding; Asiatics are quick and skilful but deficient in courage and so enslaved. Greece, lying between, partakes of both — the legislator needs citizens both sensible and courageous.",
+   "quote": "so partake of them both as to be at the same time both courageous and sensible",
+   "anchor": "Book VII · part 1, Ch. VII — spirit and intelligence",
+   "part": 10
+  },
+  {
+   "q": "Which set matches Aristotle's list of the things without which a city cannot exist?",
+   "choices": [
+    "Food, arts, arms, revenue, a religious establishment, and courts of justice",
+    "Food, walls, ships, markets, temples, and theatres",
+    "Slaves, sojourners, foreigners, merchants, sailors, and soldiers",
+    "Land, laws, coinage, writing, roads, and harbours"
+   ],
+   "answer": 0,
+   "explain": "These six functions — food first, religion 'the chief concern', and courts 'first of all in necessity' — require husbandmen, artificers, soldiers, rich men, priests and judges to supply them.",
+   "quote": "first, the inhabitants must have food: secondly, arts, for many instruments are necessary in life",
+   "anchor": "Book VII · part 1, Ch. VIII — the city's necessary functions",
+   "part": 10
+  },
+  {
+   "q": "Why may no citizen of the best city be a mechanic or follow merchandise?",
+   "choices": [
+    "Because trade is reserved by law to foreigners and slaves",
+    "Because there is no market in the best city",
+    "Because such employments are ignoble and destructive to virtue, and leave no leisure to improve in virtue and serve the state",
+    "Because mechanics are needed full-time in the army"
+   ],
+   "answer": 2,
+   "explain": "Citizenship in the best city requires leisure for virtue and public duty. Farming is excluded on the same ground — the land should be worked by slaves or barbarian servants, while citizens hold the property.",
+   "quote": "none of them should be permitted to exercise any mechanic employment or follow merchandise, as being ignoble and destructive to virtue",
+   "anchor": "Book VII · part 1, Ch. IX — who may be a citizen",
+   "part": 10
+  },
+  {
+   "q": "To whom should the priesthood in the best city be allotted, and why?",
+   "choices": [
+    "To the youngest citizens, as an apprenticeship for office",
+    "To a hereditary family set apart from birth",
+    "To foreigners, so citizens stay free for war",
+    "To citizens in years — men who have finished military and council service and should have nothing else to do"
+   ],
+   "answer": 3,
+   "explain": "Reverence to the gods is becoming to every state, and the priesthood forms a rank by itself: it belongs to older citizens, retired from the other great employments, just as soldiering belongs to the young and counsel to the mature.",
+   "quote": "let the business of the priesthood be allotted to those who are in years",
+   "anchor": "Book VII · part 1, Ch. IX — priests and age",
+   "part": 10
+  },
+  {
+   "q": "For health, which position does Aristotle judge best for a city?",
+   "choices": [
+    "Facing the south, sheltered from every wind",
+    "Facing the east, receiving the winds that blow from there; a northern position is next best",
+    "On the coast, wherever the harbour is deepest",
+    "Inland, far from all winds and rivers"
+   ],
+   "answer": 1,
+   "explain": "Health comes first in siting a city, and good water second — what we chiefly and most frequently use for the body most influences its health, so drinking water should be kept separate from water for other uses.",
+   "quote": "a city which fronts the east and receives the winds which blow from thence is esteemed most healthful",
+   "anchor": "Book VII · part 2, Ch. XI — site and health",
+   "part": 11
+  },
+  {
+   "q": "Why does Aristotle reject the saying that a courageous people ought to have no walls?",
+   "choices": [
+    "Because walls are needed as ornaments for festivals",
+    "Because enemies are always cowardly",
+    "Because a walled city can act both ways — fight as if it had walls or as if it had not — while an unwalled one cannot, and modern siege weapons make walls prudent",
+    "Because the law requires every Greek city to be walled"
+   ],
+   "answer": 2,
+   "explain": "Those who pride themselves on wall-less bravery are 'continually confuted by facts': attackers may simply outnumber the brave. Walls should be both a defence and a proper ornament to the city.",
+   "quote": "those who have a city surrounded with walls may act both ways, either as if it had or as if it had not",
+   "anchor": "Book VII · part 2, Ch. XI — the case for walls",
+   "part": 11
+  },
+  {
+   "q": "How does Aristotle define happiness in this part of the work?",
+   "choices": [
+    "As pleasure accompanied by wealth",
+    "As good fortune in external things",
+    "As honour in the eyes of other cities",
+    "As the energy and perfect practice of virtue — and this not relatively, but simply"
+   ],
+   "answer": 3,
+   "explain": "He recalls his treatise on Morals: just punishments are virtuous only relatively, as remedies; actions aimed at honour and noble ends are simply good, and happiness belongs to these.",
+   "quote": "happiness consists in the energy and perfect practice of virtue; and this not relatively, but simply",
+   "anchor": "Book VII · part 2, Ch. XIII — happiness defined again",
+   "part": 11
+  },
+  {
+   "q": "In how many ways, and by what, does Aristotle say men become worthy and good?",
+   "choices": [
+    "Three ways: by nature, by custom, and by reason",
+    "Two ways: by birth and by wealth",
+    "Four ways: by law, by war, by trade, and by travel",
+    "One way only: by philosophy"
+   ],
+   "answer": 0,
+   "explain": "Nature, habit and reason must accord with each other in man, who alone lives by reason as well as nature; education — the rest of the book's subject — works through custom and reason on what nature gives.",
+   "quote": "Men are worthy and good three ways; by nature, by custom, by reason.",
+   "anchor": "Book VII · part 2, Ch. XIII — nature, custom, reason",
+   "part": 11
+  },
+  {
+   "q": "Why can the same citizens be both rulers and ruled without injustice?",
+   "choices": [
+    "Because offices are assigned by lot",
+    "Because nature herself has made some young and others old — it belongs to the young to obey and the old to command, each receiving the same honours in turn",
+    "Because all citizens are exactly equal in virtue",
+    "Because ruling is a burden nobody wants"
+   ],
+   "answer": 1,
+   "explain": "Kings are not superior to their subjects as Scylax reports of India, so permanent rule by one class would be unjust and unstable; age gives a natural rotation, and no young man resents obeying when his own turn will come.",
+   "quote": "nature herself has directed us in our choice, laying down the selfsame thing when she has made some young, others old",
+   "anchor": "Book VII · part 2, Ch. XIV — ruling and being ruled in turn",
+   "part": 11
+  },
+  {
+   "q": "To what end should all the legislator's attention to war be directed?",
+   "choices": [
+    "To conquest and the enslaving of neighbours",
+    "To the glory of the city's generals",
+    "To rest and peace — war and labour are for the sake of these, as the useful is for the sake of the noble",
+    "To keeping the citizens too busy for faction"
+   ],
+   "answer": 2,
+   "explain": "Reason and experience agree: states preserved by war are ruined once they win supremacy, losing their edge 'like a sword' in peace, because their legislator never taught them how to be at rest.",
+   "quote": "the legislator pays to the business of war, and all other rules which he lays down, should have for their object rest and peace",
+   "anchor": "Book VII · part 2, Ch. XIV — war for the sake of peace",
+   "part": 11
+  },
+  {
+   "q": "At what ages does Aristotle fix the proper time for marriage?",
+   "choices": [
+    "Sixteen for a woman, thirty for a man",
+    "Twenty for a woman, twenty-five for a man",
+    "Twenty-one for both alike",
+    "Eighteen for a woman, thirty-seven — a little more or less — for a man"
+   ],
+   "answer": 3,
+   "explain": "At those ages their bodies are in perfection, they will cease having children at a fitting time, and their children will be reaching maturity as the parents approach seventy.",
+   "quote": "the proper time for a woman to marry is eighteen, for a man thirty-seven, a little more or less",
+   "anchor": "Book VII · part 2, Ch. XVI — marriage ages",
+   "part": 11
+  },
+  {
+   "q": "Why is it bad for children when parents marry too young?",
+   "choices": [
+    "Because the children will outlive their parents by too long",
+    "Because young husbands are called away to war",
+    "Because young parents cannot afford a dowry",
+    "Because in all animals the offspring of the young are imperfect — more often female, diminutive in size — and young mothers suffer more in childbirth"
+   ],
+   "answer": 3,
+   "explain": "Aristotle argues from animal breeding to cities where early marriage is customary: the people are small and ill-framed, and many women die in childbirth. Early marriage also harms temperance and stops the man's growth.",
+   "quote": "It is extremely bad for the children when the father is too young; for in all animals whatsoever the parts of the young are imperfect",
+   "anchor": "Book VII · part 2, Ch. XVI — against early marriage",
+   "part": 11
+  },
+  {
+   "q": "What does Aristotle's law direct concerning imperfect or maimed infants?",
+   "choices": [
+    "That they be raised by the state in special nurseries",
+    "That nothing imperfect or maimed shall be brought up",
+    "That they be given to foreign families",
+    "That the decision be left entirely to each father without law"
+   ],
+   "answer": 1,
+   "explain": "The legislator who has fixed the number and timing of children also fixes this hard rule for the city's stock — a ruling Aristotle states as law alongside the limits on the years for having children.",
+   "quote": "let it be a law, that nothing imperfect or maimed shall be brought up",
+   "anchor": "Book VII · part 2, Ch. XVI — exposure of deformed infants",
+   "part": 11
+  },
+  {
+   "q": "What food does Aristotle prescribe for newborn children, and what is withheld?",
+   "choices": [
+    "Chiefly milk, as best accommodated to their bodies — but without wine, to prevent distempers",
+    "Bread and diluted wine, to harden them",
+    "Meat broth, as peoples desiring a warlike habit use",
+    "Water only, until the child can walk"
+   ],
+   "answer": 0,
+   "explain": "Peoples who rear children for a warlike habit feed them chiefly on milk; wine is excluded as a cause of disease, and gentle motion and early habituation to cold complete the first regimen.",
+   "quote": "they feed them chiefly with milk, as being best accommodated to their bodies, but without wine, to prevent any distempers",
+   "anchor": "Book VII · part 2, Ch. XVII — infant food",
+   "part": 11
+  },
+  {
+   "q": "Why must indecent speech and pictures be banished from the sight and hearing of the young?",
+   "choices": [
+    "Because the gods are offended by images",
+    "Because children cannot understand pictures",
+    "Because such things are reserved as rewards for soldiers",
+    "Because permission to speak what is shameful very quickly leads to doing it — especially with young people"
+   ],
+   "answer": 3,
+   "explain": "First impressions cling — as Theodorus the actor would let no one perform before him. So the legislator banishes shameful speech from the whole state and keeps the young from iambics and comedies until they are old enough for the common tables.",
+   "quote": "from a permission to speak whatever is shameful, very quickly arises the doing it, and this particularly with young people",
+   "anchor": "Book VII · part 2, Ch. XVII — guarding the young",
+   "part": 11
+  },
+  {
+   "q": "Why should a child under five be taught nothing at all, not even necessary labour?",
+   "choices": [
+    "Because teachers are not available for that age",
+    "Because play is the end of education",
+    "Because instruction would hinder his growth; he needs only enough motion, got through play, to avoid a lazy habit of body",
+    "Because the law reserves all teaching for the priests"
+   ],
+   "answer": 2,
+   "explain": "Until five, motion and play — mostly imitations of what the child will later do seriously — are the whole curriculum; the formal periods of education run from seven to puberty, and from puberty to twenty-one.",
+   "quote": "during which time it is best to teach him nothing at all, not even necessary labour, lest it should hinder his growth",
+   "anchor": "Book VII · part 2, Ch. XVII — the first five years",
+   "part": 11
+  },
+  {
+   "q": "Why must education in a city be public, and one and the same for all?",
+   "choices": [
+    "Because private teachers are too expensive",
+    "Because no citizen belongs to himself in particular, but to the state in general — each is a part, and the part must regard the good of the whole",
+    "Because parents know nothing of virtue",
+    "Because the Lacedaemonians conquered Greece by it"
+   ],
+   "answer": 1,
+   "explain": "There is one end in view for the whole city, so training for it must be common, not left to each father teaching his children as he pleases. Aristotle praises Sparta precisely for making education public.",
+   "quote": "no one ought to think that any citizen belongs to him in particular, but to the state in general",
+   "anchor": "Book VIII, Ch. I — public education",
+   "part": 12
+  },
+  {
+   "q": "Why must education be fitted to the particular constitution of each city?",
+   "choices": [
+    "Because each city's forms and manners establish and preserve its government — democratic manners a democracy, oligarchic an oligarchy",
+    "Because different climates require different lessons",
+    "Because constitutions change too often for one curriculum",
+    "Because the laws forbid teaching anything else"
+   ],
+   "answer": 0,
+   "explain": "Neglect of the young is hurtful to the city: the manners peculiar to each government are what originally set it up and still keep it standing — and universally, the best manners produce the best government.",
+   "quote": "democratic forms and manners a democracy; oligarchic, an oligarchy: but, universally, the best manners produce the best government",
+   "anchor": "Book VIII, Ch. I — education fitted to the constitution",
+   "part": 12
+  },
+  {
+   "q": "Which four subjects, in Aristotle's account, is it usual to teach children?",
+   "choices": [
+    "Grammar, rhetoric, logic, and astronomy",
+    "Reading, gymnastic exercises, and music — with painting added by some in the fourth place",
+    "Swimming, riding, archery, and hunting",
+    "Arithmetic, geometry, music, and astronomy"
+   ],
+   "answer": 1,
+   "explain": "Reading and painting are useful in life, gymnastics produce courage — music is the doubtful one, which the rest of the book examines. (The translation says 'painting'; it covers the drawing Aristotle has in view.)",
+   "quote": "There are four things which it is usual to teach children--reading, gymnastic exercises, and music, to which (in the fourth place) some add painting.",
+   "anchor": "Book VIII, Ch. III — the four subjects",
+   "part": 12
+  },
+  {
+   "q": "Why did the ancients, in Aristotle's account, make music part of education?",
+   "choices": [
+    "Because it trains the voice for the assembly",
+    "Because it is useful for managing a household",
+    "Because nature requires not only proper employment but the ability to enjoy leisure honourably — music is the employment of rest",
+    "Because it contributes to health and strength like gymnastics"
+   ],
+   "answer": 2,
+   "explain": "Music is neither necessary like food nor useful like reading; it belongs to leisure, which is preferable to labour and the true end of it — hence Homer seats the bard at the feast.",
+   "quote": "nature requires that we should not only be properly employed, but to be able to enjoy leisure honourably",
+   "anchor": "Book VIII, Ch. III — music and noble leisure",
+   "part": 12
+  },
+  {
+   "q": "Why can play not be the end or business of life?",
+   "choices": [
+    "Because play is forbidden to freemen",
+    "Because play belongs to slaves and children only",
+    "Because only the young enjoy it",
+    "Because play is a relaxation and medicine for those who labour — if it were the end, play would be the necessary business of our lives"
+   ],
+   "answer": 3,
+   "explain": "Labour is for the sake of an end not yet possessed; happiness, attended by pleasure from the noblest actions, is that end. Play serves labourers as recovery, so it cannot itself be the goal.",
+   "quote": "he who labours requires relaxation; which play will supply",
+   "anchor": "Book VIII, Ch. III — why play is not the end",
+   "part": 12
+  },
+  {
+   "q": "Beyond avoiding mistakes when buying pictures or vases, why should children learn painting?",
+   "choices": [
+    "Because it makes them judges of the beauties of the human form",
+    "Because painters earn high fees",
+    "Because it strengthens the hand for writing",
+    "Because it teaches them to value profitable things"
+   ],
+   "answer": 0,
+   "explain": "Aristotle subordinates the merely useful reason to the liberal one — and warns that always hunting after the profitable ill agrees with great and freeborn souls.",
+   "quote": "them judges of the beauties of the human form",
+   "anchor": "Book VIII, Ch. III — why painting is taught",
+   "part": 12
+  },
+  {
+   "q": "Why does Aristotle reject the fierce, painful training by which Sparta tried to make children courageous?",
+   "choices": [
+    "Because Spartan children disliked it",
+    "Because courage attends the most cruel neither among animals nor nations, but rather the milder, lion-like dispositions — and harsh training also stunts growth and deforms the body",
+    "Because war requires sailors, not wrestlers",
+    "Because pain is useful only for slaves"
+   ],
+   "answer": 1,
+   "explain": "What is fair and honourable, not what is fierce and cruel, belongs in education: not a wolf but a good man braves noble danger. Sparta's superiority came from training at all, while others had none — now that rivals train, Sparta is inferior.",
+   "quote": "we do not find either in other animals, or other nations, that courage necessarily attends the most cruel",
+   "anchor": "Book VIII, Ch. IV — against harsh gymnastics",
+   "part": 12
+  },
+  {
+   "q": "What proof does Aristotle give that violent exercise in boyhood destroys later strength?",
+   "choices": [
+    "That Spartan armies lost their later wars",
+    "That physicians forbid all exercise to the young",
+    "That among Olympic candidates one can scarce find two or three who won victories both as boys and as men",
+    "That wrestlers live shorter lives than runners"
+   ],
+   "answer": 2,
+   "explain": "Hence his rule: gentle exercises and no violent diet until puberty, three years given to other studies, then labour and a regulated diet — mind and body cannot labour hard at the same time.",
+   "quote": "amongst the Olympic candidates we can scarce find two or three who have gained a victory both when boys and men",
+   "anchor": "Book VIII, Ch. IV — the Olympic proof",
+   "part": 12
+  },
+  {
+   "q": "To which purposes, in the end, does Aristotle assign music?",
+   "choices": [
+    "To instruction only",
+    "To amusement only",
+    "To religious worship only",
+    "Not to one purpose only, but many — instruction, the purifying of the soul, and the agreeable employment of leisure"
+   ],
+   "answer": 3,
+   "explain": "Music serves education, catharsis — a term he promises to explain in the Poetics — and relaxation in a life of rest; different harmonies fit each use, and the theatre's mixed audience explains its rougher kinds.",
+   "quote": "we say that music should not be applied to one purpose only, but many; both for instruction and purifying the soul",
+   "anchor": "Book VIII, Ch. VII — music's several purposes",
+   "part": 12
+  },
+  {
+   "q": "Which harmony should the young be instructed in, and on what ground?",
+   "choices": [
+    "The mixed Lydian, because it occasions grief",
+    "The Phrygian, because it fills the soul with enthusiasm",
+    "The Doric, because it is the most serious and steadiest, holding the middle between the extremes",
+    "All harmonies equally, since taste is arbitrary"
+   ],
+   "answer": 2,
+   "explain": "Different harmonies differently move the soul: the Doric alone fixes it in a firm and settled state, and as the mean is always to be commended, the Doric — the mean among harmonies — is education's choice. Aristotle faults Socrates for admitting the Phrygian alongside it.",
+   "quote": "every one indeed agrees, that the Doric music is most serious, and fittest to inspire courage",
+   "anchor": "Book VIII, Ch. VII — the Dorian mode",
+   "part": 12
+  },
+  {
+   "q": "Why must citizen children themselves learn to perform music, instead of only listening to professionals?",
+   "choices": [
+    "Because performers are paid, and citizens need the income",
+    "Because it is very difficult, if not impossible, to be a good judge of what one cannot oneself do — they practise when young so as to judge and enjoy rightly when older",
+    "Because there are no professional musicians in the best city",
+    "Because listening without performing corrupts the hearing"
+   ],
+   "answer": 1,
+   "explain": "Practice in youth is dropped in riper years, but the judgment it formed remains. The performance expected is limited — enough for proper pleasure in excellent music and rhythm, not the wonders of the contest stage.",
+   "quote": "it is a thing very difficult, if not impossible, for a man to be a good judge of what he himself cannot do",
+   "anchor": "Book VIII, Ch. VI — learning in order to judge",
+   "part": 12
+  },
+  {
+   "q": "Why is the flute excluded from the education of citizens?",
+   "choices": [
+    "Because it is a foreign, barbarian invention",
+    "Because it is too quiet for the theatre",
+    "Because it is not a moral instrument but one that inflames the passions — and it also prevents the player from speaking",
+    "Because Minerva's curse makes it unlucky"
+   ],
+   "answer": 2,
+   "explain": "Instruments requiring great professional skill, like flute and harp, belong to paid performers, whose art is bent to the spectator's pleasure; citizens learn only so much as makes them good judges. The fable of Minerva throwing away the flute makes the same point.",
+   "quote": "the flute is not a moral instrument, but rather one that will inflame the passions",
+   "anchor": "Book VIII, Ch. VI — the flute rejected",
+   "part": 12
+  }
+ ]
+}

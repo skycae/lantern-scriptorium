@@ -1,0 +1,2711 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Clio opens the Inquiry: stolen women, a king who showed too much, a dolphin, and Solon's unwelcome wisdom.",
+  "1": "Croesus showers Delphi with gold, misreads every answer, and meets Solon's words again on the pyre.",
+  "2": "Rain on the pyre, a reproach carried to Delphi in fetters, and the childhood of Cyrus, the mule of the prophecy.",
+  "3": "Cyrus frees the Persians with a day of thorns, and Herodotus pauses to describe how the Persians live, learn and worship.",
+  "4": "Harpagos finishes the coast, Babylon defies description, and Cyrus meets Tomyris beyond the Araxes.",
+  "5": "Cambyses inherits the throne, and Herodotus turns to Egypt: a king's experiment in language, a river that floods in summer, and customs upside down.",
+  "6": "Herodotus sails to Tyre to check a god's age, and catalogues Egypt's sacred animals, from cats to crocodiles.",
+  "7": "Herodotus warns that hearsay takes over: three hundred kings from a papyrus roll, Sesostris' pillars, Helen in Egypt, and the pyramids.",
+  "8": "A temple ringed with water, a canal to the Red Sea, priests counting centuries, and Amasis the fortunate.",
+  "9": "Cambyses marches on Egypt: a defector, a humbled king, a stabbed god, and armies swallowed by sand and hunger.",
+  "10": "A tyrant's son dies for an insult, Polycrates is crucified, a false king is unmasked by his ears, and Persia debates its future.",
+  "11": "Gold dug by ants, a wife who chooses her brother, a Greek doctor who wants to go home, and Zopyros before the walls of Babylon.",
+  "12": "Darius turns on Scythia: three rival origins, one-eyed Arimaspians, gold-guarding griffins, and eight months of frost.",
+  "13": "The Borysthenes and the peoples along it: swords for gods, scalps for napkins, and two Scythians destroyed by foreign ways.",
+  "14": "The gifts that were not gifts: a bird, a mouse, a frog and five arrows — and a bridge the Ionians would not break.",
+  "15": "Libya: a stammering king, an oracle twice evaded, peoples stranger than Scythia's, and Pheretime's terrible revenge."
+ },
+ "questions": [
+  {
+   "q": "What does Herodotus say he is setting out to do in the opening sentence of the Histories?",
+   "choices": [
+    "To prove that the Persians were to blame for every war",
+    "To write a poem rivalling Homer about the Trojan War",
+    "To keep the deeds of men from being forgotten and great works from losing their renown",
+    "To record the deeds of the Hellenes only, since Barbarian works are unworthy"
+   ],
+   "answer": 2,
+   "explain": "The proem gives a double purpose: to save men's deeds from time, and to keep great and marvellous works, of Hellenes and Barbarians alike, in renown.",
+   "quote": "This is the Showing forth of the Inquiry of Herodotus of Halicarnassos",
+   "anchor": "Book I.1",
+   "part": 0
+  },
+  {
+   "q": "According to the Persians who have knowledge of history, who first began the quarrel between East and West?",
+   "choices": [
+    "The Phenicians, by carrying off Io",
+    "The Hellenes, by sailing to Tyre",
+    "The Egyptians, by seizing Europa",
+    "The Persians themselves, by invading Lydia"
+   ],
+   "answer": 0,
+   "explain": "Herodotus opens with the Persian learned men's version, in which Phenician traders began the chain of abductions.",
+   "quote": "the Phenicians first began the quarrel",
+   "anchor": "Book I.1-2",
+   "part": 0
+  },
+  {
+   "q": "How does the Persian account treat the carrying off of Io?",
+   "choices": [
+    "As a myth unworthy of mention",
+    "As a just punishment of the Argives",
+    "As an event the Persians knew nothing about",
+    "As the first beginning of the wrongs between the two sides"
+   ],
+   "answer": 3,
+   "explain": "In the Persian telling, Io's seizure set off the answering abductions of Europa, Medea and Helen.",
+   "quote": "and this they say was the first beginning of wrongs",
+   "anchor": "Book I.2",
+   "part": 0
+  },
+  {
+   "q": "Why did Candaules keep urging Gyges to contrive a way to see the queen naked?",
+   "choices": [
+    "He wanted Gyges to guard the bedroom door",
+    "He thought Gyges did not believe his praise of her beauty, since ears are less apt of belief than eyes",
+    "He wished to test whether Gyges was loyal to the queen",
+    "He was carrying out a Lydian custom for spearmen"
+   ],
+   "answer": 1,
+   "explain": "Candaules, infatuated with his wife, read Gyges' polite disbelief as a challenge; Herodotus gives his maxim about ears and eyes.",
+   "quote": "for it happens that men's ears are less apt of belief than their eyes",
+   "anchor": "Book I.8",
+   "part": 0
+  },
+  {
+   "q": "What two ways did the queen lay open to Gyges when she summoned him?",
+   "choices": [
+    "Kill Candaules and take her and the kingdom, or die at once himself",
+    "Leave Lydia forever, or pay a fine of gold",
+    "Confess to Candaules, or flee to the Medes",
+    "Marry another wife, or serve as a eunuch"
+   ],
+   "answer": 0,
+   "explain": "Having been seen, she forced the choice that killed Candaules and made Gyges king, founding the Mermnad dynasty.",
+   "quote": "There are now two ways open to thee, Gyges",
+   "anchor": "Book I.11",
+   "part": 0
+  },
+  {
+   "q": "How was Arion of Methymna saved after the Corinthian sailors plotted against him?",
+   "choices": [
+    "He swam the whole way to Tainaron",
+    "He hid in the ship's hold until Corinth",
+    "He leapt into the sea in his minstrel's garb and a dolphin carried him ashore",
+    "A passing Lesbian ship rescued him"
+   ],
+   "answer": 2,
+   "explain": "Allowed to sing one last song, Arion threw himself overboard in full garb and was carried to Tainaron on a dolphin's back.",
+   "quote": "Arion of Methymna was carried ashore at Tainaron upon a dolphin's back",
+   "anchor": "Book I.24",
+   "part": 0
+  },
+  {
+   "q": "Why does Herodotus name both the Corinthians and the Lesbians when telling the Arion story?",
+   "choices": [
+    "Because the two peoples disagreed about the ending",
+    "Because their agreement vouches for a marvellous tale he might otherwise seem to invent",
+    "Because Arion was born in Corinth and died in Lesbos",
+    "Because only Corinthians were allowed to tell it"
+   ],
+   "answer": 1,
+   "explain": "Naming two peoples who independently tell the same story is Herodotus' way of warranting a marvel.",
+   "quote": "This is the tale told by the Corinthians and Lesbians alike",
+   "anchor": "Book I.24",
+   "part": 0
+  },
+  {
+   "q": "What piece of physical evidence does Herodotus cite for the Arion story?",
+   "choices": [
+    "Arion's lyre, kept at Delphi",
+    "The very ship, preserved at Corinth",
+    "An inscription in the temple of Poseidon at Athens",
+    "A small bronze figure of a man on a dolphin's back at Tainaron"
+   ],
+   "answer": 3,
+   "explain": "The bronze offering at Tainaron could still be seen; Herodotus often anchors a tale in something visible in his own day.",
+   "quote": "there is at Tainaron a votive offering of Arion of no great size",
+   "anchor": "Book I.24",
+   "part": 0
+  },
+  {
+   "q": "Why does Solon rank Cleobis and Biton second in happiness?",
+   "choices": [
+    "They became priests of Hera for life",
+    "They won the foot-race at Olympia twice",
+    "They were given a talent of gold by the Argives",
+    "They died in the temple at the peak of honour, after drawing their mother's cart themselves"
+   ],
+   "answer": 3,
+   "explain": "Their mother prayed the goddess give them the best gift for man; they slept in the temple and never woke — the god showed it can be better to be dead than to live.",
+   "quote": "the young men lay down to sleep within the temple itself, and never rose again",
+   "anchor": "Book I.31",
+   "part": 0
+  },
+  {
+   "q": "Why did Croesus send Solon away in anger, holding him in no esteem?",
+   "choices": [
+    "Solon had praised the Persians above the Lydians",
+    "Solon passed over his present good fortune and told him to look to the end of every matter",
+    "Solon refused the gold Croesus offered him",
+    "Solon claimed Tellos was richer than Croesus"
+   ],
+   "answer": 1,
+   "explain": "Croesus wanted to be named happiest of men; Solon's refusal to judge a life before its end seemed utter senselessness to him.",
+   "quote": "he passed over present good things and bade men look to the end of every matter",
+   "anchor": "Book I.33",
+   "part": 0
+  },
+  {
+   "q": "What device did Croesus contrive to test the oracles on the appointed day?",
+   "choices": [
+    "He buried a golden cup beneath the temple floor",
+    "He counted the sands of the Hermos river",
+    "He cut up a tortoise and a lamb and boiled them together in a bronze caldron with a bronze cover",
+    "He hid a mule in the temple of Apollo"
+   ],
+   "answer": 2,
+   "explain": "He thought of something impossible to discover or conceive of, and did it himself on the hundredth day, so no oracle could have learned of it by report.",
+   "quote": "cutting up a tortoise and a lamb he boiled them together himself in a caldron of bronze",
+   "anchor": "Book I.48",
+   "part": 0
+  },
+  {
+   "q": "How did the Pythia at Delphi answer Croesus' messengers before they could put their question?",
+   "choices": [
+    "She described in verse the smell of the tortoise boiling with lamb's flesh in bronze",
+    "She told them the number of the sands and the measures of the sea only",
+    "She refused to answer until gifts were sent",
+    "She named the day but not the deed"
+   ],
+   "answer": 0,
+   "explain": "The hexameters describe the unseen cauldron exactly, which proved Delphi genuine in Croesus' eyes and won his trust.",
+   "quote": "there hath come to my soul the smell of a strong-shelled tortoise",
+   "anchor": "Book I.47",
+   "part": 0
+  },
+  {
+   "q": "Why does Herodotus record where Croesus' golden bowl can be found in his own day?",
+   "choices": [
+    "To show the bowl had been stolen by the Clazomenians",
+    "To explain why the temple at Delphi burnt down",
+    "To let the reader check his account: the offering still exists, in a named treasury, at a stated weight",
+    "To prove the bowl was made by Theodoros of Samos"
+   ],
+   "answer": 2,
+   "explain": "Herodotus repeatedly pins his stories to objects still visible, with weights and locations his readers could verify for themselves.",
+   "quote": "the golden bowl is now placed in the treasury of the people of Clazomenai",
+   "anchor": "Book I.51",
+   "part": 1
+  },
+  {
+   "q": "What did both oracles agree in telling Croesus about marching against the Persians?",
+   "choices": [
+    "He would destroy a great empire",
+    "He would certainly be defeated",
+    "He would die before Sardis",
+    "He would find a mule ruling the Medes"
+   ],
+   "answer": 0,
+   "explain": "Delphi and Amphiaraos agreed on the very words; neither said whose empire it would be.",
+   "quote": "if he should march against the Persians he should destroy a great empire",
+   "anchor": "Book I.53",
+   "part": 1
+  },
+  {
+   "q": "What further advice did the oracles give Croesus besides the empire answer?",
+   "choices": [
+    "To sacrifice three thousand cattle at Delphi",
+    "To build a bridge over the Halys",
+    "To wait until a mule ruled in Media",
+    "To find out the most powerful of the Hellenes and join them to himself as friends"
+   ],
+   "answer": 3,
+   "explain": "Following this counsel Croesus inquired into Sparta and Athens, and chose the Spartans as his allies.",
+   "quote": "to find out the most powerful of the Hellenes",
+   "anchor": "Book I.53",
+   "part": 1
+  },
+  {
+   "q": "Why was Croesus pleased with the oracle about the mule more than by all the rest?",
+   "choices": [
+    "He owned many mules and thought it a lucky sign",
+    "He supposed a mule could never rule the Medes instead of a man, so his own rule would never cease",
+    "He believed Cyrus kept a famous mule",
+    "He thought the verse pointed to his son Atys"
+   ],
+   "answer": 1,
+   "explain": "The seeming impossibility guaranteed his dynasty, he thought; the 'mule' was Cyrus, born of two different peoples.",
+   "quote": "for he supposed that a mule would never be ruler of the Medes instead of a man",
+   "anchor": "Book I.56",
+   "part": 1
+  },
+  {
+   "q": "In the Athenian digression, how did Peisistratos first obtain a bodyguard from the commons?",
+   "choices": [
+    "By wounding himself and his mules and claiming his enemies had attacked him",
+    "By winning the battle of Pallene",
+    "By marrying the daughter of Megacles",
+    "By bribing the archons with Lydian gold"
+   ],
+   "answer": 0,
+   "explain": "The deceived commons voted him a guard — club-men, not spearmen — with which he seized the Acropolis.",
+   "quote": "he inflicted wounds upon himself and upon his mules",
+   "anchor": "Book I.59",
+   "part": 1
+  },
+  {
+   "q": "What question did Croesus' messengers put to the oracles at the second consultation?",
+   "choices": [
+    "Whether his son would recover his speech",
+    "Whether the Lydians should build a temple to Apollo",
+    "Whether he should march against the Persians, and whether he should take allies",
+    "Whether Cyrus was the mule of the prophecy"
+   ],
+   "answer": 2,
+   "explain": "Having proved these oracles true by his test, Croesus now asked about the campaign itself and about joining allies to himself.",
+   "quote": "considering that these are the only true Oracles among men",
+   "anchor": "Book I.53",
+   "part": 1
+  },
+  {
+   "q": "How long had Croesus reigned, and how long was he besieged, when Sardis fell?",
+   "choices": [
+    "Seven years, and seven days",
+    "Fourteen years, and fourteen days",
+    "Twenty years, and two months",
+    "Fourteen years, and forty days"
+   ],
+   "answer": 1,
+   "explain": "Herodotus marks the neat pairing of numbers as Croesus fulfils the oracle against himself.",
+   "quote": "after he had reigned fourteen years and had been besieged fourteen days",
+   "anchor": "Book I.86",
+   "part": 1
+  },
+  {
+   "q": "As the Persians took Sardis and captured Croesus, how does Herodotus sum up the oracle's fulfilment?",
+   "choices": [
+    "Cyrus had destroyed the empire of the Medes",
+    "The empire of the Assyrians had fallen as foretold",
+    "No empire had been destroyed at all",
+    "Croesus had brought to an end his own great empire"
+   ],
+   "answer": 3,
+   "explain": "The great empire destroyed was Lydia itself — the ambiguity Croesus never thought to ask about.",
+   "quote": "having fulfilled the oracle in that he had brought to an end his own great empire",
+   "anchor": "Book I.86",
+   "part": 1
+  },
+  {
+   "q": "What did Croesus do as he stood upon the pyre?",
+   "choices": [
+    "He cursed Apollo three times",
+    "He called out for his son",
+    "He sang a hymn to Apollo",
+    "He sighed deeply and three times uttered the name of Solon"
+   ],
+   "answer": 3,
+   "explain": "In his evil case there came to him the memory of Solon's saying, that no one of the living may be called happy.",
+   "quote": "three times he uttered the name of Solon",
+   "anchor": "Book I.86",
+   "part": 1
+  },
+  {
+   "q": "When Cyrus asked Croesus who Solon was, what did Croesus tell him?",
+   "choices": [
+    "That Solon was a Persian spy",
+    "How Solon had come, inspected all his wealth, and made light of it",
+    "That Solon had refused a talent of gold",
+    "How Solon had prophesied the fall of Babylon"
+   ],
+   "answer": 1,
+   "explain": "Croesus' retelling of Solon's visit, and of everything Solon had said, moved Cyrus to change his mind about the burning.",
+   "quote": "he told how once Solon an Athenian had come, and having inspected all his wealth had made light of it",
+   "anchor": "Book I.86",
+   "part": 1
+  },
+  {
+   "q": "What dedicated object of Croesus' does Herodotus say was still at Thebes in his own time?",
+   "choices": [
+    "A golden mixing-bowl in the treasury of the Corinthians",
+    "A golden figure of his baker",
+    "A shield and spear of solid gold given to Amphiaraos",
+    "Two vessels for lustral water"
+   ],
+   "answer": 2,
+   "explain": "The offerings to Amphiaraos — shield and spear all of solid gold — remained at Thebes in the temple of Ismenian Apollo to Herodotus' time.",
+   "quote": "a spear all of solid gold, the shaft being of gold also as well as the two points",
+   "anchor": "Book I.52",
+   "part": 1
+  },
+  {
+   "q": "What does Herodotus add of his own judgment about the great silver mixing-bowl at Delphi?",
+   "choices": [
+    "That the Delphians say it is the work of Theodoros the Samian, and he thinks rightly",
+    "That it was stolen from Croesus by the Delphians",
+    "That it holds six hundred amphors of wine",
+    "That it was inscribed with Croesus' name"
+   ],
+   "answer": 0,
+   "explain": "Herodotus reports the Delphians' attribution and then adds his own verdict — a small specimen of his method of weighing what he hears.",
+   "quote": "this the people of Delphi say is the work of Theodoros the Samian",
+   "anchor": "Book I.51",
+   "part": 1
+  },
+  {
+   "q": "According to the account Herodotus attributes to the Lydians, how was the pyre fire checked?",
+   "choices": [
+    "Cyrus' men pulled Croesus down at the last moment",
+    "The wood was found to be green and would not burn",
+    "A violent shower of rain suddenly extinguished the pyre after Croesus cried aloud to Apollo",
+    "Apollo sent a whirlwind that scattered the flames"
+   ],
+   "answer": 2,
+   "explain": "Herodotus marks the miracle as the Lydians' telling — 'it is related by the Lydians' — and gives Cyrus' change of heart alongside it.",
+   "quote": "it rained with a very violent shower, and the pyre was extinguished",
+   "anchor": "Book I.87",
+   "part": 2
+  },
+  {
+   "q": "What did Cyrus ask Croesus after bringing him down from the pyre?",
+   "choices": [
+    "Who persuaded thee to march upon my land and become my enemy instead of my friend?",
+    "Who was Solon, and where does he live?",
+    "Will you serve me as counsellor?",
+    "Why did the god at Delphi deceive you?"
+   ],
+   "answer": 0,
+   "explain": "Croesus answered that he had done it to Cyrus' felicity and to his own misfortune, and that the causer was the god of the Hellenes.",
+   "quote": "Croesus, tell me who of all men was it who persuaded thee to march upon my land",
+   "anchor": "Book I.88",
+   "part": 2
+  },
+  {
+   "q": "What did Croesus send to Delphi after Cyrus granted that he might ask whatever he desired?",
+   "choices": [
+    "A golden chain and a talent of silver",
+    "A request that his son be made king of Cappadocia",
+    "The golden bowl from the Clazomenian treasury",
+    "His fetters, to be laid on the temple threshold with a reproach to the god"
+   ],
+   "answer": 3,
+   "explain": "The Lydians laid Croesus' fetters on the threshold and asked whether the god felt no shame at inciting him by his prophecies.",
+   "quote": "but also whatsoever thou mayst desire of me at any time",
+   "anchor": "Book I.90",
+   "part": 2
+  },
+  {
+   "q": "In the story of the Lydian famine under Atys, how did the people endure eighteen years of hunger?",
+   "choices": [
+    "They bought corn from the Persians",
+    "They ate every other day and played games all day on the days between, so as not to feel the want of food",
+    "They sacrificed to Demeter each spring",
+    "They emigrated at once to Italy"
+   ],
+   "answer": 1,
+   "explain": "Herodotus credits the Lydians with inventing dice, knucklebones, the ball and the other games as a resource against the famine.",
+   "quote": "on one of the days they would play games all the time in order that they might not feel the want of food",
+   "anchor": "Book I.94",
+   "part": 2
+  },
+  {
+   "q": "How was the Lydian people divided when the famine would not end?",
+   "choices": [
+    "By lot: the king stayed over the part whose lot was to remain, and his son led the part that departed",
+    "The king kept the older half and sent away the younger",
+    "The priests chose who should sail to Italy",
+    "All the men left and the women stayed"
+   ],
+   "answer": 0,
+   "explain": "The departing half sailed away to the Ombricans and took the name Tyrrhenians from the king's son who led them.",
+   "quote": "his son to be over that which was departing",
+   "anchor": "Book I.94",
+   "part": 2
+  },
+  {
+   "q": "What was Astyages' second dream about his daughter Mandane?",
+   "choices": [
+    "That water from her flooded all Asia",
+    "That she bore a lion with wings",
+    "That a vine grew from her womb and overspread the whole of Asia",
+    "That a star fell into her lap"
+   ],
+   "answer": 2,
+   "explain": "The Magi read the vine as they had read the first dream: her offspring would be king in Astyages' place.",
+   "quote": "from the womb of this daughter a vine grew, and this vine overspread the whole of Asia",
+   "anchor": "Book I.108",
+   "part": 2
+  },
+  {
+   "q": "Why did Astyages deliver his dreams to the Magian interpreters, and what did their reading do to him?",
+   "choices": [
+    "It reassured him, and he married Mandane to a Mede of rank",
+    "Hearing the truth at each point, he became afraid",
+    "It angered him, and he executed the interpreters",
+    "It made him send the child to Persia at once"
+   ],
+   "answer": 1,
+   "explain": "The Magi's interpretations drove each step Astyages took: the marriage beneath her station, then the order to kill the child.",
+   "quote": "when he heard from them the truth at each point he became afraid",
+   "anchor": "Book I.107-108",
+   "part": 2
+  },
+  {
+   "q": "What order did Harpagus pass on to the herdsman about Astyages' grandson?",
+   "choices": [
+    "To bring the child up as his own son",
+    "To carry the child to Persia to its father",
+    "To hide the child in the temple of the Mother",
+    "To take the child and place it on the most desolate part of the mountains, so that it might perish as quickly as possible"
+   ],
+   "answer": 3,
+   "explain": "Harpagus would not be the killer himself; the herdsman's wife, whose own baby had just been born dead, proposed the swap that saved Cyrus.",
+   "quote": "Astyages bids thee take this child and place it on the most desolate part of the mountains",
+   "anchor": "Book I.109",
+   "part": 2
+  },
+  {
+   "q": "At the feast where Astyages entertained Harpagus, what was served to the other guests and to Astyages himself?",
+   "choices": [
+    "The flesh of the royal herds only",
+    "Nothing, until Harpagus had eaten",
+    "Fish from the Araxes river",
+    "Tables covered with flesh of sheep — while Harpagus was given his own son's flesh"
+   ],
+   "answer": 3,
+   "explain": "Only after Harpagus had eaten and praised the meal were the boy's head, hands and feet brought in, in a covered basket.",
+   "quote": "before the other guests and before Astyages himself were placed tables covered with flesh of sheep",
+   "anchor": "Book I.119",
+   "part": 2
+  },
+  {
+   "q": "What does Herodotus say Harpagus thought of his treatment when Astyages explained the feast?",
+   "choices": [
+    "That he would take revenge that same night",
+    "He did reverence, thinking it a great matter that his offence had turned out for his profit",
+    "He cursed Astyages before the whole court",
+    "He refused ever to eat at the king's table again"
+   ],
+   "answer": 1,
+   "explain": "Harpagus hid his hatred for years; his revenge came only when Cyrus was grown, by the letter hidden in the hare.",
+   "quote": "he had been invited to dinner with happy augury",
+   "anchor": "Book I.119",
+   "part": 2
+  },
+  {
+   "q": "Why did Croesus warn Cyrus about letting the Persians carry off the plunder of Sardis?",
+   "choices": [
+    "Because the wealth was owed to Delphi as a tithe",
+    "Because the Persians would melt the gold into idols",
+    "Because whoever got possession of the largest share would make insurrection against Cyrus",
+    "Because the Lydians would buy arms with it"
+   ],
+   "answer": 2,
+   "explain": "Croesus advised Cyrus to proclaim the spoil a tenth owed to Zeus and take it from the Persians, so they would not know they had been robbed.",
+   "quote": "if therefore thou shalt suffer them to carry off in plunder great wealth and to take possession of it",
+   "anchor": "Book I.89",
+   "part": 2
+  },
+  {
+   "q": "How did the letter from Harpagus reach Cyrus in Persia?",
+   "choices": [
+    "Sewn into the belly of a hare carried by a servant dressed as a hunter",
+    "In a hollow staff carried by a traveller",
+    "Written on the inside of a shield",
+    "Sent openly by the royal post"
+   ],
+   "answer": 0,
+   "explain": "Harpagus, with every road watched, wrote on a paper, sewed it inside a hare, and sent the servant with hunting nets as a disguise.",
+   "quote": "having found within it the paper he took and read it",
+   "anchor": "Book I.123",
+   "part": 2
+  },
+  {
+   "q": "What was the thorn-covered region for in Cyrus' plan to win the Persians over?",
+   "choices": [
+    "It was where he hid his army before the battle",
+    "It marked the border he proposed with Media",
+    "He set the Persians to clear it in one day of misery, then feasted them the next, to show what revolt would buy",
+    "It was sacred to the Persian gods"
+   ],
+   "answer": 2,
+   "explain": "After the feast Cyrus asked which of the two days they preferred; the Persians chose the feast, and with it revolt from the Medes.",
+   "quote": "Now there was a certain region of the Persian land which was overgrown with thorns",
+   "anchor": "Book I.126",
+   "part": 3
+  },
+  {
+   "q": "In what three things only do the Persians educate their boys from five years old to twenty?",
+   "choices": [
+    "Riding, shooting, and speaking the truth",
+    "Reading, wrestling, and music",
+    "Farming, sailing, and reckoning",
+    "Riding, hunting, and the laws of the Medes"
+   ],
+   "answer": 0,
+   "explain": "Herodotus admires the Persian education; to lie, he adds, is the most disgraceful thing among them, and after that to be in debt.",
+   "quote": "in three things only, in riding, in shooting, and in speaking the truth",
+   "anchor": "Book I.136",
+   "part": 3
+  },
+  {
+   "q": "Why, in Herodotus' account, does a Persian boy not come into his father's presence before he is five?",
+   "choices": [
+    "Because the father is usually away at war",
+    "Because the women must teach him Persian first",
+    "Because the Magi forbid it",
+    "So that if the child dies in that time, the father may suffer no grief on his account"
+   ],
+   "answer": 3,
+   "explain": "Herodotus explains the custom by its purpose: the boy lives with the women so that an early death costs the father no grief.",
+   "quote": "but before the boy is five years old he does not come into the presence of his father, but lives with the women",
+   "anchor": "Book I.136",
+   "part": 3
+  },
+  {
+   "q": "How did Harpagus take the cities of Ionia after Cyrus sent him west?",
+   "choices": [
+    "By bribing the gatekeepers of each city",
+    "By enclosing each people within their walls, throwing up mounds against the walls, and taking the city by storm",
+    "By blockading their harbours for a year",
+    "By demanding hostages from their assemblies"
+   ],
+   "answer": 1,
+   "explain": "The mound method reduced the walled cities one by one; the Phocaians chose exile by sea rather than submit to it.",
+   "quote": "he threw up mounds against the walls and took their city by storm",
+   "anchor": "Book I.162",
+   "part": 3
+  },
+  {
+   "q": "Whom did the Ionian and Aiolian messengers choose to speak for them at Sparta?",
+   "choices": [
+    "Pythermos the Phocaian, who wore a purple garment to draw a crowd",
+    "Bias of Priene",
+    "Thales of Miletus",
+    "Aristodicos of Kyme"
+   ],
+   "answer": 0,
+   "explain": "Pythermos' purple cloak gathered an audience for the plea, but Sparta refused the alliance and only sent a fifty-oared ship to spy out Cyrus' power.",
+   "quote": "they chose before all others to speak for them the Phocaian, whose name was Pythermos",
+   "anchor": "Book I.152",
+   "part": 3
+  },
+  {
+   "q": "How does Herodotus distinguish the Ionian cities of the Lydian coast from those he listed before them?",
+   "choices": [
+    "They are all built on islands",
+    "They alone refused Cyrus' terms",
+    "They do not resemble the others in the speech which they use, but agree in speech with one another",
+    "They were all founded from Athens in one year"
+   ],
+   "answer": 2,
+   "explain": "Herodotus' survey of Ionia is organised by dialect as much as by place: Ephesos, Colophon, Phocaia and the rest share one speech.",
+   "quote": "these cities resemble not at all those mentioned before in the speech which they use, but they agree one with another",
+   "anchor": "Book I.142",
+   "part": 3
+  },
+  {
+   "q": "Why did Aristodicos of Kyme stop his people from obeying the oracle about the suppliant Pactyes?",
+   "choices": [
+    "He had received a better offer from Pactyes",
+    "He distrusted the answer and thought those sent to inquire were not speaking the truth",
+    "The Persians had bribed him to delay",
+    "He wished to consult Delphi instead"
+   ],
+   "answer": 1,
+   "explain": "Aristodicos went to Branchidai himself and tested the god, stripping the birds' nests from the temple — and was rebuked out of the shrine for it.",
+   "quote": "having distrust of the answer and thinking that those sent to inquire were not speaking the truth",
+   "anchor": "Book I.159",
+   "part": 3
+  },
+  {
+   "q": "From what people have the Lykians sprung, according to Herodotus?",
+   "choices": [
+    "From the Persians of Caria",
+    "From the Phenicians by sea",
+    "From the Trojans after the war",
+    "Originally from Crete, following Sarpedon"
+   ],
+   "answer": 3,
+   "explain": "Herodotus traces the Lykians to Crete; he also notes their unique custom of taking their names from their mothers, not their fathers.",
+   "quote": "The Lykians however have sprung originally from Crete",
+   "anchor": "Book I.173",
+   "part": 3
+  },
+  {
+   "q": "Why did Cyrus speak the fable of the piper and the fishes to the Ionians and Aiolians?",
+   "choices": [
+    "To entertain their envoys at dinner",
+    "Because the Ionians were famous fishermen",
+    "To warn them against the Spartans",
+    "Because they had refused to revolt when he asked before the conquest, but were ready to submit now that it was made"
+   ],
+   "answer": 3,
+   "explain": "'Stop dancing now, seeing ye would not come out and dance when I piped': the fishes, like the Ionians, came too late.",
+   "quote": "but being deceived in his expectation, he took a casting-net and enclosed a great multitude of the fishes and drew them forth",
+   "anchor": "Book I.141",
+   "part": 3
+  },
+  {
+   "q": "What did the Phocaians sink in the sea when they swore never to return to Phocaia?",
+   "choices": [
+    "A talent of gold",
+    "A mass of iron, swearing not to return until it floated on the surface again",
+    "The image of their founder",
+    "A trireme filled with stones"
+   ],
+   "answer": 1,
+   "explain": "More than half broke the oath and turned back anyway; the rest sailed on to Corsica, a measure of how hard the choice of exile was.",
+   "quote": "they sank a mass of iron in the sea and swore that not until that mass should appear again on the surface",
+   "anchor": "Book I.165",
+   "part": 3
+  },
+  {
+   "q": "What counsel did Bias of Priene give the Ionians after their ruin, as Herodotus reports it?",
+   "choices": [
+    "To rebuild the walls of Phocaia higher",
+    "To send hostages to Cyrus and beg terms",
+    "To sail in common to Sardinia and found one city there, free of the Barbarian",
+    "To make the Panionion their capital"
+   ],
+   "answer": 2,
+   "explain": "Bias proposed a single shared city in Sardinia; Herodotus calls it a most profitable counsel which would have made them the most prosperous of Hellenes.",
+   "quote": "Bias a man of Priene set forth to the Ionians, as I am informed, a most profitable counsel",
+   "anchor": "Book I.170",
+   "part": 3
+  },
+  {
+   "q": "Which cities does Herodotus list as the Ionian cities in Lydia?",
+   "choices": [
+    "Ephesos, Colophon, Lebedos, Teos, Clazomenai, Phocaia",
+    "Miletus, Priene, Myus, Magnesia",
+    "Smyrna, Kyme, Phocaia, Erythrai",
+    "Samos, Chios, Lesbos, Tenedos"
+   ],
+   "answer": 0,
+   "explain": "Herodotus lists the twelve Ionian cities by their districts; these six are the ones in Lydia, sharing a dialect of their own.",
+   "quote": "Ephesos, Colophon, Lebedos, Teos, Clazomenai, Phocaia",
+   "anchor": "Book I.142",
+   "part": 3
+  },
+  {
+   "q": "What runs first round Babylon, before either of its walls?",
+   "choices": [
+    "A ring of bronze towers",
+    "A canal dug by Semiramis",
+    "A trench deep and broad and full of water",
+    "A double row of palms"
+   ],
+   "answer": 2,
+   "explain": "Herodotus begins Babylon's defences with the water-filled trench, then the outer wall, then a second wall within it.",
+   "quote": "First there runs round it a trench deep and broad and full of water",
+   "anchor": "Book I.178",
+   "part": 4
+  },
+  {
+   "q": "How does Herodotus describe the outer wall of Babylon in relation to the city?",
+   "choices": [
+    "As it were a cuirass for the town",
+    "As a crown upon its head",
+    "As a net spread over it",
+    "As a second city standing beside it"
+   ],
+   "answer": 0,
+   "explain": "The wall is the city's armour; the inner wall, he says, is not much weaker, though it encloses a smaller space.",
+   "quote": "This wall then which I have mentioned is as it were a cuirass",
+   "anchor": "Book I.181",
+   "part": 4
+  },
+  {
+   "q": "What do the Babylonian boatmen sell when they reach Babylon, and what do they carry back to Armenia?",
+   "choices": [
+    "They sell the cargo and burn the boats",
+    "They sell the asses and keep the boats",
+    "They sell nothing; the boats are towed back",
+    "They sell the ribs of the boat and the straw, but pack the hides on asses for the return"
+   ],
+   "answer": 3,
+   "explain": "The round skin-boats cannot be taken back upstream against the current, so only the hides return, to be made into new boats.",
+   "quote": "they sell by auction the ribs of the boat and all the straw, but they pack the hides upon their asses",
+   "anchor": "Book I.194",
+   "part": 4
+  },
+  {
+   "q": "Why is it impossible for the boats to sail back up the river to Armenia?",
+   "choices": [
+    "Because the Persians forbade it",
+    "Because of the swiftness of the current",
+    "Because the river is too shallow in summer",
+    "Because robbers held the banks"
+   ],
+   "answer": 1,
+   "explain": "Herodotus gives the practical reason plainly: up the stream it is not possible by any means to sail, owing to the swiftness of the current.",
+   "quote": "for up the stream of the river it is not possible by any means to sail, owing to the swiftness of the current",
+   "anchor": "Book I.194",
+   "part": 4
+  },
+  {
+   "q": "What did Dareios find when he opened the tomb that queen Nitocris set over the gate of Babylon?",
+   "choices": [
+    "Not money but the corpse, with a writing rebuking his insatiable covetousness",
+    "A treasure of gold vessels",
+    "A second, empty chamber",
+    "The plans of the city's walls"
+   ],
+   "answer": 0,
+   "explain": "Nitocris' inscription invited a needy king to open the tomb; Dareios, who was not in need, found only the dead queen's rebuke.",
+   "quote": "If thou hadst not been insatiable of wealth and basely covetous, thou wouldest not have opened the resting-places of the dead",
+   "anchor": "Book I.187",
+   "part": 4
+  },
+  {
+   "q": "In the Babylonian marriage market Herodotus describes, how did the unshapely maidens get their dowries?",
+   "choices": [
+    "The king paid them from the treasury",
+    "Their fathers sold their houses",
+    "The gold from the sale of the comely maidens provided dowries for the unshapely and crippled",
+    "No one would marry them at all"
+   ],
+   "answer": 2,
+   "explain": "The auctioneer sold the beautiful first at high prices, then offered the plain with ever more of that gold until someone took them — the beautiful dowered the plain.",
+   "quote": "those of beautiful form provided dowries for those which were unshapely or crippled",
+   "anchor": "Book I.196",
+   "part": 4
+  },
+  {
+   "q": "In her first message, why does Tomyris tell Cyrus not to be elated by his success?",
+   "choices": [
+    "Because his army was outnumbered",
+    "Because he had overcome her son by a snare of wine, and not by valour in fight",
+    "Because the Massagetai had more horsemen coming",
+    "Because the Araxes would flood behind him"
+   ],
+   "answer": 1,
+   "explain": "Cyrus had followed Croesus' plan: a banquet camp abandoned to the Massagetai, who were unaccustomed to wine and were cut down drunk.",
+   "quote": "because setting a snare, I say, with such a drug as this thou didst overcome my son, and not by valour in fight",
+   "anchor": "Book I.206",
+   "part": 4
+  },
+  {
+   "q": "By what does Tomyris swear in her warning to Cyrus?",
+   "choices": [
+    "By her dead husband's tomb",
+    "By the river Araxes",
+    "By the gods of the Persians",
+    "By the Sun, who is lord of the Massagetai"
+   ],
+   "answer": 3,
+   "explain": "The Massagetai worship the Sun alone, Herodotus says, and sacrifice horses to him; Tomyris swears by him that she will give Cyrus his fill of blood.",
+   "quote": "I swear to thee by the Sun, who is lord of the Massagetai, that surely I will give thee thy fill of blood",
+   "anchor": "Book I.212",
+   "part": 4
+  },
+  {
+   "q": "What did Cyrus see in his dream on the night after he crossed the Araxes?",
+   "choices": [
+    "Croesus standing on a tower warning him",
+    "His father Cambyses beckoning him home",
+    "A river of blood flowing west",
+    "The eldest of the sons of Hystaspes with wings on his shoulders, overshadowing Asia and Europe"
+   ],
+   "answer": 3,
+   "explain": "Cyrus misread the dream as Dareios plotting against him and sent Hystaspes home to guard him; it foretold Cyrus' own death and Dareios' future rule.",
+   "quote": "he saw the eldest of the sons of Hystaspes having upon his shoulders wings",
+   "anchor": "Book I.209",
+   "part": 4
+  },
+  {
+   "q": "What Greek error about the Massagetai does Herodotus correct at the end of Book I?",
+   "choices": [
+    "That they are the same people as the Scythians",
+    "That the having of wives in common belongs to the Massagetai, not to the Scythians as the Hellenes say",
+    "That they worship no gods at all",
+    "That they bury their dead in the river"
+   ],
+   "answer": 1,
+   "explain": "Each man marries a wife, yet they have their wives in common; Herodotus is careful to assign the custom to the right people.",
+   "quote": "Each marries a wife, but they have their wives in common",
+   "anchor": "Book I.216",
+   "part": 4
+  },
+  {
+   "q": "How does Herodotus describe the mouths of the river Araxes?",
+   "choices": [
+    "It has one mouth, in the Hyrcanian sea",
+    "It divides into two and joins the Euphrates",
+    "Most of its forty mouths end in marshes and swamps, and one branch flows with unimpeded course into the Caspian Sea",
+    "It sinks into the sand and is lost"
+   ],
+   "answer": 2,
+   "explain": "Herodotus' geography of the Araxes frames the Massagetai campaign: a great river system mostly dissolving into marshland.",
+   "quote": "the one remaining branch of the Araxes flows with unimpeded course into the Caspian Sea",
+   "anchor": "Book I.202",
+   "part": 4
+  },
+  {
+   "q": "Why does Tomyris call Cyrus 'insatiable of blood' in her message?",
+   "choices": [
+    "Because, though warned, he pressed on for more conquest after winning a third of her army by trickery",
+    "Because he had executed her ambassadors",
+    "Because he had drunk the blood of her son",
+    "Because he sacrificed Massagetai prisoners to the Sun"
+   ],
+   "answer": 0,
+   "explain": "She offers him a bargain — restore her son and depart triumphant over a third part of the Massagetai — and the name fits his refusal of any limit.",
+   "quote": "Cyrus, insatiable of blood, be not elated with pride by this which has come to pass",
+   "anchor": "Book I.206",
+   "part": 4
+  },
+  {
+   "q": "In Psammetichos' experiment, what word did the two children utter when they first spoke?",
+   "choices": [
+    "Artos",
+    "Psammi",
+    "Bekos",
+    "Nilos"
+   ],
+   "answer": 2,
+   "explain": "The children, raised hearing no speech, stretched out their hands and said 'bekos' — the key to the whole inquiry.",
+   "quote": "both the children fell before him in entreaty and uttered the word bekos",
+   "anchor": "Book II.2",
+   "part": 5
+  },
+  {
+   "q": "What did Psammetichos conclude from the word the children spoke?",
+   "choices": [
+    "That the Phrygians had this name for bread, and so were older than the Egyptians",
+    "That the Egyptians were the oldest of men",
+    "That children invent language from nothing",
+    "That the shepherd had taught them secretly"
+   ],
+   "answer": 0,
+   "explain": "Inquiring what nation called anything 'bekos', he found it was the Phrygian word for bread; the Egyptians themselves yielded the Phrygians the greater antiquity.",
+   "quote": "inquiring he found that the Phrygians had this name for bread",
+   "anchor": "Book II.2",
+   "part": 5
+  },
+  {
+   "q": "Why does Herodotus say the Egyptians reckon the year more wisely than the Hellenes?",
+   "choices": [
+    "They begin the year at the winter solstice",
+    "They intercalate a month every other year",
+    "They count by the risings of the Nile",
+    "Reckoning twelve months of thirty days, they bring in five days beyond the number every year, so the seasons come round to the same point"
+   ],
+   "answer": 3,
+   "explain": "The Hellenes insert a whole month in alternate years to keep the seasons right; the Egyptian five extra days keep the circle of seasons exact.",
+   "quote": "reckoning the twelve months at thirty days each, bring in also every year five days beyond the number",
+   "anchor": "Book II.4",
+   "part": 5
+  },
+  {
+   "q": "What is Herodotus' own opinion about the Arabian gulf and the Nile's silt?",
+   "choices": [
+    "That the gulf could never be filled",
+    "That if the Nile turned into the gulf it would fill it with silt within twenty thousand years — for his part, even within ten thousand",
+    "That Egypt had always been dry land",
+    "That the sea made the land of Egypt"
+   ],
+   "answer": 1,
+   "explain": "It is his thought experiment for how the Nile built Egypt: a river that can fill a gulf can make a country.",
+   "quote": "indeed for my part I am of opinion that it would be filled up even within ten thousand years",
+   "anchor": "Book II.11",
+   "part": 5
+  },
+  {
+   "q": "What does Herodotus note about the priests' answer concerning the land of Egypt and his own opinion?",
+   "choices": [
+    "That he heard their answer after he had formed his own opinion about Egypt",
+    "That the priests corrected his opinion and he abandoned it",
+    "That he refused to report their answer",
+    "That the priests had read his book"
+   ],
+   "answer": 0,
+   "explain": "The agreement mattered to him because it was independent: his judgment came first, the priests' testimony second.",
+   "quote": "and of this answer I heard after I had formed my own opinion about Egypt",
+   "anchor": "Book II.13",
+   "part": 5
+  },
+  {
+   "q": "Which of the three theories of the Nile flood does Herodotus call the most specious but the most mistaken of all?",
+   "choices": [
+    "That it flows from the Ocean stream",
+    "That the Etesian winds drive it back",
+    "That it flows from melting snow",
+    "That the sun draws it up in winter"
+   ],
+   "answer": 2,
+   "explain": "The snow theory sounds best and is, he argues, the falsest: the lands the Nile comes from are the hottest there are.",
+   "quote": "The third of the ways is much the most specious, but nevertheless it is the most mistaken of all",
+   "anchor": "Book II.22",
+   "part": 5
+  },
+  {
+   "q": "Which of these is one of Herodotus' arguments against the melting-snow theory?",
+   "choices": [
+    "The Nile flows north, and snow lies in the north",
+    "After snow has fallen, rain must necessarily come within five days, yet those parts are rainless",
+    "The Egyptians deny that snow exists",
+    "The river is warm in winter"
+   ],
+   "answer": 1,
+   "explain": "Among his proofs: the region is rainless and without frost, but rain must follow snow within five days — so there is no snow there to melt.",
+   "quote": "whereas after snow has fallen rain must necessarily come within five days",
+   "anchor": "Book II.22",
+   "part": 5
+  },
+  {
+   "q": "Which reversed custom does Herodotus put first among the Egyptians' opposites?",
+   "choices": [
+    "The men wear two garments and the women one",
+    "The sons must support their parents",
+    "The priests shave their heads",
+    "The women frequent the market and carry on trade, while the men remain at home and weave"
+   ],
+   "answer": 3,
+   "explain": "Because their climate and their river are unlike all others, he says, the Egyptians established manners opposite to other men in almost all matters.",
+   "quote": "for among them the women frequent the market and carry on trade, while the men remain at home and weave",
+   "anchor": "Book II.35",
+   "part": 5
+  },
+  {
+   "q": "Which further reversal of ordinary custom does Herodotus list in the same passage?",
+   "choices": [
+    "The women eat in the streets and the men in the house",
+    "The daughters are free not to support their parents",
+    "The men carry burdens on their shoulders",
+    "The women make water standing up and the men crouching down"
+   ],
+   "answer": 3,
+   "explain": "The catalogue of opposites runs from weaving and burdens to eating and easing themselves — a set-piece of Egyptian otherness.",
+   "quote": "the women make water standing up and the men crouching down",
+   "anchor": "Book II.35",
+   "part": 5
+  },
+  {
+   "q": "How do Egyptian priests differ in hair from the priests of other lands?",
+   "choices": [
+    "They wear their hair in a single lock",
+    "The priests of the gods in other lands wear long hair, but in Egypt they shave their heads",
+    "They shave only for the festivals of Isis",
+    "They never cut their hair at all"
+   ],
+   "answer": 1,
+   "explain": "Herodotus pairs it with the mourning custom: Egyptians let their hair grow when deaths occur, where others cut it short.",
+   "quote": "The priests of the gods in other lands wear long hair, but in Egypt they shave their heads",
+   "anchor": "Book II.36",
+   "part": 5
+  },
+  {
+   "q": "Why do Egyptian priests shave themselves all over every other day?",
+   "choices": [
+    "Because the law of Amasis commands it",
+    "Because hair is an offering to the Nile",
+    "So that no lice or any other foul thing may come to be upon them when they minister to the gods",
+    "To be known from the laymen in the market"
+   ],
+   "answer": 2,
+   "explain": "Purity for service is the stated reason; the priests also wear only linen and papyrus sandals, and wash twice by day and twice by night.",
+   "quote": "so that no lice or any other foul thing may come to be upon them when they minister to the gods",
+   "anchor": "Book II.37",
+   "part": 5
+  },
+  {
+   "q": "What did Herodotus hear in Egypt about Heracles that differed from the Hellenes' view?",
+   "choices": [
+    "That he was of the number of the twelve gods",
+    "That he had never visited Egypt",
+    "That he was a priest of Ammon",
+    "That he died in the marshes of the Delta"
+   ],
+   "answer": 0,
+   "explain": "The Egyptians counted Heracles among their twelve gods and an ancient god at that — not the recent hero, son of Amphitryon, whom the Hellenes knew.",
+   "quote": "About Heracles I heard the account given that he was of the number of the twelve gods",
+   "anchor": "Book II.43",
+   "part": 5
+  },
+  {
+   "q": "Why did Herodotus make a voyage to Tyre of Phenicia?",
+   "choices": [
+    "To buy purple dye for the priests of Memphis",
+    "To consult the oracle of Melkart about the Nile",
+    "Desiring to know something certain about Heracles, he went to see the holy temple of Heracles there",
+    "To escape the Persian garrison in Egypt"
+   ],
+   "answer": 2,
+   "explain": "This is autopsy in action: hearing there was an ancient temple of Heracles at Tyre, he went himself to test what the Egyptians had told him.",
+   "quote": "desiring to know something certain of these matters so far as might be, made a voyage also to Tyre of Phenicia",
+   "anchor": "Book II.44",
+   "part": 6
+  },
+  {
+   "q": "What did the priests of Tyre tell Herodotus about the age of their temple?",
+   "choices": [
+    "That it was set up when Tyre was founded, two thousand three hundred years before",
+    "That it was built by Alexander's ancestors",
+    "That no one could remember its building",
+    "That it was younger than the Greek temples"
+   ],
+   "answer": 0,
+   "explain": "Their answer agreed with Egypt's: Heracles was a very ancient god, not the hero of a few generations past.",
+   "quote": "it was a period of two thousand three hundred years since their people began to dwell at Tyre",
+   "anchor": "Book II.44",
+   "part": 6
+  },
+  {
+   "q": "What two pillars did Herodotus see in the temple at Tyre?",
+   "choices": [
+    "One of ivory and one of ebony",
+    "Two of cedar wood from Lebanon",
+    "One of bronze and one of iron",
+    "One of pure gold and the other of an emerald stone of such size as to shine by night"
+   ],
+   "answer": 3,
+   "explain": "He describes what he saw — 'I saw that it was richly furnished' — before he reports what the priests said: seeing first, hearsay second.",
+   "quote": "the one of pure gold and the other of an emerald stone of such size as to shine by night",
+   "anchor": "Book II.44",
+   "part": 6
+  },
+  {
+   "q": "What happens, according to Herodotus, when a fire breaks out in an Egyptian house?",
+   "choices": [
+    "The cats are shut in until the fire is out",
+    "The Egyptians stand by to guard the cats, letting the house burn, for the cats seem divinely possessed and leap into the flame",
+    "The priests pour Nile water on the flames",
+    "The cats are carried to the temple of Bubastis"
+   ],
+   "answer": 1,
+   "explain": "The Egyptians care more for rescuing the cats than for quenching the fire, and count it a great calamity when a cat is burnt.",
+   "quote": "Moreover when a fire occurs, the cats seem to be divinely possessed",
+   "anchor": "Book II.66",
+   "part": 6
+  },
+  {
+   "q": "What is done with cats when they die?",
+   "choices": [
+    "They are carried away to sacred buildings in the city of Bubastis, where after being embalmed they are buried",
+    "They are thrown into the Nile",
+    "They are burnt on the house altar",
+    "They are buried under the threshold"
+   ],
+   "answer": 0,
+   "explain": "All dead cats in Egypt go to Bubastis for embalmed burial — one of many signs that sacredness in Egypt is organised by city and cult.",
+   "quote": "carried away to sacred buildings in the city of Bubastis, where after being embalmed they are buried",
+   "anchor": "Book II.67",
+   "part": 6
+  },
+  {
+   "q": "Where are the bodies of dead hawks and ibises carried for burial?",
+   "choices": [
+    "Both to Bubastis with the cats",
+    "Both to the temple of Ptah at Memphis",
+    "The hawks to Buto and the ibises to Hermopolis",
+    "They are left in the marshes where they died"
+   ],
+   "answer": 2,
+   "explain": "Herodotus maps the sacred geography precisely: each creature has its appointed city of burial.",
+   "quote": "The shrew-mice however and the hawks they carry away to the city of Buto, and the ibises to Hermopolis",
+   "anchor": "Book II.67",
+   "part": 6
+  },
+  {
+   "q": "How do the people about Thebes and the lake of Moiris treat the crocodile?",
+   "choices": [
+    "They hunt it for its skin",
+    "They hold crocodiles to be most sacred, and keep one tame crocodile with ornaments of molten stone and gold in its ears",
+    "They eat it at festivals",
+    "They fear it too much to approach the water"
+   ],
+   "answer": 1,
+   "explain": "The chosen crocodile is fed appointed food and sacrifices, and buried in a sacred tomb when it dies.",
+   "quote": "those however who dwell about Thebes and about the lake of Moiris hold them to be most sacred",
+   "anchor": "Book II.69",
+   "part": 6
+  },
+  {
+   "q": "How do the people about Elephantine treat the same animal?",
+   "choices": [
+    "They keep one tame, like the Thebans",
+    "They pay a fine for killing one",
+    "They worship it under another name",
+    "They even eat them, not holding them to be sacred"
+   ],
+   "answer": 3,
+   "explain": "Herodotus loves the contrast: the same creature is a god in one district and dinner in another — sacredness is local, not natural.",
+   "quote": "but those who dwell about the city of Elephantine even eat them, not holding them to be sacred",
+   "anchor": "Book II.69",
+   "part": 6
+  },
+  {
+   "q": "What does Herodotus say about his own knowledge of the phoenix?",
+   "choices": [
+    "He saw one brought to Heliopolis in chains",
+    "He disbelieves that the bird exists at all",
+    "He saw its nest in the Arabian desert",
+    "He did not himself see it except in painting, and it comes very rarely, at intervals of five hundred years"
+   ],
+   "answer": 3,
+   "explain": "He reports the Heliopolitans' story of the phoenix carrying its parent in myrrh, but marks clearly the limit of what he has seen.",
+   "quote": "There is also another sacred bird called the phoenix which I did not myself see except in painting",
+   "anchor": "Book II.73",
+   "part": 6
+  },
+  {
+   "q": "For which Egyptians is the river-horse sacred, and for which not?",
+   "choices": [
+    "Sacred at Thebes, eaten at Elephantine",
+    "Sacred in the district of Papremis, but for the other Egyptians he is not sacred",
+    "Sacred everywhere in Egypt",
+    "Sacred only in the marshes of the Delta"
+   ],
+   "answer": 1,
+   "explain": "Again the district decides: the hippopotamus is a sacred animal at Papremis and an ordinary one elsewhere.",
+   "quote": "The river-horse is sacred in the district of Papremis, but for the other Egyptians he is not sacred",
+   "anchor": "Book II.71",
+   "part": 6
+  },
+  {
+   "q": "For what is the city of Anthylla especially assigned?",
+   "choices": [
+    "To supply the king's table with fish",
+    "To the priests of Isis for their linen",
+    "To the wife of him who reigns over Egypt, to supply her with sandals",
+    "To the royal shipwrights for timber"
+   ],
+   "answer": 2,
+   "explain": "Anthylla's revenues are the queen's shoe-money — a small, precise detail of the Persian-period administration Herodotus picked up in Egypt.",
+   "quote": "especially assigned to the wife of him who reigns over Egypt, to supply her with sandals",
+   "anchor": "Book II.98",
+   "part": 6
+  },
+  {
+   "q": "What ornaments does Herodotus say are put on the tame crocodile?",
+   "choices": [
+    "Hanging ornaments of molten stone and of gold in its ears, and anklets round its front feet",
+    "A collar of silver bells",
+    "A crown shaped like the sun's disc",
+    "Paint upon its back in the colours of the god"
+   ],
+   "answer": 0,
+   "explain": "The detail — earrings and anklets for a crocodile — is the kind of thing Herodotus' Egyptian informants delighted in, and he in recording.",
+   "quote": "they put hanging ornaments of molten stone and of gold into the ears of these and anklets round the front feet",
+   "anchor": "Book II.69",
+   "part": 6
+  },
+  {
+   "q": "What does Herodotus announce at the start of the Egyptian king-history?",
+   "choices": [
+    "That from this point he will rely on the Hellenes' poems",
+    "That the priests refused to tell him anything more",
+    "That hitherto his own observation and judgment and inquiry vouch for what he has said, but from here he tells Egypt's history as he heard it",
+    "That he will now write only of kings he has verified"
+   ],
+   "answer": 2,
+   "explain": "Section 99 is the great methodological signpost of Book II: autopsy and judgment behind him, reported tradition ahead — and he says so openly.",
+   "quote": "Hitherto my own observation and judgment and inquiry are the vouchers for that which I have said",
+   "anchor": "Book II.99",
+   "part": 7
+  },
+  {
+   "q": "From what did the priests enumerate to Herodotus the names of three hundred and thirty kings?",
+   "choices": [
+    "From a papyrus roll",
+    "From the walls of the Labyrinth",
+    "From the inscriptions on the pyramids",
+    "From the registers of the temple of Ptah"
+   ],
+   "answer": 0,
+   "explain": "After Menes, the first king, the priests read him 330 names from a papyrus — in all those generations, he notes, there was no god in human form.",
+   "quote": "the priests enumerated to me from a papyrus roll the names of other kings, three hundred and thirty in number",
+   "anchor": "Book II.100",
+   "part": 7
+  },
+  {
+   "q": "What did Sesostris set up in the lands of those who had fought valiantly for their freedom?",
+   "choices": [
+    "Temples to his own god",
+    "Colonies of Egyptian soldiers",
+    "Images of himself on horseback",
+    "Pillars telling by inscriptions his own name and his country's, and how he had subdued them by his power"
+   ],
+   "answer": 3,
+   "explain": "Herodotus had himself seen such pillars still standing in Syria and Ionia — the monuments are his evidence for the scale of Sesostris' conquests.",
+   "quote": "in their lands he set up pillars which told by inscriptions his own name and the name of his country",
+   "anchor": "Book II.102",
+   "part": 7
+  },
+  {
+   "q": "What extra mark did Sesostris put on the pillars of peoples whose cities he took without fighting or with ease?",
+   "choices": [
+    "The figure of a broken bow",
+    "The hidden parts of a woman, signifying that the people were cowards and effeminate",
+    "A chain drawn through a ring",
+    "The image of a fleeing deer"
+   ],
+   "answer": 1,
+   "explain": "The insult was meant to be read forever: the pillar itself shamed the conquered for not fighting.",
+   "quote": "desiring to signify by this that the people were cowards and effeminate",
+   "anchor": "Book II.102",
+   "part": 7
+  },
+  {
+   "q": "Where did Sesostris first of all set out with ships of war, according to the priests?",
+   "choices": [
+    "From the Arabian gulf, subduing those who dwelt by the shores of the Erythraian Sea",
+    "From the Nile Delta against Cyprus",
+    "From Tyre against the Phenicians",
+    "From the Aegean against Thrace"
+   ],
+   "answer": 0,
+   "explain": "The priests' Sesostris begins as a sea-king in the Red Sea, and only afterwards marches overland through Asia to Europe.",
+   "quote": "first of all set out with ships of war from the Arabian gulf",
+   "anchor": "Book II.102",
+   "part": 7
+  },
+  {
+   "q": "In the priests' history, who succeeded to the throne in the story of Helen's stay in Egypt?",
+   "choices": [
+    "Sesostris",
+    "Rhampsinitos",
+    "A man of Memphis whose name in the tongue of the Hellenes was Proteus",
+    "Pheros the blind king"
+   ],
+   "answer": 2,
+   "explain": "Proteus is the just king who, in the Egyptian version, kept Helen safe in Egypt while Paris carried only a phantom to Troy.",
+   "quote": "there succeeded to the throne a man of Memphis, whose name in the tongue of the Hellenes was Proteus",
+   "anchor": "Book II.112",
+   "part": 7
+  },
+  {
+   "q": "What does Herodotus conjecture about the temple of the 'foreign Aphrodite' in Proteus' enclosure?",
+   "choices": [
+    "That it was built by the Phenicians",
+    "That it is a temple of Helen the daughter of Tyndareus, since Helen dwelt with Proteus",
+    "That it belongs to the Egyptian Hathor",
+    "That Paris built it in Helen's honour"
+   ],
+   "answer": 1,
+   "explain": "He marks the reasoning as his own — 'which temple I conjecture' — weighing the name 'foreign' and the tale of Helen's stay.",
+   "quote": "which temple I conjecture to be one of Helen the daughter of Tyndareus",
+   "anchor": "Book II.112",
+   "part": 7
+  },
+  {
+   "q": "What did the builder of Rhampsinitos' treasury tell his two sons on his deathbed?",
+   "choices": [
+    "Where he had buried his own savings",
+    "To confess the theft to the king",
+    "To leave Egypt before the king died",
+    "Everything about the taking out of the stone, with the measurements, so they would be stewards of the king's treasury"
+   ],
+   "answer": 3,
+   "explain": "The builder had left one stone in the wall that could be lifted from outside; his sons inherited the secret and plundered the king at will.",
+   "quote": "saying that if they paid heed to this matter they would be stewards of the king's treasury",
+   "anchor": "Book II.121",
+   "part": 7
+  },
+  {
+   "q": "What does the inscription on the pyramid of Cheops record, according to Herodotus?",
+   "choices": [
+    "The names of the workmen's villages",
+    "The height of the Nile in each year of building",
+    "A curse on any who should open it",
+    "How much was spent on radishes and onions and leeks for the workmen"
+   ],
+   "answer": 3,
+   "explain": "The interpreter read him the figure: sixteen hundred talents of silver spent on vegetables alone for the workforce.",
+   "quote": "On the pyramid it is declared in Egyptian writing how much was spent on radishes and onions and leeks for the workmen",
+   "anchor": "Book II.125",
+   "part": 7
+  },
+  {
+   "q": "How does Herodotus hedge the figure of sixteen hundred talents for the workmen's provisions?",
+   "choices": [
+    "He says the priests swore an oath to it",
+    "He adds, if he rightly remembers what the interpreter said in reading the inscription to him",
+    "He says the number was carved twice",
+    "He refuses to give the number at all"
+   ],
+   "answer": 1,
+   "explain": "A characteristic caution: the chain is inscription, interpreter, memory — and he flags the weakest link himself.",
+   "quote": "if I rightly remember that which the interpreter said in reading to me this inscription",
+   "anchor": "Book II.125",
+   "part": 7
+  },
+  {
+   "q": "How does Herodotus describe the pyramid left by Mycerinus compared with his father's?",
+   "choices": [
+    "Larger, and built wholly of granite",
+    "Of the same size, but never finished",
+    "Much smaller than his father's, measuring on each side three hundred feet lacking twenty, built of Ethiopian stone up to half the height",
+    "Built of brick, like the pyramid of Asychis"
+   ],
+   "answer": 2,
+   "explain": "Mycerinus, the just son of the harsh Cheops, left the smallest of the three great pyramids — and, the priests said, ruled Egypt with mildness.",
+   "quote": "much smaller than that of his father, of a square shape and measuring on each side three hundred feet lacking twenty",
+   "anchor": "Book II.134",
+   "part": 7
+  },
+  {
+   "q": "Who reigned after the king whose pyramid Herodotus has just described, in the priests' account of the later kings?",
+   "choices": [
+    "After him reigned a blind man of the city of Anysis, whose name was Anysis",
+    "Anysis the blind man was still far in the future",
+    "Sabacos the Ethiopian took the throne at once",
+    "The priests said the line of kings ended"
+   ],
+   "answer": 0,
+   "explain": "In Anysis' reign the Ethiopians invaded under Sabacos, and the blind king hid in the marshes for fifty years.",
+   "quote": "after him reigned a blind man of the city of Anysis, whose name was Anysis",
+   "anchor": "Book II.137",
+   "part": 7
+  },
+  {
+   "q": "How is the temple of Artemis at Bubastis set, in Herodotus' description?",
+   "choices": [
+    "On a hill above the city, reached by a stair",
+    "In the middle of the royal palace",
+    "Except the entrance it is completely surrounded by water, for channels come in from the Nile",
+    "Underground, in a cavern of the desert"
+   ],
+   "answer": 2,
+   "explain": "The island sanctuary, ringed by tree-shaded canals a hundred feet broad, is one of the set-piece descriptions of Book II.",
+   "quote": "Except the entrance it is completely surrounded by water",
+   "anchor": "Book II.138",
+   "part": 8
+  },
+  {
+   "q": "Why did Sabacos the Ethiopian leave Egypt of his own accord, according to the Egyptians?",
+   "choices": [
+    "He fled because of a dream in which a man counselled him to gather all the priests of Egypt and cut them asunder in the midst",
+    "He was defeated by the Assyrians",
+    "His army mutinied for pay",
+    "The Nile failed for three years"
+   ],
+   "answer": 0,
+   "explain": "Fearing to do the impious deed of the dream — or suffer for refusing — he withdrew after fifty years of rule.",
+   "quote": "counselled him to gather together all the priests of Egypt and cut them asunder in the midst",
+   "anchor": "Book II.139",
+   "part": 8
+  },
+  {
+   "q": "What happened to Sennacherib's Assyrian army when it marched on Egypt in Sethos' reign?",
+   "choices": [
+    "It was destroyed by a plague of locusts",
+    "The Nile rose and drowned their camp",
+    "The priests bought them off with gold",
+    "Field-mice swarmed by night upon the enemy and ate up their quivers and bows and the handles of their shields, so they fled defenceless"
+   ],
+   "answer": 3,
+   "explain": "Herodotus saw the stone image of Sethos in the temple of Hephaistos holding a mouse — the priests' memorial of the deliverance.",
+   "quote": "there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows",
+   "anchor": "Book II.141",
+   "part": 8
+  },
+  {
+   "q": "What marvel did the priests attach to their reckoning of eleven thousand three hundred and forty years of kings?",
+   "choices": [
+    "That no king had ever died in battle",
+    "That in this time the sun had moved four times from his accustomed place of rising",
+    "That the Nile had changed its course twice",
+    "That Egypt had never been conquered"
+   ],
+   "answer": 1,
+   "explain": "Twice the sun rose where it now sets, and twice set where it now rises — yet, they said, nothing in Egypt changed because of it.",
+   "quote": "the sun had moved four times from his accustomed place of rising",
+   "anchor": "Book II.142",
+   "part": 8
+  },
+  {
+   "q": "How did the priests at Thebes answer Hecataios, who traced his descent to a god in the sixteenth generation?",
+   "choices": [
+    "They showed him three hundred and forty-five statues, each one being surnamed piromis, son of a piromis — mortal men throughout",
+    "They admitted his claim and gave him a seat of honour",
+    "They showed him the god's own statue",
+    "They refused to speak with him"
+   ],
+   "answer": 0,
+   "explain": "Herodotus saw the same wooden statues: 345 generations of mortal priests, with no god among them — a quiet demolition of Greek genealogies.",
+   "quote": "until they had declared this of the whole three hundred and forty-five statues, each one being surnamed piromis",
+   "anchor": "Book II.143",
+   "part": 8
+  },
+  {
+   "q": "What did the twelve kings of Egypt build together after their division of the land?",
+   "choices": [
+    "The canal to the Erythraian Sea",
+    "The temple of Bubastis",
+    "A labyrinth a little above the lake of Moiris, near the City of Crocodiles",
+    "The colossi of Memnon"
+   ],
+   "answer": 2,
+   "explain": "Herodotus, who saw the Labyrinth himself, judged all Greek buildings and great works together inferior in labour and expense to it.",
+   "quote": "they caused to be made a labyrinth, situated a little above the lake of Moiris",
+   "anchor": "Book II.148",
+   "part": 8
+  },
+  {
+   "q": "How does Herodotus rate the Labyrinth against the great works of the Hellenes?",
+   "choices": [
+    "As fine, but smaller than the temple at Ephesos",
+    "If all the buildings and great works of the Hellenes were put together, they would prove inferior in labour and expense to this labyrinth",
+    "As a poor copy of the palace at Knossos",
+    "As equal to the temple at Samos alone"
+   ],
+   "answer": 1,
+   "explain": "The comparison is his own judgment from autopsy — he went through the upper chambers, though the Egyptians would not show him the lower.",
+   "quote": "they would prove to be inferior in labour and expense to this labyrinth",
+   "anchor": "Book II.148",
+   "part": 8
+  },
+  {
+   "q": "Who was the first to attempt the canal leading to the Erythraian Sea, and who completed it?",
+   "choices": [
+    "Psammetichos attempted it, and Amasis completed it",
+    "Sesostris attempted it, and Necos completed it",
+    "Dareios attempted it, and Xerxes completed it",
+    "Necos attempted it, and Dareios the Persian afterwards completed it"
+   ],
+   "answer": 3,
+   "explain": "Necos stopped when an oracle warned him he was working for the Barbarian; 120,000 Egyptians, Herodotus says, perished in his digging.",
+   "quote": "This man was the first who attempted the channel leading to the Erythraian Sea, which Dareios the Persian afterwards completed",
+   "anchor": "Book II.158",
+   "part": 8
+  },
+  {
+   "q": "How broad was Necos' canal dug, according to Herodotus?",
+   "choices": [
+    "Wide enough for one trireme",
+    "A hundred feet broad like the canals of Bubastis",
+    "Too narrow for warships, fit only for barges",
+    "So dug that two triremes could go side by side driven by oars"
+   ],
+   "answer": 3,
+   "explain": "Its length was a voyage of four days, from the Nile above Bubastis to the Red Sea near Patumos.",
+   "quote": "in breadth it was so dug that two triremes could go side by side driven by oars",
+   "anchor": "Book II.158",
+   "part": 8
+  },
+  {
+   "q": "What does Herodotus say of the Ionians and Carians whom Psammetichos settled in Egypt?",
+   "choices": [
+    "They were expelled by Amasis within a year",
+    "They occupied their portions of land for a long time, a little below Bubastis on the Pelusian mouth of the Nile",
+    "They became priests of the Egyptian gods",
+    "They founded the city of Naukratis at once"
+   ],
+   "answer": 1,
+   "explain": "These bronze-armed mercenaries were the first foreigners settled in Egypt — and, Herodotus notes, the beginning of Greek knowledge of Egyptian history.",
+   "quote": "Now the Ionians and Carians occupied these portions of land for a long time",
+   "anchor": "Book II.154",
+   "part": 8
+  },
+  {
+   "q": "What does Herodotus give as the Egyptian names of Greek gods in the Bubastis passage?",
+   "choices": [
+    "Apollo is Seth, Demeter is Nephthys, Artemis is Bastet",
+    "Apollo is Ra, Demeter is Nut, Artemis is Sekhmet",
+    "Apollo is Oros, Demeter is Isis, and Artemis is Bubastis",
+    "He gives no Egyptian names"
+   ],
+   "answer": 2,
+   "explain": "The identifications underpin his larger claim in Book II: that the names of nearly all the gods came to Greece from Egypt.",
+   "quote": "in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis",
+   "anchor": "Book II.156",
+   "part": 8
+  },
+  {
+   "q": "What does Herodotus say of Egypt in the reign of Amasis?",
+   "choices": [
+    "That it became more prosperous than at any other time, and its inhabited towns numbered in all twenty thousand",
+    "That it declined under Persian pressure",
+    "That half its towns were deserted by plague",
+    "That the Nile failed seven years running"
+   ],
+   "answer": 0,
+   "explain": "Amasis the philhellene is Book II's closing portrait of Egyptian good fortune — on the eve of the Persian conquest that opens Book III.",
+   "quote": "that at this time the inhabited towns in it numbered in all twenty thousand",
+   "anchor": "Book II.177",
+   "part": 8
+  },
+  {
+   "q": "Against whom was Cambyses making his march at the opening of Book III?",
+   "choices": [
+    "Against the Scythians beyond the Araxes",
+    "Against the Babylonians in revolt",
+    "Against this Amasis, taking with him Hellenes also, both Ionians and Aiolians",
+    "Against Polycrates of Samos"
+   ],
+   "answer": 2,
+   "explain": "The cause, Herodotus says, was the quarrel over Amasis' daughter — Cambyses asked for her, and Amasis sent another man's daughter instead.",
+   "quote": "Against this Amasis then Cambyses the son of Cyrus was making his march",
+   "anchor": "Book III.1",
+   "part": 9
+  },
+  {
+   "q": "Which story in this part does Herodotus say outright that he does not believe?",
+   "choices": [
+    "The story that Cambyses was the son of an Egyptian woman — 'which for my part I do not believe'",
+    "The story of Phanes' flight",
+    "The story of the rain at Thebes",
+    "The story of Polycrates' ring"
+   ],
+   "answer": 0,
+   "explain": "The tale that Cassandane was slighted for Nitetis would make Cambyses a bastard avenging his mother; Herodotus rejects it, since Cambyses was Cassandane's son.",
+   "quote": "and the following story is also told, which for my part I do not believe",
+   "anchor": "Book III.3",
+   "part": 9
+  },
+  {
+   "q": "Who was Phanes, and what did he do?",
+   "choices": [
+    "An Egyptian priest who betrayed the temple treasury",
+    "A Persian spy planted in Amasis' court",
+    "The admiral of the Egyptian fleet",
+    "A man of Halicarnassos among Amasis' mercenaries, capable in judgment and valiant in war, who fled Egypt to come to speech with Cambyses"
+   ],
+   "answer": 3,
+   "explain": "Phanes knew all the affairs of Egypt and showed Cambyses the way through the desert — Amasis thought his capture worth a trireme and his most trusted eunuch.",
+   "quote": "fled away from Egypt in a ship, desiring to come to speech with Cambyses",
+   "anchor": "Book III.4",
+   "part": 9
+  },
+  {
+   "q": "How did Cambyses make trial of the spirit of Psammenitos after the fall of Memphis?",
+   "choices": [
+    "He made him watch his city's temples burn",
+    "He arrayed the king's daughter in the clothing of a slave and sent her forth with a pitcher to fetch water, past her father",
+    "He forced him to drink from his son's skull",
+    "He set him to serve at the victory feast"
+   ],
+   "answer": 1,
+   "explain": "Psammenitos bowed his head at his daughter's shame and his son's execution, but wept for an old companion fallen into beggary — the answer that moved Cambyses.",
+   "quote": "having arrayed his daughter in the clothing of a slave, he sent her forth with a pitcher to fetch water",
+   "anchor": "Book III.14",
+   "part": 9
+  },
+  {
+   "q": "What did Cambyses do when the priests brought Apis before him?",
+   "choices": [
+    "He drew his dagger and stabbed the calf in the thigh, laughing at the Egyptians' god",
+    "He sacrificed to the god with Egyptian rites",
+    "He ordered the priests to be flogged and the god honoured",
+    "He sent the calf to Persia as a wonder"
+   ],
+   "answer": 0,
+   "explain": "The Egyptians said the calf died of the wound, and that this sacrilege was where Cambyses' madness began — he had been not quite sound in his mind even before.",
+   "quote": "he bade the priests bring Apis away into his presence",
+   "anchor": "Book III.29",
+   "part": 9
+  },
+  {
+   "q": "What befell the force Cambyses sent against the Ammonians?",
+   "choices": [
+    "It reached the oasis and sacked it",
+    "It was defeated by the Ethiopians",
+    "Setting out from Thebes, it was overwhelmed on the march by a great sandstorm and disappeared",
+    "It turned back for want of water"
+   ],
+   "answer": 2,
+   "explain": "Herodotus tells it from the Ammonians themselves: a south wind raised piles of sand over the army as it ate its midday meal, and it was never seen again.",
+   "quote": "those of the Persians who had been sent to march against the Ammonians set forth from Thebes",
+   "anchor": "Book III.26",
+   "part": 9
+  },
+  {
+   "q": "What fearful deed did Cambyses' Ethiopian expedition do when its provisions failed in the desert?",
+   "choices": [
+    "They ate their pack animals and then the grass",
+    "Out of each company of ten they selected by lot one of themselves and devoured him",
+    "They drank the blood of their horses",
+    "They surrendered to the Ethiopians"
+   ],
+   "answer": 1,
+   "explain": "Hearing of the cannibalism by lot, Cambyses was alarmed and abandoned the Ethiopian expedition, retreating to Thebes with his army much diminished.",
+   "quote": "out of each company of ten they selected by lot one of themselves and devoured him",
+   "anchor": "Book III.25",
+   "part": 9
+  },
+  {
+   "q": "What is the Table of the Sun, which Cambyses' spies were sent to see?",
+   "choices": [
+    "A golden altar in the Ethiopian king's palace",
+    "A stone carved with the sun's course",
+    "A feast held once a year at the solstice",
+    "A meadow in the suburb of the city full of flesh-meat boiled of all four-footed creatures"
+   ],
+   "answer": 3,
+   "explain": "The Ethiopians said the earth itself produced the meat overnight; the spies found the meadow as described — and a king who saw through their embassy at once.",
+   "quote": "there is a meadow in the suburb of their city full of flesh-meat boiled of all four-footed creatures",
+   "anchor": "Book III.18",
+   "part": 9
+  },
+  {
+   "q": "What did Polycrates do with his signet-ring, and why?",
+   "choices": [
+    "He gave it to Amasis as a pledge of friendship",
+    "He buried it under his palace floor",
+    "He sent it to the oracle at Branchidai",
+    "Warned by Amasis' letter to throw away what he valued most, he sailed out and threw his emerald signet-ring into the sea"
+   ],
+   "answer": 3,
+   "explain": "Amasis had written that unbroken good fortune frightened him; Polycrates chose his most precious possession — the work of Theodoros of Samos — for the sacrifice.",
+   "quote": "he took off the signet-ring, and in the sight of all who were with him in the ship he threw it into the sea",
+   "anchor": "Book III.41",
+   "part": 9
+  },
+  {
+   "q": "How did the ring come back to Polycrates?",
+   "choices": [
+    "A diver found it on the sea floor",
+    "His servants, cutting up a great fish presented by a fisherman, found in its belly the signet-ring of Polycrates",
+    "It was washed ashore at Samos",
+    "The fisherman confessed he had kept it"
+   ],
+   "answer": 1,
+   "explain": "When Amasis heard of the return, he renounced the friendship: a man so favoured by fortune, he judged, could not escape a terrible end, and he would not grieve for an ally.",
+   "quote": "the servants as they were cutting up the fish found in its belly the signet-ring of Polycrates",
+   "anchor": "Book III.42",
+   "part": 9
+  },
+  {
+   "q": "Whom did Cambyses send to Persia, and with what command?",
+   "choices": [
+    "Harpagos, to bring the Magi to Egypt",
+    "Otanes, to summon the seven conspirators",
+    "Prexaspes, the man he trusted most of all the Persians, with command to slay his brother Smerdis",
+    "His cup-bearer, to poison Smerdis' wine"
+   ],
+   "answer": 2,
+   "explain": "A dream had shown Smerdis sitting on the royal throne with his head touching the sky; Cambyses acted on it in secret, and the secret made the Magus' usurpation possible.",
+   "quote": "he sent Prexaspes to Persia, the man whom of all the Persians he trusted most, with command to slay him",
+   "anchor": "Book III.30",
+   "part": 9
+  },
+  {
+   "q": "What question did Cambyses put to Prexaspes, and what proof did he then demand of his own sanity?",
+   "choices": [
+    "He asked what kind of man the Persians esteemed him to be; told they said he was overmuch given to wine, he shot Prexaspes' son through the heart to show his hand was steady",
+    "He asked what the Egyptians said of him, and shot an arrow at Apis",
+    "He asked whether the Persians feared him, and wrestled the strongest of them",
+    "He asked for a report on Smerdis, and recited his own deeds"
+   ],
+   "answer": 0,
+   "explain": "'If I hit him in the middle of the heart, the Persians speak falsely; if I miss, they say true.' The boy fell dead without a struggle, and the heart was found pierced.",
+   "quote": "Prexaspes, what kind of a man do the Persians esteem me to be",
+   "anchor": "Book III.34-35",
+   "part": 9
+  },
+  {
+   "q": "What proclamation did Periander at last make about his son Lycophron?",
+   "choices": [
+    "That Lycophron should be exiled to Corcyra for ten years",
+    "That no Corinthian should sell him food",
+    "That whoever received him into their houses or conversed with him should pay a fine to Apollo",
+    "That his name should be cut from the royal lists"
+   ],
+   "answer": 2,
+   "explain": "The quarrel began when Lycophron learned from his sister how his mother Melitta had died; Periander's ban drove him from house to house in Corinth.",
+   "quote": "whosoever should either receive him into their houses or converse with him should be bound to pay a fine",
+   "anchor": "Book III.52",
+   "part": 10
+  },
+  {
+   "q": "How was Cambyses himself fatally wounded as he mounted his horse in Syria?",
+   "choices": [
+    "The cap of his sword-sheath fell off, and the bare sword struck his thigh",
+    "An Egyptian assassin struck him",
+    "His horse threw him against a wall",
+    "A scorpion stung him in the camp"
+   ],
+   "answer": 0,
+   "explain": "The wound was in the very place where he had stabbed Apis — Herodotus lets the symmetry speak, and Cambyses himself read the oracle of Buto in it.",
+   "quote": "as he leapt upon his horse, the cap of his sword-sheath fell off, and the sword being left bare struck his thigh",
+   "anchor": "Book III.64",
+   "part": 10
+  },
+  {
+   "q": "How does Herodotus close his account of Cambyses' life?",
+   "choices": [
+    "He left three sons to dispute the throne",
+    "He was buried beside Cyrus at Pasargadai",
+    "He died in Babylon on the march home",
+    "He had reigned in all seven years and five months, and was absolutely childless"
+   ],
+   "answer": 3,
+   "explain": "With no child of his body, and his brother secretly dead, the throne lay open to the Magus who resembled Smerdis.",
+   "quote": "having reigned in all seven years and five months, and being absolutely childless both of male and female offspring",
+   "anchor": "Book III.66",
+   "part": 10
+  },
+  {
+   "q": "What did the seven Persians resolve to do about the kingdom before they struck down the Magians?",
+   "choices": [
+    "To draw lots among their sons",
+    "That the man whose horse should first neigh at sunrise, when they were mounted, should have the kingdom",
+    "To restore the line of Cyrus by adoption",
+    "To divide the empire into seven parts"
+   ],
+   "answer": 1,
+   "explain": "They also bound the future king to marry only within the seven families, and to come from their number — Darius' groom Oibares then made sure of the neighing.",
+   "quote": "that the man whose horse should first neigh at sunrise in the suburb of the city",
+   "anchor": "Book III.84",
+   "part": 10
+  },
+  {
+   "q": "What condition about the king's marriages did the seven lay down?",
+   "choices": [
+    "That it should not be lawful for the king to marry from any other family, but only from those of the men who had made the insurrection with him",
+    "That the king should marry a Mede every seventh year",
+    "That the king should marry the daughter of Otanes",
+    "That the king should take no wife until his fifth year"
+   ],
+   "answer": 0,
+   "explain": "The settlement kept the kingship inside the circle of the liberators; Otanes alone stood apart, winning for his house freedom from rule in return.",
+   "quote": "it should not be lawful for the king to marry from any other family",
+   "anchor": "Book III.84",
+   "part": 10
+  },
+  {
+   "q": "What did Darius urge when the seven hesitated over attacking the Magians at once?",
+   "choices": [
+    "To wait for the festival of Mithra",
+    "To send Prexaspes to test the king first",
+    "They resolved forthwith to lay hands upon the Magians and not to delay — Darius swearing that if a day passed he would himself denounce them",
+    "To raise the provinces before striking"
+   ],
+   "answer": 2,
+   "explain": "'If the present day is let go by, I will myself be the informer': Darius' threat forced the pace, and the seven went straight to the palace.",
+   "quote": "when they had resolved forthwith to lay hands upon the Magians and not to delay",
+   "anchor": "Book III.71",
+   "part": 10
+  },
+  {
+   "q": "In the debate on the constitutions, what did Otanes propose?",
+   "choices": [
+    "That ten men should rule as an oligarchy of the best",
+    "That they let monarchy go and increase the power of the multitude",
+    "That Darius should be king with a council",
+    "That the Persians should return to their old customs"
+   ],
+   "answer": 1,
+   "explain": "Otanes argued that a monarch's unchecked power breeds hubris and envy, and praised rule by the multitude under the fairest of names, equality before the law.",
+   "quote": "I therefore give as my opinion that we let monarchy go and increase the power of the multitude",
+   "anchor": "Book III.80",
+   "part": 10
+  },
+  {
+   "q": "What fault does the debate find in oligarchy?",
+   "choices": [
+    "That the few are always cowards in war",
+    "That oligarchs always sell the state to foreigners",
+    "That the few cannot keep accounts",
+    "That many, while practising virtue with regard to the commonwealth, have strong private enmities arising among themselves, from which come factions and bloodshed"
+   ],
+   "answer": 3,
+   "explain": "In Darius' speech the argument runs full circle: oligarchy's feuds end in monarchy, democracy's corruption ends in a champion — so monarchy is where Persia began and ends.",
+   "quote": "while practising virtue with regard to the commonwealth, have strong private enmities arising among themselves",
+   "anchor": "Book III.82",
+   "part": 10
+  },
+  {
+   "q": "What is Darius' closing question in the debate, and what does he conclude from it?",
+   "choices": [
+    "'Who is fittest to rule?' — the assembly should choose yearly",
+    "'What did our fathers do?' — they had no kings at all",
+    "'Who will guard the treasury?' — therefore the few must rule",
+    "'Whence arose the liberty which we possess, and who gave it to us?' — it was one man's gift, so they should preserve that form of rule"
+   ],
+   "answer": 3,
+   "explain": "Liberty came to Persia from one man, Cyrus; Darius joins the argument from history to the argument from custom, and the four of the seven vote with him.",
+   "quote": "whence arose the liberty which we possess, and who gave it to us?",
+   "anchor": "Book III.82",
+   "part": 10
+  },
+  {
+   "q": "What did Dareios say to his groom Oibares about the agreed sign for the kingship?",
+   "choices": [
+    "'Feed my horse barley tonight'",
+    "'We have resolved that the man whose horse first neighs at sunrise, when we are mounted, shall be king' — and Oibares contrived it by a mare",
+    "'If my horse does not neigh, kill it'",
+    "'Keep this secret from the other six'"
+   ],
+   "answer": 1,
+   "explain": "Oibares tethered the mare at the spot by night and led the stallion round her; at dawn the horse ran to the place and neighed — Herodotus also reports the ruder version of the trick.",
+   "quote": "the man whose horse first neighs at sunrise, when we are mounted upon our horses he shall be king",
+   "anchor": "Book III.85",
+   "part": 10
+  },
+  {
+   "q": "In Darius' tribute list, what came in from Egypt and the Libyans bordering on it?",
+   "choices": [
+    "Five hundred talents and the corn of the Nile",
+    "A thousand talents and two hundred horses",
+    "Seven hundred talents, without reckoning the money produced by the lake of Moiris, that is, from the fish",
+    "Three hundred talents and the revenues of Bubastis"
+   ],
+   "answer": 2,
+   "explain": "Book III's survey of the twenty satrapies is Herodotus' set-piece of imperial order — the new king organising what the debate had argued about in the abstract.",
+   "quote": "there came in seven hundred talents, without reckoning the money produced by the lake of Moiris, that is to say from the fish",
+   "anchor": "Book III.91",
+   "part": 10
+  },
+  {
+   "q": "Which Indians does Herodotus describe at the end of this survey of the peoples of the empire?",
+   "choices": [
+    "Some who dwell in the swamps of the river and feed upon raw fish, caught from boats made of cane",
+    "Those who eat their fathers when they die",
+    "Those who dig gold with the help of ants",
+    "Those who paint their bodies for war"
+   ],
+   "answer": 0,
+   "explain": "The tribute survey shades into ethnography at the empire's edges — Herodotus keeps sliding from revenue to customs, as he will with the gold-ants in the next part.",
+   "quote": "feed upon raw fish, which they catch by fishing from boats made of cane",
+   "anchor": "Book III.98",
+   "part": 10
+  },
+  {
+   "q": "Why does Herodotus decline to describe the camel's form at the head of this part?",
+   "choices": [
+    "Because the camel is sacred to the Arabians",
+    "Because he had never seen one",
+    "He does not describe it, since the Hellenes for whom he writes are already acquainted with it — he will tell only what is not commonly known",
+    "Because the Persians forbade it"
+   ],
+   "answer": 2,
+   "explain": "A small window into his method: the familiar is skipped, the unknown — the camel's extra thigh joints, unknown to most Greeks — is recorded.",
+   "quote": "I do not here describe it, since the Hellenes for whom I write are already acquainted with it",
+   "anchor": "Book III.103",
+   "part": 11
+  },
+  {
+   "q": "Why must the Indians who gather the gold-bearing sand get a start over the ants?",
+   "choices": [
+    "Because the ants are superior to every other creature in swiftness, and unless the Indians start while the ants are gathering, not one would escape",
+    "Because the sand melts in the sun",
+    "Because the Persians close the desert at noon",
+    "Because the camels tire quickly"
+   ],
+   "answer": 0,
+   "explain": "The ants, perceiving by smell, pursue at unmatched speed; the Indians ride their fastest camels — females fresh from their young — to keep the lead.",
+   "quote": "unless the Indians got a start in their course, while the ants were gathering together, not one of them would escape",
+   "anchor": "Book III.105",
+   "part": 11
+  },
+  {
+   "q": "At what time do the Indians go to fill their bags with the gold sand?",
+   "choices": [
+    "At midnight, while the ants sleep",
+    "At dawn, before the wind rises",
+    "In the rainy season",
+    "When the heat is greatest, for the heat causes the ants to disappear underground"
+   ],
+   "answer": 3,
+   "explain": "Herodotus notes that in India the sun is hottest in the morning, not at midday as elsewhere — the whole raid is timed to the ants' retreat from the heat.",
+   "quote": "for the heat causes the ants to disappear underground",
+   "anchor": "Book III.104",
+   "part": 11
+  },
+  {
+   "q": "What guards the frankincense trees of Arabia?",
+   "choices": [
+    "A tribe of Arabian bowmen",
+    "Winged serpents, small in size and of various colours, watching in great numbers about each tree",
+    "Sacred crocodiles in the streams",
+    "Nothing; the trees are common"
+   ],
+   "answer": 1,
+   "explain": "The serpents can be driven off only by the smoke of storax — the same kind, Herodotus says, as those which attempt to invade Egypt.",
+   "quote": "for these trees which produce frankincense are guarded by winged serpents",
+   "anchor": "Book III.107",
+   "part": 11
+  },
+  {
+   "q": "What does Herodotus say the Arabians report about these serpents?",
+   "choices": [
+    "That all the world would by this time have been filled with them, if their young were not destroyed as vipers' young are",
+    "That they live a thousand years",
+    "That they guard the gates of the dead",
+    "That they were once men"
+   ],
+   "answer": 0,
+   "explain": "He marks the source — 'the Arabians say' — before passing to his own reflection on why prey animals breed freely and noxious ones sparingly.",
+   "quote": "The Arabians say also that all the world would have been by this time filled with these serpents",
+   "anchor": "Book III.108",
+   "part": 11
+  },
+  {
+   "q": "What reflection of his own does Herodotus add about the breeding of animals?",
+   "choices": [
+    "That nature makes all things in pairs",
+    "That the gods care nothing for beasts",
+    "That Divine Providence has made all animals prolific which are of cowardly spirit and good for food, lest their race fail, and the bold and noxious to have small progeny",
+    "That serpents are the wisest of creatures"
+   ],
+   "answer": 2,
+   "explain": "One of the rare places where Herodotus philosophises in his own voice about the order of the world — providence as a balance of appetites.",
+   "quote": "has made all those animals prolific which are of cowardly spirit and good for food",
+   "anchor": "Book III.108",
+   "part": 11
+  },
+  {
+   "q": "Whom did the wife of Intaphrenes choose when Darius granted her the life of one of her kinsmen?",
+   "choices": [
+    "Her husband",
+    "Of them all, her brother",
+    "Her eldest son",
+    "Her father"
+   ],
+   "answer": 1,
+   "explain": "Darius, marvelling, sent to ask her reasoning — the answer so pleased him that he released her eldest son as well.",
+   "quote": "If in truth the king grants me the life of one, I choose of them all my brother",
+   "anchor": "Book III.119",
+   "part": 11
+  },
+  {
+   "q": "What was her reason for choosing her brother over her husband and children?",
+   "choices": [
+    "That her brother was the king's friend",
+    "That her husband had offended her",
+    "That the law of the Persians required it",
+    "That she might have another husband and other children if heaven willed, but another brother she could by no means have, her father and mother being no longer alive"
+   ],
+   "answer": 3,
+   "explain": "The reasoning is the same as Antigone's in Sophocles — Herodotus' version is set at Darius' court, among the families of the seven.",
+   "quote": "but another brother I could by no means have, seeing that my father and my mother are no longer alive",
+   "anchor": "Book III.119",
+   "part": 11
+  },
+  {
+   "q": "How was Darius injured on the hunting field, bringing Democedes into his service?",
+   "choices": [
+    "A lion mauled his arm",
+    "He fell from his chariot and broke his wrist",
+    "An arrow grazed his knee",
+    "Leaping off his horse he twisted his foot so violently that the ball of his ankle-joint was put out of the socket"
+   ],
+   "answer": 3,
+   "explain": "The Egyptian doctors made it worse by violence; Democedes, brought in fetters from Sardis, healed it with mild Hellenic remedies — and was loaded with gold.",
+   "quote": "it was twisted, as it seems, rather violently, for the ball of his ankle-joint was put out of the socket",
+   "anchor": "Book III.129",
+   "part": 11
+  },
+  {
+   "q": "What prodigy set Zopyros thinking that Babylon could be taken?",
+   "choices": [
+    "An eagle dropped a stone on the wall",
+    "One of the mules which served as bearers of provisions for him produced young",
+    "A river of Babylon ran dry",
+    "Lightning struck the temple of Bel"
+   ],
+   "answer": 1,
+   "explain": "A Babylonian on the wall had taunted the Persians that they would take the city when mules foaled; Zopyros had not believed the report until he saw the foal himself.",
+   "quote": "one of the mules which served as bearers of provisions for him produced young",
+   "anchor": "Book III.153",
+   "part": 11
+  },
+  {
+   "q": "Why did the mule's foaling convince Zopyros that Babylon could now be taken?",
+   "choices": [
+    "Because the priests of Bel had prophesied it",
+    "Because Darius had dreamed the same",
+    "Because he thought that both the man's taunt and his mule's foaling had come about by divine dispensation",
+    "Because mules were sacred to the Babylonians"
+   ],
+   "answer": 2,
+   "explain": "On that reading of the omen Zopyros cut off his own nose and ears and went over to Babylon as a pretended deserter — the most costly loyalty in the Histories.",
+   "quote": "for he thought that both the man had spoken and his mule had produced young by divine dispensation",
+   "anchor": "Book III.153",
+   "part": 11
+  },
+  {
+   "q": "What position did Democedes hold at Susa after he healed Dareios?",
+   "choices": [
+    "He had a very great house in Susa and had been made a table-companion of the king",
+    "He was sent back to Sardis in fetters",
+    "He was made chief of the Egyptian physicians",
+    "He was appointed satrap of Egypt"
+   ],
+   "answer": 0,
+   "explain": "Everything was his except the one thing he wanted — to go home to Croton; that longing drives his escape on the Persian spying expedition to Hellas.",
+   "quote": "Demokedes having healed king Dareios had a very great house in Susa, and had been made a table-companion of the king",
+   "anchor": "Book III.132",
+   "part": 11
+  },
+  {
+   "q": "What do the Scythians say about the age of their own nation?",
+   "choices": [
+    "That they are the oldest of all nations",
+    "That they have no beginning that men can know",
+    "That their nation is the youngest of all nations",
+    "That they are as old as the Egyptians"
+   ],
+   "answer": 2,
+   "explain": "From Targitaos to Darius' crossing, they reckon only a thousand years in all — Herodotus sets their claim beside the Egyptians' hundreds of centuries.",
+   "quote": "Now the Scythians say that their nation is the youngest of all nations",
+   "anchor": "Book IV.5",
+   "part": 12
+  },
+  {
+   "q": "Who was the first man in the Scythians' own account of their origin?",
+   "choices": [
+    "One named Targitaos, whose parents they say were Zeus and the daughter of the river Borysthenes",
+    "Heracles, driving the cattle of Geryon",
+    "Ares, who planted the first sword",
+    "Kolaxais the youngest son"
+   ],
+   "answer": 0,
+   "explain": "Herodotus reports the parentage and adds his own verdict in the same breath: 'though I do not believe it for my part, however they say...'",
+   "quote": "The first man who ever existed in this region, which then was desert, was one named Targitaos",
+   "anchor": "Book IV.5",
+   "part": 12
+  },
+  {
+   "q": "How does Herodotus mark his own judgment inside the Scythian origin story?",
+   "choices": [
+    "He ends the story with a prayer",
+    "He calls the priests of Scythia liars",
+    "He refuses to give the story at all",
+    "He says of Targitaos' parentage, 'though I do not believe it for my part, however they say'"
+   ],
+   "answer": 3,
+   "explain": "The formula recurs throughout the Histories: the tale is reported because it is told, and his disbelief is recorded beside it, not instead of it.",
+   "quote": "they say, though I do not believe it for my part",
+   "anchor": "Book IV.5",
+   "part": 12
+  },
+  {
+   "q": "Who were the three sons of Targitaos?",
+   "choices": [
+    "Targitaos, Borysthenes and Tanais",
+    "Lipoxais and Arpoxais and the youngest Colaxais",
+    "Arimaspos, Kolaxais and Skyles",
+    "Sauromates, Gelonos and Agathyrsos"
+   ],
+   "answer": 1,
+   "explain": "When the golden objects — plough, yoke, battle-axe and cup — fell burning from the sky, only the youngest could approach them, and from him come the royal Scythians.",
+   "quote": "of him were begotten three sons, Lipoxais and Arpoxais and the youngest Colaxais",
+   "anchor": "Book IV.5",
+   "part": 12
+  },
+  {
+   "q": "In Aristeas' poem, as Herodotus reports it, what lies beyond the Issedonians?",
+   "choices": [
+    "Arimaspians, a one-eyed race, and beyond these the gold-guarding griffins, and beyond them the Hyperboreans",
+    "The Hyperboreans and then the sea at once",
+    "The Massagetai and the river Araxes",
+    "Trackless desert for ten days' journey"
+   ],
+   "answer": 0,
+   "explain": "The chain of peoples, each warring on the next, is also Herodotus' explanation of how the Scythians were driven into the Kimmerians' land.",
+   "quote": "beyond the Issedonians dwelt Arimaspians, a one-eyed race, and beyond these the gold-guarding griffins",
+   "anchor": "Book IV.13",
+   "part": 12
+  },
+  {
+   "q": "To whom does Herodotus attribute the reports of one-eyed men and gold-guarding griffins in the far north?",
+   "choices": [
+    "To the Scythians themselves",
+    "To the poets of Athens",
+    "It is the Issedonians who report that there are there one-eyed men and gold-guarding griffins",
+    "To the priests of Egypt"
+   ],
+   "answer": 2,
+   "explain": "The attribution matters: the further the place, the more careful he is to name whose report it is — the Issedonians are his furthest named source.",
+   "quote": "it is the Issedonians who report that there are there one-eyed men and gold-guarding griffins",
+   "anchor": "Book IV.27",
+   "part": 12
+  },
+  {
+   "q": "How are the sacred offerings of the Hyperboreans carried toward Delos?",
+   "choices": [
+    "By Hyperborean maidens travelling the whole way",
+    "Bound up in wheat straw, passed from the Scythians to each neighbouring nation in succession westwards and then south",
+    "By sea, in sacred ships from the north",
+    "By the Arimaspians as far as the Ister"
+   ],
+   "answer": 1,
+   "explain": "The relay of offerings is Herodotus' evidence that the Hyperboreans are real enough to have a route — Dodona receives them first of all the Hellenes.",
+   "quote": "sacred offerings bound up in wheat straw are carried from the land of the Hyperboreans",
+   "anchor": "Book IV.33",
+   "part": 12
+  },
+  {
+   "q": "Why did the Hyperboreans take to sending their offerings by neighbours instead of by messengers of their own?",
+   "choices": [
+    "Because the Scythians forbade them passage",
+    "Because the offerings were too heavy",
+    "Because an oracle commanded silence",
+    "Because their messengers never returned, they bore the offerings to the borders of their land bound up in wheat straw, and laid a charge upon their neighbours to send them forward"
+   ],
+   "answer": 3,
+   "explain": "Herodotus compares the relay to the Persian royal post — a chain of hands, each answerable for the next stage.",
+   "quote": "laid a charge upon their neighbours, bidding them send these forward from themselves to another nation",
+   "anchor": "Book IV.33",
+   "part": 12
+  },
+  {
+   "q": "What puzzle about the Earth's divisions does Herodotus raise in his own voice?",
+   "choices": [
+    "Why the Earth is round",
+    "Why Libya is not part of Asia",
+    "Why the Nile flows north",
+    "He is not able to understand why to the Earth, which is one, three different names are given derived from women"
+   ],
+   "answer": 3,
+   "explain": "Europe, Asia and Libya are women's names, and their boundaries — Nile, Phasis or Tanais — arbitrary: he laughs at map-makers who draw the Earth as a perfect circle.",
+   "quote": "to the Earth, which is one, three different names are given derived from women",
+   "anchor": "Book IV.45",
+   "part": 12
+  },
+  {
+   "q": "What does Herodotus admit about the men who divided the Earth into three parts?",
+   "choices": [
+    "That they were Egyptians of the time of Sesostris",
+    "He can not learn who those persons were who made the boundaries, or for what reason they gave the names",
+    "That they were the sons of Noah",
+    "That Hecataios was one of them"
+   ],
+   "answer": 1,
+   "explain": "The confession of ignorance is itself method: where his inquiry fails, he says so, rather than fill the gap with invention.",
+   "quote": "nor can I learn who those persons were who made the boundaries, or for what reason they gave the names",
+   "anchor": "Book IV.45",
+   "part": 12
+  },
+  {
+   "q": "How severe is the Scythian winter, in Herodotus' account?",
+   "choices": [
+    "For three months there is snow on the ground",
+    "The sea freezes for forty days only",
+    "For eight months of the year there is frost so hard as to be intolerable",
+    "The cold is no worse than in Thrace"
+   ],
+   "answer": 2,
+   "explain": "In those eight months no rain falls and the sea and the Kimmerian Bosphorus freeze hard enough for wagons to cross on the ice.",
+   "quote": "for eight months of the year there is frost so hard as to be intolerable",
+   "anchor": "Book IV.28",
+   "part": 12
+  },
+  {
+   "q": "What contrast in animals' endurance of the Scythian cold does Herodotus remark on?",
+   "choices": [
+    "Horses are able to endure this winter, but neither mules nor asses can endure it at all",
+    "Asses endure it, but horses lose their limbs",
+    "Neither horse nor ass can live there",
+    "Mules breed freely in the cold"
+   ],
+   "answer": 0,
+   "explain": "He reverses the Greek experience — in other countries horses standing in frost lose their limbs, while asses and mules endure — and wonders at the difference.",
+   "quote": "Horses are able to endure this winter, but neither mules nor asses can endure it at all",
+   "anchor": "Book IV.28",
+   "part": 12
+  },
+  {
+   "q": "Which river does Herodotus call the largest after the Ister, and in his opinion the most serviceable of all?",
+   "choices": [
+    "The Tyras",
+    "The Hypanis",
+    "The Borysthenes",
+    "The Tanais"
+   ],
+   "answer": 2,
+   "explain": "He praises its pastures, its fish — the sturgeons without backbones — its corn, its salt: a river that feeds a people, set against the Ister's mere size.",
+   "quote": "the river Borysthenes, which is both the largest of these after the Ister",
+   "anchor": "Book IV.53",
+   "part": 13
+  },
+  {
+   "q": "What serves the Scythians as the sacred symbol of Ares?",
+   "choices": [
+    "An ancient iron sword set up on each people's pile of brushwood",
+    "A golden cup fallen from heaven",
+    "A bull's skull on a pole",
+    "A sacred fire that never goes out"
+   ],
+   "answer": 0,
+   "explain": "The Scythians make no images, altars or temples to any god except Ares — to him they build these great brushwood piles, renewed year by year.",
+   "quote": "Upon this pile of which I speak each people has an ancient iron sword",
+   "anchor": "Book IV.62",
+   "part": 13
+  },
+  {
+   "q": "What offerings are brought yearly to the sword of Ares?",
+   "choices": [
+    "Only the first-fruits of corn",
+    "Wine and cakes, but no blood",
+    "The arms of defeated enemies",
+    "Offerings of cattle and of horses — more than to all the other gods"
+   ],
+   "answer": 3,
+   "explain": "And in addition, of every hundred prisoners one man is sacrificed to Ares, his blood carried up and poured over the sword.",
+   "quote": "To this sword they bring yearly offerings of cattle and of horses",
+   "anchor": "Book IV.62",
+   "part": 13
+  },
+  {
+   "q": "How is a prisoner sacrificed to Ares, beyond the cattle offerings?",
+   "choices": [
+    "He is thrown from the pile",
+    "Wine is poured over his head, his throat is cut so the blood runs into a bowl, and the blood is carried up and poured over the sword",
+    "He is strangled with a noose like the cattle",
+    "He is burnt on the brushwood"
+   ],
+   "answer": 1,
+   "explain": "Herodotus distinguishes the rites precisely: men are not sacrificed 'in the same manner as the cattle, but in a different manner.'",
+   "quote": "they first pour wine over their heads, and after that they cut the throats of the men, so that the blood runs into a bowl",
+   "anchor": "Book IV.62",
+   "part": 13
+  },
+  {
+   "q": "How does a Scythian sacrifice an ordinary victim?",
+   "choices": [
+    "He strangles it with a noose and a stick twisted tight, without lighting a fire or making any first offering or pouring any libation",
+    "He burns it whole on an altar with libations",
+    "He stuns it with an axe and cuts its throat",
+    "The priests alone may kill it"
+   ],
+   "answer": 0,
+   "explain": "No fire, no first-fruits, no libation — the sacrificer stands on the victim's forefeet and strangles it; Herodotus notes the economy of a land without wood to spare.",
+   "quote": "and so strangles the animal, without either lighting a fire or making any first offering from the victim",
+   "anchor": "Book IV.60",
+   "part": 13
+  },
+  {
+   "q": "How does a Scythian warrior take a scalp?",
+   "choices": [
+    "He cuts off the whole head and keeps it",
+    "He burns the hair and keeps the ash",
+    "He takes off the skin of the head by cutting it round about the ears, then takes hold of the scalp and shakes it off",
+    "He cuts a lock from the crown only"
+   ],
+   "answer": 2,
+   "explain": "The scalps are softened by rubbing and carried at the horse's bridle as napkins; the man with most napkins is judged most valiant, and many sew them into cloaks.",
+   "quote": "he takes off the skin of the head by cutting it round about the ears",
+   "anchor": "Book IV.64",
+   "part": 13
+  },
+  {
+   "q": "What is done with the skulls of a Scythian's greatest enemies?",
+   "choices": [
+    "They are set on poles before his tent",
+    "He saws off all below the eyebrows and clears out the inside, to make a drinking-cup",
+    "They are thrown into the river Borysthenes",
+    "They are buried with his horses"
+   ],
+   "answer": 1,
+   "explain": "The poor use the skull plain, covered outside with oxhide; the rich gild it within — kin who fought him get the same treatment as foreign enemies.",
+   "quote": "the man saws off all below the eyebrows and clears out the inside",
+   "anchor": "Book IV.65",
+   "part": 13
+  },
+  {
+   "q": "When does a Scythian set these skulls of his own kin before a guest?",
+   "choices": [
+    "At the feast after a royal burial only",
+    "When a marriage is being arranged",
+    "Never; the skulls are kept hidden",
+    "When strangers come to him whom he highly esteems, he sets the skulls before them and tells how his own family made war on him and he got the better of them"
+   ],
+   "answer": 3,
+   "explain": "The display is a boast and a history at once — Herodotus notes these skulls are 'the only memorials of valour' a Scythian shows.",
+   "quote": "he sets these skulls before them, and adds the comment that they being of his own family had made war against him",
+   "anchor": "Book IV.65",
+   "part": 13
+  },
+  {
+   "q": "How are the fifty strangled horsemen set round a Scythian king's tomb?",
+   "choices": [
+    "Their bodies are laid in a ring on the ground",
+    "Their horses alone are buried in a circle",
+    "They are placed in boats on the river",
+    "Each is mounted upon his horse, a straight stake first run through the body along by the spine up to the neck"
+   ],
+   "answer": 3,
+   "explain": "A year after the burial the great mound is ringed with these dead riders on dead horses, held upright by stakes — a guard that never sleeps.",
+   "quote": "run a straight stake through each body along by the spine up to the neck",
+   "anchor": "Book IV.72",
+   "part": 13
+  },
+  {
+   "q": "What national trait do the stories of Anacharsis and Skyles both prove, for Herodotus?",
+   "choices": [
+    "That the Scythians love Greek wine",
+    "That this nation is very averse to adopting strange customs, rejecting even those of other tribes, but especially those of the Hellenes",
+    "That Scythian kings are chosen by lot",
+    "That the Scythians honour travellers"
+   ],
+   "answer": 1,
+   "explain": "Both men were killed by their own kin for performing foreign — Greek — rites; the two stories are told as a pair, generations apart.",
+   "quote": "is very averse to adopting strange customs, rejecting even those of other tribes among themselves",
+   "anchor": "Book IV.76",
+   "part": 13
+  },
+  {
+   "q": "What had Anacharsis vowed to the Mother of the gods at Kyzicos?",
+   "choices": [
+    "To build her a temple on the Borysthenes",
+    "To bring her gold from the griffins",
+    "That if he returned safe and sound he would sacrifice to her with the same rites as he saw at Kyzicos, and hold a night festival",
+    "To abstain from wine for a year"
+   ],
+   "answer": 2,
+   "explain": "Caught performing the rite with tympanon and images in the wooded Hylaia, he was shot dead by king Saulius — his own brother.",
+   "quote": "he would both sacrifice to her with the same rites as he saw the men of Kyzicos do, and also hold a night festival",
+   "anchor": "Book IV.76",
+   "part": 13
+  },
+  {
+   "q": "Why did the Scythians send envoys to the peoples round about at the end of this part?",
+   "choices": [
+    "Having considered that they were not able to repel the army of Dareios alone by a pitched battle, they sought allies",
+    "To invite them to the king's burial",
+    "To trade for corn before the winter",
+    "To ask the way to the Issedonians"
+   ],
+   "answer": 0,
+   "explain": "The decision sets up Book IV's second half: some peoples agree to fight, others refuse — and the refusers are marked for later punishment in Herodotus' moral geography.",
+   "quote": "The Scythians meanwhile having considered with themselves that they were not able to repel the army of Dareios alone by a pitched battle",
+   "anchor": "Book IV.102",
+   "part": 13
+  },
+  {
+   "q": "What do the Tauroi do with shipwrecked men and with Hellenes they capture at sea?",
+   "choices": [
+    "They ransom them to their cities",
+    "They make them row in their ships",
+    "They sacrifice them to the Maiden, striking them with a club and fixing the head on a stake",
+    "They adopt them into the tribe"
+   ],
+   "answer": 2,
+   "explain": "The Tauroi say the Maiden to whom they sacrifice is Iphigenia herself — Herodotus reports their claim without endorsing it.",
+   "quote": "both ship-wrecked persons and also those Hellenes whom they can capture by putting out to sea",
+   "anchor": "Book IV.103",
+   "part": 14
+  },
+  {
+   "q": "On what terms did the Amazons agree to join the young Scythians?",
+   "choices": [
+    "If the men would go to their parents and obtain their share of the goods, and then come and dwell by themselves with the women",
+    "If the men would learn the Amazons' tongue",
+    "If the men would give up their horses",
+    "If the men would first defeat the older Scythians"
+   ],
+   "answer": 0,
+   "explain": "'We could not live with your women,' they said — from this union, Herodotus says, come the Sauromatai, whose wives still ride to war.",
+   "quote": "go to your parents and obtain from them your share of the goods, and then let us go and dwell by ourselves",
+   "anchor": "Book IV.114",
+   "part": 14
+  },
+  {
+   "q": "Why did the Amazons say they were possessed by fear and trembling at dwelling in that place?",
+   "choices": [
+    "Because the older Scythians were marching against them",
+    "Because the land had no game",
+    "Because their ships had been burnt",
+    "Because they had separated the young men from their fathers and had also done great damage to the Scythians' land"
+   ],
+   "answer": 3,
+   "explain": "So they crossed the Tanais together and settled three days' journey east of it — the origin of the Sauromatian country.",
+   "quote": "We are possessed by fear and trembling to think that we must dwell in this place",
+   "anchor": "Book IV.115",
+   "part": 14
+  },
+  {
+   "q": "What did Dareios begin to build on the river Oaros before the Scythians drew him on?",
+   "choices": [
+    "A bridge of boats like that on the Danube",
+    "Eight large fortifications at equal distances from one another, about sixty furlongs apart",
+    "A canal to the Tanais",
+    "A wall across the whole isthmus"
+   ],
+   "answer": 1,
+   "explain": "The forts were left half-finished when Darius pursued the Scythians; their ruins, Herodotus says, still existed down to his time.",
+   "quote": "Having so done he began to build eight large fortifications at equal distances from one another",
+   "anchor": "Book IV.124",
+   "part": 14
+  },
+  {
+   "q": "What gifts did the Scythian kings send to Dareios by a herald?",
+   "choices": [
+    "A bird and a mouse and a frog and five arrows",
+    "A golden plough and a cup",
+    "A horse, a sword and a cloak",
+    "Earth and water in golden vessels"
+   ],
+   "answer": 0,
+   "explain": "Darius chose to read them as submission — earth in the mouse, water in the frog, weapons surrendered in the arrows; Gobryas read them as a death sentence.",
+   "quote": "sent a herald bearing as gifts to Dareios a bird and a mouse and a frog and five arrows",
+   "anchor": "Book IV.131",
+   "part": 14
+  },
+  {
+   "q": "How did Gobryas interpret the Scythian gifts?",
+   "choices": [
+    "As an offer of alliance against the Massagetai",
+    "As a riddle promising treasure",
+    "Unless ye become birds and fly up into heaven, or mice and sink under the earth, or frogs and leap into the lakes, ye shall not return home, but shall be smitten by these arrows",
+    "As the Scythians' surrender of their kings"
+   ],
+   "answer": 2,
+   "explain": "Gobryas, one of the seven who slew the Magian, read the gifts as the Scythians' whole strategy in emblem: vanish, or be shot.",
+   "quote": "or become frogs and leap into the lakes, ye shall not return back home, but shall be smitten by these arrows",
+   "anchor": "Book IV.132",
+   "part": 14
+  },
+  {
+   "q": "What happened when the two armies were drawn up and a hare darted between them?",
+   "choices": [
+    "Both armies took it as an omen and halted",
+    "Each company of the Scythians, as they saw the hare, began to run after it, breaking their battle order",
+    "Dareios shot the hare and claimed the victory",
+    "The Persians charged while the Scythians watched"
+   ],
+   "answer": 1,
+   "explain": "The noise and shouting of the chase told Darius everything: an enemy that hunts hares in his face holds him in utter contempt.",
+   "quote": "a hare darted through them into the space between the two armies",
+   "anchor": "Book IV.134",
+   "part": 14
+  },
+  {
+   "q": "What did Dareios conclude after the affair of the hare?",
+   "choices": [
+    "That Gobryas had been wrong about the gifts",
+    "That the Scythians were afraid at last",
+    "That he should offer them battle at dawn",
+    "'These men have very slight regard for us, and I perceive now that Gobryas spoke rightly about the Scythian gifts' — and he resolved on retreat"
+   ],
+   "answer": 3,
+   "explain": "He told his counsellors that night, left the sick and the asses behind, and marched for the Danube bridge with the best of his army.",
+   "quote": "I perceive now that Gobryas spoke rightly about the Scythian gifts",
+   "anchor": "Book IV.134",
+   "part": 14
+  },
+  {
+   "q": "What argument did the Scythians use to persuade the Ionians to break the bridge over the Danube?",
+   "choices": [
+    "That the Persians had already crossed elsewhere",
+    "That the Scythians would pay them in gold",
+    "That the bridge was about to collapse",
+    "That Darius gave them command to guard the bridge for sixty days only, and the days were past, so they should go home free men"
+   ],
+   "answer": 3,
+   "explain": "The knotted strap Darius left had sixty knots; the Scythians counted the days better than the Persians and arrived at the bridge first.",
+   "quote": "for we are informed that Dareios gave you command to guard the bridge for sixty days only",
+   "anchor": "Book IV.139",
+   "part": 14
+  },
+  {
+   "q": "What was Miltiades the Athenian's opinion in the debate at the bridge?",
+   "choices": [
+    "That they should burn the bridge and join Darius",
+    "That they should follow the advice of the Scythians and set Ionia free",
+    "That they should wait ten days more",
+    "That they should send to Darius for orders"
+   ],
+   "answer": 1,
+   "explain": "Miltiades, commander and despot of the Chersonese, spoke for freedom; Histiaios of Miletus answered that each of them held his tyranny through Darius — and carried the vote.",
+   "quote": "was of opinion that they should follow the advice of the Scythians and set Ionia free",
+   "anchor": "Book IV.137",
+   "part": 14
+  },
+  {
+   "q": "How did the vote at the bridge turn?",
+   "choices": [
+    "Miltiades persuaded them all at once",
+    "The captains refused to vote",
+    "When Histiaios declared his opinion, forthwith all turned to it, whereas at first they were adopting that of Miltiades",
+    "The Scythians attacked before they finished"
+   ],
+   "answer": 2,
+   "explain": "The Ionians pretended to accept the Scythians' terms, broke only the part of the bridge within bowshot, and kept Darius' road home open.",
+   "quote": "When Histiaios declared his opinion thus, forthwith all turned to this opinion, whereas at the first they were adopting that of Miltiades",
+   "anchor": "Book IV.137",
+   "part": 14
+  },
+  {
+   "q": "How does the part end, with the Greek Corobios on the island of Platea?",
+   "choices": [
+    "Since the Theraeans stayed away longer than the time appointed, Corobios found himself destitute, until a Samian ship under Colaios took him off",
+    "He was rescued the next day",
+    "He founded Kyrene alone",
+    "He died and was buried on the island"
+   ],
+   "answer": 0,
+   "explain": "Herodotus leaves the Cyrene story mid-thread — the Samian rescue leads to the great tale of Colaios blown through the Pillars of Heracles to Tartessos.",
+   "quote": "Since however these stayed away longer than the time appointed, Corobios found himself destitute",
+   "anchor": "Book IV.152",
+   "part": 14
+  },
+  {
+   "q": "What did the oracle command the Theraeans about Battos?",
+   "choices": [
+    "That Battos should stay in Thera and send his sons",
+    "That no man with a speech defect should lead",
+    "That Battos should be both their leader and their king in the colonising of Libya",
+    "That they should consult Delphi again in seven years"
+   ],
+   "answer": 2,
+   "explain": "Battos — 'stammerer' in Greek, though Herodotus notes the Libyan word means 'king' — was sent for his voice to Delphi about other matters and came back with a colony to found.",
+   "quote": "and further that Battos should be both their leader and their king",
+   "anchor": "Book IV.155",
+   "part": 15
+  },
+  {
+   "q": "How does Herodotus handle the Theraean and Kyrenian versions of the Battos story?",
+   "choices": [
+    "From a certain point the Theraeans agree with the men of Kyrene; in what concerns Battos the Kyrenians tell by no means the same tale as those of Thera, and he keeps the two apart",
+    "He follows the Theraeans throughout",
+    "He follows the Kyrenians throughout",
+    "He refuses to tell either"
+   ],
+   "answer": 0,
+   "explain": "The double telling is the method on display: where his sources split, the reader is shown the split rather than a smoothed-over version.",
+   "quote": "in what concerns Battos the Kyrenians tell by no means the same tale as those of Thera",
+   "anchor": "Book IV.154",
+   "part": 15
+  },
+  {
+   "q": "What did the Theraeans report when they came back from leaving Corobios on Platea?",
+   "choices": [
+    "That the island was uninhabitable",
+    "That Corobios had refused to stay",
+    "That they had found a city already there",
+    "That they had colonised an island on the coast of Libya"
+   ],
+   "answer": 3,
+   "explain": "The report satisfied the letter of the oracle — an island off Libya — but the colony on Platea languished for two years until a second oracle sent them to the mainland.",
+   "quote": "reported that they had colonised an island on the coast of Libya",
+   "anchor": "Book IV.156",
+   "part": 15
+  },
+  {
+   "q": "Whom did Aryandes appoint to command the land army sent to Libya for Pheretime?",
+   "choices": [
+    "Badres of the Pasargadai",
+    "Amasis a Maraphian to command the land-army, and Badres to command the fleet",
+    "Zopyros the son of Megabyzos",
+    "Ariamenes his own brother"
+   ],
+   "answer": 1,
+   "explain": "Aryandes, governor of Egypt, gave Pheretime all the troops in Egypt, by land and sea — Herodotus suspects his real aim was the subjugation of Libya itself.",
+   "quote": "appointing Amasis a Maraphian to command the land-army",
+   "anchor": "Book IV.167",
+   "part": 15
+  },
+  {
+   "q": "What did Aryandes' herald ask at Barca, and what answer did he get?",
+   "choices": [
+    "He asked who it was who had killed Arkesilaos — and the Barcaians answered that all of them had, for he had done them many evils",
+    "He asked for earth and water, and was refused",
+    "He asked for the body of Pheretime's son, and was given it",
+    "He asked for tribute, and received camels"
+   ],
+   "answer": 0,
+   "explain": "The collective answer made collective punishment easy to justify; the siege that followed lasted nine months.",
+   "quote": "asked who it was who had killed Arkesilaos",
+   "anchor": "Book IV.167",
+   "part": 15
+  },
+  {
+   "q": "What did Amasis the commander dig by night before Barca?",
+   "choices": [
+    "A mine under the wall",
+    "A channel to bring water to his camp",
+    "A broad trench, over which he laid timber of no great strength and covered it with earth level with the ground, for the oath-taking with the Barcaians",
+    "A pit for the Persian dead"
+   ],
+   "answer": 2,
+   "explain": "The oath was sworn standing on the hidden trench — 'while this ground stands firm' — so when the ground was dug away, the Persians held the oath void and stormed the city.",
+   "quote": "he dug by night a broad trench and over it he laid timber of no great strength",
+   "anchor": "Book IV.201",
+   "part": 15
+  },
+  {
+   "q": "How did Pheretime's life end, after her vengeance on the Barcaians?",
+   "choices": [
+    "She ruled Barca in peace for many years",
+    "She died an evil death, having become suddenly full of worms while yet alive",
+    "She was killed by the Persians at Susa",
+    "She drowned on the voyage to Egypt"
+   ],
+   "answer": 1,
+   "explain": "Herodotus closes Book IV's Libyan logos with the moral he draws himself: too severe punishments inflicted by men prove displeasing to the gods.",
+   "quote": "she died an evil death, having become suddenly full of worms while yet alive",
+   "anchor": "Book IV.205",
+   "part": 15
+  },
+  {
+   "q": "What general lesson does Herodotus draw from Pheretime's end?",
+   "choices": [
+    "That women should not command armies",
+    "That the Persians reward loyalty ill",
+    "That Barca was fated to fall",
+    "That, as it seems, too severe punishments inflicted by men prove displeasing to the gods"
+   ],
+   "answer": 3,
+   "explain": "She had impaled the guilty round the walls and cut off their wives' breasts; the historian's verdict balances the revenge with the revulsion of heaven.",
+   "quote": "for, as it seems, too severe punishments inflicted by men prove displeasing",
+   "anchor": "Book IV.205",
+   "part": 15
+  },
+  {
+   "q": "Who are the Lotophagoi of the Libyan coast?",
+   "choices": [
+    "Priests of a sun temple",
+    "Nomads who eat only dates",
+    "Fishermen of the Syrtis",
+    "A people who live by eating the fruit of the lotos only"
+   ],
+   "answer": 3,
+   "explain": "The lotos is their bread and their wine both — Herodotus describes the fruit and the drink made from it in his catalogue of Libyan peoples.",
+   "quote": "dwell the Lotophagoi, who live by eating the fruit of the lotos only",
+   "anchor": "Book IV.177",
+   "part": 15
+  },
+  {
+   "q": "How does Herodotus describe the fruit of the lotos?",
+   "choices": [
+    "As large as an apple and sour as vinegar",
+    "In size like that of the mastich-tree, and in flavour it resembles that of the date-palm",
+    "Like a grape, and black",
+    "He does not describe it"
+   ],
+   "answer": 1,
+   "explain": "The precision of taste and size is typical of the Libyan catalogue, where Herodotus measures peoples by what they eat.",
+   "quote": "Now the fruit of the lotos is in size like that of the mastich-tree",
+   "anchor": "Book IV.177",
+   "part": 15
+  },
+  {
+   "q": "Why do the women of the Gindanes wear many anklets of skin?",
+   "choices": [
+    "Each anklet marks a child born to her",
+    "The anklets are charms against serpents",
+    "For every man who has commerce with her she binds on an anklet, and the woman who has most is esteemed the best, as loved by the greatest number of men",
+    "They show her rank among the priestesses"
+   ],
+   "answer": 2,
+   "explain": "Herodotus reports the reason 'as it is said' — the custom is entered in his westward catalogue of Libyan tribes between the Macai and the Lotophagoi.",
+   "quote": "the woman who has most is esteemed the best, since she has been loved by the greatest number of men",
+   "anchor": "Book IV.176",
+   "part": 15
+  },
+  {
+   "q": "What happens at the yearly festival of Athene among the Ausees?",
+   "choices": [
+    "Their maidens take their stand in two parties and fight against one another with stones and staves, fulfilling the rites handed down by their fathers",
+    "The maidens race chariots round the lake Tritonis",
+    "A bride is chosen for the god",
+    "The eldest maiden is made priestess for the year"
+   ],
+   "answer": 0,
+   "explain": "Those who die of their wounds are called false-maidens; before the fight the fairest girl is armed in Hellenic armour and driven round the lake.",
+   "quote": "At a yearly festival of Athene their maidens take their stand in two parties and fight against one another with stones and staves",
+   "anchor": "Book IV.180",
+   "part": 15
+  }
+ ]
+}

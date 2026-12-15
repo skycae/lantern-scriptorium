@@ -1,0 +1,2910 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Quill has sharpened a fresh quill. Let us see what the ledger of the pond taught you.",
+  "1": "The experiment narrows to its purpose here. Quill is listening for the why of it.",
+  "2": "Books on the desk, then. Quill approves of this chapter already.",
+  "3": "Listen first, judge after. Quill has cocked an ear toward the window.",
+  "4": "A chapter for one reader at a time. Quill settles in quietly.",
+  "5": "Company at the pond, on the pond's terms. Mind the three chairs.",
+  "6": "Seven miles of bean rows, and every row an argument. Quill counts the rows.",
+  "7": "A short walk to town, and a night in its jail. Quill wants the whole story.",
+  "8": "Still water, deep questions. Quill is watching the light change on the pond.",
+  "9": "A rainy fishing walk and a neighbour to advise. Quill is all sympathy.",
+  "10": "Two instincts at war in one man. Quill asks which one you fed today.",
+  "11": "Wars, hunts, and one very superior loon. Quill is taking sides already.",
+  "12": "Plaster, firewood, and the first frost. Quill moves closer to the hearth.",
+  "13": "Cellar-holes and lamplight through the trees. Quill reads the old road's names softly.",
+  "14": "Corn on the snow-crust, and all the neighbourhood comes to dinner. Quill is counting guests.",
+  "15": "Soundings, ice-cutters, and a well that reaches the Ganges. Mind the thin ice, reader.",
+  "16": "The ice breaks, the sand flowers, and the year turns. Quill can hardly sit still.",
+  "17": "The experiment closes its ledger. Quill asks what you learned by yours.",
+  "18": "The essay that outgrew the jail night. Quill is listening for conscience, not for majorities."
+ },
+ "questions": [
+  {
+   "q": "What is Thoreau's verdict on the lives of most men, in this chapter's most famous sentence?",
+   "choices": [
+    "They are ruined by sudden misfortune",
+    "They lead lives of quiet desperation",
+    "They are content once their debts are paid",
+    "They suffer chiefly from want of amusement"
+   ],
+   "answer": 1,
+   "explain": "The sentence diagnoses his neighbours: lives of resignation mistaken for necessity, which the whole experiment is meant to escape.",
+   "quote": "The mass of men lead lives of quiet desperation.",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "How does Thoreau define the cost of a thing?",
+   "choices": [
+    "Its price in dollars at the village store",
+    "The wages of the man who made it",
+    "The amount of life which is required to be exchanged for it",
+    "Whatever it will fetch when sold again"
+   ],
+   "answer": 2,
+   "explain": "His definition prices everything in life rather than money: the cost of a thing is the amount of what he calls life exchanged for it, immediately or in the long run.",
+   "quote": "the cost of a thing is the amount of what I will call life which is required to be exchanged for it",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "Under what four heads does he distribute the necessaries of life in this climate?",
+   "choices": [
+    "Food, Shelter, Clothing, and Fuel",
+    "Food, Books, Clothing, and Land",
+    "Shelter, Fuel, Money, and Tools",
+    "Food, Shelter, Worship, and Society"
+   ],
+   "answer": 0,
+   "explain": "Only when these four are secured, he argues, are we prepared to entertain the true problems of life with freedom.",
+   "quote": "be distributed under the several heads of Food, Shelter, Clothing, and Fuel",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "Why does he pity young men who have inherited farms, houses, and barns?",
+   "choices": [
+    "Because farm tools break down so often",
+    "Because such property is more easily acquired than got rid of, and makes them serfs of the soil",
+    "Because inherited land is always poor land",
+    "Because their neighbours envy them"
+   ],
+   "answer": 1,
+   "explain": "Inheritance, usually counted a blessing, is here a sentence: the young man is encumbered before he begins, and asks, in Thoreau's words, who made them serfs of the soil.",
+   "quote": "I see young men, my townsmen, whose misfortune it is to have inherited farms, houses, barns, cattle, and farming tools",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "What are most of the luxuries and so-called comforts of life, in his judgment?",
+   "choices": [
+    "Necessary evils of a cold climate",
+    "The just reward of industry",
+    "Positive hindrances to the elevation of mankind",
+    "Harmless, so long as they are paid for"
+   ],
+   "answer": 2,
+   "explain": "The charge is stronger than indifference: luxuries do not merely fail to help, they actively hinder the elevation of mankind.",
+   "quote": "are not only not indispensable, but positive hindrances to the elevation of mankind",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "Whose shanty did Thoreau buy for the boards of his house?",
+   "choices": [
+    "Sam Staples, the Concord constable",
+    "James Collins, an Irishman who worked on the Fitchburg Railroad",
+    "A Canadian woodchopper named Therien",
+    "The poet Ellery Channing"
+   ],
+   "answer": 1,
+   "explain": "He bought the shanty of James Collins for boards, and took it apart himself, a first lesson in how one man's discard becomes another's house.",
+   "quote": "I had already bought the shanty of James Collins, an Irishman who worked on the Fitchburg Railroad, for boards.",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "What did he agree to pay Collins for the shanty?",
+   "choices": [
+    "Four dollars and twenty-five cents",
+    "Eight dollars and eight cents",
+    "Twenty-eight dollars and twelve and a half cents",
+    "Ten dollars, in beans"
+   ],
+   "answer": 0,
+   "explain": "The bargain is recorded like a deed: he to pay four dollars and twenty-five cents that night, Collins to vacate at five the next morning.",
+   "quote": "I to pay four dollars and twenty-five cents tonight, he to vacate at five tomorrow morning",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "In his itemised house account, what did the boards come to?",
+   "choices": [
+    "$4.25 exactly",
+    "$23.44",
+    "$8.03-1/2, mostly shanty boards",
+    "$100, for boards and nails together"
+   ],
+   "answer": 2,
+   "explain": "The account is kept to the half-cent throughout, so the reader can check the experiment's arithmetic for himself.",
+   "quote": "$ 8.03-1/2, mostly shanty boards.",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "What was the total cost of the house, as his account gives it?",
+   "choices": [
+    "$8.03-1/2",
+    "$28.12-1/2",
+    "$61.00",
+    "$310.00"
+   ],
+   "answer": 1,
+   "explain": "The whole house cost $28.12-1/2, less than a year's rent in the village: the account is the chapter's proof that shelter need not eat a man's life.",
+   "quote": "$ 28.12-1/2",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "Why did he plant about two and a half acres of beans, potatoes, corn, peas, and turnips before the house was finished?",
+   "choices": [
+    "To qualify as a farmer for a land grant",
+    "To feed the railroad labourers nearby",
+    "To earn ten or twelve dollars by an honest and agreeable method, to meet his unusual expenses",
+    "To test which crop the pond soil liked best"
+   ],
+   "answer": 2,
+   "explain": "The planting was a means, not a vocation: a small, agreeable earning to cover the experiment's unusual expenses.",
+   "quote": "wishing to earn ten or twelve dollars by some honest and agreeable method, in order to meet my unusual expenses",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "What does he ask about how youths might better learn to live?",
+   "choices": [
+    "Whether they should travel before settling",
+    "Whether they could do better than by at once trying the experiment of living",
+    "Whether colleges should teach farming",
+    "Whether fathers should give them money instead of land"
+   ],
+   "answer": 1,
+   "explain": "The book itself is the answer: the experiment of living, tried directly, would exercise the mind as much as mathematics.",
+   "quote": "How could youths better learn to live than by at once trying the experiment of living?",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "How does he qualify his praise of philanthropy at the chapter's end?",
+   "choices": [
+    "He calls all charity a fraud",
+    "He would not subtract from its praise, but demands justice for all who bless mankind by their lives and works",
+    "He says philanthropy should be left to the rich",
+    "He praises it only when it builds houses"
+   ],
+   "answer": 1,
+   "explain": "His target is not kindness but the philanthropy that relieves symptoms while honouring no man's best estate; he demands justice for lives that are themselves blessings.",
+   "quote": "merely demand justice for all who by their lives and works are a blessing to mankind",
+   "anchor": "Economy",
+   "part": 0
+  },
+  {
+   "q": "Why does Thoreau say he went to the woods?",
+   "choices": [
+    "To escape paying rent in Concord",
+    "To live deliberately, and front only the essential facts of life",
+    "To write a farming manual",
+    "To be nearer the railroad"
+   ],
+   "answer": 1,
+   "explain": "This is the book's thesis sentence: he wished to live deliberately, and not, when he came to die, discover that he had not lived.",
+   "quote": "I went to the woods because I wished to live deliberately, to front only the essential facts of life",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What is the morning, in this chapter's most famous description of it?",
+   "choices": [
+    "The cheapest time to hire labour",
+    "The most memorable season of the day, the awakening hour",
+    "The hour when the pond is best for fishing",
+    "A burden to men who work late"
+   ],
+   "answer": 1,
+   "explain": "Morning is his sacrament: all memorable events, he says, transpire in morning time and in a morning atmosphere.",
+   "quote": "The morning, which is the most memorable season of the day, is the awakening hour.",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What does he say of the man whose thought keeps pace with the sun?",
+   "choices": [
+    "He will need no breakfast",
+    "To him the day is a perpetual morning",
+    "He should keep a cockerel for his music",
+    "He is awake, but there is no dawn in him"
+   ],
+   "answer": 1,
+   "explain": "Morning here is a state of soul, not a clock time: 'Morning is when I am awake and there is a dawn in me.'",
+   "quote": "To him whose elastic and vigorous thought keeps pace with the sun, the day is a perpetual morning.",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "Why does he refuse to spend his life getting the news?",
+   "choices": [
+    "Newspapers cost too much at the pond",
+    "To a philosopher all news, as it is called, is gossip",
+    "The post office was too far to walk to",
+    "He had quarrelled with the editor"
+   ],
+   "answer": 1,
+   "explain": "His point is about attention: one event rightly understood instructs as much as a thousand reports, and he is sure he never read any memorable news in a newspaper.",
+   "quote": "To a philosopher all news, as it is called, is gossip",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What does he say time is?",
+   "choices": [
+    "Time is money, as the merchants say",
+    "Time is the one debt no man can pay",
+    "Time is but the stream I go a-fishing in",
+    "Time is an illusion of the timetable"
+   ],
+   "answer": 2,
+   "explain": "Against Franklin's maxim, Thoreau fishes in time as in a stream, drinking at it even while eternity remains below.",
+   "quote": "Time is but the stream I go a-fishing in.",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What is his judgment on the railroad, in the sentence this chapter gives it?",
+   "choices": [
+    "We ride on the railroad to heaven in season",
+    "We do not ride on the railroad; it rides upon us",
+    "The railroad is the glory of Massachusetts",
+    "Railroads are built by free men only"
+   ],
+   "answer": 1,
+   "explain": "The sleepers under the rails are men: if we devote our days and nights to building railroads, the enterprise owns us rather than serving us.",
+   "quote": "We do not ride on the railroad; it rides upon us.",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "Why does he propose to brag as lustily as chanticleer in the morning?",
+   "choices": [
+    "To frighten foxes from his bean-field",
+    "To wake his neighbours up, not to write an ode to dejection",
+    "To compete with the cockerels of the village",
+    "To announce the hour to the railroad men"
+   ],
+   "answer": 1,
+   "explain": "The book's boasting is medicinal: a morning crow meant to rouse his townsmen to their own dawns.",
+   "quote": "to brag as lustily as chanticleer in the morning, standing on his roost, if only to wake my neighbors up",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What does every morning invite him to do?",
+   "choices": [
+    "Hoe another row of beans",
+    "Make his life of equal simplicity, and innocence, with Nature herself",
+    "Walk to the village for the mail",
+    "Read the newspaper over breakfast"
+   ],
+   "answer": 1,
+   "explain": "The invitation is the experiment renewed daily: each morning offers a life as simple and innocent as Nature's own.",
+   "quote": "Every morning was a cheerful invitation to make my life of equal simplicity",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "Why does he counsel spending one day as deliberately as Nature?",
+   "choices": [
+    "So as to finish the week's work in a day",
+    "So as not to be thrown off the track by every nutshell and mosquito's wing that falls on the rails",
+    "Because Nature keeps no accounts",
+    "Because the Sabbath requires it"
+   ],
+   "answer": 1,
+   "explain": "Deliberateness is seamanship: sail by the trivial accidents of the day, tied to the mast like Ulysses, looking another way.",
+   "quote": "not be thrown off the track by every nutshell and mosquito's wing that falls on the rails",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What does he say he is sure of, about memorable news?",
+   "choices": [
+    "That it arrives by telegraph first",
+    "That he never read any memorable news in a newspaper",
+    "That foreign news is the most important",
+    "That news improves with keeping"
+   ],
+   "answer": 1,
+   "explain": "The claim is absolute and meant to sting: after a night's sleep the news is as indispensable as breakfast, yet nothing in it is memorable.",
+   "quote": "And I am sure that I never read any memorable news in a newspaper.",
+   "anchor": "Where I Lived, and What I Lived For",
+   "part": 1
+  },
+  {
+   "q": "What is it to read well, in this chapter's definition?",
+   "choices": [
+    "To read many books quickly",
+    "To read true books in a true spirit, a noble exercise",
+    "To read only what the village recommends",
+    "To read aloud with good pronunciation"
+   ],
+   "answer": 1,
+   "explain": "True reading tasks the reader more than any exercise the customs of the day esteem; it is athletics for the mind.",
+   "quote": "To read well, that is, to read true books in a true spirit, is a noble exercise",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "What are books, in the chapter's most famous praise of them?",
+   "choices": [
+    "The cheapest furniture a house can have",
+    "The treasured wealth of the world and the fit inheritance of generations and nations",
+    "A hermit's only company",
+    "The opinions of dead men, best let alone"
+   ],
+   "answer": 1,
+   "explain": "A book is an inheritance deed: it transmits not property but the noblest recorded thought of the heroic ages.",
+   "quote": "Books are the treasured wealth of the world and the fit inheritance of generations and nations.",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "Why are even the heroic books, printed in our mother tongue, hard to read?",
+   "choices": [
+    "The print of cheap editions is too small",
+    "They are in a language dead to degenerate times, and we must laboriously seek the meaning of each word and line",
+    "Their authors wrote in cipher",
+    "Translations have corrupted every copy"
+   ],
+   "answer": 1,
+   "explain": "The difficulty is spiritual, not typographical: a degenerate age must stretch its wisdom and valour to meet the heroic sense.",
+   "quote": "will always be in a language dead to degenerate times; and we must laboriously seek the meaning of each word and line",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "What surprising claim does he make about good readers?",
+   "choices": [
+    "They read a book a week without fail",
+    "The best books are not read even by those who are called good readers",
+    "Good readers prefer newspapers to books",
+    "Good readers are all professors"
+   ],
+   "answer": 1,
+   "explain": "The rebuke lands on the respectable: even the village's good readers stop at easy books and never attempt the heroes.",
+   "quote": "The best books are not read even by those who are called good readers.",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "What does he say the modern cheap press, with all its translations, has done little to accomplish?",
+   "choices": [
+    "To lower the price of paper",
+    "To bring us nearer to the heroic writers of antiquity",
+    "To spread the news of the day",
+    "To employ the printers of Boston"
+   ],
+   "answer": 1,
+   "explain": "Cheapness is not nearness: floods of print and translation leave the heroic writers as distant as ever to the undeliberate reader.",
+   "quote": "The modern cheap and fertile press, with all its translations, has done little to bring us nearer to the heroic writers of antiquity.",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "What should villages become, in his civic proposal?",
+   "choices": [
+    "Railroad junctions",
+    "Universities, their elder inhabitants the fellows of universities",
+    "Manufacturing towns",
+    "County seats with larger jails"
+   ],
+   "answer": 1,
+   "explain": "He turns the town's ledger against it: a village should in some respects take the place of the nobleman of Europe, patron of learning.",
+   "quote": "It is time that villages were universities, and their elder inhabitants the fellows of universities",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "What does he propose instead of noblemen?",
+   "choices": [
+    "Noble railroads of men",
+    "Noble villages of men",
+    "Noble libraries of stone",
+    "Noble farmers of the county"
+   ],
+   "answer": 1,
+   "explain": "The sentence is the chapter's civic motto: endow the village, not the lord, and let common men be the patrons.",
+   "quote": "Instead of noblemen, let us have noble villages of men.",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "Why does he ask how little this village does for its own culture?",
+   "choices": [
+    "The lyceum had cancelled its lectures",
+    "Concord spends on other objects while its own cultivation, the one immortal investment, goes begging",
+    "The library roof leaked",
+    "The school committee had resigned"
+   ],
+   "answer": 1,
+   "explain": "The question shames by account-book: a town that funds bridges and jails will not fund the minds that would make it remembered.",
+   "quote": "But consider how little this village does for its own culture.",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "Which writings does the chapter name among the heroic books a reader must labour over?",
+   "choices": [
+    "The novels of the season",
+    "Homer's Iliad and the scriptures of the nations, such as the Vedas and Zendavestas",
+    "The reports of the railroad company",
+    "The almanacs of the county"
+   ],
+   "answer": 1,
+   "explain": "The canon here is world-wide and ancient: Homer stands with the Vedas and Zendavestas as books that demand a heroic reader. (The chapter names Homer four times, the Iliad twice.)",
+   "quote": "The heroic books, even if printed in the character of our mother tongue",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "What is the relation between a book and its reader, as the chapter insists?",
+   "choices": [
+    "The reader is the book's customer",
+    "It is not all books that are as dull as their readers; the dullness is usually the reader's",
+    "A book should be finished in one sitting",
+    "The reader must agree with the author"
+   ],
+   "answer": 1,
+   "explain": "The aphorism reverses the usual complaint: when a great book seems dull, the defect is in the reading, not the writing.",
+   "quote": "It is not all books that are as dull as their readers.",
+   "anchor": "Reading",
+   "part": 2
+  },
+  {
+   "q": "How far is the Fitchburg Railroad from his dwelling, as this chapter states?",
+   "choices": [
+    "Directly beneath his window",
+    "About a hundred rods south of where he dwells",
+    "Five miles, beyond Fair Haven Hill",
+    "Just across the pond"
+   ],
+   "answer": 1,
+   "explain": "The railroad touches the pond about a hundred rods south of his house: near enough to hear, far enough to judge.",
+   "quote": "The Fitchburg Railroad touches the pond about a hundred rods south of where I dwell.",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What has the railroad improved, somewhat, in his neighbours?",
+   "choices": [
+    "Their farming",
+    "Their punctuality: men he thought would never get to Boston are on hand when the bell rings",
+    "Their singing",
+    "Their reading"
+   ],
+   "answer": 1,
+   "explain": "He is honestly astonished at the miracles of punctuality the railroad has wrought, even while he refuses its terms for his own life.",
+   "quote": "I have been astonished at the miracles it has wrought",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What does he warn about doing things 'railroad fashion'?",
+   "choices": [
+    "It is the fastest way to hoe beans",
+    "It is worth the while to be warned so often and so sincerely by any power to get off its track",
+    "It will make a man rich in a year",
+    "It is the only modern virtue"
+   ],
+   "answer": 1,
+   "explain": "The byword cuts both ways: railroad speed is a power, and a man should be warned by it to keep his own soul off its track.",
+   "quote": "To do things \"railroad fashion\" is now the byword",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What does he ask when the train's bell rings?",
+   "choices": [
+    "What time is the next train to Boston?",
+    "What's the railroad to me?",
+    "Who will build railroads?",
+    "Shall I take the cars today?"
+   ],
+   "answer": 1,
+   "explain": "The question is the chapter in miniature: the train may pass, but it does not set his errands. That railroad question belongs to this chapter's own meditation on the passing cars.",
+   "quote": "What's the railroad to me?",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "How does he describe the distant church bells on Sundays?",
+   "choices": [
+    "A summons he resents",
+    "A faint, sweet, and, as it were, natural melody, worth importing into the wilderness",
+    "A warning of fires in the village",
+    "The signal to end the Sabbath"
+   ],
+   "answer": 1,
+   "explain": "Heard across the woods, the Lincoln, Acton, Bedford, or Concord bell becomes nature's own music, worth importing into the wilderness.",
+   "quote": "a faint, sweet, and, as it were, natural melody, worth importing into the wilderness",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What is the distant bell's music, beyond a repetition of the bell itself?",
+   "choices": [
+    "The echo of the pond",
+    "Partly the voice of the wood, the same notes sung by a wood-nymph",
+    "The wind in the telegraph wires",
+    "A trick of his imagination only"
+   ],
+   "answer": 1,
+   "explain": "Distance transfigures: the intervening air and woods sing their part, so the bell arrives as the wood's voice, not the village's.",
+   "quote": "but partly the voice of the wood; the same trivial words and notes sung by a wood-nymph",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What do the screech owls take up when other birds are still?",
+   "choices": [
+    "The alarm",
+    "The strain, like mourning women their ancient u-lu-lu",
+    "The cockerel's crow",
+    "The frog's chorus"
+   ],
+   "answer": 1,
+   "explain": "The owls sing the night's office when the day birds cease, a wailing strain he learns to receive as part of the pond's harmony.",
+   "quote": "When other birds are still, the screech owls take up the strain, like mourning women their ancient u-lu-lu.",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "How does he characterise the owls' song, for all its dreariness?",
+   "choices": [
+    "As a bad omen for his crops",
+    "As the dark and tearful side of music, the regrets and sighs that would fain be sung",
+    "As a mere noise of digestion",
+    "As a warning of rain"
+   ],
+   "answer": 1,
+   "explain": "Their wailing is music's other half: sorrow that would be sung, which a complete ear must learn to love.",
+   "quote": "as if it were the dark and tearful side of music, the regrets and sighs that would fain be sung",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What does he say, plainly, about the existence of owls?",
+   "choices": [
+    "He wishes them gone from the woods",
+    "I rejoice that there are owls",
+    "They are too wise to be believed",
+    "They keep him awake unjustly"
+   ],
+   "answer": 1,
+   "explain": "The sentence is a small creed: let them do the idiots and midwives of the world's sorrow-work; he rejoices that there are owls.",
+   "quote": "I rejoice that there are owls.",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "Why did he think of keeping a cockerel?",
+   "choices": [
+    "For eggs through the winter",
+    "For his music merely, as a singing bird",
+    "To wake him for hoeing at five",
+    "To sell to the railroad men"
+   ],
+   "answer": 1,
+   "explain": "He was not sure he had ever heard cock-crowing from his clearing, and thought it worth keeping a cockerel for his music merely.",
+   "quote": "I am not sure that I ever heard the sound of cock-crowing from my clearing",
+   "anchor": "Sounds",
+   "part": 3
+  },
+  {
+   "q": "What companion does Thoreau say he never found so companionable as solitude itself?",
+   "choices": [
+    "His dog from the village",
+    "None: he never found the companion that was so companionable as solitude",
+    "The Canadian woodchopper",
+    "The loon on the pond"
+   ],
+   "answer": 1,
+   "explain": "The sentence is the chapter's creed: solitude is not the absence of company but the best of it.",
+   "quote": "I never found the companion that was so companionable as solitude.",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "How is solitude to be measured, according to this chapter?",
+   "choices": [
+    "By the miles between a man and the village",
+    "Not by the miles of space that intervene between a man and his fellows",
+    "By the number of visitors received",
+    "By the depth of the surrounding woods"
+   ],
+   "answer": 1,
+   "explain": "A student in his room and a farmer in his field are as alone as the hermit; solitude is a condition of the mind, not of geography.",
+   "quote": "Solitude is not measured by the miles of space that intervene between a man and his fellows.",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "What does he say society commonly is?",
+   "choices": [
+    "Too dear to afford",
+    "Too cheap",
+    "Too rare in the country",
+    "Too formal in Concord"
+   ],
+   "answer": 1,
+   "explain": "We meet too often, at meals and the post-office, and gain no new value from each other: society is commonly too cheap.",
+   "quote": "Society is commonly too cheap.",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "To what does he compare his own loneliness, to show he has none?",
+   "choices": [
+    "To a stone in the road",
+    "To a single mullein or dandelion in a pasture",
+    "To a fish in the pond",
+    "To a star in the Milky Way"
+   ],
+   "answer": 1,
+   "explain": "The catalogue runs on through bean leaf, sorrel, horse-fly, and bumblebee: he is no more lonely than any of them, or than Walden Pond itself.",
+   "quote": "I am no more lonely than a single mullein or dandelion in a pasture",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "How often does he confess to having felt truly lonesome at the pond?",
+   "choices": [
+    "Every rainy night",
+    "Never at all",
+    "Once, for an hour, a few weeks after he came to the woods",
+    "Whenever the train passed"
+   ],
+   "answer": 2,
+   "explain": "The single hour of doubt, soon after arriving, is the exception that proves the chapter: he wondered whether the near neighbourhood of man was not essential to a serene life, and found it was not.",
+   "quote": "I have never felt lonesome, or in the least oppressed by a sense of solitude, but once",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "What does the gentle rain that waters his beans do for him?",
+   "choices": [
+    "It ruins his hoeing schedule",
+    "It is not drear and melancholy, but good for him too",
+    "It drives him to the village for company",
+    "It floods his cellar"
+   ],
+   "answer": 1,
+   "explain": "The rain that keeps him in the house is a benefactor, not an imprisonment: nature's weather is company of the right kind.",
+   "quote": "The gentle rain which waters my beans and keeps me in the house today is not drear and melancholy, but good for me too.",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "Where are we, for the most part, more lonely, in his paradox?",
+   "choices": [
+    "In our chambers at night",
+    "When we go abroad among men, more than when we stay in our chambers",
+    "On the pond in a boat",
+    "In a new country"
+   ],
+   "answer": 1,
+   "explain": "The paradox is the chapter's engine: the thinking or working man is never lonely, while the man among men, without a task, is loneliest of all.",
+   "quote": "We are for the most part more lonely when we go abroad among men than when we stay in our chambers.",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "What company does he say the lonely lake itself has?",
+   "choices": [
+    "None at all",
+    "He answers his own question with the sun and the heavens reflected in it; the lake is not lonely either",
+    "The railroad passengers",
+    "The fish beneath the ice"
+   ],
+   "answer": 1,
+   "explain": "He asks what company that lonely lake has, and answers by its own brightness: neither pond nor man is lonely who keeps such company.",
+   "quote": "What company has that lonely lake, I pray?",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "What does he ask those who say he must feel lonesome, rainy and snowy days especially?",
+   "choices": [
+    "Whether they have read his journal",
+    "Why should I feel lonely? Is not our planet in the Milky Way?",
+    "Whether they will visit him at Christmas",
+    "Whether the village is any warmer"
+   ],
+   "answer": 1,
+   "explain": "The reply enlarges the scale: this whole earth is but a point in space, and no man's address in the universe makes him lonelier than another.",
+   "quote": "Why should I feel lonely?",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "What does Nature afford forever, in the chapter's praise of her innocence and beneficence?",
+   "choices": [
+    "Free food for the industrious",
+    "Such health, such cheer, from sun and wind and rain, summer and winter",
+    "Warnings of coming storms",
+    "Materials for houses"
+   ],
+   "answer": 1,
+   "explain": "Nature's sympathy is the chapter's ground of consolation: her innocence and beneficence would mourn with any man who grieved for a just cause.",
+   "quote": "The indescribable innocence and beneficence of Nature--of sun and wind and rain, of summer and winter--such health, such cheer, they afford forever!",
+   "anchor": "Solitude",
+   "part": 4
+  },
+  {
+   "q": "How many chairs did Thoreau have in his house, and for what?",
+   "choices": [
+    "One, for himself alone",
+    "Three: one for solitude, two for friendship, three for society",
+    "Six, for his lecture audiences",
+    "None; visitors sat on the bed"
+   ],
+   "answer": 1,
+   "explain": "The count is a whole sociology in furniture, and the chapter's visitors are sorted by it, from the single friend to the crowd of thirty.",
+   "quote": "I had three chairs in my house; one for solitude, two for friendship, three for society.",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "Who is the 'true Homeric or Paphlagonian man' who comes to his lodge one morning?",
+   "choices": [
+    "A Greek professor from Harvard",
+    "A Canadian, a woodchopper and post-maker, who can hole fifty posts in a day",
+    "A runaway slave from the South",
+    "The village minister"
+   ],
+   "answer": 1,
+   "explain": "This is Alek Therien (named in Thoreau's journal; the chapter itself withholds the name), the chapter's great portrait of natural man. The name comes from outside this chapter, from the journal.",
+   "quote": "a Canadian, a woodchopper and post-maker, who can hole fifty posts in a day",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "What had the woodchopper made his last supper on, as the chapter delights to report?",
+   "choices": [
+    "A mess of beans and rice",
+    "A woodchuck which his dog caught",
+    "Fish from the pond",
+    "Bread and cheese from the village"
+   ],
+   "answer": 1,
+   "explain": "The detail fixes Therien's self-sufficiency: a man whose supper the woods themselves provide, content as any philosopher.",
+   "quote": "who made his last supper on a woodchuck which his dog caught",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "What does the woodchopper say of books and rainy days?",
+   "choices": [
+    "That books are a waste of daylight",
+    "That if it were not for books, he would not know what to do rainy days",
+    "That he reads a book a week",
+    "That Homer is overrated"
+   ],
+   "answer": 1,
+   "explain": "He has heard of Homer and holds him a great writer, though what his writing was about he does not know: the Reading chapter's hope in rough form.",
+   "quote": "\"if it were not for books,\" would \"not know what to do rainy days,\"",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "What puzzle does the woodchopper present to Thoreau's judgment?",
+   "choices": [
+    "Whether he can really hole fifty posts",
+    "Whether he is as wise as Shakespeare or as simply ignorant as a child",
+    "Whether he believes in the railroad",
+    "Whether he will sell his land"
+   ],
+   "answer": 1,
+   "explain": "Therien defeats classification: a fine poetic consciousness or stupidity, Thoreau cannot decide, and the indecision is the portrait's point.",
+   "quote": "I did not know whether he was as wise as Shakespeare or as simply ignorant as a child",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "What was it no interruption to conversation to be doing, when one guest came?",
+   "choices": [
+    "Splitting wood for the stove",
+    "Stirring a hasty-pudding, or watching a loaf of bread mature in the ashes",
+    "Mending a shoe",
+    "Writing in the journal"
+   ],
+   "answer": 1,
+   "explain": "Hospitality at Walden is unceremonious: the frugal meal cooks itself while the talk goes on, and neither is the worse for it.",
+   "quote": "it was no interruption to conversation to be stirring a hasty-pudding",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "Why did his sentences, and his guests', want a long interval between visits?",
+   "choices": [
+    "His food stores were small",
+    "Our sentences wanted room to unfold and form their columns in the interval",
+    "The path was hard to find",
+    "He feared informers among them"
+   ],
+   "answer": 1,
+   "explain": "The military image makes intercourse an army: thoughts, like columns, need space and time to form before they can advance.",
+   "quote": "our sentences wanted room to unfold and form their columns in the interval",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "Whom does he say he was ready to greet at the pond, in short?",
+   "choices": [
+    "Only men of letters",
+    "All honest pilgrims, who came out to the woods for freedom's sake",
+    "Only Concord taxpayers",
+    "Only those who brought provisions"
+   ],
+   "answer": 1,
+   "explain": "Children a-berrying, railroad men, fishermen, hunters, poets and philosophers: all honest pilgrims who really left the village behind are welcomed as Englishmen.",
+   "quote": "all honest pilgrims, who came out to the woods for freedom's sake",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "How did the woodchopper amuse himself at leisure in the woods?",
+   "choices": [
+    "By carving posts into figures",
+    "With a pocket pistol, firing salutes to himself at regular intervals as he walked",
+    "By singing Homeric hymns",
+    "By fishing through the ice"
+   ],
+   "answer": 1,
+   "explain": "The salutes to himself are Therien in one gesture: a man sufficient entertainment to himself, needing no audience.",
+   "quote": "he amused himself all day in the woods with a pocket pistol, firing salutes to himself at regular intervals as he walked",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "What does the chapter's crowd scene, when many visitors came at once, show about the little house?",
+   "choices": [
+    "That he locked the door against crowds",
+    "That when more than his three chairs' worth came, they overflowed the house, and the pond shore became the parlour",
+    "That he charged admission",
+    "That visitors were sent to Emerson's"
+   ],
+   "answer": 1,
+   "explain": "When society exceeded three chairs, the whole outdoors was the reception room; the visit stayed honest because the house stayed small. The chapter counts companies of twenty or thirty received so.",
+   "quote": "I had three chairs in my house; one for solitude, two for friendship, three for society.",
+   "anchor": "Visitors",
+   "part": 5
+  },
+  {
+   "q": "What was the total length of his bean rows, added together?",
+   "choices": [
+    "Seven hundred feet",
+    "Seven miles already planted",
+    "Half a mile",
+    "Fifteen rods"
+   ],
+   "answer": 1,
+   "explain": "The rows, added together, were seven miles already planted, and impatient to be hoed: the scale of his one commercial venture.",
+   "quote": "the length of whose rows, added together, was seven miles already planted",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What question does he ask about himself and the beans?",
+   "choices": [
+    "Who will buy these beans?",
+    "What shall I learn of beans or beans of me?",
+    "Why do beans climb?",
+    "When will the frost come?"
+   ],
+   "answer": 1,
+   "explain": "The question states the chapter's true crop: an acquaintance between the man and the plant, in which each instructs the other.",
+   "quote": "What shall I learn of beans or beans of me?",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "When did he commonly hoe, and until when?",
+   "choices": [
+    "From noon till sunset",
+    "From five o'clock in the morning till noon",
+    "Only on rainy days",
+    "By moonlight, to save the days"
+   ],
+   "answer": 1,
+   "explain": "He used to hoe from five in the morning till noon, and spent the rest of the day about other affairs: labour bounded, as Economy prescribes.",
+   "quote": "I used to hoe from five o'clock in the morning till noon",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What does he say he came to feel for his rows?",
+   "choices": [
+    "Resentment at their demands",
+    "He came to love his rows, his beans, though so many more than he wanted",
+    "Indifference, once they sprouted",
+    "Pride in their market price"
+   ],
+   "answer": 1,
+   "explain": "Love, not profit, is the field's first yield: he cherished and hoed them early and late, and this was his day's work.",
+   "quote": "I came to love my rows, my beans, though so many more than I wanted.",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What did his hoe disturb as it turned the soil?",
+   "choices": [
+    "A nest of hornets",
+    "The ashes of unchronicled nations who in primeval years lived under these heavens",
+    "A cache of buried coins",
+    "The roots of the pines"
+   ],
+   "answer": 1,
+   "explain": "Hoeing becomes archaeology: the small implements of war and hunting of primeval nations come to the light of this modern day.",
+   "quote": "I disturbed the ashes of unchronicled nations who in primeval years lived under these heavens",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What music accompanied his labour in the field?",
+   "choices": [
+    "The church bell of Concord",
+    "When his hoe tinkled against the stones, that music echoed to the woods and the sky",
+    "The whistle of the train",
+    "His own flute, played as he hoed"
+   ],
+   "answer": 1,
+   "explain": "The hoe's tinkle yielded, he says, an instant and immeasurable crop: the labour itself paying in music before any bean is sold.",
+   "quote": "When my hoe tinkled against the stones, that music echoed to the woods and the sky",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What strange reversal does he record at the height of the hoeing?",
+   "choices": [
+    "The beans hoed him into the soil",
+    "It was no longer beans that I hoed, nor I that hoed beans",
+    "The weeds planted themselves",
+    "He hoed the field of his neighbour by mistake"
+   ],
+   "answer": 1,
+   "explain": "At the pitch of attention, worker and work dissolve into each other; the sentence is the chapter's mystical centre.",
+   "quote": "It was no longer beans that I hoed, nor I that hoed beans",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What were the bean-field's outgoes and its pecuniary profit, by his account?",
+   "choices": [
+    "Outgoes $23.44; profit $8.71-1/2",
+    "Outgoes $14.72-1/2; profit $8.71-1/2, the $23.44 being the income",
+    "Outgoes $8.03-1/2; profit $28.12-1/2",
+    "Outgoes $100; a dead loss"
+   ],
+   "answer": 1,
+   "explain": "The account runs: outgoes $14.72-1/2, income $23.44 (nine bushels and twelve quarts of beans sold), leaving a pecuniary profit of $8.71-1/2.",
+   "quote": "$23.44 Leaving a pecuniary profit, as I have elsewhere said, of.............. $8.71-1/2",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What do ancient poetry and mythology suggest about husbandry, in his lament for modern farming?",
+   "choices": [
+    "That it was once women's work only",
+    "That husbandry was once a sacred art",
+    "That beans were forbidden to priests",
+    "That farmers were once kings"
+   ],
+   "answer": 1,
+   "explain": "Modern farming pursues the sacred art with irreverent haste, its object merely large farms and large crops; the bean-field is his small restoration of its sacredness.",
+   "quote": "Ancient poetry and mythology suggest, at least, that husbandry was once a sacred art",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "What sight astonished him, of an old man in a neighbouring field?",
+   "choices": [
+    "An old man planting beans standing upright",
+    "An old man making the holes with a hoe for the seventieth time at least, and not for himself to lie down in",
+    "An old man hoeing by moonlight",
+    "An old man reading Homer between the rows"
+   ],
+   "answer": 1,
+   "explain": "The old man's seventieth hoeing, for heirs rather than for himself, is the bean-field's dark mirror: labour without the experiment's freedom.",
+   "quote": "making the holes with a hoe for the seventieth time at least, and not for himself to lie down in!",
+   "anchor": "The Bean-Field",
+   "part": 6
+  },
+  {
+   "q": "How often did Thoreau stroll to the village, and for what?",
+   "choices": [
+    "Once a month, for supplies",
+    "Every day or two, to hear some of the gossip",
+    "Only on Sundays, for church",
+    "Never in the first year"
+   ],
+   "answer": 1,
+   "explain": "The village was his other field of study: its gossip, taken in homoeopathic doses, refreshed like the rustle of leaves and the peeping of frogs.",
+   "quote": "Every day or two I strolled to the village to hear some of the gossip",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "In what dose was the village gossip refreshing to him?",
+   "choices": [
+    "In large daily draughts",
+    "In homoeopathic doses",
+    "Only when printed in newspapers",
+    "Not at all; he went for flour"
+   ],
+   "answer": 1,
+   "explain": "The medical joke is the doctrine of the chapter: society in minute doses is a tonic; in bulk it would be a drug.",
+   "quote": "taken in homoeopathic doses, was really as refreshing in its way as the rustle of leaves and the peeping of frogs",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "Why did he walk in the village, as he walked in the woods?",
+   "choices": [
+    "To see the trains arrive",
+    "As he walked in the woods to see the birds and squirrels, so he walked in the village to see the men and boys",
+    "To attend the lyceum",
+    "To buy newspapers"
+   ],
+   "answer": 1,
+   "explain": "Village and pond are one field of study: the same naturalist's eye observes men at their burrow mouths as muskrats in the river meadows.",
+   "quote": "As I walked in the woods to see the birds and squirrels, so I walked in the village to see the men and boys",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "What did he observe to be the vitals of the village?",
+   "choices": [
+    "The church, the school, and the town hall",
+    "The grocery, the bar-room, the post-office, and the bank",
+    "The railroad, the mill, and the tavern",
+    "The jail, the bell, and the fire-engine"
+   ],
+   "answer": 1,
+   "explain": "The vitals are organs of appetite and exchange; the bell, big gun, and fire-engine he lists separately, as necessary parts of the machinery.",
+   "quote": "I observed that the vitals of the village were the grocery, the bar-room, the post-office, and the bank",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "On what errand was he seized and put into jail, one afternoon near the end of the first summer?",
+   "choices": [
+    "Collecting the mail",
+    "Going to the village to get a shoe from the cobbler's",
+    "Selling his beans",
+    "Attending a town meeting"
+   ],
+   "answer": 1,
+   "explain": "The errand's ordinariness is the point: the State laid hold of a citizen fetching his mended shoe, as he tells it in this chapter.",
+   "quote": "when I went to the village to get a shoe from the cobbler's, I was seized and put into jail",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "Why was he jailed, as this chapter states it?",
+   "choices": [
+    "For bathing in the pond on Sunday",
+    "Because he did not pay a tax to, or recognize the authority of, the State which buys and sells men and children like cattle",
+    "For cutting wood on another's land",
+    "For refusing to serve on a jury"
+   ],
+   "answer": 1,
+   "explain": "Walden's own statement of the reason names slavery: the State buys and sells men, women, and children, like cattle, at the door of its senate-house. The fuller argument, and the Mexican War, belong to the appended essay.",
+   "quote": "the State which buys and sells men, women, and children, like cattle, at the door of its senate-house",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "What did he prefer, rather than resist the arrest forcibly?",
+   "choices": [
+    "To pay the tax under protest",
+    "That society should run 'amok' against him, it being the desperate party",
+    "To hide in the woods until dark",
+    "To argue his case before the selectmen"
+   ],
+   "answer": 1,
+   "explain": "He might have run amok against society; instead he let society run amok against him, and spent the night as the State's unwilling guest.",
+   "quote": "I preferred that society should run \"amok\" against me, it being the desperate party",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "What did he do the day after his release?",
+   "choices": [
+    "Left Concord for Canada",
+    "Obtained his mended shoe, and returned to the woods in season for a dinner of huckleberries on Fair Haven Hill",
+    "Sued the constable",
+    "Paid the tax with interest"
+   ],
+   "answer": 1,
+   "explain": "The deflation is deliberate: the State's great gesture ends in a mended shoe and huckleberries. This chapter does not say who, if anyone, paid the tax; the essay appended to this volume names a relative, a fact from outside this chapter.",
+   "quote": "obtained my mended shoe, and returned to the woods in season to get my dinner of huckleberries on Fair Haven Hill",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "When do we begin to find ourselves, in the chapter's meditation on being lost?",
+   "choices": [
+    "When we reach the village",
+    "Not till we are lost, not till we have lost the world",
+    "When we learn the compass",
+    "When we return home"
+   ],
+   "answer": 1,
+   "explain": "Losing the world is the precondition of finding ourselves and realising the infinite extent of our relations: the jail night is one such fruitful losing.",
+   "quote": "Not till we are lost, in other words not till we have lost the world, do we begin to find ourselves",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "What lock or bolt did he keep on his house at the pond?",
+   "choices": [
+    "A padlock on the door",
+    "No lock nor bolt but for the desk which held his papers",
+    "A nail over every window",
+    "A file of soldiers, in effect"
+   ],
+   "answer": 1,
+   "explain": "The unlocked house, respected though he never fastened his door night or day, is his standing argument that simple living dissolves thieving.",
+   "quote": "I had no lock nor bolt but for the desk which held my papers",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "What was the only thing he ever missed from the unlocked house?",
+   "choices": [
+    "His axe",
+    "One small book, a volume of Homer, which perhaps was improperly gilded",
+    "A bag of beans",
+    "His manuscript journal"
+   ],
+   "answer": 1,
+   "explain": "The single theft is a joke at his own expense: the gilded Homer tempted where beans and tools did not.",
+   "quote": "I never missed anything but one small book, a volume of Homer, which perhaps was improperly gilded",
+   "anchor": "The Village",
+   "part": 7
+  },
+  {
+   "q": "What is a lake, in this chapter's most famous sentence?",
+   "choices": [
+    "A well for the village",
+    "Earth's eye, in which the beholder measures the depth of his own nature",
+    "A mirror that flatters the hills",
+    "A reservoir for the railroad"
+   ],
+   "answer": 1,
+   "explain": "The sentence joins the pond's depth to the reader's: to look into Walden is to take the measure of oneself.",
+   "quote": "It is earth's eye; looking into which the beholder measures the depth of his own nature.",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "What are Walden's dimensions, as he gives them?",
+   "choices": [
+    "A mile long and a mile in circumference",
+    "Half a mile long, a mile and three quarters in circumference, about sixty-one and a half acres",
+    "Ninety acres, and bottomless",
+    "Two miles long, in Nine Acre Corner"
+   ],
+   "answer": 1,
+   "explain": "He surveys his pond as exactly as he accounts his beans: a clear and deep green well of about sixty-one and a half acres.",
+   "quote": "half a mile long and a mile and three quarters in circumference, and contains about sixty-one and a half acres",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "Why is Walden blue at one time and green at another, even from the same point of view?",
+   "choices": [
+    "The weeds grow and die with the seasons",
+    "Lying between earth and heaven, it partakes of the colour of both",
+    "The railroad sandbank stains it",
+    "The fish stir its sediment"
+   ],
+   "answer": 1,
+   "explain": "Near at hand it is yellowish over the sand, then light green, deepening to dark green; from a hilltop it reflects the sky. The two colours are the pond's double citizenship.",
+   "quote": "Walden is blue at one time and green at another, even from the same point of view.",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "How transparent is the water?",
+   "choices": [
+    "The bottom is lost below ten feet",
+    "The bottom can easily be discerned at twenty-five or thirty feet",
+    "It is clear only in winter",
+    "It is clear only at the shore"
+   ],
+   "answer": 1,
+   "explain": "Paddling over it, you may see the perch and shiners many feet beneath the surface, distinguished by their transverse bars.",
+   "quote": "The water is so transparent that the bottom can easily be discerned at the depth of twenty-five or thirty feet.",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "What happened to his axe one winter, when he had been cutting holes through the ice to catch pickerel?",
+   "choices": [
+    "It broke at the handle",
+    "It slid four or five rods across the ice and directly into one of the holes, where the water was twenty-five feet deep",
+    "A pickerel dragged it under",
+    "It was stolen by an ice-cutter"
+   ],
+   "answer": 1,
+   "explain": "As if some evil genius had directed it, the axe found the one hole in the ice: a parable of the pond's depth, told as a mishap.",
+   "quote": "it slid four or five rods directly into one of the holes, where the water was twenty-five feet deep",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "What do some think of Walden's depth?",
+   "choices": [
+    "That it is exactly one hundred feet",
+    "Some think it is bottomless",
+    "That it is shallower than Flint's Pond",
+    "That it dries up in August"
+   ],
+   "answer": 1,
+   "explain": "Against the legend of bottomlessness he sets his own soundings (given fully in The Pond in Winter): the pond has a bottom, and a regular one.",
+   "quote": "Some think it is bottomless.",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "What is Walden on a fair day in September or October?",
+   "choices": [
+    "A perfect forest mirror",
+    "A sheet of molten iron",
+    "A second sky, but greener",
+    "A harbour for boats"
+   ],
+   "answer": 0,
+   "explain": "Set round with stones as precious to his eye as if fewer or rarer, the pond in autumn stillness is the chapter's emblem of purity.",
+   "quote": "In such a day, in September or October, Walden is a perfect forest mirror",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "What does he call White Pond and Walden together?",
+   "choices": [
+    "Two wells of Concord",
+    "Great crystals on the surface of the earth, Lakes of Light",
+    "The eyes of the county",
+    "Sister ponds of the railroad"
+   ],
+   "answer": 1,
+   "explain": "The two pure ponds are crystals: too pure to have a market value, they contain no muck, and men run after the diamond of Kohinoor instead.",
+   "quote": "White Pond and Walden are great crystals on the surface of the earth, Lakes of Light.",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "How does Flint's Pond compare with Walden, in his judgment?",
+   "choices": [
+    "Smaller and purer",
+    "Larger, at one hundred and ninety-seven acres, and more fertile in fish, but comparatively shallow, and not remarkably pure",
+    "Deeper, and colder in summer",
+    "Equal in every respect"
+   ],
+   "answer": 1,
+   "explain": "Size and fish lose to purity: Flint's, named for a farmer whose shores were laid bare, is the worldly pond beside Walden's consecrated one.",
+   "quote": "being said to contain one hundred and ninety-seven acres, and is more fertile in fish; but it is comparatively shallow, and not remarkably pure",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "What did he find himself surrounded by, paddling gently to a place where the surface glimmered?",
+   "choices": [
+    "Pickerel of a great size",
+    "Myriads of small perch, about five inches long, of a rich bronze colour in the green water",
+    "Skater insects only",
+    "A school of shiners, no perch"
+   ],
+   "answer": 1,
+   "explain": "The perch dimple the surface and leave bubbles on it, improving the short season before winter draws an icy shutter over their broad skylight.",
+   "quote": "myriads of small perch, about five inches long, of a rich bronze color in the green water",
+   "anchor": "The Ponds",
+   "part": 8
+  },
+  {
+   "q": "Where was Thoreau bound, and for what, when the shower drove him to John Field's house?",
+   "choices": [
+    "To the village, to sell beans",
+    "A-fishing to Fair Haven, to eke out his scanty fare of vegetables",
+    "To Boston, to lecture",
+    "To the railroad, to meet a friend"
+   ],
+   "answer": 1,
+   "explain": "The chapter begins as a fishing excursion in the rain and becomes the book's most direct attempt to convert a neighbour.",
+   "quote": "I set out one afternoon to go a-fishing to Fair Haven, through the woods, to eke out my scanty fare of vegetables.",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What is the culture of an Irishman, in his notorious phrase?",
+   "choices": [
+    "An easy art, learned in a season",
+    "An enterprise to be undertaken with a sort of moral bog hoe",
+    "Impossible in a new country",
+    "A matter for priests, not farmers"
+   ],
+   "answer": 1,
+   "explain": "Field works a boggy farm by old-country methods; to cultivate such a life, Thoreau says, takes a moral bog hoe, and he offers his own experience as the tool.",
+   "quote": "the culture of an Irishman is an enterprise to be undertaken with a sort of moral bog hoe",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What is Field's method of catching perch, and why does Thoreau single it out?",
+   "choices": [
+    "With a net, at night",
+    "He catches shiners with fishworms, and baits the perch with them: two labours where one would do",
+    "With his bare hands",
+    "With a spear, by torchlight"
+   ],
+   "answer": 1,
+   "explain": "The double bait is Field's economy in miniature: derivative old-country modes that make a poor man poorer, catching the bait to catch the fish.",
+   "quote": "\"I catch shiners with fishworms, and bait the perch with them.\"",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What does his wife's hopeful face and John's demurring show, at the chapter's turning point?",
+   "choices": [
+    "That the Fields accept his advice at once",
+    "That before he reached the pond, some fresh impulse had brought out John Field with altered mind, letting go 'bogging' for this sunset",
+    "That John refuses to fish ever again",
+    "That the rain had stopped"
+   ],
+   "answer": 1,
+   "explain": "For one sunset the advice seems to take: Field lets go his bogging and comes out to fish, though the chapter doubts the change will last.",
+   "quote": "Before I had reached the pond some fresh impulse had brought out John Field, with altered mind, letting go \"bogging\" ere this sunset.",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "Why does he call Field poor in a deeper sense than money?",
+   "choices": [
+    "Field owes money to the whole village",
+    "He is a poor man, born to be poor, with his inherited Irish poverty or poor life, not to rise till his bog-trotting feet get talaria to their heels",
+    "Field has too many children to feed",
+    "Field's farm is under water"
+   ],
+   "answer": 1,
+   "explain": "The poverty is inherited habit, Adam's grandmother and boggy ways: Field is poor because his mode of life makes poverty, as Thoreau's mode makes wealth of mornings.",
+   "quote": "yet he a poor man, born to be poor, with his inherited Irish poverty or poor life",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What does he trust about John Field and this very chapter?",
+   "choices": [
+    "That Field will buy the book",
+    "Poor John Field! I trust he does not read this, unless he will improve by it",
+    "That Field will move to Walden Pond",
+    "That Field's sons will become scholars"
+   ],
+   "answer": 1,
+   "explain": "The aside is half tenderness, half despair: the portrait is a sermon its subject must not hear unless it can mend him.",
+   "quote": "Poor John Field!--I trust he does not read this, unless he will improve by it",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What is Field thinking to live by, in the chapter's closing judgment?",
+   "choices": [
+    "A new American mode of farming",
+    "Some derivative old-country mode in this primitive new country, to catch perch with shiners",
+    "Thoreau's own mode, exactly",
+    "No mode at all"
+   ],
+   "answer": 1,
+   "explain": "The perch-and-shiner method stands for the whole: imported habits, at two removes from life, in a country that offers the thing itself.",
+   "quote": "thinking to live by some derivative old-country mode in this primitive new country--to catch perch with shiners",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What had the visitor who came before him remarked about the Irishmen's shadows?",
+   "choices": [
+    "That they were longer at evening",
+    "That the shadows of some Irishmen before him had no halo about them, that it was only natives that were so distinguished",
+    "That they frightened the fish",
+    "That they showed rain coming"
+   ],
+   "answer": 1,
+   "explain": "The chapter opens under this sign: a halo, in the mist, distinguishes the native from the immigrant, a piece of folk optics Thoreau turns into the chapter's theme of two modes of life.",
+   "quote": "the shadows of some Irishmen before him had no halo about them, that it was only natives that were so distinguished",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "Why does he pity Field's hard work at bogging, in particular?",
+   "choices": [
+    "Bogging is unhealthy work",
+    "Field labours the whole year to pay for tea, coffee, butter, and fine flour, the gross groceries that keep him poor; simpler fare would free him",
+    "Bogging pays less than fishing",
+    "The farm belongs to another man"
+   ],
+   "answer": 1,
+   "explain": "His counsel to Field (given in the talk this chapter reports) is Economy applied: give up the dear groceries, work less, and be rich in time. The list of groceries is the chapter's burden, though the sentence here is paraphrase; the text's own words are that Field is 'bogging' to pay for them.",
+   "quote": "letting go \"bogging\" ere this sunset",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What does the shower itself do in the chapter's design?",
+   "choices": [
+    "It ruins the fishing entirely",
+    "It drives him under Field's roof, where the talk happens; the gods' forked flashes rout a poor unarmed fisherman into his neighbour's house",
+    "It fills the pond for winter",
+    "It washes out the bean rows"
+   ],
+   "answer": 1,
+   "explain": "The storm is the plot's machinery: 'The gods must be proud, thought I, with such forked flashes to rout a poor unarmed fisherman.' Without the rain, no sermon at Baker Farm.",
+   "quote": "The gods must be proud, thought I, with such forked flashes to rout a poor unarmed fisherman.",
+   "anchor": "Baker Farm",
+   "part": 9
+  },
+  {
+   "q": "What two instincts does Thoreau confess to finding in himself?",
+   "choices": [
+    "One toward town life, one toward the woods",
+    "An instinct toward a higher, spiritual life, and another toward a primitive rank and savage one; and he reverences them both",
+    "One toward fishing, one toward farming",
+    "One toward reading, one toward writing"
+   ],
+   "answer": 1,
+   "explain": "The chapter's honesty is in the both: he will not pretend the savage instinct away, but reverences it while obeying the higher.",
+   "quote": "I found in myself, and still find, an instinct toward a higher, or, as it is named, spiritual life",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What had he done about fowling before going to the woods?",
+   "choices": [
+    "Bought a new gun",
+    "He had long felt differently about fowling, and sold his gun before he went to the woods",
+    "Taken up falconry",
+    "Become a market hunter"
+   ],
+   "answer": 1,
+   "explain": "Fishing he still practised for a time; the gun he had already renounced, a sign of the clarifying process the chapter describes.",
+   "quote": "I speak of fishing only now, for I had long felt differently about fowling, and sold my gun before I went to the woods.",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What happens to him when he fishes, in later years?",
+   "choices": [
+    "He catches more than ever",
+    "He cannot fish without falling a little in self-respect",
+    "He feels the fisherman's luck improve",
+    "He pities the worms only"
+   ],
+   "answer": 1,
+   "explain": "The instinct for fishing revives, but the verdict after is constant: it would have been better if he had not fished. He did not pity the fishes nor the worms; the loss was in himself.",
+   "quote": "I have found repeatedly, of late years, that I cannot fish without falling a little in self-respect.",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What period is there in the history of the individual, as of the race?",
+   "choices": [
+    "When the farmers are the best men",
+    "When the hunters are the 'best men,' as the Algonquins called them",
+    "When the merchants rule",
+    "When no one eats meat"
+   ],
+   "answer": 1,
+   "explain": "Hunting is a stage, honoured in its season: the youth goes to the woods a hunter and fisher, until, if he has the seeds of a better life, he leaves the gun and fish-pole behind.",
+   "quote": "when the hunters are the \"best men,\" as the Algonquins called them",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What was his practical objection to animal food?",
+   "choices": [
+    "Its price",
+    "Its uncleanness; and the fish, caught, cleaned, cooked, and eaten, seemed not to have fed him essentially",
+    "Its scarcity at the pond",
+    "Its taste"
+   ],
+   "answer": 1,
+   "explain": "The objection is practical before it is moral: animal food is unclean to handle and, for all the labour, does not feed the essential man.",
+   "quote": "The practical objection to animal food in my case was its uncleanness",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What is it not, that defiles a man, in the chapter's scripture turn?",
+   "choices": [
+    "Not the quantity of food",
+    "Not that food which entereth into the mouth, but the appetite with which it is eaten",
+    "Not vegetable food",
+    "Not food eaten on Fridays"
+   ],
+   "answer": 1,
+   "explain": "Quality and quantity are nothing beside devotion to sensual savours: the appetite, not the viand, is the defilement.",
+   "quote": "Not that food which entereth into the mouth defileth a man, but the appetite with which it is eaten.",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What reproach does he put as a question to the reader?",
+   "choices": [
+    "Is it not a reproach that man keeps dogs?",
+    "Is it not a reproach that man is a carnivorous animal?",
+    "Is it not a reproach that man cooks his food?",
+    "Is it not a reproach that man fishes on Sunday?"
+   ],
+   "answer": 1,
+   "explain": "Man can live by preying on other animals, but it is a miserable way; the benefactor of the race will teach a more innocent and wholesome diet.",
+   "quote": "Is it not a reproach that man is a carnivorous animal?",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What is part of the destiny of the human race, in its gradual improvement?",
+   "choices": [
+    "To eat animals more scientifically",
+    "To leave off eating animals, as surely as the savage tribes have left off eating each other",
+    "To farm the ocean",
+    "To return to the hunter stage"
+   ],
+   "answer": 1,
+   "explain": "The prophecy is gradualist: improvement, not sudden conversion, will do it, as contact with the more civilised ended cannibalism.",
+   "quote": "it is a part of the destiny of the human race, in its gradual improvement, to leave off eating animals",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What does he say no man ever did, about following his genius?",
+   "choices": [
+    "No man ever followed his genius till it enriched him",
+    "No man ever followed his genius till it misled him",
+    "No man ever followed his genius alone",
+    "No man ever followed his genius in winter"
+   ],
+   "answer": 1,
+   "explain": "The faintest but constant suggestions of a man's genius are certainly true; resoluteness, not safety, is the road, even if the result were bodily weakness.",
+   "quote": "No man ever followed his genius till it misled him.",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What are the greatest gains and values?",
+   "choices": [
+    "The most advertised",
+    "Farthest from being appreciated",
+    "Always monetary",
+    "Found only in cities"
+   ],
+   "answer": 1,
+   "explain": "We appreciate no man's earnings, he says, but the gross; the chapter's whole labour is to revalue gains that never reach a ledger.",
+   "quote": "The greatest gains and values are farthest from being appreciated.",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What is chastity, in the chapter's definition?",
+   "choices": [
+    "A rule of the church",
+    "The flowering of man, of which Genius, Heroism, and Holiness are but various fruits",
+    "A coldness of temperament",
+    "A vow for hermits only"
+   ],
+   "answer": 1,
+   "explain": "Purity is generative: man flows at once to God when the channel of purity is open, and the fruits succeed the flower.",
+   "quote": "Chastity is the flowering of man; and what are called Genius, Heroism, Holiness, and the like, are but various fruits which succeed it.",
+   "anchor": "Higher Laws",
+   "part": 10
+  },
+  {
+   "q": "What did Thoreau find the two large ants on his wood-pile doing?",
+   "choices": [
+    "Building a nest together",
+    "Fiercely contending with one another, the one red, the other much larger and black",
+    "Carrying a crumb in partnership",
+    "Fleeing a spider"
+   ],
+   "answer": 1,
+   "explain": "One red ant and one black, nearly half an inch long, were locked in combat on the chips; looking farther, he found a battlefield.",
+   "quote": "I observed two large ants, the one red, the other much larger, nearly half an inch long, and black, fiercely contending with one another.",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What was the ant fight, in his Latin distinction?",
+   "choices": [
+    "Not a bellum, but a duellum",
+    "Not a duellum, but a bellum, a war between two races of ants",
+    "A mere skirmish of scouts",
+    "A civil war within one nest"
+   ],
+   "answer": 1,
+   "explain": "The chips were covered with combatants, two reds often to one black: the only battle-field he ever trod while the battle was raging.",
+   "quote": "it was not a duellum, but a bellum, a war between two races of ants",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "How does he style the two ant armies?",
+   "choices": [
+    "The red conscripts and the black militia",
+    "The red republicans on the one hand, and the black imperialists on the other",
+    "The red farmers and the black merchants",
+    "The red Spartans and the black Athenians"
+   ],
+   "answer": 1,
+   "explain": "The political colours are deliberate: the wood-pile war mirrors the human one, with as much pertinacity as bulldogs, and a principle at stake.",
+   "quote": "the red republicans on the one hand, and the black imperialists on the other",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What did he never learn about the ant war?",
+   "choices": [
+    "Where it was fought",
+    "Which party was victorious, nor the cause of the war",
+    "Whether the ants had generals",
+    "Whether it lasted a day"
+   ],
+   "answer": 1,
+   "explain": "Like a honest historian, he records the carnage and confesses the rest unknown, having felt his feelings harrowed as by a human battle before his door.",
+   "quote": "I never learned which party was victorious, nor the cause of the war",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "When does he date the ant battle, with mock precision?",
+   "choices": [
+    "In the Presidency of Tyler, before the Mexican War",
+    "In the Presidency of Polk, five years before the passage of Webster's Fugitive-Slave Bill",
+    "In the year of the great frost",
+    "On the Fourth of July"
+   ],
+   "answer": 1,
+   "explain": "The dating is a barb: the heroic ant war is set against the human politics of slavery's compromise, and not to avoid a three-penny tax on their tea.",
+   "quote": "The battle which I witnessed took place in the Presidency of Polk, five years before the passage of Webster's Fugitive-Slave Bill.",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "How does the partridge behave, leading her brood past his windows?",
+   "choices": [
+    "She attacks the window glass",
+    "Clucking and calling to them like a hen, proving herself the hen of the woods",
+    "She leaves the brood to forage alone",
+    "She mimics a wounded bird"
+   ],
+   "answer": 1,
+   "explain": "The shy Tetrao umbellus becomes a hen in motherhood; her chicks, by instinct, freeze among the leaves in the very posture in which they fell.",
+   "quote": "clucking and calling to them like a hen, and in all her behavior proving herself the hen of the woods",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What must you do, to see the woods' inhabitants?",
+   "choices": [
+    "Walk fast and far",
+    "Sit still long enough in some attractive spot in the woods, and all its inhabitants may exhibit themselves to you by turns",
+    "Bait them with beans",
+    "Climb a pine at dawn"
+   ],
+   "answer": 1,
+   "explain": "The method is the book's own: stillness, not pursuit, populates the woods. The naturalist sits; the neighbours arrive.",
+   "quote": "You only need sit still long enough in some attractive spot in the woods that all its inhabitants may exhibit themselves to you by turns.",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What question does he ask about man's animal neighbours?",
+   "choices": [
+    "Why has man just these species of animals for his neighbors; as if nothing but a mouse could have filled this crevice?",
+    "Why do the animals shun the village?",
+    "Why are there no wolves at Walden?",
+    "Why do cats prefer rugs?"
+   ],
+   "answer": 0,
+   "explain": "The mouse in the crevice of his house raises the chapter's title question: the brute neighbours are as appointed as the human ones.",
+   "quote": "Why has man just these species of animals for his neighbors; as if nothing but a mouse could have filled this crevice?",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What fabulous creature had been reported, a few years before, in a Lincoln farm-house?",
+   "choices": [
+    "A two-headed calf",
+    "A 'winged cat'",
+    "A white crow",
+    "A fish with legs"
+   ],
+   "answer": 1,
+   "explain": "The winged cat, perhaps part flying squirrel by prolific hybrid, would have been the right kind of cat for a poet to keep, as his horse should be winged too.",
+   "quote": "there was what was called a \"winged cat\" in one of the farm-houses in Lincoln nearest the pond",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "How does he describe his October contest with the loon?",
+   "choices": [
+    "A war to the death",
+    "A pretty game, played on the smooth surface of the pond, a man against a loon",
+    "A lesson in humility only",
+    "A waste of an afternoon"
+   ],
+   "answer": 1,
+   "explain": "He paddles where the loon will surface; the loon laughs and dives; the game is fair, and the loon, he grants, is the better player.",
+   "quote": "It was a pretty game, played on the smooth surface of the pond, a man against a loon.",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What was the loon's cry, in his final word on it?",
+   "choices": [
+    "His looning, perhaps the wildest sound that is ever heard here",
+    "A mere squawk of alarm",
+    "An imitation of the train whistle",
+    "The pond's evening bell"
+   ],
+   "answer": 0,
+   "explain": "The loon's wild laughter, making the woods ring far and wide, outdoes the hunters who sweep the pond with spy-glasses, ten men to one loon.",
+   "quote": "This was his looning--perhaps the wildest sound that is ever heard here, making the woods ring far and wide.",
+   "anchor": "Brute Neighbors",
+   "part": 11
+  },
+  {
+   "q": "What did Thoreau do when he came to build his chimney?",
+   "choices": [
+    "Hired a Concord mason",
+    "Studied masonry, and built it himself",
+    "Built it of sod",
+    "Did without a chimney the first winter"
+   ],
+   "answer": 1,
+   "explain": "The chimney, rising through the house to the heavens, is the house's most vital part; he lingered most about the fireplace.",
+   "quote": "When I came to build my chimney I studied masonry.",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "When did he plaster his house?",
+   "choices": [
+    "In midsummer, before the chimney",
+    "Not till it was freezing weather",
+    "The following spring",
+    "He never plastered it"
+   ],
+   "answer": 1,
+   "explain": "He did not plaster till freezing weather, and the house never pleased his eye so much afterward, though it was more comfortable.",
+   "quote": "I did not plaster till it was freezing weather.",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "When does he say he first began truly to inhabit his house?",
+   "choices": [
+    "When the roof was finished",
+    "When he began to use it for warmth as well as shelter",
+    "When the first visitor came",
+    "When the beans were harvested"
+   ],
+   "answer": 1,
+   "explain": "House-warming is literal: inhabiting begins with the first fire kept against the cold, not with the last nail.",
+   "quote": "I now first began to inhabit my house, I may say, when I began to use it for warmth as well as shelter.",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "What had he made the previous winter, for the sake of the experiment?",
+   "choices": [
+    "A pair of snowshoes",
+    "A small quantity of lime by burning the shells of the Unio fluviatilis, the river mussel",
+    "A cooking stove",
+    "A batch of maple sugar"
+   ],
+   "answer": 1,
+   "explain": "Knowing where his materials came from is the experiment's ethic applied to mortar: even the lime is homemade, from river shells.",
+   "quote": "I had the previous winter made a small quantity of lime by burning the shells of the Unio fluviatilis",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "What befell the visitor who ventured to substitute deeds for words at the plastering?",
+   "choices": [
+    "He plastered the whole wall neatly",
+    "He received the whole contents of his trowel in his ruffled shirt-front",
+    "He fell from the ladder",
+    "He demanded wages"
+   ],
+   "answer": 1,
+   "explain": "The anecdote teaches the casualties to which the plasterer is liable, and why Thoreau admired the economy and convenience of plastering done well.",
+   "quote": "received the whole contents in his ruffled",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "What surprised him about the new bricks at his hearth?",
+   "choices": [
+    "How cold they were",
+    "How thirsty the bricks were, drinking up all the moisture in the plaster, and how many pailfuls of water it takes to christen a new hearth",
+    "How unevenly they burned",
+    "How the village charged for them"
+   ],
+   "answer": 1,
+   "explain": "The thirsty bricks are observed like animals at a trough: building, in this book, is natural history too.",
+   "quote": "I was surprised to see how thirsty the bricks were which drank up all the moisture in my plaster",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "What did the wasps do in October?",
+   "choices": [
+    "Built a nest in the chimney",
+    "Came by thousands to his lodge as to winter quarters, settling on windows and walls, sometimes deterring visitors from entering",
+    "Stung his visitors away",
+    "Ate his stored chestnuts"
+   ],
+   "answer": 1,
+   "explain": "They never molested him seriously, though they bedded with him: the house-warming is shared with the woods' own tenants.",
+   "quote": "The wasps came by thousands to my lodge in October, as to winter quarters",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "What fruit of the woods did he discover digging for fishworms?",
+   "choices": [
+    "The checkerberry",
+    "The ground-nut, Apios tuberosa, the potato of the aborigines",
+    "The wild grape",
+    "The chestnut, already stored"
+   ],
+   "answer": 1,
+   "explain": "The ground-nut, a fabulous fruit of his childhood memory, proves real, better boiled than roasted: the woods feed the house as well as warm it.",
+   "quote": "I discovered the ground-nut (Apios tuberosa) on its string, the potato of the aborigines",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "When had the snow already covered the ground, as the chapter dates the winter's setting in?",
+   "choices": [
+    "The first of December",
+    "Since the 25th of November",
+    "Not until January",
+    "The night the plastering finished only"
+   ],
+   "answer": 1,
+   "explain": "Just as he finished plastering, the winter set in good earnest; the snow had covered the ground since the 25th of November, and he withdrew yet farther into his shell.",
+   "quote": "The snow had already covered the ground since the 25th of November",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "How did his firewood warm him twice, as his driver prophesied when he was ploughing?",
+   "choices": [
+    "Once in the cutting, once in the carrying",
+    "Once while he was splitting it, and again when it was on the fire",
+    "Once in the shed, once in the stove",
+    "Once for him, once for his visitor"
+   ],
+   "answer": 1,
+   "explain": "The old saw is the chapter's economy in a sentence: wood is the fuel that pays its gatherer in advance.",
+   "quote": "they warmed me twice--once while I was splitting them, and again when they were on the fire",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "What did the moles do in his cellar?",
+   "choices": [
+    "Ate all his potatoes",
+    "Nested there, nibbling every third potato, and making a snug bed of hair left after plastering and of brown paper",
+    "Dug under the chimney",
+    "Kept the wasps away"
+   ],
+   "answer": 1,
+   "explain": "Even the wildest animals love comfort and warmth as well as man: the cellar's tenants make the house-warming general.",
+   "quote": "The moles nested in my cellar, nibbling every third potato",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "Why did the small cooking-stove of the next winter disappoint him?",
+   "choices": [
+    "It burned too much wood",
+    "It concealed the fire, and he felt as if he had lost a companion; you can always see a face in the fire",
+    "It smoked worse than the chimney",
+    "It was too small for his kettle"
+   ],
+   "answer": 1,
+   "explain": "The stove was economy without society: the open fire had been a companion with a face, and its loss outweighed the saving.",
+   "quote": "it concealed the fire, and I felt as if I had lost a companion",
+   "anchor": "House-Warming",
+   "part": 12
+  },
+  {
+   "q": "Who lived east of his bean-field, across the road, in the chapter's first portrait?",
+   "choices": [
+    "Brister Freeman",
+    "Cato Ingraham, slave of Duncan Ingraham, for whom a house was built in Walden Woods",
+    "Wyman the potter",
+    "Hugh Quoil"
+   ],
+   "answer": 1,
+   "explain": "Cato, 'not Uticensis, but Concordiensis,' heads the roll of the woods' former inhabitants; his half-obliterated cellar-hole still remains, concealed by a fringe of pines.",
+   "quote": "lived Cato Ingraham, slave of Duncan Ingraham, Esquire, gentleman, of Concord village, who built his slave a house",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "What remains of Cato's dwelling?",
+   "choices": [
+    "A standing chimney",
+    "His half-obliterated cellar-hole, concealed from the traveller by a fringe of pines",
+    "An orchard of apple trees",
+    "A well of clear water"
+   ],
+   "answer": 1,
+   "explain": "The cellar-hole is the chapter's recurring monument: all that the woods keep of the men who lived by this road.",
+   "quote": "Cato's half-obliterated cellar-hole still remains, though known to few, being concealed from the traveller by a fringe of pines.",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "What did Zilpha, the coloured woman near the corner of his field, do in her little house?",
+   "choices": [
+    "Kept a tavern for travellers",
+    "Spun linen for the townsfolk, making the Walden Woods ring with her shrill singing",
+    "Taught school to the slaves' children",
+    "Sold earthenware"
+   ],
+   "answer": 1,
+   "explain": "Zilpha's loud and notable voice is the chapter's music: the woods once rang with the lives this chapter exhumes.",
+   "quote": "where she spun linen for the townsfolk, making the Walden Woods ring with her shrill singing",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "How is Brister Freeman styled on his epitaph in the Lincoln burying-ground?",
+   "choices": [
+    "Brister Freeman, a handy Negro",
+    "'Sippio Brister,' a man of colour, near the unmarked graves of British grenadiers",
+    "Scipio Africanus, without qualification",
+    "A soldier of the Revolution"
+   ],
+   "answer": 1,
+   "explain": "Thoreau reads the stone with irony: 'Sippio Brister' (Scipio Africanus he had some title to be called), set down as 'a man of color,' as if he were discolored.",
+   "quote": "where he is styled \"Sippio Brister\"--Scipio Africanus he had some title to be called--\"a man of color,\" as if he were discolored",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "What did Brister plant and tend on Brister's Hill, that still grows there?",
+   "choices": [
+    "A grove of pines",
+    "Apple trees, large old trees now, their fruit still wild and ciderish to Thoreau's taste",
+    "A garden of beans",
+    "Grapevines"
+   ],
+   "answer": 1,
+   "explain": "The planted tree outlives the planter: Brister's apples are the chapter's sweetest monument, still fruiting on the hill that keeps his name.",
+   "quote": "the apple trees which Brister planted and tended; large old trees now, but their fruit still wild and ciderish to my taste",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "Who furnished his townsmen with earthenware, squatting farther in the woods?",
+   "choices": [
+    "Cato Ingraham",
+    "Wyman the potter",
+    "Hugh Quoil",
+    "The Stratton family"
+   ],
+   "answer": 0,
+   "explain": "Wyman the potter left descendants to succeed him; a man carrying pottery to market once stopped at the bean-field to ask after Wyman the younger.",
+   "quote": "Wyman the potter squatted, and furnished his townsmen with earthenware, and left descendants to succeed him.",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "Who was the last inhabitant of these woods before Thoreau?",
+   "choices": [
+    "An English hermit",
+    "An Irishman, Hugh Quoil, who occupied Wyman's tenement",
+    "A runaway slave",
+    "The poet of the winter evenings"
+   ],
+   "answer": 1,
+   "explain": "Quoil died in the road at the foot of Brister's Hill shortly after Thoreau came to the woods, so that he is not remembered as a neighbour; the soiled playing cards scattered on his floor close the portrait.",
+   "quote": "The last inhabitant of these woods before me was an Irishman, Hugh Quoil",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "What does Thoreau conclude about how much the memory of these inhabitants enhances the landscape?",
+   "choices": [
+    "Greatly; every stone speaks of them",
+    "How little does the memory of these human inhabitants enhance the beauty of the landscape",
+    "Exactly as much as their orchards",
+    "More than the pond itself"
+   ],
+   "answer": 1,
+   "explain": "The judgment is severe and elegiac at once: the deep Walden Pond and cool Brister's Spring are the privileges, and the men's memory adds little to the beauty.",
+   "quote": "how little does the memory of these human inhabitants enhance the beauty of the landscape!",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "Who was the winter visitor who came from farthest to his lodge, through deepest snows?",
+   "choices": [
+    "A farmer from Lexington",
+    "A poet, whom nothing can deter, for he is actuated by pure love",
+    "A reporter from Boston",
+    "A soldier home from Mexico"
+   ],
+   "answer": 1,
+   "explain": "A farmer, hunter, soldier, reporter, even a philosopher may be daunted; nothing can deter a poet. The chapter does not name him; he is Ellery Channing, a fact from outside this chapter.",
+   "quote": "The one who came from farthest to my lodge, through deepest snows and most dismal tempests, was a poet.",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "What other welcome visitor of the last winter does he record?",
+   "choices": [
+    "The tax collector, forgiven",
+    "One who came through snow and rain and darkness, till he saw the lamp through the trees, and shared some long winter evenings",
+    "A hound lost from Weston",
+    "His brother's ghost"
+   ],
+   "answer": 1,
+   "explain": "The lamp through the trees is the hermitage's beacon: the unnamed visitor (Amos Bronson Alcott, by outside account, a fact not stated in this chapter) shared the long winter evenings.",
+   "quote": "till he saw my lamp through the trees, and shared with me some long winter evenings",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "Whom did he sometimes expect, everywhere, who never comes?",
+   "choices": [
+    "The landlord",
+    "The Visitor who never comes",
+    "The assessor",
+    "The spring"
+   ],
+   "answer": 1,
+   "explain": "The capital V makes the expectation theological: beside the poet and the philosopher stands the awaited Visitor, the chapter's quiet closing mystery.",
+   "quote": "There too, as everywhere, I sometimes expected the Visitor who never comes.",
+   "anchor": "Former Inhabitants and Winter Visitors",
+   "part": 13
+  },
+  {
+   "q": "What did Thoreau throw out on the snow-crust by his door, and watch?",
+   "choices": [
+    "A bushel of beans",
+    "Half a bushel of ears of sweet corn which had not got ripe, bait for the various animals",
+    "Crumbs of bread for the chickadees only",
+    "His bean-field accounts"
+   ],
+   "answer": 1,
+   "explain": "The unripe corn is winter hospitality: an experiment in acquaintance, as the bean-field was in summer.",
+   "quote": "I threw out half a bushel of ears of sweet corn, which had not got ripe, on to the snow-crust by my door",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "Who usually waked him in the dawn?",
+   "choices": [
+    "The cockerel he never kept",
+    "The red squirrel, coursing over the roof and up and down the sides of the house",
+    "The fox, barking at his window",
+    "The jays, screaming an eighth of a mile off"
+   ],
+   "answer": 1,
+   "explain": "The red squirrel (Sciurus Hudsonius) is the hermitage's alarm clock, as if sent out of the woods for this purpose.",
+   "quote": "Usually the red squirrel (Sciurus Hudsonius) waked me in the dawn, coursing over the roof and up and down the sides of the house",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "When did the rabbits come to the corn?",
+   "choices": [
+    "At noon",
+    "In the twilight and the night, regularly, and made a hearty meal",
+    "Only after the spring thaw",
+    "They never came"
+   ],
+   "answer": 1,
+   "explain": "Each species keeps its hour at the corn: rabbits by night, squirrels all day, jays and chickadees in their turns.",
+   "quote": "In the twilight and the night the rabbits came regularly and made a hearty meal.",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "How does he judge the jays, against the squirrels?",
+   "choices": [
+    "The jays were manifestly thieves; the squirrels went to work as if taking what was their own",
+    "The jays were the honest ones",
+    "Both were thieves alike",
+    "He respected the jays more"
+   ],
+   "answer": 0,
+   "explain": "The moralising is playful but pointed: the jays flit stealthily and pick up the kernels the squirrels dropped, and he had not much respect for them.",
+   "quote": "They were manifestly thieves, and I had not much respect for them",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "What did the chickadees do with the crumbs the squirrels dropped?",
+   "choices": [
+    "Buried them in the snow",
+    "Flew to the nearest twig, placed them under their claws, and hammered away with their little bills, as if it were an insect in the bark",
+    "Fed them to their young",
+    "Ignored them for the corn"
+   ],
+   "answer": 1,
+   "explain": "The chickadee's table manners are observed to the claw: the crumb must be reduced before their slender throats can take it.",
+   "quote": "placing them under their claws, hammered away at them with their little bills, as if it were an insect in the bark",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "How familiar did the squirrels at last grow?",
+   "choices": [
+    "They ate from his hand",
+    "They occasionally stepped upon his shoe, when that was the nearest way",
+    "They nested in his chimney",
+    "They followed him to the village"
+   ],
+   "answer": 1,
+   "explain": "Familiarity is the chapter's harvest: the wild neighbours accept the man who sits still among them, as Brute Neighbors promised.",
+   "quote": "The squirrels also grew at last to be quite familiar, and occasionally stepped upon my shoe, when that was the nearest way.",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "What did the fox do at his window by night?",
+   "choices": [
+    "Scratched to be let in",
+    "Came near, attracted by his light, barked a vulpine curse at him, and then retreated",
+    "Stole a chicken",
+    "Slept beneath the window"
+   ],
+   "answer": 1,
+   "explain": "The fox's visit is the wild's own review of the hermitage: curiosity, a curse, and retreat.",
+   "quote": "Sometimes one came near to my window, attracted by my light, barked a vulpine curse at me, and then retreated.",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "What had the mice done to the pitch pines around his house the previous winter?",
+   "choices": [
+    "Gnawed them round, from one to four inches in diameter, mixing pine bark with their other diet in the deep snow",
+    "Built nests in their tops",
+    "Stripped them for his firewood",
+    "Nothing; the pines died of cold"
+   ],
+   "answer": 0,
+   "explain": "Scores of young pines were gnawed by mice in a Norwegian winter for them: one mouse allowed a whole pine tree for its dinner, a providential thinning of trees that grow too densely.",
+   "quote": "which had been gnawed by mice the previous winter--a Norwegian winter for them",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "What is a country without, in his rhetorical question?",
+   "choices": [
+    "Without wolves and bears",
+    "Without rabbits and partridges",
+    "Without ponds",
+    "Without hunters"
+   ],
+   "answer": 1,
+   "explain": "The rabbit that scuds over the snow-crust, the wild free venison asserting the dignity of Nature, prompts it: rabbit and partridge are sure to thrive, like true natives of the soil.",
+   "quote": "What is a country without rabbits and partridges?",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "How does the hunted fox story end, as the hunter told it?",
+   "choices": [
+    "The fox escaped over the pond",
+    "The fox, rolling over the rock, lay dead; the hunter skinned it, and the Weston squire who owned the hounds declined the skin and departed",
+    "The hounds killed the hunter's dog",
+    "The fox was never found"
+   ],
+   "answer": 1,
+   "explain": "The tale within the chapter is the winter hunt in full: a week of hounds hunting on their own account, solved in an evening at the Concord hunter's cottage.",
+   "quote": "the fox, rolling over the rock, lay dead on the ground.",
+   "anchor": "Winter Animals",
+   "part": 14
+  },
+  {
+   "q": "With what instruments did Thoreau survey Walden Pond, early in '46, before the ice broke up?",
+   "choices": [
+    "A boat and a lead line only",
+    "Compass and chain and sounding line",
+    "A level and a theodolite",
+    "His axe and a marked pole"
+   ],
+   "answer": 1,
+   "explain": "He was desirous to recover the long lost bottom of Walden Pond, and surveyed it carefully through the ice.",
+   "quote": "I surveyed it carefully, before the ice broke up, early in '46, with compass and chain and sounding line.",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "What does he remark about men's belief in bottomless ponds?",
+   "choices": [
+    "That it is always justified",
+    "It is remarkable how long men will believe in the bottomlessness of a pond without taking the trouble to sound it",
+    "That sailors started the tales",
+    "That only children believe it"
+   ],
+   "answer": 1,
+   "explain": "He had visited two such Bottomless Ponds in one walk in the neighbourhood: while men believe in the infinite, some ponds will be thought bottomless.",
+   "quote": "It is remarkable how long men will believe in the bottomlessness of a pond without taking the trouble to sound it.",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "How did he fathom the pond?",
+   "choices": [
+    "With a wagon load of inch rope and a 'fifty-six'",
+    "Easily, with a cod-line and a stone weighing about a pound and a half",
+    "By diving in summer",
+    "From the ice-cutters' reports"
+   ],
+   "answer": 1,
+   "explain": "Against the villagers' failed apparatus of rope and fifty-six-pound weight, his cod-line and small stone told accurately when the stone left the bottom.",
+   "quote": "I fathomed it easily with a cod-line and a stone weighing about a pound and a half",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "What was the greatest depth he found?",
+   "choices": [
+    "Sixty feet",
+    "Exactly one hundred and two feet, to which the five feet it has since risen makes one hundred and seven",
+    "One hundred and fifty feet",
+    "Thirty feet, like other ponds"
+   ],
+   "answer": 1,
+   "explain": "A remarkable depth for so small an area, yet not an inch of it can be spared by the imagination.",
+   "quote": "The greatest depth was exactly one hundred and two feet",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "What assurance does he give his readers about Walden's bottom?",
+   "choices": [
+    "That it has none after all",
+    "That Walden has a reasonably tight bottom at a not unreasonable, though at an unusual, depth",
+    "That the bottom is of marble",
+    "That the bottom shifts yearly"
+   ],
+   "answer": 1,
+   "explain": "The comedy is in the qualifications: the legend dies, but the depth survives it, surveyed and regular.",
+   "quote": "Walden has a reasonably tight bottom at a not unreasonable, though at an unusual, depth.",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "What surprised him about the pond's bottom, as he sounded through the ice?",
+   "choices": [
+    "Its mud and weeds",
+    "Its general regularity, conforming to the shores and the neighbouring hills so that a distant promontory betrayed itself in the soundings",
+    "Its sudden pits",
+    "Its covering of sunken logs"
+   ],
+   "answer": 0,
+   "explain": "The bottom's lawfulness becomes a moral instrument: as with shores, so with men; know how a man's shores trend, and infer his depth and concealed bottom.",
+   "quote": "I was surprised at its general regularity.",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "How thick was the ice, while he surveyed?",
+   "choices": [
+    "Six inches",
+    "Sixteen inches thick, undulating under a slight wind like water",
+    "Two feet",
+    "Three inches, and dangerous"
+   ],
+   "answer": 1,
+   "explain": "The ice's undulation defeated the level: a rise or fall of an almost infinitesimal amount made a difference of several feet on a tree across the pond.",
+   "quote": "the ice, which was sixteen inches thick, undulated under a slight wind like water",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "Who came from Cambridge every day to get out the ice?",
+   "choices": [
+    "A dozen Yankees",
+    "To speak literally, a hundred Irishmen, with Yankee overseers",
+    "The railroad company",
+    "Concord farmers"
+   ],
+   "answer": 1,
+   "explain": "The prudent landlord comes in January to cool his summer drink; the ice-cutters, a merry race, invite Thoreau to saw pit-fashion with them.",
+   "quote": "To speak literally, a hundred Irishmen, with Yankee overseers, came from Cambridge every day to get out the ice.",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "What befell the greater part of the great heap of ice they stacked?",
+   "choices": [
+    "It was shipped to Calcutta entire",
+    "It never got to market, the ice being found not to keep so well as expected, containing more air than usual",
+    "It was stolen by night",
+    "It cooled Concord all summer"
+   ],
+   "answer": 1,
+   "explain": "The heap melted unused, a monument of foresight misplaced, while the sweltering inhabitants of Charleston and Calcutta were to have drunk at his well.",
+   "quote": "it never got to market.",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "Whom does he meet at his well, in the chapter's famous fancy?",
+   "choices": [
+    "The ice-cutters' overseer",
+    "The servant of the Bramin, come to draw water for his master, their buckets grating together in the same well",
+    "A girl from the village",
+    "His own double shadow"
+   ],
+   "answer": 1,
+   "explain": "The pure Walden water is mingled with the sacred water of the Ganges: his morning well and the temple on the Ganges are one.",
+   "quote": "there I meet the servant of the Bramin, priest of Brahma and Vishnu and Indra, who still sits in his temple on the Ganges",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "In what does he bathe his intellect in the morning?",
+   "choices": [
+    "The Vedas in translation",
+    "The stupendous and cosmogonal philosophy of the Bhagvat-Geeta",
+    "The Zendavestas",
+    "Homer, in the original"
+   ],
+   "answer": 1,
+   "explain": "Beside the Geeta, our modern world and its literature seem puny and trivial: the Reading chapter's doctrine practised at the well. (In this book the passage stands in this chapter, not in Reading.)",
+   "quote": "In the morning I bathe my intellect in the stupendous and cosmogonal philosophy of the Bhagvat-Geeta",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "How do the pickerel look to him, lying on the ice or in the fisherman's well-hole?",
+   "choices": [
+    "Like common river fish",
+    "Of a rare beauty, as if they were fabulous fishes, foreign as Arabia to our Concord life",
+    "Dull and muddy",
+    "Too small to keep"
+   ],
+   "answer": 1,
+   "explain": "The fabulous fish rebuke the familiar: what swims in his own pond is as foreign to the streets as Arabia, to eyes that will see it.",
+   "quote": "as if they were fabulous fishes, they are so foreign to the streets, even to the woods, foreign as Arabia to our Concord life",
+   "anchor": "The Pond in Winter",
+   "part": 15
+  },
+  {
+   "q": "What was one attraction in coming to the woods to live, as this chapter confesses?",
+   "choices": [
+    "To escape the tax-gatherer",
+    "That he should have leisure and opportunity to see the Spring come in",
+    "To be first at the ice harvest",
+    "To plant earlier than the farmers"
+   ],
+   "answer": 1,
+   "explain": "The whole residence bends toward this chapter: two winters of attention purchase a front seat at the year's resurrection.",
+   "quote": "One attraction in coming to the woods to live was that I should have leisure and opportunity to see the Spring come in.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What does the thawing sand on the railroad bank do, as the frost comes out?",
+   "choices": [
+    "It slides away in ruin",
+    "It begins to flow down the slopes like lava, forming foliaceous shapes",
+    "It turns to dust",
+    "It hardens into stone"
+   ],
+   "answer": 1,
+   "explain": "The sand flows in streams that branch and organise themselves, a grotesque vegetation imitated in bronze, more ancient and typical than acanthus or ivy.",
+   "quote": "the sand begins to flow down the slopes like lava",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What do we find in the very sands, as he reads them?",
+   "choices": [
+    "A warning of floods",
+    "An anticipation of the vegetable leaf",
+    "The tracks of former oceans only",
+    "Nothing; sand is sand"
+   ],
+   "answer": 1,
+   "explain": "The leaf is nature's type: the earth labours with the idea inwardly, in sand, in ice crystals, in rivers, before it expresses itself outwardly in leaves.",
+   "quote": "You find thus in the very sands an anticipation of the vegetable leaf.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "Why is it no wonder, in his phrase, that the earth expresses itself outwardly in leaves?",
+   "choices": [
+    "Because leaves are cheap to make",
+    "It so labours with the idea inwardly",
+    "Because the spring is short",
+    "Because birds need feathers"
+   ],
+   "answer": 1,
+   "explain": "Even ice begins with delicate crystal leaves; the whole tree is but one leaf, and towns are the ova of insects in its axils.",
+   "quote": "No wonder that the earth expresses itself outwardly in leaves, it so labors with the idea inwardly.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What is man, in the chapter's thawing question?",
+   "choices": [
+    "A creature of the summer only",
+    "A mass of thawing clay",
+    "A stranger in the spring",
+    "A fallen leaf"
+   ],
+   "answer": 1,
+   "explain": "The fingers and toes flow to their extent from the thawing mass of the body: man's spring is the same frost coming out of the ground.",
+   "quote": "What is man but a mass of thawing clay?",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What is this frost coming out of the ground, in his naming of it?",
+   "choices": [
+    "The end of the year",
+    "This is Spring, preceding the green and flowery spring as mythology precedes regular poetry",
+    "A false start of the season",
+    "The last of winter merely"
+   ],
+   "answer": 1,
+   "explain": "The sandy, mythic spring comes before the flowery one, as mythology precedes regular poetry: form before ornament.",
+   "quote": "This is the frost coming out of the ground; this is Spring.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "Who is more powerful, and by what means?",
+   "choices": [
+    "Thor, with his hammer",
+    "Thaw, with his gentle persuasion, is more powerful than Thor with his hammer",
+    "The sun, with his heat",
+    "The rain, with its weight"
+   ],
+   "answer": 1,
+   "explain": "The sentence is the chapter's moral physics: persuasion outdoes force, in the ground and in men.",
+   "quote": "Thaw with his gentle persuasion is more powerful than Thor with his hammer.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What cry of arrival does he record, in three words and an exclamation?",
+   "choices": [
+    "The first robin of spring!",
+    "The first sparrow of spring!",
+    "The first goose of spring!",
+    "The first frog of spring!"
+   ],
+   "answer": 1,
+   "explain": "The year of the ears opens with it: the brooks sing carols and glees to the spring, and the tortoise and the frog are among its heralds.",
+   "quote": "The first sparrow of spring!",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What does he say of Walden itself, when the ice is gone?",
+   "choices": [
+    "Walden was sleeping and is dreaming",
+    "Walden was dead and is alive again",
+    "Walden was bound and is bound still",
+    "Walden was silent and is singing"
+   ],
+   "answer": 1,
+   "explain": "The pond's resurrection is the chapter's Easter: the bare face of the pond is full of glee and youth, as if it spoke the joy of the fishes within it.",
+   "quote": "Walden was dead and is alive again.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What bird's note did he hear in the distance, the first for many a thousand years, as he says?",
+   "choices": [
+    "The sparrow's",
+    "A robin's, the same sweet and powerful song as of yore",
+    "The loon's",
+    "The jay's"
+   ],
+   "answer": 1,
+   "explain": "The evening robin at the end of a New England day carries the whole returning year in one note he shall not forget for many a thousand more.",
+   "quote": "I heard a robin in the distance, the first I had heard for many a thousand years",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What happens, in a pleasant spring morning?",
+   "choices": [
+    "All work is doubled",
+    "All men's sins are forgiven",
+    "The ice breaks at noon",
+    "The geese depart"
+   ],
+   "answer": 1,
+   "explain": "Such a day is a universal pardon, the sacrament of the season: through our recovered innocence we discern the innocence of our neighbours.",
+   "quote": "In a pleasant spring morning all men's sins are forgiven.",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "What do we need the tonic of, in the chapter's prescription?",
+   "choices": [
+    "Solitude",
+    "Wildness, to wade in marshes where the bittern and the meadow-hen lurk",
+    "Travel",
+    "Company"
+   ],
+   "answer": 1,
+   "explain": "At the same time that we are earnest to explore, we require that all things be mysterious and unexplorable: the tonic of wildness is spring's medicine for tame lives.",
+   "quote": "We need the tonic of wildness--to wade sometimes in marshes where the bittern and the meadow-hen lurk",
+   "anchor": "Spring",
+   "part": 16
+  },
+  {
+   "q": "Why did Thoreau leave the woods?",
+   "choices": [
+    "The experiment had failed",
+    "For as good a reason as he went there",
+    "Emerson reclaimed the land",
+    "The tax-gatherer drove him out"
+   ],
+   "answer": 1,
+   "explain": "The symmetry is the meaning: the leaving is as deliberate as the coming, and no failure is confessed in it.",
+   "quote": "I left the woods for as good a reason as I went there.",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What did it seem to him, about his lives?",
+   "choices": [
+    "That he had but one, and it was spent",
+    "That he had several more lives to live, and could not spare any more time for that one",
+    "That the pond life was the best of them",
+    "That he should return in ten years"
+   ],
+   "answer": 1,
+   "explain": "One life, honestly lived through, was enough of that experiment; the rest of his years belong to other lives.",
+   "quote": "Perhaps it seemed to me that I had several more lives to live, and could not spare any more time for that one.",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What did he learn, at least, by his experiment?",
+   "choices": [
+    "That beans do not pay",
+    "That if one advances confidently in the direction of his dreams, and endeavours to live the life he has imagined, he will meet with a success unexpected in common hours",
+    "That solitude is impossible near a railroad",
+    "That a house should cost more"
+   ],
+   "answer": 1,
+   "explain": "This is the book's bequest to the reader: the experiment generalises into a law of endeavour, true at the pond and everywhere else.",
+   "quote": "if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What follows, in proportion as a man simplifies his life?",
+   "choices": [
+    "His neighbours will pity him",
+    "The laws of the universe will appear less complex, and solitude will not be solitude, nor poverty poverty, nor weakness weakness",
+    "His expenses will rise",
+    "His dreams will fade"
+   ],
+   "answer": 1,
+   "explain": "Simplification is clarification: the complex heavens simplify with the life, and the old privations change their names.",
+   "quote": "In proportion as he simplifies his life, the laws of the universe will appear less complex",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "Why may a man not keep pace with his companions?",
+   "choices": [
+    "He is lame from hoeing",
+    "Perhaps it is because he hears a different drummer",
+    "He walks by the pond instead of the road",
+    "He keeps different hours"
+   ],
+   "answer": 1,
+   "explain": "Let him step to the music which he hears, however measured or far away: the sentence is the book's charter of nonconformity.",
+   "quote": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What does he chiefly fear about his own expression?",
+   "choices": [
+    "That it is too long",
+    "Lest it may not be extra-vagant enough, not wander far enough beyond his daily experience to be adequate to the truth",
+    "That the printers will spoil it",
+    "That Concord will not read it"
+   ],
+   "answer": 1,
+   "explain": "Extra-vagance, wandering beyond bounds, is his literary doctrine: the volatile truth of words must betray the inadequacy of the residual statement.",
+   "quote": "I fear chiefly lest my expression may not be extra-vagant enough",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What does he ask for, rather than love, money, or fame?",
+   "choices": [
+    "Health",
+    "Truth",
+    "Leisure",
+    "A larger pond"
+   ],
+   "answer": 1,
+   "explain": "The sentence is the Conclusion's table grace: he sat at rich boards where sincerity and truth were not, and went away hungry.",
+   "quote": "Rather than love, than money, than fame, give me truth.",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What happened at the table of rich food and wine, with obsequious attendance?",
+   "choices": [
+    "He ate his fill and praised the host",
+    "Sincerity and truth were not there, and he went away hungry from the inhospitable board",
+    "He converted the company",
+    "He was asked to say grace"
+   ],
+   "answer": 1,
+   "explain": "The anecdote prices truth above fare: a feast without sincerity is a famine with waiters.",
+   "quote": "but sincerity and truth were not; and I went away hungry from the inhospitable board",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "How should poverty be cultivated?",
+   "choices": [
+    "Like a weed, unwillingly",
+    "Like a garden herb, like sage",
+    "Like a bean-field, for profit",
+    "Not at all; it should be fled"
+   ],
+   "answer": 1,
+   "explain": "Poverty, cultivated, becomes a garden: restricted range confines a man to the most significant and vital experiences, the material which yields the most sugar and the most starch.",
+   "quote": "Cultivate poverty like a garden herb, like sage.",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What is reflected as brightly from the almshouse windows as from the rich man's abode?",
+   "choices": [
+    "The moon at midnight",
+    "The setting sun; and the snow melts before its door as early in the spring",
+    "The railroad's headlamp",
+    "The pond's gleam"
+   ],
+   "answer": 1,
+   "explain": "Nature keeps no rich man's calendar: sun and spring come to the almshouse door on the same terms, which is the poor man's consolation and the book's.",
+   "quote": "The setting sun is reflected from the windows of the almshouse as brightly as from the rich man's abode",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What would he not be one of those who do, about a nail?",
+   "choices": [
+    "Drive a nail into a coffin lid for a wager",
+    "Foolishly drive a nail into mere lath and plastering, a deed to keep him awake nights",
+    "Drive a nail on the Sabbath",
+    "Drive a nail without a hammer"
+   ],
+   "answer": 1,
+   "explain": "The nail is make-believe work, showy and hollow: no face we can give to a matter will stead us so well at last as the truth.",
+   "quote": "I would not be one of those who will foolishly drive a nail into mere lath and plastering",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "With what dawn does the book end?",
+   "choices": [
+    "The day is done",
+    "Only that day dawns to which we are awake; there is more day to dawn, and the sun is but a morning star",
+    "The sun has set on the experiment",
+    "Tomorrow will be as yesterday"
+   ],
+   "answer": 1,
+   "explain": "The last lines reopen the first chapter's morning: the experiment ends, the awakening does not.",
+   "quote": "The sun is but a morning star.",
+   "anchor": "Conclusion",
+   "part": 17
+  },
+  {
+   "q": "What motto does Thoreau heartily accept, at the essay's opening?",
+   "choices": [
+    "That government is best which governs most wisely",
+    "\"That government is best which governs least\"",
+    "That government is best which governs longest",
+    "That government is best which taxes least on imports"
+   ],
+   "answer": 1,
+   "explain": "Carried out, the motto amounts to the government that governs not at all, when men are prepared for it; government itself is at best an expedient.",
+   "quote": "I heartily accept the motto,--\"That government is best which governs least\"",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "Why, practically, are a majority permitted to rule?",
+   "choices": [
+    "Because they are most likely to be in the right",
+    "Because this seems fairest to the minority",
+    "Because they are physically the strongest",
+    "Because the constitution commands it"
+   ],
+   "answer": 2,
+   "explain": "Not right, and not fairness, but strength: a government where the majority rules in all cases cannot be based on justice, even as far as men understand it.",
+   "quote": "because they are physically the strongest",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What question does he ask about the citizen and his conscience?",
+   "choices": [
+    "Must the citizen ever resign his conscience to the legislator? Why has every man a conscience, then?",
+    "May the citizen vote his conscience once a year?",
+    "Should conscience be registered with the clerk?",
+    "Can conscience be taxed?"
+   ],
+   "answer": 0,
+   "explain": "The essay's foundation: majorities should decide only questions to which the rule of expediency applies, not right and wrong.",
+   "quote": "Must the citizen ever for a moment, or in the least degree, resign his conscience to the legislator?",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What is truly enough said, about corporations and conscience?",
+   "choices": [
+    "That a corporation has too much conscience",
+    "That a corporation has no conscience; but a corporation of conscientious men is a corporation with a conscience",
+    "That conscience is a corporate fiction",
+    "That corporations should vote"
+   ],
+   "answer": 1,
+   "explain": "The State's servants are sorted by what they serve it with: the standing army with their bodies, legislators and office-holders chiefly with their heads.",
+   "quote": "It is truly enough said that a corporation has no conscience; but a corporation of conscientious men is a corporation with a conscience.",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "When should we not have the machine of government any longer, in his figure?",
+   "choices": [
+    "When its friction squeaks",
+    "When the friction comes to have its machine, and oppression and robbery are organized",
+    "When taxes exceed nine shillings",
+    "When the majority is small"
+   ],
+   "answer": 1,
+   "explain": "All machines have their friction, and a little injustice may be let go; but organised oppression reverses the relation, and the friction owns the machine.",
+   "quote": "when the friction comes to have its machine, and oppression and robbery are organized",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What did Paley, the authority on expediency, never contemplate?",
+   "choices": [
+    "Cases of taxation",
+    "Those cases to which the rule of expediency does not apply, in which a people, as well as an individual, must do justice, cost what it may",
+    "The government of Massachusetts",
+    "The price of obedience"
+   ],
+   "answer": 1,
+   "explain": "Paley resolves all civil obligation into expediency; against him Thoreau sets the cases where justice must be done at any cost, and asks whether Massachusetts does exactly right at the present crisis.",
+   "quote": "But Paley appears never to have contemplated those cases to which the rule of expediency does not apply",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What is all voting, in his deflation of it?",
+   "choices": [
+    "A sacred duty",
+    "A sort of gaming, like checkers or backgammon, with a slight moral tinge to it",
+    "A sufficient moral act",
+    "The whole duty of a citizen"
+   ],
+   "answer": 1,
+   "explain": "The voter plays with right and wrong and bets on the outcome, but the character of the voters is not staked; a wise man will not leave the right to the mercy of chance.",
+   "quote": "All voting is a sort of gaming, like checkers or backgammon, with a slight moral tinge to it",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What is a man's duty, at least, regarding an enormous wrong he does not devote himself to eradicating?",
+   "choices": [
+    "To petition against it yearly",
+    "To wash his hands of it, and not to give it practically his support",
+    "To wait for the majority",
+    "To pay his taxes cheerfully"
+   ],
+   "answer": 1,
+   "explain": "He may properly have other concerns, but he must first see that he does not pursue them sitting upon another man's shoulders.",
+   "quote": "it is his duty, at least, to wash his hands of it",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What should your life be, to stop the machine?",
+   "choices": [
+    "A sermon against it",
+    "A counter friction to stop the machine",
+    "A vote against it",
+    "A petition in due form"
+   ],
+   "answer": 1,
+   "explain": "If the injustice has a spring, or a pulley, or a rope, or a crank exclusively for itself, the counter friction is the whole life, not the occasional ballot.",
+   "quote": "Let your life be a counter friction to stop the machine.",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "Who constitutes a majority of one already?",
+   "choices": [
+    "The tax-gatherer",
+    "Any man more right than his neighbours",
+    "The governor",
+    "The first voter at the polls"
+   ],
+   "answer": 1,
+   "explain": "Right is its own majority: Abolitionists should at once withdraw their support, in person and property, from the government of Massachusetts, and not wait to constitute a majority of one.",
+   "quote": "Moreover, any man more right than his neighbors constitutes a majority of one already.",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What would one HONEST man in Massachusetts accomplish, by withdrawing from the copartnership and being locked up in the county jail?",
+   "choices": [
+    "A paragraph in the newspapers",
+    "It would be the abolition of slavery in America",
+    "A reduction of his taxes",
+    "The resignation of the governor"
+   ],
+   "answer": 1,
+   "explain": "If one thousand, if one hundred, if ten honest men only, did so, the thing would be done: the State cannot jail its way past men who assert the purest right.",
+   "quote": "it would be the abolition of slavery in America",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  },
+  {
+   "q": "What is his answer to the tax-gatherer who asks, 'But what shall I do?'",
+   "choices": [
+    "Collect from my neighbours instead",
+    "\"If you really wish to do anything, resign your office\"",
+    "Wait for orders",
+    "Pay it himself"
+   ],
+   "answer": 1,
+   "explain": "When the subject has refused allegiance and the officer has resigned his office, then the revolution is accomplished: the quarrel is with men, not parchment.",
+   "quote": "my answer is, \"If you really wish to do anything, resign your office.\"",
+   "anchor": "On the Duty of Civil Disobedience",
+   "part": 18
+  }
+ ]
+}

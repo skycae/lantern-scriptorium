@@ -1,0 +1,2077 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A candidacy, a snubbed Pompey, and a brother's quarrel — Cicero uncensored, writing to the friend he hides nothing from.",
+  "1": "Exile: two letters written through tears, to the wife holding Rome and the brother he cannot bear to meet.",
+  "2": "Home again to ovations, a ruined estate, and gang warfare in the courts. What did restoration really restore?",
+  "3": "A library to arrange, a historian to persuade, and statues to refuse. What did Cicero really want?",
+  "4": "Pompey's games, a brother's villas, and Caesar in Britain. What news travelled between Rome and the front?",
+  "5": "One long letter of thanks, defence, and political philosophy to the man who recalled him. Why did Cicero shift ground?",
+  "6": "Letters to a friend in Gaul, to Atticus, and a very long brief for Cato. What did Cicero want from each?",
+  "7": "One enormous answer to Atticus: money, Brutus, and governing fairly. Where did Cicero refuse to bend?",
+  "8": "Cato answers, Tiro recovers, and Cicero learns to live under Caesar. What do praise and prudence require?",
+  "9": "Cicero keeps school, dines well, and plays prophet for an exile. What is he really doing?",
+  "10": "A friend consoles Cicero for Tullia, Cicero answers honestly, and Caesar comes to dinner. Listen closely.",
+  "11": "Caesar is dead, the young Caesar rises, and everyone writes to Tiro. What holds a republic together?"
+ },
+ "questions": [
+  {
+   "q": "Why does Galba's early, unsuccessful canvass actually help Cicero's own prospects?",
+   "choices": [
+    "Voters refusing Galba say they are already under obligations to Cicero, so the refusal advertises how numerous Cicero's friends are",
+    "Galba has promised to withdraw and endorse Cicero",
+    "Galba's canvass has exhausted the voters, who will stay home",
+    "Galba is canvassing for a different office altogether"
+   ],
+   "answer": 0,
+   "explain": "Every refusal of Galba comes with the same reason — a prior obligation to Cicero — so the failed canvass spreads the report that Cicero's support is already wide.",
+   "quote": "the voters generally give as a reason for their refusal that they are under obligations to me",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why does Cicero want Thermus elected consul this year, alongside Caesar, rather than left over to Cicero's own year?",
+   "choices": [
+    "Because Thermus has promised Cicero money for his canvass",
+    "Because Thermus, as commissioner of the via Flaminia, would be a stronger rival next year; once elected now, he is out of Cicero's way",
+    "Because Caesar refuses to stand unless Thermus stands with him",
+    "Because Thermus is too weak to win in any year"
+   ],
+   "answer": 1,
+   "explain": "Cicero reasons strategically about timing: a Thermus left unelected would return as a formidable candidate in Cicero's year, so his election now is a relief.",
+   "quote": "I shall be greatly relieved to have seen him elected consul this election",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why did Cicero refuse to appear for Atticus's uncle Caecilius against A. Caninius Satyrus?",
+   "choices": [
+    "Satyrus had bribed him to stay out of the case",
+    "He thought Caecilius's claim was fraudulent",
+    "Satyrus called at his house almost daily, had served both Cicero and Quintus in their elections, and Cicero would not assail a friend's reputation in his distress",
+    "Advocates were forbidden to act against a fellow candidate"
+   ],
+   "answer": 2,
+   "explain": "The refusal is personal, not legal: Satyrus is a constant visitor and benefactor, and Cicero also leans on Satyrus's patron Domitius for his own election.",
+   "quote": "scarcely a day passes that Satyrus does not call at my house",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why is Cicero even considering defending Catiline, his fellow candidate, on an extortion charge?",
+   "choices": [
+    "Because the prosecutor has offered him a share of the fine",
+    "Because he believes Catiline is certainly innocent",
+    "Because Catiline has threatened him if he refuses",
+    "Because an acquitted Catiline would, he hopes, be more closely united with him in conducting their joint canvass"
+   ],
+   "answer": 3,
+   "explain": "Cicero is candid that the motive is electoral: a grateful, acquitted Catiline is a better running partner than a resentful one, and Cicero will bear the opposite result with resignation.",
+   "quote": "if he is acquitted he will be more closely united with me in the conduct of our canvass",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why is Atticus's early return to Rome so important to Cicero's election?",
+   "choices": [
+    "Atticus is to lend him the money for his canvass",
+    "A strong idea prevails that some of Atticus's intimate, high-ranking friends will oppose Cicero, and Cicero needs Atticus there to win their favour",
+    "Atticus must register Cicero's candidacy in person",
+    "Atticus is bringing voters with him from Athens"
+   ],
+   "answer": 1,
+   "explain": "Cicero's danger comes not from strangers but from Atticus's own circle; only Atticus can soften friends of his who are hostile to the candidacy.",
+   "quote": "there is a very strong idea prevailing that some intimate friends of yours, persons of high rank, will be opposed to my election",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "In his formal letter to Pompey, what does Cicero frankly say he missed in Pompey's letter to him?",
+   "choices": [
+    "Any mention of a military command for Cicero",
+    "An invitation to join Pompey's staff in the East",
+    "Some congratulation on Cicero's own achievements, owed both to their ties and to the Republic",
+    "News of the army's health"
+   ],
+   "answer": 2,
+   "explain": "Cicero writes, as he puts it, with the candour friendship demands: Pompey's despatch delighted him, but the private letter slighted his services in saving the country.",
+   "quote": "I did expect some congratulation in your letter on my achievements",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why does Cicero say Pompey's rather slight letter still gave him real pleasure?",
+   "choices": [
+    "Because any letter from Pompey raises his standing at Rome",
+    "Because he habitually finds his greatest satisfaction in serving a friend, and does not mind the balance of kindness being in his own favour",
+    "Because the letter contained secret military news",
+    "Because Pompey had enclosed a gift"
+   ],
+   "answer": 1,
+   "explain": "Cicero turns the slight into a philosophy of friendship: serving without an adequate return still leaves him content, with kindness owed to him rather than by him.",
+   "quote": "there is nothing in which I habitually find greater satisfaction than in the consciousness of serving my friend",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "If Cicero's personal zeal has failed to unite Pompey to him, what does he trust will certainly do it?",
+   "choices": [
+    "A marriage alliance between their families",
+    "The judgment of the senate",
+    "A joint military command",
+    "The interests of the state, which will effect a mutual attachment and coalition between them"
+   ],
+   "answer": 3,
+   "explain": "Where private gratitude may fail, Cicero banks on public interest: their shared stake in the Republic will bind them in politics as well as friendship.",
+   "quote": "the interests of the state will certainly effect a mutual attachment and coalition between us",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why is Cicero so confident that a meeting between Quintus and Atticus would smooth away their quarrel?",
+   "choices": [
+    "Because Quintus, though quick to take offence, is kind and sweet-tempered and as ready to forgive as he is sensitive",
+    "Because Atticus has offered Quintus a large loan",
+    "Because Quintus has already forgotten the offence",
+    "Because the senate has ordered them to reconcile"
+   ],
+   "answer": 0,
+   "explain": "Cicero's hope rests on his brother's character: the same quickness that makes Quintus take offence also makes him easy to appease, especially face to face.",
+   "quote": "how kind and sweet-tempered my brother is, as ready to forgive as he is sensitive in taking offence",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "How does Cicero describe the difference between his own career and Atticus's?",
+   "choices": [
+    "Atticus sought office abroad while Cicero stayed at home",
+    "Ambition led Cicero to seek official advancement, while a laudable resolution led Atticus to seek an honourable privacy",
+    "Cicero chose the law while Atticus chose the army",
+    "Atticus was barred from office by his birth"
+   ],
+   "answer": 1,
+   "explain": "He insists there is no difference in worth between them, only in the path chosen: public ambition for himself, deliberate and honourable retirement for Atticus.",
+   "quote": "Ambition led me to seek official advancement, while another and perfectly laudable resolution led you to seek an honourable privacy",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why does Cicero champion the Asian tax-farmers' disgraceful demand that their contract be annulled?",
+   "choices": [
+    "Because Crassus has paid him to lead their case",
+    "Because the contract was legally void from the start",
+    "Because if they got no concession they risked being completely alienated from the senate, breaking the harmony of the orders",
+    "Because he holds shares in the companies himself"
+   ],
+   "answer": 2,
+   "explain": "Cicero calls the demand scandalous, yet backs it anyway: the political cost of an equestrian order wholly estranged from the senate is worse than the concession.",
+   "quote": "if they got no concession, they would be completely alienated from the senate",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "What does Cicero call his steady political policy, the work he is struggling to preserve?",
+   "choices": [
+    "The harmony of the senate and equites — the harmony of the orders, originally his own joiner's work",
+    "The alliance of Rome with Pompey alone",
+    "The exclusion of the equites from the courts",
+    "The union of the plebs against the nobility"
+   ],
+   "answer": 0,
+   "explain": "Preserving concord between senate and equites was the construction of his consulship; now, with the structure looking crazy, he is quietly building a road to maintain his power.",
+   "quote": "that harmony of the orders which was originally my joiner's work",
+   "anchor": "Letter I – Letter III",
+   "part": 0
+  },
+  {
+   "q": "Why does Cicero write to his family less often than he might?",
+   "choices": [
+    "Because messengers from Brundisium are unreliable",
+    "Because writing to them, or reading their letters, brings such floods of tears that he cannot endure it",
+    "Because his host forbids him to write",
+    "Because he has nothing new to report"
+   ],
+   "answer": 1,
+   "explain": "The exile's silence is not coldness but collapse: every letter exchanged reopens the grief, and he writes this one through weeping.",
+   "quote": "when I write to you or read a letter from you, I am in such floods of tears that I cannot endure it",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "Why does Cicero owe lasting gratitude to M. Laenius Flaccus, his host at Brundisium?",
+   "choices": [
+    "Flaccus lent him the money for his journey to Cyzicus",
+    "Flaccus argued his case before the senate",
+    "Flaccus sheltered him for thirteen days, despising the risk to his own fortunes and civil existence under a most iniquitous law",
+    "Flaccus arranged a ship to carry him back to Rome"
+   ],
+   "answer": 2,
+   "explain": "Hospitality to an exile was itself punishable; Flaccus weighed that penalty against keeping Cicero safe and chose Cicero, a debt Cicero vows always to feel.",
+   "quote": "who has despised the risk to his fortunes and civil existence in comparison to keeping me safe",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "What advice does Cicero give Terentia about whether to join him in exile?",
+   "choices": [
+    "Come at once, whatever the news from Rome",
+    "Sell the remaining property and follow with the children",
+    "Go to Quintus in Asia and wait there",
+    "If there is any hope of his restoration, stay and push it on; if it proves hopeless, come to him by any means she can"
+   ],
+   "answer": 3,
+   "explain": "Her place depends on the politics: while restoration is possible her work at Rome matters more than her presence; only when hope is gone should she come.",
+   "quote": "if there is any hope of my restoration, stay to promote it and push the thing on",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "What does Cicero insist ruined him and his family?",
+   "choices": [
+    "A false step in defending Catiline's conspirators",
+    "Not any fault of theirs, but their virtue",
+    "Terentia's mismanagement of the property",
+    "Quintus's unpopularity in his province"
+   ],
+   "answer": 1,
+   "explain": "Writing to Terentia he absolves them both: they served gods and men faithfully, received no return, and were destroyed by the very virtue of the consulship.",
+   "quote": "it is not any fault of ours that has ruined us, but our virtue",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "What does Cicero call the one false step he made?",
+   "choices": [
+    "Trusting Hortensius to advise him",
+    "Leaving Rome instead of standing his ground",
+    "Not losing his life when he lost his honours",
+    "Refusing Pompey's offer of a legateship"
+   ],
+   "answer": 2,
+   "explain": "He judges his survival itself the mistake: had he died with his honours, the children who begged him to live would not now face everything else that must be borne.",
+   "quote": "I have made no false step, except in not losing my life when I lost my honours",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "What conditional arrangement has been made about the slaves' manumission?",
+   "choices": [
+    "All are freed at once, whatever happens",
+    "Each is freed after ten more years of service",
+    "They are to be sold to pay his creditors",
+    "If Cicero's property is forfeited they are to become his freedmen, if they can maintain that status at law; if it remains his, they stay slaves, except a very few"
+   ],
+   "answer": 3,
+   "explain": "Even the household's freedom hangs on the legal outcome of the exile: confiscation would make them freedmen, restoration would leave almost all of them enslaved.",
+   "quote": "if my property is forfeited, they should become my freedmen",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "Why did Quintus receive slaves from Cicero without any letter?",
+   "choices": [
+    "Because Cicero was angry with Quintus for causing his fall",
+    "Because the slaves were sent in haste before a letter could be written",
+    "Not from anger, but from a deadness of Cicero's faculties and an endless deluge of tears and sorrows",
+    "Because Cicero feared the letter would be intercepted"
+   ],
+   "answer": 2,
+   "explain": "The letter to Quintus opens by recoiling at the very suspicion of anger: grief, not resentment, had paralysed Cicero's hand.",
+   "quote": "the real reason (for you see that it was not anger) was a deadness of my faculties",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "Why was Cicero unwilling to see Quintus on his journey home?",
+   "choices": [
+    "Quintus would not have seen the brother he knew, but only the likeness of a living corpse",
+    "A meeting would have delayed Quintus's journey to Rome",
+    "Cicero feared Quintus would blame him openly",
+    "The law forbade exiles to meet magistrates"
+   ],
+   "answer": 0,
+   "explain": "He spares Quintus the sight of what exile has made of him: not a trace or faint image of the brother who once saw him off to his province.",
+   "quote": "not a trace even or faint image of him, but rather what I may call the likeness of a living corpse",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "What one argument, Cicero says, recalled him from death?",
+   "choices": [
+    "All declared that to some extent Quintus's life depended upon his own",
+    "His friends promised his recall within the year",
+    "Terentia threatened to follow him in death",
+    "Philosophy taught him that exile is no evil"
+   ],
+   "answer": 0,
+   "explain": "He lived, he says, only because Quintus needed him alive — and now counts even that a culpable error, since living has left Quintus deprived of his aid.",
+   "quote": "all declared that to some extent your life depended upon mine",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "Why does Cicero urge Quintus to hasten on to Rome rather than turn aside to meet him?",
+   "choices": [
+    "Quintus's protection at Rome may be needed if enemies' cruelty is not yet satisfied by Cicero's fall, and a meeting followed by parting would renew their lamentation",
+    "Quintus must be in Rome to vote on the corn supply",
+    "Cicero wants Quintus to sell his house there",
+    "Quintus is to plead Cicero's case before the pontifices"
+   ],
+   "answer": 0,
+   "explain": "Usefulness and mercy point the same way: Quintus can shield the family in Rome, while a brief meeting would only add a second, unbearable parting.",
+   "quote": "I desired your protection, in case there were any of my enemies whose cruelty was not yet satisfied by my fall",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "Why must Quintus be warned about Hortensius, despite their elaborate daily intimacy?",
+   "choices": [
+    "Hortensius is planning to prosecute Quintus for extortion",
+    "Acting under Hortensius's advice, promises and injunctions, Cicero was left helpless to fall into this disaster",
+    "Hortensius has joined Clodius's gangs",
+    "Hortensius owes Quintus money he refuses to repay"
+   ],
+   "answer": 1,
+   "explain": "The warning is bitter: the most intimate of friends treated Cicero with utter want of principle, and Quintus must keep the knowledge dark while cultivating the man through Pomponius.",
+   "quote": "acting under whose advice, promises, and injunctions, I was left helpless to fall into this disaster",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "How long does Cicero say he will continue to live in his misery?",
+   "choices": [
+    "Until his recall is voted at Rome",
+    "Until his debts to Antonius and Caepio are repaid",
+    "Until Tullia is safely married",
+    "As long as Quintus needs him, in view of any danger Quintus may face — longer than that he cannot go on in such a life"
+   ],
+   "answer": 3,
+   "explain": "Neither wisdom nor philosophy, he confesses, can sustain such grief; only Quintus's necessities, or some well-grounded hope, set the term of his endurance.",
+   "quote": "I shall continue to live as long as you shall need me",
+   "anchor": "Letter V – Letter VI",
+   "part": 1
+  },
+  {
+   "q": "Amid the supreme joy of his return, what one thing does Cicero say is wanting to fill his cup of happiness?",
+   "choices": [
+    "News that his house will be rebuilt",
+    "The sight of Atticus — or rather, his embrace",
+    "A vote of thanks from the senate",
+    "Quintus's arrival from Sardinia"
+   ],
+   "answer": 1,
+   "explain": "The homecoming letter to Atticus turns on absence: Atticus laboured immensely for the return, and only his presence would complete it.",
+   "quote": "the one thing wanting to fill my cup of happiness to the brim is the sight of you",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "What has Cicero already recovered since his return, and what remains in ruins?",
+   "choices": [
+    "His political standing is lost, but his property is intact",
+    "He has resumed his brilliant standing at the bar, his influence in the senate, and a popularity even greater than he desired — while his private property lies crippled, scattered and plundered",
+    "He has recovered his house but not his practice at the bar",
+    "He has recovered everything except his seat in the senate"
+   ],
+   "answer": 1,
+   "explain": "The contrast is the letter's pivot: the public man is restored beyond expectation, the private estate a wreck needing Atticus's advice to gather its fragments.",
+   "quote": "my brilliant standing at the bar, my influence in the senate, and a popularity with the loyalists even greater than I desired",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "Why does Cicero need Atticus's advice, rather than simply his money, about his property?",
+   "choices": [
+    "Because Atticus's means are already exhausted",
+    "Because Quintus has forbidden him to borrow",
+    "Because Roman law forbids loans between friends",
+    "Because the task is collecting and restoring to a sound state the fragments that remain of an estate crippled and scattered"
+   ],
+   "answer": 3,
+   "explain": "He treats Atticus's means as his own already; what he lacks is the banker's counsel to reassemble what exile scattered.",
+   "quote": "collecting and restoring to a sound state the fragments that remain",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "What happy coincidence marked Cicero's arrival at Brundisium on the journey home?",
+   "choices": [
+    "His daughter Tullia met him on her own birthday, which was also the name-day of the colony of Brundisium and of the temple of Safety",
+    "The law of recall was read out in the forum that morning",
+    "Pompey happened to be in the town the same day",
+    "It was the anniversary of his consulship"
+   ],
+   "answer": 0,
+   "explain": "The citizens of Brundisium noticed and celebrated the triple coincidence, the first of the ovations that met him at every point of the road to Rome.",
+   "quote": "There my dear Tulhiola met me on what was her own birthday",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "How was the law for Cicero's recall carried at the comitia centuriata, according to Quintus's letter?",
+   "choices": [
+    "By a narrow majority after three days of voting",
+    "Only after Clodius's supporters were expelled",
+    "Unanimously, but with very few voters present",
+    "With a surprising enthusiasm on the part of all ages and ranks, and an incredible influx of voters from Italy"
+   ],
+   "answer": 3,
+   "explain": "The breadth of the vote matters to Cicero: every order and generation, swelled by voters from all Italy, turned his recall into a national act.",
+   "quote": "with a surprising enthusiasm on the part of all ages and ranks",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "Why did the crowds at Rome shout that the scarcity of corn was Cicero's doing?",
+   "choices": [
+    "Because Cicero had voted against importing corn",
+    "Because his return had raised the price of corn by chance",
+    "At the instigation of Clodius, who put the charge into the crowd's mouth",
+    "Because Cicero controlled the corn merchants as consul"
+   ],
+   "answer": 2,
+   "explain": "The scarcity was real, but the blame was manufactured: Clodius's prompting turned a hungry crowd against the newly returned exile.",
+   "quote": "shouting out, at the instigation of Clodius, that the scarcity of corn was my doing",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "What place did Pompey give Cicero when he demanded fifteen legates for the corn commission?",
+   "choices": [
+    "He named Cicero last, as a courtesy to an exile",
+    "He left Cicero off the list at Cicero's own request",
+    "He named Cicero first in the list, saying he would regard him in all things as a second self",
+    "He made Cicero sole legate for Italy"
+   ],
+   "answer": 2,
+   "explain": "The honour repaid Cicero's speech for the commission: Pompey publicly treated the man who had carried his decree as his own second self.",
+   "quote": "Having demanded fifteen legates, he named me first in the list, and said that he should regard me in all things as a second self",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "Why does Cicero call Messius's rival corn law 'quite intolerable' beside the consular law?",
+   "choices": [
+    "It gives Pompey power over all money, adds a fleet and army, and an imperium in the provinces superior to their governors",
+    "It excludes Cicero from the legates",
+    "It lasts only one year instead of five",
+    "It puts the corn supply under the tribunes instead"
+   ],
+   "answer": 0,
+   "explain": "The consular law already gave Pompey complete control of the corn supply for five years; Messius's version piled money, forces and overriding authority on top.",
+   "quote": "granting him power over all money, and adding a fleet and army",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "Why does Cicero hold his tongue in the debates about Pompey's commission?",
+   "choices": [
+    "Because he has privately quarrelled with Pompey",
+    "Because the pontifices have as yet given no answer in regard to his house, whose fate hangs on their decision",
+    "Because the consulars have threatened him with prosecution",
+    "Because he is saving his speech for the trial of Milo"
+   ],
+   "answer": 1,
+   "explain": "His silence is self-protection: if the pontifices annul the consecration of his house site he gains a splendid site and compensation, so he will not rock the boat meanwhile.",
+   "quote": "the pontifices have as yet given no answer in regard to my house",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "Why could Pompey barely make himself heard when he spoke for Milo on 7 February?",
+   "choices": [
+    "The court was held in the open forum in a storm",
+    "The praetor refused him permission to speak at length",
+    "Pompey's voice was weakened by illness",
+    "As soon as he got up, Clodius's ruffians raised a shout and interrupted his whole speech with hostile cries, abuse and insults"
+   ],
+   "answer": 3,
+   "explain": "Cicero stresses Pompey's courage under the barrage: not cowed, he said all he had to say, and at times commanded silence by his presence alone.",
+   "quote": "Clodius's ruffians raised a shout, and throughout his whole speech he was interrupted",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "How did Cicero's party repay Clodius when he rose to speak in his turn?",
+   "choices": [
+    "They walked out of the court in silence",
+    "They pelted him with copies of his own laws",
+    "They received him with such a shout, determined to pay him out, that he lost all presence of mind, power of speech and control of his countenance",
+    "They demanded the praetor adjourn the trial"
+   ],
+   "answer": 2,
+   "explain": "The shouting match ran for two hours, ending in spitting, a charge, and Clodius pushed off the rostra — a measure of how far Roman politics had slid into gang warfare.",
+   "quote": "that he lost all presence of mind, power of speech, or control over his countenance",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "What did Pompey confide to Cicero about the forces arrayed against him?",
+   "choices": [
+    "That plots are being formed against his life, that Gaius Cato is supported by Crassus, and that money is being supplied to Clodius",
+    "That Caesar intends to recall him from his corn commission",
+    "That the senate means to prosecute Milo a second time",
+    "That Clodius has offered him an alliance against Crassus"
+   ],
+   "answer": 0,
+   "explain": "Pompey's reading of the riot is a conspiracy map — Crassus's money behind Cato and Clodius, a hostile nobility and an alienated people — so he is summoning men from the country to protect himself.",
+   "quote": "plots are being formed against his life, that Gaius Cato is being supported by Crassus, that money is being supplied to Clodius",
+   "anchor": "Letter VII – Letter VIII",
+   "part": 2
+  },
+  {
+   "q": "In the letter from Antium, why does Cicero ask Atticus to send two of his library slaves?",
+   "choices": [
+    "To guard the books while the house is being rebuilt",
+    "To teach his children Greek",
+    "To copy his speeches for publication in Athens",
+    "To help Tyrannio as gluers and in other subordinate library work, and to prepare parchment title-pieces"
+   ],
+   "answer": 3,
+   "explain": "Tyrannio has arranged the books better than Cicero expected, but the finishing work — gluing and making the parchment title-pieces the Greeks call sillybi — needs extra hands from Atticus's staff.",
+   "quote": "send me a couple of your library slaves for Tyrannio to employ as gluers",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "What does Cicero tell Atticus about the troop of gladiators Atticus has bought?",
+   "choices": [
+    "That they are too old for the arena",
+    "That they fight superbly, and that letting them out would already have recovered their cost over the last two spectacles",
+    "That Pilia disapproves of the purchase",
+    "That they are overpriced and should be sold at once"
+   ],
+   "answer": 1,
+   "explain": "It is a teasing compliment: the purchase was a bargain, since hiring the troop out for just two shows would have cleared Atticus's expenses entirely.",
+   "quote": "If you had chosen to let them out you would have cleared your expenses by the last two spectacles",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why can Cicero write to Lucceius what he could not bring himself to say face to face?",
+   "choices": [
+    "Because the request is illegal and must not be overheard",
+    "Because he wants a written record Lucceius can be held to",
+    "Because a letter does not blush — absence removes the bashfulness that stopped him in person",
+    "Because Lucceius is abroad and cannot be visited"
+   ],
+   "answer": 2,
+   "explain": "Cicero admits an almost clownish bashfulness kept silencing him in conversation; writing lets him be frankly impudent about the favour he wants.",
+   "quote": "a letter does not blush",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "What exactly does Cicero want from Lucceius's history?",
+   "choices": [
+    "To be conspicuous in it, and frequently mentioned with praise",
+    "A dedication page praising his family",
+    "A neutral chronicle in which his name appears once, in the consular list",
+    "To have the Catilinarian conspiracy omitted altogether"
+   ],
+   "answer": 0,
+   "explain": "The whole letter is built around this desire: not just a record, but fame in his own lifetime — an authoritative judgment, a token of Lucceius's kindness, and the charm of his genius.",
+   "quote": "in a history written by you my name should be conspicuous and frequently mentioned with praise",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why does Cicero urge Lucceius to make the conspiracy a separate monograph, like Callisthenes on the Phocian War or Polybius on Numantia, instead of waiting for its place in the main history?",
+   "choices": [
+    "Because the main history is already too long to publish",
+    "Because a separate treatment keeps the historian's whole thought on one incident and one person, making the material fuller and more elaborate — and it satisfies Cicero's impatience",
+    "Because Greek law required monographs for civil wars",
+    "Because the senate had forbidden a connected account"
+   ],
+   "answer": 1,
+   "explain": "Cicero concedes it matters little to his reputation, but much to his impatience; and a single-subject work, he argues, will be richer and more worked out than a section of a general history.",
+   "quote": "separate the civil conspiracy from public and external wars",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "How far does Cicero frankly ask Lucceius to bend the rules of history on his behalf?",
+   "choices": [
+    "To copy Cicero's own speeches word for word",
+    "To suppress all mention of the exile",
+    "To praise his actions in warmer terms than Lucceius perhaps feels, and in that respect to neglect the laws of history, yielding to affection a little more than truth justifies",
+    "To invent a battle Cicero never fought"
+   ],
+   "answer": 2,
+   "explain": "Having crossed the border-line of modesty, Cicero decides to be frankly impudent: he asks for more praise than strict truth allows, appealing to the affection Lucceius professed in his own introductory chapter.",
+   "quote": "both to praise those actions of mine in warmer terms than you perhaps feel, and in that respect to neglect the laws of history",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why, according to Cicero, will the story of his own vicissitudes grip readers who have suffered nothing themselves?",
+   "choices": [
+    "Because readers enjoy seeing great men punished",
+    "Because the annals' chronological record is so charming",
+    "Because Lucceius will add speeches the actors can perform",
+    "Because nothing interests a reader like variety of circumstance and vicissitudes of fortune — the untroubled recollection of past sorrow has its own charm, and even pity is a pleasure to the untouched"
+   ],
+   "answer": 3,
+   "explain": "Cicero sets mere annals and fasti, which have little charm, against the doubtful and varied fortunes of an eminent man — wonder, suspense, joy, sorrow, hope and fear are what hold a reader.",
+   "quote": "nothing is better fitted to interest a reader than variety of circumstance and vicissitudes of fortune",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why does Cicero bring up the death-scene of Epaminondas at Mantinea?",
+   "choices": [
+    "To criticise Lucceius for omitting Theban history",
+    "To suggest his own exile resembled a battlefield wound",
+    "To prove that generals should never lead in person",
+    "As proof that another's glorious suffering delights even sympathetic readers — Epaminondas would not let the dart be drawn until he heard his shield was safe, and so died calmly and with glory"
+   ],
+   "answer": 3,
+   "explain": "Epaminondas, like the banishment and return of Themistocles, is Cicero's evidence that dramatic fortune in a great life is precisely what readers cannot resist.",
+   "quote": "until he had been told, in answer to his question, that his shield was safe",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "What point does Cicero make with Alexander choosing Apelles to paint him and Lysippus to sculpt him above all others?",
+   "choices": [
+    "That Alexander thought their art would be a glory at once to them and to himself — the fame-giver shares the fame",
+    "That kings should never sit for portraits",
+    "That Alexander acted purely from personal favour to the artists",
+    "That painting is worth more than writing"
+   ],
+   "answer": 0,
+   "explain": "The example answers the charge of flattery in advance: Cicero's wish to be written up by Lucceius honours Lucceius's genius as much as it serves Cicero, just as Apelles' art glorified both parties.",
+   "quote": "he thought that their art would be a glory at once to them and to himself",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why is Agesilaus — who would allow no portrait or statue of himself — still a useful example for Cicero's argument?",
+   "choices": [
+    "Because a single pamphlet of Xenophon's in his praise proved more effective than all the portraits and statues of other men",
+    "Because his example proves images are worthless",
+    "Because Sparta forbade painting by law",
+    "Because Agesilaus was Lucceius's ancestor"
+   ],
+   "answer": 0,
+   "explain": "Agesilaus shows that a great writer's praise outlasts and outweighs visual monuments — which is exactly the kind of immortality Cicero is asking Lucceius to give him.",
+   "quote": "a single pamphlet of Xenophon's in praise of that king has proved much more effective than all the portraits and statues of them all",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why does Cicero dread having to write his own panegyric if Lucceius refuses or is prevented?",
+   "choices": [
+    "Because the senate has banned autobiography",
+    "Because self-praise forces a writer to speak with reserve of his merits and omit his faults, and carries less conviction — as heralds at the games use another herald rather than proclaim themselves victors",
+    "Because Tiro, his secretary, is away",
+    "Because he has lost his notes on the consulship"
+   ],
+   "answer": 1,
+   "explain": "Writing about oneself is doubly handicapped, Cicero says: modesty mutes the praise, blame must be skipped, and readers carp — the games-herald comparison makes the awkwardness vivid.",
+   "quote": "they call in the services of another herald, that they may not declare themselves victors with their own voice",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "Why does Cicero refuse most of the statues Gallus bought for him, such as the Bacchae and the Mars?",
+   "choices": [
+    "Because Tullia had already bought the same pieces",
+    "Because they were damaged in transit",
+    "Because they do not fit his house or his pursuits — Bacchae have no place there, and a statue of Mars ill suits a promoter of peace; the statues he buys must adorn a place in the manner of a gymnasium",
+    "Because Gallus paid in the wrong currency"
+   ],
+   "answer": 2,
+   "explain": "Gallus bought by his own fastidious taste rather than Cicero's brief: the Muses would at least have suited a library, but Bacchae and a war-god do not suit Cicero's rooms or his public character.",
+   "quote": "What, again, have I, the promoter of peace, to do with a statue of Mars?",
+   "anchor": "Letter IX – Letter X",
+   "part": 3
+  },
+  {
+   "q": "What is Cicero's overall verdict on Pompey's games, in the letter to Marius?",
+   "choices": [
+    "They were ruined by the weather",
+    "They were most splendid, but not to Marius's taste — Cicero judges from his own",
+    "They were a failure in every respect",
+    "They were modest but charming"
+   ],
+   "answer": 1,
+   "explain": "Cicero congratulates Marius on staying away: the shows were magnificent in scale yet joyless, and Marius, reading quietly at Cumae with a view over the bay, had the better of the exchange.",
+   "quote": "the games were most splendid, but not to your taste",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "Why did the very elaborateness of the spectacles — six hundred mules in the Clytemnestra, three thousand bowls in the Trojan Horse — fail to please?",
+   "choices": [
+    "Because the crowd could not see over the scenery",
+    "Because the actors refused to perform twice",
+    "Because the spectacle was so elaborate as to leave no room for cheerful enjoyment",
+    "Because Pompey had banned applause"
+   ],
+   "answer": 2,
+   "explain": "Scale crowded out delight: the vulgar admired the trains of mules and bowls, but a man of refinement, Cicero argues, would find nothing in them to enjoy.",
+   "quote": "the spectacle was so elaborate as to leave no room for cheerful enjoyment",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "What unexpected feeling did the elephants on the last day of the beast-hunts arouse in the crowd?",
+   "choices": [
+    "Religious awe at a sacred animal",
+    "Anger at Pompey for wasting money",
+    "Laughter at their clumsiness",
+    "Compassion, and a kind of belief that the animal has something in common with mankind"
+   ],
+   "answer": 3,
+   "explain": "The hunts were magnificent, nobody denied it, but the elephants turned astonishment into pity — a famous early note of Roman unease at the slaughter of intelligent beasts.",
+   "quote": "there was even a certain feeling of compassion aroused by it",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "What happened to Marius's favourite actor, Aesop, when he returned to the stage for these games?",
+   "choices": [
+    "He was hissed off the stage",
+    "He forgot the entire play",
+    "He refused the honour and stayed in retirement",
+    "On beginning to recite the oath, his voice failed him at the words 'If I knowingly deceive'"
+   ],
+   "answer": 3,
+   "explain": "The comeback of retired actors, meant as a special honour to the occasion, misfired: Aesop's collapse mid-oath showed, Cicero says, that no one could blame him for retiring.",
+   "quote": "On beginning to recite the oath his voice failed him",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "Why did Cicero write Marius such an unusually long letter about the games?",
+   "choices": [
+    "Because Marius had asked him to write something that would prevent him feeling sorry at having missed them",
+    "Because he had nothing else to do in Rome",
+    "Because he was being paid by the word as Marius's agent",
+    "Because Pompey ordered a report for the record"
+   ],
+   "answer": 0,
+   "explain": "The letter fulfils its commission if it cures Marius of regret; if it fails, Cicero jokes, Marius will simply have to come to the games — and to see Cicero — in future.",
+   "quote": "you asked me in one of your letters to write you something to prevent you feeling sorry at having missed the games",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "What is Cicero's judgment of Lucretius's poems, reporting Quintus's view back to him?",
+   "choices": [
+    "Worthless imitations of Empedocles",
+    "Too short to judge",
+    "With many flashes of genius, yet very technical",
+    "Polished but empty of ideas"
+   ],
+   "answer": 2,
+   "explain": "It is a famously double-edged verdict on the De Rerum Natura: real genius flashing through, but a heavily technical, didactic manner — set beside the Empedoclea of Sallustius, which Cicero teases would take a hero to read.",
+   "quote": "The poems of Lucretius are as you say-- with many flashes of genius, yet very technical",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "What happened in the senate over the liberty of the Tenedians?",
+   "choices": [
+    "It received short shrift — no one spoke for the Tenedians except Cicero, Bibulus, Calidius and Favonius",
+    "Quintus defended them in person",
+    "It was confirmed unanimously",
+    "The debate was postponed to the next month"
+   ],
+   "answer": 0,
+   "explain": "In the chatty senate report to Quintus, the Tenedians' freedom is briskly disposed of with only four voices raised for them — a glimpse of how provincial liberties fared at Rome.",
+   "quote": "the liberty of the Tenedians has received short shrift",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "What was wrong with the columns Diphilus had set up at Quintus's villa, and what does Cicero order?",
+   "choices": [
+    "They were placed out of the perpendicular and not opposite each other, so Diphilus must take them down and learn to use the plumb-line and measure",
+    "They were too short for the colonnade and must be raised",
+    "They blocked the view of the river and must be painted green",
+    "They were of the wrong marble and must be re-ordered from Carrara"
+   ],
+   "answer": 0,
+   "explain": "Cicero, inspecting the works in his absent brother's place, is a sharp-eyed clerk of works: the dilatory Diphilus gets praise for the colonnade's dignity but is caught out on basic setting-out.",
+   "quote": "he will learn some day to use the plumb-line and measure",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "What does Cicero conclude from Quintus's letter about Caesar's British expedition?",
+   "choices": [
+    "That Britain will be annexed within the year",
+    "That there is no occasion either for fear or for exultation",
+    "That Quintus should ask to come home at once",
+    "That Caesar is in grave danger and needs reinforcements"
+   ],
+   "answer": 1,
+   "explain": "Between the alarming rumours and the triumphal talk at Rome, Cicero reads his brother's dispatch coolly: the expedition gives grounds for neither panic nor celebration.",
+   "quote": "we have no occasion either for fear or exultation",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "Why does Cicero refuse Quintus's suggestion that he answer the speech of Calventius 'Marius'?",
+   "choices": [
+    "Because the speech was never delivered",
+    "Because he has lost his copy of it",
+    "Because Caesar forbade literary quarrels in the camp",
+    "Because no one is likely to read that speech unless Cicero answers it, while every schoolboy already learns Cicero's own speech against the man as an exercise"
+   ],
+   "answer": 3,
+   "explain": "An answer would advertise a speech otherwise destined for oblivion; Cicero's invective, by contrast, is already a school text — the contest is over.",
+   "quote": "no one is likely to read that speech, unless I write an answer to it",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "Where does Caesar stand in Cicero's regard, as he tells Quintus?",
+   "choices": [
+    "Exactly equal with Atticus",
+    "Below Pompey and Balbus",
+    "He comes next after Quintus and the children, and not much after",
+    "As a useful ally but a personal stranger"
+   ],
+   "answer": 2,
+   "explain": "Cicero insists his attachment to Caesar is deliberate judgment as well as warm feeling — which is why he works to keep Caesar's affection for the brothers warm, and values Balbus, who promotes it.",
+   "quote": "He comes next after you and our children in my regard, and not much after",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "How was Gabinius received when he returned to Rome in September?",
+   "choices": [
+    "He fled again before reaching the walls",
+    "He entered by night, neglected and undignified, and at his trial appearance was all but crushed by a great and unanimous demonstration of the popular hatred",
+    "With a triumph voted by the senate",
+    "He was welcomed by Pompey at the city gate"
+   ],
+   "answer": 1,
+   "explain": "Three prosecutions awaited him — for treason and extortion — and the crowd's hatred, Cicero reports with satisfaction, was overwhelming; even so, in the present state of the courts he ventures no prediction.",
+   "quote": "he was all but crushed to the earth by a great and unanimous demonstration of the popular hatred",
+   "anchor": "Letter XII – Letter XLV",
+   "part": 4
+  },
+  {
+   "q": "Why does Cicero tell Lentulus that even the word 'devotion' is too weak for what he owes him?",
+   "choices": [
+    "Because Lentulus had lent him money at no interest",
+    "Because Lentulus had saved his life in battle",
+    "Because Lentulus, as consul, championed Cicero's recall from exile — an obligation so great that the word devotion, with all its solemn and holy associations, seems too weak to express it",
+    "Because Lentulus was his son's guardian"
+   ],
+   "answer": 2,
+   "explain": "The whole letter is the accounting of a debt: Lentulus secured the restoration, and Cicero's services in return, he insists, are things that could not be omitted without criminal negligence.",
+   "quote": "seems too weak to express my obligations to you",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What success of Lentulus's in Cilicia does Cicero congratulate him on at the letter's opening?",
+   "choices": [
+    "Being greeted with the title of imperator and holding his province and victorious army after a successful campaign",
+    "Remitting the province's taxes",
+    "Founding a colony of veterans",
+    "Building an aqueduct for the province"
+   ],
+   "answer": 0,
+   "explain": "Cicero rejoices for Lentulus's sake — while wishing they had been together at Rome, where each would have strengthened the other's hand in the senate and in public life.",
+   "quote": "you have been greeted with the title of imperator",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "Why does Cicero say his alignment with Pompey was no inconsistency?",
+   "choices": [
+    "Because Caesar ordered the alliance",
+    "Because the senate had voted him into Pompey's party",
+    "Because Pompey paid his debts",
+    "Because Pompey was the leading statesman of the Republic, raised by eminent services and glorious achievements, whom Cicero had supported since youth and who had himself helped restore Cicero and treated Cicero's enemy as his own"
+   ],
+   "answer": 3,
+   "explain": "Pompey's supremacy, Cicero argues, was earned and established, and their bond was old; supporting his dignity followed naturally — and Caesar had necessarily to be included, since the two men's positions were inseparably united.",
+   "quote": "the leading statesman in the Republic was Pompey",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "When Cicero looks back at his fall into exile, whom does he blame for playing him false?",
+   "choices": [
+    "Not the rank and file, but the leaders — some failing to defend him, some abandoning him, and some pretending to be frightened",
+    "The rank and file of the loyalists",
+    "Lentulus and Pompey",
+    "The people of Italy, who stayed home"
+   ],
+   "answer": 0,
+   "explain": "The senate's unanimity, Italy's support and the loyalists' zeal were all real, Cicero says; what failed at the crisis was leadership — a lesson that shapes the whole political argument of the letter.",
+   "quote": "it was not the rank and file, but the leaders, that played me false",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What does Cicero draw from Plato's maxim that 'such as are the chief men in a republic, such are ever wont to be the other citizens'?",
+   "choices": [
+    "That philosophers should hold office",
+    "That the spirit of the whole state follows its leaders — as in his own consulship, when the senate's firmness from January produced its courage on the 5th of December",
+    "That citizens imitate their leaders' dress and manners",
+    "That elections should be abolished"
+   ],
+   "answer": 1,
+   "explain": "Plato is Cicero's 'master' throughout this letter: the maxim explains both the senate's old resolution under good leadership and its collapse when the leaders deserted their post.",
+   "quote": "Such as are the chief men in a republic, such are ever wont to be the other citizens",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What does Cicero mean by comparing his restoration to Apelles' Venus — the head and bust perfected, the rest left in the rough?",
+   "choices": [
+    "That his house was rebuilt but not his gardens",
+    "That his speeches were published but not his letters",
+    "That his recall was voted but never proclaimed",
+    "That certain men took pains only with his bare safety — his 'head' — and left the rest of his position, his strength and standing, unfinished and unworked"
+   ],
+   "answer": 3,
+   "explain": "He wanted, he says, to be treated not as doctors treat a patient — bare survival — but as trainers treat an athlete, with an eye to strength and complexion; his well-wishers secured the recall and stopped there.",
+   "quote": "so certain persons only took pains with my head, and left the rest of my body unfinished",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "Why did Cicero undertake the defence of Vatinius, the man Lentulus asks about?",
+   "choices": [
+    "Because Vatinius was his brother-in-law",
+    "Because a reconciliation had been effected through Pompey after the praetorship election, and there followed a very pressing request from Caesar that he should undertake the defence",
+    "Because Cato ordered him to do it",
+    "Because Vatinius offered the largest fee of his career"
+   ],
+   "answer": 1,
+   "explain": "Cicero lays out the sequence candidly: reconciliation first, brokered by Pompey, then Caesar's pressing request — obligations, in his new political position, that he could not refuse.",
+   "quote": "there followed a very pressing request from Caesar that I should undertake his defence",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What private motive, beyond obligation, does Cicero confess for defending Vatinius — his 'other Publius'?",
+   "choices": [
+    "To win a bet with Atticus",
+    "To please his daughter Tullia",
+    "To rehearse arguments for a future trial of Clodius",
+    "To repay an attack with a moderate retort: since great men who had favoured Cicero were enamoured of his enemy Publius Clodius and embraced him under Cicero's very eyes, the jurors should grant Cicero another Publius in whose person he might sting them back"
+   ],
+   "answer": 3,
+   "explain": "Cicero quotes the parasite's advice in the Eunuchus — tit for tat — and admits he told the jurors exactly this: the defence of Vatinius was partly a counter-thrust at the grandees who caressed Clodius.",
+   "quote": "in whose person I might repay a slight attack by a moderate retort",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "How was Cicero's reconciliation with Crassus publicly sealed?",
+   "choices": [
+    "By a speech of apology in the senate",
+    "By an exchange of hostages",
+    "Crassus named a day and dined with Cicero in the suburban villa of his son-in-law Crassipes, starting for his province almost from Cicero's hearth, so the reconciliation was attested to the Roman people",
+    "By a joint triumph"
+   ],
+   "answer": 2,
+   "explain": "The reconciliation followed Pompey's urgent pressure and Caesar's letter of regret at the quarrel; the dinner made it visible — Crassus departed for Syria, in effect, from Cicero's own fireside.",
+   "quote": "he himself named a day and dined with me in the suburban villa of my son-in-law Crassipes",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What does the ship-steering analogy teach about consistency in statesmanship?",
+   "choices": [
+    "That storms at sea resemble debates in the senate",
+    "That one secret of the art is to run before the storm if you cannot make the harbour, and that it is folly to keep a course rather than tack and still reach the destination you desire",
+    "That only experienced sailors should hold office",
+    "That a statesman must never change course once set"
+   ],
+   "answer": 1,
+   "explain": "This is the letter's central defence of Cicero's changed votes: persistence in the same view has never been a merit in helmsmen of state — the object stays fixed while the course adapts.",
+   "quote": "as in steering a ship one secret of the art is to run before the storm, even if you cannot make the harbour",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What is the fixed object that, for Cicero, justifies changing one's language and course in politics?",
+   "choices": [
+    "Peace combined with dignity — statesmen are not bound always to use the same language, but to fix their eyes on the same object",
+    "The favour of the men in power",
+    "The preservation of his own reputation",
+    "The defeat of Clodius"
+   ],
+   "answer": 0,
+   "explain": "Cicero insists he would hold the same sentiments even if perfectly free and uncommitted: it is no use fighting overwhelming power or clinging to an old standpoint when the loyalists themselves have changed.",
+   "quote": "we are not bound always to use the same language, but to fix our eyes on the same object",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "What practical advice does Cicero give Lentulus about handing over his province to his successor Appius?",
+   "choices": [
+    "To delay until the senate sends a second decree",
+    "To leave the province only after Appius pays the arrears",
+    "To hand over the province to a successor without any delay, since his honour, dignity and independence demand it and delay would rouse suspicion of greed",
+    "To refer the legal question to the pontifices"
+   ],
+   "answer": 2,
+   "explain": "Whatever the doubts about the curiatian law, Cicero is certain about the politics: a prompt handover protects Lentulus's good name, and Cicero's own duty is twofold — to say what he thinks, and to defend what Lentulus does.",
+   "quote": "to hand over your province to a successor without any delay",
+   "anchor": "Letter XV",
+   "part": 5
+  },
+  {
+   "q": "Why does Cicero say he does not blame Trebatius for showing little curiosity about Britain?",
+   "choices": [
+    "Because Britain had already been fully described by Caesar's officers",
+    "Because Trebatius, short of warm clothing in winter quarters, was not inclined to stir out and explore",
+    "Because Roman lawyers were forbidden to travel beyond the army's camp",
+    "Because Balbus had ordered him to stay at Samarobriva"
+   ],
+   "answer": 1,
+   "explain": "The joke is practical, not patriotic: Trebatius is cold and under-equipped in winter quarters, so Cicero teases him for staying put rather than sightseeing.",
+   "quote": "I don't at all blame you for not being over-curious in regard to Britain",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Balbus assures Cicero that Trebatius will be rich. Why does Cicero say he will only know later what Balbus meant?",
+   "choices": [
+    "Because 'rich' might mean well supplied with money, or, in the Stoic sense, content with sky and earth",
+    "Because Balbus refused to say how much money Trebatius had made",
+    "Because Trebatius's wealth depended on the outcome of the British expedition",
+    "Because Cicero could not tell whether Balbus was writing from Gaul or Rome"
+   ],
+   "answer": 0,
+   "explain": "Cicero plays on two definitions of wealth: the ordinary Roman one of having money, and the Stoic paradox that anyone who can enjoy nature is already rich.",
+   "quote": "all are rich who can enjoy the sky and the earth",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why does Cicero press Atticus to stop an additional decree being passed at Rome?",
+   "choices": [
+    "So that Pompey cannot be given a new command in the east",
+    "So that his own command in Cilicia is extended for another year",
+    "So that the separation between himself and Atticus will not last more than a year",
+    "So that Quintus can be recalled from Gaul immediately"
+   ],
+   "answer": 2,
+   "explain": "Writing from Minturnae as he leaves Italy, Cicero treats the decree as something that would prolong his absence, and asks Atticus to keep their parting to a single year.",
+   "quote": "prevent an additional decree being passed, so that this mutual regret of ours may not last more than a year",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why, in Cicero's telling, did Pomponia greet Quintus's courteous invitation by exclaiming that she was only a stranger in the house?",
+   "choices": [
+    "Because Quintus had forgotten to invite her relations to luncheon",
+    "Because she had not been told that guests were coming that day",
+    "Because Statius had gone ahead to look after the luncheon, taking her place as hostess",
+    "Because Quintus had spoken to her in Greek, which she disliked"
+   ],
+   "answer": 2,
+   "explain": "Cicero traces the outburst to Statius having preceded them to arrange the meal: displaced in her own role, Pomponia answered Quintus's politeness with public acrimony.",
+   "quote": "The origin of that was, as I think, the fact that Statius had preceded us to look after the luncheon",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why does Cicero tell Atticus the story of Quintus and Pomponia's quarrel at such length?",
+   "choices": [
+    "To persuade Atticus that Quintus should divorce Pomponia at once",
+    "To convince Atticus that he, too, has a part to play in giving his sister instruction and advice",
+    "To explain why Cicero himself will no longer visit Arcanum",
+    "To show that Statius was the real cause of the marriage's failure"
+   ],
+   "answer": 1,
+   "explain": "Cicero's point is not gossip for its own sake: having shown Atticus how gentle Quintus was and how cross Pomponia was, he asks Atticus to counsel his own sister.",
+   "quote": "you, too, have something to do in the way of giving her instruction and advice",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why does Cicero open his letter to Cato by stressing Cato's prestige and virtue?",
+   "choices": [
+    "Because Cato has asked him for a formal report on the province",
+    "Because he needs Cato to lend him money for the journey home",
+    "Because only Cato can countermand the senate's decree about his command",
+    "Because it matters greatly to him that Cato know of his achievements and of the fairness of his government"
+   ],
+   "answer": 3,
+   "explain": "The whole letter is aimed at one reader's judgment: if Cato knows what Cicero accomplished and how equitably he governed, Cicero expects to win his approval for the honour he seeks.",
+   "quote": "the equity and disinterestedness with which I protected our allies and governed my province",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "What did Cicero's assizes in the first towns of his province actually achieve for their cities?",
+   "choices": [
+    "They freed many cities from vexatious tributes, excessive interest, and fraudulent debt",
+    "They persuaded the cities to supply volunteers for the Parthian war",
+    "They replaced the cities' own laws with the Roman civil code",
+    "They collected the arrears of tax owed since Appius's governorship"
+   ],
+   "answer": 0,
+   "explain": "Before he even reached the army, Cicero used the assize towns to relieve cities of burdensome charges and dishonest debts — the administrative record he wants Cato to notice.",
+   "quote": "I freed a great number of cities from very vexatious tributes, excessive interest, and fraudulent debt",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why did Cicero lead his army through Cappadocia instead of going straight down into Cilicia when the Parthians entered Syria?",
+   "choices": [
+    "Because Cilicia's roads were impassable at that season of the year",
+    "Because Cappadocia lay open on the Syrian side, while Cilicia itself was protected by the narrow defiles of Mount Amanus",
+    "Because Deiotarus had refused to join him anywhere except Cappadocia",
+    "Because the senate had ordered him to protect Ariobarzanes before all else"
+   ],
+   "answer": 1,
+   "explain": "Cilicia could be held by small garrisons in its two narrow passes; Cappadocia had no such protection, so Cicero positioned his camp to cover both provinces at once.",
+   "quote": "but I was disturbed for Cappadocia, which is quite open on the Syrian side",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "How did Cicero deal with the priest who might have defended himself by arms in Cappadocia?",
+   "choices": [
+    "He contrived that the priest should leave the kingdom, so the king kept his throne without civil war",
+    "He besieged the priest's fortress for fifty-seven days until it surrendered",
+    "He restored the priest to the highest influence at court",
+    "He handed the priest over to Deiotarus for judgment"
+   ],
+   "answer": 0,
+   "explain": "The priest had horse, foot, money, and the support of everyone wanting change; Cicero removed him without fighting, leaving Ariobarzanes's authority secured and respected.",
+   "quote": "I contrived that he should leave the kingdom",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why did Cicero think it important to reduce Pindenissus, whose people had never submitted even to kings?",
+   "choices": [
+    "Because the town controlled the only pass from Syria into Cilicia",
+    "Because it had refused to pay the interest owed to Brutus's agents",
+    "Because suppressing its audacity would break the spirit of the disaffected everywhere and uphold the prestige of the empire",
+    "Because its harbour was sheltering Parthian ships"
+   ],
+   "answer": 2,
+   "explain": "The town harboured deserters and was eagerly awaiting the Parthians; making an example of it was meant to make every other disaffected community easier to govern.",
+   "quote": "I thought it of importance to the prestige of the empire to suppress their audacity",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why does Cicero now desire a senatorial honour that, after his consulship, he had passed over without trying?",
+   "choices": [
+    "Because Cato has told him that a triumph is necessary to hold office again",
+    "Because he needs the honour's cash grant to pay the money he owes Oppius",
+    "Because his brother Quintus has already received one for lesser services",
+    "Because after his unjust disgrace he wants a signal public mark of approval to heal the wounds it inflicted"
+   ],
+   "answer": 3,
+   "explain": "Cicero is frank about the change: glory for its own sake never attracted him, but since his exile he wants the record set straight by the senate and people.",
+   "quote": "a strong desire to heal the wounds inflicted upon me by my disgrace",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "With a weak army facing a formidable war, what does Cicero tell Cato was his strongest support?",
+   "choices": [
+    "The cavalry and volunteers supplied by the allied sovereigns",
+    "His equity and purity of conduct, which won the allies' devotion instead of their alienation",
+    "The natural strength of Mount Amanus and its defiles",
+    "The money raised by special taxes across the province"
+   ],
+   "answer": 1,
+   "explain": "Cicero's closing argument to Cato is that character did what legions could not: fair government turned extreme alienation among the allies into warm loyalty.",
+   "quote": "my strongest support against the threat of a very formidable war has been my equity and purity of conduct",
+   "anchor": "Letter XVI – Letter XVIII",
+   "part": 6
+  },
+  {
+   "q": "Why does Cicero answer Atticus's letter sentence by sentence, in Atticus's own order rather than his own arrangement?",
+   "choices": [
+    "Because Atticus asked him to, and Cicero follows his friend's order instead of imposing one",
+    "Because the letter-carrier could only memorise the reply in that order",
+    "Because Roman law required provincial reports to follow the order of the questions",
+    "Because Cicero had lost his own notes on the province"
+   ],
+   "answer": 0,
+   "explain": "Cicero announces the method at the start: the reply's structure is Atticus's, which is why the letter ranges from Appius to statues to gossip without transitions.",
+   "quote": "I will, therefore, answer it sentence by sentence--for such is your request",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Cicero compares Appius to a doctor angry at a successor who changes his prescriptions. What actually annoys Appius, on Cicero's account?",
+   "choices": [
+    "That Cicero writes about him to Atticus in unflattering terms",
+    "Only the dissimilarity of Cicero's system of governing the province",
+    "That Cicero has dismissed all of Appius's prefects and legates",
+    "That Cicero refuses to repay money Appius lent the province"
+   ],
+   "answer": 1,
+   "explain": "Cicero insists nothing he does carries any reflection on Appius personally; it is the contrast between a drained province and one where nothing is exacted that stings.",
+   "quote": "It is only the dissimilarity of my system that annoys him",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "What is the sharpest contrast Cicero draws between Appius's rule and his own?",
+   "choices": [
+    "Under Appius the cities governed themselves; under Cicero they are taxed directly",
+    "Under Appius the province was drained by charges and losses; under Cicero not a penny is exacted from private persons or public bodies",
+    "Under Appius the army was mutinous; under Cicero it has been disbanded",
+    "Under Appius interest stood at twelve per cent; under Cicero it has risen to forty-eight"
+   ],
+   "answer": 1,
+   "explain": "Appius treated the province by depletion and handed it over exhausted; Cicero's boast is a nutritive system under which the province pays nothing beyond what is owed.",
+   "quote": "under mine, not a penny exacted either from private persons or public bodies",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why can King Ariobarzanes not simply pay what Brutus is pressing him for?",
+   "choices": [
+    "Because his kingdom has been stripped clean: he has no treasury and no regular income, and his taxes barely cover Pompey's interest",
+    "Because he has already paid Brutus in full and holds the receipts",
+    "Because the senate has forbidden payments to Roman creditors",
+    "Because Deiotarus has seized the kingdom's revenues for himself"
+   ],
+   "answer": 0,
+   "explain": "Cicero has urged, chided, and pressed the king without ceasing, but reports that there is nothing left to extract — Pompey's monthly interest alone consumes what the taxes raise.",
+   "quote": "nothing can be stripped cleaner than his kingdom, or be more needy than the king",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why did Cicero refuse Scaptius's demand in the case of the Salaminians?",
+   "choices": [
+    "Because the Salaminians had already paid the debt twice over",
+    "Because Cato had ordered him to cancel the loan altogether",
+    "Because Scaptius demanded forty-eight per cent, while Cicero's edict recognised only twelve per cent throughout his province",
+    "Because Brutus had written asking him to let the debt go"
+   ],
+   "answer": 2,
+   "explain": "Granting forty-eight per cent would have broken Cicero's own edict, which even grasping money-lenders had accepted, and would, he says, have utterly ruined a state under his protection.",
+   "quote": "throughout my province I have only recognized twelve per cent",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "On what condition had Cicero agreed that Brutus could have prefectures for his men?",
+   "choices": [
+    "That the men serve for a full year without pay",
+    "That Brutus himself guarantee every debt they collected",
+    "That Cato approve each appointment in advance",
+    "That the appointments not be for a man in business"
+   ],
+   "answer": 3,
+   "explain": "That reservation is the ground of Cicero's refusal: Scaptius was Brutus's agent in a money-lending business, exactly the kind of man the condition excluded.",
+   "quote": "that he might have as many prefectures as he pleased, so long as it was not for a man in business",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why did Cicero order the cavalry out of Cyprus on the first day of his governorship?",
+   "choices": [
+    "Because Scaptius had used squadrons of cavalry to besiege the senate of Salamis in its own council chamber until five senators starved",
+    "Because the island's cities had petitioned for a purely naval garrison",
+    "Because the cavalry was needed for the campaign against Amanus",
+    "Because Appius had stationed them there without the senate's authority"
+   ],
+   "answer": 0,
+   "explain": "The Cyprian legates reached Cicero at Ephesus with the story of the siege at Salamis; recalling the cavalry was his first act on entering the province.",
+   "quote": "he had kept the senate under so close a siege in their own council chamber at Salamis",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "If Brutus is angry at Cicero's handling of the Salaminian affair, what does Cicero say will distress him even more than the anger itself?",
+   "choices": [
+    "Losing Atticus's friendship as a result of the quarrel",
+    "Finding that Brutus is not the man he had thought him",
+    "Being reported to the senate by Scaptius and Matinius",
+    "Having to repay Brutus's surety out of his own fortune"
+   ],
+   "answer": 1,
+   "explain": "Cicero will endure Brutus's anger for the sake of his duty and reputation; the deeper pain would be discovering that Brutus expected him to break his own edict for a friend's profit.",
+   "quote": "much greater distress at finding him not to be the man that I had thought him",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why are the Greeks in Cicero's province, as he puts it, jubilant about his edict?",
+   "choices": [
+    "Because it exempts all Greek cities from taxation for a year",
+    "Because it lets Greeks decide controversies between each other according to their own laws",
+    "Because it abolishes the publicani's contracts in the Greek cities",
+    "Because it appoints Greek governors over the Roman settlers"
+   ],
+   "answer": 1,
+   "explain": "Following Scaevola's Asiatic edict, Cicero treats Greek self-jurisdiction as a charter of liberty; the Greeks read it as autonomy, even with jurors of modest quality.",
+   "quote": "Greeks are to decide controversies between each other according to their own laws",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "How does Cicero describe his handling of the publicani, the tax-farmers he must both satisfy and restrain?",
+   "choices": [
+    "He pets, indulges, compliments, and honours them, while contriving that they oppress no one",
+    "He has expelled them from the province and collects the taxes himself",
+    "He allows them whatever interest their contracts specify, without limit",
+    "He refers every dispute with them to Cato for judgment"
+   ],
+   "answer": 0,
+   "explain": "His device is a fixed payment day: pay by then and only twelve per cent is recognised, otherwise the contract rate — so provincials pay reasonably and the publicani feel thoroughly honoured.",
+   "quote": "I pet, indulge, compliment, and honour them: I contrive, however, that they oppress no one",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why does Cicero call Metellus Scipio's confusion over the statues of Africanus a shocking historical blunder?",
+   "choices": [
+    "Because Scipio sold the statues to a Greek dealer",
+    "Because he inscribed a statue of someone else with Africanus's name",
+    "Because it shows a man not knowing that his own great-grandfather was never censor, though the statues are inscribed CENS",
+    "Because he placed the statues in the temple of Ops without permission"
+   ],
+   "answer": 2,
+   "explain": "Mistakes shared by all historians, like the story of Flavius and the Fasti, are excusable; not knowing one's own ancestor's career, Cicero says, is discreditable.",
+   "quote": "not to know that one's own great-grandfather was never censor is discreditable",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why did Cicero refuse Caelius's request for panthers from Cibyra?",
+   "choices": [
+    "Because the people of Cibyra had already sent their panthers to Pompey",
+    "Because hunting panthers would distract his army from the Parthian threat",
+    "Because Caelius had failed to prosecute the men he promised to prosecute",
+    "Because it was inconsistent with his character that the people of Cibyra should hunt at the public expense while he was governor"
+   ],
+   "answer": 3,
+   "explain": "The panthers were wanted for Caelius's games at Rome; Cicero answers that a governor famous for exacting nothing cannot have a city hunt for him at public cost.",
+   "quote": "it is inconsistent with my character that the people of Cibyra should hunt at the public expense while I am governor",
+   "anchor": "Letter XIX",
+   "part": 7
+  },
+  {
+   "q": "Why does Cato say he has written to Cicero at greater length than he usually writes?",
+   "choices": [
+    "Because he wishes above all to convince Cicero that he sought for him what he believed was his highest honour",
+    "Because the senate's decree had to be copied out in full",
+    "Because he had not written at all during Cicero's consulship",
+    "Because he wanted to report the whole debate on the provinces"
+   ],
+   "answer": 0,
+   "explain": "Cato knows Cicero wanted more than a thanksgiving; the long letter is meant to persuade him that Cato's vote aimed at his real honour, not at withholding it.",
+   "quote": "I have wished for you what I believed to be for your highest honour",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "What honour does Cato claim is much more brilliant than a triumph?",
+   "choices": [
+    "A statue voted by the allies in the forum at Rome",
+    "The senate declaring that a province was retained by its governor's uprightness and mildness rather than by an army's strength or heaven's favour",
+    "A second consulship granted without an election",
+    "The title of imperator conferred by the soldiers in camp"
+   ],
+   "answer": 1,
+   "explain": "That, Cato says, is what his vote meant to express: success credited not to chance or force, but to Cicero's own prudence and self-control.",
+   "quote": "a province has been retained rather by the uprightness and mildness of its governor",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why does Cato warn Cicero not to treat the thanksgiving as a guarantee of a triumph?",
+   "choices": [
+    "Because the thanksgiving was voted for Bibulus's successes, not Cicero's",
+    "Because the priests had reported unfavourable omens for that year",
+    "Because a triumph does not always follow a thanksgiving",
+    "Because Cato himself intends to oppose the triumph when it is proposed"
+   ],
+   "answer": 2,
+   "explain": "Cato separates the two honours carefully: if Cicero values the thanksgiving only as a step toward a triumph, he may be disappointed, and in Cato's view he would be valuing the lesser thing.",
+   "quote": "a triumph does not always follow a thanksgiving",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why is Cato's praise worth more to Cicero, he says, than a triumphal chariot or laurel?",
+   "choices": [
+    "Because Cato rarely speaks in the senate, so his speech was widely reported",
+    "Because praise is sweet when it comes from those who have themselves lived in high repute",
+    "Because Cato's vote alone can carry the decree for a triumph",
+    "Because Cato was the first man to congratulate him by letter"
+   ],
+   "answer": 1,
+   "explain": "Cicero borrows Hector's line from Naevius — glad to be praised by one who has himself been praised — and says a state full of Catos would leave nothing higher to want.",
+   "quote": "praise is sweet that comes from those who themselves have lived in high repute",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "How does Cicero finally state his own position on the honour he has been seeking from the senate?",
+   "choices": [
+    "That he desires it excessively and will canvass every senator for it",
+    "That he has decided to refuse it if the senate offers it",
+    "That Cato's letter has persuaded him to withdraw his despatch",
+    "That it is not a thing to excite excessive desire, but one which, if offered by the senate, ought certainly not to be rejected"
+   ],
+   "answer": 3,
+   "explain": "Having explained his wish in the earlier letter, Cicero settles for asking Cato simply to be glad if he gets what he himself preferred.",
+   "quote": "if offered by the senate, ought certainly not to be rejected",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Cicero longs for the sick Tiro to join him as soon as possible. Why, then, does he insist Tiro must not hurry?",
+   "choices": [
+    "Because the roads from Patrae are infested with pirates that season",
+    "Because he would not have Tiro hurry himself in any way while recovering his health",
+    "Because Terentia has not yet prepared a room for him at Rome",
+    "Because the physician Asclapo has forbidden him to travel before spring"
+   ],
+   "answer": 1,
+   "explain": "Affection and caution pull in opposite directions throughout the letter: Cicero is sure Tiro will do everything to come quickly, and begs him all the same to take no risks with his recovery.",
+   "quote": "I would not have you hurry yourself in any way",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why does Cicero warn Tiro not to set sail rashly on the voyage home?",
+   "choices": [
+    "Because seamen are wont to hurry things for their own profit, and Tiro has a wide and difficult sea before him",
+    "Because Curio's new law imposes a toll on every passenger's servants",
+    "Because the ship-owners at Patrae are known agents of Pompey",
+    "Because winter storms had already wrecked the whole fleet at Corcyra"
+   ],
+   "answer": 0,
+   "explain": "Many travellers who impatiently attempted the crossing Cicero had just made were shipwrecked; a captain eager for profit is exactly the danger to a convalescent passenger.",
+   "quote": "seamen are wont to hurry things for their own profit",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "What sailing companion does Cicero advise Tiro to choose if he can?",
+   "choices": [
+    "His physician Asclapo, who can treat a relapse at sea",
+    "A fellow freedman who knows the Italian coast well",
+    "Mescinius, who is usually cautious about a sea passage, or some man of rank whose position gives him influence over the ship-owner",
+    "Cn. Plancius, whose slave carried Tiro's last letter"
+   ],
+   "answer": 2,
+   "explain": "The advice is practical: either travel with a man known to be cautious about crossings, or with someone important enough that the captain will listen to him.",
+   "quote": "travel with some man of rank, whose position may give him influence over the ship-owner",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why is Cicero convinced that the attentions of Caesar's favourites are sincere rather than feigned?",
+   "choices": [
+    "Because they have sworn oaths of friendship in the presence of witnesses",
+    "Because Caesar himself has written to guarantee their good faith",
+    "Because Hirtius and Dolabella dine at his house almost every day",
+    "Because his fortune and theirs are such as to preclude any motive on their part for pretending"
+   ],
+   "answer": 3,
+   "explain": "Short of a crisis that tests affection like gold in fire, Cicero relies on this one proof: men with nothing to gain from him have no reason to counterfeit love.",
+   "quote": "my fortune and theirs is of such a kind as to preclude any motive on their part for pretending",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why, in Cicero's analysis to Paetus, is everything uncertain now that Caesar holds all power?",
+   "choices": [
+    "Because, once law is departed from, nothing about the future can be guaranteed, since it depends on another man's will, not to say caprice",
+    "Because Caesar changes his favourites too often for anyone to plan ahead",
+    "Because the senate may recall Caesar at any moment and start a new war",
+    "Because Cicero's own witticisms keep being reported out of context"
+   ],
+   "answer": 0,
+   "explain": "Cicero separates the man from the system: Caesar has not wounded his feelings, but a future resting on one man's will rather than on law cannot be relied on.",
+   "quote": "once depart from law, everything is uncertain",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "On the philosophers' test — that the wise man pledges himself only against doing wrong — why does Cicero judge himself clear?",
+   "choices": [
+    "Because he never held office during the civil war at all",
+    "Because his views were absolutely correct, and, finding his side lacked the material force to maintain them, he was against a trial of strength with the stronger party",
+    "Because Caesar has publicly pardoned him for his part in the war",
+    "Because he said nothing in public between his return and Caesar's victory"
+   ],
+   "answer": 1,
+   "explain": "Both halves matter to him: as a citizen he was right, and as a realist he refused to test right against superior force — so neither his past views nor his present moderation reproach him.",
+   "quote": "when I found that we had not sufficient material force to maintain them, I was against a trial of strength with the stronger party",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why is Cicero untroubled by the witty sayings constantly carried to Caesar and attributed to him?",
+   "choices": [
+    "Because Caesar has a very keen critical faculty and habitually rejects anything brought to him as Cicero's that is not really his",
+    "Because Caesar's intimates have promised to report nothing but compliments",
+    "Because Cicero has entirely given up making jokes in company",
+    "Because Paetus has agreed to answer for anything falsely attributed"
+   ],
+   "answer": 0,
+   "explain": "Cicero compares Caesar to the critic Servius, who could tell a genuine verse of Plautus by ear: a connoisseur of style is the best protection against forged bons mots.",
+   "quote": "if anything is brought to him as mine, which is not so, habitually rejects it",
+   "anchor": "Letter XX – Letter XXIII",
+   "part": 8
+  },
+  {
+   "q": "Why does Cicero compare his new Tusculan 'school' to Dionysius opening a school at Corinth?",
+   "choices": [
+    "Both men had been expelled from power and were remaking a life in enforced retirement, teaching pupils who came to them",
+    "Both men were founding universities funded by their cities",
+    "Both men had retired voluntarily after winning great victories",
+    "Both men taught only rhetoric to future kings"
+   ],
+   "answer": 0,
+   "explain": "Dionysius, expelled from Syracuse, taught at Corinth; Cicero, his forum supremacy gone, likewise gathers pupils at Tusculum and makes a virtue of displacement.",
+   "quote": "to keep a kind of school, just as Dionysius, when expelled from Syracuse, is said to have opened a school at Corinth",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "What does Cicero call the first and foremost advantage of keeping this school?",
+   "choices": [
+    "It earns him a large new income from fees",
+    "It strengthens his position in view of the present crisis under Caesar",
+    "It keeps him out of Rome so Caesar forgets him",
+    "It prepares an army of loyal pupils for civil war"
+   ],
+   "answer": 1,
+   "explain": "Under a victorious Caesar, receiving prominent young visitors keeps Cicero visible, connected and politically relevant, which he says matters most just now.",
+   "quote": "I am strengthening my position in view of the present crisis",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Why, on Cicero's own account, did he need to return to oratorical exercises?",
+   "choices": [
+    "To prepare a defence speech for Caecina's trial",
+    "To impress Paetus, who doubted his talent",
+    "Because his oratorical faculty would have dried up completely, and his health had suffered from giving up exercise of his lungs",
+    "Because Caesar had ordered him to resume public speaking"
+   ],
+   "answer": 2,
+   "explain": "He links body and art together: disuse had cost him health, and without practice the faculty itself would have withered away.",
+   "quote": "my oratorical faculty, such as it was, would have completely dried up, had I not gone back to these exercises",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "What joke about his new life does Cicero make through peacocks and dinner sauces in the first letter to Paetus?",
+   "choices": [
+    "That he has become a vegetarian and renounced luxury",
+    "That Paetus cooks better than any Roman chef",
+    "That Caesar has banned peacocks from Roman tables",
+    "That for all his talk of a school, he is also eating splendidly — he has demolished more peacocks than Paetus has young pigeons"
+   ],
+   "answer": 3,
+   "explain": "The school letter keeps sliding into gourmet boasting, Hirtian hot-sauce against Paetus's Haterian law-sauce, which is the running joke between the two men.",
+   "quote": "I have now demolished more peacocks than you have young pigeons",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Why does Cicero say he has 'thrown myself into the camp of my old enemy Epicurus'?",
+   "choices": [
+    "He has formally converted to Epicurean philosophy and renounced politics forever",
+    "He is describing, with comic exaggeration, a new life of refined dining and pleasure after casting off anxiety for the state and preparation of speeches",
+    "He has moved to Naples to study under Epicurus himself",
+    "He is apologising to Paetus for refusing an invitation"
+   ],
+   "answer": 1,
+   "explain": "Epicurus stands here for pleasure taken seriously: Cicero claims to have cast speeches and state-anxiety to the winds, though the refined splendour he wants is Paetus's old style, not modern extravagance.",
+   "quote": "I have thrown myself into the camp of my old enemy Epicurus",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "How does Cicero describe the shape of his days in the second letter to Paetus?",
+   "choices": [
+    "Dawn levies of clients, then court cases until midnight",
+    "Morning callers, then wrapping himself in his books writing or reading, then attention to bodily comfort",
+    "Constant travel between his villas supervising farms",
+    "Teaching from dawn, then dining with Caesar every evening"
+   ],
+   "answer": 1,
+   "explain": "The letter sketches retirement under a regime: loyalists and conquerors both call, scholars listen to him, and the rest is books and the body — a life both pleasant and diminished.",
+   "quote": "I wrap myself up in my books, either writing or reading",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "What feeling sits underneath the comedy of these Paetus letters, in Cicero's own words?",
+   "choices": [
+    "He has mourned for his country more deeply and longer than any mother for her only son",
+    "He is relieved that the Republic has fallen and feels no loss",
+    "He is mainly anxious about his dinner invitations",
+    "He regrets only that Paetus lives so far away"
+   ],
+   "answer": 0,
+   "explain": "The grief line breaks through the banter: the dinners and school are how he fills a life whose public world, the Republic, is dead.",
+   "quote": "I have mourned for my country more deeply and longer than any mother for her only son",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Why had Cicero delayed writing to the exiled Caecina, by his own explanation?",
+   "choices": [
+    "He feared Caesar would intercept any letter",
+    "He had forgotten Caecina's address in exile",
+    "He kept expecting better news day after day, wanting to fill his letter with congratulation rather than exhortations to courage",
+    "He was waiting for Caecina to write first"
+   ],
+   "answer": 2,
+   "explain": "The delay was, he insists, a kind of hope: each day he put off writing because he expected to be able to congratulate Caecina on restoration instead of merely consoling him.",
+   "quote": "wished to fill my letter with congratulation rather than with exhortations to courage",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Why does Cicero think his earlier political foresight gives his prediction for Caecina authority?",
+   "choices": [
+    "Because the augural college has formally certified his prophecies",
+    "Because he claims he foretold the war's disasters, having warned Pompey neither to form the union with Caesar nor to sever it",
+    "Because Caecina's father taught him Tuscan augury",
+    "Because Caesar himself confirmed the prediction in advance"
+   ],
+   "answer": 1,
+   "explain": "He builds an augur's résumé from politics: the union with Caesar would break the senate's power, its severance would provoke civil war — and, he says, events bore him out.",
+   "quote": "I warned Pompey not to form a union with Caesar, and afterwards not to sever it",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "On what two grounds does Cicero base his prophecy that Caecina will be restored?",
+   "choices": [
+    "The flight of birds and the feeding of the sacred chickens",
+    "A dream of Caecina's father and the unanimous vote of the senate",
+    "Caesar's own character, and the nature and complexion of the political situation",
+    "The wishes of Etruria and the wealth of Caecina's family"
+   ],
+   "answer": 2,
+   "explain": "He explicitly rejects bird-signs: his 'omens' are Caesar's placable, talent-loving nature and a political logic that cannot permanently exclude men of Caecina's standing.",
+   "quote": "the one I deduce from Caesar himself, the other from the nature and complexion of the political situation",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Why, according to Cicero, have Caesar's favourable inclinations not yet restored Caecina?",
+   "choices": [
+    "Caesar has forgotten Caecina's case entirely",
+    "Caecina's friends have failed to petition for him",
+    "Caecina refused the terms Caesar offered him",
+    "Caesar thinks that granting Caecina's case would leave him unable to resist numerous other petitioners against whom he feels he has juster grounds for anger"
+   ],
+   "answer": 3,
+   "explain": "The obstacle is precedent, not Caecina's merits: one pardon granted would weaken Caesar's power to refuse the many exiles he is angrier with.",
+   "quote": "he thinks if he grants you yours, he cannot resist the applications of numerous petitioners",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Which examples does Cicero cite to show Caesar receiving former enemies with open arms?",
+   "choices": [
+    "Cassius made his legate, Brutus governor of Gaul, Sulpicius governor of Greece, and Marcellus restored despite Caesar's anger",
+    "Pompey restored to his command and Cato pardoned in exile",
+    "Antony dismissed and Lepidus exiled from Rome",
+    "Paetus and Hirtius given provinces in Spain"
+   ],
+   "answer": 0,
+   "explain": "The list is his evidence that restoration is the direction of travel: even Marcellus, with whom Caesar was angriest, was restored with full consideration for his rank.",
+   "quote": "Cassius he has made his legate; Brutus governor of Gaul; Sulpicius of Greece",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "What hard logic does Cicero offer Caecina about having taken up arms for the Republic?",
+   "choices": [
+    "A man who wins deserves no praise, and a man who loses deserves no blame",
+    "If he joined knowing war is uncertain, he ought to be able to endure failure as he was prepared to enjoy success",
+    "He should blame Pompey for every disaster that followed",
+    "He should renounce politics and devote himself only to augury"
+   ],
+   "answer": 1,
+   "explain": "True commendation, Cicero argues, belongs to those who acted without assurance of victory; the same foresight that made the choice honourable should make defeat bearable.",
+   "quote": "you ought not, while fully prepared to face success, to be yet utterly unable to endure failure",
+   "anchor": "Letter XXIV – Letter XXVI",
+   "part": 9
+  },
+  {
+   "q": "Why does Sulpicius say he is writing down consolations that Cicero surely already knows?",
+   "choices": [
+    "Because Cicero has never studied philosophy",
+    "Because sorrow may hinder Cicero from being keenly alive to truths he himself teaches others",
+    "Because Sulpicius wants to publish the letter as a treatise",
+    "Because written consolations were legally required between friends"
+   ],
+   "answer": 1,
+   "explain": "Sulpicius is tactful: the arguments are Cicero's own stock-in-trade, but grief dulls a man's access to what he knows, so a friend must say it back to him.",
+   "quote": "because your sorrow may perhaps hinder you from being so keenly alive to them",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "What larger losses does Sulpicius set beside Tullia's death to shrink it, however harshly?",
+   "choices": [
+    "The loss of Cicero's villas and library",
+    "The loss of his consulship's records in a fire",
+    "Country, honour, rank, and every political distinction, already snatched from them both",
+    "The loss of the war in Spain to Caesar's generals"
+   ],
+   "answer": 2,
+   "explain": "His strategy is comparative: men who have already lost the Republic and all public honour should, he argues, have hearts trained to regard even this as of minor importance.",
+   "quote": "country, honour, rank, every political distinction",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "Why does Sulpicius argue that Tullia's fate was far from the worst in such times?",
+   "choices": [
+    "Because she died honoured by a public funeral",
+    "Because she left children to carry on her line",
+    "Because she had converted to a philosophy that despised life",
+    "Because she was spared a future in which marriage, children and free public life had all been stripped of their old prospects"
+   ],
+   "answer": 3,
+   "explain": "He asks what could tempt her to live now: no worthy son-in-law can be chosen from the present generation, and the offices and freedoms her children might have had are gone.",
+   "quote": "theirs is far from being the worst fate to whom it has been granted to exchange life for a painless death",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "What sight strengthened Sulpicius himself, and why does he press it on Cicero?",
+   "choices": [
+    "The ruined, once-flourishing towns of Aegina, Megara, Piraeus and Corinth, which reminded him that mortals should not rebel when one brief life ends",
+    "The rebuilt walls of Athens after its wars",
+    "A comet he took as an omen of Tullia's blessedness",
+    "The empty senate-house at Rome"
+   ],
+   "answer": 0,
+   "explain": "Sailing past the corpses of great towns, he rebuked his own grief: if whole cities lie in ruin, a mortal mannikin should accept a single death.",
+   "quote": "do we mannikins feel rebellious if one of us perishes or is killed",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "What consolation does Sulpicius draw from the simple fact that Tullia was mortal?",
+   "choices": [
+    "That her fame would now grow faster than if she had lived",
+    "That she would have had to die a few years hence in any case, so the loss is of years, not of something owed forever",
+    "That Cicero would certainly have another daughter",
+    "That death proved her virtue to the gods"
+   ],
+   "answer": 1,
+   "explain": "It is the letter's coldest argument: she died now rather than a little later, and a father should not be violently agitated over what mortality made inevitable.",
+   "quote": "she would yet have had to die a few years hence, for she was mortal born",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "In what sense does Sulpicius say Tullia's life was complete rather than cut short?",
+   "choices": [
+    "She had finished writing her own memoirs",
+    "She had travelled to every province of the empire",
+    "She had outlived the Republic itself, seen her father praetor, consul and augur, married men of the highest rank, and enjoyed nearly every blessing",
+    "She had reached the age of sixty in good health"
+   ],
+   "answer": 2,
+   "explain": "Measured by experience rather than years, her life contained everything the old order could give, and she departed when the Republic fell rather than lingering in its ruins.",
+   "quote": "her life outlasted that of the Republic",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "Why does Sulpicius warn Cicero not to imitate 'bad physicians'?",
+   "choices": [
+    "Because physicians had failed to save Tullia",
+    "Because bad physicians profess to heal others while being unable to prescribe for themselves — Cicero must apply his own maxims to his own grief",
+    "Because Cicero had been prescribing medicine to his household",
+    "Because Sulpicius distrusted Greek doctors at Athens"
+   ],
+   "answer": 1,
+   "explain": "Cicero is a man accustomed to instruct and advise others; the disgrace would be to leave his own case untreated while his wisdom heals everyone else's.",
+   "quote": "do not imitate bad physicians, who in the diseases of others profess to understand the art of healing",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "Why does Sulpicius ask Cicero to take care how his mourning looks to others?",
+   "choices": [
+    "Because people might think he mourns not so much for his daughter as for the state of public affairs and the victory of others",
+    "Because the funeral rites had not been properly completed",
+    "Because prolonged mourning was illegal under Caesar",
+    "Because Atticus had complained about Cicero's withdrawal"
+   ],
+   "answer": 0,
+   "explain": "Under a victor's regime even grief is political: Sulpicius, ashamed to say it, warns that excessive sorrow could be read as protest against Caesar's victory.",
+   "quote": "do not allow anyone to think that you are not mourning so much for your daughter as for the state of public affairs",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "Why, in Cicero's reply, did the classic examples of bereaved fathers fail to console him?",
+   "choices": [
+    "Maximus, Paullus, Gallus and Cato were all pagans whose examples he rejects",
+    "Those men still had great public position, earned by their services, to assuage their grief; Cicero had lost his honours, and Tullia was the one solace left, now torn away",
+    "Their sons died in battle, which Cicero thinks an easier loss",
+    "He had never actually read their histories"
+   ],
+   "answer": 1,
+   "explain": "The difference is circumstance, not weakness: the exemplars grieved inside a functioning public life, while Cicero's wounds from the Republic's fall break open again with this blow.",
+   "quote": "there was only that one solace left which has now been torn away",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "How does Cicero describe the trap he now lives in, between home and forum?",
+   "choices": [
+    "Home can no longer console the sorrow public affairs cause him, nor public affairs the sorrow he suffers at home",
+    "His home is too small and the forum too crowded",
+    "Atticus consoles him at home, and Servius in the forum",
+    "He finds home pleasant but the forum unbearable in winter"
+   ],
+   "answer": 0,
+   "explain": "Once each sphere relieved the other — the Republic consoled private sadness, home received him when politics grieved him. Now both are sources of sorrow, so he absents himself from both.",
+   "quote": "home can no longer console the sorrow which public affairs cause me, nor public affairs that which I suffer at home",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "What does Cicero most want to discuss with Sulpicius when he arrives?",
+   "choices": [
+    "How to arrange a second marriage for Cicero",
+    "On what principles they should live through a period of entire submission to one man who is wise and liberal, and how to pass a quiet life by his leave",
+    "How to divide Tullia's estate between her husbands",
+    "How to organise resistance to Caesar in Achaia"
+   ],
+   "answer": 1,
+   "explain": "The personal letter turns political at the end: both men must work out an ethic for quiet life under Caesar's sole rule, neither action nor mere despair.",
+   "quote": "entire submission to the will of one man who is at once wise and liberal",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "Why was Caesar's visit as a dinner guest at Puteoli such an ordeal for Cicero?",
+   "choices": [
+    "Caesar criticised the food and insulted the other guests",
+    "Caesar arrived with two thousand soldiers who filled the villa, so that guards had to be posted and a camp pitched outside",
+    "Caesar demanded that Cicero discuss his exile at length",
+    "Caesar stayed for a month and consumed the winter stores"
+   ],
+   "answer": 1,
+   "explain": "The 'formidable guest' brought an army with him: scarcely a dining-room was left for Caesar himself, and Cassius Barba had to supply guards while the villa was put in a state of defence.",
+   "quote": "Two thousand men, if you please",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "What surprised Cicero most about the conversation at that dinner?",
+   "choices": [
+    "That Caesar spoke only of his Gallic campaigns",
+    "That Caesar asked Cicero to return to the senate at once",
+    "That they said not a word about politics, and there was plenty of literary talk instead",
+    "That Caesar recited his own poetry throughout the meal"
+   ],
+   "answer": 2,
+   "explain": "For all the military billeting, the evening itself was literary and pleasant — Cicero concludes Caesar is a guest once is enough for, but the dinner was genuinely good.",
+   "quote": "We didn't say a word about politics. There was plenty of literary talk",
+   "anchor": "Letter XXVII – Letter XXIX",
+   "part": 10
+  },
+  {
+   "q": "What is Matius's verdict on the state of things after Caesar's assassination, as Cicero reports it?",
+   "choices": [
+    "That the Republic is already restored and only details remain",
+    "That the provinces are calm and only Rome is troubled",
+    "That Antony will certainly reconcile with Brutus within days",
+    "That things are perfectly shocking with no way out — if a man of Caesar's genius failed, who can hope to succeed?"
+   ],
+   "answer": 3,
+   "explain": "Matius, Caesar's friend, sees ruin complete: the assassination solved nothing, a rising in Gaul is expected within twenty days, and these things cannot simply pass off.",
+   "quote": "the state of things is perfectly shocking: that there is no way out of the embroglio",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does Cicero pass on Caesar's old remark about Brutus — that whatever Brutus wishes, he wishes strongly?",
+   "choices": [
+    "To warn Atticus that Brutus is too stubborn to lead",
+    "Because it shows even Caesar recognised Brutus's will as a political force of the first importance, worth watching above all other news",
+    "Because Caesar meant it as a joke about Brutus's pleading style only",
+    "To prove Brutus had been Caesar's secret ally"
+   ],
+   "answer": 1,
+   "explain": "Cicero asks above all for news of Brutus: Caesar had noticed, in the Deiotarus plea at Nicaea, a spirit and freedom in Brutus that made his wishes matter greatly.",
+   "quote": "It is of great importance what that man wishes; at any rate, whatever he wishes he wishes strongly",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "What does Caesar's remark about Cicero sitting waiting to see him reveal, in Cicero's telling?",
+   "choices": [
+    "Caesar believed Cicero was plotting with Sestius against him",
+    "Caesar thought Cicero too proud ever to wait on anyone",
+    "Caesar knew he was disliked — reasoning that if even the good-natured Cicero had to wait and still disliked him, his unpopularity must be real",
+    "Caesar apologised and promised Cicero instant access thereafter"
+   ],
+   "answer": 2,
+   "explain": "The anecdote is Caesar reading his own position shrewdly: Cicero's enforced waiting becomes evidence, in Caesar's mouth, of how widely he is resented despite his clemency.",
+   "quote": "Can I doubt that I am exceedingly disliked, when Marcus Cicero has to sit waiting",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does Cicero say he cannot stand the Queen — Cleopatra — in his letter to Atticus?",
+   "choices": [
+    "Because of her insolence while living in Caesar's trans-Tiberine villa, and the broken, unprincipled conduct of her agents Hammonius and Sara",
+    "Because she refused to lend him money for Tullia's shrine",
+    "Because she had supported Pompey in the civil war",
+    "Because Atticus had praised her learning too highly"
+   ],
+   "answer": 0,
+   "explain": "What she promised was suitably learned, but her voucher Hammonius and the rascal Sara, plus her own insolence in Rome, left Cicero determined to have nothing to do with that lot.",
+   "quote": "I can't stand the Queen",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why is Cicero sending Tiro to Rome and pressing Atticus about his son's allowance?",
+   "choices": [
+    "Young Marcus has been expelled from Athens and needs passage home",
+    "Young Marcus has received nothing since the 1st of April, the end of his financial year, and needs a bill of exchange at Athens for his year's allowance",
+    "Atticus owes Cicero money from an old loan",
+    "Tiro is being sent to buy an estate in Athens"
+   ],
+   "answer": 1,
+   "explain": "The father is vexed that his son's steadier conduct is hampered by money: Eros will supply the funds, Tiro travels on the business, and Atticus is to arrange the exchange.",
+   "quote": "he had received nothing since the 1st of April",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "How does Cicero answer Trebatius's drunken jeer about his legal opinion on an heir prosecuting an earlier embezzlement?",
+   "choices": [
+    "He concedes at once that he invented the doctrine",
+    "He challenges Trebatius to a formal disputation in the forum",
+    "Though he came home late and full of wine, he marked the section, had it copied and sent, showing Sextus Aelius, Manius Manilius and Marcus Brutus held the view — while himself concurring with Scaevola and Testa",
+    "He reports Trebatius to the praetor for contempt"
+   ],
+   "answer": 2,
+   "explain": "It is scholarly one-upmanship between friends: the supposedly unsupported doctrine has distinguished authorities behind it, even though Cicero's own judgment sides with the other view.",
+   "quote": "Sextus Aelius, Manius Manilius, Marcus Brutus",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does young Marcus, writing to Tiro from Athens, say his past errors still pain him so sharply?",
+   "choices": [
+    "Because his father has threatened to cut his allowance",
+    "Because Cratippus has expelled him from lectures for idleness",
+    "The errors of his youth caused him so much remorse and suffering that his heart shrinks from the deeds and his ears abhor the mention of them",
+    "Because Tiro has repeated the stories in Rome"
+   ],
+   "answer": 2,
+   "explain": "The letter is a reformed prodigal's report: he promises the good reports reaching Rome will be made good, and doubled, precisely because the old reputation hurts to hear.",
+   "quote": "the errors of my youth have caused me so much remorse and suffering",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "How does young Marcus describe his attachment to his teacher Cratippus?",
+   "choices": [
+    "That of a son rather than a pupil — he spends whole days and often part of the night with him, drawing him to dinner where the philosopher drops his stiffness and joins the jests",
+    "Strictly formal: he attends lectures and never speaks to him otherwise",
+    "He finds Cratippus delightful but intellectually disappointing",
+    "He has replaced Cratippus with Gorgias as his real teacher"
+   ],
+   "answer": 0,
+   "explain": "Cratippus is the centre of the Athens letter: lectures, dinners and unexpected drop-ins make the philosophy a household friendship, which is why Marcus urges Tiro to know him.",
+   "quote": "my very close attachment to Cratippus is that of a son rather than a pupil",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why did young Marcus give up Gorgias, though he found him very useful for declamation practice?",
+   "choices": [
+    "Gorgias charged more than his allowance could bear",
+    "He subordinated everything to obeying his father's injunctions, since his father had written ordering him to give Gorgias up at once",
+    "Cratippus threatened to dismiss him if he kept two teachers",
+    "Gorgias left Athens suddenly for Mitylene"
+   ],
+   "answer": 1,
+   "explain": "Usefulness yielded to filial obedience: to hesitate might make his father suspect worse, and it would be offensive, he says, to pass judgment on his father's decision.",
+   "quote": "I subordinated everything to obeying my father's injunctions",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "What is Quintus Cicero's point in telling Tiro about his mother sealing even empty wine-jars?",
+   "choices": [
+    "Tiro should check the cellar for theft by the slaves",
+    "Tiro must seal every packet with Quintus's own seal",
+    "His mother was excessively frugal and Tiro should imitate her",
+    "Letters, like jars, must be sent even when empty — Tiro should write even if he has nothing to write about, lest silence look like a cover for idleness"
+   ],
+   "answer": 3,
+   "explain": "The homely analogy carries the rebuke: an unsealed jar might hide a drained one, and an unwritten letter hides idleness, so write all the same.",
+   "quote": "even if you have nothing to write about, to write all the same",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "What principle does Cicero invoke, through Solon, to defend his senatorial proposals of honours and penalties to Brutus?",
+   "choices": [
+    "That a state is kept together by two things — reward and punishment — with moderation observed in both",
+    "That honours should be abolished and only punishments retained",
+    "That the senate should leave all rewards to the people",
+    "That a lawgiver must never change his mind in wartime"
+   ],
+   "answer": 0,
+   "explain": "Solon, wisest of the Seven and its only lawgiver, supplies the frame: Brutus faults Cicero's extravagant honours, others his stern penalties, and Cicero answers that both are the state's two instruments.",
+   "quote": "a state was kept together by two things--reward and punishment",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does Cicero defend the generous honours he proposed for the young Caesar, Octavian?",
+   "choices": [
+    "Octavian had personally bribed Cicero with an estate",
+    "At the moment of recovering liberty their sole protection depended on the boy who had shaken Antony from their shoulders, and a commander needs imperium to command an army",
+    "The senate forced the proposals on Cicero against his will",
+    "Octavian was Decimus Brutus's designated heir"
+   ],
+   "answer": 1,
+   "explain": "He insists the honours were due and inevitable: when Decimus Brutus had not yet bestirred himself, Octavian's private army was the Republic's only shield against Antony.",
+   "quote": "our sole protection depended on the boy who had shaken Antony from our shoulders",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does Cicero argue that severe penalties against Antony and Lepidus were necessary in this war, unlike Brutus's clemency?",
+   "choices": [
+    "Because revenge for Caesar's death demanded satisfaction",
+    "Because the people demanded executions at the games",
+    "Because in this war, unlike earlier civil wars, defeat would leave no constitution at all — severity must deter present attacks and warn future imitators",
+    "Because Solon had prescribed death for all defeated generals"
+   ],
+   "answer": 2,
+   "explain": "His distinction is existential: in past civil wars some constitution survived whoever won, but if Antony wins there will never be any — so pardoning crime here is mischievous, not merciful.",
+   "quote": "proposed severe measures against Antony, and severe ones also against Lepidus",
+   "anchor": "Letter XXX – Letter XXXVI",
+   "part": 11
+  }
+ ]
+}

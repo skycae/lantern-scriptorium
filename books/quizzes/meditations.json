@@ -1,0 +1,1713 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Book One is a ledger of debts. Tell me who taught him what.",
+  "1": "Notes from the frontier, among the Quadi. What is he bracing himself for?",
+  "2": "Carnuntum notes: time is short and the mind itself may fail. Listen for the urgency.",
+  "3": "The inner citadel book. Where does he say a man can always retreat?",
+  "4": "Rise and do the work of a human being. What else does the dawn book teach?",
+  "5": "Strip things naked, take correction gladly, and mind the swarm. What does Book Six hold?",
+  "6": "Dig within, love your thread of destiny, and look down from above. Book Seven awaits.",
+  "7": "The fortress book: change your mind gladly, throw the cucumber away. Proceed.",
+  "8": "Injustice is impiety, and the branch can be grafted back. What does Book Nine argue?",
+  "9": "Be one thing, stripped and simple, and part of the whole. Book Ten, soldier.",
+  "10": "The soul that gathers its own fruit, and nine counsels for offence. Book Eleven.",
+  "11": "Last book: drop the past, keep the present, and leave the play content. Begin."
+ },
+ "questions": [
+  {
+   "q": "Why is the First Book unlike all the books that follow it?",
+   "choices": [
+    "It argues against the Epicureans instead of recording private notes",
+    "It is a history of his campaigns on the Danube frontier",
+    "It is a catalogue of debts, naming the people Marcus learned from and what each one taught him",
+    "It is written as a dialogue between Marcus and Lady Philosophy"
+   ],
+   "answer": 2,
+   "explain": "Book I breaks the pattern of the Meditations: instead of aphorisms to himself, Marcus lists his teachers, family and the gods, and the virtue he took from each.",
+   "quote": "",
+   "anchor": "Book I, whole",
+   "part": 0
+  },
+  {
+   "q": "What did Marcus say he learned from his grandfather Verus?",
+   "choices": [
+    "Good morals and the government of his temper",
+    "Skill in rhetoric and the writing of letters",
+    "To endure pain without complaint in sickness",
+    "To be content with plain food and dress"
+   ],
+   "answer": 0,
+   "explain": "The book opens with Verus: from him Marcus took good character and freedom from fits of anger, the first entry in the ledger.",
+   "quote": "",
+   "anchor": "Book I.1",
+   "part": 0
+  },
+  {
+   "q": "Why does Marcus thank his brother Severus for more than brotherly affection?",
+   "choices": [
+    "Severus taught him to endure hardship on campaign",
+    "Severus lent him the discourses of Epictetus",
+    "Severus warned him against the envy and hypocrisy of a tyrant's court",
+    "Through Severus he came to know Thrasea, Helvidius, Cato, Dion and Brutus, and conceived a polity where law is the same for all and freedom of speech is guarded"
+   ],
+   "answer": 3,
+   "explain": "Severus gave Marcus his political ideal: the Stoic martyrs under bad emperors, and the vision of a state of equal laws and free speech. The Epictetus loan belongs to Rusticus.",
+   "quote": "",
+   "anchor": "Book I.14",
+   "part": 0
+  },
+  {
+   "q": "What did Rusticus do that Marcus counts among his greatest debts?",
+   "choices": [
+    "He corrected Marcus's faults of speech in company",
+    "He introduced him to the memoirs of Epictetus and lent him his own copy",
+    "He taught him painting and close observation",
+    "He persuaded him to give up writing treatises on speculative subjects"
+   ],
+   "answer": 1,
+   "explain": "Rusticus both reformed Marcus's character and handed him Epictetus. He also steered him away from rhetoric and showy speculative writing toward plain speech.",
+   "quote": "",
+   "anchor": "Book I.7",
+   "part": 0
+  },
+  {
+   "q": "From Diognetus, Marcus learned not to waste time on trifles. Which of these did Diognetus also teach him?",
+   "choices": [
+    "Not to credit the tales of miracle-workers and charlatans about incantations and the driving away of demons",
+    "To be the same man in sickness and in health",
+    "To write letters in the plain style, without ornament",
+    "To avoid finding fault with other men's barbarisms of speech"
+   ],
+   "answer": 0,
+   "explain": "Diognetus, his painting master, inoculated the boy against superstition and quackery, and taught him to endure the philosophers' rough life. Avoiding fault-finding with speech was Alexander the grammarian's lesson.",
+   "quote": "",
+   "anchor": "Book I.6",
+   "part": 0
+  },
+  {
+   "q": "Why does Marcus single out Apollonius of Chalcedon?",
+   "choices": [
+    "For showing him how to bear the loss of a child",
+    "For his benevolence and his example of a well-ordered household",
+    "For warning him never to say 'I am busy' to a friend",
+    "For freedom of will and steadfastness of purpose, and for looking to nothing but reason, even in sharp pain or fever"
+   ],
+   "answer": 3,
+   "explain": "Apollonius embodied the Stoic ruling faculty: the same in acute pain, in the loss of a child, and in long illness, because he attended to reason alone.",
+   "quote": "",
+   "anchor": "Book I.8",
+   "part": 0
+  },
+  {
+   "q": "From Sextus, Marcus took a model of character. Which trait heads the portrait?",
+   "choices": [
+    "Frugality in food and clothing",
+    "Benevolence, and the example of a house governed in the manner of a father",
+    "Readiness to change his mind when corrected",
+    "Indifference to praise and reputation"
+   ],
+   "answer": 1,
+   "explain": "Sextus showed benevolence, paternal government of a household, tolerance of ignorant talkers, and a gravity entirely without affectation.",
+   "quote": "",
+   "anchor": "Book I.9",
+   "part": 0
+  },
+  {
+   "q": "What exactly did Alexander the grammarian teach Marcus about correcting other people's speech?",
+   "choices": [
+    "To answer a man's letter before criticising his grammar",
+    "To correct errors silently by writing the word correctly in his own reply",
+    "Not to pounce on a barbarism or solecism, but to introduce the right word tactfully in his own answer",
+    "To mock no one, since every dialect is part of nature"
+   ],
+   "answer": 2,
+   "explain": "Alexander never rebuked anyone for a faulty expression; he simply used the correct word himself, as if answering the matter rather than the mistake.",
+   "quote": "",
+   "anchor": "Book I.10",
+   "part": 0
+  },
+  {
+   "q": "Why does Marcus thank Fronto, his rhetoric tutor, for a lesson about tyranny?",
+   "choices": [
+    "Fronto warned him that flatterers would ruin his judgment",
+    "Fronto taught him that an emperor should never write his own speeches",
+    "Fronto advised him to distrust all philosophers at court",
+    "Fronto showed him what envy, duplicity and hypocrisy are bred in a tyrant's court, and how little natural affection there is among the so-called patricians"
+   ],
+   "answer": 3,
+   "explain": "From Fronto, the great letter-writer, Marcus learned to recognise the court's diseases: envy, duplicity and hypocrisy, and the coldness of the aristocracy.",
+   "quote": "",
+   "anchor": "Book I.11",
+   "part": 0
+  },
+  {
+   "q": "The long portrait of Antoninus Pius, Marcus's adoptive father, crowns the book. Which pairing best sums him up?",
+   "choices": [
+    "Gentleness and mildness joined to an unshaken firmness in decisions reached after full deliberation",
+    "Severity in public joined to indulgence in private",
+    "Love of building joined to contempt for philosophy",
+    "Quickness of judgment joined to readiness to reverse it"
+   ],
+   "answer": 0,
+   "explain": "Antoninus is Marcus's working model of the ruler: sweet-tempered yet immovable once he had examined a matter, free of vanity, and content to let things take their natural course.",
+   "quote": "",
+   "anchor": "Book I.16",
+   "part": 0
+  },
+  {
+   "q": "Why does the book end with a section addressed to the gods, after all the human teachers?",
+   "choices": [
+    "Because Marcus believed the gods wrote the rest of the book through him",
+    "Because Roman custom required every memoir to end in prayer",
+    "Because the human lessons themselves, and his good fortune in family, teachers and health, were gifts he owed to the gods",
+    "Because he wished to correct the superstition Diognetus had warned him against"
+   ],
+   "answer": 2,
+   "explain": "The ledger closes upward: good grandparents, parents, brother, wife and children, and the dreams and help that steadied him, are all credited to the gods. Human effort fills the book; fortune frames it.",
+   "quote": "",
+   "anchor": "Book I.17",
+   "part": 0
+  },
+  {
+   "q": "The Second Book was written where, according to its heading?",
+   "choices": [
+    "In Carnuntum, on the Danube",
+    "In Rome, during a plague year",
+    "Among the Quadi, on the river Granua",
+    "At his villa in Lorium"
+   ],
+   "answer": 2,
+   "explain": "The heading says the notes were made among the Quadi on the Granua (the modern Hron) during the Marcomannic wars. Carnuntum heads the Third Book.",
+   "quote": "",
+   "anchor": "Book II, heading",
+   "part": 1
+  },
+  {
+   "q": "“We are made for cooperation, like feet, like hands, like eyelids.” What doctrine is Marcus applying here?",
+   "choices": [
+    "The doctrine that the soul is a fragment of the divine fire",
+    "The doctrine that all events are fixed by fate and cannot be resisted",
+    "The doctrine that pleasure is the only real evil",
+    "The doctrine that rational beings are limbs of one body, so that working against one another is against nature"
+   ],
+   "answer": 3,
+   "explain": "It is the Stoic social doctrine: parts exist for the whole. To act against a fellow man or turn away in anger is to sever a limb from the body.",
+   "quote": "",
+   "anchor": "Book II.1",
+   "part": 1
+  },
+  {
+   "q": "Marcus strips the flesh down to “blood and bones and a network of nerves, veins and arteries.” Why does he describe the body so coldly?",
+   "choices": [
+    "To argue that the body should be punished by hardship",
+    "To show that what men fear losing in death is only a cheap compound, not a treasure",
+    "To prove the soul does not exist apart from the body",
+    "To prepare himself for surgery and wounds in war"
+   ],
+   "answer": 1,
+   "explain": "It is the analysis exercise turned on himself: seen nakedly, the body is a poor thing, and the breath a puff of air. What remains worth honouring is the ruling intelligence.",
+   "quote": "",
+   "anchor": "Book II.2",
+   "part": 1
+  },
+  {
+   "q": "“Since it is possible that thou mayest depart from life this very moment, regulate every act and thought accordingly.” What work is this memento mori doing?",
+   "choices": [
+    "It makes the present act urgent and serious, because no later act is guaranteed",
+    "It teaches him to fear death so that he will live cautiously",
+    "It proves that long-term plans are wicked",
+    "It consoles him for the deaths of his children"
+   ],
+   "answer": 0,
+   "explain": "Death's closeness is not for frightening him but for concentrating him: each act and thought is to be ordered as if it were final, which returns in Book III as doing every act as if it were the last.",
+   "quote": "",
+   "anchor": "Book II.11",
+   "part": 1
+  },
+  {
+   "q": "Why, Marcus argues, can no man lose any life except the life he is living now?",
+   "choices": [
+    "Because the past belongs to the gods and the future to fortune",
+    "Because the soul is immortal and loses nothing",
+    "Because a man's reputation survives him",
+    "Because no one can lose what he does not have: the past is gone and the future is not yet his, so only the present moment can be taken"
+   ],
+   "answer": 3,
+   "explain": "Even a man who lives three thousand years loses only the indivisible present. This is why death cannot rob anyone of a long life, only of a moment.",
+   "quote": "",
+   "anchor": "Book II.14",
+   "part": 1
+  },
+  {
+   "q": "According to Book II, when does the soul do violence to itself?",
+   "choices": [
+    "When it is defeated in battle or disgraced in public",
+    "When it does an unjust act, lies, chases pleasure, or turns away from another man as if severed from the whole",
+    "When it grows old and its faculties decay",
+    "When it is forced to obey an emperor it despises"
+   ],
+   "answer": 1,
+   "explain": "The soul wrongs itself, not when others harm it, but when it makes itself an abscess on the universe: by injustice, falsehood, appetite, or refusing its place in the whole.",
+   "quote": "",
+   "anchor": "Book II.16",
+   "part": 1
+  },
+  {
+   "q": "“A man rarely suffers from failing to observe what is in another man's soul; but he who does not observe the movements of his own soul must necessarily be unhappy.” What practice is this?",
+   "choices": [
+    "Suspicion of courtiers",
+    "The daily examination of dreams",
+    "Attention turned inward, watching one's own judgments rather than other men's minds",
+    "Reading other men's letters before one's own"
+   ],
+   "answer": 2,
+   "explain": "It is the discipline of attention: other men's souls are not your business, but your own assents are, and neglecting them is the one sure road to misery.",
+   "quote": "",
+   "anchor": "Book II.8",
+   "part": 1
+  },
+  {
+   "q": "Why does Marcus tell himself to perform the task of the moment “steadily, as a Roman and a man,” expecting nothing and fearing nothing?",
+   "choices": [
+    "Because the gods reward only those who expect nothing",
+    "Because his soldiers are watching his example",
+    "Because he expects to die before the task is finished",
+    "Because holding to this, and to no distraction, is itself the whole of a well-spent life"
+   ],
+   "answer": 3,
+   "explain": "Book II.5 compresses the philosophy into a working rule: do the present task with gravity and affection for the whole, and let expectation and fear go.",
+   "quote": "",
+   "anchor": "Book II.5",
+   "part": 1
+  },
+  {
+   "q": "Book II says all things vanish quickly, “in the universe the bodies themselves, but in time the remembrance of them.” Why rehearse this?",
+   "choices": [
+    "To show that the things men frantically chase are, even while chased, already dissolving and worth little",
+    "To argue that writing books is pointless",
+    "To prove that the soul perishes with the body",
+    "To excuse himself from honouring his ancestors"
+   ],
+   "answer": 0,
+   "explain": "The speed of oblivion deflates ambition: if body and memory both dissolve, the prizes men fight over cannot be the good. Only the ruling part's present activity holds.",
+   "quote": "",
+   "anchor": "Book II.12",
+   "part": 1
+  },
+  {
+   "q": "“Human life: duration, a point; substance, flowing; sense, dull; the soul, a whirl.” What does Marcus conclude from this bleak inventory?",
+   "choices": [
+    "That a man should seize pleasure while he can",
+    "That the gods have abandoned the world to chance",
+    "That everything is opinion, and death should be awaited with a cheerful mind by cleaving to philosophy",
+    "That an emperor's life is worse than a slave's"
+   ],
+   "answer": 2,
+   "explain": "The inventory ends not in despair but in equanimity: since all is flux and opinion, the one fixed point is a mind that follows nature and awaits its end cheerfully.",
+   "quote": "",
+   "anchor": "Book II.17",
+   "part": 1
+  },
+  {
+   "q": "Book III opens with a new reason for urgency, beyond the shortness of life. What is it?",
+   "choices": [
+    "The empire may fall before his work is done",
+    "His children may not survive him",
+    "Even if the body lives on, the understanding may decay and lose the power to follow arguments and do its duty",
+    "The gods may withdraw their favour without warning"
+   ],
+   "answer": 2,
+   "explain": "Marcus adds to death's deadline the decay of the mind itself: a man may outlive his own capacity for philosophy, so the work cannot wait for old age.",
+   "quote": "",
+   "anchor": "Book III.1",
+   "part": 2
+  },
+  {
+   "q": "Why does Marcus linger on the cracks in baked bread, figs gaping as they ripen, and olives near decay?",
+   "choices": [
+    "Because even the by-products and accidents of nature's processes have their own charm when seen as part of her whole working",
+    "To teach himself frugality at table",
+    "To argue that farmers understand philosophy better than courtiers",
+    "To remind himself that all food rots, so appetite is folly"
+   ],
+   "answer": 0,
+   "explain": "The passage trains the view from within nature: things that accompany her processes, even decay, belong to her order and can be loved as such.",
+   "quote": "",
+   "anchor": "Book III.2",
+   "part": 2
+  },
+  {
+   "q": "Why does Marcus list Hippocrates, the Chaldaean astrologers, Heraclitus, Democritus, Socrates, Alexander, Pompey and Caesar together?",
+   "choices": [
+    "To show that philosophy cannot protect a man from plague",
+    "To rank the professions by their usefulness",
+    "To prove that fame is the only immortality",
+    "To show that healers, prophets, philosophers and conquerors all died alike, so death is no respecter of greatness"
+   ],
+   "answer": 3,
+   "explain": "Hippocrates cured many and then died; Alexander and his mule-driver ended in the same dust. The catalogue levels every human claim against death.",
+   "quote": "",
+   "anchor": "Book III.3",
+   "part": 2
+  },
+  {
+   "q": "Why should a man waste no part of his life in thoughts about others, except where the common interest requires it?",
+   "choices": [
+    "Because other men's thoughts are hidden from us by the gods",
+    "Because curiosity about a neighbour's doings steals the moment from his own work, and he will be sorry for the loss when he comes to die",
+    "Because thinking about others breeds envy, which is a crime",
+    "Because an emperor's thoughts are public property"
+   ],
+   "answer": 1,
+   "explain": "It is an economy of attention: every moment spent speculating about others is a moment stolen from the only work that is his, his own ruling part.",
+   "quote": "",
+   "anchor": "Book III.4",
+   "part": 2
+  },
+  {
+   "q": "“If thou findest in human life anything better than justice, truth, temperance, fortitude… turn to it with all thy soul.” Why does the challenge end in confidence?",
+   "choices": [
+    "Because nothing better will be found: the virtues, and the mind that turns wholly to the best thing, are the summit of human life",
+    "Because Marcus has tried every pleasure and found them bitter",
+    "Because the gods forbid further searching",
+    "Because the search itself is the good, whatever it finds"
+   ],
+   "answer": 0,
+   "explain": "The conditional is a dare. If a better thing existed he would take it; since none does, there is no excuse for giving the virtues only part of the soul.",
+   "quote": "",
+   "anchor": "Book III.6",
+   "part": 2
+  },
+  {
+   "q": "Why does Marcus, a lifelong reader, command himself: “Throw away thy books; be no longer distracted”?",
+   "choices": [
+    "Because his eyesight is failing on campaign",
+    "Because the Stoic books contradict one another",
+    "Because books are useless to a man of action",
+    "Because craving more reading has become a way of postponing practice, and he is dying, not preparing a rhetorical display"
+   ],
+   "answer": 3,
+   "explain": "The rebuke is aimed at appetite, not learning: at death's door a man should be using what he has read, not hungering for more of it.",
+   "quote": "",
+   "anchor": "Book III.10",
+   "part": 2
+  },
+  {
+   "q": "What is the exercise Marcus prescribes when he says to “define or describe the thing” presented to the mind?",
+   "choices": [
+    "To name it in Greek and Latin before judging it",
+    "To strip it to its essence, naked and whole, so he can see what it is made of, what causes it serves, and how long it will last",
+    "To write a formal definition suitable for a treatise",
+    "To compare it with similar things in other men's lives"
+   ],
+   "answer": 1,
+   "explain": "This is the famous analysis discipline: an impression is dissected into substance, cause and duration so that no splendid name can inflate it. Book VI and Book XI return to it.",
+   "quote": "",
+   "anchor": "Book III.11",
+   "part": 2
+  },
+  {
+   "q": "Why should a man keep his principles ready at hand, Marcus says, as physicians keep their instruments and knives ready?",
+   "choices": [
+    "Because philosophical arguments must be produced instantly in debate",
+    "Because a philosopher, like a surgeon, is licensed to cut",
+    "Because emergencies of judgment arrive without warning, and the doctrines for preserving the ruling part must be usable at once",
+    "Because principles, like instruments, rust if unused"
+   ],
+   "answer": 2,
+   "explain": "The comparison is practical: the short, fundamental doctrines are tools for sudden occasions, not ornaments for study.",
+   "quote": "",
+   "anchor": "Book III.13",
+   "part": 2
+  },
+  {
+   "q": "Book III divides a man into body, breath and intelligence. Why does the division matter?",
+   "choices": [
+    "Because the breath is immortal while the body is not",
+    "Because pain belongs to the intelligence, not the body",
+    "Because the three parts must be exercised equally each day",
+    "Because the body and breath belong to nature and blood and air, but the ruling intelligence is the part that is properly his own"
+   ],
+   "answer": 3,
+   "explain": "Sensation belongs to the body, appetite to the breath or animal spirit, but reason is the man's own citadel. Book XII repeats the same threefold division to strip away all that is not truly his.",
+   "quote": "",
+   "anchor": "Book III.16",
+   "part": 2
+  },
+  {
+   "q": "“Hold in reverence the faculty which produces opinion.” Why is this faculty supreme for Marcus?",
+   "choices": [
+    "Because everything depends on the activity of the ruling part: how a thing is judged decides whether it can disturb him at all",
+    "Because opinion is what the crowd judges a man by",
+    "Because the gods speak to men only through opinions",
+    "Because a philosopher must never change his opinion"
+   ],
+   "answer": 0,
+   "explain": "If the judging faculty is kept pure, nothing external gets a vote. This is the root of the later rule that harm lives in the judgment, not the event.",
+   "quote": "",
+   "anchor": "Book III.9",
+   "part": 2
+  },
+  {
+   "q": "Why does Marcus insist that a man's actions be done “as social acts, for the common good,” even in this book of urgency?",
+   "choices": [
+    "Because the crowd's applause steadies the mind",
+    "Because the army depends on his example",
+    "Because the rational soul's nature is social, so even a dying man's remaining acts are only right when aimed at the whole",
+    "Because private virtue is impossible for an emperor"
+   ],
+   "answer": 2,
+   "explain": "Urgency never cancels the social doctrine of Book II: the limb exists for the body, and the shortness of time is a reason to aim each act well, not inward.",
+   "quote": "",
+   "anchor": "Book III.7",
+   "part": 2
+  },
+  {
+   "q": "The ruling faculty, Marcus says, makes itself master of every obstacle, as a fire blazes brighter when things are thrown on it that would smother a small flame. What doctrine is this an early form of?",
+   "choices": [
+    "The doctrine that fate should be resisted to the end",
+    "The doctrine that anger is a useful fuel for virtue",
+    "The doctrine that the impediment to action becomes material for action: what stands in the way becomes the way",
+    "The doctrine that fortune favours the bold"
+   ],
+   "answer": 2,
+   "explain": "Book IV states the principle that Book V will compress into a maxim: the mind converts hindrance into fuel, because its good lies in its own activity, not in smooth circumstances.",
+   "quote": "",
+   "anchor": "Book IV.1",
+   "part": 3
+  },
+  {
+   "q": "Among the short maxims Marcus tells himself to keep ready in that same passage is this: the universe loves nothing so much as what?",
+   "choices": [
+    "To punish the wicked in this life",
+    "To reward those who wait patiently",
+    "To hide its purposes from men",
+    "To change the things which are and to make new things from them"
+   ],
+   "answer": 3,
+   "explain": "Change is not an accident in the universe but its delight; what exists is the seed of what will be. A man at peace with change is at peace with nature.",
+   "quote": "",
+   "anchor": "Book IV.3",
+   "part": 3
+  },
+  {
+   "q": "Book IV argues: if our intellectual part is common to all men, then reason is common, and if reason, then law, and if law, then we are citizens of one city. What is that city?",
+   "choices": [
+    "Rome, extended to the whole empire",
+    "The universe itself, the common city of gods and men",
+    "The republic Plato described",
+    "The community of Stoic sages only"
+   ],
+   "answer": 1,
+   "explain": "This is the cosmopolis argument: shared reason makes one law, and one law makes one city, and that city is the world. It grounds the social doctrine of Book II in logic.",
+   "quote": "",
+   "anchor": "Book IV.4",
+   "part": 3
+  },
+  {
+   "q": "Why does Marcus say a man who does not watch what his neighbour says, does or thinks saves himself a great deal of trouble?",
+   "choices": [
+    "Because neighbours are usually plotting against him",
+    "Because ignorance of the court is a legal protection",
+    "Because philosophy forbids all conversation",
+    "Because confining attention to his own acts leaves no room for the vexations that other men's business breeds"
+   ],
+   "answer": 3,
+   "explain": "Book II warned against neglecting one's own soul while prying into others'; Book IV counts the profit: trouble avoided is time and calm gained.",
+   "quote": "",
+   "anchor": "Book IV.18",
+   "part": 3
+  },
+  {
+   "q": "A beautiful thing, Marcus says, “is beautiful in itself, and terminates in itself,” like an emerald or gold or a law or truth. Why does praise add nothing to it?",
+   "choices": [
+    "Because praise usually comes from the ignorant",
+    "Because a thing is not made worse by being blamed nor better by being praised; its worth is intrinsic",
+    "Because praise belongs only to the gods",
+    "Because Marcus distrusts flatterers at court"
+   ],
+   "answer": 1,
+   "explain": "The emerald loses nothing by not being praised. The argument quietly removes reputation, his own included, from the list of goods.",
+   "quote": "",
+   "anchor": "Book IV.20",
+   "part": 3
+  },
+  {
+   "q": "“All that is from thee, O Universe, is suitable for me; that which is seasonable for thee is seasonable for me, neither too early nor too late.” What attitude is this?",
+   "choices": [
+    "Resignation, because resistance is useless",
+    "Flattery of the gods to win favours",
+    "Active acceptance: whatever nature's timing brings is material fitted to him, so nothing arrives at the wrong time",
+    "A prayer that fortune will spare his family"
+   ],
+   "answer": 2,
+   "explain": "It is the destiny-love of Book VII stated as worship: the seasons of the whole are his seasons, so no event can be out of season for him.",
+   "quote": "",
+   "anchor": "Book IV.23",
+   "part": 3
+  },
+  {
+   "q": "Why is the man who cuts himself off from the common reason compared to an abscess on the universe?",
+   "choices": [
+    "Because he spreads disease through the army",
+    "Because exiles are a burden on the provinces",
+    "Because the image is borrowed from his physicians",
+    "Because he is a part made for the whole, and in refusing his function he becomes a diseased growth on the body he belongs to"
+   ],
+   "answer": 3,
+   "explain": "The limb imagery of Book II turns pathological: the self-isolated man is not independent but diseased, a part working against the body that sustains it.",
+   "quote": "",
+   "anchor": "Book IV.29",
+   "part": 3
+  },
+  {
+   "q": "Why does Marcus point out that the famous names of old, once spoken by everyone, are now like obsolete, old-fashioned words?",
+   "choices": [
+    "To show that even fame has a lifespan: the celebrated names of one age become curiosities in the next, so posthumous glory is a poor prize",
+    "To argue that Latin is decaying",
+    "To excuse himself from studying history",
+    "To praise the old Romans over the new"
+   ],
+   "answer": 0,
+   "explain": "Scipio and Cato are on their way to becoming antiques. If fame itself decays, the wise man will not trade his ruling part for it.",
+   "quote": "",
+   "anchor": "Book IV.33",
+   "part": 3
+  },
+  {
+   "q": "Why should a man be like the promontory against which the waves continually break?",
+   "choices": [
+    "Because it never moves, and stubbornness is virtue",
+    "Because it stands firm and itself tames the fury of the water around it: the ruling part can break events the same way, by standing on nature's reason",
+    "Because the sea is an image of the mob",
+    "Because promontories are sacred to the gods"
+   ],
+   "answer": 1,
+   "explain": "The image closes the book's citadel theme: firmness is not rigidity but a standing that changes the water, not the rock.",
+   "quote": "",
+   "anchor": "Book IV.49",
+   "part": 3
+  },
+  {
+   "q": "Why should a man who has done a good act be like the vine that bears grapes and asks for nothing more?",
+   "choices": [
+    "Because doing good is his nature's fruit; having borne it, he should pass on to the next act as the vine passes to a new season, without trumpeting what he did",
+    "Because gratitude from others is unreliable",
+    "Because public generosity corrupts the receiver",
+    "Because vines are sacred to Dionysus"
+   ],
+   "answer": 0,
+   "explain": "Benefaction done for applause is commerce, not nature. The vine does not announce its grapes; neither should the benefactor.",
+   "quote": "",
+   "anchor": "Book V.6",
+   "part": 4
+  },
+  {
+   "q": "What befalls a man, Marcus says, should be received the way a patient receives what the physician prescribes. Why?",
+   "choices": [
+    "Because physicians are agents of the gods",
+    "Because complaining makes illnesses worse",
+    "Because an emperor must never show pain",
+    "Because events are ordered for the health of the whole, as bitter medicines, surgery and cauteries are ordered for the health of the body"
+   ],
+   "answer": 3,
+   "explain": "The medical image makes providence practical: a hard event may be a prescription for the universe's health, and his part is to cooperate with the treatment.",
+   "quote": "",
+   "anchor": "Book V.8",
+   "part": 4
+  },
+  {
+   "q": "“Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.” Why does this make the choice of thoughts a moral duty?",
+   "choices": [
+    "Because the gods read men's thoughts",
+    "Because repeated judgments stain the ruling part permanently, so entertaining base thoughts is itself a way of becoming base",
+    "Because thoughts are visible in a man's face",
+    "Because thinking is the only action fate cannot reach"
+   ],
+   "answer": 1,
+   "explain": "The dye image explains why Marcus polices his inner monologue so strictly: the mind takes the colour of what it habitually assents to.",
+   "quote": "",
+   "anchor": "Book V.16",
+   "part": 4
+  },
+  {
+   "q": "What does it mean, in Book V, to “live with the gods”?",
+   "choices": [
+    "To sacrifice daily and observe the omens exactly",
+    "To retire from public life to a temple",
+    "To study astronomy, the gods' own science",
+    "To show the gods a soul that is content with its portion and does what the divine part within wills, neither doing what it forbids nor neglecting what it commands"
+   ],
+   "answer": 3,
+   "explain": "Piety is redefined as conduct: the gods are lived with when the daemon, the divine fragment in a man, is kept pure and obedient to nature.",
+   "quote": "",
+   "anchor": "Book V.27",
+   "part": 4
+  },
+  {
+   "q": "Why does Marcus compare death, when circumstances make right living impossible, to leaving a smoky room?",
+   "choices": [
+    "Because smoke was a common cause of death in Roman houses",
+    "Because departure is then no tragedy but a plain act: if the house smokes, I go out; and he has found no such necessity yet, so he stays at his post",
+    "Because he is threatening his courtiers",
+    "Because the body is a house the soul merely rents"
+   ],
+   "answer": 1,
+   "explain": "The image removes melodrama from death and from endurance alike: he stays because the room is not yet smoky, and he will leave without complaint when it is.",
+   "quote": "",
+   "anchor": "Book V.29",
+   "part": 4
+  },
+  {
+   "q": "“Soon thou wilt be ashes or a skeleton, and a name or not even a name.” Why is the deflation aimed at the name?",
+   "choices": [
+    "Because names are burdens to the soul after death",
+    "Because Marcus intends to abolish funeral honours",
+    "Because even the survivor of the body, reputation, is itself a mere sound and echo, so nothing of the fame men crave is solid",
+    "Because skeletons cannot be identified"
+   ],
+   "answer": 2,
+   "explain": "Book IV showed famous names decaying into antiques; Book V finishes the job: a name is only a noise, and a life traded for a noise is a bad bargain.",
+   "quote": "",
+   "anchor": "Book V.33",
+   "part": 4
+  },
+  {
+   "q": "Why, when Marcus is “jostled” out of his rhythm by externals, should he return to himself quickly rather than force himself onward?",
+   "choices": [
+    "Because rest is more important than work",
+    "Because anger needs time to cool before judgment",
+    "Because the gods dislike hurried men",
+    "Because the harmony of his life is like music: a man who returns to the key at once keeps the whole strain unbroken"
+   ],
+   "answer": 3,
+   "explain": "The image is musical: life is a rhythm, and the art lies not in never being jostled but in recovering the harmony promptly, so the strain continues.",
+   "quote": "",
+   "anchor": "Book V.9",
+   "part": 4
+  },
+  {
+   "q": "Why can the pains and pleasures of the flesh not disturb the ruling part, Marcus argues, unless it lets them?",
+   "choices": [
+    "Because the mind can withdraw and refuse to judge that what the body feels is good or evil for the man himself",
+    "Because the flesh has no nerves, properly speaking",
+    "Because emperors are trained to feel nothing",
+    "Because pain is sent only to the wicked"
+   ],
+   "answer": 0,
+   "explain": "It is the dichotomy applied to sensation: the body reports, the mind judges, and disturbance begins only at the judgment. Book VIII restates it as the mind's impregnable fortress.",
+   "quote": "",
+   "anchor": "Book V.26",
+   "part": 4
+  },
+  {
+   "q": "Why does Book V end its teaching on work by insisting a man can pass his life in an “equable flow of happiness”?",
+   "choices": [
+    "Because happiness is fortune's gift to the patient",
+    "Because old age brings calm of itself",
+    "Because if he can go by the right road, thinking and acting in a just, kindly succession, nothing external can dam the stream",
+    "Because an emperor's life is naturally smooth"
+   ],
+   "answer": 2,
+   "explain": "The flow image gathers the book: rise, work, accept, return. Happiness is not a prize at the end but the unbroken current of a life run on nature's road.",
+   "quote": "",
+   "anchor": "Book V.34",
+   "part": 4
+  },
+  {
+   "q": "Why does Marcus describe the purple robe as sheep's wool steeped in the blood of a shell-fish, and fine wine as grape juice, and roast meat as a dead animal?",
+   "choices": [
+    "To penetrate to the real nature of prized things, so that splendour of name cannot make them look like goods",
+    "To disgust himself out of all appetite whatsoever",
+    "To mock the luxury of his own court",
+    "To teach natural history to his son"
+   ],
+   "answer": 0,
+   "explain": "It is the analysis exercise of Book III turned on luxury: accurate, unglamorous description is the solvent of false value.",
+   "quote": "",
+   "anchor": "Book VI.13",
+   "part": 5
+  },
+  {
+   "q": "“If any man is able to convince me and show me that I do not think or act right, I will gladly change.” Why gladly?",
+   "choices": [
+    "Because public correction enhances an emperor's reputation for humility",
+    "Because argument is his favourite recreation",
+    "Because the Stoics forbid defending an opinion",
+    "Because he seeks the truth, by which no man was ever injured; the injury is to persist in self-deception and ignorance"
+   ],
+   "answer": 3,
+   "explain": "Correction is a benefit, not a wound. Book VIII repeats the rule: there is no shame in changing, only in staying wrong.",
+   "quote": "",
+   "anchor": "Book VI.21",
+   "part": 5
+  },
+  {
+   "q": "Why does Marcus bid himself study Antoninus again in this book, and be “the same in all fortune,” in sickness, pain and the loss of children?",
+   "choices": [
+    "Because filial piety requires daily remembrance",
+    "Because Antoninus is the one man whose example covers every station and every blow, being emperor, father and sufferer at once",
+    "Because he fears he is forgetting his Latin lessons",
+    "Because Antoninus left written instructions for him"
+   ],
+   "answer": 1,
+   "explain": "Book I drew the portrait; Book VI uses it as a daily instrument. The model is valuable precisely because it was tested in the same office and the same griefs.",
+   "quote": "",
+   "anchor": "Book VI.30",
+   "part": 5
+  },
+  {
+   "q": "“All of us are labouring together to one end, some knowingly and with understanding, others ignorantly and in sleep.” Why does Marcus add that even those who obstruct and complain are included?",
+   "choices": [
+    "Because the universe needs even its hinderers, as Heraclitus said: the counter-working parts still belong to the one work",
+    "Because an emperor must pretend his enemies are loyal",
+    "Because sleep is a gift of the gods",
+    "Because complaints are a safety valve for the people"
+   ],
+   "answer": 0,
+   "explain": "The doctrine of the one living universe (Book IV) absorbs opposition: obstructors are co-workers against their will, which is a reason to bear with them rather than hate them.",
+   "quote": "",
+   "anchor": "Book VI.42",
+   "part": 5
+  },
+  {
+   "q": "Book VI considers two possibilities: the gods deliberate about him and his fortunes, or they do not. Why does Marcus conclude he can be content either way?",
+   "choices": [
+    "Because the gods have promised him a sign",
+    "Because deliberation is beneath the gods in either case",
+    "Because his own divination has never failed him",
+    "Because if they care, all is well ordered; and if they care only for the whole, he can still deliberate for himself and accept what comes to a part from the whole"
+   ],
+   "answer": 3,
+   "explain": "It is the providence-or-atoms fork handled practically: on either branch, acceptance and self-government remain the right road.",
+   "quote": "",
+   "anchor": "Book VI.44",
+   "part": 5
+  },
+  {
+   "q": "Why, when he wants to be cheered, does Marcus think of the virtues of the men living with him: one man's energy, another's modesty, another's generosity?",
+   "choices": [
+    "To decide promotions among his staff",
+    "To remind himself that the court is not wholly corrupt, and that nothing gladdens like the sight of virtues in his fellows, which he should keep before him and imitate",
+    "To console himself that others suffer more",
+    "To prepare material for another book of debts"
+   ],
+   "answer": 1,
+   "explain": "The Book I habit continues into daily life: other men's virtues are a store he draws on for cheer and for imitation.",
+   "quote": "",
+   "anchor": "Book VI.48",
+   "part": 5
+  },
+  {
+   "q": "“That which is not good for the swarm is not good for the bee.” What test does this give a man for his own plans?",
+   "choices": [
+    "A plan should be tested by asking the people's opinion",
+    "A plan is good if it survives the winter",
+    "A plan that profits him by harming the community cannot be a good for him, because he is a part whose good is bound to the whole",
+    "A plan must benefit every single citizen equally"
+   ],
+   "answer": 2,
+   "explain": "The swarm test is the social doctrine made into a rule of thumb: private advantage at the whole's expense fails the definition of good for a part.",
+   "quote": "",
+   "anchor": "Book VI.54",
+   "part": 5
+  },
+  {
+   "q": "Why is the valuable thing in a man not, Marcus says, breathing, growing like a plant, or even sensation and appetite?",
+   "choices": [
+    "Because breathing and growth are beneath an emperor's notice",
+    "Because plants are the lowest work of the gods",
+    "Because sensation is the source of all error",
+    "Because those are shared with plants and animals; what is valuable is the use of reason, the faculty that examines itself and all else"
+   ],
+   "answer": 3,
+   "explain": "Value follows the hierarchy of nature: a thing is honoured by its highest faculty, and man's is reason. The rest he shares with the herd and the vine.",
+   "quote": "",
+   "anchor": "Book VI.16",
+   "part": 5
+  },
+  {
+   "q": "“Whether it be cold or warm, if we do our duty… whether we sleep or wake.” Why does Marcus list indifferent circumstances this way?",
+   "choices": [
+    "To show that duty is unaffected by the weather of circumstance: the ruling part finds its material in whatever condition it is placed",
+    "To praise the hardiness of the northern legions",
+    "To argue that sleep is as virtuous as waking",
+    "To excuse himself from morning audiences in winter"
+   ],
+   "answer": 0,
+   "explain": "Circumstances are the fire's fuel again (Book IV): cold and warmth alike are material for the same rational work.",
+   "quote": "",
+   "anchor": "Book VI.2",
+   "part": 5
+  },
+  {
+   "q": "Why should a man wait for his own dissolution, Marcus says, as he waits for a fig or a grape to ripen and fall?",
+   "choices": [
+    "Because figs were his favourite fruit",
+    "Because the soul is a seed that will grow again in another body",
+    "Because death, like ripening, is a work of the same nature that produced him, and nothing that nature does is evil",
+    "Because haste in dying is a soldier's honour"
+   ],
+   "answer": 2,
+   "explain": "Death is placed inside the orchard of nature's processes, beside the ripening figs of Book III: a completion, not a catastrophe.",
+   "quote": "",
+   "anchor": "Book VI.50",
+   "part": 5
+  },
+  {
+   "q": "What is “perfection of character,” in the definition Book VII gives?",
+   "choices": [
+    "To have conquered every passion permanently",
+    "To be praised by good men after your death",
+    "To live each day as if it were your last, without frenzy, without apathy, and without pretence",
+    "To retire from office before making an error"
+   ],
+   "answer": 2,
+   "explain": "Perfection is not a final state but a daily manner: the last-day seriousness of Books II and III, held without excitement, slackness or play-acting.",
+   "quote": "",
+   "anchor": "Book VII.69",
+   "part": 6
+  },
+  {
+   "q": "Why does Marcus bid himself look down from above on herds, armies, marriages, farms, births and deaths?",
+   "choices": [
+    "Because from that height the things men fight over shrink to their true size, and the noise of human affairs resolves into nature's quiet order",
+    "To practise the astronomy he learned as a boy",
+    "Because the gods see the world this way and he envies them",
+    "To remind himself how many subjects he rules"
+   ],
+   "answer": 0,
+   "explain": "The view from above is the cosmic version of the analysis exercise: distance strips events of the importance our closeness lends them.",
+   "quote": "",
+   "anchor": "Book VII.48",
+   "part": 6
+  },
+  {
+   "q": "Why is the good within a man compared to a fountain rather than a reservoir?",
+   "choices": [
+    "Because a reservoir can be stolen by enemies",
+    "Because if he digs within, the good is ever ready to bubble up afresh; it is a spring fed from inside, not a store that can run dry",
+    "Because fountains are sacred to the Muses",
+    "Because water is the element of the soul"
+   ],
+   "answer": 1,
+   "explain": "“Dig within” is the inward turn of Books II and IV made vivid: the source renews itself as long as a man keeps digging.",
+   "quote": "",
+   "anchor": "Book VII.59",
+   "part": 6
+  },
+  {
+   "q": "Why is it “ridiculous and absurd,” Marcus says, to try to escape other men's faults while not escaping your own?",
+   "choices": [
+    "Because escaping others' faults is impossible, while escaping your own is possible: men attempt the impossible and neglect the possible",
+    "Because other men's faults are none of an emperor's business",
+    "Because your own faults are always the smaller ones",
+    "Because the gods distribute faults equally"
+   ],
+   "answer": 0,
+   "explain": "The inversion is the rebuke: effort is spent where it cannot succeed, and withheld where it can. It restates Book II's rule about watching one's own soul.",
+   "quote": "",
+   "anchor": "Book VII.71",
+   "part": 6
+  },
+  {
+   "q": "“All things are implicated with one another, and the bond is holy.” Why does Marcus draw from this the conclusion that nothing is foreign to him?",
+   "choices": [
+    "Because priests declared the bond in a ceremony",
+    "Because Rome's roads link all the provinces",
+    "Because he has travelled the whole empire",
+    "Because the whole is one system conspiring together, and he is a part of it, so no event in it can be alien to his nature"
+   ],
+   "answer": 3,
+   "explain": "Book IV's one living being returns as a web: implication runs through everything, and the part's peace lies in feeling the connection.",
+   "quote": "",
+   "anchor": "Book VII.9",
+   "part": 6
+  },
+  {
+   "q": "When a man has offended him, why does Marcus ask himself from what view of good and evil the man acted?",
+   "choices": [
+    "To prepare a legal defence of the sentence he will pass",
+    "Because seeing the man's mistaken standard turns anger into pity: he did wrong because he judged wrongly, and would not have done it knowing better",
+    "Because all opinions are equally true",
+    "To decide whether the man is a citizen or a foreigner"
+   ],
+   "answer": 1,
+   "explain": "This is the involuntary-error doctrine at work: trace the act to the judgment behind it, and the offender becomes a patient rather than an enemy.",
+   "quote": "",
+   "anchor": "Book VII.26",
+   "part": 6
+  },
+  {
+   "q": "Why does Marcus doubt whether Socrates really surpassed the actor Telauges in character, though Socrates is famous and Telauges forgotten?",
+   "choices": [
+    "Because actors were secretly honoured among the Stoics",
+    "Because he dislikes Socrates' irony",
+    "Because Telauges left better writings",
+    "Because death, manner of dying and reputation are no measures of a soul; what matters is whether a man kept his ruling part pure, which fame cannot certify"
+   ],
+   "answer": 3,
+   "explain": "The comparison strips fame of evidential value: the ledger of a soul is kept in its own judgments, not in posterity's applause. It extends Book V's ashes-and-a-name argument.",
+   "quote": "",
+   "anchor": "Book VII.66",
+   "part": 6
+  },
+  {
+   "q": "Why does Marcus say his principles are like embers that can be rekindled, not dead ashes?",
+   "choices": [
+    "Because the ruling part, when it has slackened, can recall and revive its doctrines by an act of attention, as long as it chooses to",
+    "Because he re-reads Epictetus every morning",
+    "Because the gods blow on the embers of the pious",
+    "Because fire is the element of the ruling part"
+   ],
+   "answer": 0,
+   "explain": "Failure is not final while the faculty that judges can be recalled to itself. The ember image gives the return-to-rhythm teaching of Book V a physics.",
+   "quote": "",
+   "anchor": "Book VII.2",
+   "part": 6
+  },
+  {
+   "q": "Why should the ruling part not disturb itself, Marcus says, even when the body is in pain or the mind beset by reports?",
+   "choices": [
+    "Because pain is always brief",
+    "Because the court must never see him troubled",
+    "Because disturbance is a judgment the ruling part adds, and it can decline to add it, remaining sovereign over its own assents",
+    "Because the gods punish agitation"
+   ],
+   "answer": 2,
+   "explain": "Book VII restates the citadel from the inside: the ruling part is disturbed only by its own opinions, which are in its own keeping.",
+   "quote": "",
+   "anchor": "Book VII.16",
+   "part": 6
+  },
+  {
+   "q": "What is a rational nature's right way, in the summary Book VIII gives?",
+   "choices": [
+    "To contemplate the heavens and leave action to others",
+    "To secure honour, health and long life by prudence",
+    "To assent only to what is true, to direct its movements to social acts, and to confine desire and aversion to the things in its own power",
+    "To obey the emperor in all things without judgment"
+   ],
+   "answer": 2,
+   "explain": "Book VIII.7 states the whole discipline in one sentence: truth in judgment, society in action, and the dichotomy of control in desire. Everything else in the book is commentary.",
+   "quote": "",
+   "anchor": "Book VIII.7",
+   "part": 7
+  },
+  {
+   "q": "Why is there no shame, Marcus argues, in changing your opinion when someone sets you right?",
+   "choices": [
+    "Because the change should be produced by a likely cause, such as a just consideration, and remaining in error is the only real disgrace",
+    "Because opinions are cheap and plentiful",
+    "Because emperors may reverse decrees at will",
+    "Because the truth belongs to whoever speaks last"
+   ],
+   "answer": 0,
+   "explain": "It is Book VI's glad correction sharpened: the shame is not in having been wrong but in refusing the exit from error when it is shown.",
+   "quote": "",
+   "anchor": "Book VIII.16",
+   "part": 7
+  },
+  {
+   "q": "Why does Marcus rebuke himself for postponing goodness: in effect, “you might be good today, but you choose tomorrow”?",
+   "choices": [
+    "Because tomorrow the court returns to Rome",
+    "Because the gods judge men nightly",
+    "Because his teachers all died young",
+    "Because life is being worn away while he delays, and the power to be good is present now, so delay is a choice of the lesser self"
+   ],
+   "answer": 3,
+   "explain": "The urgency of Books II and III becomes self-accusation: procrastination is not a scheduling problem but a preference, renewed daily, for not yet being good.",
+   "quote": "",
+   "anchor": "Book VIII.22",
+   "part": 7
+  },
+  {
+   "q": "Why, if you grieve over something external, is the pain not caused by the thing itself?",
+   "choices": [
+    "Because external things are insensible and cannot act",
+    "Because the pain comes from your estimate of the thing, and it is in your power to obliterate that estimate at this moment",
+    "Because grief is a bodily humour, not a judgment",
+    "Because the thing will soon pass away"
+   ],
+   "answer": 1,
+   "explain": "Book IV's rule about opinion returns as therapy: the estimate is yours, so the grief is revocable by the same authority that issued it.",
+   "quote": "",
+   "anchor": "Book VIII.47",
+   "part": 7
+  },
+  {
+   "q": "Why is the mind that withdraws into itself called an impregnable fortress?",
+   "choices": [
+    "Because man has no stronger place of retreat, and if he does not force himself out by judging externals to be goods and evils, nothing can take him there",
+    "Because no army can besiege a thought",
+    "Because emperors are guarded at all times",
+    "Because the fortress is a temple of the gods"
+   ],
+   "answer": 0,
+   "explain": "Book IV's retreat becomes a fortification: the citadel falls only when its commander opens the gate by assenting to false values.",
+   "quote": "",
+   "anchor": "Book VIII.48",
+   "part": 7
+  },
+  {
+   "q": "Why should a man “enter into every man's ruling faculty, and let every man enter into his”?",
+   "choices": [
+    "To detect plots before they ripen",
+    "Because emperors must read all petitions personally",
+    "Because seeing from inside another's judgments dissolves anger at him, and exposing his own to view keeps it honest",
+    "Because the soul can literally migrate between bodies"
+   ],
+   "answer": 2,
+   "explain": "It is perspective-taking as a discipline: another man's acts look different from inside his premises, and one's own look different when imagined under another's eye.",
+   "quote": "",
+   "anchor": "Book VIII.61",
+   "part": 7
+  },
+  {
+   "q": "Why does Marcus ask whether Panthea and Pergamus are still sitting by the tomb of Verus, and Chabrias and Diotimus by the tomb of Hadrian?",
+   "choices": [
+    "To mock the superstition of tomb cults",
+    "Because he is planning his own tomb",
+    "Because Verus was his favourite emperor",
+    "Because the mourners are dead too, and their mourning with them: even the memory of the great is kept only by the dying, which shows how brief all remembrance is"
+   ],
+   "answer": 3,
+   "explain": "It extends Book IV's decaying names: fame needs living witnesses, and the witnesses are mortal. The whole chain of remembrance is dust holding dust.",
+   "quote": "",
+   "anchor": "Book VIII.37",
+   "part": 7
+  },
+  {
+   "q": "Why does Book VIII open by telling him to ask, at waking, whether it makes any difference to him if another man does what is just and right?",
+   "choices": [
+    "Because justice done by others still fulfils the common nature he belongs to, so he should be content with the world's justice and not only his own performance",
+    "Because an emperor should delegate justice to judges",
+    "Because other men's acts are fated and cannot concern him",
+    "Because envy of good men is the court's chief disease"
+   ],
+   "answer": 0,
+   "explain": "The question detaches virtue from vanity: the good is the world's rational order working anywhere, not his name attached to it.",
+   "quote": "",
+   "anchor": "Book VIII.2",
+   "part": 7
+  },
+  {
+   "q": "Why does retiring into “this little territory of thy own” require a man first to renew himself and to say nothing at random?",
+   "choices": [
+    "Because visitors might overhear him",
+    "Because the territory is a real estate on the frontier",
+    "Because the retreat is spoiled if he carries the crowd's noise in with him: the soul's territory is kept by brief, fundamental thoughts, not by idle chatter",
+    "Because silence is a religious vow among the Stoics"
+   ],
+   "answer": 2,
+   "explain": "Book VIII restates Book IV's retreat with housekeeping rules: enter it with few and essential thoughts, and you return to your work refreshed rather than distracted.",
+   "quote": "",
+   "anchor": "Book VIII.5",
+   "part": 7
+  },
+  {
+   "q": "Why is injustice, in Book IX's opening, called impiety and not merely a crime?",
+   "choices": [
+    "Because the laws against it were given by the gods",
+    "Because emperors are priests as well as rulers",
+    "Because universal nature made rational beings for one another, so the man who acts unjustly transgresses against nature herself, the eldest of gods",
+    "Because injustice is always punished in this life"
+   ],
+   "answer": 2,
+   "explain": "The social doctrine is given a theology: to wrong a man is to offend the nature that made both of you parts of one whole.",
+   "quote": "",
+   "anchor": "Book IX.1",
+   "part": 8
+  },
+  {
+   "q": "Why should death be welcomed, Marcus says, as the olive is gathered when it ripens and falls, blessing the earth that bore it?",
+   "choices": [
+    "Because dissolution is one of nature's own works, like ripening and decay, and nothing that accords with nature is evil",
+    "Because the soul is reborn in the fruit of the tree",
+    "Because olives were offered to the gods",
+    "Because a quick death is a soldier's reward"
+   ],
+   "answer": 0,
+   "explain": "Book III's levelled heroes and Book VI's ripening fig become gratitude: the fruit falls blessing the tree; the man should dissolve blessing the whole.",
+   "quote": "",
+   "anchor": "Book IX.3",
+   "part": 8
+  },
+  {
+   "q": "Book IX says a branch cut from the branch beside it is cut from the whole tree, yet a man who separates himself from other men can be joined again. Why the difference?",
+   "choices": [
+    "Because men are harder wood than branches",
+    "Because the gardener always saves the tree",
+    "Because Marcus is correcting Heraclitus",
+    "Because god has given man the privilege of coming back into the whole by choice, as a severed branch cannot choose to be grafted"
+   ],
+   "answer": 3,
+   "explain": "The social doctrine gains a doctrine of return: separation is unnatural, but unlike the branch, the man can re-graft himself by an act of will.",
+   "quote": "",
+   "anchor": "Book IX.9",
+   "part": 8
+  },
+  {
+   "q": "Why does Marcus rewrite prayer in this book: not “how may I possess her,” but “how may I rid myself of desire for her”?",
+   "choices": [
+    "Because the gods refuse petitions about other people",
+    "Because prayer should ask for the reform of one's own desires and fears, which are in our power, rather than for events, which are not",
+    "Because lust is the only subject of prayer he mentions",
+    "Because the old prayers were too long"
+   ],
+   "answer": 1,
+   "explain": "It is the dichotomy of control turned into devotion: ask for a mind that does not fear or crave, and the events prayed about lose their power either way.",
+   "quote": "",
+   "anchor": "Book IX.40",
+   "part": 8
+  },
+  {
+   "q": "Why, when you are tempted to blame another man, does Marcus tell you to turn at once to yourself?",
+   "choices": [
+    "Because your own similar faults will occur to you, and self-knowledge softens the blame into instruction",
+    "Because blaming others is illegal for philosophers",
+    "Because the other man is always innocent",
+    "Because the gods keep a record of blamers"
+   ],
+   "answer": 0,
+   "explain": "The turn inward is the habit of Book II.8 applied to offence: the fault you are prosecuting abroad usually has a twin at home.",
+   "quote": "",
+   "anchor": "Book IX.27",
+   "part": 8
+  },
+  {
+   "q": "Why should a man not hope for Plato's republic, Marcus says, but be content if even one small thing advances?",
+   "choices": [
+    "Because Plato's city was designed for Greeks only",
+    "Because emperors must not quote Plato in public",
+    "Because the republic already exists in Rome",
+    "Because expecting the whole world to be reformed at once breeds despair and inaction, while the smallest real progress is a true good within reach"
+   ],
+   "answer": 3,
+   "explain": "It is the anti-perfectionist rule of reform: the possible unit of good is small, present and his to do, like the single act of Book II.5.",
+   "quote": "",
+   "anchor": "Book IX.29",
+   "part": 8
+  },
+  {
+   "q": "“Is it possible that shameless men should not be in the world? It is not possible.” Why does this settle the matter of being offended by them?",
+   "choices": [
+    "Because shameless men are protected by law",
+    "Because demanding a world without shameless men is demanding what nature does not supply, like figs in winter; the offence is in the demand, not in the men",
+    "Because Marcus has stopped caring about morality",
+    "Because the shameless will be punished after death"
+   ],
+   "answer": 1,
+   "explain": "Book III's figs return as logic: to be vexed at what must exist is to quarrel with nature's inventory. Teach them or bear with them (Book VIII) is the only rational sequel.",
+   "quote": "",
+   "anchor": "Book IX.42",
+   "part": 8
+  },
+  {
+   "q": "Why does Marcus say that he who does wrong does wrong against himself first?",
+   "choices": [
+    "Because the law will make him pay a fine",
+    "Because his family shares his disgrace",
+    "Because in doing wrong he makes his own soul worse, which is the only true harm a man can suffer",
+    "Because the gods turn his fortune against him"
+   ],
+   "answer": 2,
+   "explain": "Book II's self-violating soul is restated as a paradox of justice: the wrongdoer is his own first victim, which is another reason pity fits him better than hatred.",
+   "quote": "",
+   "anchor": "Book IX.4",
+   "part": 8
+  },
+  {
+   "q": "Why does a man of forty with a mind, Marcus argues, already know all that has been and will be?",
+   "choices": [
+    "Because prophecy is given to the middle-aged",
+    "Because he has read all the histories by then",
+    "Because the empire will not change in his lifetime",
+    "Because history repeats its forms exactly: all things are the same in kind, differing only in the persons, so experience of the pattern is experience of the whole"
+   ],
+   "answer": 3,
+   "explain": "The uniformity of nature is a sedative for both ambition and alarm: nothing truly new is coming, so nothing coming needs to be feared as unprecedented.",
+   "quote": "",
+   "anchor": "Book IX.37",
+   "part": 8
+  },
+  {
+   "q": "Why does the view from above return in Book IX, looking down on armies, herds, marriages and funerals at once?",
+   "choices": [
+    "Because repetition of the exercise is itself the training: each return to the height re-shrinks the quarrels of the day to their real size",
+    "Because Book IX was written from a mountain camp",
+    "Because Marcus is addressing the senate",
+    "Because the doctrine changed since Book VII"
+   ],
+   "answer": 0,
+   "explain": "The meditations are exercises, not essays: the same doctrines recur because the point is to practise them, and the view from above is practised here for the third time.",
+   "quote": "",
+   "anchor": "Book IX.30",
+   "part": 8
+  },
+  {
+   "q": "Book IX says that if the gods have no power to help, prayer is useless, and if they have, we should pray for freedom from fear and desire instead of for things. Why does either branch lead to the same practice?",
+   "choices": [
+    "Because the gods dislike being asked twice",
+    "Because fear and desire are the only sins",
+    "Because on neither branch can events be the true good: the only gift worth asking, and the only one a god could fittingly give, is a ruling part that fears nothing and craves nothing",
+    "Because Marcus expects the gods to answer audibly"
+   ],
+   "answer": 2,
+   "explain": "The dilemma closes every exit: pray for externals and you pray amiss on both suppositions; pray for the soul's freedom and you ask what is both possible and sufficient.",
+   "quote": "",
+   "anchor": "Book IX.40",
+   "part": 8
+  },
+  {
+   "q": "Book X opens by addressing his own soul: “Wilt thou then ever be good, simple, one, naked?” Why naked?",
+   "choices": [
+    "Because the dead are buried naked",
+    "Because philosophers wore no fine clothes",
+    "Because the soul must be stripped of its coverings of opinion and vanity, more naked than the body it inhabits",
+    "Because he is writing in the baths"
+   ],
+   "answer": 2,
+   "explain": "The analysis exercise turned inward: the soul, like the prized things of Book VI, is to be seen without its wrappings, and found one and simple.",
+   "quote": "",
+   "anchor": "Book X.1",
+   "part": 9
+  },
+  {
+   "q": "Why, when a man errs against you, does Marcus say: teach him kindly, and if you cannot, blame yourself, or not even yourself?",
+   "choices": [
+    "Because the error was involuntary, born of the man's view of good; if your teaching failed, the failure is partly yours, and if neither can help it, blame itself is pointless",
+    "Because an emperor may not admit failure",
+    "Because all errors are really the emperor's fault",
+    "Because blame is a form of flattery"
+   ],
+   "answer": 0,
+   "explain": "Book VIII's “teach them or bear with them” gains its final clause: where neither teaching nor blame can work, acceptance is the remainder.",
+   "quote": "",
+   "anchor": "Book X.4",
+   "part": 9
+  },
+  {
+   "q": "“Whether atoms or nature, let this stand first: I am a part of the whole which is governed by nature.” Why does the fork not matter to the conclusion?",
+   "choices": [
+    "Because atoms and nature are two names for the same thing",
+    "Because Marcus secretly prefers atoms",
+    "Because the argument is addressed to Epicureans",
+    "Because on either supposition he is a part, closely connected with kindred parts, and nothing harmful to the whole can befall a part in its proper working"
+   ],
+   "answer": 3,
+   "explain": "Book VI's fork is resolved into identity: whichever physics is true, the social and accepting conclusions follow, so the dispute can be left to the schools.",
+   "quote": "",
+   "anchor": "Book X.6",
+   "part": 9
+  },
+  {
+   "q": "Why does Marcus list the names he is called, good, modest, truthful, rational, equable, magnanimous, and warn himself about them?",
+   "choices": [
+    "To prepare his official biography",
+    "Because the names are a standard to be enacted, not enjoyed: if he is those things, he should show it in act, and if he has lost them, return at once",
+    "Because flatterers invented the list",
+    "To remind the senate of his titles"
+   ],
+   "answer": 1,
+   "explain": "Reputation is turned into a checklist of duties. The names accuse or acquit him daily, depending on the day's acts.",
+   "quote": "",
+   "anchor": "Book X.8",
+   "part": 9
+  },
+  {
+   "q": "Why should a man stop arguing about what a good man should be, in the spirit of Book X?",
+   "choices": [
+    "Because the time spent defining goodness is time stolen from being good, and the doctrine only exists in its practice",
+    "Because the definition was settled by Zeno long ago",
+    "Because argument angers the gods",
+    "Because his audience is tired of the subject"
+   ],
+   "answer": 0,
+   "explain": "It is Book III's “throw away thy books” applied to ethics itself: the last hiding place of procrastination is theory about the good life.",
+   "quote": "",
+   "anchor": "Book X.16",
+   "part": 9
+  },
+  {
+   "q": "Why does Marcus comfort himself that nature loves the seasons' round, earth loving rain and the aether its work, so that all things come round again?",
+   "choices": [
+    "Because recurrence means his own soul will be reborn",
+    "Because he is writing a treatise on meteorology",
+    "Because farmers need rain in spring",
+    "Because what befalls him is a turn of the same wheel that turns everything, and the world's habit of recurrence makes his portion familiar, not monstrous"
+   ],
+   "answer": 3,
+   "explain": "Book IX's uniformity of things is softened into affection: the wheel is not a prison but a rhythm, and his life is one of its spokes.",
+   "quote": "",
+   "anchor": "Book X.21",
+   "part": 9
+  },
+  {
+   "q": "Why is pain in the hand or foot not contrary to nature, Marcus argues, so long as the foot does the work of a foot?",
+   "choices": [
+    "Because pain is a useful warning to the limb",
+    "Because a part's good is its function, not its comfort: so too an event is no evil to a man while he can still do the work of a man",
+    "Because soldiers must ignore wounds",
+    "Because nature does not feel pain at all"
+   ],
+   "answer": 1,
+   "explain": "The function argument of Aristotle's ethics (which Marcus knew well) is put to Stoic use: evil is the loss of function, not the presence of pain.",
+   "quote": "",
+   "anchor": "Book X.33",
+   "part": 9
+  },
+  {
+   "q": "Why can no man hinder you from living according to nature?",
+   "choices": [
+    "Because the legions protect the emperor's person",
+    "Because nature always removes obstacles eventually",
+    "Because living according to nature is an activity of the ruling part, which no external force can perform or prevent in your place",
+    "Because other men are too weak to matter"
+   ],
+   "answer": 2,
+   "explain": "Book X closes the citadel argument: what is yours cannot be blocked, because its whole theatre is your own assent and impulse.",
+   "quote": "",
+   "anchor": "Book X.36",
+   "part": 9
+  },
+  {
+   "q": "Why is the ruling part called invincible when it withdraws into itself, “content with not doing what it does not choose”?",
+   "choices": [
+    "Because withdrawal is a kind of death",
+    "Because Marcus is praising retirement from office",
+    "Because the soul is made of fire",
+    "Because its strength is negative and absolute: no one can force an assent, so a mind that refuses false judgments cannot be conquered at the only point that matters"
+   ],
+   "answer": 3,
+   "explain": "The fortress of Book VIII is given its mechanism: assent cannot be compelled, so the citadel's gate is opened only from inside.",
+   "quote": "",
+   "anchor": "Book X.38",
+   "part": 9
+  },
+  {
+   "q": "Why should a man examine each thing by its form, its material and its end, Marcus directs in this book?",
+   "choices": [
+    "Because a thing fully analysed, what it is made of, what shaped it and what it is for, loses the glamour that opinion lends it and takes its true size",
+    "To classify specimens for a natural history",
+    "Because Aristotle required it of his students",
+    "To prepare evidence for the courts"
+   ],
+   "answer": 0,
+   "explain": "The analysis of Book III.11 is given its full threefold scheme: matter, form and purpose. Nothing survives the examination at an inflated size.",
+   "quote": "",
+   "anchor": "Book X.29",
+   "part": 9
+  },
+  {
+   "q": "Why is a healthy mind compared to a healthy eye that does not say, “I wish to see only green things”?",
+   "choices": [
+    "Because green is the colour of envy",
+    "Because Marcus's eyes were weak",
+    "Because health in any faculty is readiness for its whole proper object: the sound mind is prepared for whatever happens, not only for the agreeable",
+    "Because the eye is the seat of the soul"
+   ],
+   "answer": 2,
+   "explain": "Preference for pleasant inputs is a disease of the faculty. The healthy mind, like the healthy eye, takes the whole visible world as its province.",
+   "quote": "",
+   "anchor": "Book X.35",
+   "part": 9
+  },
+  {
+   "q": "What properties of the rational soul does Book XI list first: it contemplates itself, analyses itself, and makes itself such as it chooses. Why does Marcus add that, unlike plants, it gathers its own fruit?",
+   "choices": [
+    "Because gardening was his favourite metaphor",
+    "Because the soul is a kind of tree in Stoic physics",
+    "Because plants give their fruit to others and die unfruitful if unpicked, but the soul's fruit, its own virtue, is gathered by the soul itself wherever death finds it",
+    "Because emperors should not depend on farmers"
+   ],
+   "answer": 2,
+   "explain": "The point completes the thought: a life is not cut off unfinished if death interrupts it, because the soul's harvest is gathered moment by moment, not at the end.",
+   "quote": "",
+   "anchor": "Book XI.1",
+   "part": 10
+  },
+  {
+   "q": "Why will you “despise the sweet song, the dance, and the pancratium,” Marcus says, if you divide them into their parts?",
+   "choices": [
+    "Because a melody is only single notes, a dance single steps and poses: analysis dissolves the enchantment that the whole exerts on opinion",
+    "Because art is wicked and must be shunned",
+    "Because Roman games were corrupting the youth",
+    "Because the parts are worth more than the whole"
+   ],
+   "answer": 0,
+   "explain": "The analysis exercise is turned on pleasure: what survives division is information; what does not survive it was glamour. Books III and VI used the same solvent on luxury and impressions.",
+   "quote": "",
+   "anchor": "Book XI.2",
+   "part": 10
+  },
+  {
+   "q": "“No nature is inferior to art, for the arts imitate the natures of things.” Why does Marcus then point to the spider catching flies and men catching fish, boars and empires?",
+   "choices": [
+    "To praise hunting as the image of war",
+    "To argue that men should live like spiders",
+    "To mock the arts as mere copying",
+    "To show that every creature's work, from the spider's web to the emperor's campaigns, is nature working through it, so no honest work is beneath the whole"
+   ],
+   "answer": 3,
+   "explain": "The levelling is deliberate: the emperor's conquests and the spider's web are the same nature at different scales, which rebukes both pride and self-contempt.",
+   "quote": "",
+   "anchor": "Book XI.10",
+   "part": 10
+  },
+  {
+   "q": "The first of the nine counsels for dealing with offence, in the great passage of Book XI, is to remember what?",
+   "choices": [
+    "That the offender will soon die",
+    "That men are by nature made for one another, and that the offender is a kinsman by sharing the same reason and divine portion",
+    "That anger is a brief madness",
+    "That the law will punish him in time"
+   ],
+   "answer": 1,
+   "explain": "The nine counsels of XI.18 are the book's practical summit, and they begin where the whole philosophy begins: kinship. Every later counsel, pity, brevity of life, the unharmed ruling part, builds on it.",
+   "quote": "",
+   "anchor": "Book XI.18",
+   "part": 10
+  },
+  {
+   "q": "Among the same nine counsels, why does Marcus say anger and grief hurt a man more than the things he is angry at?",
+   "choices": [
+    "Because the injury from outside cannot reach the ruling part, but the anger he admits disorders the ruling part itself, the only place he can truly be harmed",
+    "Because anger shortens the breath and ruins health",
+    "Because the gods punish anger more than theft",
+    "Because a reputation for calm is worth more than justice"
+   ],
+   "answer": 0,
+   "explain": "It is Book IX's paradox, that the wrongdoer harms himself, turned on the offended man: his own anger is the one injury in the transaction that is really his.",
+   "quote": "",
+   "anchor": "Book XI.18",
+   "part": 10
+  },
+  {
+   "q": "The last of the nine counsels is that “good humour is invincible.” Why?",
+   "choices": [
+    "Because cheerful men are never attacked",
+    "Because laughter dissolves legal charges",
+    "Because the gods protect the cheerful",
+    "Because if you persist in kindliness and are not bitter or hypocritical, no man's shamelessness can force you out of it; he will stop, or others will see where the fault lies"
+   ],
+   "answer": 3,
+   "explain": "The counsels end where the morning meditation of Book II began: the difficult man is coming, and invincibility is not defeating him but remaining undisplaced by him.",
+   "quote": "",
+   "anchor": "Book XI.18",
+   "part": 10
+  },
+  {
+   "q": "Why does Marcus say no soul is willingly deprived of the truth, and likewise no soul willingly deprived of justice, temperance or kindness?",
+   "choices": [
+    "Because all men secretly agree with the Stoics",
+    "Because error and vice are involuntary, products of a mistaken view of the good, which is why offenders are to be pitied and taught rather than hated",
+    "Because the soul cannot choose anything at all",
+    "Because truth is stamped on every soul at birth"
+   ],
+   "answer": 1,
+   "explain": "This is the Socratic root of the whole ethics of offence, running from Book VII to the nine counsels: no one errs willingly.",
+   "quote": "",
+   "anchor": "Book XI.21",
+   "part": 10
+  },
+  {
+   "q": "Why does Marcus quote the Athenians' prayer, “Rain, rain, dear Zeus, on the fields and plains of the Athenians,” with approval?",
+   "choices": [
+    "Because rain was scarce in Attica that year",
+    "Because Zeus is the chief god of the Stoics",
+    "Because either a man should not pray at all, or he should pray simply and freely like that, without the bargaining and specifying of ordinary petitions",
+    "Because farmers are the best philosophers"
+   ],
+   "answer": 2,
+   "explain": "It belongs with Book IX's reformed prayer: the simple prayer asks and trusts, where the usual prayer tries to manage the gods.",
+   "quote": "",
+   "anchor": "Book XI.27",
+   "part": 10
+  },
+  {
+   "q": "Why does Marcus treasure Epictetus's remark that a little oil spilled or a little wine stolen is the price at which tranquillity is sold?",
+   "choices": [
+    "Because Epictetus had been a slave and knew poverty",
+    "Because household accounts should be kept exactly",
+    "Because oil and wine were rationed on campaign",
+    "Because it prices peace of mind honestly: small losses are the cost of freedom from disturbance, and nothing is got for nothing"
+   ],
+   "answer": 3,
+   "explain": "Marcus, who received Epictetus from Rusticus in Book I, still spends him in Book XI: the master's arithmetic of small losses is the household version of the dichotomy of control.",
+   "quote": "",
+   "anchor": "Book XI.37",
+   "part": 10
+  },
+  {
+   "q": "Why does Marcus repeat Socrates' question: “What do you wish to have, the souls of rational men or of irrational ones? Of children, or of grown men?”",
+   "choices": [
+    "Because the question forces a man to choose his standard: if he wants rational souls around him, he must first demand rationality of his own",
+    "To test his courtiers' philosophy",
+    "Because Socrates is the model of the examined life",
+    "To mock the sophists' pupils"
+   ],
+   "answer": 0,
+   "explain": "The borrowed question is a mirror: complaints about other men's folly are answered by asking what folly he is cultivating at home.",
+   "quote": "",
+   "anchor": "Book XI.39",
+   "part": 10
+  },
+  {
+   "q": "Why does Marcus say nothing is so productive of elevation of mind as examining, methodically and truly, everything that happens, and asking what use nature makes of it?",
+   "choices": [
+    "Because taxonomy is the highest science",
+    "Because the examination impresses other philosophers",
+    "Because even refuse and by-products fall into nature's economy, as Book III's cracked bread showed, and seeing the use reconciles a man to the whole",
+    "Because elevation of mind is needed for prayer"
+   ],
+   "answer": 2,
+   "explain": "It is the final form of the analysis discipline: not merely stripping things down, but finding their place and use in the whole, which is the view from above brought to ground level.",
+   "quote": "",
+   "anchor": "Book XI.13",
+   "part": 10
+  },
+  {
+   "q": "“All that thou art anxious to arrive at by a roundabout way, thou mayest have now.” Why does Marcus say the only obstacle is the man himself?",
+   "choices": [
+    "Because fortune has already given him everything else",
+    "Because the empire is finally at peace",
+    "Because the goods he seeks, a mind conformed to nature, are available in the present act of judgment, if he will grudge himself nothing and let past and future go",
+    "Because his teachers are all dead"
+   ],
+   "answer": 2,
+   "explain": "The last book opens with the whole philosophy's promise: nothing needs to be waited for. Delay, as Book VIII said, is a choice renewed daily.",
+   "quote": "",
+   "anchor": "Book XII.1",
+   "part": 11
+  },
+  {
+   "q": "Book XII repeats the threefold division: body, breath and mind. Why does he insist that only the third is “properly thine”?",
+   "choices": [
+    "Because the body and breath are on loan from the elements and will be reclaimed, while the mind's assents are the one possession no one can take or give",
+    "Because the body is evil and must be escaped",
+    "Because breath is shared with animals",
+    "Because the mind alone is immortal"
+   ],
+   "answer": 0,
+   "explain": "Book III made the same division; Book XII draws the estate inventory from it: strip away all that is merely lent, and govern the one thing that is yours.",
+   "quote": "",
+   "anchor": "Book XII.3",
+   "part": 11
+  },
+  {
+   "q": "Why does Marcus marvel that every man loves himself more than all others, yet sets less value on his own opinion of himself than on the opinion of others?",
+   "choices": [
+    "Because modesty is a Roman virtue",
+    "Because other men's opinions are usually better informed",
+    "Because he is preparing an argument against democracy",
+    "Because it exposes the absurdity of caring for reputation: he trusts strangers' judgments about himself more than the judgment of the self he loves most"
+   ],
+   "answer": 3,
+   "explain": "The paradox is the sharpest single blow at fame in the book: the lover of self outsources the verdict on himself, which no consistent self-lover would do.",
+   "quote": "",
+   "anchor": "Book XII.4",
+   "part": 11
+  },
+  {
+   "q": "Why can the future not disturb a man, Marcus argues, even if the present can?",
+   "choices": [
+    "Because the future is in the gods' hands",
+    "Because if it comes he will meet it with the same reason he is armed with now, and trouble exists only where a judgment is actually being made, in the present",
+    "Because most feared futures never arrive",
+    "Because old men feel less"
+   ],
+   "answer": 1,
+   "explain": "Anxiety borrows trouble from a time when no judgment is occurring. The reason that suffices today is the same instrument he will hold then.",
+   "quote": "",
+   "anchor": "Book XII.7",
+   "part": 11
+  },
+  {
+   "q": "Book XII sets out three possibilities: inflexible necessity, a providential ordering, or a purposeless confusion without a ruler. Why does Marcus work through all three?",
+   "choices": [
+    "Because on every branch the practical conclusion holds: if providence, accept and worship; if necessity, do not vainly resist; if chaos, be glad you carry a guiding reason within the flood",
+    "To refute the Epicureans in formal debate",
+    "To decide which school to endow",
+    "Because the priests demanded a statement of belief"
+   ],
+   "answer": 0,
+   "explain": "It is the fullest form of the fork first tried in Books VI and X: metaphysics may stay undecided because ethics does not have to.",
+   "quote": "",
+   "anchor": "Book XII.14",
+   "part": 11
+  },
+  {
+   "q": "Why is “loss nothing but change” a consolation rather than a threat?",
+   "choices": [
+    "Because lost property is usually recovered",
+    "Because change proves the soul survives",
+    "Because Marcus had lost little in his life",
+    "Because change is what universal nature delights in, and all that she does by it is good in its season; to lose is only to be rearranged by the whole"
+   ],
+   "answer": 3,
+   "explain": "Book IV's maxim that the universe loves change becomes the last word on bereavement: loss is the ordinary metabolism of the one living being.",
+   "quote": "",
+   "anchor": "Book XII.21",
+   "part": 11
+  },
+  {
+   "q": "Why does Marcus remind himself how soon he will have forgotten everything, and everything will have forgotten him?",
+   "choices": [
+    "To argue that writing the Meditations is futile",
+    "To dissolve vexation at contemporaries: both the offence and the offended are moments from oblivion, so the quarrel cannot bear the weight anger puts on it",
+    "Because his memory is failing with age",
+    "To praise the peace of the grave"
+   ],
+   "answer": 1,
+   "explain": "Oblivion, which Book V used against fame, is here used against anger: the whole cast of the offence is about to exit, which sets its true price.",
+   "quote": "",
+   "anchor": "Book XII.26",
+   "part": 11
+  },
+  {
+   "q": "Why should a man think often of the rapidity with which things pass away, substance like a river in constant flow?",
+   "choices": [
+    "Because the thought makes pleasures sweeter",
+    "Because rivers were sacred boundaries of the empire",
+    "Because it loosens the grip on everything he is tempted to clutch: activities cease, bodies dissolve, and the wise man holds the world with an open hand",
+    "To prepare for the Danube floods"
+   ],
+   "answer": 2,
+   "explain": "The river is Heraclitus's image made into a daily exercise, gathering the flux doctrine of Books II, IV and IX into a single habit of thought.",
+   "quote": "",
+   "anchor": "Book XII.27",
+   "part": 11
+  },
+  {
+   "q": "“Everything is opinion, and opinion is in thy power.” Why does Marcus end on this, comparing the mind to a sailor who has rounded the headland?",
+   "choices": [
+    "Because after opinion is withdrawn from externals there is calm, as after the cape there is a smooth sea and an unruffled bay",
+    "Because Monimus the Cynic was a sailor",
+    "Because opinions are the cargo a man should throw overboard in a storm",
+    "Because the book was finished at sea"
+   ],
+   "answer": 0,
+   "explain": "The saying of Monimus, quoted with approval, closes the circle with Book IV.7: take away opinion and the harbour is reached. It is the fitting last doctrine of the book.",
+   "quote": "",
+   "anchor": "Book XII.22",
+   "part": 11
+  },
+  {
+   "q": "Why is the man who is proud of anything except a soul acting according to reason called “much more ridiculous” than other proud men?",
+   "choices": [
+    "Because pride is a military virtue only",
+    "Because the gods hate pride above all",
+    "Because he prides himself on things that are not his, borrowed from the elements and fortune, while the one thing that is his own goes unexamined",
+    "Because Marcus is thinking of a particular courtier"
+   ],
+   "answer": 2,
+   "explain": "It is the estate inventory of XII.3 applied to vanity: boasting in lent goods is the final absurdity the book leaves behind.",
+   "quote": "",
+   "anchor": "Book XII.33",
+   "part": 11
+  }
+ ]
+}
