@@ -1,0 +1,2827 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Vanity, humility, and truth: the first counsels teach thee to follow Christ rather than feed on learning.",
+  "1": "Fewer words and more peace: shun the tumult, use adversity well, resist temptation at its beginning.",
+  "2": "The fathers before us, the morning resolve, solitude and silence, and the medicine of compunction.",
+  "3": "Misery, death, and judgment — and the zealous amendment of life that answers them.",
+  "4": "Book 2 turns inward: the kingdom within, the peaceable man, and loving Jesus above all things.",
+  "5": "Intimate love of Jesus, the lack of all comfort, gratitude for grace, and the royal way of the Cross.",
+  "6": "Book 3 opens as a dialogue: the disciple listens, Christ answers, and love is proved in trial.",
+  "7": "Grace hidden under humility, all things referred to God, and the desires of the heart examined.",
+  "8": "Obedience after Christ's example, all care cast on God, and patience proved by injuries borne.",
+  "9": "Resting in God above all gifts, the four things that bring peace, and prayer against evil thoughts.",
+  "10": "Self-love the great hindrance, detractors, divine help sought late, and self-denial unto liberty.",
+  "11": "God sweet above all things, no security against temptation, and entire resignation for liberty of heart.",
+  "12": "Peace not placed in men, vain knowledge rebuked, confidence under evil words, and the day of eternity.",
+  "13": "Desire of eternal life, the desolate man in God's hands, humble works, and grace refusing earthly things.",
+  "14": "Nature and Grace in their contrary motions, our corruption, and denying ourselves by the Cross.",
+  "15": "Hidden judgments left alone, all trust fixed in God — and Book 4 opens: Christ invites, the disciple trembles.",
+  "16": "The disciple draws near sick to the Healer; often communion; the dignity of the priesthood.",
+  "17": "Examination of conscience, self-oblation after Christ's, offering for all, and communion not lightly omitted.",
+  "18": "Diligent preparation, the devout soul's yearning, devotion got by humility, and necessities laid open.",
+  "19": "The last word of the book: no curious searching into the Sacrament, but simple faith and a sincere life."
+ },
+ "questions": [
+  {
+   "q": "According to the first chapter, what must a man do if he would have true illumination and be delivered from all blindness of heart?",
+   "choices": [
+    "Enter into deep discussion concerning the Holy Trinity",
+    "Seek after and trust in perishable riches",
+    "Imitate the life and character of Christ",
+    "Put his trust in men and created things"
+   ],
+   "answer": 2,
+   "explain": "The book opens with Christ's own words, and makes imitation of His life and character the condition of true illumination.",
+   "quote": "He that followeth me shall not walk in darkness",
+   "anchor": "Book 1, Ch. I",
+   "part": 0
+  },
+  {
+   "q": "Why does Ch. I say that deep discussion concerning the Holy Trinity profits a man nothing if he lacks humility?",
+   "choices": [
+    "Because it is not deep words that make a man holy and upright, but a good life",
+    "Because the Trinity may lawfully be discussed only by bishops",
+    "Because humility makes all discussion of doctrine needless",
+    "Because deep words are forbidden to religious men"
+   ],
+   "answer": 0,
+   "explain": "The chapter argues that holiness comes from a good life, not subtle speech; without humility a man is even displeasing to the Trinity he discusses.",
+   "quote": "What doth it profit thee to enter into deep discussion concerning the Holy Trinity, if thou lack humility",
+   "anchor": "Book 1, Ch. I",
+   "part": 0
+  },
+  {
+   "q": "Which of these does Ch. I NOT call vanity?",
+   "choices": [
+    "To seek after and trust in the riches that shall perish",
+    "To covet honours and lift ourselves on high",
+    "To desire a long life",
+    "To turn the heart from the love of things that are seen to things that are not seen"
+   ],
+   "answer": 3,
+   "explain": "Riches, honours, fleshly desire and long life are all named vanity; turning the heart toward unseen things is the remedy the chapter urges.",
+   "quote": "It is vanity then to seek after, and to trust in, the riches that shall perish",
+   "anchor": "Book 1, Ch. I",
+   "part": 0
+  },
+  {
+   "q": "In Ch. II, 'Of thinking humbly of oneself,' who is pronounced better than the proud philosopher?",
+   "choices": [
+    "A learned man skilled in all questions of the schools",
+    "A lowly peasant who serveth God",
+    "A philosopher who contemplates the courses of the stars",
+    "A man of great knowledge who feareth not God"
+   ],
+   "answer": 1,
+   "explain": "The chapter on humble self-knowledge sets the serving peasant above proud learning that lacks the fear of God.",
+   "quote": "Better of a surety is a lowly peasant who serveth God",
+   "anchor": "Book 1, Ch. II",
+   "part": 0
+  },
+  {
+   "q": "Why does Ch. II warn a learned man not to be lifted up by any skill or knowledge he has?",
+   "choices": [
+    "Because all knowledge is a snare of the devil",
+    "Because learning makes prayer impossible",
+    "Because the greater and more complete his knowledge, the more severely he shall be judged unless he has lived holily",
+    "Because knowledge belongs only to the ancients"
+   ],
+   "answer": 2,
+   "explain": "Knowledge increases accountability: the more a man knows, the stricter the judgment if his life is not holy.",
+   "quote": "The greater and more complete thy knowledge, the more severely shalt thou be judged, unless thou hast lived holily",
+   "anchor": "Book 1, Ch. II",
+   "part": 0
+  },
+  {
+   "q": "In Ch. III, 'Of the knowledge of truth,' from what is the man set free to whom the Eternal Word speaketh?",
+   "choices": [
+    "From all bodily labour",
+    "From the need to read Scripture",
+    "From the judgment of God",
+    "From multiplied questionings"
+   ],
+   "answer": 3,
+   "explain": "Truth teaches by itself, not by figures and transient words; the man taught by the Eternal Word is freed from endless school questions about genus and species.",
+   "quote": "He to whom the Eternal Word speaketh is free from multiplied questionings",
+   "anchor": "Book 1, Ch. III",
+   "part": 0
+  },
+  {
+   "q": "What does Ch. III call 'a surer way to God' than deep speculation?",
+   "choices": [
+    "A lowly knowledge of thyself",
+    "Inquiry into genus and species",
+    "Sight wholly without darkness",
+    "Perfection without imperfection"
+   ],
+   "answer": 0,
+   "explain": "All our sight in this life has some darkness joined to it; lowly self-knowledge is the surer road.",
+   "quote": "A lowly knowledge of thyself is a surer way to God",
+   "anchor": "Book 1, Ch. III",
+   "part": 0
+  },
+  {
+   "q": "What counsel does Ch. IV, 'Of prudence in action,' give about the words of others and our own feelings?",
+   "choices": [
+    "We must believe every word we hear and pass it on",
+    "We must not trust them at once, but cautiously and patiently try whether the matter be of God",
+    "We must be hasty in action though stubborn in opinion",
+    "We must never receive counsel from any man"
+   ],
+   "answer": 1,
+   "explain": "Prudence tests words and feelings before acting, and refuses both haste and stubbornness in our own opinions.",
+   "quote": "We must not trust every word of others or feeling within ourselves, but cautiously and patiently try the matter",
+   "anchor": "Book 1, Ch. IV",
+   "part": 0
+  },
+  {
+   "q": "In Ch. V, what must we look for in Holy Scripture?",
+   "choices": [
+    "Eloquence and fine style",
+    "Curious meanings to dispute about",
+    "Whatever agrees with our own curiosity",
+    "Truth, not cunning of words"
+   ],
+   "answer": 3,
+   "explain": "Scripture is to be read in the spirit in which it was written, seeking profit and truth rather than subtlety of speech.",
+   "quote": "It is Truth which we must look for in Holy Writ, not cunning of words",
+   "anchor": "Book 1, Ch. V",
+   "part": 0
+  },
+  {
+   "q": "According to Ch. VI, when does a man immediately become restless?",
+   "choices": [
+    "When he is poor and lowly of heart",
+    "When he yields his will to God",
+    "When he desireth anything above measure",
+    "When he is despised by other men"
+   ],
+   "answer": 2,
+   "explain": "Inordinate affection is the root of unrest; the proud and avaricious are never at rest, while the poor and lowly of heart abide in peace.",
+   "quote": "Whensoever a man desireth aught above measure, immediately he becometh restless",
+   "anchor": "Book 1, Ch. VI",
+   "part": 0
+  },
+  {
+   "q": "Why does Ch. X urge us to avoid talk concerning worldly things, even when it is innocently undertaken?",
+   "choices": [
+    "Because all speech between brethren is sinful",
+    "Because we are so quickly led captive and defiled by vanity",
+    "Because worldly things may never be mentioned by the devout",
+    "Because silence is imposed by the rule under censure"
+   ],
+   "answer": 1,
+   "explain": "Outward consolation in much talk hinders the inner comfort that comes from God, so the chapter counsels watching and prayer instead.",
+   "quote": "for talk concerning worldly things, though it be innocently undertaken, is a hindrance",
+   "anchor": "Book 1, Ch. X",
+   "part": 1
+  },
+  {
+   "q": "How, according to Ch. XI, may we enjoy abundance of peace?",
+   "choices": [
+    "By correcting the faults of everyone around us",
+    "By withdrawing from the company of all men",
+    "By being well spoken of by the saints",
+    "By refraining from busying ourselves with the sayings and doings of others"
+   ],
+   "answer": 3,
+   "explain": "Peace comes from minding our own charge; the saints were perfect because they mortified themselves from worldly desires rather than prying into others.",
+   "quote": "We may enjoy abundance of peace if we refrain from busying ourselves with the sayings and doings of others",
+   "anchor": "Book 1, Ch. XI",
+   "part": 1
+  },
+  {
+   "q": "What does Ch. XI say would follow 'if each year should see one fault rooted out from us'?",
+   "choices": [
+    "We should go quickly on to perfection",
+    "We should be wholly free from temptation",
+    "We should no longer need diligence",
+    "We should merely return to what we were at the beginning"
+   ],
+   "answer": 0,
+   "explain": "Steady, yearly rooting-out of faults is the chapter's picture of real progress, against our tendency to be worse than at our beginning.",
+   "quote": "If each year should see one fault rooted out from us, we should go quickly on to perfection",
+   "anchor": "Book 1, Ch. XI",
+   "part": 1
+  },
+  {
+   "q": "Why is it good for us, according to Ch. XII, that we sometimes have sorrows and adversities?",
+   "choices": [
+    "They win him the admiration of other men",
+    "They prove that he is among the elect",
+    "They make a man lay to heart that he is only a stranger and sojourner here",
+    "They free him from the duty of trusting God"
+   ],
+   "answer": 2,
+   "explain": "Adversity teaches a man not to put his trust in this world, and to rest wholly upon God rather than seek comfort from men.",
+   "quote": "It is good for us that we sometimes have sorrows and adversities, for they often make a man lay to heart",
+   "anchor": "Book 1, Ch. XII",
+   "part": 1
+  },
+  {
+   "q": "In Ch. XIII's anatomy of temptation, what comes FIRST to the mind?",
+   "choices": [
+    "Strong imagination",
+    "The simple suggestion",
+    "Pleasure",
+    "Assent"
+   ],
+   "answer": 1,
+   "explain": "Temptation enters by stages — suggestion, imagination, pleasure, evil affection, assent — which is why the chapter urges checking the beginnings.",
+   "quote": "For first cometh to the mind the simple suggestion, then the strong imagination, afterwards pleasure, evil affection, assent",
+   "anchor": "Book 1, Ch. XIII",
+   "part": 1
+  },
+  {
+   "q": "Why do temptations 'turn greatly unto our profit,' according to Ch. XIII?",
+   "choices": [
+    "Through them we are humbled, purified, and instructed",
+    "Because they show that we are already perfect",
+    "Because they tear up the root of concupiscence at once",
+    "Because they are sent only to the wicked"
+   ],
+   "answer": 0,
+   "explain": "All the saints passed through many temptations; rightly borne, they humble and purify rather than destroy.",
+   "quote": "temptations turn greatly unto our profit, even though they be great and hard to bear; for through them we are humbled, purified, instructed",
+   "anchor": "Book 1, Ch. XIII",
+   "part": 1
+  },
+  {
+   "q": "What does Ch. XIV say of a man who judges the doings of others?",
+   "choices": [
+    "He fulfils the highest work of charity",
+    "He quickly learns to see with another's eyes",
+    "He rests the more securely on his own reason",
+    "He laboureth in vain, often erreth, and easily falleth into sin"
+   ],
+   "answer": 3,
+   "explain": "Judging ourselves, by contrast, is labour that rarely fails to profit; secret self-seeking is what usually turns our judgments of others aside.",
+   "quote": "In judging others a man laboureth in vain; he often erreth, and easily falleth into sin",
+   "anchor": "Book 1, Ch. XIV",
+   "part": 1
+  },
+  {
+   "q": "According to Ch. XV, 'Of works of charity,' who is it that 'doth much'?",
+   "choices": [
+    "He who giveth the greatest alms",
+    "He who ministereth to his own good first",
+    "He who loveth much",
+    "He whose charity is seen and praised by men"
+   ],
+   "answer": 2,
+   "explain": "The chapter measures works by love: he doth well who serves the common good rather than his own, and true charity seeks God's glory alone.",
+   "quote": "He doth much who loveth much. He doth much who doth well",
+   "anchor": "Book 1, Ch. XV",
+   "part": 1
+  },
+  {
+   "q": "What does Ch. XVI say God has ordained by leaving every man with defects and burdens?",
+   "choices": [
+    "That the strong should correct the weak without mercy",
+    "That we may learn to bear one another's burdens",
+    "That each man is sufficient of himself",
+    "That we should refuse to be corrected ourselves"
+   ],
+   "answer": 1,
+   "explain": "None is without defect or burden, none wise enough for himself alone; mutual forbearance is the design, not irritation at others' faults.",
+   "quote": "that we may learn to bear one another's burdens, because none is without defect, none without a burden",
+   "anchor": "Book 1, Ch. XVI",
+   "part": 1
+  },
+  {
+   "q": "In Ch. XVII, what is it that makes a truly religious man?",
+   "choices": [
+    "The clothing and outward appearance of religion",
+    "A life of ease and trifling talk",
+    "Dwelling in a monastery without labour",
+    "Change of character and entire mortification of the affections"
+   ],
+   "answer": 3,
+   "explain": "Outward habit counts for little; men in community are tried as gold in the furnace, and only inward change makes the religious man.",
+   "quote": "it is change of character and entire mortification of the affections which make a truly religious man",
+   "anchor": "Book 1, Ch. XVII",
+   "part": 1
+  },
+  {
+   "q": "What shall we see, according to Ch. XVIII, when we consider the lively examples of the holy fathers?",
+   "choices": [
+    "How easily perfection is attained in our day",
+    "That our times are more fervent than theirs",
+    "That tribulation is not necessary for holiness",
+    "How little, even as nothing, is all that we do"
+   ],
+   "answer": 3,
+   "explain": "In the fathers shone real perfectness and religion; measured against them, our own works shrink to almost nothing.",
+   "quote": "Consider now the lively examples of the holy fathers, in whom shone forth real perfectness and religion",
+   "anchor": "Book 1, Ch. XVIII",
+   "part": 2
+  },
+  {
+   "q": "How did the holy fathers treat riches, dignities, and honours, according to Ch. XVIII?",
+   "choices": [
+    "They gathered them as signs of God's favour",
+    "They renounced them all",
+    "They used them to win reputation among men",
+    "They laid them up carefully for their old age"
+   ],
+   "answer": 1,
+   "explain": "The same passage says every hour seemed short to them for retirement with God, and the sweetness of contemplation made even bodily refreshment forgotten.",
+   "quote": "They renounced all riches, dignities, honours",
+   "anchor": "Book 1, Ch. XVIII",
+   "part": 2
+  },
+  {
+   "q": "What does Ch. XVIII lament about our own times, in contrast with the beginning of the religious life?",
+   "choices": [
+    "Our excessive rivalry in holiness",
+    "Our over-strict discipline and reverence",
+    "Our coldness and negligence, declining quickly from the former love",
+    "Our excessive devoutness in prayer"
+   ],
+   "answer": 2,
+   "explain": "The first religious burned with devoutness of prayer and strict discipline; the chapter mourns how sloth and lukewarmness now make life a weariness.",
+   "quote": "O the coldness and negligence of our times, that we so quickly decline from the former love",
+   "anchor": "Book 1, Ch. XVIII",
+   "part": 2
+  },
+  {
+   "q": "According to Ch. XIX, on what does the rate of our spiritual progress depend?",
+   "choices": [
+    "On our resolution",
+    "On our natural gifts and temperament",
+    "On the praise of our brethren",
+    "On the number of our exercises"
+   ],
+   "answer": 0,
+   "explain": "If even he who resolves bravely often falls short, much diligence is needed; progress is measured by resolution kept.",
+   "quote": "According to our resolution so is the rate of our progress",
+   "anchor": "Book 1, Ch. XIX",
+   "part": 2
+  },
+  {
+   "q": "What does Ch. XIX direct us to do at least twice in the day, at morning and at evening?",
+   "choices": [
+    "Fast until evening and give alms",
+    "Read aloud the lives of the saints",
+    "Admonish a brother who has faulted",
+    "Examine ourselves, making our resolve in the morning"
+   ],
+   "answer": 3,
+   "explain": "Morning is for resolve and evening for examining how we kept it; the chapter adds that duties not common to all are safest done in secret.",
+   "quote": "and at least twice in the day, at evening and at morning. In the morning make thy resolve",
+   "anchor": "Book 1, Ch. XIX",
+   "part": 2
+  },
+  {
+   "q": "Which saying about company does Ch. XX quote with approval?",
+   "choices": [
+    "\"He who speaks much with men learns much wisdom\"",
+    "\"Solitude is only for hermits and anchorites\"",
+    "\"As oft as I have gone among men, so oft have I returned less a man\"",
+    "\"Silence is the mother of pride\""
+   ],
+   "answer": 2,
+   "explain": "The saying is confirmed by experience after long conversation; hence the chapter's love of solitude and silence.",
+   "quote": "As oft as I have gone among men, so oft have I returned less a man",
+   "anchor": "Book 1, Ch. XX",
+   "part": 2
+  },
+  {
+   "q": "Why does the devout soul go forward 'in silence and quiet,' according to Ch. XX?",
+   "choices": [
+    "Because God hears no prayer that is spoken aloud",
+    "There she learneth the hidden things of the Scriptures and findeth a fountain of tears",
+    "Because speech is forbidden to all religious",
+    "Because men are never to be trusted with words"
+   ],
+   "answer": 1,
+   "explain": "In silence the soul is washed and cleansed by tears and draws nearer to her Creator the further she withdraws from worldly tumults.",
+   "quote": "In silence and quiet the devout soul goeth forward and learneth the hidden things of the Scriptures",
+   "anchor": "Book 1, Ch. XX",
+   "part": 2
+  },
+  {
+   "q": "With what counsel does Ch. XXI, 'Of compunction of heart,' open for a man who would make progress?",
+   "choices": [
+    "Keep thyself in the fear of God, and restrain all thy senses under discipline",
+    "Long to be as free as possible from all discipline",
+    "Busy thyself first with the affairs of others",
+    "Give thyself up to sensible sweetness in prayer"
+   ],
+   "answer": 0,
+   "explain": "Compunction begins with holy fear and discipline of the senses, not with lightness of heart, which the chapter blames for our insensibility to the soul's sorrows.",
+   "quote": "If thou wilt make any progress keep thyself in the fear of God, and long not to be too free",
+   "anchor": "Book 1, Ch. XXI",
+   "part": 2
+  },
+  {
+   "q": "According to Ch. XXI, what would a man do if he thought upon his death more often than upon how long his life should be?",
+   "choices": [
+    "He would fall into despair and neglect his duties",
+    "He would seek out means to live longer",
+    "He would doubtless strive more earnestly to improve",
+    "He would cease from all good works"
+   ],
+   "answer": 2,
+   "explain": "Serious consideration of the pains of hell and purgatory would likewise make a man bear earthly trials more readily and with less fear.",
+   "quote": "If thou thoughtest upon thy death more often than how long thy life should be, thou wouldest doubtless strive more earnestly",
+   "anchor": "Book 1, Ch. XXI",
+   "part": 2
+  },
+  {
+   "q": "In Ch. XIX, what is said of a holy exercise omitted for the sake of an act of piety or brotherly kindness?",
+   "choices": [
+    "It is lost beyond all recovery",
+    "It can easily be taken up afterwards",
+    "It must be performed twice over the next day",
+    "It shows that the resolution was never sincere"
+   ],
+   "answer": 1,
+   "explain": "Charity excuses the omission in a way sloth does not: what is left for a brother's sake can be resumed, but what is tossed aside in disgust is not so easily recovered.",
+   "quote": "If a holy exercise be sometimes omitted for the sake of some act of piety, or of some brotherly kindness,",
+   "anchor": "Book 1, Ch. XIX",
+   "part": 2
+  },
+  {
+   "q": "According to Ch. XXII, why is a man miserable wheresoever he is and whithersoever he turns?",
+   "choices": [
+    "Because he has not turned himself to God",
+    "Because he lacks riches and power",
+    "Because other men prosper more than he",
+    "Because he is still living in this world"
+   ],
+   "answer": 0,
+   "explain": "Disquiet comes from wanting things to happen as we wish rather than as they happen; the remedy is turning to God.",
+   "quote": "Thou art miserable wheresoever thou art, and whithersoever thou turnest, unless thou turn thee to God",
+   "anchor": "Book 1, Ch. XXII",
+   "part": 3
+  },
+  {
+   "q": "What pattern of human frailty does Ch. XXII describe?",
+   "choices": [
+    "Once a man resolves, he never falls back",
+    "The fervent beginning always lasts to the end",
+    "To-day thou confessest thy sins, and to-morrow thou committest again the sins thou didst confess",
+    "Confession once made removes all future sin"
+   ],
+   "answer": 2,
+   "explain": "Now we resolve to be watchful, now we neglect the resolution within the hour — the chapter's picture of our proneness to evil.",
+   "quote": "To-day thou confessest thy sins, and to-morrow thou committest again the sins thou didst confess",
+   "anchor": "Book 1, Ch. XXII",
+   "part": 3
+  },
+  {
+   "q": "What does Ch. XXIII, 'Of meditation upon death,' bid us reflect when it is morning?",
+   "choices": [
+    "That the day will surely prosper us",
+    "That it may be we shall not see the evening",
+    "That our friends will long remember us",
+    "That long life will amend our guilt"
+   ],
+   "answer": 1,
+   "explain": "And at eventide we should not dare to boast of the morrow; always to be prepared is the chapter's rule.",
+   "quote": "When it is morning reflect that it may be thou shalt not see the evening",
+   "anchor": "Book 1, Ch. XXIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Ch. XXIII warn us not to trust friends and kinsfolk, nor put off the work of our salvation?",
+   "choices": [
+    "Because friends are never able to pray for us",
+    "Because kinsfolk are always false at heart",
+    "Because salvation is a small and easy matter",
+    "Because men will forget thee sooner than thou thinkest"
+   ],
+   "answer": 3,
+   "explain": "It is better to provide for oneself now and send good works before one, than to trust in the help of others after death.",
+   "quote": "Trust not thy friends and kinsfolk, nor put off the work of thy salvation to the future, for men will forget thee sooner",
+   "anchor": "Book 1, Ch. XXIII",
+   "part": 3
+  },
+  {
+   "q": "Who is 'happy and wise' in Ch. XXIII?",
+   "choices": [
+    "He who now striveth to be such in life as he would fain be found in death",
+    "He who liveth the longest and amendeth least",
+    "He who is remembered and entreated for after death",
+    "He who keepeth himself free of all labour"
+   ],
+   "answer": 0,
+   "explain": "Perfect contempt of the world, fervent desire of virtue, love of discipline and the labour of penance make a man ready to die happily.",
+   "quote": "Happy and wise is he who now striveth to be such in life as he would fain be found in death",
+   "anchor": "Book 1, Ch. XXIII",
+   "part": 3
+  },
+  {
+   "q": "How is the Judge described at the opening of Ch. XXIV?",
+   "choices": [
+    "A judge who accepteth the excuses of the learned",
+    "A judge who is moved by the gifts of the rich",
+    "A judge who sees outward deeds but not the heart",
+    "A strict judge, from whom nothing is hid, who is not bribed with gifts nor accepteth excuses"
+   ],
+   "answer": 3,
+   "explain": "He will judge justly, by what is true rather than by what men say; hence the chapter urges remembering the end in all we do.",
+   "quote": "remember the end, and how thou wilt stand before a strict judge, from whom nothing is hid",
+   "anchor": "Book 1, Ch. XXIV",
+   "part": 3
+  },
+  {
+   "q": "For what does the patient man, in Ch. XXIV, grieve more when he suffers injuries?",
+   "choices": [
+    "For his own pain and loss of reputation",
+    "For the punishment that awaits himself",
+    "For the other's malice than for his own wrong",
+    "For the interruption of his devotions"
+   ],
+   "answer": 2,
+   "explain": "Even here on earth such patience purifies the soul; the patient man counts it gain to suffer wrongfully for God's sake.",
+   "quote": "When suffering injuries he grieveth more for the other's malice than for his own wrong",
+   "anchor": "Book 1, Ch. XXIV",
+   "part": 3
+  },
+  {
+   "q": "According to Ch. XXIV, what shall the fire of judgment devour?",
+   "choices": [
+    "Thy good works and prayers",
+    "Thy sins",
+    "Learned philosophy",
+    "Contempt of riches patiently kept"
+   ],
+   "answer": 1,
+   "explain": "The more a man spares himself and follows the flesh now, the more fuel he lays up for that fire.",
+   "quote": "What is it which that fire shall devour, save thy sins?",
+   "anchor": "Book 1, Ch. XXIV",
+   "part": 3
+  },
+  {
+   "q": "What does Ch. XXV counsel about good examples we see or hear?",
+   "choices": [
+    "Gather profit from them, and stir thyself to follow them",
+    "Pass them by, for examples are dangerous",
+    "Admire them but never imitate them",
+    "Wait until thou art perfect before following any"
+   ],
+   "answer": 0,
+   "explain": "The final chapter of Book 1 turns doctrine into zeal: wherever good is seen, take it as a spur for one's own soul.",
+   "quote": "Gather some profit to thy soul wherever thou art, and wherever thou seest or hearest good examples, stir thyself to follow them",
+   "anchor": "Book 1, Ch. XXV",
+   "part": 3
+  },
+  {
+   "q": "With what warning about time does Ch. XXV close Book 1?",
+   "choices": [
+    "Lost time can always be recovered in old age",
+    "Virtue is gotten without diligence by the devout",
+    "The time which is lost returneth not; without care and diligence thou shalt never get virtue",
+    "Growing cold is a small and harmless thing"
+   ],
+   "answer": 2,
+   "explain": "If a man begins to grow cold it will go ill with him; earnestness, not lukewarmness, is the note on which the book ends.",
+   "quote": "Remember always thine end, and how the time which is lost returneth not. Without care and diligence thou shalt never get virtue",
+   "anchor": "Book 1, Ch. XXV",
+   "part": 3
+  },
+  {
+   "q": "With what words of the Lord does Book 2 open its teaching on the inward life?",
+   "choices": [
+    "\"My kingdom is not of this world\"",
+    "\"Seek and ye shall find\"",
+    "\"The kingdom of God is within you\"",
+    "\"The kingdom of God cometh by war and conquest\""
+   ],
+   "answer": 2,
+   "explain": "Turning with the whole heart to the Lord and forsaking this miserable world is how the soul finds rest.",
+   "quote": "The kingdom of God is within you",
+   "anchor": "Book 2, Ch. I",
+   "part": 4
+  },
+  {
+   "q": "According to Ch. I of Book 2, how should earthly things be looked upon?",
+   "choices": [
+    "As passing by us, while our habitation is in heaven",
+    "As our true place of rest",
+    "As things to be gathered with all diligence",
+    "As signs of God's anger against us"
+   ],
+   "answer": 0,
+   "explain": "This is not the place of our rest; Christ Himself was despised and rejected when He was in the world.",
+   "quote": "Why dost thou cast thine eyes hither and thither, since this is not the place of thy rest?",
+   "anchor": "Book 2, Ch. I",
+   "part": 4
+  },
+  {
+   "q": "What does Ch. II of Book 2 ('Of lowly submission') bid us make no great account of?",
+   "choices": [
+    "Whether God be with us in our duty",
+    "The state of our own conscience",
+    "The defects we must humble ourselves for",
+    "Who is for thee or against thee"
+   ],
+   "answer": 3,
+   "explain": "Mind only the present duty and that God be with thee; a man who humbles himself for his defects easily pacifies those angered against him.",
+   "quote": "Make no great account who is for thee or against thee, but mind only the present duty",
+   "anchor": "Book 2, Ch. II",
+   "part": 4
+  },
+  {
+   "q": "What must a man do first, according to Ch. III, before he can be a peacemaker towards others?",
+   "choices": [
+    "Become well learned in Scripture",
+    "Keep himself in peace",
+    "Excuse his own deeds skilfully",
+    "Correct the passionate man"
+   ],
+   "answer": 1,
+   "explain": "A peaceable man does more good than a well-learned one; the chapter also rebukes our readiness to excuse ourselves and refuse others' excuses.",
+   "quote": "First keep thyself in peace, and then shalt thou be able to be a peacemaker towards others",
+   "anchor": "Book 2, Ch. III",
+   "part": 4
+  },
+  {
+   "q": "By what two 'wings,' in Ch. IV, is man lifted above earthly things?",
+   "choices": [
+    "Learning and eloquence",
+    "Honour and riches",
+    "Simplicity and purity",
+    "Solitude and fasting alone"
+   ],
+   "answer": 2,
+   "explain": "Simplicity belongs to the intention and purity to the affection; a pure heart sees the very depths of heaven and hell.",
+   "quote": "By two wings is man lifted above earthly things, even by simplicity and purity",
+   "anchor": "Book 2, Ch. IV",
+   "part": 4
+  },
+  {
+   "q": "Why, according to Ch. V ('Of self-esteem' — on attending to oneself), can we not place too little confidence in ourselves?",
+   "choices": [
+    "Because other men are always more trustworthy",
+    "Because confidence belongs only to prelates",
+    "Because self-knowledge is impossible in this life",
+    "Because grace and understanding are often lacking to us, and the little light we have we quickly lose"
+   ],
+   "answer": 3,
+   "explain": "The spiritually-minded man puts care of himself before all cares, and easily keeps silence concerning others.",
+   "quote": "We cannot place too little confidence in ourselves, because grace and understanding are often lacking to us",
+   "anchor": "Book 2, Ch. V",
+   "part": 4
+  },
+  {
+   "q": "What does Ch. V say follows from keeping oneself free from all temporal care?",
+   "choices": [
+    "Thou shalt make great progress",
+    "Thou shalt be praised by all men",
+    "Thou shalt never be tempted again",
+    "Thou shalt gain many worldly goods"
+   ],
+   "answer": 0,
+   "explain": "The converse is also stated: to set a value upon any worldly thing is to fall away lamentably.",
+   "quote": "Then thou shalt make great progress if thou keep thyself free from all temporal care",
+   "anchor": "Book 2, Ch. V",
+   "part": 4
+  },
+  {
+   "q": "What is the glory of a good man, according to Ch. VI?",
+   "choices": [
+    "The praise and witness of other men",
+    "The testimony of a good conscience",
+    "Glory given and received in this world",
+    "Freedom from all tribulation"
+   ],
+   "answer": 1,
+   "explain": "A good conscience bears exceeding much and is joyful even in adversity; a man is none the holier for praise nor the viler for reproach.",
+   "quote": "The testimony of a good conscience is the glory of a good man",
+   "anchor": "Book 2, Ch. VI",
+   "part": 4
+  },
+  {
+   "q": "Why will Jesus, according to Ch. VII, 'be loved alone above all' by the blessed man?",
+   "choices": [
+    "Because other loves are forbidden under sin",
+    "Because friends are commanded to be hated",
+    "Because Jesus is loved only in heaven",
+    "Because all that he loveth must be given up for the Beloved, who alone will be loved above all"
+   ],
+   "answer": 3,
+   "explain": "The chapter warns that looking only on the outward appearance of men deceives us; Christ alone remains faithful when all men fail.",
+   "quote": "He must give up all that he loveth for his Beloved, for Jesus will be loved alone above all",
+   "anchor": "Book 2, Ch. VII",
+   "part": 4
+  },
+  {
+   "q": "What does Ch. VII say of the nature of the Beloved, as a reason for cleaving to Him in life and death?",
+   "choices": [
+    "He is easily entreated by flattery",
+    "He changes with our changing fortunes",
+    "He alone is able to help thee when all men fail thee",
+    "He helps only those who are perfect"
+   ],
+   "answer": 2,
+   "explain": "Commit thyself to His faithfulness: the Beloved is of such a nature that He will not suffer another to rule where He reigns.",
+   "quote": "Cleave thou to Jesus in life and death, and commit thyself unto His faithfulness, who, when all men fail thee,",
+   "anchor": "Book 2, Ch. VII",
+   "part": 4
+  },
+  {
+   "q": "What contrast opens Ch. VIII, 'Of the intimate love of Jesus'?",
+   "choices": [
+    "When men praise us all is well; when they blame us, all is hard",
+    "When Jesus is present all is well and nothing seemeth hard; when He is not present, everything is hard",
+    "When we are healthy all is well; in sickness everything is hard",
+    "When we have many friends all is well; alone, everything is hard"
+   ],
+   "answer": 1,
+   "explain": "To be without Jesus is the nethermost hell, and to be with Jesus is sweet paradise; no enemy can hurt the man with whom Jesus is.",
+   "quote": "When Jesus is present all is well and nothing seemeth hard, but when Jesus is not present everything is hard",
+   "anchor": "Book 2, Ch. VIII",
+   "part": 5
+  },
+  {
+   "q": "For whose sake, according to Ch. VIII, should all others be loved, and for whose sake is Jesus to be loved?",
+   "choices": [
+    "All are to be loved for their own sake, and Jesus for ours",
+    "Friends are to be loved for their usefulness, Jesus for His gifts",
+    "All are to be loved equally in the same manner",
+    "All are to be loved for Jesus' sake, but Jesus for His own"
+   ],
+   "answer": 3,
+   "explain": "Jesus Christ alone is to be specially loved, for He alone is found good and faithful above all friends.",
+   "quote": "Let all be loved for Jesus' sake, but Jesus for His own",
+   "anchor": "Book 2, Ch. VIII",
+   "part": 5
+  },
+  {
+   "q": "What 'very great' thing does Ch. IX, 'Of the lack of all comfort,' set before us?",
+   "choices": [
+    "To be able to bear the loss both of human and divine comfort, for God's sake",
+    "To despise human comfort while divine comfort is present",
+    "To feel fervour at all times without interruption",
+    "To be praised for patience by other men"
+   ],
+   "answer": 0,
+   "explain": "It is no hard thing to despise human comfort when divine is present; the martyr Laurence is the chapter's example of overcoming the love of the world.",
+   "quote": "It is a great thing, yea very great, to be able to bear the loss both of human and divine comfort",
+   "anchor": "Book 2, Ch. IX",
+   "part": 5
+  },
+  {
+   "q": "When spiritual comfort is given by God, how does Ch. IX bid us receive it?",
+   "choices": [
+    "As proof that we shall never be moved",
+    "As a reward we have earned by our merits",
+    "With giving of thanks, knowing it is the gift of God and not our desert",
+    "With greater confidence in our own strength"
+   ],
+   "answer": 2,
+   "explain": "The chapter quotes the man who said in his prosperity 'I shall never be moved,' and learned by withdrawal of favour what he was in himself.",
+   "quote": "When, therefore, spiritual comfort is given by God, receive it with giving of thanks, and know that it is the gift of God,",
+   "anchor": "Book 2, Ch. IX",
+   "part": 5
+  },
+  {
+   "q": "What did even the holiest men experience, according to Ch. IX?",
+   "choices": [
+    "Unbroken consolation from conversion to death",
+    "Sometimes a withdrawal of the divine favour and a lack of fervour; no saint was ever so rapt as never to feel it",
+    "Temptation only at the very end of life",
+    "Comfort in exact measure of their merits"
+   ],
+   "answer": 1,
+   "explain": "Divine comfort is given to make a man stronger to bear adversities, and temptation follows lest he be lifted up by the benefit.",
+   "quote": "I have never found any man so religious and godly, but that he felt sometimes a withdrawal of the divine favour, and lack of fervour",
+   "anchor": "Book 2, Ch. IX",
+   "part": 5
+  },
+  {
+   "q": "With what challenge does Ch. X, 'Of gratitude for the Grace of God,' open?",
+   "choices": [
+    "\"Why seekest thou rest when thou art born to labour?\"",
+    "\"Why fearest thou the cross that leadeth to a kingdom?\"",
+    "\"Why art thou cast down, O my soul?\"",
+    "\"Why seekest thou comfort from creatures?\""
+   ],
+   "answer": 0,
+   "explain": "Prepare thyself for patience more than for comforts, and for bearing the cross more than for joy — that is the chapter's keynote.",
+   "quote": "Why seekest thou rest when thou art born to labour?",
+   "anchor": "Book 2, Ch. X",
+   "part": 5
+  },
+  {
+   "q": "What desire does Ch. X refuse, in speaking of consolation?",
+   "choices": [
+    "\"I desire no consolation that comes through creatures\"",
+    "\"I desire no consolation in this life at all\"",
+    "\"I desire no consolation that others can see\"",
+    "\"I desire no consolation which taketh away from me compunction\""
+   ],
+   "answer": 3,
+   "explain": "Not everything sweet is good, nor everything high holy; the chapter also bids us sit always in the lowest room to be given the highest place.",
+   "quote": "I desire no consolation which taketh away from me compunction, I love no contemplation which leadeth to pride",
+   "anchor": "Book 2, Ch. X",
+   "part": 5
+  },
+  {
+   "q": "What contrast opens Ch. XI, 'Of the fewness of those who love the Cross of Jesus'?",
+   "choices": [
+    "Jesus hath many disciples in adversity, but few in prosperity",
+    "Many seek the Cross, but few find the kingdom",
+    "Jesus hath many lovers of His heavenly kingdom, but few bearers of His Cross",
+    "Many bear the Cross, but few love Jesus at all"
+   ],
+   "answer": 2,
+   "explain": "He finds many companions of His table but few of His abstinence; the truly loving bless Him in tribulation as in the highest consolation.",
+   "quote": "Jesus hath many lovers of His heavenly kingdom, but few bearers of His Cross",
+   "anchor": "Book 2, Ch. XI",
+   "part": 5
+  },
+  {
+   "q": "What does Ch. XI call those who are always seeking consolations?",
+   "choices": [
+    "Perfect, for they seek the Giver in the gift",
+    "Mercenary — they prove they love themselves more than Jesus",
+    "Weak, but excused by their weakness",
+    "Wise, for consolation is the end of religion"
+   ],
+   "answer": 1,
+   "explain": "Pure love of Jesus, unmixed with gain or love of self, blesses Him in anguish of heart as in consolation; such a lover is rarely found.",
+   "quote": "Should not all they be called mercenary who are always seeking consolations?",
+   "anchor": "Book 2, Ch. XI",
+   "part": 5
+  },
+  {
+   "q": "In Ch. XII, 'Of the royal way of the Holy Cross,' what is said to depend upon the Cross?",
+   "choices": [
+    "Only the beginning of the spiritual life",
+    "The consolation of beginners alone",
+    "Nothing, for there are many other ways to peace",
+    "Everything — and everything lieth in dying (to self)"
+   ],
+   "answer": 3,
+   "explain": "There is no other way unto life and true inward peace except the way of the Holy Cross and of daily mortification.",
+   "quote": "Behold everything dependeth upon the Cross, and everything lieth in dying",
+   "anchor": "Book 2, Ch. XII",
+   "part": 5
+  },
+  {
+   "q": "With what resolve does the disciple open Book 3, Ch. I?",
+   "choices": [
+    "\"Speak, Lord, for Thy servant heareth\"",
+    "\"My Son, hear My words, for they are most sweet\"",
+    "\"I will speak unto my Lord, who am but dust and ashes\"",
+    "\"I will hearken what the Lord God shall say within me\""
+   ],
+   "answer": 3,
+   "explain": "The chapter is titled 'Of the inward voice of Christ to the faithful soul'; blessed are the ears that receive the soft whisper of God rather than the tumults of the world. (The words quoted are the Psalmist's, cited in the text.)",
+   "quote": "I will hearken what the Lord God shall say within me",
+   "anchor": "Book 3, Ch. I",
+   "part": 6
+  },
+  {
+   "q": "In Ch. I, who speaks the words, 'I am thy salvation, I am thy peace and thy life'?",
+   "choices": [
+    "The disciple, speaking of himself",
+    "Christ, the Beloved, answering the listening disciple",
+    "Moses, as the disciple wishes him to speak",
+    "The Truth, in the following chapter"
+   ],
+   "answer": 1,
+   "explain": "The voice changes here from the disciple's resolve to the Beloved's reply — the pattern of dialogue that governs all of Book 3.",
+   "quote": "These things saith thy Beloved, \"I am thy salvation, I am thy peace and thy life",
+   "anchor": "Book 3, Ch. I",
+   "part": 6
+  },
+  {
+   "q": "With what words does the disciple begin Ch. II, 'What the truth saith inwardly without noise of words'?",
+   "choices": [
+    "\"I will hearken what the Lord God shall say within me\"",
+    "\"My Son, walk before Me in truth\"",
+    "\"Speak Lord, for thy servant heareth\"",
+    "\"Blessed is the man whom Thou teachest, O Lord\""
+   ],
+   "answer": 2,
+   "explain": "The disciple asks for understanding of God's testimonies, preferring the Lord's own speech to that of Moses or the prophets. (The words are Samuel's, cited in the text.)",
+   "quote": "Speak Lord, for thy servant heareth",
+   "anchor": "Book 3, Ch. II",
+   "part": 6
+  },
+  {
+   "q": "In Ch. II, what is said of men who teach and preach, when God Himself is silent?",
+   "choices": [
+    "They can utter words, but they give not the spirit; they speak beautifully but kindle not the heart",
+    "They give both the letter and the spirit",
+    "They make known the sense of the mysteries",
+    "They speak better than the Eternal Truth"
+   ],
+   "answer": 0,
+   "explain": "Men give us the Scriptures, but God makes known the sense of them; hence the prayer, 'let not Moses speak to me, but Thou, O Lord my God, Eternal Truth.'",
+   "quote": "They can indeed utter words, but they give not the spirit. They speak with exceeding beauty,",
+   "anchor": "Book 3, Ch. II",
+   "part": 6
+  },
+  {
+   "q": "In Ch. III, who speaks first, and with what address?",
+   "choices": [
+    "The disciple speaks first, asking to be taught",
+    "The Truth speaks first, about walking in humility",
+    "The chapter is all prayer, with no voice of Christ",
+    "Christ speaks first: \"My Son, hear My words, for My words are most sweet\""
+   ],
+   "answer": 3,
+   "explain": "Christ's words, He says, are spirit and life, not to be weighed by human sense; the disciple then answers with the prayer, 'Blessed is the man whom Thou teachest, O Lord.'",
+   "quote": "My Son, hear My words, for My words are most sweet, surpassing all the knowledge of the philosophers and wise men of this world",
+   "anchor": "Book 3, Ch. III",
+   "part": 6
+  },
+  {
+   "q": "What contrast does Ch. III draw about men's efforts for earthly and eternal rewards?",
+   "choices": [
+    "Men labour equally for both rewards",
+    "Men refuse small rewards but toil gladly for eternal life",
+    "For a little reward men make a long journey; for eternal life many will scarce lift a foot once from the ground",
+    "Men journey far for eternal life but not for money"
+   ],
+   "answer": 2,
+   "explain": "The verses shame the sloth that grudges a little toil for an unchangeable good, an inestimable reward, and a glory that fadeth not away.",
+   "quote": "For a little reward men make a long journey; for eternal life many will scarce lift a foot once from the ground",
+   "anchor": "Book 3, Ch. III",
+   "part": 6
+  },
+  {
+   "q": "What does Christ command in Ch. IV about His words, and why?",
+   "choices": [
+    "\"Write My words in a book, that all men may read them\"",
+    "\"Write My words in thy heart and consider them diligently,\" for they shall be very needful in time of temptation",
+    "\"Speak My words openly, that thou mayest be praised\"",
+    "\"Forget My words when thou understandest them not\""
+   ],
+   "answer": 1,
+   "explain": "What is not understood in reading will be made clear in the day of visitation — the words stored in the heart serve in temptation.",
+   "quote": "Write My words in thy heart and consider them diligently, for they shall be very needful to thee in time of temptation",
+   "anchor": "Book 3, Ch. III",
+   "part": 6
+  },
+  {
+   "q": "In Ch. IV, 'How we must walk in truth and humility before God,' what does Christ promise the man who walks before Him in truth?",
+   "choices": [
+    "He shall be safe from evil assaults, and the Truth shall deliver him from the wiles of slanderers",
+    "He shall never suffer any sorrow",
+    "He shall be honoured above all other men",
+    "He shall understand all the works of the Most High"
+   ],
+   "answer": 0,
+   "explain": "The disciple answers in the same chapter: 'Lord, it is true as Thou sayest; let it, I pray Thee, be so with me.'",
+   "quote": "My Son! walk before Me in truth, and in the simplicity of thy heart seek Me continually",
+   "anchor": "Book 3, Ch. IV",
+   "part": 6
+  },
+  {
+   "q": "How does Ch. V, 'Of the wonderful power of the Divine Love,' describe what love does with burdens?",
+   "choices": [
+    "Love removeth every burden altogether",
+    "Love maketh burdens heavier but sweeter",
+    "Love alone maketh every heavy burden light, and equaliseth every inequality",
+    "Love beareth burdens only for the perfect"
+   ],
+   "answer": 2,
+   "explain": "The disciple speaks this chapter as praise: love bears the burden and makes it no burden, and will do all things where love is wanting nothing can be done.",
+   "quote": "Love is a great thing, a good above all others, which alone maketh every heavy burden light, and equaliseth every inequality",
+   "anchor": "Book 3, Ch. V",
+   "part": 6
+  },
+  {
+   "q": "In Ch. VI, 'Of the proving of the true lover,' Christ opens with a rebuke. What is it?",
+   "choices": [
+    "\"My Son, thou hast still many things to learn\"",
+    "\"My Son, thou art not yet strong and prudent in thy love\"",
+    "\"My Son, be not curious, nor trouble thyself with vain cares\"",
+    "\"My Son, lose thyself and thou shalt find Me\""
+   ],
+   "answer": 1,
+   "explain": "When the disciple asks 'Wherefore, O my Lord?', Christ explains: for a little opposition he falls away from his undertakings and too eagerly seeks consolation.",
+   "quote": "My Son, thou art not yet strong and prudent in thy love",
+   "anchor": "Book 3, Ch. VI",
+   "part": 6
+  },
+  {
+   "q": "Why, according to Ch. VII, is it 'better and safer' to hide the grace of devotion?",
+   "choices": [
+    "Lifting ourselves up over it, speaking much of it, or valuing it greatly endangers it; humility guards it",
+    "Because devotion is a cause for shame",
+    "Because grace ceases when it is seen by others",
+    "Because the devout must never speak at all"
+   ],
+   "answer": 0,
+   "explain": "Christ speaks this chapter; merits are not reckoned by visions or consolations, but by being rooted in true humility and filled with divine charity.",
+   "quote": "My Son, it is better and safer for thee to hide the grace of devotion, and not to lift thyself up on high",
+   "anchor": "Book 3, Ch. VII",
+   "part": 7
+  },
+  {
+   "q": "What warning does Ch. VII give about security in time of peace?",
+   "choices": [
+    "Peace is the surest sign of perfection",
+    "Security in peace proves humility",
+    "He who in time of peace will be oversecure shall often be found in time of war overdispirited and full of fears",
+    "Wars of temptation come only to beginners"
+   ],
+   "answer": 2,
+   "explain": "The way of man is not in himself; those who follow their own fancies rather than the experience of others come to a dangerous end.",
+   "quote": "He who in time of peace willeth to be oversecure shall be often found in time of war overdispirited and full of fears",
+   "anchor": "Book 3, Ch. VII",
+   "part": 7
+  },
+  {
+   "q": "With what words does the disciple open Ch. VIII, 'Of a low estimation of self in the sight of God'?",
+   "choices": [
+    "\"My Son, I must be thy Supreme and final end\"",
+    "\"I will speak unto my Lord who am but dust and ashes\"",
+    "\"Now will I speak again, O my Lord, and hold not my peace\"",
+    "\"Speak Lord, for thy servant heareth\""
+   ],
+   "answer": 1,
+   "explain": "Here the voice is the disciple's own prayer (the words echo Abraham's, cited in the text): if he counts himself more than dust and ashes, God stands against him and his iniquities testify.",
+   "quote": "I will speak unto my Lord who am but dust and ashes",
+   "anchor": "Book 3, Ch. VIII",
+   "part": 7
+  },
+  {
+   "q": "What does Christ declare in Ch. IX about Himself as our end?",
+   "choices": [
+    "\"I am the reward of them that serve Me\"",
+    "\"I give grace in measure to each man's merit\"",
+    "\"I am to be sought chiefly in consolations\"",
+    "\"I must be thy Supreme and final end, if thou desirest to be truly happy\""
+   ],
+   "answer": 3,
+   "explain": "From this purpose the affection is purified; from God, as from a living fountain, humble and great, poor and rich, draw water alike.",
+   "quote": "My Son, I must be thy Supreme and final end, if thou desirest to be truly happy",
+   "anchor": "Book 3, Ch. IX",
+   "part": 7
+  },
+  {
+   "q": "Who speaks Ch. X, 'That it is sweet to despise the world and to serve God,' and in what temper?",
+   "choices": [
+    "The disciple speaks, breaking silence to praise God's goodness hidden for them that fear Him",
+    "Christ speaks, commanding contempt of the world",
+    "The Truth speaks, teaching humility",
+    "The disciple speaks, complaining of the world's sweetness"
+   ],
+   "answer": 0,
+   "explain": "'Now will I speak again, O my Lord, and hold not my peace' — the chapter is the disciple's thanksgiving: it is great honour and glory to serve God and despise all for His sake.",
+   "quote": "Now will I speak again, O my Lord, and hold not my peace; I will say in the ears of my God, my Lord,",
+   "anchor": "Book 3, Ch. X",
+   "part": 7
+  },
+  {
+   "q": "What paradox does the disciple confess in Ch. X about service?",
+   "choices": [
+    "\"I serve Thee more than Thou canst repay\"",
+    "\"Heaven and earth serve me, not Thee\"",
+    "\"My service is greater than Thy gifts\"",
+    "\"It is Thou who servest me, rather than I Thee\""
+   ],
+   "answer": 3,
+   "explain": "Heaven and earth, made for man's service, stand ready to do daily what God commands — yet God's own service to the soul outruns it all.",
+   "quote": "Behold all things which I have are Thine, and with them I serve Thee. And yet verily it is Thou who servest me,",
+   "anchor": "Book 3, Ch. X",
+   "part": 7
+  },
+  {
+   "q": "In Ch. XI, what does Christ say the disciple still has to learn, when He opens the chapter?",
+   "choices": [
+    "\"Thou art not yet strong and prudent in thy love\"",
+    "\"Thou must give all for all, and be nothing of thine own\"",
+    "\"Thou hast still many things to learn, which thou hast not well learned yet\"",
+    "\"Thou art never secure in this life\""
+   ],
+   "answer": 2,
+   "explain": "The disciple's reply — 'What are they, Lord?' — opens the lesson: to place desire altogether in subjection to God's good pleasure and not to be a lover of oneself.",
+   "quote": "My Son, thou hast still many things to learn, which thou hast not well learned yet",
+   "anchor": "Book 3, Ch. XI",
+   "part": 7
+  },
+  {
+   "q": "What caution does Ch. XI give about a desire we have conceived?",
+   "choices": [
+    "Pursue every strong desire, for its strength proves it is from God",
+    "Beware of striving too earnestly after it without taking counsel of God, lest it repent thee afterwards",
+    "Desires are never to be examined at all",
+    "A desire once conceived must never be abandoned"
+   ],
+   "answer": 1,
+   "explain": "Desires often excite and urge us while the end is hidden; the heart's desires are to be examined and governed, sometimes even with violence against the sensual appetite.",
+   "quote": "Beware, therefore, lest thou strive too earnestly after some desire which thou hast conceived, without taking counsel of Me",
+   "anchor": "Book 3, Ch. XI",
+   "part": 7
+  },
+  {
+   "q": "Who opens Ch. XII, and with what admission?",
+   "choices": [
+    "The disciple opens it, confessing that patience is very necessary to him, for many things in this life fall out contrary",
+    "Christ opens it, promising a peace without trials",
+    "The disciple opens it, asking why the wicked prosper",
+    "Christ opens it, rebuking the disciple's impatience"
+   ],
+   "answer": 0,
+   "explain": "Christ answers that He wills not a peace without trials, but that the disciple judge himself to have found peace precisely in enduring many adversities.",
+   "quote": "O Lord God, I see that patience is very necessary unto me; for many things in this life fall out contrary",
+   "anchor": "Book 3, Ch. XII",
+   "part": 7
+  },
+  {
+   "q": "In Ch. XII, where does Christ say true delight and abundant comfort from Him are to be found?",
+   "choices": [
+    "In the prosperity of the rich in this world",
+    "In following our own wills like the worldly",
+    "In the contempt of all worldly things and in the cutting off of all base pleasures",
+    "In smoke-like delights that pass away"
+   ],
+   "answer": 2,
+   "explain": "The worldly rich pass away like smoke; comfort is found not by sharing their delights but by contempt of the world.",
+   "quote": "For if thou wilt truly find delight, and be abundantly comforted of Me, behold in the contempt of all worldly things",
+   "anchor": "Book 3, Ch. XII",
+   "part": 7
+  },
+  {
+   "q": "What does Christ say, in Ch. XIII, of the man who strives to withdraw himself from obedience?",
+   "choices": [
+    "He gaineth liberty and greater grace",
+    "He followeth the example of Christ most closely",
+    "He withdraweth himself also from grace, and he who seeketh private advantages loseth those which are common",
+    "He shall be praised for his prudence"
+   ],
+   "answer": 2,
+   "explain": "Christ, the Almighty and Most High, submitted Himself to man for God's sake; the disciple is bid to be trodden on as the dust of the street rather than let pride live in him.",
+   "quote": "My Son, he who striveth to withdraw himself from obedience, withdraweth himself also from grace",
+   "anchor": "Book 3, Ch. XIII",
+   "part": 8
+  },
+  {
+   "q": "Who speaks Ch. XIV, on the hidden judgments of God, and in what state?",
+   "choices": [
+    "The disciple speaks, his bones shaken with fear and trembling as he stands astonished",
+    "Christ speaks, explaining each judgment in turn",
+    "The disciple speaks, demanding why the wicked prosper",
+    "Christ speaks, forbidding all thought of judgment"
+   ],
+   "answer": 0,
+   "explain": "This chapter is the disciple's own meditation: there is no holiness if God withdraws His hand, and the clay must not boast against Him that fashioned it.",
+   "quote": "Thou sendest forth Thy judgments against me, O Lord, and shakest all my bones with fear and trembling",
+   "anchor": "Book 3, Ch. XIV",
+   "part": 8
+  },
+  {
+   "q": "What form of words does Christ, in Ch. XV, teach the disciple to use in every matter he desires?",
+   "choices": [
+    "\"Lord, give me this, for I have deserved it\"",
+    "\"Lord, let my will be done speedily\"",
+    "\"Lord, I ask nothing, for desire is evil\"",
+    "\"Lord, if it please Thee, let this come to pass; Lord, if this shall be for Thine honour, let it be done in Thy Name\""
+   ],
+   "answer": 3,
+   "explain": "Every desire is to be sought with the fear of God and humility of heart, and above all with entire resignation of ourselves to God's will.",
+   "quote": "My Son, speak thou thus in every matter, 'Lord, if it please Thee, let this come to pass",
+   "anchor": "Book 3, Ch. XV",
+   "part": 8
+  },
+  {
+   "q": "In the prayer of Ch. XV, what does the disciple ask to be granted above all things he can desire?",
+   "choices": [
+    "To be honoured among men for God's sake",
+    "To rest in God alone",
+    "To understand all mysteries",
+    "To be freed from all suffering at once"
+   ],
+   "answer": 1,
+   "explain": "The prayer asks for grace to be with him, work in him, and persevere with him to the end — and to love being despised and unknown in this world for God's sake.",
+   "quote": "Grant unto me, above all things that I can desire, to rest in Thee",
+   "anchor": "Book 3, Ch. XV",
+   "part": 8
+  },
+  {
+   "q": "Where, according to Ch. XVI, is true solace to be sought?",
+   "choices": [
+    "In having all the solaces of this world together",
+    "In the company of devout friends",
+    "Not here, but hereafter — in God alone",
+    "In freedom from every care"
+   ],
+   "answer": 2,
+   "explain": "Even possessing all created good things could not make a man blessed; all his blessedness and felicity lie in God who created all.",
+   "quote": "Whatsoever I am able to desire or to think of for my solace, I look for it not here, but hereafter",
+   "anchor": "Book 3, Ch. XVI",
+   "part": 8
+  },
+  {
+   "q": "In Ch. XVII, what does Christ say about His own care for the disciple, by contrast with the disciple's care for himself?",
+   "choices": [
+    "\"Thou thinkest as a man\" is praise of human judgment",
+    "A man must take all care upon himself alone",
+    "Care for oneself is forbidden entirely",
+    "\"I know what is expedient for thee\" — God's care is greater than all the care a man can take for himself"
+   ],
+   "answer": 3,
+   "explain": "The disciple answers: he stands too insecurely who does not cast all his care wholly upon God; then Christ requires readiness alike for suffering or rejoicing.",
+   "quote": "My Son, suffer me to do with thee what I will; I know what is expedient for thee",
+   "anchor": "Book 3, Ch. XVII",
+   "part": 8
+  },
+  {
+   "q": "Why did Christ, according to Ch. XVIII, take upon Him our miseries?",
+   "choices": [
+    "Not of necessity, but drawn by love, that we might learn patience and bear temporal miseries without fainting",
+    "Of necessity, being compelled by the Father against His will",
+    "To show that suffering is an evil to be escaped",
+    "To earn heaven by His own merits"
+   ],
+   "answer": 0,
+   "explain": "The disciple answers that since Christ was patient in His life, fulfilling the Father's commandment, the miserable sinner should patiently bear his own measure.",
+   "quote": "My Son! I came down from heaven for thy salvation; I took upon Me thy miseries not of necessity, but drawn by love",
+   "anchor": "Book 3, Ch. XVIII",
+   "part": 8
+  },
+  {
+   "q": "In Ch. XIX, how does Christ correct the complaining disciple?",
+   "choices": [
+    "\"Complain more, for thy suffering is the greatest of all\"",
+    "\"Cease to complain; consider My suffering and that of My saints. Thou hast not yet resisted unto blood\"",
+    "\"Thou sufferest more than I and My saints together\"",
+    "\"Patience is not required of the weak\""
+   ],
+   "answer": 1,
+   "explain": "The truly patient man, the chapter adds, does not choose by what man or in what manner he will suffer; without striving there is no crown of patience.",
+   "quote": "What sayest thou, My Son? Cease to complain; consider My suffering and that of My saints. Thou hast not yet resisted unto blood",
+   "anchor": "Book 3, Ch. XIX",
+   "part": 8
+  },
+  {
+   "q": "Who is NOT truly patient, according to Ch. XIX?",
+   "choices": [
+    "He who suffers silently under any hand",
+    "He who is ready for the fight to win the victory",
+    "He who makes possible by grace what is impossible by nature",
+    "He who will only suffer as far as seemeth right to himself, and from whom he pleaseth"
+   ],
+   "answer": 3,
+   "explain": "Patience on our own terms is not patience; the chapter ends with the disciple's prayer that grace make possible what nature cannot bear.",
+   "quote": "He is not truly patient who will only suffer as far as seemeth right to himself and from whom he pleaseth",
+   "anchor": "Book 3, Ch. XIX",
+   "part": 8
+  },
+  {
+   "q": "With what confession does the disciple open Ch. XX?",
+   "choices": [
+    "\"My Son, thou hast not yet resisted unto blood\"",
+    "\"I am Thy servant; give me understanding\"",
+    "\"I will confess to Thee, Lord, my infirmity\" — it is often a small thing which casts him down and makes him sad",
+    "\"Blessed is the man whom Thou teachest, O Lord\""
+   ],
+   "answer": 2,
+   "explain": "The chapter is the disciple's own voice throughout: resolutions made and broken, and the plea that God look upon the labour and sorrow of His servant.",
+   "quote": "I will confess to Thee, Lord, my infirmity. It is often a small thing which casteth me down",
+   "anchor": "Book 3, Ch. XX",
+   "part": 8
+  },
+  {
+   "q": "Who speaks the opening of Ch. XXI, and what does he ask?",
+   "choices": [
+    "Christ speaks, promising rest without calling",
+    "The disciple speaks, asking that his soul rest always in the Lord above all things and in all things",
+    "The disciple speaks, asking for many gifts",
+    "Christ speaks, rebuking the soul's restlessness"
+   ],
+   "answer": 1,
+   "explain": "God is best above all things, the All-sufficient and the Fulness of all things; in the same chapter Christ answers the soul's longing: 'Behold, here I am! Behold, I come to thee, for thou didst call Me.'",
+   "quote": "Above all things and in all things thou shalt rest alway in the Lord, O my soul,",
+   "anchor": "Book 3, Ch. XXI",
+   "part": 9
+  },
+  {
+   "q": "In Ch. XXII, how are all the things we possess — inward and outward, natural and supernatural — described?",
+   "choices": [
+    "As our own earnings and deserts",
+    "As burdens to be refused",
+    "As signs distinguishing the elect from others",
+    "As God's benefits and good gifts, given to all, proving His goodness, fatherly care, and deep love"
+   ],
+   "answer": 3,
+   "explain": "The man who received fewer gifts should not envy the richer, but praise God, who reckons it a great benefit not to have many things whence outward praise may come.",
+   "quote": "All things which we have in the soul and in the body, and whatsoever things we possess, whether outwardly or inwardly, naturally or supernaturally,",
+   "anchor": "Book 3, Ch. XXII",
+   "part": 9
+  },
+  {
+   "q": "Christ teaches 'the way of peace and of true liberty' in Ch. XXIII. Which of these is NOT one of its four counsels as quoted here?",
+   "choices": [
+    "Seek always the highest place, and to be honoured by all",
+    "Strive to do another's will rather than thine own",
+    "Choose always to have less rather than more",
+    "Seek always after the lowest place, and to be subject to all"
+   ],
+   "answer": 0,
+   "explain": "The disciple marvels that so short a discourse contains so much perfection — short in words but full of meaning and abundant in fruit.",
+   "quote": "Strive, My Son, to do another's will rather than thine own. Choose always to have less rather than more",
+   "anchor": "Book 3, Ch. XXIII",
+   "part": 9
+  },
+  {
+   "q": "In the Prayer against Evil Thoughts (Ch. XXIII), what does Christ promise in answer?",
+   "choices": [
+    "\"I will take away all thoughts for ever\"",
+    "\"I will give thee a sign in the heavens\"",
+    "\"I will go before thee, and make the crooked places straight\" — He will open the prison doors",
+    "\"I will smite thy enemies before thy face\""
+   ],
+   "answer": 2,
+   "explain": "The disciple's hope and only comfort is to fly to God in all tribulation; the prayer for enlightenment of the mind follows in the same chapter.",
+   "quote": "will go before thee, and make the crooked places straight",
+   "anchor": "Book 3, Ch. XXIII",
+   "part": 9
+  },
+  {
+   "q": "In Ch. XXIV, 'Of avoiding curious inquiry into the life of another,' what question does Christ put to the disciple?",
+   "choices": [
+    "\"What are they, Lord?\"",
+    "\"What is that to thee? Follow thou Me\"",
+    "\"Where is thy faith?\"",
+    "\"Who art thou, that thou shouldst be afraid of a man?\""
+   ],
+   "answer": 1,
+   "explain": "Trouble about a great name's shadow, the friendship of many, or men's love toward us begets distraction and darkness of heart.",
+   "quote": "My Son, be not curious, nor trouble thyself with vain cares. What is that to thee? Follow thou Me",
+   "anchor": "Book 3, Ch. XXIV",
+   "part": 9
+  },
+  {
+   "q": "In Ch. XXV, Christ says all men desire peace. Why do not all attain it?",
+   "choices": [
+    "Because all do not care for the things that belong to true peace, nor seek to please God alone",
+    "Because peace is given only to a few chosen souls",
+    "Because the world gives peace to the wicked only",
+    "Because peace cannot be had in this life at all"
+   ],
+   "answer": 0,
+   "explain": "The disciple asks, 'What then shall I do, Lord?' and is told to direct all his purpose to pleasing God alone and seeking nothing out of Him.",
+   "quote": "My Son, I have said, Peace I leave with you, My peace I give unto you, not as the world giveth give I unto you",
+   "anchor": "Book 3, Ch. XXV",
+   "part": 9
+  },
+  {
+   "q": "According to Ch. XXV, wherein does firm peace chiefly consist, as the dialogue unfolds?",
+   "choices": [
+    "In having many friends and a great name",
+    "In freedom from every outward trial",
+    "In being thought well of by all men",
+    "In offering oneself with the whole heart to the Divine Will, seeking not one's own things, great or small, temporal or eternal"
+   ],
+   "answer": 3,
+   "explain": "The exchange runs by question and answer — 'What then shall I do, Lord?' 'In what then, Lord?' — until the whole secret is laid in self-offering.",
+   "quote": "In offering thyself with all thy heart to the Divine Will, in not seeking the things which are thine own",
+   "anchor": "Book 3, Ch. XXV",
+   "part": 9
+  },
+  {
+   "q": "Who speaks Ch. XXVI, on the free spirit, and what does he call the perfect man's work?",
+   "choices": [
+    "Christ speaks: to be entangled in many cares is perfection",
+    "The disciple speaks: to read frequently rather than pray humbly",
+    "The disciple speaks: never to slacken the mind from attention to heavenly things, and among many cares to pass along as without care",
+    "Christ speaks: to seek fleshly consolation often"
+   ],
+   "answer": 2,
+   "explain": "The chapter's title says humble prayer deserves this exaltation more than frequent reading; the disciple begs to be preserved from the cares of this life.",
+   "quote": "Lord, this is the work of a perfect man, never to slacken his mind from attention to heavenly things",
+   "anchor": "Book 3, Ch. XXVI",
+   "part": 9
+  },
+  {
+   "q": "In Ch. XXVI, what does the disciple ask God to do with all his fleshly consolation?",
+   "choices": [
+    "Increase it, that he may serve with joy",
+    "Turn it into bitterness, since it draws him away from the love of eternal things",
+    "Hide it from the eyes of other men",
+    "Divide it among his brethren"
+   ],
+   "answer": 1,
+   "explain": "Food, drink, and clothing are named burdensome to the devout spirit; the prayer asks to use such necessities soberly rather than be taken captive by them.",
+   "quote": "O my God, sweetness unspeakable, turn into bitterness all my fleshly consolation, which draweth me away from the love of eternal things",
+   "anchor": "Book 3, Ch. XXVI",
+   "part": 9
+  },
+  {
+   "q": "How does Ch. XXI present Christ's coming to the soul, after the disciple's long longing?",
+   "choices": [
+    "Christ comes only after the soul has ceased to desire Him",
+    "Christ comes when the soul has many gifts to offer",
+    "Christ delays until the soul is perfect",
+    "Christ comes because the soul called: her tears, longing, humbleness and contrition of heart inclined and bound Him"
+   ],
+   "answer": 3,
+   "explain": "The disciple answers that God first moved him to seek; the chapter rests the soul in God above all goods and gifts, not in the gifts themselves.",
+   "quote": "Behold, here I am! Behold, I come to thee, for thou didst call Me. Thy tears and the longing of thy soul",
+   "anchor": "Book 3, Ch. XXI",
+   "part": 9
+  },
+  {
+   "q": "What does Christ, in Ch. XXVII, call more hurtful to the disciple than anything in the world?",
+   "choices": [
+    "The tongues of detractors",
+    "The instability of the heart",
+    "The desire of contemplation",
+    "The love of thyself"
+   ],
+   "answer": 3,
+   "explain": "'Thou must give all for all, and be nothing of thine own' — each thing binds a man according to the love with which he clings to it.",
+   "quote": "My Son, thou must give all for all, and be nothing of thine own.",
+   "anchor": "Book 3, Ch. XXVII",
+   "part": 10
+  },
+  {
+   "q": "According to Ch. XXVII, wherein does true advantage NOT lie?",
+   "choices": [
+    "In standing by God's good pleasure",
+    "In gaining or multiplying this thing or that, but in despising it and cutting it by the root out of the heart",
+    "In suffering loss with patience",
+    "In seeking what is acceptable and honourable to God"
+   ],
+   "answer": 1,
+   "explain": "Christ presses the point with questions: 'Why art thou consumed with vain sorrow? Why art thou wearied with superfluous cares?'",
+   "quote": "Therefore it is not gaining or multiplying of this thing or that which advantageth thee,",
+   "anchor": "Book 3, Ch. XXVII",
+   "part": 10
+  },
+  {
+   "q": "In Ch. XXIX, 'Against the tongues of detractors,' what ought the disciple to think when men think ill of him and say what he is unwilling to hear?",
+   "choices": [
+    "He ought to answer every report in kind",
+    "He ought to make his peace depend on men's words",
+    "He ought to think worse of himself, and to believe no man weaker than himself",
+    "He ought to judge himself by the best report of him"
+   ],
+   "answer": 2,
+   "explain": "True peace and joy are not found in men's judgments; whether they judge well or ill, a man is not therefore any other than himself.",
+   "quote": "My Son, take it not sadly to heart, if any think ill of thee, and say of thee what thou art unwilling to hear",
+   "anchor": "Book 3, Ch. XXIX",
+   "part": 10
+  },
+  {
+   "q": "Who speaks Ch. XXX, 'How when tribulation cometh we must call upon and bless God,' and with what words does he begin?",
+   "choices": [
+    "The disciple: \"Blessed be thy name, O Lord, for evermore, who hast willed this temptation and trouble to come upon me\"",
+    "Christ: \"I the Lord am a stronghold in the day of trouble\"",
+    "The disciple: \"I have sinned, Lord, I have sinned\"",
+    "Christ: \"Stand fast and with perseverance\""
+   ],
+   "answer": 0,
+   "explain": "He cannot escape the trouble, so he flees to God; 'Lord, Thy will be done' is his answer, owning he has deserved to be troubled and weighed down.",
+   "quote": "Blessed be thy name, O Lord, for evermore, who hast willed this temptation and trouble to come upon me",
+   "anchor": "Book 3, Ch. XXX",
+   "part": 10
+  },
+  {
+   "q": "In Ch. XXXI, what does Christ name as the chief hindrance to heavenly consolation?",
+   "choices": [
+    "That thou prayest too often and too earnestly",
+    "That thou lackest learning to pray well",
+    "That thou art too confident of obtaining grace",
+    "That thou too slowly betakest thyself unto prayer, seeking first many comforts elsewhere"
+   ],
+   "answer": 3,
+   "explain": "'I the Lord am a stronghold in the day of trouble' — but the disciple turns to prayer last, after other comforts have failed.",
+   "quote": "This it is which chiefly hindereth heavenly consolation, that thou too slowly betakest thyself unto prayer",
+   "anchor": "Book 3, Ch. XXXI",
+   "part": 10
+  },
+  {
+   "q": "What does Christ say, in Ch. XXXI, of tribulation sent or consolation withdrawn for a time?",
+   "choices": [
+    "It is a sign that grace is lost beyond recovery",
+    "It means thy faith has wholly failed",
+    "Think not thyself totally abandoned; this is the way to the Kingdom of Heaven",
+    "It is given only to the imperfect as punishment"
+   ],
+   "answer": 2,
+   "explain": "When God takes away, He has not taken what is thine, for every good and perfect gift is from Him; rightly considered, adversity should bring rejoicing and thanks.",
+   "quote": "Think not thyself totally abandoned, although for the time I have sent to thee some tribulation, or have even withdrawn some cherished consolation",
+   "anchor": "Book 3, Ch. XXXI",
+   "part": 10
+  },
+  {
+   "q": "Who speaks Ch. XXXII, 'Of the neglect of every creature, that the Creator may be found,' and what does he still need?",
+   "choices": [
+    "Christ: he needs to flee all contemplation",
+    "The disciple: he still needs more grace, that neither man nor any creature may hinder him",
+    "The disciple: he needs more creatures to comfort him",
+    "Christ: he needs to demand how much others have done"
+   ],
+   "answer": 1,
+   "explain": "A great impediment, he confesses, is resting in outward signs rather than striving to practice what contemplation requires.",
+   "quote": "O Lord, I still need more grace, if I would arrive where neither man nor any other creature may hinder me",
+   "anchor": "Book 3, Ch. XXXII",
+   "part": 10
+  },
+  {
+   "q": "What does Christ declare, in Ch. XXXIII ('Of self-denial'), about possessing perfect liberty?",
+   "choices": [
+    "\"Thou canst not possess perfect liberty unless thou altogether deny thyself\"",
+    "\"Liberty is the reward of riches well used\"",
+    "\"Perfect liberty is the work of a single day\"",
+    "\"Liberty comes when all men praise thee\""
+   ],
+   "answer": 0,
+   "explain": "The self-lovers and possessors of riches are enslaved and shut out from heavenly liberty; the disciple answers that this is 'not the work of a day, nor children's play.'",
+   "quote": "My Son, thou canst not possess perfect liberty unless thou altogether deny thyself",
+   "anchor": "Book 3, Ch. XXXIII",
+   "part": 10
+  },
+  {
+   "q": "In Ch. XXXIII, how does Christ describe the wisdom of the world that must be bought in exchange?",
+   "choices": [
+    "He must sell all learning for gold",
+    "He must exchange great things for greater in men's esteem",
+    "He must buy vile things with those costly and great in the esteem of men, for the way of perfection seems wonderfully vile and small",
+    "He must buy honour with humility's appearance"
+   ],
+   "answer": 2,
+   "explain": "The disciple is not to be cast down at hearing the way of the perfect, but provoked to higher things, sighing toward perfection.",
+   "quote": "I tell thee that thou must buy vile things with those which are costly and great in the esteem of men",
+   "anchor": "Book 3, Ch. XXXIII",
+   "part": 10
+  },
+  {
+   "q": "With what warning does Christ open the last chapter of this part, Ch. XXXIII in the text's numbering on instability of heart?",
+   "choices": [
+    "\"Trust thy feeling, for it never changes\"",
+    "\"Trust not thy feeling, for that which is now will be quickly changed into somewhat else\"",
+    "\"Feelings are the surest guide to God\"",
+    "\"Change is found only in beginners\""
+   ],
+   "answer": 1,
+   "explain": "As long as a man lives he is subject to change against his will; steadfastness comes as the eye of intention is the more pure.",
+   "quote": "My Son, trust not thy feeling, for that which is now will be quickly changed into somewhat else",
+   "anchor": "Book 3, Ch. XXXIII",
+   "part": 10
+  },
+  {
+   "q": "Who speaks Ch. XXXIV, and with what exclamation does he begin?",
+   "choices": [
+    "The disciple: \"Behold, God is mine, and all things are mine!\"",
+    "Christ: \"Thou art never secure in this life\"",
+    "The disciple: \"Lord, what is man, that Thou art mindful of him?\"",
+    "Christ: \"Lose thyself and thou shalt find Me\""
+   ],
+   "answer": 0,
+   "explain": "To him who tastes God, nothing can be distasteful; the worldly wise, who taste not, find no true joy in anything.",
+   "quote": "Behold, God is mine, and all things are mine! What will I more, and what more happy thing can I desire?",
+   "anchor": "Book 3, Ch. XXXIV",
+   "part": 11
+  },
+  {
+   "q": "What does Christ warn in Ch. XXXV, 'That there is no security against temptation in this life'?",
+   "choices": [
+    "\"After conversion thou art secure for ever\"",
+    "\"Temptation ceases for the devout in old age\"",
+    "\"Thou art never secure in this life\"; spiritual armour is always needful, for we dwell among foes",
+    "\"Rest much in this life, and patience little\""
+   ],
+   "answer": 2,
+   "explain": "If we seek rest in this life, how shall we attain the rest eternal? The saints had not consolations at will, but manifold griefs and divers temptations.",
+   "quote": "My Son, thou art never secure in this life, but thy spiritual armour will always be needful for thee as long as thou livest",
+   "anchor": "Book 3, Ch. XXXV",
+   "part": 11
+  },
+  {
+   "q": "In Ch. XXXVI, 'Against vain judgments of men,' where does Christ bid the disciple anchor his soul?",
+   "choices": [
+    "Upon the good opinion of the multitude",
+    "Firmly upon God, fearing not man's judgment when conscience pronounces him pious and innocent",
+    "Upon avoiding all suffering for righteousness",
+    "Upon the praise of those he has helped"
+   ],
+   "answer": 1,
+   "explain": "Even the man who laboured abundantly for others' salvation could not avoid being judged and despised; 'Who art thou, that thou shouldst be afraid of a man that shall die?'",
+   "quote": "My Son, anchor thy soul firmly upon God, and fear not man's judgment, when conscience pronounceth thee pious and innocent",
+   "anchor": "Book 3, Ch. XXXVI",
+   "part": 11
+  },
+  {
+   "q": "With what saying does Christ open Ch. XXXVII, on resignation of self?",
+   "choices": [
+    "\"Give thyself up, and thou shalt lose thy peace\"",
+    "\"Keep somewhat back, that thou mayest be safe\"",
+    "\"Resign thyself once, and it sufficeth\"",
+    "\"Lose thyself and thou shalt find Me\""
+   ],
+   "answer": 3,
+   "explain": "Standing without all choosing and self-will, a man is ever a gainer; more grace is added when he is found naked in all things.",
+   "quote": "My Son, lose thyself and thou shalt find Me. Stand still without all choosing and all thought of self,",
+   "anchor": "Book 3, Ch. XXXVII",
+   "part": 11
+  },
+  {
+   "q": "The disciple asks, 'How often shall I resign myself, and in what things shall I lose myself?' What is Christ's answer in Ch. XXXVII?",
+   "choices": [
+    "\"Always; every hour: in that which is little, and in that which is great\" — with no exception",
+    "\"Once, at thy conversion, and in great things only\"",
+    "\"Twice daily, at morning and evening\"",
+    "\"Whenever thou feelest devotion\""
+   ],
+   "answer": 0,
+   "explain": "Some resign themselves with reservations, not fully trusting God; the whole chapter presses toward 'Give all for all; demand nothing.'",
+   "quote": "Always; every hour: in that which is little, and in that which is great. I make no exception",
+   "anchor": "Book 3, Ch. XXXVII",
+   "part": 11
+  },
+  {
+   "q": "In Ch. XXXVIII, on government in external things, what must the disciple diligently endeavour?",
+   "choices": [
+    "That outward appearances always favour him",
+    "That he judge all things by the fleshly sense",
+    "That he avoid all outward occupation",
+    "That in every place and outward action he may be free within, and have power over himself"
+   ],
+   "answer": 3,
+   "explain": "Freedom within, while judging nothing merely by what is seen and heard, is the government the chapter teaches, with recourse to God in every danger.",
+   "quote": "My Son, for this thou must diligently make thy endeavour, that in every place and outward action or occupation thou mayest be free within",
+   "anchor": "Book 3, Ch. XXXVIII",
+   "part": 11
+  },
+  {
+   "q": "Who speaks the opening of Ch. XXXIX, and what does he commit to God?",
+   "choices": [
+    "The disciple opens it, committing his plans and asking they be prospered",
+    "Christ opens it, promising immediate deliverance",
+    "Christ opens it: \"Always commit thy cause to Me; I will dispose it aright in due time\"",
+    "The disciple opens it, resolving to strive more vehemently"
+   ],
+   "answer": 2,
+   "explain": "The disciple freely commits all things, confessing his planning profits little; a man often strives vehemently for what he desires and, having obtained it, becomes of another mind.",
+   "quote": "My Son, always commit thy cause to Me; I will dispose it aright in due time. Wait for My arrangement of it,",
+   "anchor": "Book 3, Ch. XXXIX",
+   "part": 11
+  },
+  {
+   "q": "Where, according to Ch. XXXIX, does the true progress of man lie?",
+   "choices": [
+    "In obtaining what he vehemently desires",
+    "In self-denial — a man who denieth himself is free and safe",
+    "In multiplying outward works",
+    "In the praise of the old enemy's victims"
+   ],
+   "answer": 1,
+   "explain": "The old enemy, opposer of all good, ceases not from tempting; self-denial is set against his assaults as man's true progress.",
+   "quote": "The true progress of man lieth in self-denial, and a man who denieth himself is free and safe",
+   "anchor": "Book 3, Ch. XXXIX",
+   "part": 11
+  },
+  {
+   "q": "Who speaks Ch. XL, 'That man hath no good in himself,' and what question opens it?",
+   "choices": [
+    "The disciple: \"Lord, what is man that Thou art mindful of him, or the son of man that Thou visitest him?\"",
+    "Christ: \"What hath man deserved, that I should favour him?\"",
+    "The disciple: \"Behold, God is mine, and all things are mine!\"",
+    "Christ: \"Make it no matter of thine, if others be honoured\""
+   ],
+   "answer": 0,
+   "explain": "He is vanity and nothing in God's sight, inconstant and weak; true glory lies in glorying in God and not in self.",
+   "quote": "Lord, what is man that Thou art mindful of him, or the son of man that Thou visitest him?",
+   "anchor": "Book 3, Ch. XL",
+   "part": 11
+  },
+  {
+   "q": "In Ch. XLI, 'Of contempt of all temporal honour,' what does Christ bid the disciple do when others are honoured and he is despised?",
+   "choices": [
+    "Complain that injury has been done him by creatures",
+    "Seek to be exalted in his turn",
+    "Make it no matter of his, lift up his heart to God in heaven, and the contempt of men shall not make him sad",
+    "Withdraw from all men's company in anger"
+   ],
+   "answer": 2,
+   "explain": "The disciple answers that we are in blindness and quickly seduced by vanity; looking rightly within, he finds no injury was ever done him by any creature.",
+   "quote": "My Son, make it no matter of thine, if thou see others honoured and exalted, and thyself despised and humbled",
+   "anchor": "Book 3, Ch. XLI",
+   "part": 11
+  },
+  {
+   "q": "What does Christ warn, in Ch. XLII, of setting our peace on any person?",
+   "choices": [
+    "Peace set on a holy man is always secure",
+    "Familiarity with the good is the ground of peace",
+    "If thou set thy peace on any person, thou shalt be unstable and entangled",
+    "A high opinion of a man guarantees his help"
+   ],
+   "answer": 2,
+   "explain": "Peace must rest in God; and he who attributes anything good to himself hinders grace, for the grace of the Holy Ghost ever seeks the humble heart.",
+   "quote": "My Son, if thou set thy peace on any person because thou hast high opinion of him, and art familiar with him,",
+   "anchor": "Book 3, Ch. XLII",
+   "part": 12
+  },
+  {
+   "q": "In Ch. XLIII, 'Against vain and worldly knowledge,' what is the disciple told not to be moved by?",
+   "choices": [
+    "The fair and subtle sayings of men, for the kingdom of God is not in word, but in power",
+    "The words of God, which kindle the heart",
+    "The teaching given to babes",
+    "The voice that lifts the humble spirit in an instant"
+   ],
+   "answer": 0,
+   "explain": "After all reading and learning, a man must return to one first principle: God teaches man knowledge and gives clearer knowledge to babes than the schools give. (The phrase 'not in word, but in power' is Paul's, cited in the text.)",
+   "quote": "My Son, let not the fair and subtle sayings of men move thee. For the kingdom of God is not in word, but in power",
+   "anchor": "Book 3, Ch. XLIII",
+   "part": 12
+  },
+  {
+   "q": "What striking claim does Christ make in Ch. XLIII about His own teaching?",
+   "choices": [
+    "\"I teach only those who have studied long\"",
+    "\"I give knowledge in proportion to men's merits\"",
+    "\"I speak with noise of words and many disputations\"",
+    "\"I am He who in an instant lift up the humble spirit, to learn more... than if a man had studied ten years in the schools\""
+   ],
+   "answer": 3,
+   "explain": "He teaches without noise of words, without the strife of opinions; one man, by forsaking all things, profited more than another by much study.",
+   "quote": "I am He who in an instant lift up the humble spirit, to learn more reasonings of the Eternal Truth,",
+   "anchor": "Book 3, Ch. XLIII",
+   "part": 12
+  },
+  {
+   "q": "In Ch. XLIV, what must the disciple be content to be, in many things?",
+   "choices": [
+    "Informed about every outward event",
+    "Ignorant — esteeming himself as one dead upon the earth, and as one to whom the whole world is crucified",
+    "Busy in the affairs of great men",
+    "Anxious about every temporal loss"
+   ],
+   "answer": 1,
+   "explain": "The disciple's answer laments the inversion: a temporal loss is mourned, a trifling gain laboured for, while spiritual loss passes into forgetfulness.",
+   "quote": "My Son, in many things it behoveth thee to be ignorant, and to esteem thyself as one dead upon the earth",
+   "anchor": "Book 3, Ch. XLIV",
+   "part": 12
+  },
+  {
+   "q": "Who speaks Ch. XLV, on not believing everyone, and what has he learned by experience?",
+   "choices": [
+    "Christ: men are always to be believed",
+    "The disciple: silence about others is a fault",
+    "The disciple: he has often failed to find faithfulness where he thought he possessed it",
+    "Christ: reports should be handed on quickly"
+   ],
+   "answer": 2,
+   "explain": "The chapter praises silence concerning others, not carelessly believing all reports nor handing them on, and opening the heart to very few.",
+   "quote": "Lord, be thou my help in trouble, for vain is the help of man",
+   "anchor": "Book 3, Ch. XLV",
+   "part": 12
+  },
+  {
+   "q": "What good and peacemaking thing does Ch. XLV praise near its close?",
+   "choices": [
+    "To publish every fault for the common good",
+    "To believe all that is said by the devout",
+    "To keep no confidence at all",
+    "To be silent concerning others, not carelessly to believe all reports, nor to hand them on further"
+   ],
+   "answer": 3,
+   "explain": "So too it is good to disclose oneself to few, and to seek a spiritual father to honour — the fruit of the chapter's hard experience of men's words.",
+   "quote": "Oh, how good and peacemaking a thing it is to be silent concerning others, and not carelessly to believe all reports,",
+   "anchor": "Book 3, Ch. XLV",
+   "part": 12
+  },
+  {
+   "q": "In Ch. XLVI, how does Christ answer the disciple stung by evil words?",
+   "choices": [
+    "\"Stand fast and believe in Me. For what are words but words? They fly through the air, but they bruise no stone\"",
+    "\"Answer word for word, lest men prevail\"",
+    "\"Words wound more deeply than swords\"",
+    "\"Flee from all men when words are cast at thee\""
+   ],
+   "answer": 0,
+   "explain": "If guilty, think how gladly to amend; if conscious of no guilt, know it is good to suffer for God — the world's love still alive in us is why reproach moves us.",
+   "quote": "My Son, stand fast and believe in Me. For what are words but words? They fly through the air, but they bruise no stone",
+   "anchor": "Book 3, Ch. XLVI",
+   "part": 12
+  },
+  {
+   "q": "What does Christ say, in Ch. XLVI, of His own judgment as against men's testimony?",
+   "choices": [
+    "\"The testimony of men is the safer guide\"",
+    "\"My judgment is true; it will stand, and it shall not be overturned\"",
+    "\"My judgment changes with men's opinions\"",
+    "\"Judgment is commonly plain to all men\""
+   ],
+   "answer": 1,
+   "explain": "His judgment commonly lies hid and is revealed to few in certain cases; the disciple answers by making God his strength and whole confidence.",
+   "quote": "The testimony of men often deceiveth. My judgment is true; it will stand, and it shall not be overturned",
+   "anchor": "Book 3, Ch. XLVI",
+   "part": 12
+  },
+  {
+   "q": "In Ch. XLVII, what does Christ promise the disciple bowed down by labours and tribulations?",
+   "choices": [
+    "That tribulations shall immediately cease",
+    "That men shall crown him in this life",
+    "That labour in the vineyard is optional",
+    "That His promise shall strengthen and console him, and He Himself will be his reward"
+   ],
+   "answer": 3,
+   "explain": "'Write, read, sing, weep, be silent, pray, endure adversities manfully; eternal life is worthy of all these and greater combats.'",
+   "quote": "My Son, let not the labours which thou hast undertaken for Me break thee down, nor let tribulations cast thee down in any wise",
+   "anchor": "Book 3, Ch. XLVII",
+   "part": 12
+  },
+  {
+   "q": "Who speaks Ch. XLVIII, 'Of the day of eternity,' and how does he describe that day?",
+   "choices": [
+    "Christ speaks, describing this present life as the day of eternity",
+    "The disciple speaks, praising the days of this life as few and good",
+    "The disciple speaks, longing: a day the night obscureth not, which the Supreme Truth ever enlighteneth, always joyful and always secure",
+    "Christ speaks, bidding him love his exile"
+   ],
+   "answer": 2,
+   "explain": "The citizens of heaven know that day's glory; the exiled sons of Eve groan, for this life is bitter and wearisome — 'Where your treasure is, there will your heart be also.'",
+   "quote": "Oh most blessed mansion of the City which is above! Oh most clear day of eternity which the night obscureth not,",
+   "anchor": "Book 3, Ch. XLVIII",
+   "part": 12
+  },
+  {
+   "q": "In Ch. XLIX, what does Christ say of the fire of desire for eternal happiness in many men?",
+   "choices": [
+    "The fire always burns purely in the devout",
+    "Often the fire burneth, but the flame ascendeth not without smoke — their desires are not free of the defilement of self-love",
+    "Desire itself is smoke and is to be quenched",
+    "The flame is given abundantly to all who ask"
+   ],
+   "answer": 1,
+   "explain": "The chapter opens Book 3's closing movement: seek not what is pleasant to thyself, but what is acceptable and honourable to God.",
+   "quote": "My Son, often the fire burneth, but the flame ascendeth not without smoke",
+   "anchor": "Book 3, Ch. XLIX",
+   "part": 13
+  },
+  {
+   "q": "What measure of consolation does Christ promise in this life, in Ch. XLIX?",
+   "choices": [
+    "Abundant satisfying to all who strive",
+    "None at all to any man on earth",
+    "Consolation exactly according to merit",
+    "Consolation shall from time to time be given, but abundant satisfying shall not be granted"
+   ],
+   "answer": 3,
+   "explain": "We must still be tried on earth and exercised in many things; yet considering the fruit of the labours, their swift end, and the exceeding great reward makes them no pain to bear.",
+   "quote": "Thou must still be tried upon earth, and be exercised in many things. Consolation shall from time to time be given thee,",
+   "anchor": "Book 3, Ch. XLIX",
+   "part": 13
+  },
+  {
+   "q": "Who speaks Ch. L, 'How a desolate man ought to commit himself into the hands of God,' and how does he begin?",
+   "choices": [
+    "The disciple: \"O Lord, Holy Father, be Thou blessed now and evermore; because as Thou wilt so it is done\"",
+    "Christ: \"Thou art not always able to continue in fervent desire\"",
+    "The disciple: \"I am not worthy of Thy consolation\"",
+    "Christ: \"Precious is My grace\""
+   ],
+   "answer": 0,
+   "explain": "Desolate, he rejoices in God and not in himself, and owns it God's favour to His friend that he suffer and be troubled in the world for His love's sake.",
+   "quote": "O Lord, Holy Father, be Thou blessed now and evermore; because as Thou wilt so it is done, and what Thou doest is good",
+   "anchor": "Book 3, Ch. L",
+   "part": 13
+  },
+  {
+   "q": "What does the desolate disciple of Ch. L ask, under the rod of God's correction?",
+   "choices": [
+    "\"Take away the rod, for I cannot bear it\"",
+    "\"Let me first be comforted, then corrected\"",
+    "\"Smite my back and my neck that I may bend my crookedness to Thy will\"",
+    "\"Show me why I suffer before I submit\""
+   ],
+   "answer": 2,
+   "explain": "'Behold, I am in Thy hands' — he asks to know what ought to be known, love what ought to be loved, and praise what most pleases God.",
+   "quote": "Behold, O beloved Father, I am in Thy hands, I bow myself under the rod of Thy correction.",
+   "anchor": "Book 3, Ch. L",
+   "part": 13
+  },
+  {
+   "q": "In Ch. LI, what does Christ direct the disciple to do when he cannot continue in fervent desire or stand in contemplation?",
+   "choices": [
+    "Force himself to remain in the loftier region at all costs",
+    "Flee to humble and external works, renew himself with good actions, and wait for God's coming and heavenly visitation",
+    "Abandon good works until fervour returns",
+    "Complain that contemplation has been taken from him"
+   ],
+   "answer": 1,
+   "explain": "A man is not always able to stand in the loftier region of contemplation; humble works are the appointed refuge in dryness, not idleness.",
+   "quote": "My Son, thou art not always able to continue in very fervent desire after virtues, nor to stand fast in the loftier region of contemplation",
+   "anchor": "Book 3, Ch. LI",
+   "part": 13
+  },
+  {
+   "q": "Who speaks Ch. LII, and what single word does he say he has to utter?",
+   "choices": [
+    "The disciple, owning himself unworthy of consolation: \"I have sinned, Lord, I have sinned; have mercy upon me\"",
+    "\"I desire no consolation which taketh away compunction\"",
+    "\"Behold, I am in Thy hands\"",
+    "\"Speak Lord, for thy servant heareth\""
+   ],
+   "answer": 0,
+   "explain": "He remembers no good done, but a proneness to sin and slowness to amend; the humble contrition of sinners is an acceptable sacrifice, sweeter than incense.",
+   "quote": "What shall I say, guilty that I am and filled with confusion? I have no mouth to utter, unless it be this word alone,",
+   "anchor": "Book 3, Ch. LII",
+   "part": 13
+  },
+  {
+   "q": "What does Christ say of His grace in Ch. LIII, the last chapter of Book 3?",
+   "choices": [
+    "\"My grace is common and lightly had\"",
+    "\"My grace joineth itself gladly to earthly consolations\"",
+    "\"My grace is given in full satisfying on earth\"",
+    "\"Precious is My grace; it suffereth not itself to be joined with outward things, nor with earthly consolations\""
+   ],
+   "answer": 3,
+   "explain": "All hindrances must be cast away to keep grace; to climb to this height a man must start bravely and lay the axe to the root of self-love.",
+   "quote": "My Son, precious is My grace, it suffereth not itself to be joined with outward things, nor with earthly consolations",
+   "anchor": "Book 3, Ch. LIII",
+   "part": 13
+  },
+  {
+   "q": "According to Ch. LIII, what confidence awaits the dying man?",
+   "choices": [
+    "Confidence belongs to him who has gathered many consolations",
+    "The dying are confident in proportion to their learning",
+    "Great confidence shall there be to the dying man whom no affection to anything detaineth in the world",
+    "No confidence is possible at death"
+   ],
+   "answer": 2,
+   "explain": "A heart so separated from all things is a rare attainment; grace will not mix with earthly consolations, so the affections must be loosed beforehand.",
+   "quote": "Oh how great a confidence shall there be to the dying man whom no affection to anything detaineth in the world?",
+   "anchor": "Book 3, Ch. LIII",
+   "part": 13
+  },
+  {
+   "q": "How do Ch. XLIX and Ch. L answer each other across this part?",
+   "choices": [
+    "Both chapters are spoken by Christ alone",
+    "Christ warns that satisfying is withheld on earth; the desolate disciple responds by blessing God and committing himself into His hands",
+    "Ch. L corrects Ch. XLIX by promising abundant consolation now",
+    "Ch. XLIX is the disciple's complaint and Ch. L is Christ's rebuke"
+   ],
+   "answer": 1,
+   "explain": "The movement of the whole part is from doctrine to surrender: withheld consolation becomes, in the disciple's mouth, 'as Thou wilt so it is done, and what Thou doest is good.'",
+   "quote": "Let Thy servant rejoice in Thee, not in himself",
+   "anchor": "Book 3, Ch. L",
+   "part": 13
+  },
+  {
+   "q": "What does Ch. LI imply about the seasons of the spiritual life?",
+   "choices": [
+    "A truly devout man never loses fervour",
+    "External works are a falling away from the spiritual life",
+    "Contemplation is the only acceptable state",
+    "Fervour cannot be maintained continuously; low seasons are provided for, and humble works keep a man until visitation returns"
+   ],
+   "answer": 3,
+   "explain": "The counsel is practical, not lax: flee to good actions, renew thyself, and wait patiently and with long-suffering for the heavenly visitation.",
+   "quote": "At such a time it is expedient for thee to flee to humble and external works, and to renew thyself with good actions",
+   "anchor": "Book 3, Ch. LI",
+   "part": 13
+  },
+  {
+   "q": "With what charge does Christ open Ch. LIV, 'Of the diverse motions of Nature and of Grace'?",
+   "choices": [
+    "\"Pay heed to the motions of the stars and seasons\"",
+    "\"Distinguish Nature and Grace by their outward fruits alone\"",
+    "\"Nature and Grace move always together in the devout\"",
+    "\"Pay diligent heed to the motions of Nature and of Grace,\" for they move in a very contrary and subtle manner"
+   ],
+   "answer": 3,
+   "explain": "They are hardly distinguished except by a spiritual man or one inwardly enlightened — hence the chapter's long list of contrasts.",
+   "quote": "My Son, pay diligent heed to the motions of Nature and of Grace, because they move in a very contrary and subtle manner",
+   "anchor": "Book 3, Ch. LIV",
+   "part": 14
+  },
+  {
+   "q": "Which contrast belongs to Ch. LIV's list?",
+   "choices": [
+    "Nature ascribeth all glory to God; Grace seeketh her own honour",
+    "Nature willingly receiveth honour and reverence; Grace faithfully ascribeth all honour and glory to God",
+    "Nature rejoiceth to suffer shame; Grace feareth contempt",
+    "Nature gladly embraceth labour; Grace loveth ease"
+   ],
+   "answer": 1,
+   "explain": "The contrasts run in pairs: Nature is deceitful and self-seeking, Grace walks in simplicity; Nature fears confusion, Grace rejoices to suffer shame for the name of Jesus.",
+   "quote": "Nature willingly receiveth honour and reverence; but Grace faithfully ascribeth all honour and glory to God",
+   "anchor": "Book 3, Ch. LIV",
+   "part": 14
+  },
+  {
+   "q": "How does Ch. LIV end its description of Grace?",
+   "choices": [
+    "Grace is a natural habit acquired by study",
+    "Grace is given to all men in equal measure",
+    "Grace is a supernatural light, a special gift of God, the proper mark of the elect, and the pledge of eternal salvation",
+    "Grace is the reward of noble birth and place"
+   ],
+   "answer": 2,
+   "explain": "Grace exalts a man from earthly things to love the heavenly, and of a carnal man makes him spiritual.",
+   "quote": "This Grace is a supernatural light, and a certain special gift of God, and the proper mark of the elect,",
+   "anchor": "Book 3, Ch. LIV",
+   "part": 14
+  },
+  {
+   "q": "Who speaks Ch. LV, 'Of the corruption of Nature and the efficacy of Divine Grace,' and what does he beg?",
+   "choices": [
+    "The disciple begs for the grace God has shown to be so great and necessary for salvation, that his fallen nature may be conquered",
+    "Christ begs the disciple to conquer his own nature",
+    "The disciple begs to be excused from the struggle",
+    "Christ begs for a greater measure of nature's strength"
+   ],
+   "answer": 0,
+   "explain": "Nature has been prone to evil from youth since the fall in Adam; yet he delights in God's law after the inward man. (The inward-man wording is Paul's, cited in the text.)",
+   "quote": "O Lord my God, who hast created me after thine own image and similitude, grant me this grace,",
+   "anchor": "Book 3, Ch. LV",
+   "part": 14
+  },
+  {
+   "q": "How does Ch. LV measure our need of grace?",
+   "choices": [
+    "Grace helps only at the beginning of the way",
+    "Grace is needed only by the weak",
+    "Grace perfects, but nature begins and progresses alone",
+    "Grace is entirely necessary — for a good beginning, for progress, and for bringing to perfection; without it I can do nothing"
+   ],
+   "answer": 3,
+   "explain": "The chapter calls grace mistress of truth, teacher of discipline, light of the heart, solace of anxiety, banisher of sorrow.",
+   "quote": "Oh how entirely necessary is Thy grace to me, O Lord, for a good beginning, for progress, and for bringing to perfection.",
+   "anchor": "Book 3, Ch. LV",
+   "part": 14
+  },
+  {
+   "q": "With what proportion does Christ open Ch. LVI, on denying ourselves and imitating Christ by the Cross?",
+   "choices": [
+    "\"So far as thou keepest thyself, so far thou enterest into Me\"",
+    "\"Enter into Me first, and afterwards go out of thyself\"",
+    "\"So far as thou art able to go out of thyself, so far shalt thou be able to enter into Me\"",
+    "\"Going out of thyself is the work of one day\""
+   ],
+   "answer": 2,
+   "explain": "As desiring no outward thing works internal peace, so inward forsaking of self joins a man to God.",
+   "quote": "My Son, so far as thou art able to go out of thyself so far shalt thou be able to enter into Me",
+   "anchor": "Book 3, Ch. LVI",
+   "part": 14
+  },
+  {
+   "q": "How does the disciple respond to Christ's cross-counsels in Ch. LVI?",
+   "choices": [
+    "\"The cross is too heavy; let me lay it down\"",
+    "\"I have received the cross at Thy hand; I have carried it, and will carry it even unto death, as Thou hast laid it upon me\"",
+    "\"I will follow Thee, but not by the Cross\"",
+    "\"Let others bear the cross in my place\""
+   ],
+   "answer": 1,
+   "explain": "He calls the brethren to go forward together: 'Jesus shall be with us. For Jesus' sake have we taken up this cross, for Jesus' sake let us persevere in the cross.'",
+   "quote": "I have received the cross at Thy hand; I have carried it, and will carry it even unto death,",
+   "anchor": "Book 3, Ch. LVI",
+   "part": 14
+  },
+  {
+   "q": "What does Christ say, in Ch. LVII, is more pleasing to Him than much comfort and devotion in prosperity?",
+   "choices": [
+    "Patience and humility in adversities",
+    "Great fervour with no trials",
+    "Being spoken well of by all men",
+    "Freedom from every little fault"
+   ],
+   "answer": 0,
+   "explain": "'Why doth a little thing spoken against thee make thee sad?' — the chapter rebukes the disciple's readiness to be cast down.",
+   "quote": "My Son, patience and humility in adversities are more pleasing to Me than much comfort and devotion in prosperity",
+   "anchor": "Book 3, Ch. LVII",
+   "part": 14
+  },
+  {
+   "q": "What counsel does Ch. LVII give the man often afflicted or grievously tempted?",
+   "choices": [
+    "Conclude that grace has left thee for ever",
+    "Complain until comfort returns",
+    "All is not frustrated; be more calm of spirit and gird thyself for greater endurance",
+    "Abandon the exercises until the storm passes"
+   ],
+   "answer": 2,
+   "explain": "A little tribulation is not to cast a man down nor entangle him long; at the least, bear it patiently until God sends better.",
+   "quote": "Be thou more calm of spirit, and gird thyself for greater endurance. All is not frustrated,",
+   "anchor": "Book 3, Ch. LVII",
+   "part": 14
+  },
+  {
+   "q": "How does the disciple answer Christ's rebuke at the end of Ch. LVII?",
+   "choices": [
+    "\"O Lord, why hast Thou forsaken me to these anxieties?\"",
+    "\"O Lord, blessed be Thy word, sweeter to my mouth than honey and the honeycomb\" — without Thy comfort he knows not what he should do in his tribulations",
+    "\"O Lord, take away Thy word, for it is too hard\"",
+    "\"O Lord, I will bear all things by my own strength\""
+   ],
+   "answer": 1,
+   "explain": "The honeycomb wording is the Psalmist's, cited in the text; the part closes with the disciple resting wholly on God's comforting word.",
+   "quote": "O Lord, blessed be Thy word, sweeter to my mouth than honey and the honeycomb",
+   "anchor": "Book 3, Ch. LVII",
+   "part": 14
+  },
+  {
+   "q": "What does Christ forbid at the opening of Ch. LVIII?",
+   "choices": [
+    "Disputing of high matters and of the hidden judgments of God — why this man is left and that man taken into favour",
+    "Asking which saint is the greater in heaven, in order to praise them",
+    "All thought about the saints whatsoever",
+    "Loving one saint more than another"
+   ],
+   "answer": 0,
+   "explain": "Nor are we to dispute about the merits of the saints, which is holier or greater in the kingdom; God made all the saints and is to be praised in them all.",
+   "quote": "My Son, beware thou dispute not of high matters and of the hidden judgments of God; why this man is thus left,",
+   "anchor": "Book 3, Ch. LVIII",
+   "part": 15
+  },
+  {
+   "q": "How are the saints described in Ch. LVIII, for all their differing merits?",
+   "choices": [
+    "They are ranked by the love men bear them on earth",
+    "They glory in their own merits above others",
+    "They are all one through the bond of charity; they think the same thing, will the same thing, and are united in love",
+    "They love themselves and their merits above God"
+   ],
+   "answer": 2,
+   "explain": "Indeed, being caught up above themselves, they love God above themselves and their own merits — the very opposite of our curious comparisons.",
+   "quote": "They are all one through the bond of charity; they think the same thing, will the same thing,",
+   "anchor": "Book 3, Ch. LVIII",
+   "part": 15
+  },
+  {
+   "q": "What 'great thing' does Ch. LVIII set against our curiosity about the greatest in heaven?",
+   "choices": [
+    "It is a great thing to know the whole ranking of the saints",
+    "It is a great thing to be even the least in the Kingdom of Heaven",
+    "It is a great thing to be greatest among men",
+    "It is a great thing to humble others by our questions"
+   ],
+   "answer": 1,
+   "explain": "Many ask who is greatest who know not whether they shall be worthy to be counted among the least; the low gate of heaven will not suffer the unwillingly humbled to enter.",
+   "quote": "Many ask who is greatest in the Kingdom of Heaven, who know not whether they shall be worthy to be counted among the least",
+   "anchor": "Book 3, Ch. LVIII",
+   "part": 15
+  },
+  {
+   "q": "Who speaks the chapter 'That all hope and trust is to be fixed in God alone,' and what is his greatest comfort?",
+   "choices": [
+    "Christ: His comfort is the disciple's progress",
+    "The disciple: his comfort is in his many friends",
+    "Christ: His comfort is in the saints' merits",
+    "The disciple: his trust and greatest comfort under heaven is God Himself, whose mercies cannot be numbered"
+   ],
+   "answer": 3,
+   "explain": "All men seek their own; God sets forward only our salvation and profit, and turns all things to our good even through temptations.",
+   "quote": "O Lord, what is my trust which I have in this life,",
+   "anchor": "Book 3, Ch. LIX",
+   "part": 15
+  },
+  {
+   "q": "What does the disciple of that chapter find in everything apart from God?",
+   "choices": [
+    "All to be weak and unstable whatsoever he sees out of God; things that seem to belong to peace are nothing when God is absent",
+    "All things bring some felicity of themselves",
+    "Friends and kindred are a stable refuge",
+    "Peace is found in the attainment of earthly felicity"
+   ],
+   "answer": 0,
+   "explain": "Therefore he puts all his hope and refuge in God, and lays all his tribulation and anguish upon Him — the bridge from Book 3's teaching to Book 4's trust at the altar.",
+   "quote": "I find all to be weak and unstable whatsoever I behold out of Thee",
+   "anchor": "Book 3, Ch. LIX",
+   "part": 15
+  },
+  {
+   "q": "Book 4 opens with 'A devout exhortation to the Holy Communion.' In Ch. I, who speaks first, and with what invitation?",
+   "choices": [
+    "The Voice of the Disciple: \"These are Thy words, O Christ, Eternal Truth\"",
+    "The Voice of the Beloved: \"Thou must take heed of curious searching\"",
+    "The disciple, asking how he shall dare to come",
+    "The Voice of Christ: \"Come unto Me, all ye that labour and are heavy laden, and I will refresh you\""
+   ],
+   "answer": 3,
+   "explain": "Book 4 alternates marked voices throughout, like Book 3's dialogue but around the Sacrament; Christ's invitation quotes His own Gospel words, as the text notes.",
+   "quote": "Come unto Me, all ye that labour and are heavy laden, and I will refresh you",
+   "anchor": "Book 4, Ch. I",
+   "part": 15
+  },
+  {
+   "q": "Who speaks second in Book 4, Ch. I, and on what ground does he receive Christ's scattered words?",
+   "choices": [
+    "The Voice of Christ: because the disciple is worthy",
+    "The Voice of the Beloved: because faith requires no words",
+    "The Voice of the Disciple: because they are Christ's words and true, he must gratefully and faithfully receive them all, though not uttered at one time nor written in one place",
+    "The disciple: because the words are his own composition"
+   ],
+   "answer": 2,
+   "explain": "The disciple owns the words as Christ's and his own duty as reception — the pattern of the whole book's alternation.",
+   "quote": "These are Thy words, O Christ, Eternal Truth; though not uttered at one time nor written together in one place of Scripture",
+   "anchor": "Book 4, Ch. I",
+   "part": 15
+  },
+  {
+   "q": "What comparison does the disciple draw in Ch. I between his one hour of preparation and the holy men of old?",
+   "choices": [
+    "David danced before the ark, so he may come without preparation",
+    "Noah laboured a hundred years building the ark, and Moses laboured over the ark of the covenant — how shall he in one hour prepare to receive the Builder of the world?",
+    "The saints prepared briefly, and so may he",
+    "No comparison is possible, so preparation does not matter"
+   ],
+   "answer": 1,
+   "explain": "He mourns how short a time he spends disposing himself to Communion, rarely altogether collected, most rarely cleansed from distraction.",
+   "quote": "Behold, Noah, that just man, laboured for a hundred years in building the ark, that he might be saved with the few; and I,",
+   "anchor": "Book 4, Ch. I",
+   "part": 15
+  },
+  {
+   "q": "What 'vast difference' does the disciple confess in Ch. I?",
+   "choices": [
+    "Between the Ark of the Covenant with its relics, and Christ's most pure Body with its ineffable virtues — between the sacrifices of the law, which were figures, and the true sacrifice",
+    "Between his preparation and Noah's, which was the lesser work",
+    "Between David's dancing and his own stillness",
+    "Between visiting shrines and staying at home"
+   ],
+   "answer": 0,
+   "explain": "The figures of the old law point forward: the true sacrifice of Christ's Body surpasses the ark and its relics beyond measure.",
+   "quote": "Yet there is a vast difference between the Ark of the Covenant with its relics, and Thy most pure Body with its ineffable virtues",
+   "anchor": "Book 4, Ch. I",
+   "part": 15
+  },
+  {
+   "q": "How does Ch. I describe the grace of the Sacrament near its close?",
+   "choices": [
+    "A grace open equally to the experience of all men",
+    "A grace known chiefly by curious searching",
+    "An admirable and hidden grace, which only Christ's faithful ones know, but the faithless and those who serve sin cannot experience",
+    "A grace that needs no faith to perceive"
+   ],
+   "answer": 2,
+   "explain": "The chapter ends mourning our lukewarmness — that we are not drawn by greater affection to become partakers of Christ, in whom is all our merit and hope.",
+   "quote": "Oh admirable and hidden grace of the Sacrament, which only Christ's faithful ones know, but the faithless and those who serve sin cannot experience!",
+   "anchor": "Book 4, Ch. I",
+   "part": 15
+  },
+  {
+   "q": "In Ch. II, who speaks, and in what figures does he describe his approach to the Sacrament?",
+   "choices": [
+    "The Voice of the Beloved: he comes as a king to a feast",
+    "The Voice of Christ: he invites the worthy only",
+    "The Voice of the Disciple: he draws near as the sick to the Healer, the hungering and thirsting to the Fountain of life",
+    "The Voice of the Disciple: he comes as the healthy to a reward"
+   ],
+   "answer": 2,
+   "explain": "Trusting in God's goodness and great mercy, he comes as the poverty-stricken to the King of heaven — the chapter is the disciple's thanksgiving for God's greatness and charity shown in the Sacrament.",
+   "quote": "Trusting in Thy goodness and great mercy, O Lord, I draw near, the sick to the Healer,",
+   "anchor": "Book 4, Ch. II",
+   "part": 16
+  },
+  {
+   "q": "What does the disciple call wonderful and surpassing man's understanding in Ch. II?",
+   "choices": [
+    "That God, very God and very man, giveth Himself altogether to us in the Sacrament",
+    "That men should give thanks so little",
+    "That the Sacrament is celebrated in many places",
+    "That he himself should be called to receive"
+   ],
+   "answer": 0,
+   "explain": "So oft as he calls this mystery to mind and receives Christ's Body, he celebrates his own redemption and is made a partaker of all Christ's merits.",
+   "quote": "A thing wonderful, and worthy of faith, and surpassing all the understanding of man, that Thou, O Lord my God, very God and very man,",
+   "anchor": "Book 4, Ch. II",
+   "part": 16
+  },
+  {
+   "q": "Who speaks Ch. III, 'That it is profitable to Communicate often,' and what does he say suffices him?",
+   "choices": [
+    "The Voice of the Beloved: \"If thou hadst angelic purity\"",
+    "The Voice of Christ: \"Come unto Me, all ye that labour\"",
+    "The Voice of the Disciple: \"Teach Thou me the right way\"",
+    "The Voice of the Disciple: \"Give me Thyself and it sufficeth, for besides Thee no consolation availeth\""
+   ],
+   "answer": 3,
+   "explain": "Without God he cannot be, and without His visitation he has no power to live — therefore he must come often, as the holy fathers and Christ's friends did.",
+   "quote": "Give me Thyself and it sufficeth, for besides Thee no consolation availeth. Without Thee I cannot be,",
+   "anchor": "Book 4, Ch. III",
+   "part": 16
+  },
+  {
+   "q": "Why, according to Ch. III, does man slide continually to the worse without Holy Communion?",
+   "choices": [
+    "Because feasts are too seldom celebrated",
+    "Because the imaginations of man's heart are evil from his youth, and except divine medicine succour him, he slideth away unto the worse",
+    "Because other men corrupt him by their example",
+    "Because the devil is stronger than grace"
+   ],
+   "answer": 1,
+   "explain": "The Holy Communion is the divine medicine of the chapter; the wording about man's heart is Genesis', cited in the text.",
+   "quote": "except divine medicine succour him, man slideth away continually unto the worse",
+   "anchor": "Book 4, Ch. III",
+   "part": 16
+  },
+  {
+   "q": "In Ch. IV, what does the disciple say he will do if he may not draw from the fulness of the fountain?",
+   "choices": [
+    "He will cease to draw near at all",
+    "He will seek another fountain among creatures",
+    "He will set his lips to the mouth of the heavenly conduit, that at least some drops may flow to quench his thirst",
+    "He will wait until he feels fully worthy"
+   ],
+   "answer": 2,
+   "explain": "The chapter is the disciple's prayer for the many good gifts bestowed on those who communicate devoutly, spoken by one labouring, tormented, burdened, and disquieted.",
+   "quote": "set my lips to the mouth of the heavenly conduit, that at least I may receive a small drop to quench my thirst",
+   "anchor": "Book 4, Ch. IV",
+   "part": 16
+  },
+  {
+   "q": "Who speaks Ch. V, 'Of the dignity of this Sacrament, and of the office of the priest,' and what humbling truth opens it?",
+   "choices": [
+    "The Voice of the Disciple: \"I tremble very exceedingly\"",
+    "The Voice of Christ: \"Come unto Me\"",
+    "The Voice of the Beloved: \"Thou must frequently betake thee to the Fountain of grace\"",
+    "The Voice of the Beloved: \"If thou hadst angelic purity and the holiness of holy John the Baptist, thou wouldest not be worthy to receive or to minister this Sacrament\""
+   ],
+   "answer": 3,
+   "explain": "Worthiness is not of our deserving; the priest must believe God Almighty in this Sacrament more than his own sense or any visible sign.",
+   "quote": "If thou hadst angelic purity and the holiness of holy John the Baptist, thou wouldest not be worthy to receive or to minister this Sacrament",
+   "anchor": "Book 4, Ch. V",
+   "part": 16
+  },
+  {
+   "q": "What does Ch. V say the priest, clad in holy garments, does?",
+   "choices": [
+    "He taketh Christ's place, to pray unto God with all supplication and humility for himself and for the whole people",
+    "He receiveth the Sacrament in his own name and merit",
+    "He commandeth the people as a secular ruler",
+    "He ministereth only when he feels devout"
+   ],
+   "answer": 0,
+   "explain": "He must also, as the chapter continues, carry the cross of Christ before and behind him — the dignity of the office is a burden of intercession.",
+   "quote": "A priest clad in holy garments taketh Christ's place that he may pray unto God with all supplication and humility for himself and for the",
+   "anchor": "Book 4, Ch. V",
+   "part": 16
+  },
+  {
+   "q": "Who speaks Ch. VI, 'An inquiry concerning preparation for Communion,' and what dilemma does he lay out?",
+   "choices": [
+    "The Voice of the Beloved: \"Above all things the priest of God must draw nigh\"",
+    "The Voice of the Disciple: \"If I approach not, I fly from life; and if I approach unworthily, I run into offence\"",
+    "The Voice of Christ: \"I am the Lover of purity\"",
+    "The Voice of the Disciple: \"Give me Thyself and it sufficeth\""
+   ],
+   "answer": 1,
+   "explain": "Considering God's dignity and his own vileness he trembles and is confounded; he begs to be taught the right way and some short exercise befitting Holy Communion.",
+   "quote": "When I consider Thy dignity, O Lord, and mine own vileness, I tremble very exceedingly, and am confounded within myself. For if I approach not,",
+   "anchor": "Book 4, Ch. VI",
+   "part": 16
+  },
+  {
+   "q": "How do the voices of Ch. V and Ch. VI divide the labour of teaching and asking?",
+   "choices": [
+    "Both chapters are spoken by the disciple alone",
+    "Ch. V is the disciple's inquiry and Ch. VI the Beloved's instruction",
+    "Neither chapter marks its speaker",
+    "In Ch. V the Beloved instructs about the Sacrament and the priest; in Ch. VI the disciple inquires how to prepare — teacher and trembling learner"
+   ],
+   "answer": 3,
+   "explain": "Book 4 keeps the dialogue form of Book 3 but marks the turns explicitly — 'The Voice of the Beloved,' 'The Voice of the Disciple' — at each chapter's head.",
+   "quote": "Teach Thou me the right way; propound unto me some short exercise befitting Holy Communion",
+   "anchor": "Book 4, Ch. VI",
+   "part": 16
+  },
+  {
+   "q": "In Ch. II, how does the disciple describe God's stooping to him?",
+   "choices": [
+    "\"I am worthy, for Thou hast made me righteous by my works\"",
+    "\"Thou comest because I have prepared worthily\"",
+    "\"Thou art the Saint of saints and I the refuse of sinners; behold, Thou stoopest unto me who am not worthy to look upon Thee\"",
+    "\"Thou stoopest to all men equally in their sight\""
+   ],
+   "answer": 2,
+   "explain": "The wonder of the chapter is condescension: God cometh to him, willeth to be with him, and inviteth him to His banquet.",
+   "quote": "Behold, Thou art the Saint of saints and I the refuse of sinners; behold,",
+   "anchor": "Book 4, Ch. II",
+   "part": 16
+  },
+  {
+   "q": "Who speaks Ch. VII, 'Of the examination of conscience,' and what is required above all things of the priest of God?",
+   "choices": [
+    "The Voice of the Disciple: above all things he must feel great fervour",
+    "The Voice of the Beloved: above all things he must draw nigh with all humility of heart and supplicating reverence, with full faith and pious desire for God's honour",
+    "The Voice of the Beloved: above all things he must be learned in the Scriptures",
+    "The Voice of the Disciple: above all things he must accuse himself publicly"
+   ],
+   "answer": 1,
+   "explain": "The examination is unsparing — still so carnal and worldly, so unmortified, so full of concupiscence — and ends in a firm resolution of continual amendment.",
+   "quote": "Above all things the priest of God must draw nigh, with all humility of heart and supplicating reverence,",
+   "anchor": "Book 4, Ch. VII",
+   "part": 17
+  },
+  {
+   "q": "What sequence does Ch. VII prescribe after confession of our shortcomings?",
+   "choices": [
+    "Make the resolution first, and confess only if we fail",
+    "Bewail them, but leave amendment to God's time without resolving",
+    "Accuse others whose example led us astray",
+    "Confess and bewail them with sorrow and sore displeasure at our infirmity, then make a firm resolution of continually amending our life"
+   ],
+   "answer": 3,
+   "explain": "Sorrow without resolution is not the chapter's pattern; the firm purpose of amendment is what fits a man to celebrate or communicate.",
+   "quote": "When thou hast confessed and bewailed these and thy other shortcomings, with sorrow and sore displeasure at thine own infirmity, make then a firm resolution",
+   "anchor": "Book 4, Ch. VII",
+   "part": 17
+  },
+  {
+   "q": "In Ch. VIII, how does the Beloved describe Christ's offering of Himself on the Cross?",
+   "choices": [
+    "He offered Himself of His own will to God the Father for our sins, with outstretched hands and naked body, so that nothing remained in Him that was not turned into a sacrifice",
+    "He offered Himself unwillingly, under compulsion",
+    "He offered a part of Himself and kept back the rest",
+    "He offered Himself for the righteous only"
+   ],
+   "answer": 0,
+   "explain": "The pattern is total: therefore our self-oblation must likewise give God ourselves, not merely our things.",
+   "quote": "As I of my own will offered myself unto God the Father on the Cross for thy sins with outstretched hands and naked body",
+   "anchor": "Book 4, Ch. VIII",
+   "part": 17
+  },
+  {
+   "q": "What hard saying follows in Ch. VIII about our gifts to God?",
+   "choices": [
+    "God is pleased with gifts apart from the giver",
+    "All things except thyself are sufficient for God",
+    "Whatsoever thou shalt give Me, if thou give Me not thyself, it cannot please Me",
+    "The more things given, the less self is required"
+   ],
+   "answer": 2,
+   "explain": "As having all things except God would not suffice us, so our gifts without ourselves cannot please Him — resignation of self is the chapter's whole point.",
+   "quote": "As it would not be sufficient for thee if thou hadst all things except Me, even so whatsoever thou shalt give Me,",
+   "anchor": "Book 4, Ch. VIII",
+   "part": 17
+  },
+  {
+   "q": "Who speaks Ch. IX, and what does he offer to God?",
+   "choices": [
+    "The Voice of the Beloved: He offers the disciple's sins to the Father",
+    "The Voice of the Disciple: he offers himself as a freewill offering, to continue God's for ever, in simplicity of heart",
+    "The Voice of Christ: He offers the prayers of the saints",
+    "The Voice of the Disciple: he offers only his good works"
+   ],
+   "answer": 1,
+   "explain": "'Lord, all that is in the heaven and in the earth is Thine' — the offering widens to all his goodness, though little and imperfect, that God may mend and sanctify it.",
+   "quote": "I desire to offer myself up unto thee as a freewill offering, and to continue Thine for ever",
+   "anchor": "Book 4, Ch. IX",
+   "part": 17
+  },
+  {
+   "q": "For whom, among others, does the disciple of Ch. IX offer prayers and Sacramental intercessions?",
+   "choices": [
+    "For those who have injured him, made him sad, spoken evil concerning him, or caused him loss or pain",
+    "For his parents and friends only",
+    "For those who have done him good only",
+    "For the devout who need nothing"
+   ],
+   "answer": 0,
+   "explain": "The offering covers parents, friends, brothers, sisters, benefactors — and, remarkably, enemies; intercession follows self-oblation.",
+   "quote": "I offer also to Thee prayers and Sacramental intercessions for those specially who have injured me in aught, made me sad,",
+   "anchor": "Book 4, Ch. IX",
+   "part": 17
+  },
+  {
+   "q": "Who speaks Ch. X, 'That Holy Communion is not lightly to be omitted,' and to what must we frequently betake ourselves?",
+   "choices": [
+    "The Voice of the Disciple: to the examination of conscience only",
+    "The Voice of the Beloved: to long preparation over many months",
+    "The Voice of the Disciple: to the counsel of wise men alone",
+    "The Voice of the Beloved: to the Fountain of grace and divine mercy, the Fountain of goodness and all purity"
+   ],
+   "answer": 3,
+   "explain": "Frequent recourse obtains healing of our infirmities and strength against the evil spirit's suggestions, which attack men precisely when they prepare for Communion.",
+   "quote": "Thou must frequently betake thee to the Fountain of grace and divine mercy, to the Fountain of goodness and all purity",
+   "anchor": "Book 4, Ch. X",
+   "part": 17
+  },
+  {
+   "q": "What brisk medicine does Ch. X prescribe for deferred confession and communion?",
+   "choices": [
+    "\"Put off confession until devotion returns\"",
+    "\"Defer Communion until every anxiety is gone\"",
+    "\"Cleanse thyself forthwith, spit out the poison with all speed\" — do not put off confession for a long time",
+    "\"Wait for a festival, when custom compelleth\""
+   ],
+   "answer": 2,
+   "explain": "Too much carefulness and anxiety about confession often hinder devotion; we are to follow the counsel of wise men and lay aside perplexity of mind.",
+   "quote": "What profiteth it to put off for long time the confession of thy sins, or to defer Holy Communion? Cleanse thyself forthwith,",
+   "anchor": "Book 4, Ch. X",
+   "part": 17
+  },
+  {
+   "q": "What is said in Ch. X of the man hindered from Communion by sufficient cause?",
+   "choices": [
+    "He loses the fruit of the Sacrament entirely",
+    "If he keeps a good will and pious intention to communicate, he shall not be lacking in the fruit of the Sacrament",
+    "He should communicate regardless of the hindrance",
+    "He is happier than the man who communicates"
+   ],
+   "answer": 1,
+   "explain": "The chapter blesses the man who offers himself to God as a whole burnt offering every time he celebrates or communicates, while excusing the truly hindered.",
+   "quote": "But when he is hindered by sufficient cause, yet will he ever have a good will and pious intention to communicate;",
+   "anchor": "Book 4, Ch. X",
+   "part": 17
+  },
+  {
+   "q": "Who speaks Ch. XI, and what two things does he call most necessary in this life?",
+   "choices": [
+    "The Voice of the Beloved: purity of heart and resignation of self",
+    "The Voice of the Disciple: fasting and vigils",
+    "The Voice of the Beloved: the priest's office and the people's prayers",
+    "The Voice of the Disciple: the Body and Blood of Christ and the Holy Scriptures — food and light for the soul detained in the prison of the body"
+   ],
+   "answer": 3,
+   "explain": "Without these two, he says, this miserable life would be intolerable; he gives thanks for the table of holy doctrine furnished by the Prophets and Apostles.",
+   "quote": "For two things do I feel to be exceedingly necessary to me in this life, without which this miserable life would be intolerable to me",
+   "anchor": "Book 4, Ch. XI",
+   "part": 17
+  },
+  {
+   "q": "Who speaks Ch. XII, and how does He describe Himself and the heart He seeks?",
+   "choices": [
+    "The Voice of the Disciple: \"Who shall grant unto me, O Lord, that I may find Thee alone\"",
+    "The Voice of the Beloved: \"Thou oughtest to seek earnestly the grace of devotion\"",
+    "The Voice of the Disciple: \"O most sweet and loving Lord, whom now I devoutly desire to receive\"",
+    "The Voice of the Beloved: \"I am the Lover of purity, and Giver of sanctity. I seek a pure heart, and there is the place of My rest\""
+   ],
+   "answer": 3,
+   "explain": "'Prepare for Me the larger upper room furnished, and I will keep the Passover with thee' — diligence in preparation is the chapter's theme, before and after receiving.",
+   "quote": "I am the Lover of purity, and Giver of sanctity. I seek a pure heart, and there is the place of My rest",
+   "anchor": "Book 4, Ch. XII",
+   "part": 18
+  },
+  {
+   "q": "What limit does Ch. XII set on preparation by our own merit?",
+   "choices": [
+    "A whole year of preparation makes a man fully sufficient",
+    "Thou canst not make sufficient preparation out of the merit of any action of thine, even though thou shouldest prepare thyself for a whole year",
+    "Preparation is sufficient when devotion is felt",
+    "No preparation at all is needed by the devout"
+   ],
+   "answer": 1,
+   "explain": "When devotion is given, give thanks — it is not because thou art worthy, but because God had mercy on thee.",
+   "quote": "Yet know thou that thou canst not make sufficient preparation out of the merit of any action of thine,",
+   "anchor": "Book 4, Ch. XII",
+   "part": 18
+  },
+  {
+   "q": "What double duty does Ch. XII lay on the communicant?",
+   "choices": [
+    "To prepare before, and to examine others after",
+    "To feel devotion before, and to demand it after",
+    "Not only to prepare himself for devotion before Communion, but also to keep himself with all diligence therein after receiving the Sacrament",
+    "To prepare a year before, and rest a year after"
+   ],
+   "answer": 2,
+   "explain": "Preparation looks both ways around the Sacrament; custody after receiving is as much a part of diligence as approach before it.",
+   "quote": "But thou oughtest not only to prepare thyself for devotion before Communion, thou must also keep thyself with all diligence therein after receiving the Sacrament",
+   "anchor": "Book 4, Ch. XII",
+   "part": 18
+  },
+  {
+   "q": "Who speaks Ch. XIII, 'That the devout soul ought with the whole heart to yearn after union with Christ,' and what does he long for?",
+   "choices": [
+    "The Voice of the Disciple: to find God alone, open all his heart to Him, and enjoy Him as much as his soul desireth",
+    "The Voice of the Beloved: to be sought with the whole heart",
+    "The Voice of Christ: to enter into the devout soul",
+    "The Voice of the Disciple: to be renowned among the nations"
+   ],
+   "answer": 0,
+   "explain": "'Verily Thou art my Beloved, the choicest among ten thousand' — no creature under heaven is so beloved as the devout soul to which God entereth in.",
+   "quote": "Who shall grant unto me, O Lord, that I may find Thee alone, and open all my heart unto Thee,",
+   "anchor": "Book 4, Ch. XIII",
+   "part": 18
+  },
+  {
+   "q": "In Ch. XIV, what do the devout persons the disciple calls to mind prove by their ardent faith?",
+   "choices": [
+    "They prove that fervour is given to all alike",
+    "They prove that desire is unnecessary",
+    "They prove that mercy cannot grant such grace to others",
+    "They verily know their Lord in the breaking of bread, their hearts burning while He opens to them the Scriptures on the way"
+   ],
+   "answer": 3,
+   "explain": "The Emmaus wording is the Gospel's, cited in the text; the disciple takes comfort that God's mercy is able to grant him the same grace of fervour in His good pleasure.",
+   "quote": "For they verily know their Lord in the breaking of bread, whose heart so ardently burneth within them",
+   "anchor": "Book 4, Ch. XIV",
+   "part": 18
+  },
+  {
+   "q": "Who speaks Ch. XV, 'That the grace of devotion is acquired by humility and self-denial,' and what handling of devotion does it prescribe?",
+   "choices": [
+    "The Voice of the Disciple: demand it instantly, for grace is owed to the devout",
+    "The Voice of the Beloved: devotion is acquired by learning and disputation",
+    "The Voice of the Beloved: seek it earnestly, ask it fervently, wait for it patiently and faithfully, receive it gratefully, preserve it humbly",
+    "The Voice of the Disciple: keep it proudly, as a sign of election"
+   ],
+   "answer": 2,
+   "explain": "If grace were always given immediately at the wish, it would hardly be bearable to weak man; hence the waiting.",
+   "quote": "Thou oughtest to seek earnestly the grace of devotion, to ask it fervently, to wait for it patiently and faithfully, to receive it gratefully,",
+   "anchor": "Book 4, Ch. XV",
+   "part": 18
+  },
+  {
+   "q": "According to Ch. XV, when does a man's heart become enlarged?",
+   "choices": [
+    "When grace is given immediately at his wish",
+    "When, having given himself unto God with all his heart and put himself wholly into His hand, he sees the hand of the Lord is with him",
+    "When he seeks this or that according to his own pleasure",
+    "When men admire his devotion"
+   ],
+   "answer": 1,
+   "explain": "Self-giving without reserve — seeking neither this nor that according to our own will — is the chapter's condition for the enlarged heart.",
+   "quote": "Then shall he see, and flow together, and wonder, and his heart shall be enlarged within him",
+   "anchor": "Book 4, Ch. XV",
+   "part": 18
+  },
+  {
+   "q": "Who speaks Ch. XVI, 'That we ought to lay open our necessities to Christ,' and how does he stand before God?",
+   "choices": [
+    "The Voice of the Disciple: \"I stand poor and naked before Thee, requiring grace, and imploring mercy\"",
+    "The Voice of the Beloved: \"I am the Lover of purity\"",
+    "The Voice of the Disciple: \"I am rich and increased with goods\"",
+    "The Voice of the Beloved: \"Prepare for Me the larger upper room\""
+   ],
+   "answer": 0,
+   "explain": "He knows his own infirmity and the evils and vices he lies in, how often he is burdened, tempted, and defiled; he begs to be refreshed, kindled, and illumined.",
+   "quote": "Behold, I stand poor and naked before Thee, requiring grace, and imploring mercy. Refresh the hungry suppliant,",
+   "anchor": "Book 4, Ch. XVI",
+   "part": 18
+  },
+  {
+   "q": "What transformation does the disciple of Ch. XVI beg for?",
+   "choices": [
+    "That he may be transformed into an angel at once",
+    "That his necessities may be removed without grace",
+    "That God would altogether kindle, consume, and transform him into Himself, that he may be made one spirit with Him",
+    "That he may cease to stand in need"
+   ],
+   "answer": 2,
+   "explain": "Union 'by the grace of inward union' is the end toward which laying open our necessities tends.",
+   "quote": "Oh that Thou wouldest altogether by Thy presence, kindle, consume, and transform me into Thyself; that I may be made one spirit with Thee,",
+   "anchor": "Book 4, Ch. XVI",
+   "part": 18
+  },
+  {
+   "q": "Who speaks Ch. XVII, 'Of fervent love and vehement desire of receiving Christ,' and what does he offer though unworthy of the saints' feelings?",
+   "choices": [
+    "The Voice of the Beloved: He offers the disciple's affection for him",
+    "The Voice of the Disciple: he offers the whole affection of his heart, even as though he alone had all those most acceptable feelings of devotion",
+    "The Voice of Christ: He receives only perfect devotion",
+    "The Voice of the Disciple: he offers nothing, having no devotion"
+   ],
+   "answer": 1,
+   "explain": "With deepest devotion and fervent love he longs to receive, as John the Baptist leapt for joy in the womb at Christ's presence — the Gospel scene the text cites.",
+   "quote": "And although I be unworthy to have all those feelings of devotion, yet do I offer Thee the whole affection of my heart",
+   "anchor": "Book 4, Ch. XVII",
+   "part": 18
+  },
+  {
+   "q": "What is the whole subject of this final chapter, as its heading declares?",
+   "choices": [
+    "That a man should not be a curious searcher of the Sacrament, but a humble imitator of Christ, submitting his sense to holy faith",
+    "That a man should search the Sacrament until he understands it fully",
+    "That the Sacrament is to be received rarely and with fear alone",
+    "That reason should precede faith in all divine things"
+   ],
+   "answer": 0,
+   "explain": "The book that began with Christ's invitation ends with the Beloved's warning — curiosity about the profound Sacrament plunges a man into the abyss of doubt.",
+   "quote": "That a man should not be a curious searcher of the Sacrament, but a humble imitator of Christ, submitting his sense to holy faith",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "Who speaks Ch. XVIII, and what does he warn against at the outset?",
+   "choices": [
+    "The Voice of the Disciple: \"I stand poor and naked before Thee\"",
+    "The Voice of Christ: \"Come unto Me, all ye that labour\"",
+    "The Voice of the Beloved: \"Thou must take heed of curious and useless searching into this most profound Sacrament, if thou wilt not be plunged into the abyss of doubt\"",
+    "The Voice of the Beloved: \"Prepare for Me the larger upper room furnished\""
+   ],
+   "answer": 2,
+   "explain": "'He that is a searcher of Majesty shall be oppressed by the glory thereof' — God is able to do more than man can understand. (The searcher-of-Majesty wording is Proverbs', cited in the text.)",
+   "quote": "Thou must take heed of curious and useless searching into this most profound Sacrament, if thou wilt not be plunged into the abyss of doubt",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "What is 'blessed' in Ch. XVIII's second section?",
+   "choices": [
+    "The intellect that masters every difficulty",
+    "The simplicity which leaveth alone the difficult paths of questionings, and followeth the plain and firm steps of God's commandments",
+    "The doubt that purifies faith by destroying it",
+    "The questioning that loses devotion"
+   ],
+   "answer": 1,
+   "explain": "Many have lost devotion whilst they sought to search into deeper things — the chapter's sober historical observation.",
+   "quote": "Blessed is the simplicity which leaveth alone the difficult paths of questionings, and followeth the plain and firm steps of God's commandments",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "What two things, according to Ch. XVIII, are required of the communicant?",
+   "choices": [
+    "Faith and a perfect understanding of the mystery",
+    "Intellect and curiosity rightly used",
+    "Devotion felt and fervour experienced",
+    "Faith, and a sincere life — not loftiness of intellect, nor searching into the depths of God"
+   ],
+   "answer": 3,
+   "explain": "Faith is required of thee, and a sincere life: the book's final doctrinal word gathers up Book 1's opening lesson against deep words without humility.",
+   "quote": "Faith is required of thee, and a sincere life, not loftiness of intellect, nor deepness in the mysteries of God",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "How does Ch. XVIII treat temptations concerning faith and the Sacrament?",
+   "choices": [
+    "They are not to be imputed to the tempted man himself, but rather to the enemy; he should not dispute with his thoughts nor answer the devil's doubts, but believe God's word",
+    "They prove the man has lost his faith",
+    "They should be debated at length until reason is satisfied",
+    "They are to be answered by curious searching"
+   ],
+   "answer": 0,
+   "explain": "Care not for the doubt, dispute not with thine own thoughts — believe the words of God and His saints and prophets, and the enemy will flee ashamed.",
+   "quote": "There are some who are grievously tempted concerning faith and the Sacrament;",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "With what manner of approach does Ch. XVIII bid us draw nigh?",
+   "choices": [
+    "With anxious examination of every difficulty first",
+    "With confidence in our own understanding",
+    "With familiarity and little reverence",
+    "\"With simple and undoubting faith, and... supplicating reverence,\" committing what we cannot understand, without anxiety, to Almighty God"
+   ],
+   "answer": 3,
+   "explain": "God deceiveth thee not; he is deceived who believes too much in himself — trust is the chapter's antidote to anxiety.",
+   "quote": "Go forward therefore with simple and undoubting faith, and draw nigh unto the Sacrament with supplicating reverence",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "What order between reason and faith does Ch. XVIII lay down?",
+   "choices": [
+    "Reason ought to precede faith and judge it",
+    "Reason and faith have nothing to do with each other",
+    "All reason and natural investigation ought to follow faith, not to precede it, nor to break it",
+    "Faith is to be broken wherever reason objects"
+   ],
+   "answer": 2,
+   "explain": "Faith and love here take the highest place and work in hidden ways in this most holy Sacrament — the final ordering of the whole book's teaching.",
+   "quote": "All reason and natural investigation ought to follow faith, not to precede, nor to break it",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "How does this final chapter answer the very first chapter of Book 1?",
+   "choices": [
+    "It contradicts Book 1 by exalting intellect",
+    "Book 1 asked what deep discussion of the Trinity profits without humility; Ch. XVIII closes the circle — not loftiness of intellect but faith and a sincere life are required",
+    "It concerns a different subject with no connection",
+    "It repeats Book 1's words exactly"
+   ],
+   "answer": 1,
+   "explain": "From the imitation of Christ in Book 1 to the imitation of Christ at the altar in Book 4, Ch. XVIII, the argument is one: humble faith over curious intellect.",
+   "quote": "Many have lost devotion whilst they sought to search into deeper things",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "In Ch. XVIII, who is said to be deceived?",
+   "choices": [
+    "He who believeth too much in himself — God deceiveth thee not",
+    "He who trusts God's word simply",
+    "He who commits what he cannot understand to Almighty God",
+    "He who follows the plain steps of the commandments"
+   ],
+   "answer": 0,
+   "explain": "God walks with the simple-hearted and reveals Himself to humble minds, giving understanding to the little ones.",
+   "quote": "God deceiveth thee not; he is deceived who believeth too much in himself. God walketh with the simple",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  },
+  {
+   "q": "Why is this chapter placed as the book's conclusion, after seventeen chapters urging frequent and fervent communion?",
+   "choices": [
+    "Because the author changed his mind about communion",
+    "Because frequent communion is here withdrawn",
+    "Because fervour must be guarded by humility: the last danger at the altar is not coldness only, but the curiosity that loses devotion by searching into deeper things",
+    "Because faith is here replaced by reason"
+   ],
+   "answer": 2,
+   "explain": "The exhortation to come often (Ch. III, Ch. X) stands; the final chapter fences the approach with simple faith, so that devotion gained is not lost by prying.",
+   "quote": "For faith and love do here especially take the highest place, and work in hidden ways in this most holy and exceeding excellent Sacrament",
+   "anchor": "Book 4, Ch. XVIII",
+   "part": 19
+  }
+ ]
+}

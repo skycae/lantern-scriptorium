@@ -1,0 +1,584 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "An old man, a stranger to the law courts, answers twenty years of slander before he answers the charge.",
+  "1": "The cross-examination tightens: intention, atheism, and a riddle of mules and demigods.",
+  "2": "The verdict is in, and Socrates proposes his own desert: maintenance at the public table, then a conversation about death."
+ },
+ "questions": [
+  {
+   "q": "Of all his accusers' falsehoods, which one does Socrates say amazed him most?",
+   "choices": [
+    "That the jury should be on their guard against being deceived by the force of his eloquence, when he was about to prove himself anything but a great speaker",
+    "That he took money for teaching",
+    "That he had studied things in the heavens",
+    "That he had corrupted particular named young men"
+   ],
+   "answer": 0,
+   "explain": "The warning refuted itself in advance: once Socrates opened his lips, the court would see no orator. His one concession is that if eloquence means the force of truth, then he is eloquent, in a way very different from theirs.",
+   "quote": "they said that you should be upon your guard and not allow yourselves to be deceived by the force of my eloquence",
+   "anchor": "Part 1, opening",
+   "part": 0
+  },
+  {
+   "q": "What favour does Socrates ask about the manner of his defence?",
+   "choices": [
+    "That the trial be postponed until Chaerephon can testify",
+    "That the accusers speak first a second time",
+    "That he be judged as a stranger to the court's language: let the speaker speak truly and the judge decide justly, and never mind the manner",
+    "That young men be excluded from the audience"
+   ],
+   "answer": 2,
+   "explain": "He is over seventy and in a court for the first time, though famous for talking in the agora at the money-changers' tables. Athens would excuse a foreigner's native tongue; he asks the same excuse for his accustomed one.",
+   "quote": "I am more than seventy years of age, and appearing now for the first time in a court of law",
+   "anchor": "Part 1, opening",
+   "part": 0
+  },
+  {
+   "q": "Why does Socrates say he fears the old accusers more than Anytus and his associates?",
+   "choices": [
+    "Because the old accusers are more numerous in the jury itself",
+    "Because the old accusers include the Thirty",
+    "Because Anytus has already withdrawn his charge",
+    "Because they began when the jurors were children, took possession of their minds, and their cause was heard by default, with no one to answer"
+   ],
+   "answer": 3,
+   "explain": "Recent charges can be answered in a day; a prejudice planted in childhood and repeated for years cannot. That is why he answers the ancient slander first, though it is the harder fight.",
+   "quote": "I am more afraid of them than of Anytus and his associates",
+   "anchor": "Part 1, the two classes of accusers",
+   "part": 0
+  },
+  {
+   "q": "Why does Socrates describe his defence against the old accusers as fighting with shadows?",
+   "choices": [
+    "Because they accuse him only in dreams and omens",
+    "Because he cannot name them, bring them into court, or cross-examine them; he must argue when there is no one who answers",
+    "Because they are all dead",
+    "Because their charge was written anonymously on the temple wall"
+   ],
+   "answer": 1,
+   "explain": "Except for 'the chance case of a Comic poet,' the slanderers are nameless, working through envy and repetition. A defendant cannot question a rumour, so the whole first defence is conducted against an empty chair.",
+   "quote": "I must simply fight with shadows in my own defence, and argue when there is no one who answers",
+   "anchor": "Part 1, the two classes of accusers",
+   "part": 0
+  },
+  {
+   "q": "Socrates sums up the old slander in an affidavit of his own. What does it charge?",
+   "choices": [
+    "That Socrates refused military service and fled at Delium",
+    "That Socrates kept a school and charged five minae",
+    "That Socrates is an evil-doer and a curious person, who searches into things under the earth and in heaven, makes the worse appear the better cause, and teaches these doctrines to others",
+    "That Socrates plotted with the Thirty against the democracy"
+   ],
+   "answer": 2,
+   "explain": "This is the portrait Athens grew up with: the natural philosopher and sophist in one. Everything in the first defence is aimed at this composite figure rather than at the legal indictment.",
+   "quote": "Socrates is an evil-doer, and a curious person, who searches into things under the earth and in heaven",
+   "anchor": "Part 1, the old accusation",
+   "part": 0
+  },
+  {
+   "q": "How does Socrates answer the charge that he speculates about things above and below the earth?",
+   "choices": [
+    "He appeals to the jurors themselves as witnesses: many present have heard him for years, and none has ever heard him hold forth on such matters",
+    "He admits studying them in youth but says he has reformed",
+    "He blames Aristophanes for inventing the whole portrait in the Clouds",
+    "He argues that natural philosophy is lawful in Athens"
+   ],
+   "answer": 0,
+   "explain": "It is the defence of a public life: his conversations were open to all, so the court itself is his evidence. The comedy of Aristophanes is named as the portrait's source, but the refutation is the audience's own memory.",
+   "quote": "it is just what you have yourselves seen in the comedy of Aristophanes",
+   "anchor": "Part 1, the old accusation",
+   "part": 0
+  },
+  {
+   "q": "What does Socrates say of Evenus of Paros, the teacher who charges five minae?",
+   "choices": [
+    "That Evenus is a fraud who should be prosecuted",
+    "Happy is Evenus, if he really has this wisdom and teaches at such a moderate charge; but the truth is that Socrates himself has no knowledge of the kind",
+    "That Evenus offered to teach him for nothing",
+    "That Callias was cheated and should demand his money back"
+   ],
+   "answer": 1,
+   "explain": "The story, drawn from Callias, the great spender on sophists, separates Socrates from the paid teachers without mocking them: instruction in human and political virtue would be honourable, if anyone had it to sell. He disclaims having it.",
+   "quote": "Had I the same, I should have been very proud and conceited; but the truth is that I have no knowledge of the kind",
+   "anchor": "Part 1, teachers and fees",
+   "part": 0
+  },
+  {
+   "q": "Who brought back the Delphic oracle's answer, and what was it?",
+   "choices": [
+    "Meletus asked, and was told Socrates was impious",
+    "Anytus asked, and was told Socrates would die by the hemlock",
+    "The priests of Delphi announced it unasked at the festival",
+    "Chaerephon, Socrates' impetuous friend, asked whether anyone was wiser than Socrates, and the Pythian prophetess answered that there was no man wiser"
+   ],
+   "answer": 3,
+   "explain": "Chaerephon is dead, but his brother is in court to confirm the story. This oracle is the defence's foundation: everything Socrates has done since was an attempt to understand, or refute, that single sentence.",
+   "quote": "he asked the oracle to tell him whether anyone was wiser than I was, and the Pythian prophetess answered, that there was no man wiser",
+   "anchor": "Part 1, the oracle",
+   "part": 0
+  },
+  {
+   "q": "Why did Socrates go to the politician reputed wise, and what did he conclude?",
+   "choices": [
+    "To refute the oracle by finding a wiser man; he concluded the man thought he knew what he did not know, while Socrates at least neither knew nor thought he knew",
+    "To learn statecraft; he concluded the man was his superior",
+    "To recruit him against the sophists; the man refused",
+    "To ask for political protection at the trial"
+   ],
+   "answer": 0,
+   "explain": "The examination was an experiment on the god's meaning, not vanity. Its result, that seeming wisdom is ignorance unaware of itself, earned him the man's hatred, and the pattern repeated with each new pretender.",
+   "quote": "for he knows nothing, and thinks that he knows; I neither know nor think that I know",
+   "anchor": "Part 1, the politicians",
+   "part": 0
+  },
+  {
+   "q": "What did Socrates find among the poets, when he asked them the meaning of their own finest passages?",
+   "choices": [
+    "That they could explain every line but refused to teach him",
+    "That they plagiarised the older poets",
+    "That they knew nothing of metre or music",
+    "That they write not by wisdom but by a sort of genius and inspiration, like diviners who say many fine things without understanding them, yet believed themselves wisest in all things on the strength of their poetry"
+   ],
+   "answer": 3,
+   "explain": "Others present, he says, could have talked better about the poems than their makers. Inspiration without knowledge is the finding, and the poets' real offence was extending their gift into a claim to universal wisdom.",
+   "quote": "not by wisdom do poets write poetry, but by a sort of genius and inspiration",
+   "anchor": "Part 1, the poets",
+   "part": 0
+  },
+  {
+   "q": "The artisans really did know things Socrates did not. Why did he still judge himself better off as he was?",
+   "choices": [
+    "Because manual knowledge is worthless beside philosophy",
+    "Because the artisans charged money for their knowledge",
+    "Because their genuine craft knowledge was overshadowed by the same defect as the poets': being good workmen, they thought they knew all sorts of high matters too",
+    "Because the oracle had forbidden him to learn a trade"
+   ],
+   "answer": 2,
+   "explain": "He puts the question to himself on the oracle's behalf: their knowledge plus their ignorance, or his neither? Real skill corrupted by pretension is the recurring pattern, and the artisans complete the survey of the reputed wise.",
+   "quote": "because they were good workmen they thought that they also knew all sorts of high matters, and this defect in them overshadowed their wisdom",
+   "anchor": "Part 1, the artisans",
+   "part": 0
+  },
+  {
+   "q": "What, finally, does Socrates say the oracle meant?",
+   "choices": [
+    "That Socrates possessed a secret doctrine from the god",
+    "That God only is wise, and human wisdom is worth little or nothing; Socrates is used as an illustration: he is wisest who, like Socrates, knows his wisdom is worth nothing",
+    "That the politicians should be exiled from Athens",
+    "That Chaerephon should be honoured as a prophet"
+   ],
+   "answer": 1,
+   "explain": "The riddle dissolves into a standard for everyone. His poverty is entered as evidence: the mission absorbed him entirely, leaving no time for public or private business, which is why the search was a service and not a career.",
+   "quote": "He, O men, is the wisest, who, like Socrates, knows that his wisdom is in truth worth nothing",
+   "anchor": "Part 1, the meaning of the oracle",
+   "part": 0
+  },
+  {
+   "q": "Why, according to Socrates, do the young men who imitate his examinations make him more hated, and who stands behind each formal accuser?",
+   "choices": [
+    "The examined are angry at themselves, and praise Socrates; Meletus acts alone",
+    "The young men pay Socrates, and their fathers object; Anytus speaks for the poets",
+    "The young men examine only foreigners; Lycon speaks for the artisans",
+    "Those examined are angry with Socrates rather than themselves, and repeat the ready-made charges; Meletus speaks for the poets, Anytus for the craftsmen and politicians, Lycon for the rhetoricians"
+   ],
+   "answer": 3,
+   "explain": "The three prosecutors are the three examined classes returning with a legal weapon. Socrates insists his plainness of speech is itself the proof of the story: the hatred it provokes is what the story predicts.",
+   "quote": "Meletus, who has a quarrel with me on behalf of the poets; Anytus, on behalf of the craftsmen and politicians",
+   "anchor": "Part 1, the young imitators",
+   "part": 0
+  },
+  {
+   "q": "In the cross-examination, Meletus is led to say that the laws, the judges, the audience, the senators and the assembly all improve the youth. What does Socrates draw from this?",
+   "choices": [
+    "Then every Athenian improves the youth, and Socrates alone corrupts them, a claim the horse analogy shows to be backwards: with horses, one trainer does good and the many do harm",
+    "That Athens needs no teachers at all",
+    "That Meletus has contradicted the indictment's wording",
+    "That the assembly should be tried in his place"
+   ],
+   "answer": 0,
+   "explain": "Improvement is everywhere a specialist's work; corruption by a lone amateur amid universal improvers reverses the pattern of every craft. The exchange ends with the verdict Socrates wanted: Meletus has shown he never had a thought about the young at all.",
+   "quote": "Then every Athenian improves and elevates them; all with the exception of myself; and I alone am their corrupter?",
+   "anchor": "Part 1, Meletus on the improvers",
+   "part": 0
+  },
+  {
+   "q": "Socrates begins with a question Meletus must answer: which is better, to live among good citizens or among bad ones, and why does the answer matter?",
+   "choices": [
+    "Among good ones, since the good do their neighbours good and the bad do them evil; so no one willingly makes his own neighbours worse",
+    "Among bad ones, because they cannot harm a wise man",
+    "It makes no difference to a philosopher",
+    "Among bad ones, because they are easier to instruct"
+   ],
+   "answer": 0,
+   "explain": "This admission is the hinge of the intention argument: if corrupted neighbours predictably harm the corrupter, then deliberately corrupting the young would be an act no rational man, let alone Socrates, would choose.",
+   "quote": "Which is better, to live among bad citizens, or among good ones?",
+   "anchor": "Part 2, Meletus on intention",
+   "part": 1
+  },
+  {
+   "q": "Meletus says the corruption is intentional. What dilemma does Socrates build on that answer?",
+   "choices": [
+    "Either the young are not corrupted, or the corruption is a crime of the state, not of Socrates",
+    "Either Meletus must produce the corrupted, or withdraw the charge",
+    "Either I do not corrupt them, or I corrupt them unintentionally, and on either view Meletus lies; for unintentional offences call for private warning and instruction, not prosecution",
+    "Either the gods exist, or the indictment falls"
+   ],
+   "answer": 2,
+   "explain": "The argument uses Meletus' own admissions in sequence: neighbours' character affects us, no one likes to be injured, so intentional self-endangering corruption is incredible. And a court, Socrates notes, is a place of punishment, not of the instruction Meletus never attempted.",
+   "quote": "But either I do not corrupt them, or I corrupt them unintentionally; and on either view of the case you lie",
+   "anchor": "Part 2, Meletus on intention",
+   "part": 1
+  },
+  {
+   "q": "Pressed on the gods charge, what clarification does Socrates force from Meletus?",
+   "choices": [
+    "That Socrates believes in the state gods but sacrifices irregularly",
+    "That the new divinities are named in the indictment",
+    "That the daimonion is a foreign god imported from Egypt",
+    "That the charge is complete atheism: Socrates is an atheist simply, and a teacher of atheism"
+   ],
+   "answer": 3,
+   "explain": "Socrates first makes Meletus choose between two very different charges, different gods or no gods. Meletus chooses the stronger one, and the stronger one is the one Socrates can dismantle.",
+   "quote": "do you mean that I am an atheist simply, and a teacher of atheism?",
+   "anchor": "Part 2, Meletus on the gods",
+   "part": 1
+  },
+  {
+   "q": "Meletus says Socrates holds the sun to be stone and the moon earth. Whose doctrines are these, and what is Socrates' point?",
+   "choices": [
+    "Protagoras'; that books are unreliable witnesses",
+    "Anaxagoras the Clazomenian's, found in his books and heard at the theatre for a drachma; Meletus is accusing the wrong man, and crediting the judges with not knowing it",
+    "Socrates' own early doctrines, which he now recants",
+    "The poets', whom Socrates is protecting"
+   ],
+   "answer": 1,
+   "explain": "The youth could buy these teachings cheaply at the theatre without Socrates. The jab also flatters the court: Meletus' case depends on supposing the judges illiterate about a famous book.",
+   "quote": "these doctrines are found in the books of Anaxagoras the Clazomenian, which are full of them",
+   "anchor": "Part 2, the sun and moon",
+   "part": 1
+  },
+  {
+   "q": "What contradiction in the indictment does Socrates call Meletus' facetious riddle?",
+   "choices": [
+    "That he is charged with corrupting the young and with teaching them too well",
+    "That he is accused by a poet and a craftsman in one person",
+    "That the indictment swears he believes in divine or spiritual agencies, new or old, while also charging him with believing in no gods at all",
+    "That the charge names no date or place"
+   ],
+   "answer": 2,
+   "explain": "Belief in spiritual agencies is sworn in the affidavit itself. Socrates treats the contradiction as a deliberate puzzle set to try the famous wise man, and proceeds to solve it in public.",
+   "quote": "you say first that I do not believe in gods, and then again that I do believe in gods",
+   "anchor": "Part 2, the riddle",
+   "part": 1
+  },
+  {
+   "q": "Which homely analogy clinches the argument about spirits and demigods?",
+   "choices": [
+    "You might as well affirm the existence of mules, and deny that of horses and asses: demigods are sons of gods, so believing in them while denying gods is impossible",
+    "A shepherd cannot tend sheep that do not exist",
+    "A flute-player without flutes is only a man humming",
+    "A city cannot have laws without lawgivers"
+   ],
+   "answer": 0,
+   "explain": "The mules complete the chain begun with horsemanship and flute-playing: activities and offspring imply their sources. If demigods exist, and demigods are gods or sons of gods, the atheism charge collapses on Meletus' own answer, 'He cannot.'",
+   "quote": "You might as well affirm the existence of mules, and deny that of horses and asses.",
+   "anchor": "Part 2, spirits and demigods",
+   "part": 1
+  },
+  {
+   "q": "What premise does Socrates extract with the horsemanship and flute-playing questions?",
+   "choices": [
+    "That all crafts have teachers",
+    "That no man believes in the existence of human or divine activities and agencies without believing in the beings whose activities they are",
+    "That Meletus knows nothing of music",
+    "That spirits are a kind of animal"
+   ],
+   "answer": 1,
+   "explain": "Meletus refuses to answer and has to be answered for, 'by the assistance of the court.' The premise is the lever: belief in divine agencies, which the indictment itself attributes to Socrates, cannot be prised apart from belief in divine beings.",
+   "quote": "Did ever any man believe in horsemanship, and not in horses? or in flute-playing, and not in flute-players?",
+   "anchor": "Part 2, spirits and demigods",
+   "part": 1
+  },
+  {
+   "q": "When the legal defence is done, what does Socrates say will actually destroy him, if he is destroyed?",
+   "choices": [
+    "The evidence of the corrupted youths' fathers",
+    "His own refusal to hire a speech-writer",
+    "The testimony of the god at Delphi",
+    "Not Meletus nor Anytus, but the envy and detraction of the world, which has been the death of many good men before him"
+   ],
+   "answer": 3,
+   "explain": "This returns the trial to its real defendant: the slander of part 1. The prosecutors are instruments; the destroying force is the prejudice the whole defence has been excavating.",
+   "quote": "not Meletus, nor yet Anytus, but the envy and detraction of the world, which has been the death of many good men",
+   "anchor": "Part 2, envy and detraction",
+   "part": 1
+  },
+  {
+   "q": "To the man who asks if he is not ashamed of a life that brings him to an untimely end, how does Socrates reply?",
+   "choices": [
+    "That a man who is good for anything ought not to calculate the chance of living or dying, but only whether he is doing right or wrong",
+    "That shame belongs to his accusers alone",
+    "That death is nothing to a philosopher and shame an illusion",
+    "That he expects the gods to rescue him"
+   ],
+   "answer": 0,
+   "explain": "Achilles is the measure: the son of Thetis despised danger in comparison with disgrace, choosing a short life over a dishonoured one. Calculation of survival is itself the shameful act, on Socrates' scale.",
+   "quote": "a man who is good for anything ought not to calculate the chance of living or dying",
+   "anchor": "Part 2, the post of duty",
+   "part": 1
+  },
+  {
+   "q": "How do Potidaea, Amphipolis and Delium function in the argument?",
+   "choices": [
+    "They are battles where Socrates claims special honours",
+    "They are places where the oracle spoke to him",
+    "They are cities that acquitted him of similar charges",
+    "They are posts where the generals Athens chose stationed him and he remained facing death; deserting the post where God has stationed him, the philosopher's mission, would be the true impiety"
+   ],
+   "answer": 3,
+   "explain": "The military record is converted into a doctrine of stations: obedience held under the generals, and must hold under the god. Fear of death as a motive for desertion would prove the atheism charge better than Meletus has.",
+   "quote": "when I was ordered by the generals whom you chose to command me at Potidaea and Amphipolis and Delium, remained where they placed me",
+   "anchor": "Part 2, the post of duty",
+   "part": 1
+  },
+  {
+   "q": "In the gadfly passage, why would killing Socrates injure Athens more than it injures him?",
+   "choices": [
+    "Because his family would avenge him",
+    "Because the oracle would curse the city",
+    "Because he is God's gift to the state, a gadfly attached to a great and noble steed who is tardy in his motions owing to his size and requires to be stirred into life",
+    "Because his death would start a civil war"
+   ],
+   "answer": 2,
+   "explain": "The ludicrous figure, as he calls it, reverses the trial's premise: the nuisance is the benefactor, and the sluggish horse, not the fly, suffers by the sting's removal. A bad man, he adds, is not permitted to injure a better than himself anyway.",
+   "quote": "I am that gadfly which God has attached to the state",
+   "anchor": "Part 2, the gadfly",
+   "part": 1
+  },
+  {
+   "q": "What is the sign, or daimonion, and why does Socrates say it kept him out of politics?",
+   "choices": [
+    "A dream that recurs each year; it warned him the assembly was corrupt",
+    "A kind of voice that came to him from childhood, which always forbids but never commands; a politician who opposed the multitude's injustices, as he would have, would not have survived to do any good",
+    "An eagle seen before battles; it marked him as sacred",
+    "A voice that commands him to examine others; it ordered him to avoid the senate"
+   ],
+   "answer": 1,
+   "explain": "The sign's purely negative character is the detail Meletus' indictment gets wrong by ridicule. Its political consequence was protective: the private mission could last seventy years precisely because it was private.",
+   "quote": "This sign, which is a kind of voice, first began to come to me when I was a child; it always forbids but never commands",
+   "anchor": "Part 2, the sign",
+   "part": 1
+  },
+  {
+   "q": "What evidence from his own life under the Thirty does Socrates offer that he would never yield to injustice from fear of death?",
+   "choices": [
+    "He hid Leon of Salamis in his own house for a month",
+    "He prosecuted the Thirty after their fall",
+    "He refused to pay the tax the Thirty imposed",
+    "When the Thirty ordered him with four others to bring Leon the Salaminian from Salamis to be put to death, he simply went home, though the act might have cost him his life"
+   ],
+   "answer": 3,
+   "explain": "Paired with his lone stand as senator against the illegal trial of the generals under the democracy, the Leon episode shows the same man under both regimes: 'not in word only but in deed,' he cared not a straw for death beside doing wrong. (The game's text places both episodes in this part of the defence.)",
+   "quote": "The only office of state which I ever held, O men of Athens, was that of senator",
+   "anchor": "Part 2, Leon and the generals",
+   "part": 1
+  },
+  {
+   "q": "Socrates ends the defence by pointing into the courtroom itself. What does he invite Meletus to do, and why?",
+   "choices": [
+    "To produce as witnesses the grown-up associates or their fathers, brothers and kinsmen, if any of them suffered evil at Socrates' hands; instead, those very relatives are present and ready to witness for the supposed corrupter",
+    "To name the price of withdrawing the charge",
+    "To examine Chaerephon's brother about the oracle",
+    "To ask the young men present to leave"
+   ],
+   "answer": 0,
+   "explain": "Crito and Critobulus, Plato, Apollodorus' brother and the rest are named in the audience. The absence of the prosecution's natural witnesses, and the presence of the defence's, is offered as the trial's most eloquent fact.",
+   "quote": "For all these are ready to witness on behalf of the corrupter, of the injurer of their kindred, as Meletus and Anytus call me",
+   "anchor": "Part 2, the witnesses present",
+   "part": 1
+  },
+  {
+   "q": "Why does Socrates refuse to plead with tears and produce his children in court, as other defendants do?",
+   "choices": [
+    "Because he will do none of these things though his life is in danger; such spectacles are dishonourable, and bring reproach on the city",
+    "Because his children are too young to appear",
+    "Because the law forbids relatives in court",
+    "Because his family has disowned him"
+   ],
+   "answer": 0,
+   "explain": "He anticipates the juror who is angered precisely by the contrast with tearful defendants, and addresses him directly: the refusal is not bravado but a judgment about what a trial is for.",
+   "quote": "whereas I, who am probably in danger of my life, will do none of these things",
+   "anchor": "Part 3, refusing to beg",
+   "part": 2
+  },
+  {
+   "q": "What is wrong, in principle, with winning acquittal by entreaty?",
+   "choices": [
+    "It takes too long and wearies the judges",
+    "Entreaty works only for the rich",
+    "The judge's duty is not to make a present of justice but to give judgment, under oath to judge according to the laws; to beg is to train him in perjury, which is itself impiety, a strange plea from a man tried for impiety",
+    "The gods dislike tears"
+   ],
+   "answer": 2,
+   "explain": "Informing and convincing are the defendant's proper tools; favour-buying corrupts the court's oath. Socrates turns his own indictment into a reason for refusing the usual road to acquittal.",
+   "quote": "his duty is, not to make a present of justice, but to give judgment",
+   "anchor": "Part 3, refusing to beg",
+   "part": 2
+  },
+  {
+   "q": "How close was the vote, and what does Socrates say about Meletus' share in it?",
+   "choices": [
+    "He was condemned by hundreds; Meletus alone devised the charge",
+    "The votes were exactly equal, and the lot condemned him",
+    "He was acquitted of corruption but condemned for impiety",
+    "Had thirty votes gone over to the other side, he would have been acquitted; and without Anytus and Lycon, Meletus would not have won a fifth part of the votes and would have been fined a thousand drachmae"
+   ],
+   "answer": 3,
+   "explain": "The narrowness surprises him; he had expected a far larger majority. The arithmetic also quietly acquits the city's judgment of its worst reading: the chief prosecutor, unsupported, would have failed the legal threshold.",
+   "quote": "had thirty votes gone over to the other side, I should have been acquitted",
+   "anchor": "Part 3, the verdict",
+   "part": 2
+  },
+  {
+   "q": "Meletus proposes death. What does Socrates first propose as his own desert, and on what ground?",
+   "choices": [
+    "Exile to Delphi, where the god honoured him",
+    "Maintenance in the Prytaneum, the reward fitting a poor man who is the city's benefactor and needs leisure to instruct it, deserved far more than an Olympic victor's",
+    "A fine of one mina, all he possesses",
+    "Public silence for one year"
+   ],
+   "answer": 1,
+   "explain": "The counter-proposal is the defence restated as a sentence: the Olympic winner makes the city seem happy, Socrates makes it be happy, and the winner's horses need the feeding more than he does. It is deliberately unacceptable, and that is its function.",
+   "quote": "There can be no reward so fitting as maintenance in the Prytaneum, O men of Athens",
+   "anchor": "Part 3, the counter-penalty",
+   "part": 2
+  },
+  {
+   "q": "What picture of his life does Socrates give as the basis for deserving reward rather than punishment?",
+   "choices": [
+    "A life of military service and wounds",
+    "A life of poverty chosen to escape taxation",
+    "The man who never had the wit to be idle, careless of wealth, family interests, offices and parties, who went privately to each citizen to persuade him to look to virtue before his affairs",
+    "A life spent writing defences of the laws"
+   ],
+   "answer": 2,
+   "explain": "Too honest to be a politician and live, he says, he did his good one man at a time. The penalty speech is thus no sudden defiance; it is the gadfly argument with a price attached.",
+   "quote": "the man who has never had the wit to be idle during his whole life; but has been careless of what the many care for",
+   "anchor": "Part 3, the counter-penalty",
+   "part": 2
+  },
+  {
+   "q": "After the Prytaneum, what penalty does Socrates actually name, and who stands behind it?",
+   "choices": [
+    "Thirty minae, which Plato, Crito, Critobulus and Apollodorus bid him name and for which they will be the sureties",
+    "One mina of his own, and no more",
+    "His house and furniture, valued by the court",
+    "A talent, to be paid by his sons when grown"
+   ],
+   "answer": 0,
+   "explain": "He could afford perhaps a mina; his friends in court multiply it thirtyfold and pledge themselves. The detail matters for the portrait: the corrupter's supposed victims' circle underwrites his fine.",
+   "quote": "Plato, Crito, Critobulus, and Apollodorus, my friends here, bid me say thirty minae, and they will be the sureties.",
+   "anchor": "Part 3, the fine",
+   "part": 2
+  },
+  {
+   "q": "Why will Socrates not propose exile, with silence in a foreign city?",
+   "choices": [
+    "Because no city would receive a condemned man",
+    "Because to hold his tongue would be disobedience to the God, and daily discourse about virtue, examining himself and others, is the greatest good of man; the unexamined life is not worth living",
+    "Because his sons are too young to travel",
+    "Because exile is legally worse than death"
+   ],
+   "answer": 1,
+   "explain": "He knows the answer will not be believed, and gives it anyway: the mission is not a habit he can retire from but an order he holds. Exile merely exports the same gadfly to another horse, whose young men will drive him on again.",
+   "quote": "that the unexamined life is not worth living",
+   "anchor": "Part 3, refusing silence",
+   "part": 2
+  },
+  {
+   "q": "What does Socrates prophesy to those who condemned him?",
+   "choices": [
+    "That Athens will fall to Sparta within a year",
+    "That their sons will be corrupted in earnest",
+    "That the oracle will be silent forever",
+    "That punishment far heavier awaits them: more accusers than there are now, younger ones whom he has hitherto restrained, who will be more inconsiderate, since killing examiners does not free a man from giving account of his life"
+   ],
+   "answer": 3,
+   "explain": "Men in the hour of death, he says, are gifted with prophetic power. The prophecy is really the mission's logic projected forward: examination is a need of the city, and removing one examiner multiplies the office.",
+   "quote": "there will be more accusers of you than there are now; accusers whom hitherto I have restrained",
+   "anchor": "Part 3, to the condemners",
+   "part": 2
+  },
+  {
+   "q": "Turning to those who would have acquitted him, what wonderful circumstance does Socrates report about his divine sign?",
+   "choices": [
+    "The internal oracle, which opposed him constantly even about trifles whenever he was about to err, never once opposed him that day, from leaving home to every word of the defence; so what has happened is, he concludes, a good",
+    "It commanded him three times to accept the verdict",
+    "It spoke aloud in the court, though only he heard it",
+    "It fell silent for the first time since his childhood, which he takes as an evil omen"
+   ],
+   "answer": 0,
+   "explain": "The sign's silence is read as evidence, the last piece of testimony in the trial. A monitor that intervened in trifles and did not intervene in this means the outcome cannot be the evil the condemners suppose.",
+   "quote": "Hitherto the divine faculty of which the internal oracle is the source has constantly been in the habit of opposing me even about trifles",
+   "anchor": "Part 3, the sign's silence",
+   "part": 2
+  },
+  {
+   "q": "What are the two possibilities for death that give Socrates great reason to hope it is a good?",
+   "choices": [
+    "Judgment with rewards, or judgment with punishments",
+    "Return to Athens in another body, or rest in the Isles of the Blest",
+    "Oblivion for the wicked, and fame for the good",
+    "Either a state of nothingness and utter unconsciousness, like a dreamless sleep, which would be an unspeakable gain; or a change and migration of the soul to another world, where he may converse with the heroes of old"
+   ],
+   "answer": 3,
+   "explain": "The reflection is structured as an exhaustive fork: if annihilation, death beats most nights of a life; if migration, it offers the one thing he values, conversation and examination continued among Orpheus, Homer and the unjustly condemned of legend.",
+   "quote": "there is a change and migration of the soul from this world to another",
+   "anchor": "Part 3, death as a good",
+   "part": 2
+  },
+  {
+   "q": "What certainty does Socrates leave with the judges about good men and the gods?",
+   "choices": [
+    "That good men are always rewarded in this life",
+    "That his accusers will be struck by lightning",
+    "That no evil can happen to a good man either in life or after death, and that he and his are not neglected by the gods; his own end has not happened by mere chance",
+    "That the gods have promised him a sign of acquittal in the next world"
+   ],
+   "answer": 2,
+   "explain": "This is the doctrine the whole speech has been building toward, stated now as settled knowledge rather than argument. It is also why he can part from his condemners without anger, only gentle blame.",
+   "quote": "no evil can happen to a good man, either in life or after death",
+   "anchor": "Part 3, to the acquitters",
+   "part": 2
+  },
+  {
+   "q": "What favour does Socrates ask for his sons?",
+   "choices": [
+    "That they be maintained in the Prytaneum in his place",
+    "That his friends punish and trouble them as he troubled Athens, if they care for riches or anything more than virtue, or pretend to be something when they are nothing",
+    "That they be exempted from military service",
+    "That Meletus be made their guardian"
+   ],
+   "answer": 1,
+   "explain": "The gadfly asks for gadflies. It is the mission turned into a will: the reproof he administered is the inheritance he requests, and receiving it, he says, would be justice for both him and them.",
+   "quote": "I would have you trouble them, as I have troubled you, if they seem to care about riches, or anything, more than about virtue",
+   "anchor": "Part 3, the favour for his sons",
+   "part": 2
+  },
+  {
+   "q": "With what words does the Apology end, and what do they leave undecided?",
+   "choices": [
+    "'I forgive my accusers, and commend my soul to the god,' deciding that death is good",
+    "'Let the penalty stand,' deciding nothing at all",
+    "'Remember me when you drink the hemlock of your own,' cursing the jury",
+    "'The hour of departure has arrived, and we go our ways, I to die, and you to live. Which is better God only knows,' leaving the comparison of the two lots to God alone"
+   ],
+   "answer": 3,
+   "explain": "After an hour of arguments that death is a good, the last sentence refuses to claim the verdict between living and dying. The humility of the oracle story, knowing that he does not know, is preserved to the final line.",
+   "quote": "The hour of departure has arrived, and we go our ways--I to die, and you to live. Which is better God only knows.",
+   "anchor": "Part 3, the departure",
+   "part": 2
+  }
+ ]
+}

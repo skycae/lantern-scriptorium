@@ -1,0 +1,1879 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "The search for the highest good begins. What did Book I stake out?",
+  "1": "Virtue is made by doing. How does Book II build character?",
+  "2": "Choice, courage and self-control. What does Book III sort out?",
+  "3": "Money, honour and company. Which virtues does Book IV survey?",
+  "4": "Justice, in all its senses. How does Book V untangle it?",
+  "5": "The thinking virtues. What does Book VI add to the soul's equipment?",
+  "6": "Weakness of will and the puzzle of pleasure. What does Book VII diagnose?",
+  "7": "Friendship takes the stage. What forms does Book VIII say it comes in?",
+  "8": "Duties, self-love and shared life. What does Book IX work out?",
+  "9": "Pleasure, contemplation, and the road into politics. How does the Ethics end?"
+ },
+ "questions": [
+  {
+   "q": "Aristotle opens by claiming that every art, inquiry, action and pursuit aims at what?",
+   "choices": [
+    "Some good",
+    "Pleasure",
+    "Honour from others",
+    "Knowledge for its own sake"
+   ],
+   "answer": 0,
+   "explain": "The very first sentence of the Ethics: all human activity is goal-directed, and the goals are taken to be goods. This sets up the hunt for the one good at which everything else aims.",
+   "quote": "in like manner every action and moral choice, aims, it is thought, at some good",
+   "anchor": "Book I, ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Why are the ends of the master-arts more choice-worthy than the ends of the arts ranged under them?",
+   "choices": [
+    "Because master-artists are paid more than their subordinates",
+    "Because the subordinate arts are pursued for the sake of the master art's end, as bridle-making ranges under horsemanship and horsemanship under the military art",
+    "Because subordinate arts are newer inventions",
+    "Because the master-arts deal with pleasure"
+   ],
+   "answer": 1,
+   "explain": "Book I builds a ladder of ends: bridles for riding, riding for war, each lower end pursued for the sake of the higher. The ladder forces the question of a single highest end, the Chief Good, which the rest of the book hunts.",
+   "quote": "the Ends of the master-arts are more choice-worthy than those ranging under them",
+   "anchor": "Book I, ch. 1-2",
+   "part": 0
+  },
+  {
+   "q": "Why does Aristotle warn that precision in ethics cannot match precision in mathematics?",
+   "choices": [
+    "Because ethics was not yet written down",
+    "Because noble and just actions vary so much that conclusions hold only for the most part",
+    "Because young students refuse to do the proofs",
+    "Because the good itself changes every generation"
+   ],
+   "answer": 1,
+   "explain": "The subject matter is variable, so the educated person seeks only as much exactness as the subject admits. Ethics gives rough outlines true 'for the most part,' unlike the necessities of mathematics.",
+   "quote": "We must be content then, in speaking of such things and from such data, to set forth the truth roughly and in outline",
+   "anchor": "Book I, ch. 3",
+   "part": 0
+  },
+  {
+   "q": "Who does Aristotle say is an unfit hearer of lectures on politics and ethics, and why?",
+   "choices": [
+    "The old, because they forget",
+    "Women, because they lack reason",
+    "The young, because they lack experience and follow their passions",
+    "Foreigners, because they do not know Greek custom"
+   ],
+   "answer": 2,
+   "explain": "The young lack experience of life's actions, the raw material of the subject, and tend to follow passion, so argument alone will not move them. Knowledge here profits only those whose desires are already trained by habit.",
+   "quote": "the young man is not a fit student of Moral Philosophy, for he has no experience in the actions of life",
+   "anchor": "Book I, ch. 3",
+   "part": 0
+  },
+  {
+   "q": "What name do most people give the highest good, according to Aristotle, and where do they agree and disagree?",
+   "choices": [
+    "They call it pleasure, and agree on everything else",
+    "They call it happiness, but dispute what happiness is",
+    "They call it virtue, but cannot define virtue",
+    "They call it wealth, but disagree about its amount"
+   ],
+   "answer": 1,
+   "explain": "Both the many and the refined agree on the name 'happiness' (eudaimonia) and equate it with living and doing well. The quarrel starts when they say what it consists in: pleasure, honour, wealth, or contemplation.",
+   "quote": "but about the Nature of this Happiness, men dispute, and the multitude do not in their account of it agree with the wise",
+   "anchor": "Book I, ch. 4",
+   "part": 0
+  },
+  {
+   "q": "Why does Aristotle reject Plato's universal Form of the Good as the answer he needs?",
+   "choices": [
+    "Because Plato was his teacher and he wants to disagree",
+    "Because goods are spoken of in many ways, and a single separate Form would not be the practicable human good he seeks",
+    "Because Forms exist only for substances",
+    "Because the Good is identical with God"
+   ],
+   "answer": 1,
+   "explain": "Even if there were one Idea of good, it would not be something humans can achieve or possess, and ethics needs an attainable end. 'Good' is also said across all the categories, so no single universal covers it.",
+   "quote": "manifestly it cannot be the object of human action or attainable by Man; but we are in search now of something that is so",
+   "anchor": "Book I, ch. 6",
+   "part": 0
+  },
+  {
+   "q": "What two tests does Aristotle apply to find the final end: it must be complete (final) and what else?",
+   "choices": [
+    "Pleasant",
+    "Honourable",
+    "Self-sufficient",
+    "Approved by the many"
+   ],
+   "answer": 2,
+   "explain": "The highest good is chosen always for itself and never for another, and it is self-sufficient: by itself it makes life choiceworthy and lacking in nothing. Happiness passes both tests; honour, pleasure and virtue are chosen also for the sake of happiness.",
+   "quote": "which taken alone makes life choice-worthy, and to be in want of nothing",
+   "anchor": "Book I, ch. 7",
+   "part": 0
+  },
+  {
+   "q": "In the function argument, what is the distinctive function (ergon) of a human being?",
+   "choices": [
+    "Nutrition and growth, shared with plants",
+    "Perception, shared with animals",
+    "Activity of the soul in accordance with reason",
+    "Making tools and building cities"
+   ],
+   "answer": 2,
+   "explain": "Aristotle strips away what we share with plants (growth) and animals (perception) and finds reason as the human work. The human good is then that activity performed well, in accordance with virtue, over a complete life.",
+   "quote": "the work of Man is a working of the soul in accordance with reason, or at least not independently of reason",
+   "anchor": "Book I, ch. 7",
+   "part": 0
+  },
+  {
+   "q": "How does Aristotle define happiness once the function argument is complete?",
+   "choices": [
+    "A gift of the gods sent by fortune",
+    "Activity of soul in accordance with the best and most complete virtue, in a complete life",
+    "The maximum of pleasure over a lifetime",
+    "A reputation for virtue among one's fellow citizens"
+   ],
+   "answer": 1,
+   "explain": "Happiness is not a state or possession but an activity: the soul acting according to virtue, and if there are several virtues, the best and most complete. The rider 'in a complete life' matters, which the swallow remark underlines.",
+   "quote": "the Good of Man comes to be \"a working of the Soul in the way of Excellence,\"",
+   "anchor": "Book I, ch. 7",
+   "part": 0
+  },
+  {
+   "q": "What point does the remark about the swallow make?",
+   "choices": [
+    "That spring is the best season for study",
+    "That birds migrate like human fortunes",
+    "That one good day or brief spell no more makes a person happy than one swallow makes a summer",
+    "That happiness is mostly a matter of luck"
+   ],
+   "answer": 2,
+   "explain": "Happiness needs a complete span of virtuous activity, not a single fine day. The saying blocks any attempt to call someone happy on the strength of one short stretch of doing well.",
+   "quote": "it is not one swallow or one fine day that makes a spring",
+   "anchor": "Book I, ch. 7",
+   "part": 0
+  },
+  {
+   "q": "Why does Aristotle insist happiness also needs external goods, against those who call it virtue alone?",
+   "choices": [
+    "Because virtue is worthless without wealth",
+    "Because noble acts need instruments: friends, money and political power, and great misfortune can mar blessedness",
+    "Because the gods reward the rich",
+    "Because happiness is judged by spectators"
+   ],
+   "answer": 1,
+   "explain": "Generosity needs money, justice needs occasions, and friends are instruments of action. Aristotle's example is Priam: a virtuous man crushed by catastrophe cannot straightforwardly be called blessed, however good he remains.",
+   "quote": "for friends, money, and political influence are in a manner instruments whereby many things are done",
+   "anchor": "Book I, ch. 8-9",
+   "part": 0
+  },
+  {
+   "q": "Why can we not simply call a person happy while they are still alive, on Solon's saying 'call no man happy until he is dead'?",
+   "choices": [
+    "Because the dead alone are truly happy",
+    "Because fortune can still reverse a life, so the verdict waits on how the whole life and even descendants fare",
+    "Because happiness is a prize awarded after death",
+    "Because the soul must first be judged"
+   ],
+   "answer": 1,
+   "explain": "Aristotle threads the needle: happiness is stable because virtuous activity is stable, yet great disasters can dislodge blessedness. Solon's caution is partly honoured without making happiness a hostage to every turn of luck.",
+   "quote": "Are we then to call no man happy while he lives, and, as Solon would have us, look to the end?",
+   "anchor": "Book I, ch. 10",
+   "part": 0
+  },
+  {
+   "q": "Why does Aristotle end Book I by dividing the soul into a rational part and an irrational part?",
+   "choices": [
+    "To prepare for classifying the virtues into intellectual and moral kinds",
+    "To prove the soul is immortal",
+    "To copy Plato's city-soul analogy exactly",
+    "To show that appetite can be destroyed by training"
+   ],
+   "answer": 0,
+   "explain": "The irrational part (appetites and desires) can listen to reason as a child listens to a father. That division maps onto the two families of virtue: intellectual virtues of the reasoning part, moral virtues of the part that obeys it.",
+   "quote": "the Soul consists of two parts, the Irrational and the Rational",
+   "anchor": "Book I, ch. 13",
+   "part": 0
+  },
+  {
+   "q": "How do the two kinds of virtue arise, according to Book II?",
+   "choices": [
+    "Both are inborn gifts of nature",
+    "Intellectual virtue by teaching, moral virtue by habit",
+    "Moral virtue by teaching, intellectual virtue by habit",
+    "Both arise from good laws alone"
+   ],
+   "answer": 1,
+   "explain": "The very word for moral virtue (ethike) echoes ethos, habit. We are adapted by nature to receive the virtues but made perfect by habit, just as we become builders by building and lyre-players by playing.",
+   "quote": "the Moral comes from custom, and so the Greek term denoting it is but a slight deflection from the term denoting custom in that language",
+   "anchor": "Book II, ch. 1",
+   "part": 1
+  },
+  {
+   "q": "Why is the mean 'relatively to ourselves' not one and the same for all?",
+   "choices": [
+    "Because the absolute mean, six between two and ten, is what virtue aims at",
+    "Because what is neither too much nor too little differs for the particular individual, while the absolute mean is the same for everyone",
+    "Because feelings cannot be measured at all",
+    "Because each city fixes the mean by law"
+   ],
+   "answer": 1,
+   "explain": "Aristotle separates the mean of the thing, equidistant from the extremes and identical for all, from the mean relative to us, which varies with the person. Virtue aims at the second, which is why no fixed quantity can be prescribed for everyone.",
+   "quote": "by the mean relatively to ourselves, that which is neither too much nor too little for the particular individual",
+   "anchor": "Book II, ch. 6",
+   "part": 1
+  },
+  {
+   "q": "What is Aristotle's definition of moral virtue?",
+   "choices": [
+    "A state of character concerned with choice, lying in a mean relative to us, determined by reason",
+    "A passion rightly felt at all times",
+    "Knowledge of good and evil",
+    "Freedom from all emotion"
+   ],
+   "answer": 0,
+   "explain": "Virtue is a hexis, a settled state, involving deliberate choice, hitting the mean between excess and deficiency in feelings and actions. The definition gathers Book II's threads: habit, choice, the mean, and reason's rule.",
+   "quote": "a state apt to exercise deliberate choice, being in the relative mean, determined by reason, and as the man of practical wisdom would determine",
+   "anchor": "Book II, ch. 6",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle say it is hard to be good, comparing the mean to hitting a target?",
+   "choices": [
+    "Because anyone can miss in only one way",
+    "Because there are many ways to miss and only one way to hit: evil is easy, goodness rare and praiseworthy",
+    "Because archers train from childhood",
+    "Because virtue requires wealth to practise"
+   ],
+   "answer": 1,
+   "explain": "Men are bad in many ways but good in one way only, which is why error belongs to the unlimited and success to the limited. Missing is easy; hitting the mean in feeling and action is the hard, praiseworthy thing.",
+   "quote": "easy to miss the mark, but hard to hit it",
+   "anchor": "Book II, ch. 6",
+   "part": 1
+  },
+  {
+   "q": "What role do pleasure and pain play as signs of a person's state of character?",
+   "choices": [
+    "None; feelings never reveal character",
+    "The person who abstains from pleasure and enjoys abstaining is temperate; the one who is annoyed is not yet temperate",
+    "Pain always signals vice, pleasure always virtue",
+    "Only pain in childhood matters"
+   ],
+   "answer": 1,
+   "explain": "We must treat feelings as evidence: the brave person faces fearful things with relative ease, the temperate one is not pained by restraint. Education from youth to delight in and be pained by the right things is therefore central.",
+   "quote": "he is perfected in Self-Mastery who not only abstains from the bodily pleasures but is glad to do so",
+   "anchor": "Book II, ch. 3",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle insist we become just by doing just acts, rather than by knowing what justice is?",
+   "choices": [
+    "Because knowledge is useless in every craft",
+    "Because states of character arise from the activities themselves, as in building and playing music",
+    "Because laws punish ignorance",
+    "Because acts are easier than thoughts"
+   ],
+   "answer": 1,
+   "explain": "A person might do what is grammatical by chance or prompting without being a grammarian; likewise moral states form by repeated like activities. This is why legislators make citizens good by habituating them.",
+   "quote": "by doing just actions we come to be just",
+   "anchor": "Book II, ch. 1-2, 4",
+   "part": 1
+  },
+  {
+   "q": "What three conditions must hold for an act to count as fully virtuous, not merely the right act?",
+   "choices": [
+    "It is public, praised, and rewarded",
+    "The agent knows what he is doing, chooses it for its own sake, and acts from a firm and unchanging character",
+    "It is difficult, painful, and rare",
+    "It follows the law exactly"
+   ],
+   "answer": 1,
+   "explain": "Doing the just thing by accident or for show is not yet justice. The virtuous agent knows, chooses the act and chooses it for itself, and does so from a stable state: the three marks Book II adds to mere right action.",
+   "quote": "next if with deliberate preference, and with such preference for the things' own sake",
+   "anchor": "Book II, ch. 4",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle deny that virtue and vice are passions or faculties?",
+   "choices": [
+    "Because we are not praised or blamed for simply feeling anger or being able to feel it, but for our settled states",
+    "Because passions do not exist",
+    "Because faculties come only with age",
+    "Because virtue is a substance, not a state"
+   ],
+   "answer": 0,
+   "explain": "We are called good or bad not for feeling appetite or anger but for being disposed toward them in a certain way. Virtue is a state of character, the genus within which the mean is then specified.",
+   "quote": "we are not called good or bad merely because we are able to feel, nor are we praised or blamed",
+   "anchor": "Book II, ch. 5",
+   "part": 1
+  },
+  {
+   "q": "Which pair does Aristotle give as the excess and deficiency around fear and confidence?",
+   "choices": [
+    "Rashness and cowardice, with courage as the mean",
+    "Boastfulness and self-deprecation",
+    "Ambition and unambitiousness",
+    "Prodigality and meanness"
+   ],
+   "answer": 0,
+   "explain": "Book II's table of virtues pairs each sphere with its two ways of missing: rashness overshoots confidence, cowardice overshoots fear, and courage holds the mean. The same pattern maps temperance, generosity, and the social virtues.",
+   "quote": "he who fears nothing, but goes at everything, comes to be rash",
+   "anchor": "Book II, ch. 7",
+   "part": 1
+  },
+  {
+   "q": "Why should a person aiming at the mean make it his first care to keep away from the extreme more contrary to it?",
+   "choices": [
+    "To punish himself for past failures",
+    "Because of the two extremes one is always more erroneous and the other less, and since hitting the mean exactly is difficult, steering clear of the worse extreme is the safest course",
+    "Because the contrary extreme is itself the virtue",
+    "Because Calypso commanded it as a law"
+   ],
+   "answer": 1,
+   "explain": "Book II's practical close: know which extreme threatens you more, as Calypso warned Ulysses to keep his barque clear of the smoke and surge, and take the least of the evils when the exact mean cannot be hit. Pleasure is the bias to watch most carefully.",
+   "quote": "he who aims at the mean should make it his first care to keep away from that extreme which is more contrary",
+   "anchor": "Book II, ch. 9",
+   "part": 1
+  },
+  {
+   "q": "Why is pleasure singled out as the most dangerous pull away from the mean?",
+   "choices": [
+    "Because pleasure is identical with evil",
+    "Because we have been reared with pleasure from infancy, so our judgment of it is biased like the elders judging Helen",
+    "Because pain is always a reliable guide",
+    "Because pleasure belongs only to animals"
+   ],
+   "answer": 1,
+   "explain": "Pleasure is woven into us from childhood and hard to rub off; we measure actions by it more than we admit. Aristotle borrows the Trojan elders' verdict on Helen: send her away, however beautiful, to avoid the ruin she brings.",
+   "quote": "We ought to feel in fact towards pleasure as did the old counsellors towards Helen",
+   "anchor": "Book II, ch. 9",
+   "part": 1
+  },
+  {
+   "q": "In what sense is virtue an extreme, even though it is a mean?",
+   "choices": [
+    "It is extremely difficult to teach",
+    "In respect of excellence and goodness it is an extreme, though a mean in its essence between two vices",
+    "It is the extreme of pleasure",
+    "It is the extreme of obedience to law"
+   ],
+   "answer": 1,
+   "explain": "Aristotle's neat paradox: with regard to what is best, virtue is the summit, an akrotes. It is a mean only in structure, between excess and deficiency, never in quality.",
+   "quote": "Virtue is a mean state; but in reference to the chief good and to excellence it is the highest state possible",
+   "anchor": "Book II, ch. 6",
+   "part": 1
+  },
+  {
+   "q": "Why does Aristotle say some actions and feelings have no mean at all?",
+   "choices": [
+    "Because they are too rare to classify",
+    "Because their very names imply badness, like adultery, theft, murder, spite and envy",
+    "Because they belong to the gods",
+    "Because law has already forbidden them"
+   ],
+   "answer": 1,
+   "explain": "Not everything admits a right amount: there is no right person, time, and way to commit adultery. Some things are always wrong because the name itself already includes the missing of the mark.",
+   "quote": "all these and suchlike are blamed because they are in themselves bad, not the having too much or too little of them",
+   "anchor": "Book II, ch. 6",
+   "part": 1
+  },
+  {
+   "q": "What makes an action involuntary through force, in Aristotle's strict sense?",
+   "choices": [
+    "The agent regrets it afterwards",
+    "The moving principle is outside the agent, who contributes nothing, like being carried by the wind",
+    "The agent acted in anger",
+    "The agent was persuaded by a friend"
+   ],
+   "answer": 1,
+   "explain": "Compulsion requires an external origin with the agent contributing nothing. A captain jettisoning cargo in a storm acts voluntarily in the circumstances, since the choice, here and now, is his own.",
+   "quote": "An action is, properly speaking, compulsory, when the origination is external to the agent",
+   "anchor": "Book III, ch. 1",
+   "part": 2
+  },
+  {
+   "q": "Why does acting through ignorance not always make an act involuntary?",
+   "choices": [
+    "Because ignorance is always punished",
+    "Only ignorance of particulars that causes pain and regret counts; ignorance of what one ought to do is itself blameworthy",
+    "Because universal truths are easy to know",
+    "Because drunk agents are always excused"
+   ],
+   "answer": 1,
+   "explain": "A man who does wrong through not knowing he ought not is not acting involuntarily but badly; that ignorance is culpable. Involuntariness through ignorance needs ignorance of the particular facts, followed by regret when they come to light.",
+   "quote": "to the drunken, for instance, penalties are double, because the origination in such case lies in a man's own self",
+   "anchor": "Book III, ch. 1",
+   "part": 2
+  },
+  {
+   "q": "How does choice (prohairesis) differ from mere wishing?",
+   "choices": [
+    "Choice is of impossible things, wishing of means",
+    "We wish for ends, even impossible ones like immortality, but choose only means within our power after deliberation",
+    "Wishing belongs to animals, choice to children",
+    "They are the same thing in adults"
+   ],
+   "answer": 1,
+   "explain": "Wish reaches ends and even impossibilities; choice is deliberated desire for things in our power that lead toward an end. Children and animals share in voluntary action but not in choice, which marks rational maturity.",
+   "quote": "but Wish may have impossible things for its objects, immortality for instance",
+   "anchor": "Book III, ch. 2",
+   "part": 2
+  },
+  {
+   "q": "Why do we deliberate only about means and never about ends?",
+   "choices": [
+    "Because ends are unknowable",
+    "Because deliberation takes the end as given, as a doctor does not deliberate whether he will heal",
+    "Because ends are chosen by fortune",
+    "Because means are always more pleasant"
+   ],
+   "answer": 1,
+   "explain": "The doctor, orator and statesman each assume their end and work out how and through what it can come about. Deliberation stops when the chain of causes reaches a first step that lies in the agent himself.",
+   "quote": "No physician, for instance, deliberates whether he will cure, nor orator whether he will persuade, nor statesman whether he will produce a good constitution",
+   "anchor": "Book III, ch. 3",
+   "part": 2
+  },
+  {
+   "q": "Why does Aristotle argue that virtue and vice are both in our power?",
+   "choices": [
+    "Because the gods allot them equally",
+    "Because where it is in our power to act, it is also in our power not to act; no one is voluntarily wicked excuses no one",
+    "Because law can compel virtue",
+    "Because habits never harden"
+   ],
+   "answer": 1,
+   "explain": "States form from repeated acts that were each voluntary; a man who made himself unjust or intemperate cannot now plead that he cannot stop, any more than a man who threw a stone can call it back. Responsibility follows the origin of the habit.",
+   "quote": "he who has let a stone out of his hand cannot recall it, and yet it rested with him to aim and throw it",
+   "anchor": "Book III, ch. 5",
+   "part": 2
+  },
+  {
+   "q": "What is the proper sphere of courage?",
+   "choices": [
+    "All frightening things, including disgrace and poverty",
+    "Fear of death, above all death in battle, the noblest kind of danger",
+    "Fear of pain in illness",
+    "Fear of the gods"
+   ],
+   "answer": 1,
+   "explain": "Courage in the strict sense concerns the greatest fear: death, and supremely death on the battlefield, where danger is greatest and most honourable. Fearing disgrace is praiseworthy but belongs to a different, secondary sense of bravery.",
+   "quote": "such is death in war, because it is death in the greatest and most honourable danger",
+   "anchor": "Book III, ch. 6",
+   "part": 2
+  },
+  {
+   "q": "Why is the courageous person not simply fearless?",
+   "choices": [
+    "Because fearlessness is impossible for humans",
+    "Because he fears the right things, in the right way, and stands firm for the sake of the noble",
+    "Because he fears everything equally",
+    "Because he feels no pain at wounds"
+   ],
+   "answer": 1,
+   "explain": "Feeling no fear at an earthquake or the waves would mark insensibility, not courage. The brave man feels fear as a human should, endures it as reason directs, and for the sake of the kalon, the noble, which is courage's end.",
+   "quote": "there are things which to fear is right and noble, and not to fear is base",
+   "anchor": "Book III, ch. 7",
+   "part": 2
+  },
+  {
+   "q": "Which counterfeit courage does Aristotle rank closest to the real thing?",
+   "choices": [
+    "The courage of citizens, driven by honour and shame before the law",
+    "The courage of beasts in pain",
+    "The courage of the ignorant who do not see the danger",
+    "The courage of the hopeful drunk"
+   ],
+   "answer": 0,
+   "explain": "Citizen-soldiers stand firm from a kind of virtue: desire for honour and aversion to disgrace, motives akin to the noble. Experience, force, passion, optimism and ignorance produce the other four look-alikes that collapse when circumstances turn.",
+   "quote": "the penalties and disgrace held out by the laws to cowardice, and the dignities conferred on the Brave",
+   "anchor": "Book III, ch. 8",
+   "part": 2
+  },
+  {
+   "q": "What is the sphere of temperance, and how does it differ from courage's?",
+   "choices": [
+    "All pleasures whatever; courage concerns pains",
+    "The bodily pleasures of touch and taste, especially food, drink and sex; courage concerns the fear of death",
+    "Wealth and its spending",
+    "Honour and reputation"
+   ],
+   "answer": 1,
+   "explain": "Temperance governs the pleasures we share with the animals, chiefly touch. The temperate person enjoys what is available without pain at what is absent, keeping appetite in step with reason rather than abolishing it.",
+   "quote": "The habits of Perfect Self-Mastery and entire absence of self-control have then for their object-matter such pleasures as brutes also share in",
+   "anchor": "Book III, ch. 10-11",
+   "part": 2
+  },
+  {
+   "q": "Why must appetite be kept obedient to the governing principle, on Book III's closing account?",
+   "choices": [
+    "Because appetite is evil in itself",
+    "Because unless appetite is obedient and subjected to the governing principle it becomes very great, and acting out great and violent desires can even expel Reason entirely",
+    "Because children have no appetites to train",
+    "Because reason feels no pleasure of its own"
+   ],
+   "answer": 1,
+   "explain": "The final chapter on temperance: desires indulged grow by being acted out, until they crowd out reason itself. Desires should therefore be moderate and few, and in no respect opposed to reason, so that appetite and the governing principle pull together.",
+   "quote": "Unless then the appetite be obedient and subjected to the governing principle it will become very great",
+   "anchor": "Book III, ch. 12",
+   "part": 2
+  },
+  {
+   "q": "Why is self-indulgence more blameworthy than cowardice, on Aristotle's analysis?",
+   "choices": [
+    "Because it is rarer",
+    "Because it is more voluntary: it is trained by habit and its pleasures are chosen, while fear involves pain that can overwhelm",
+    "Because cowards are punished by law already",
+    "Because pleasure is worse than death"
+   ],
+   "answer": 1,
+   "explain": "No one is pained by indulging, and indulgence grows by repeated voluntary choices, so it is wholly up to us. Cowardice mixes voluntariness with the overwhelming character of fear, which makes indulgence the more disgraceful failing.",
+   "quote": "pleasure has no such effect and is more voluntary and therefore more justly open to reproach",
+   "anchor": "Book III, ch. 12",
+   "part": 2
+  },
+  {
+   "q": "Why does the wish for the end not settle whether we are good or bad, while choice does?",
+   "choices": [
+    "Because everyone wishes for happiness but choice reveals the means a character picks",
+    "Because wishes are involuntary",
+    "Because ends are given by the gods",
+    "Because choice is always of pleasures"
+   ],
+   "answer": 0,
+   "explain": "All wish for the apparent good; the good man's wish hits the true good because his character, formed by habit, makes the end appear rightly. Choice shows the quality of the person choosing, which is why Book III moves from wishing to choice.",
+   "quote": "children and all other animals share in voluntary action but not in Moral Choice",
+   "anchor": "Book III, ch. 4-5",
+   "part": 2
+  },
+  {
+   "q": "Why does Aristotle say the end appears to each person according to his character?",
+   "choices": [
+    "Because eyes differ in sharpness",
+    "Because if character shapes what seems good, and character was formed by our own acts, we are ourselves partly responsible for the appearance",
+    "Because the good is whatever each city decrees",
+    "Because appearances are sent by dreams"
+   ],
+   "answer": 1,
+   "explain": "This is Aristotle's answer to the excuse that vice is involuntary because the vicious man aims at what seems good to him. We are co-causes of our states of character, and so co-responsible for how the end appears to us.",
+   "quote": "the really good is the object of Wish, but to each individual whatever impresses his mind with the notion of good",
+   "anchor": "Book III, ch. 5",
+   "part": 2
+  },
+  {
+   "q": "Generosity (liberality) is the mean in what sphere?",
+   "choices": [
+    "Honour from the city",
+    "The giving and taking of wealth",
+    "Anger at insults",
+    "Conversation and amusement"
+   ],
+   "answer": 1,
+   "explain": "The generous person gives the right amounts to the right people at the right time, and takes from the right sources, chiefly to preserve his means of giving. Prodigality overshoots in giving; meanness falls short in giving and overshoots in taking.",
+   "quote": "he is Liberal who spends in proportion to his means, and on proper objects",
+   "anchor": "Book IV, ch. 1",
+   "part": 3
+  },
+  {
+   "q": "Why is Stinginess (meanness) harder to cure than Prodigality?",
+   "choices": [
+    "Because the stingy are always richer",
+    "Because old age and incapacity of any kind themselves make people Stingy, and stinginess is more congenial to human nature, the mass of men being fond of money rather than apt to give",
+    "Because law punishes giving more than hoarding",
+    "Because prodigals always repent in public"
+   ],
+   "answer": 1,
+   "explain": "Prodigality at least shares liberality's direction, giving, and tends to spend itself out; stinginess grows with age and weakness and spreads into many phases. That is why Aristotle calls stinginess incurable where prodigality is not.",
+   "quote": "Stinginess, on the contrary, is incurable: old age, for instance, and incapacity of any kind, is thought to make people Stingy",
+   "anchor": "Book IV, ch. 1",
+   "part": 3
+  },
+  {
+   "q": "What distinguishes magnificence from generosity?",
+   "choices": [
+    "Magnificence is giving to the gods only",
+    "Magnificence is generosity on a large scale: fitting great expenditure, in public works, where the result is worthy of the outlay",
+    "Magnificence means spending without limit",
+    "Generosity concerns the rich, magnificence the poor"
+   ],
+   "answer": 1,
+   "explain": "The magnificent man is like a skilled artist who sees what is fitting and spends gladly on triremes, festivals and temples. A poor man cannot be magnificent, and vulgar ostentation overshoots by spending greatly on trifles.",
+   "quote": "The Magnificent man is like a man of skill, because he can see what is fitting, and can spend largely in good taste",
+   "anchor": "Book IV, ch. 2",
+   "part": 3
+  },
+  {
+   "q": "Magnanimity, the great-souled man's virtue, is the mean concerning what?",
+   "choices": [
+    "Great wealth",
+    "Great honours: he claims much and deserves much",
+    "Great dangers in war",
+    "Great learning"
+   ],
+   "answer": 1,
+   "explain": "The magnanimous man thinks himself worthy of great things and is worthy of them; honour is the greatest of external goods, so magnanimity is a sort of crown of the virtues. Vanity claims too much; small-souledness claims too little.",
+   "quote": "The Great-minded man is then, as far as greatness is concerned, at the summit, but in respect of propriety he is in the mean",
+   "anchor": "Book IV, ch. 3",
+   "part": 3
+  },
+  {
+   "q": "Why is the magnanimous man slow of step, deep of voice, and unhurried in manner, in Aristotle's portrait?",
+   "choices": [
+    "Because he is physically lazy",
+    "Because few things seem great to him, so he is rarely excited or pressed",
+    "Because he imitates the gods' detachment from everything",
+    "Because he despises exercise"
+   ],
+   "answer": 1,
+   "explain": "The famous outward portrait follows from the inner state: a man who values few things greatly is not easily stirred, hurries about nothing, and speaks without strain. It is character showing through bearing, not a rule of etiquette.",
+   "quote": "slow motion, deep-toned voice, and deliberate style of speech, are thought to be characteristic of the Great-minded man",
+   "anchor": "Book IV, ch. 3",
+   "part": 3
+  },
+  {
+   "q": "Why can the magnanimous man neither ask favours easily nor forget benefits he has received?",
+   "choices": [
+    "Because his memory is poor",
+    "Because he is superior in the exchange of honour: he loves to confer benefits, is ashamed to receive them, and repays with interest",
+    "Because law requires repayment",
+    "Because he fears all obligation equally"
+   ],
+   "answer": 1,
+   "explain": "Receiving a benefit puts one in another's debt, which the great-souled man dislikes; he remembers what he has given rather than what he got. The detail shows magnanimity governing even memory and gratitude.",
+   "quote": "he is ashamed to receive them; the former putting a man in the position of superiority, the latter in that of inferiority",
+   "anchor": "Book IV, ch. 3",
+   "part": 3
+  },
+  {
+   "q": "What is the virtue concerned with small, everyday honours, lying between ambition and lack of ambition?",
+   "choices": [
+    "It has no name; Aristotle notes the mean here is nameless",
+    "Friendliness",
+    "Truthfulness",
+    "Ready wit"
+   ],
+   "answer": 0,
+   "explain": "Book IV finds several means without settled names. The right disposition toward ordinary honour is one of them, which is why Aristotle proceeds by describing the extremes and letting the mean be understood between them.",
+   "quote": "Compared with what is called Ambition it shows like a want of love for Honour, and compared with this it shows like Ambition",
+   "anchor": "Book IV, ch. 4",
+   "part": 3
+  },
+  {
+   "q": "Good temper is the mean in what sphere, and what are its excesses?",
+   "choices": [
+    "Laughter; excess is buffoonery",
+    "Anger; the irascible overshoot, the spiritless under-react and fail to defend themselves",
+    "Spending; excess is vulgarity",
+    "Fear; excess is rashness"
+   ],
+   "answer": 1,
+   "explain": "The good-tempered person is angry at the right things, with the right people, in the right way and time. Aristotle notes the deficiency, a kind of foolish patience that will not defend itself or its own, is blamed as slavish.",
+   "quote": "Meekness is a mean state, having for its object-matter Anger",
+   "anchor": "Book IV, ch. 5",
+   "part": 3
+  },
+  {
+   "q": "The virtue of friendliness in social life sits between which two vices?",
+   "choices": [
+    "Boastfulness and self-deprecation",
+    "Obsequious flattery, which pleases everyone, and quarrelsome surliness, which objects to everything",
+    "Wit and boorishness",
+    "Candour and secrecy"
+   ],
+   "answer": 1,
+   "explain": "The friendly person accepts and objects as he ought, with an eye to the noble and the useful rather than to giving pleasure or pain. The flatterer aims to please for gain; the surly man opposes everything without caring whom he hurts.",
+   "quote": "this state has no name appropriated, but it is most like Friendship",
+   "anchor": "Book IV, ch. 6",
+   "part": 3
+  },
+  {
+   "q": "Truthfulness, as a virtue of Book IV, concerns what exactly?",
+   "choices": [
+    "Telling the truth in contracts and courts",
+    "Truth in one's words and life about oneself, between the boaster and the mock-modest self-deprecator",
+    "Scientific accuracy",
+    "Keeping every secret"
+   ],
+   "answer": 1,
+   "explain": "Aristotle brackets truth-telling where justice is at stake and treats the social virtue: representing oneself as one is. The truthful man loves truth for its own sake and will be truthful even where nothing hangs on it.",
+   "quote": "falsehood is in itself low and blameable, while truth is noble and praiseworthy",
+   "anchor": "Book IV, ch. 7",
+   "part": 3
+  },
+  {
+   "q": "Ready wit (eutrapelia) is the mean in amusement; what marks the buffoon and the boor?",
+   "choices": [
+    "The buffoon cannot resist a joke and will say anything for a laugh; the boor contributes nothing and is offended by everything",
+    "The buffoon never laughs; the boor laughs too much",
+    "Both are identical to the witty man",
+    "The boor jokes only at festivals"
+   ],
+   "answer": 0,
+   "explain": "Even relaxation has a mean: the witty man says and listens to what befits a free person, avoiding the buffoon's licence and the boor's useless stiffness. Aristotle remarks that the old comedy's obscenity and the new comedy's innuendo show taste itself being educated.",
+   "quote": "they who exceed in the ridiculous are judged to be Buffoons and Vulgar, catching at it in any and every way and at any cost",
+   "anchor": "Book IV, ch. 8",
+   "part": 3
+  },
+  {
+   "q": "Why does Aristotle treat shame (aidos) as a feeling rather than a virtue at the end of Book IV?",
+   "choices": [
+    "Because shame is always disgraceful",
+    "Because it is a kind of fear of dishonour, fitting for the young who live by passion, but not for the mature good man who should never do shameful acts",
+    "Because only slaves feel shame",
+    "Because shame cannot be taught"
+   ],
+   "answer": 1,
+   "explain": "We praise shame in the young because they err often and shame restrains them; in an older man it would imply he does things to be ashamed of. It is conditionally good, a useful passion, not a settled virtue.",
+   "quote": "To speak of Shame as a Virtue is incorrect, because it is much more like a feeling than a moral state",
+   "anchor": "Book IV, ch. 9",
+   "part": 3
+  },
+  {
+   "q": "Why is Vulgar Profusion a fault, if the Magnificent man also spends on a great scale?",
+   "choices": [
+    "Because all great spending is vulgar",
+    "Because its fault is not spending on an excessive scale in respect of right objects, but showing off in improper objects and in an improper manner",
+    "Because the vulgar man spends his own money",
+    "Because magnificence is judged only by cost"
+   ],
+   "answer": 1,
+   "explain": "Book IV's money virtues turn on fitness, not amount: the vulgar man outspends the occasion, dressing trifles in splendour to exhibit himself, while the mean of meanness falls short of fitting expense. The magnificent man's greatness of scale is governed by what is fitting.",
+   "quote": "not because they are on an excessive scale in respect of right objects but, because they show off in improper objects",
+   "anchor": "Book IV, ch. 2",
+   "part": 3
+  },
+  {
+   "q": "Why does Aristotle say justice in one sense is 'complete virtue'?",
+   "choices": [
+    "Because the just man never feels appetite",
+    "Because justice as lawfulness is virtue exercised toward others, the whole of virtue in relation to one's neighbour",
+    "Because judges are the happiest people",
+    "Because justice includes courage in battle"
+   ],
+   "answer": 1,
+   "explain": "Universal justice is not a part of virtue but virtue entire, directed outward: the law commands acts of every virtue for the common advantage. Hence the proverb that in justice all virtue is summed up.",
+   "quote": "this Justice is in fact perfect Virtue, yet not simply so but as exercised towards one's neighbour",
+   "anchor": "Book V, ch. 1",
+   "part": 4
+  },
+  {
+   "q": "Particular justice, the second sense, is concerned with what?",
+   "choices": [
+    "Obedience to all laws",
+    "Fair shares in distributions and rectification in transactions: not taking more than one's share",
+    "Punishment of the wicked",
+    "Friendship between citizens"
+   ],
+   "answer": 1,
+   "explain": "The unjust man in this sense is the grasping one (pleonektes) who takes more than his share of goods. Particular justice then splits into distributive justice, by geometrical proportion, and corrective justice, by arithmetical equality.",
+   "quote": "he who violates the law, and he who is a grasping man, and the unequal man, are all thought to be Unjust",
+   "anchor": "Book V, ch. 2",
+   "part": 4
+  },
+  {
+   "q": "Why does distributive justice follow a geometrical rather than an arithmetical proportion?",
+   "choices": [
+    "Because goods are always divided equally",
+    "Because shares are assigned in proportion to merit, so the ratio between persons matches the ratio between shares",
+    "Because arithmetic was unknown",
+    "Because the city counts votes, not worth"
+   ],
+   "answer": 1,
+   "explain": "Distribution of honours and wealth goes by worth: as A stands to B, so A's share stands to B's share. What counts as merit is contested: democrats say free birth, oligarchs wealth, aristocrats virtue.",
+   "quote": "the Just likewise implies four terms at the least, and the ratio between the two pair of terms is the same",
+   "anchor": "Book V, ch. 3",
+   "part": 4
+  },
+  {
+   "q": "In corrective justice, why does the judge treat the parties as equals regardless of their merit?",
+   "choices": [
+    "Because judges are forbidden to know the parties",
+    "Because rectification concerns only the gain and loss in the transaction, restoring the arithmetical mean between them",
+    "Because all citizens are equal in worth",
+    "Because merit cannot be measured"
+   ],
+   "answer": 1,
+   "explain": "It makes no difference whether a good man defrauded a bad man or the reverse; the law looks only to the difference in harm. The judge equalises, taking away the wrongdoer's gain as one restores a divided line to equal parts.",
+   "quote": "the Corrective Just must be the mean between loss and gain",
+   "anchor": "Book V, ch. 4",
+   "part": 4
+  },
+  {
+   "q": "What must hold before an exchange, say between a builder and a shoemaker, comes out just?",
+   "choices": [
+    "Both parties must be citizens of the same city",
+    "There must first be proportionate equality between the things exchanged, and then Reciprocation on that basis; without the proportion there is no equality and the connection will not stand",
+    "The shoemaker must always receive more than the builder",
+    "The parties must already be friends"
+   ],
+   "answer": 1,
+   "explain": "Book V's exchange analysis: unlike goods are equalised by proportion and measured by money, with Demand holding the exchange together. Bare sameness of treatment is not the standard; proportionate reciprocation is what makes the dealing just and keeps the community bound.",
+   "quote": "if then there be first proportionate equality, and then the Reciprocation takes place, there will be the just result which we are speaking of",
+   "anchor": "Book V, ch. 5",
+   "part": 4
+  },
+  {
+   "q": "What work does money do in Aristotle's account of exchange?",
+   "choices": [
+    "It creates value from nothing",
+    "It is a conventional measure that makes unlike goods commensurable by need, so proportionate exchange is possible",
+    "It replaces justice with profit",
+    "It is naturally worth more than goods"
+   ],
+   "answer": 1,
+   "explain": "Need holds exchange together, and money, existing by convention rather than nature, represents need in a portable measure. Without some common measure, the builder's house and the shoemaker's shoes could not be equated.",
+   "quote": "money has come in, and comes to be a kind of medium, for it measures all things and so likewise the excess and defect",
+   "anchor": "Book V, ch. 5",
+   "part": 4
+  },
+  {
+   "q": "Why can a person not, strictly speaking, treat himself unjustly?",
+   "choices": [
+    "Because the self always deserves more",
+    "Because justice and injustice require gain and loss in relation to another; suicide, for instance, wrongs the city, not oneself in the strict sense",
+    "Because the soul has no parts",
+    "Because self-harm is impossible"
+   ],
+   "answer": 1,
+   "explain": "One and the same person cannot at once gain and lose in the relevant way. Talk of injustice toward oneself is metaphorical, between the rational and irrational parts of the soul, an idea Book V leaves for the discussion of self-friendship in Book IX.",
+   "quote": "towards the Community, not towards himself (because he suffers with his own consent, and no man can be Unjustly dealt with with his own consent)",
+   "anchor": "Book V, ch. 11",
+   "part": 4
+  },
+  {
+   "q": "What is the difference between doing an unjust act and being an unjust person?",
+   "choices": [
+    "There is none",
+    "An unjust act may occur by accident or passion without settled choice; the unjust man acts from a state of character and choice",
+    "Unjust people never act unjustly",
+    "Acts matter, character never does"
+   ],
+   "answer": 1,
+   "explain": "Book V keeps Book III's framework: character is judged by chosen acts. A man may commit adultery through passion without being an adulterer by settled disposition, though the analysis of such cases is delicate.",
+   "quote": "they act unjustly of course and their actions are unjust, still they are not yet confirmed unjust or wicked persons by reason of these",
+   "anchor": "Book V, ch. 8",
+   "part": 4
+  },
+  {
+   "q": "What is equity (epieikeia), and why is it needed if laws exist?",
+   "choices": [
+    "A pardon granted by kings",
+    "A correction of law where law is defective because it speaks universally; the equitable man does not insist on his legal rights to the full",
+    "A synonym for strict justice",
+    "The custom of the marketplace"
+   ],
+   "answer": 1,
+   "explain": "All law is universal, but some cases fall outside the universal statement the legislator would have excepted had he seen them. Equity speaks what the lawgiver himself would have said, and Aristotle compares it to the leaden Lesbian rule that bends to fit the stone.",
+   "quote": "a correction of Law, where Law is defective by reason of its universality",
+   "anchor": "Book V, ch. 10",
+   "part": 4
+  },
+  {
+   "q": "Why is the equitable man praised even though equity is 'better than' one kind of justice?",
+   "choices": [
+    "Because he is above all law",
+    "Because equity is not better than absolute justice but corrects legal justice, and the man who chooses it has the corresponding state of character",
+    "Because he always wins his cases",
+    "Because equity favours the poor"
+   ],
+   "answer": 1,
+   "explain": "Equity is itself a kind of justice, superior to the error that comes from law's absoluteness, not superior to justice as such. The equitable person takes less than his legal share when the letter of the law would give him more.",
+   "quote": "it is a characteristic of the equitable man to take less than his due",
+   "anchor": "Book V, ch. 10",
+   "part": 4
+  },
+  {
+   "q": "Why does Aristotle distinguish political justice from the justice of household relations?",
+   "choices": [
+    "Because households have no rules",
+    "Because political justice exists between free and equal persons under law, while a wife, child or slave is in a sense part of the householder, so injustice there is only by analogy",
+    "Because families live outside the city",
+    "Because children cannot be harmed"
+   ],
+   "answer": 1,
+   "explain": "Justice in the strict sense needs law and equality between separate persons. Within the household the relations are real but qualified; political justice, natural and legal, is the primary case Book V analyses.",
+   "quote": "only such as belongs to the relation of master and slave, or to that of the head of a family",
+   "anchor": "Book V, ch. 6",
+   "part": 4
+  },
+  {
+   "q": "What is the difference between natural and legal (conventional) justice?",
+   "choices": [
+    "Natural justice is older, legal justice newer",
+    "Natural justice has the same force everywhere, like fire burning in Persia as in Greece; legal justice is what is indifferent before a law settles it, like ransom amounts",
+    "Legal justice binds only citizens",
+    "Natural justice is written in codes"
+   ],
+   "answer": 1,
+   "explain": "Against sophists who made all justice conventional, Aristotle holds that some things are just by nature even though all human rules are changeable. A hand can be trained to be ambidextrous without making the right hand's natural superiority a mere convention.",
+   "quote": "is unchangeable and has everywhere the same force; fire, for instance, burns not here only but in Persia as well",
+   "anchor": "Book V, ch. 7",
+   "part": 4
+  },
+  {
+   "q": "Why must an act be voluntary to count as an act of injustice in the full sense?",
+   "choices": [
+    "Because courts require confessions",
+    "Because harms done in ignorance of the particulars are misadventures or mistakes, not injustice, which needs choice",
+    "Because intention cannot be observed",
+    "Because anger always excuses"
+   ],
+   "answer": 1,
+   "explain": "Book V grades harm: misadventure when contrary to reasonable expectation, mistake when not from vice, unjust act when knowing but not premeditated, and injustice proper when from choice. Only the last marks the unjust character.",
+   "quote": "when the hurt has come about contrary to all reasonable expectation, it is a Misadventure",
+   "anchor": "Book V, ch. 8",
+   "part": 4
+  },
+  {
+   "q": "Why does Aristotle divide the rational soul into two parts in Book VI?",
+   "choices": [
+    "To match the two hemispheres of the brain",
+    "Because one part contemplates things whose principles cannot vary, the other deliberates about things that can be otherwise",
+    "Because Plato had three parts and he wants fewer",
+    "Because memory and imagination are separate"
+   ],
+   "answer": 1,
+   "explain": "The scientific part grasps necessary truths; the calculative part handles the variable world of action and production. Each part has its own excellence: wisdom for the first, practical wisdom for the second.",
+   "quote": "one whereby we realise those existences whose causes cannot be otherwise than they are",
+   "anchor": "Book VI, ch. 1",
+   "part": 5
+  },
+  {
+   "q": "What are the five states by which the soul grasps truth, in this book's own terms?",
+   "choices": [
+    "Memory, imagination, perception, opinion, desire",
+    "Art, Knowledge, Practical Wisdom, Science, and Intuition",
+    "Courage, temperance, justice, generosity, wit",
+    "Belief, knowledge, faith, hope, love"
+   ],
+   "answer": 1,
+   "explain": "The five truth-attaining states in the text's rendering: Art, Knowledge, Practical Wisdom, Science, and Intuition. Suspicion and opinion are set aside as fallible, and Intuition is left as the faculty which takes in First Principles.",
+   "quote": "the faculty which takes in First Principles cannot be any of the three first; the last, namely Intuition, must be it",
+   "anchor": "Book VI, ch. 3",
+   "part": 5
+  },
+  {
+   "q": "What distinguishes art (techne) from practical wisdom (phronesis)?",
+   "choices": [
+    "Art is for slaves, wisdom for free men",
+    "Art concerns making, whose end is a product beyond the act; phronesis concerns action, whose end is acting well itself",
+    "Art deals with universals, wisdom with feelings",
+    "There is no difference"
+   ],
+   "answer": 1,
+   "explain": "Production has an end outside itself, the shoe or the house; action does not, since doing well is itself the end. That is why a mistake in art can be forgiven as technical, while error in phronesis is a failure of the person.",
+   "quote": "of Making something beyond itself is always the object, but cannot be of Doing because the very well-doing is in itself an End",
+   "anchor": "Book VI, ch. 4-5",
+   "part": 5
+  },
+  {
+   "q": "How does Aristotle define practical wisdom?",
+   "choices": [
+    "Knowledge of eternal truths",
+    "A truth-attaining rational state concerned with action in relation to human goods, the ability to deliberate well about what conduces to living well",
+    "Skill in rhetoric and debate",
+    "Knowledge of what all particular sciences teach"
+   ],
+   "answer": 1,
+   "explain": "Phronesis is not science, since its objects can be otherwise, nor art, since it is action not production. Pericles is the model: a man who sees what is good for himself and for human beings generally.",
+   "quote": "a state of mind true, conjoined with Reason, and apt to Do, having for its object those things which are good or bad for Man",
+   "anchor": "Book VI, ch. 5",
+   "part": 5
+  },
+  {
+   "q": "Why can there be no phronesis without knowledge of particulars, even though it is not only about particulars?",
+   "choices": [
+    "Because universals are unknowable",
+    "Because action is always among particulars, so the phronimos must know the facts of the case as well as general principles",
+    "Because young mathematicians know too much",
+    "Because particulars are more pleasant"
+   ],
+   "answer": 1,
+   "explain": "A man may know that light meat is wholesome yet not know that chicken is light meat, and so fail to act. Experience of particulars is why phronesis comes with age, while a boy can be a mathematician.",
+   "quote": "it is necessary that one should know also the particular details, because it is apt to act, and action is concerned with details",
+   "anchor": "Book VI, ch. 7-8",
+   "part": 5
+  },
+  {
+   "q": "Why is Science (sophia) the most perfect form of knowledge?",
+   "choices": [
+    "Because it earns the most honour among men",
+    "Because it is the union of Knowledge and Intuition, having for its objects those things which are most precious in their nature",
+    "Because it includes all the crafts within itself",
+    "Because it makes men practically wise in action"
+   ],
+   "answer": 1,
+   "explain": "Science in this book's terminology is wisdom crowned: knowledge of what follows from principles joined to intuition of the principles themselves, aimed at the highest objects. Thales and men of that stamp are called Scientific but not Practically Wise, since their knowledge does not concern human goods.",
+   "quote": "Science is the union of Knowledge and Intuition, and has for its objects those things which are most precious in their nature",
+   "anchor": "Book VI, ch. 7",
+   "part": 5
+  },
+  {
+   "q": "Why does Aristotle deny that phronesis is knowledge of the most honourable things?",
+   "choices": [
+    "Because man is not the best thing in the universe, and phronesis concerns human goods specifically",
+    "Because honour is worthless",
+    "Because gods deliberate for us",
+    "Because phronesis is a kind of luck"
+   ],
+   "answer": 0,
+   "explain": "It would be absurd to call political science the highest knowledge unless man were the best thing in the cosmos. Health and strength differ by species, and so does practical wisdom; human phronesis is about the human good, leaving the stars to sophia.",
+   "quote": "unless it can be shown that Man is the most excellent of all that exists in the Universe",
+   "anchor": "Book VI, ch. 7",
+   "part": 5
+  },
+  {
+   "q": "What is cleverness (deinotes), and how does it relate to phronesis?",
+   "choices": [
+    "It is identical with phronesis",
+    "It is the capacity to hit any target proposed; it serves virtue as phronesis and vice as villainy, and phronesis requires it but adds the right end",
+    "It is a vice in all cases",
+    "It belongs only to the young"
+   ],
+   "answer": 1,
+   "explain": "Cleverness is morally neutral horsepower: if the aim is noble it is praiseworthy, if base it is knavery. Phronesis is not cleverness, but it is never found without it, since the eye of the soul needs this power to see the steps.",
+   "quote": "a certain faculty, commonly named Cleverness, of such a nature as to be able to do and attain whatever conduces to any given purpose",
+   "anchor": "Book VI, ch. 12",
+   "part": 5
+  },
+  {
+   "q": "Why does Aristotle say natural virtue is not full virtue without phronesis?",
+   "choices": [
+    "Because natural virtue is a myth",
+    "Because inborn dispositions to courage or temperance can harm without intelligence, like a strong body stumbling without sight; phronesis makes them virtue in the strict sense",
+    "Because nature gives nothing",
+    "Because phronesis replaces habit"
+   ],
+   "answer": 1,
+   "explain": "Children and beasts have natural dispositions, and separated from reason they can do damage. Once phronesis is present, the virtues come together: with the one virtue of practical wisdom, all the moral virtues are present too.",
+   "quote": "there are two, Natural Virtue and Matured; and of these the latter cannot be formed without Practical Wisdom",
+   "anchor": "Book VI, ch. 13",
+   "part": 5
+  },
+  {
+   "q": "How does Aristotle answer the puzzle about which rules which: does phronesis command wisdom, or wisdom phronesis?",
+   "choices": [
+    "Phronesis commands everything, including the gods",
+    "Phronesis does not use wisdom but provides for its coming into being, issuing commands for its sake, as medicine does for health, not over it",
+    "Wisdom deliberates about daily actions",
+    "Neither commands anything"
+   ],
+   "answer": 1,
+   "explain": "The comparison is exact: medicine does not rule health but promotes it. Phronesis orders the life of the city and the soul so that contemplative wisdom can flourish, without pretending to govern the higher activity itself.",
+   "quote": "so it commands for the sake of it but does not command it",
+   "anchor": "Book VI, ch. 13",
+   "part": 5
+  },
+  {
+   "q": "What is Judiciousness (synesis), and how does it differ from Practical Wisdom?",
+   "choices": [
+    "It issues commands about what to do",
+    "It is judging and critical only, exercised on the same matters as Practical Wisdom, whereas Practical Wisdom is prescriptive and commands",
+    "It concerns eternal and necessary truths",
+    "It is entirely identical with Knowledge and Opinion"
+   ],
+   "answer": 1,
+   "explain": "Book VI sorts the family of practical excellences: Judiciousness judges well what others say about practical matters, Good Counsel is correctness in deliberation, and considerateness judges equitably. Only Practical Wisdom itself issues the command to act.",
+   "quote": "Judiciousness is neither entirely identical with Knowledge or Opinion",
+   "anchor": "Book VI, ch. 10-11",
+   "part": 5
+  },
+  {
+   "q": "Why does Aristotle say we attend to the undemonstrated sayings of experienced older people?",
+   "choices": [
+    "Out of politeness to age",
+    "Because experience has given them an eye for principles in practical matters, which they see without proof",
+    "Because the old cannot be wrong",
+    "Because custom is law"
+   ],
+   "answer": 1,
+   "explain": "Nous in practical life grasps the ultimate particulars, the facts from which action starts, and experience builds that perception. This is why the young, however brilliant at geometry, are not yet phronimoi.",
+   "quote": "they see aright, having gained their power of moral vision from experience",
+   "anchor": "Book VI, ch. 11",
+   "part": 5
+  },
+  {
+   "q": "Why is Good Counsel (euboulia) neither Knowledge nor Opinion?",
+   "choices": [
+    "Because it is rightness in deliberation toward an end, reached by reasoning, while Knowledge cannot be wrong and Opinion's object is already definitely marked out",
+    "Because counsel is always slow and hesitant",
+    "Because luck, not reasoning, governs deliberation",
+    "Because knowledge needs no reasoning in any case"
+   ],
+   "answer": 0,
+   "explain": "The lucky guesser succeeds without reasoning and the knower does not deliberate about what he knows. Good Counsel is deliberative excellence: rightness in calculating toward a good end, the quality that Practical Wisdom then turns into a command.",
+   "quote": "Good Counsel is rightness of some kind, but not of Knowledge nor of Opinion",
+   "anchor": "Book VI, ch. 9",
+   "part": 5
+  },
+  {
+   "q": "What three states of character does Book VII set out to examine, beyond vice and virtue?",
+   "choices": [
+    "Anger, fear and shame",
+    "Self-Control (enkrateia), Imperfect Self-Control (akrasia), and Endurance versus Softness",
+    "Friendship, enmity and indifference",
+    "Habit, nature and chance"
+   ],
+   "answer": 1,
+   "explain": "Book VII opens a new inquiry: continence and incontinence, endurance and softness, and a brutishness below vice. The akratic knows the good but is carried by appetite; the enkratic knows and holds on, though with effort.",
+   "quote": "of what is to be avoided in respect of moral character there are three forms; Vice, Imperfect Self-Control, and Brutishness",
+   "anchor": "Book VII, ch. 1",
+   "part": 6
+  },
+  {
+   "q": "Why does Socrates' claim that no one acts against knowledge puzzle Aristotle?",
+   "choices": [
+    "Because Socrates never wrote anything",
+    "Because it flatly contradicts the plain phenomena: people do act against what they know to be better",
+    "Because knowledge is always weak",
+    "Because appetite cannot affect adults"
+   ],
+   "answer": 1,
+   "explain": "Socrates made akrasia impossible, since knowledge cannot be dragged about like a slave. Aristotle honours the insight but insists the appearances must be saved: the task is to explain in what sense the akratic both knows and does not know.",
+   "quote": "while Knowledge is present in his mind something else should master him and drag him about like a slave",
+   "anchor": "Book VII, ch. 2-3",
+   "part": 6
+  },
+  {
+   "q": "How does Aristotle dissolve the puzzle of acting against knowledge?",
+   "choices": [
+    "By denying that appetite exists",
+    "By distinguishing ways of knowing: the akratic has knowledge but is not using it, like a man asleep, drunk, or reciting verses he does not attend to",
+    "By saying all action is involuntary",
+    "By equating knowledge with virtue"
+   ],
+   "answer": 1,
+   "explain": "Having knowledge and exercising it are different. The akratic at the moment of action resembles the actor reciting Empedocles or the drunk reciting verses: the words are there, the active grasp is not, because passion has bound it.",
+   "quote": "they who are under the operation of these passions repeat demonstrations; or verses of Empedocles",
+   "anchor": "Book VII, ch. 3",
+   "part": 6
+  },
+  {
+   "q": "In the practical syllogism of the akratic, where exactly does the failure occur?",
+   "choices": [
+    "The universal premise is false",
+    "Appetite seizes the particular premise, 'this is sweet,' and drags action after it, while reason's prohibition is not actively held",
+    "The agent has no premises at all",
+    "The conclusion is never drawn by anyone"
+   ],
+   "answer": 1,
+   "explain": "Two opinions conflict: reason forbids tasting, appetite notes that everything sweet is pleasant and this is sweet. When appetite rules, the agent acts on the appetite's syllogism; the knowledge that would stop him is present only as the drunk man's verses are present.",
+   "quote": "the other \"All that is sweet is pleasant\" with its minor \"This is sweet\"",
+   "anchor": "Book VII, ch. 3",
+   "part": 6
+  },
+  {
+   "q": "Why is akrasia about anger less disgraceful than akrasia about appetite?",
+   "choices": [
+    "Because anger is always just",
+    "Because Anger follows Reason in a manner, reasoning that one ought to fight against insolence or contempt, while Lust rushes to enjoyment at the mere report that a thing is pleasant",
+    "Because appetite is stronger in everyone than anger",
+    "Because anger never harms anyone"
+   ],
+   "answer": 1,
+   "explain": "Anger hears reason's report of a slight and fires up on a kind of inference, however hasty; Lust needs only the suggestion that something is sweet and rushes at it. That is why incontinence in respect of anger is less disgraceful than incontinence in respect of lust.",
+   "quote": "Anger follows Reason in a manner, but Lust does not and is therefore more disgraceful",
+   "anchor": "Book VII, ch. 6",
+   "part": 6
+  },
+  {
+   "q": "Why is the akratic person better than the vicious person, though both do the same acts?",
+   "choices": [
+    "Because the akratic is richer",
+    "Because the akratic's choice and principle remain right and he regrets his act, while the vicious man approves of himself and does not repent",
+    "Because the akratic acts less often",
+    "Because vice is involuntary"
+   ],
+   "answer": 1,
+   "explain": "The akratic is like a city that passes good laws but does not use them; the vicious man is a city that uses bad ones. Regret shows the principle is preserved, which is why the akratic is curable and the self-satisfied vicious man is not.",
+   "quote": "the man of Imperfect Self-Control is almost made up of remorse",
+   "anchor": "Book VII, ch. 7-8",
+   "part": 6
+  },
+  {
+   "q": "Why does Aristotle say the akratic acts voluntarily yet not from choice?",
+   "choices": [
+    "Because he is compelled by others",
+    "Because he acts knowingly and from his own appetite, but against his deliberated choice, so the act is his without expressing his prohairesis",
+    "Because choice is impossible for adults",
+    "Because appetite belongs to another person"
+   ],
+   "answer": 1,
+   "explain": "Book III's machinery still applies: the origin is in the agent, so the act is voluntary. But choice is deliberated desire for the good as reason sees it; the akratic's act overrides his choice rather than flowing from it.",
+   "quote": "his having does not amount to knowing but merely saying, as a man when drunk might repeat Empedocles' verses",
+   "anchor": "Book VII, ch. 7, 10",
+   "part": 6
+  },
+  {
+   "q": "What distinguishes endurance (karteria) from self-restraint (enkrateia)?",
+   "choices": [
+    "Endurance concerns pleasures, restraint pains",
+    "Restraint masters strong evil appetites; endurance holds out against pain and distress",
+    "They are the same state",
+    "Endurance is a vice, restraint a virtue"
+   ],
+   "answer": 1,
+   "explain": "The pair mirror each other across the pleasure-pain divide, as softness is the failure of endurance and akrasia the failure of restraint. Aristotle keeps the terms sorted so the failures of character can be graded precisely.",
+   "quote": "Self-Control and Endurance belong to the class of things good and praiseworthy, while Imperfect Self-Control and Softness belong to that of things low and blameworthy",
+   "anchor": "Book VII, ch. 7",
+   "part": 6
+  },
+  {
+   "q": "Why is brutishness (theriotes) placed outside vice proper?",
+   "choices": [
+    "Because brutes cannot sin under law",
+    "Because it is a different kind of state, found through disease, deformity or barbarous custom, less evil than vice in one way yet more alarming, as a beast lacks the reason vice corrupts",
+    "Because it is always involuntary and pitied",
+    "Because Aristotle never observed it"
+   ],
+   "answer": 1,
+   "explain": "A bad man does a thousand times more evil than a brute, since he has a corrupted ruling principle rather than none at all. Brutishness, like the godlike virtue opposite it, is rare and lies beyond the scale of ordinary vice and virtue.",
+   "quote": "so the brutish man is rare; the character is found most among barbarians, and some cases of it are caused by disease or maiming",
+   "anchor": "Book VII, ch. 1, 5-6",
+   "part": 6
+  },
+  {
+   "q": "In Book VII's first discussion of pleasure, why does Aristotle reject the claim that no pleasure is good?",
+   "choices": [
+    "Because all pleasures are good without exception",
+    "Because if pain is an evil to be avoided, its opposite cannot simply be no good; and the supposed evils of pleasure attach to some pleasures, not pleasure as such",
+    "Because pleasure is the highest good",
+    "Because the many cannot be wrong"
+   ],
+   "answer": 1,
+   "explain": "Aristotle works through the reputable opinions (endoxa): pleasure cannot be wholly bad if pain is wholly bad, and hindrances to contemplation belong to particular pleasures. This clearing of the ground prepares Book X's fuller treatment.",
+   "quote": "assuming that Pleasure is not good, then Pain is neither evil nor good, and so why should he avoid it?",
+   "anchor": "Book VII, ch. 13",
+   "part": 6
+  },
+  {
+   "q": "Why does Aristotle distinguish pleasures felt while a natural lack is being filled from pleasures of the state already restored?",
+   "choices": [
+    "Because the two are identical in every case",
+    "Because the same pleasant thing does not produce the sensation of Pleasure in the same way during replenishment as when the natural state is already in its normal condition; the first kind are pleasures incidentally, the second pleasant in themselves",
+    "Because filling a lack is always painful throughout",
+    "Because nature has no normal condition"
+   ],
+   "answer": 1,
+   "explain": "Book VII's second discussion of pleasure separates pleasures that merely remove a painful want, which even things contrary to nature can give, from the pleasures of a nature already complete and at work. The distinction clears the ground for Book X's fuller account.",
+   "quote": "when the natural state is being filled up or completed as when it is already in its normal condition",
+   "anchor": "Book VII, ch. 12",
+   "part": 6
+  },
+  {
+   "q": "Why do bodily pleasures seem most choiceworthy to most people, on Book VII's analysis?",
+   "choices": [
+    "Because they are in truth the best",
+    "Because they are intense and drive out pain, so men pursue them as remedies, which also explains why they become excessive",
+    "Because the soul loves the body most",
+    "Because custom praises them"
+   ],
+   "answer": 1,
+   "explain": "Excessive bodily pleasure is chased as a cure: it expels pain, and those in the grip of strong pains or melancholy temperaments grasp at it. This remedial character explains both the pull and the disgrace of intemperance.",
+   "quote": "men pursue Pleasure in excess, i.e. generally bodily Pleasure, under the notion of its being a remedy for that Pain",
+   "anchor": "Book VII, ch. 14",
+   "part": 6
+  },
+  {
+   "q": "Why does Aristotle end the akrasia discussion by saying the akratic does not possess knowledge 'in the primary sense' at the moment of action?",
+   "choices": [
+    "Because he never learned the rule",
+    "Because the last premise, the opinion about the perceptible particular, is either not had or had only as the sleeper or drunk has it, and action follows that premise",
+    "Because universals cannot be known",
+    "Because appetite destroys memory permanently"
+   ],
+   "answer": 1,
+   "explain": "The solution is physiological as much as logical: passion alters the body, and the recovery from akrasia is like sobering up or waking. The akratic must be studied by the student of nature as well as the student of ethics.",
+   "quote": "he who is under the influence of passion either has not this, or so has it that his having does not amount to knowing",
+   "anchor": "Book VII, ch. 3",
+   "part": 6
+  },
+  {
+   "q": "How does Book VIII describe the place of Friendship in human life?",
+   "choices": [
+    "As a pleasant extra for the fortunate",
+    "As not only necessary but honourable, something praised in those who love their friends",
+    "As useful only in old age",
+    "As a bond needed only in war"
+   ],
+   "answer": 1,
+   "explain": "Book VIII opens by ranking Friendship among life's necessities and honours: it helps the young avoid error, supports the old, and spurs those in their prime to noble deeds. Having many friends is itself counted a credit to a man.",
+   "quote": "not only is it a thing necessary but honourable likewise: since we praise those who are fond of friends",
+   "anchor": "Book VIII, ch. 1",
+   "part": 7
+  },
+  {
+   "q": "Why are there exactly three species of Friendship?",
+   "choices": [
+    "Because there are three ages of man",
+    "Because there are three objects of Friendship, the good, the pleasurable, and that which is advantageous, in the line of each of which friendship can form",
+    "Because Plato divided the soul into three",
+    "Because constitutions are three in number"
+   ],
+   "answer": 1,
+   "explain": "Only the good, the pleasant and the useful are lovable, and each ground produces its own kind of friendship, with mutual affection mutually known. The three kinds of Book VIII structure everything that follows in Books VIII and IX.",
+   "quote": "The species then of Friendship are three, in number equal to the objects of it",
+   "anchor": "Book VIII, ch. 2-3",
+   "part": 7
+  },
+  {
+   "q": "Why do friendships of advantage commonly break up?",
+   "choices": [
+    "Because the parties grow old",
+    "Because the parties never were friends of one another but of the advantage, and part when the advantage ceases",
+    "Because advantage is always unjust",
+    "Because profit breeds envy in every case"
+   ],
+   "answer": 1,
+   "explain": "In advantage-friendship the affection aims through the person at the benefit. Remove the benefit and the ground of the friendship is gone, which is why such friendships are both weaker and less permanent than the perfect kind.",
+   "quote": "they who are friends because of advantage commonly part when the advantage ceases",
+   "anchor": "Book VIII, ch. 3",
+   "part": 7
+  },
+  {
+   "q": "What is perfect Friendship, in Book VIII's definition?",
+   "choices": [
+    "Friendship between relatives",
+    "Friendship between those who are good and similar in goodness, who wish one another's good for the other's own sake",
+    "Friendship that never involves pleasure",
+    "Friendship approved by the whole city"
+   ],
+   "answer": 1,
+   "explain": "Only good men can be friends in the full sense, because only they love each other for what each is in himself, not incidentally for pleasure or profit. Such friendship includes the pleasant and the useful within it, since good men are both to one another.",
+   "quote": "That then is perfect Friendship which subsists between those who are good and whose similarity consists in their goodness",
+   "anchor": "Book VIII, ch. 3",
+   "part": 7
+  },
+  {
+   "q": "Why does perfect Friendship require time before it can exist?",
+   "choices": [
+    "Because law requires a waiting period",
+    "Because men cannot know one another, or admit one another to intimacy, until each has been proved a fit object of friendship, as the proverb about eating salt together says",
+    "Because pleasure fades slowly",
+    "Because good men are always suspicious"
+   ],
+   "answer": 1,
+   "explain": "A wish for friendship can spring up fast, but friendship itself cannot: each party must appear to the other, over time and testing, as lovable and trustworthy. The salt proverb makes the point in the text's own words.",
+   "quote": "men cannot know one another \"till they have eaten the requisite quantity of salt together;\"",
+   "anchor": "Book VIII, ch. 3",
+   "part": 7
+  },
+  {
+   "q": "Why is the friendship of the young based chiefly on pleasure?",
+   "choices": [
+    "Because the young have no need of advantage",
+    "Because they live at the beck and call of passion and pursue what is pleasant at the moment, so their friendships change as their pleasures change",
+    "Because the young cannot recognise goodness",
+    "Because old men monopolise advantage"
+   ],
+   "answer": 1,
+   "explain": "Young people's lives are governed by feeling, so their friendships form and dissolve quickly with shifting pleasures. The same chapter contrasts the old, whose friendships rest on advantage since they pursue profit rather than pleasure.",
+   "quote": "the Friendship of the young is thought to be based on the motive of pleasure: because they live at the beck and call of passion",
+   "anchor": "Book VIII, ch. 6",
+   "part": 7
+  },
+  {
+   "q": "Why does advantage-friendship belong principally to the old?",
+   "choices": [
+    "Because the old are naturally grasping",
+    "Because men at that time of life pursue not what is pleasurable but what is profitable",
+    "Because the old cannot feel pleasure at all",
+    "Because the young refuse to help them"
+   ],
+   "answer": 1,
+   "explain": "Aristotle ties each imperfect kind to the age that naturally seeks its object. Age weakens the pursuit of pleasure and sharpens the need for assistance and profit, so the friendships of the old take the advantage form.",
+   "quote": "men at that time of life pursue not what is pleasurable but what is profitable",
+   "anchor": "Book VIII, ch. 6",
+   "part": 7
+  },
+  {
+   "q": "How can friendship hold between unequals, such as father and son or ruler and ruled?",
+   "choices": [
+    "It cannot hold at all",
+    "By proportion: the better or more useful party is loved more than he loves, and the proportionate return produces equality in a certain sense",
+    "By the inferior obeying in silence",
+    "By both pretending to be equal"
+   ],
+   "answer": 1,
+   "explain": "Where the parties differ in excellence or benefit, equal affection would be the wrong return. When affection is rendered according to worth, a kind of equality results, and equality is friendship's tie.",
+   "quote": "when the feeling of Friendship comes to be after a certain rate then equality in a certain sense is produced",
+   "anchor": "Book VIII, ch. 7",
+   "part": 7
+  },
+  {
+   "q": "Why is equality called a tie of Friendship?",
+   "choices": [
+    "Because friends must own equal property",
+    "Because each party loves his own good in the friend and repays the other equally in well-wishing and pleasure",
+    "Because law enforces equal shares between friends",
+    "Because unequal people cannot speak freely"
+   ],
+   "answer": 1,
+   "explain": "In perfect friendship each friend becomes a good to the other, and the exchange of goodwill and pleasure balances. Where balance cannot be direct, as with unequals, proportion supplies the equality instead.",
+   "quote": "equality is said to be a tie of Friendship",
+   "anchor": "Book VIII, ch. 8",
+   "part": 7
+  },
+  {
+   "q": "Why is living together so central to friendship that separation can dissolve it?",
+   "choices": [
+    "Because friends must share property",
+    "Because nothing is so characteristic of friends as living with one another; distance does not break the state but stops its activity",
+    "Because letters corrupt affection",
+    "Because solitary people become vicious at once"
+   ],
+   "answer": 1,
+   "explain": "Book VIII distinguishes the state of friendship from its working: separated friends retain the disposition but cannot exercise it, and long absence can let even the state fade. Companionship is friendship in act.",
+   "quote": "nothing being so characteristic of friends as the living with one another",
+   "anchor": "Book VIII, ch. 5",
+   "part": 7
+  },
+  {
+   "q": "How do the political constitutions map onto friendship in Book VIII?",
+   "choices": [
+    "They do not map at all",
+    "There are three true constitutions and an equal number of deflections or corruptions of them, and the friendships of households and cities follow the same pattern",
+    "Democracy is the only friendly constitution",
+    "Kingship is a corruption of aristocracy"
+   ],
+   "answer": 1,
+   "explain": "Kingship, aristocracy and timocracy each have a household likeness (father, husband, brothers) and a corrupted double, despotism, oligarchy and democracy. In each, friendship extends as far as justice extends, and no further.",
+   "quote": "Of Political Constitutions there are three kinds; and equal in number are the deflections from them",
+   "anchor": "Book VIII, ch. 10",
+   "part": 7
+  },
+  {
+   "q": "Why is there little or no friendship under a Despot?",
+   "choices": [
+    "Because despots are always poor",
+    "Because the Despot pursues his own good rather than the common good, leaving no shared interest in which friendship and justice consist",
+    "Because subjects are forbidden to meet",
+    "Because despotism lasts too briefly"
+   ],
+   "answer": 1,
+   "explain": "Friendship tracks community of interest: where ruler and ruled have nothing in common, as with a craftsman and his tool, there is neither justice nor friendship. The despot's self-seeking is the limiting case, the worst constitution showing the least friendship.",
+   "quote": "the Despot pursues his own good: and in the case of this its inferiority is most evident",
+   "anchor": "Book VIII, ch. 11",
+   "part": 7
+  },
+  {
+   "q": "Why do complaints and reproaches arise chiefly in friendships of advantage?",
+   "choices": [
+    "Because profitable people are quarrelsome by nature",
+    "Because the parties contract and discharge their obligations in different lines of friendship, one treating the bargain as moral and free, the other as legal and exact",
+    "Because money is always scarce",
+    "Because pleasure friends never disagree"
+   ],
+   "answer": 1,
+   "explain": "Book VIII ends by sorting the grievances: each party measures the exchange by his own standard, the giver expecting return as for a loan, the receiver treating it as a free gift. Pleasure friendships rarely complain, since both get what they wanted at once.",
+   "quote": "the most fruitful source of complaints is that parties contract obligations and discharge them not in the same line of Friendship",
+   "anchor": "Book VIII, ch. 13",
+   "part": 7
+  },
+  {
+   "q": "Why can perfect friendship not extend to many people at once?",
+   "choices": [
+    "Because time is short",
+    "Because it is a state of excess like being in love, which naturally has but one object, and really good men are hard to find",
+    "Because law limits households",
+    "Because many friends would quarrel"
+   ],
+   "answer": 1,
+   "explain": "The intensity of perfect friendship, like erotic love, concentrates rather than spreads, and it demands the long testing that cannot be given to a crowd. A man may have many advantage or pleasure friends, but few in the perfect way.",
+   "quote": "To be a friend to many people, in the way of the perfect Friendship, is not possible",
+   "anchor": "Book VIII, ch. 6",
+   "part": 7
+  },
+  {
+   "q": "Why is Kindly Feeling (goodwill) not yet Friendship, though Friendship cannot exist without it?",
+   "choices": [
+    "Because goodwill is always feigned",
+    "Because goodwill is an inert wish for another's good, without the readiness to act or trouble oneself that intimacy and friendship require",
+    "Because goodwill is felt only for strangers",
+    "Because friendship needs no goodwill"
+   ],
+   "answer": 1,
+   "explain": "Goodwill can spring up suddenly, even toward athletes we have never met, but it wishes without doing. Aristotle calls it dormant friendship: given time and ripening into intimacy it can become friendship proper, though not on the basis of advantage or pleasure.",
+   "quote": "men cannot be friends without having passed through the stage of Kindly Feeling",
+   "anchor": "Book IX, ch. 5",
+   "part": 8
+  },
+  {
+   "q": "Why does Aristotle derive the marks of friendship from the good man's relation to himself?",
+   "choices": [
+    "Because all men are selfish",
+    "Because the good man is of one mind with himself, wishes his own good, and grieves and rejoices with himself, and a friend feels toward a friend as toward himself, a friend being another Self",
+    "Because self-knowledge is easy",
+    "Because friends are chosen at birth"
+   ],
+   "answer": 1,
+   "explain": "The good man wishes goods to himself for his own sake, desires his own preservation, and is at peace within. Since the friend is another self, these same features, transferred, define how a friend stands to a friend.",
+   "quote": "a friend feels towards a friend as towards himself (a friend being in fact another Self)",
+   "anchor": "Book IX, ch. 4",
+   "part": 8
+  },
+  {
+   "q": "Why can the wicked man not be a friend even to himself?",
+   "choices": [
+    "Because he has no possessions to share",
+    "Because he is at variance with himself, lusting after different things from those his reason wishes, and has in himself nothing that can excite friendship",
+    "Because other people forbid it",
+    "Because wickedness destroys memory"
+   ],
+   "answer": 1,
+   "explain": "The base are torn between appetite and regret, flee their own company, and seek others to forget themselves. Aristotle draws the practical moral: flee wickedness, so that a man may be friends with himself and thus able to be a friend to another.",
+   "quote": "they are at variance with themselves and lust after different things from those which in cool reason",
+   "anchor": "Book IX, ch. 4",
+   "part": 8
+  },
+  {
+   "q": "What is Unity of Sentiment (concord), and why does Aristotle count it a kind of political friendship?",
+   "choices": [
+    "Agreement on scientific questions like astronomy",
+    "Agreement in communities on points of expediency, taking the same line and carrying out what has been determined in common",
+    "Unanimous election results",
+    "Shared taste in music"
+   ],
+   "answer": 1,
+   "explain": "Concord is not shared opinion about anything whatever, but shared practical judgment about what is expedient and achievable in common, found among the good whose wishes are steady. It is friendship as it exists between citizens of a well-ordered community.",
+   "quote": "Communities have Unity of Sentiment when they agree respecting points of expediency and take the same line",
+   "anchor": "Book IX, ch. 6",
+   "part": 8
+  },
+  {
+   "q": "Why do benefactors love those they have benefited more than the beneficiaries love them back?",
+   "choices": [
+    "Because beneficiaries are ungrateful by nature",
+    "Because the beneficiary is the benefactor's work, and existence and activity are choiceworthy: the benefactor loves the deed embodied in the person, while the beneficiary feels only utility",
+    "Because debts create affection in creditors",
+    "Because benefactors expect repayment with interest"
+   ],
+   "answer": 1,
+   "explain": "Aristotle rejects the creditor-and-debtor account as the real cause: debtors wish their creditors away, benefactors cherish those they have helped even with no return possible. The cause lies in activity: everyone loves his own work, and the beneficiary is the benefactor's work in act.",
+   "quote": "they who have done kindnesses feel friendship and love for those to whom they have done them",
+   "anchor": "Book IX, ch. 7",
+   "part": 8
+  },
+  {
+   "q": "Why must the good man be, in a special sense, a lover of Self?",
+   "choices": [
+    "Because selfishness is the root of virtue",
+    "Because he assigns himself the greatest goods, noble actions, gratifying his ruling intellect; his self-love differs in kind from the reproached sort, as living by reason differs from living by passion",
+    "Because he needs no friends",
+    "Because honour belongs to him alone"
+   ],
+   "answer": 1,
+   "explain": "The reproached self-lover grabs money, honours and pleasures for his appetites. The good self-lover takes for himself the noble, even surrendering wealth and life for friends, and so gains the greater good. Book IX thus rescues self-love as friendship's root, completing the argument of chapter 4.",
+   "quote": "he must be specially Self-loving, in a kind other than that which is reproached",
+   "anchor": "Book IX, ch. 8",
+   "part": 8
+  },
+  {
+   "q": "What objection about the happy man's need of friends does Book IX set out to answer?",
+   "choices": [
+    "That friends are too expensive to keep",
+    "That the blessed and independent man, having all good things, has no need of friends, since a friend's office is to supply what one cannot get by oneself",
+    "That friendship corrupts virtue",
+    "That friends distract from contemplation entirely"
+   ],
+   "answer": 1,
+   "explain": "The saying quoted against friendship, 'When Fortune gives us good, what need we Friends?', presses the self-sufficiency of Book I. Aristotle answers that existence and its perception are choiceworthy, and a friend's existence is perceived and shared as one's own is.",
+   "quote": "Some say that they who are blessed and independent have no need of Friends, for they already have all that is good",
+   "anchor": "Book IX, ch. 9",
+   "part": 8
+  },
+  {
+   "q": "How does living with a friend complete the argument that the happy man needs friends?",
+   "choices": [
+    "Because solitude is physically unhealthy",
+    "Because a man ought to be thoroughly conscious of his friend's existence, and this results from living with him, sharing in his words and thoughts, not merely feeding together like brutes",
+    "Because friends witness our deeds for fame",
+    "Because households are cheaper shared"
+   ],
+   "answer": 1,
+   "explain": "Existence is good and its perception pleasant; the friend's existence, being like one's own, is perceived in shared life. 'Living together' for humans means conversation and shared thought, which is why friendship belongs inside the happy life rather than outside it.",
+   "quote": "one ought to be thoroughly conscious of one's friend's existence, which will result from living with him, that is sharing in his words and thoughts",
+   "anchor": "Book IX, ch. 9",
+   "part": 8
+  },
+  {
+   "q": "Why must duties to different people be discharged by different measures, rather than by one rule for all?",
+   "choices": [
+    "Because custom is arbitrary",
+    "Because not all people have the same claim upon one, nor are a father's claims unlimited; parents, brothers, companions and benefactors are owed different things",
+    "Because laws cannot be written generally",
+    "Because affection cannot be measured at all"
+   ],
+   "answer": 1,
+   "explain": "Book IX opens by sorting competing claims: a ransom owed to a captor, a debt to a benefactor, maintenance to parents as to the authors of one's existence. Each relationship has its own due, judged by the noble and the necessary in the case.",
+   "quote": "all people have not the same claim upon one, nor are the claims of one's father unlimited",
+   "anchor": "Book IX, ch. 2",
+   "part": 8
+  },
+  {
+   "q": "How should a man approach his friends when they are in misfortune, on Book IX's advice?",
+   "choices": [
+    "Wait to be summoned formally",
+    "Go unasked and with alacrity, since kindness is the friend's office, above all to those in need who do not demand it as a right",
+    "Send money instead of visiting",
+    "Avoid them until fortune turns"
+   ],
+   "answer": 1,
+   "explain": "Presence in misfortune, offered without being asked, is more creditable and more pleasant to both parties. The chapter balances this against the opposite delicacy: we go readily to share good fortune only where we can be of use, and are slow to summon friends to our own troubles.",
+   "quote": "it is fitting perhaps to go to one's friends in their misfortunes unasked and with alacrity",
+   "anchor": "Book IX, ch. 11",
+   "part": 8
+  },
+  {
+   "q": "What limit does Book IX set on the number of friends?",
+   "choices": [
+    "Exactly three, one of each kind",
+    "A man should neither be without friends nor have exceeding many, since the number should be as many as one can actually live with, and no more than suffices for shared life",
+    "As many as possible, since friends are goods",
+    "Only relatives count, so the number is fixed by family"
+   ],
+   "answer": 1,
+   "explain": "The precept borrowed from hospitality applies to friendship: the limit is set by the activity friendship consists in. A crowd can be served or enjoyed in the lesser kinds, but the living-together that defines real friendship bounds the number.",
+   "quote": "a man should not be without friends, nor again have exceeding many friends",
+   "anchor": "Book IX, ch. 10",
+   "part": 8
+  },
+  {
+   "q": "Why does the good man, in dying for his friends, still assign himself the greater good?",
+   "choices": [
+    "Because he expects posthumous fame only",
+    "Because he throws away money, honours and long tame years of life, but secures to himself the noble: preferring a brief and great joy to a tame and enduring one",
+    "Because death is painless for the virtuous",
+    "Because his friends will repay his family"
+   ],
+   "answer": 1,
+   "explain": "This is the crown of the self-love argument: the man who gives up everything contestable keeps the one uncontested prize, the noble deed itself. What looks like self-sacrifice is, in Aristotle's accounting, the highest self-love rightly understood.",
+   "quote": "he will prefer a brief and great joy to a tame and enduring one",
+   "anchor": "Book IX, ch. 8",
+   "part": 8
+  },
+  {
+   "q": "Why does the friendship of good men improve both parties over time?",
+   "choices": [
+    "Because they compete for honours",
+    "Because their friendship grows with intercourse: they improve by repeated acts and mutual correction, receiving impressions from one another in the points that give them pleasure",
+    "Because age alone improves character",
+    "Because they share property, which equalises them"
+   ],
+   "answer": 1,
+   "explain": "Book IX closes the friendship inquiry by returning to its activity: friends mould one another, taking the stamp of what they admire in each other. The wicked, by the same mechanism, corrupt one another, which is why the company we keep is a moral force.",
+   "quote": "the Friendship of the good is good, growing with their intercourse",
+   "anchor": "Book IX, ch. 12",
+   "part": 8
+  },
+  {
+   "q": "What was Eudoxus' argument that Pleasure is the Chief Good?",
+   "choices": [
+    "That pleasure is never accompanied by pain",
+    "That he saw all creatures, rational and irrational alike, aiming at it, and what all aim at must be the best for all",
+    "That the gods feel only pleasure",
+    "That pleasure is the same as virtue"
+   ],
+   "answer": 1,
+   "explain": "Book X reopens the question of pleasure with Eudoxus, whose argument gained force from his own temperate character. Aristotle treats the universal aim as evidence pleasure is a good, though not yet proof it is the chief good.",
+   "quote": "Eudoxus thought Pleasure to be the Chief Good because he saw all, rational and irrational alike, aiming at it",
+   "anchor": "Book X, ch. 2",
+   "part": 9
+  },
+  {
+   "q": "Why is the good man made the measure of which pleasures are real pleasures?",
+   "choices": [
+    "Because his senses are sharper",
+    "Because what impresses the good man as pleasant is the standard: Virtue, the good man himself in so far as he is such, is the measure of everything",
+    "Because the many are always wrong",
+    "Because pleasure is defined by law"
+   ],
+   "answer": 1,
+   "explain": "Pleasures that disgrace, like those of the corrupted palate, are pleasures only to the corrupted. Aristotle's recurring standard from Book III returns: the excellent person perceives truly in each sphere, so his pleasures mark the genuine ones.",
+   "quote": "Virtue, that is, the Good man, in that he is such, is the measure of everything",
+   "anchor": "Book X, ch. 5",
+   "part": 9
+  },
+  {
+   "q": "Why is Pleasure not a Movement, in Book X's argument?",
+   "choices": [
+    "Because movements are always painful",
+    "Because to every Movement belong swiftness and slowness, but to Pleasure neither of these belongs; pleasure, like seeing, is complete at any moment",
+    "Because pleasure lasts forever",
+    "Because movements have no end"
+   ],
+   "answer": 1,
+   "explain": "A movement, like temple-building, is incomplete in its parts and takes time toward an end. Pleasure is whole in the present instant, which is why Aristotle classifies it with activities rather than processes, refining Book VII's treatment.",
+   "quote": "but to Pleasure neither of these belongs",
+   "anchor": "Book X, ch. 3",
+   "part": 9
+  },
+  {
+   "q": "How does Pleasure perfect an activity, according to Book X?",
+   "choices": [
+    "As a separate reward paid afterwards",
+    "Not as an inherent state but as a supervening finish, like the bloom on people in their prime",
+    "By removing all fatigue permanently",
+    "By replacing the activity when it fails"
+   ],
+   "answer": 1,
+   "explain": "Pleasure is not the activity nor a mere precondition of it; it completes it from within, as bloom completes youth. This is why the pleasures proper to each activity intensify and sustain it, while alien pleasures impede it.",
+   "quote": "Pleasure perfects the act of Working not in the way of an inherent state",
+   "anchor": "Book X, ch. 4",
+   "part": 9
+  },
+  {
+   "q": "Why do pleasures differ in kind?",
+   "choices": [
+    "Because people have different tastes by chance",
+    "Because activities differ in kind, and each activity is perfected by its own proper pleasure, so pleasures are as various as the workings they complete",
+    "Because some pleasures are bodily and others are not real",
+    "Because law ranks them"
+   ],
+   "answer": 1,
+   "explain": "The pleasure of contemplation differs in kind, not merely degree, from the pleasure of building or of eating, because the workings differ. This explains why one activity's pleasure can be another's hindrance, as the flute-lover is distracted from argument by music.",
+   "quote": "this is one reason why Pleasures are thought to differ in kind",
+   "anchor": "Book X, ch. 5",
+   "part": 9
+  },
+  {
+   "q": "How does Book X restate the definition of Happiness at the start of the contemplation argument?",
+   "choices": [
+    "Happiness is a store of good feelings",
+    "If Happiness is a Working in the way of Excellence, that Excellence must be the highest, the Excellence of the best Principle in us",
+    "Happiness is freedom from all work",
+    "Happiness is the prize of the longest life"
+   ],
+   "answer": 1,
+   "explain": "Book X picks up Book I's definition and draws its consequence: the best activity of the best part of us, intellect, over a complete life, is perfect happiness. Everything in the chapter follows from ranking the workings by their objects and their self-sufficiency.",
+   "quote": "Happiness is a Working in the way of Excellence",
+   "anchor": "Book X, ch. 7",
+   "part": 9
+  },
+  {
+   "q": "Why can amusements not be the End of life?",
+   "choices": [
+    "Because they are always expensive",
+    "Because people choose them with no further purpose yet receive more harm than profit from them, neglecting person and property; rest is for the sake of activity, not the reverse",
+    "Because only children play",
+    "Because amusement is forbidden to free men"
+   ],
+   "answer": 1,
+   "explain": "It would be absurd to toil through life for the sake of play, as if Anacharsis' saying were inverted: we play in order to work. Serious things are better than jest, and the activity of the best part is the most serious of all.",
+   "quote": "people do not choose them with any further purpose: in fact they receive more harm than profit from them",
+   "anchor": "Book X, ch. 6",
+   "part": 9
+  },
+  {
+   "q": "What makes the Working of the Intellect excel all other virtuous activities?",
+   "choices": [
+    "Its political usefulness",
+    "It aims at no End beyond itself, is choiceworthy for its own sake, and has a Pleasure of its own which increases the Working",
+    "It requires the most equipment",
+    "It is praised by the most people"
+   ],
+   "answer": 1,
+   "explain": "War and politics, however honourable, are restless and aimed at ends beyond themselves, power or victory. Contemplation alone is loved for itself, is the most continuous and self-sufficient working, and carries its own pure pleasure with it.",
+   "quote": "the Working of the Intellect, being apt for contemplation, is thought to excel in earnestness, and to aim at no End beyond itself",
+   "anchor": "Book X, ch. 7",
+   "part": 9
+  },
+  {
+   "q": "Why is contemplation called the most Continuous of activities?",
+   "choices": [
+    "Because it needs no sleep",
+    "Because we are better able to contemplate than to do anything else whatever, continuously",
+    "Because its objects never change",
+    "Because the gods command it daily"
+   ],
+   "answer": 1,
+   "explain": "Continuity is one of contemplation's crowning properties in Book X's checklist: self-sufficiency, leisure, unweariedness within human limits, and being loved for itself. Bodily actions tire and need instruments; thought can sustain itself longest.",
+   "quote": "it is also most Continuous: for we are better able to contemplate than to do anything else whatever, continuously",
+   "anchor": "Book X, ch. 7",
+   "part": 9
+  },
+  {
+   "q": "Why does Aristotle say the contemplative life is higher than mere human nature?",
+   "choices": [
+    "Because contemplators despise the body",
+    "Because a man lives it not in so far as he is man but in so far as there is in him a divine Principle, the pure Intellect",
+    "Because it is lived only after death",
+    "Because few can afford it"
+   ],
+   "answer": 1,
+   "explain": "Against the advice to think only human thoughts, Aristotle urges us to strain every nerve to live by the best thing in us. Intellect, small in bulk, surpasses everything in power and worth, and is most truly the man himself.",
+   "quote": "a man will live thus, not in so far as he is man but in so far as there is in him a divine Principle",
+   "anchor": "Book X, ch. 7",
+   "part": 9
+  },
+  {
+   "q": "Why must the activity of the gods be Contemplation?",
+   "choices": [
+    "Because gods are too weak for action",
+    "Because if from a living being you take away Action, and still more Creation, what remains but Contemplation",
+    "Because gods have no bodies to feed",
+    "Because temples are built for thinking"
+   ],
+   "answer": 1,
+   "explain": "The gods cannot be imagined making contracts, facing dangers, or distributing goods, yet they are blessed and alive, and living means working. Stripping away action and production leaves contemplation, confirming it as the activity of the happiest beings.",
+   "quote": "if from a living being you take away Action, still more if Creation, what remains but Contemplation?",
+   "anchor": "Book X, ch. 8",
+   "part": 9
+  },
+  {
+   "q": "What happiness belongs to the life of moral virtue, and why is it second?",
+   "choices": [
+    "None; it is not happiness at all",
+    "Second in degree: its workings are proper to man as a composite of soul and body, dealing with contracts, services and feelings, while contemplation is separate and divine",
+    "Equal in degree, only rarer",
+    "Second because it comes later in life"
+   ],
+   "answer": 1,
+   "explain": "Justice, courage and the rest are human excellences exercised toward others in a body that feels and needs. They yield a genuine but secondary happiness; the Ethics crowns contemplation while honouring the moral-political life beneath it.",
+   "quote": "second in degree of Happiness will be that Life which is in accordance with the other kind of Excellence",
+   "anchor": "Book X, ch. 8",
+   "part": 9
+  },
+  {
+   "q": "Why does the contemplative man need external goods less than the morally active man?",
+   "choices": [
+    "Because he is richer by nature",
+    "Because his Working requires a supply of external goods to a small degree, certainly less than Moral Happiness, whose actions need money, power and occasions",
+    "Because he does not eat",
+    "Because externals corrupt thought entirely"
+   ],
+   "answer": 1,
+   "explain": "Liberality needs wealth to give, courage needs an army, justice needs fellow citizens; contemplation needs only the necessaries of life, and too much fortune can even hinder it. Moderate means, as Solon's picture suggests, suffice for noble action.",
+   "quote": "It would seem, moreover, to require supply of external goods to a small degree, or certainly less than the Moral Happiness",
+   "anchor": "Book X, ch. 8",
+   "part": 9
+  },
+  {
+   "q": "How does Solon's picture of the happy man fit Book X's conclusion about externals?",
+   "choices": [
+    "Solon is rejected as a poet's fancy",
+    "Solon drew a fair picture: men moderately supplied with external goods, who have achieved the most noble deeds and lived with perfect self-mastery",
+    "Solon required great riches for happiness",
+    "Solon counted happiness only after death, which Aristotle denies outright"
+   ],
+   "answer": 1,
+   "explain": "Book X closes the circle with Book I's Solon discussion: great wealth is unnecessary, since men of moderate means can act as they ought. Anaxagoras, neither rich nor powerful, is Aristotle's standing example of the contemplative judged happy by this measure.",
+   "quote": "Solon perhaps drew a fair picture of the Happy, when he said that they are men moderately supplied with external goods",
+   "anchor": "Book X, ch. 8",
+   "part": 9
+  },
+  {
+   "q": "Why does the Ethics end by turning to laws and politics?",
+   "choices": [
+    "Because Aristotle lost interest in individuals",
+    "Because arguments alone do not make men good: he who is to be good must have been brought up and habituated well and live under good institutions, which only law and the city can secure",
+    "Because ethics was always about kings",
+    "Because the young demand entertainment"
+   ],
+   "answer": 1,
+   "explain": "The final chapter is the bridge to the Politics: the many obey fear rather than argument, and character is formed by habit under law. Knowing what virtue is completes the inquiry only when a city exists in which men can be made and kept good.",
+   "quote": "he who is to be good must have been brought up and habituated well, and then live accordingly under good institutions",
+   "anchor": "Book X, ch. 9",
+   "part": 9
+  }
+ ]
+}

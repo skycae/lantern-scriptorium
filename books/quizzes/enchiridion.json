@@ -1,0 +1,1063 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Epictetus opens with a sorting task. What is yours, and what was never yours to command?",
+  "1": "Loss, banquets and borrowed roles: the handbook turns its opening division into daily practice.",
+  "2": "Honours have price tags, duties have names, and the gods are not to be bargained with. Onward.",
+  "3": "Three long sayings: how to visit an oracle, how to carry yourself in company, and how to outwait pleasure.",
+  "4": "Every event has two handles. This stretch teaches you which one to lift by.",
+  "5": "The handbook ends by turning on its own readers: commentaries are not conduct. Three sayings, one demand."
+ },
+ "questions": [
+  {
+   "q": "In Saying I, which of these does Epictetus place firmly in our control?",
+   "choices": [
+    "Opinion, pursuit, desire and aversion",
+    "Reputation and office",
+    "The body and its health",
+    "Property and wealth"
+   ],
+   "answer": 0,
+   "explain": "The opening division puts opinion, pursuit, desire, aversion and our own actions on our side of the line; body, property, reputation and office belong to what we do not control.",
+   "quote": "There are things which are within our power, and there are things which are beyond our power.",
+   "anchor": "Saying I",
+   "part": 0
+  },
+  {
+   "q": "Why does Epictetus say the things outside our control are 'not our proper business'?",
+   "choices": [
+    "Because they are too trivial to matter",
+    "Because they belong to the gods alone and may not be questioned",
+    "Because treating them as ours makes us hindered, grieved and blameful when they fail us",
+    "Because a slave is legally forbidden to own them"
+   ],
+   "answer": 2,
+   "explain": "If you expect what is another's by nature to be yours, you will be checked and disturbed and will blame gods and men; freedom begins with claiming only what is truly your own.",
+   "quote": "you will be hindered, you will lament, you will be disturbed, you will find fault both with gods and men",
+   "anchor": "Saying I",
+   "part": 0
+  },
+  {
+   "q": "Saying II tells the student to practise desire and aversion how?",
+   "choices": [
+    "Desire everything intensely, so the will grows strong",
+    "Desire only wealth, and avert only pain",
+    "Keep desire and aversion exactly as they are, since both are natural",
+    "Give up desire for the present, and use aversion only toward things in our control that are contrary to nature"
+   ],
+   "answer": 3,
+   "explain": "The beginner's discipline is strict: suspend desire altogether for now, and turn aversion only against our own unnatural choices, since desiring externals guarantees disappointment.",
+   "quote": "But for the present, altogether restrain desire; for if you desire any of the things not within our own power, you must necessarily be disappointed",
+   "anchor": "Saying II",
+   "part": 0
+  },
+  {
+   "q": "Saying II ends with a rule for the externals you cannot simply avoid. When it is practically necessary to pursue or avoid something, how should you do it?",
+   "choices": [
+    "Eagerly, so the thing is secured before fortune changes",
+    "With discretion and gentleness and moderation",
+    "Only after consulting a diviner",
+    "Never: necessity is always an illusion"
+   ],
+   "answer": 1,
+   "explain": "Even necessary dealings with externals are to be kept light. Grasping turns a passing need into a master; discretion, gentleness and moderation keep the pursuit from ripening into a desire that can disappoint you.",
+   "quote": "Where it is practically necessary for you to pursue or avoid anything, do even this with discretion and gentleness and moderation.",
+   "anchor": "Saying II",
+   "part": 0
+  },
+  {
+   "q": "In Saying III, how should you kiss your child or wife goodnight, in Epictetus' discipline?",
+   "choices": [
+    "Without any affection, so loss cannot hurt",
+    "Promising them you will keep them safe forever",
+    "Reminding yourself that what you embrace is a mortal, and so be ready to bear it if it dies",
+    "Telling yourself they are beautiful, so you treasure them more"
+   ],
+   "answer": 2,
+   "explain": "Begin with the merest trifles: a favourite cup is but a cup, and its breaking can be borne. Apply the same truthful naming to wife and child, and death, when it comes, finds you prepared rather than deceived.",
+   "quote": "if you embrace your child or your wife, that you embrace a mortal--and thus, if either of them dies, you can bear it",
+   "anchor": "Saying III",
+   "part": 0
+  },
+  {
+   "q": "Saying IV sends you to the bath with a mental rehearsal. What is its point?",
+   "choices": [
+    "To hold your ruling faculty in accord with nature by expecting beforehand the crowding, splashing and thieves",
+    "To predict exactly which bather will splash you",
+    "To find reasons to avoid public baths altogether",
+    "To memorise the names of everyone present"
+   ],
+   "answer": 0,
+   "explain": "If you go expecting the bath to be only pleasant, every annoyance becomes an injury. Rehearse what baths are like, and you can say of each mishap: this was among the things I came prepared for.",
+   "quote": "I will now go to bathe and keep my own will in harmony with nature.",
+   "anchor": "Saying IV",
+   "part": 0
+  },
+  {
+   "q": "What, according to Saying V, actually disturbs men?",
+   "choices": [
+    "Things themselves, acting directly on the soul",
+    "Not things, but their own principles and notions about things",
+    "The body, which is stronger than reason",
+    "Other men's opinions about them"
+   ],
+   "answer": 1,
+   "explain": "Death is nothing terrible in itself, Epictetus argues, or Socrates would have found it so; the terror lies in the judgment that death is terrible. Blame the judgment, not the event.",
+   "quote": "Men are disturbed not by things, but by the views which they take of things.",
+   "anchor": "Saying V",
+   "part": 0
+  },
+  {
+   "q": "Why does Saying V use Socrates as its test case for death?",
+   "choices": [
+    "Because Socrates escaped execution in the end",
+    "Because Socrates wrote a book proving death is pleasant",
+    "Because Socrates never thought about death at all",
+    "Because if death were terrible by nature, it would have appeared so to Socrates too"
+   ],
+   "answer": 3,
+   "explain": "The argument turns on a shared event judged differently: the same death that terrifies others did not terrify Socrates, which shows the terror is added by opinion rather than contained in the thing.",
+   "quote": "Thus death is nothing terrible, else it would have appeared so to Socrates.",
+   "anchor": "Saying V",
+   "part": 0
+  },
+  {
+   "q": "Saying VI warns against being elated by an excellence that is not your own. Its example is:",
+   "choices": [
+    "A horse that prides itself on its beauty, its fodder or its trappings",
+    "A wrestler who boasts of his trainer's victories",
+    "A singer who credits his lyre for the song",
+    "A general who claims his soldiers' courage as his own virtue"
+   ],
+   "answer": 0,
+   "explain": "The horse's beauty and fine fodder are not the horse's own excellence. In the same way, the only ground for honest pride is your own good use of the phenomena of existence, not borrowed advantages.",
+   "quote": "What then is your own? The use of the phenomena of existence.",
+   "anchor": "Saying VI",
+   "part": 0
+  },
+  {
+   "q": "In the voyage image of Saying VII, what must you not do when the ship anchors and you go ashore for water?",
+   "choices": [
+    "Speak to any of the sailors",
+    "Gather a few small shells or plants on the way",
+    "Carry any water back to the ship",
+    "Fix your thoughts wholly on the shore pleasures, so that you miss the captain's call"
+   ],
+   "answer": 3,
+   "explain": "You may pick up a shell or a plant, but your attention must stay on the ship; if the captain calls and you are absorbed ashore, you may be carried off bound, like a sheep. Wife, children and property are handled the same way.",
+   "quote": "your thoughts ought to be bent toward the ship, and perpetually attentive, lest the captain should call",
+   "anchor": "Saying VII",
+   "part": 0
+  },
+  {
+   "q": "An unpleasing semblance strikes you. What is the first examination Saying II commands?",
+   "choices": [
+    "Ask who sent it, friend or enemy",
+    "Ask whether it will still matter in a year's time",
+    "Ask whether it concerns the things within our power or those which are not; if it is beyond our power, be ready to say that it is nothing to you",
+    "Suppress it at once and think of something pleasant"
+   ],
+   "answer": 2,
+   "explain": "The semblance is first named as only a semblance, and by no means the real thing, and then tested by the master rule. What lies beyond our power is dismissed before it can recruit desire or aversion.",
+   "quote": "You are but a semblance and by no means the real thing.",
+   "anchor": "Saying II",
+   "part": 0
+  },
+  {
+   "q": "Why, in Saying IX, is sickness only a hindrance to the body and not to the will?",
+   "choices": [
+    "Because sickness is an illusion the will can dissolve",
+    "Because the will can still choose its judgments and impulses unless it lets lameness of judgment in",
+    "Because philosophers do not feel pain",
+    "Because the body heals itself without help"
+   ],
+   "answer": 1,
+   "explain": "Sickness hinders the body, lameness the leg; neither hinders the will unless the will consents. Epictetus tells the student to say this to himself with regard to everything that happens.",
+   "quote": "Sickness is an impediment to the body, but not to the will unless itself pleases.",
+   "anchor": "Saying IX",
+   "part": 0
+  },
+  {
+   "q": "Saying X gives a method for meeting every trying event. What is it?",
+   "choices": [
+    "Wait until the event passes, then judge it",
+    "Complain first, so the feeling is discharged",
+    "Compare your suffering with a neighbour's greater suffering",
+    "Ask what faculty or resource you possess for dealing with this very thing"
+   ],
+   "answer": 3,
+   "explain": "For an alluring object, you have continence; for hardship, endurance; for abuse, patience. Practise naming the matching resource at once, and impressions will stop sweeping you away.",
+   "quote": "Upon every accident, remember to turn toward yourself and inquire what faculty you have for its use.",
+   "anchor": "Saying X",
+   "part": 0
+  },
+  {
+   "q": "Saying XI corrects a single word. When your child or wife dies, or your estate is taken away, you should never say 'I have lost it,' but:",
+   "choices": [
+    "'I have restored it'",
+    "'I never wanted it anyway'",
+    "'The gods will repay me'",
+    "'It was worthless from the start'"
+   ],
+   "answer": 0,
+   "explain": "Everything we hold was entrusted to us for a time, as travellers hold a room at an inn. 'Restored' tells the truth about the arrangement: he who gave it has demanded it again, and the saying adds that it is nothing to you by whose hands.",
+   "quote": "Never say of anything, \"I have lost it,\" but, \"I have restored it.\"",
+   "anchor": "Saying XI",
+   "part": 1
+  },
+  {
+   "q": "Saying XII prices peace of mind with spilled oil and a little stolen wine. What is the lesson?",
+   "choices": [
+    "That servants must be punished promptly or nothing is learned",
+    "That small losses should be ignored simply because they are small",
+    "That such losses are the price paid for peace and tranquillity, and nothing is to be had for nothing; and that your servant's failures must not be given the power to disturb you",
+    "That a philosopher should own nothing that can be spilled"
+   ],
+   "answer": 2,
+   "explain": "The saying turns irritation into accounting: tranquillity is bought, and its currency is exactly these small surrenders. It adds that it is very undesirable for you that it should be in the servant's power to cause you any disturbance.",
+   "quote": "This is the price paid for peace and tranquillity; and nothing is to be had for nothing.",
+   "anchor": "Saying XII",
+   "part": 1
+  },
+  {
+   "q": "In Saying XIII, why must the student be content to seem foolish or stupid about external things?",
+   "choices": [
+    "Because stupidity is a virtue in itself",
+    "Because other men respect the foolish more",
+    "Because the gods hide wisdom from the clever",
+    "Because attention spent on externals is attention withdrawn from improving one's own judgments"
+   ],
+   "answer": 3,
+   "explain": "You cannot serve two accounts at once. If you are absorbed in how things appear and what befalls the body, do not expect to also keep your inner state in accord with nature.",
+   "quote": "If you would improve, be content to be thought foolish and dull with regard to externals.",
+   "anchor": "Saying XIII",
+   "part": 1
+  },
+  {
+   "q": "Saying XIV says the man who wants his children, wife or friends to live forever has made himself a slave. Why?",
+   "choices": [
+    "Because prayer binds the gods to him",
+    "Because he has handed his happiness to things that are in others' power, and a master is whoever controls what he craves",
+    "Because long life is forbidden to mortals",
+    "Because his family will resent the wish"
+   ],
+   "answer": 1,
+   "explain": "Whoever can give or take away what you desire is your master. Wanting the mortal to be immortal sets up masters everywhere, and foolish desire for the impossible guarantees servitude.",
+   "quote": "A man's master is he who is able to confer or remove whatever that man seeks or shuns.",
+   "anchor": "Saying XIV",
+   "part": 1
+  },
+  {
+   "q": "What is the banquet rule of Saying XV?",
+   "choices": [
+    "Take the largest portion early, before it passes",
+    "Refuse every dish, to show contempt for the body",
+    "Behave toward life as at a feast: take modestly what reaches you, let pass what has not, and do not fix desire on dishes still circulating",
+    "Demand that the host serve your favourite dish first"
+   ],
+   "answer": 2,
+   "explain": "At a banquet you do not lunge across the table; you wait until the dish comes round. Applied to children, wife, office and wealth, the same patience, when their turn comes, makes you worthy of the gods' table.",
+   "quote": "Remember that you must behave as at a banquet.",
+   "anchor": "Saying XV",
+   "part": 1
+  },
+  {
+   "q": "When you see someone weeping over a child's departure or lost property, Saying XVI tells you to be careful of what?",
+   "choices": [
+    "Of being carried away by the appearance that external things themselves are the evil, rather than the person's judgment about them",
+    "Of catching their illness",
+    "Of offering help too quickly",
+    "Of weeping in public yourself"
+   ],
+   "answer": 0,
+   "explain": "Sympathise, even groan aloud if fitting, but do not groan inwardly. The sufferer is distressed not by the event, which happens to others without distress, but by his notion of it.",
+   "quote": "Take heed, however, not to groan inwardly, too.",
+   "anchor": "Saying XVI",
+   "part": 1
+  },
+  {
+   "q": "In Saying XVII, who assigns your role and its length in the drama of life?",
+   "choices": [
+    "You do, by ambition",
+    "The author of the play; your business is only to act the given part well, whether it is short or long",
+    "The audience, by applause",
+    "Fortune, by lot, and she may be resisted"
+   ],
+   "answer": 1,
+   "explain": "Beggar, cripple, ruler or private man: the casting is not yours. The actor's excellence lies entirely in playing the assigned character faithfully, which returns the student to the opening division of control.",
+   "quote": "Remember that you are an actor in a drama of such sort as the Author chooses",
+   "anchor": "Saying XVII",
+   "part": 1
+  },
+  {
+   "q": "A raven croaks an inauspicious omen. According to Saying XVIII, how should you receive it?",
+   "choices": [
+    "As a certain sign of your own death",
+    "As proof that divination is fraudulent",
+    "As an order to cancel all travel",
+    "As a sign concerning only body, property or family, never concerning you yourself, since your judgments remain your own"
+   ],
+   "answer": 3,
+   "explain": "The omen, whatever it portends, touches only what is not truly yours. Nothing can signify ill to your ruling faculty, because no external event can force your assent.",
+   "quote": "Nothing is portended to me, either to my paltry body, or property, or reputation, or children, or wife.",
+   "anchor": "Saying XVIII",
+   "part": 1
+  },
+  {
+   "q": "Why, in Saying XIX, can you be invincible if you choose your contests rightly?",
+   "choices": [
+    "Because if you never enter a contest where victory is not in your power, no defeat can touch you",
+    "Because no one will dare challenge a philosopher",
+    "Because training makes the body unbeatable",
+    "Because the gods protect their students from contests"
+   ],
+   "answer": 0,
+   "explain": "The invincibility is a matter of venue: refuse every competition whose prize is an external, and there is no arena left in which you can be beaten. Honour and power won from images are warned against in the same breath.",
+   "quote": "You can be unconquerable if you enter into no combat in which it is not in your own power to conquer.",
+   "anchor": "Saying XIX",
+   "part": 1
+  },
+  {
+   "q": "Saying XX locates the sting of an insult where?",
+   "choices": [
+    "In the words, which carry harm in themselves",
+    "In the speaker's intention, which pollutes the hearer",
+    "In the audience, whose laughter makes it real",
+    "In your judgment that you have been insulted; take away the judgment and the anger goes with it"
+   ],
+   "answer": 3,
+   "explain": "It is not the man who reviles you who insults you, but your own opinion that he does. Give yourself time before reacting, and the interval weakens the impression's force.",
+   "quote": "it is not he who gives abuse or blows, who affronts, but the view we take of these things as insulting",
+   "anchor": "Saying XX",
+   "part": 1
+  },
+  {
+   "q": "Saying XII also tells the improver to lay aside reasonings such as 'If I neglect my affairs, I shall not have a maintenance; if I do not punish my servant, he will be good for nothing.' Why?",
+   "choices": [
+    "Because affairs always prosper when neglected",
+    "Because the gods maintain all philosophers",
+    "Because it is better to die of hunger, exempt from grief and fear, than to live in affluence with perturbation; and better that your servant should be bad than that you should be unhappy",
+    "Because hunger sharpens the ruling faculty"
+   ],
+   "answer": 2,
+   "explain": "The reasonings treat externals as necessities and peace as the optional extra; the saying reverses the exchange rate. Affluence purchased with a disturbed soul is the bad bargain, however respectable it looks.",
+   "quote": "it were better to die of hunger, exempt from grief and fear, than to live in affluence with perturbation",
+   "anchor": "Saying XII",
+   "part": 1
+  },
+  {
+   "q": "If philosophy brings you ridicule, Saying XXII advises what response?",
+   "choices": [
+    "Argue with the mockers until they yield",
+    "Do not defend yourself; hold to what seems best, since the same men who laugh now will admire consistency later, while yielding makes you despised by both sides",
+    "Conceal your studies from everyone",
+    "Ridicule them in return, more wittily"
+   ],
+   "answer": 1,
+   "explain": "The saying is about steadiness under the price of admission. Double-mindedness earns contempt from both camps; quiet persistence converts mockery into respect.",
+   "quote": "if you are persistent, those very persons who at first ridiculed will afterwards admire you",
+   "anchor": "Saying XXII",
+   "part": 1
+  },
+  {
+   "q": "Sayings XXIII and XXIV together warn the student about turning aside to please others and about anxious questions like 'how shall I be provided for?' What single error underlies both?",
+   "choices": [
+    "Ingratitude toward teachers",
+    "Neglecting the care of the body",
+    "Studying logic before physics",
+    "Measuring your worth and safety by externals and other men's opinions instead of by your own fidelity to your principles"
+   ],
+   "answer": 3,
+   "explain": "To court applause is to abandon the scheme of life; to fret about provision is the same surrender in another form. The saying answers that a man faithful to his own ruling faculty lacks nothing he needs to be content.",
+   "quote": "If you ever happen to turn your attention to externals, for the pleasure of anyone, be assured that you have ruined your scheme of life.",
+   "anchor": "Sayings XXIII–XXIV",
+   "part": 1
+  },
+  {
+   "q": "Someone else is preferred in honour, at a banquet or in a consul's audience. Saying XXV asks you to consider what first?",
+   "choices": [
+    "At what price such honours are sold, and whether you are willing to pay it in flattery, attendance and lost mornings",
+    "Whether the judges were bribed",
+    "Whether your friends protested loudly enough",
+    "Whether the honour can be appealed"
+   ],
+   "answer": 0,
+   "explain": "Nothing is given for nothing. If you will not pay the price at which lettuces, or preferment, are sold, you have not been wronged when another man carries them home.",
+   "quote": "It is sold for praise; it is sold for attendance.",
+   "anchor": "Saying XXV",
+   "part": 2
+  },
+  {
+   "q": "Why is it unjust, in Saying XXV's reasoning, to expect the same rewards as the man who pays the price when you pay nothing?",
+   "choices": [
+    "Because rewards belong to birth, not effort",
+    "Because the gods distribute honours randomly",
+    "Because he who has paid the attendance, praise and service has bought the thing fairly, and wanting it free is wanting another's goods",
+    "Because honour is worthless anyway"
+   ],
+   "answer": 2,
+   "explain": "The market image is deliberately blunt: you do not grumble that you lack lettuce you declined to buy. Honours work identically, and the analysis dissolves envy into arithmetic.",
+   "quote": "unwilling to pay the price for which these things are sold, and would have them for nothing",
+   "anchor": "Saying XXV",
+   "part": 2
+  },
+  {
+   "q": "Saying XXVI says we learn the will of nature from the cases where we are indifferent. Its examples are:",
+   "choices": [
+    "A storm at sea and a calm one",
+    "A rich man's feast and a poor man's",
+    "A victory and a defeat in war",
+    "A neighbour's broken cup and a neighbour's dead child: what we call a small matter for others, we must learn to say of our own"
+   ],
+   "answer": 3,
+   "explain": "When another's cup breaks we say 'such things happen'; when ours breaks we rage. Transfer the judgment you already make calmly about strangers to your own losses, and nature's lesson is learned.",
+   "quote": "when your own cup is likewise broken, you ought to be affected just as when another's cup was broken",
+   "anchor": "Saying XXVI",
+   "part": 2
+  },
+  {
+   "q": "You declined to pay the price of a man's entertainment. According to Saying XXV, what do you have in place of the supper?",
+   "choices": [
+    "A grievance against the host",
+    "Not to praise him whom you do not like to praise, and not to bear the insolence of his lackeys",
+    "The right to a better invitation next time",
+    "Nothing at all, which is why the price should always be paid"
+   ],
+   "answer": 1,
+   "explain": "The saying ends the price argument with the receipt: every unpaid price leaves its equivalent in your hand. Freedom from flattering a man you dislike, and from his servants' insolence, is itself a possession, not a consolation prize.",
+   "quote": "you have--not to praise him whom you do not like to praise; not to bear the insolence of his lackeys",
+   "anchor": "Saying XXV",
+   "part": 2
+  },
+  {
+   "q": "Saying XXVIII argues that if you would be ashamed to hand your body over to any passer-by, you should be more ashamed of what habit?",
+   "choices": [
+    "Handing your money to moneylenders",
+    "Lending your cloak in winter",
+    "Handing your mind over to any chance person, letting yourself be disturbed and confounded by whoever reviles you",
+    "Letting strangers read your letters"
+   ],
+   "answer": 2,
+   "explain": "The body gets our protection instinctively; the ruling faculty, which is far more truly ours, is routinely surrendered to every insult and rumour. The shame comparison is meant to reverse the priorities.",
+   "quote": "do you feel no shame in delivering up your own mind to any reviler, to be disconcerted and confounded?",
+   "anchor": "Saying XXVIII",
+   "part": 2
+  },
+  {
+   "q": "Before undertaking anything, Saying XXIX commands a full rehearsal of consequences. Its grand example is:",
+   "choices": [
+    "The Olympic games: the diet, the training, the dust and possible defeat that must be accepted before the victory is imagined",
+    "Marriage",
+    "Buying a farm",
+    "Standing for public office"
+   ],
+   "answer": 0,
+   "explain": "Men picture the crown and skip the regimen. Count the whole cost of a philosophical life, or an athletic one, in advance; if the preliminaries repel you, leave the thing alone without resentment.",
+   "quote": "In every affair consider what precedes and what follows, and then undertake it.",
+   "anchor": "Saying XXIX",
+   "part": 2
+  },
+  {
+   "q": "Why does Saying XXIX insist on examining 'what comes before and what follows' rather than trusting first enthusiasm?",
+   "choices": [
+    "Because enthusiasm is always a lie sent by fortune",
+    "Because desire sees only the prize; reason must audit the whole sequence, or you will abandon the work midway and be beaten and disgraced",
+    "Because most undertakings fail at the end, not the beginning",
+    "Because the gods punish hasty vows"
+   ],
+   "answer": 1,
+   "explain": "Children wrestle until they are thrown. The adult version is starting lives we have not costed. The full audit, made calmly in advance, is what separates a chosen life from a passing appetite.",
+   "quote": "you will behave like children who sometimes play wrestlers, sometimes gladiators, sometimes blow a trumpet, and sometimes act a tragedy",
+   "anchor": "Saying XXIX",
+   "part": 2
+  },
+  {
+   "q": "Saying XXX measures duties by relations. If your father acts badly, what does the relation still require?",
+   "choices": [
+    "Nothing: a bad father dissolves the bond",
+    "That you obey him in everything, including wrongdoing",
+    "That you publicly renounce him",
+    "That you remember he is a father, and keep the duty of the relation without copying his behaviour or surrendering your judgment"
+   ],
+   "answer": 3,
+   "explain": "The names father, brother, neighbour carry their own fitting acts, and another's misconduct does not rewrite your part. You will never be blamed for the relation's duty done well, whatever the other party does.",
+   "quote": "Duties are universally measured by relations.",
+   "anchor": "Saying XXX",
+   "part": 2
+  },
+  {
+   "q": "In Saying XXX, if your brother acts unjustly, where should you look to find your duty?",
+   "choices": [
+    "At the relation itself: he is a brother, and that, not his conduct, fixes what is fitting for you",
+    "At his character, to judge whether he deserves kindness",
+    "At public opinion, which will assign the blame",
+    "At your own advantage in the quarrel"
+   ],
+   "answer": 0,
+   "explain": "Duties are read off relationships, not off the other person's performance. This keeps conduct stable and independent, the same division of control applied to family life.",
+   "quote": "Is a brother unjust? Well, preserve your own just relation toward him.",
+   "anchor": "Saying XXX",
+   "part": 2
+  },
+  {
+   "q": "Saying XXXI makes the chief part of piety consist in what?",
+   "choices": [
+    "Costly sacrifices offered daily",
+    "Exact knowledge of every oracle",
+    "Building altars in every city you visit",
+    "Right opinions about the gods: that they exist and govern the universe well and justly, so that you obey and acquiesce in all that happens"
+   ],
+   "answer": 3,
+   "explain": "Piety is a settled judgment before it is a ritual: the gods govern well, therefore complaint is impious and obedience reasonable. Sacrifice and divination follow from that conviction, modestly and without bargaining.",
+   "quote": "the essence of piety toward the gods lies in this--to form right opinions concerning them, as existing and as governing the universe justly and well",
+   "anchor": "Saying XXXI",
+   "part": 2
+  },
+  {
+   "q": "Why, in Saying XXXI, must you approach sacrifice and divination without craving or bargaining?",
+   "choices": [
+    "Because the gods are deaf to all requests",
+    "Because sacrifices are legally restricted to priests",
+    "Because if your judgment of the gods is right, you will seek from them only what they give, and consult omens to learn their will rather than to purchase outcomes",
+    "Because omens are always unfavourable to the greedy"
+   ],
+   "answer": 2,
+   "explain": "The saying ties ritual back to theology: a man convinced the administration is good does not try to bribe the administrators. Divination becomes information, not negotiation.",
+   "quote": "offer libations and sacrifices and first fruits, according to the customs of his country, purely, and not heedlessly nor negligently",
+   "anchor": "Saying XXXI",
+   "part": 2
+  },
+  {
+   "q": "Looking back over Sayings XXV to XXXI, the same therapy recurs in every domain. It is:",
+   "choices": [
+    "Withdraw from society entirely",
+    "Replace envy, grief and anxiety with an honest accounting of prices, relations and what is actually yours",
+    "Memorise more maxims than your rivals",
+    "Pursue honour, but only at night"
+   ],
+   "answer": 1,
+   "explain": "Honours are priced, duties are named by relations, losses are nature's common lot, and the gods govern well. Each saying removes a disturbance by correcting the judgment that fed it.",
+   "quote": "It should be always remembered how we are affected on hearing the same thing concerning others.",
+   "anchor": "Sayings XXV–XXXI",
+   "part": 2
+  },
+  {
+   "q": "Saying XXXII permits consulting a diviner, but on what condition about your inner state?",
+   "choices": [
+    "That you go with neither desire nor aversion toward the outcome, since the event is indifferent and only your use of it is good or bad",
+    "That you bring the largest possible offering",
+    "That you promise to obey whatever is foretold, however base",
+    "That you keep the consultation secret from philosophers"
+   ],
+   "answer": 0,
+   "explain": "The diviner sees events, not goods and evils; those exist only in your choices. Approach as Socrates approached such questions, ready to follow the outcome without having staked your happiness on it.",
+   "quote": "Do not, therefore, bring with you to the diviner either desire or aversion--else you will approach him trembling",
+   "anchor": "Saying XXXII",
+   "part": 3
+  },
+  {
+   "q": "Why does Saying XXXII say the diviner can tell you nothing about good and evil themselves?",
+   "choices": [
+    "Because diviners are frauds who know nothing at all",
+    "Because the gods conceal good and evil from everyone",
+    "Because good and evil lie in the will and its judgments, which no entrail or bird-sign displays; signs concern only externals like death, exile or property",
+    "Because good and evil change with every city"
+   ],
+   "answer": 2,
+   "explain": "This is the division of control applied to religion. The oracle's proper territory is the future of externals; the moral meaning of whatever comes remains entirely the inquirer's own work.",
+   "quote": "if it is among the things not within our own power, it can by no means be either good or evil",
+   "anchor": "Saying XXXII",
+   "part": 3
+  },
+  {
+   "q": "Saying XXXII recalls Socrates' practice regarding divination. What was it?",
+   "choices": [
+    "He refused all oracles on principle",
+    "He consulted the oracle before every meal",
+    "He founded a school of diviners at Athens",
+    "He held that where the outcome is unclear and cannot be settled by reason or art, divination may be consulted, without fear or hope distorting the inquiry"
+   ],
+   "answer": 3,
+   "explain": "Socrates marks the boundary: reason first, where reason can reach; the oracle only for what is genuinely obscure, and even then the inquirer must remember who and what he is.",
+   "quote": "Come to divination as Socrates prescribed, in cases of which the whole consideration relates to the event",
+   "anchor": "Saying XXXII",
+   "part": 3
+  },
+  {
+   "q": "If the diviner announces death, exile or loss of property, Saying XXXII tells you to remember what distinction?",
+   "choices": [
+    "That the prophecy may be bribed away",
+    "That these things are not evils in themselves; the evil would be only in meeting them basely, which no prophecy can force on you",
+    "That diviners always exaggerate",
+    "That the gods owe you compensation"
+   ],
+   "answer": 1,
+   "explain": "Reason, Epictetus says, will teach the same lesson as the oracle if you let it: the announced events belong to the class of indifferents, and your response is the only place good or evil can appear.",
+   "quote": "we have reason within us; and it directs us, even with these hazards, to stand by our friend and our country",
+   "anchor": "Saying XXXII",
+   "part": 3
+  },
+  {
+   "q": "Saying XXXIII opens by commanding you to lay down a character and pattern for yourself. Why must this be done in advance?",
+   "choices": [
+    "So that others can be told what to expect and held to it",
+    "Because the gods punish hesitation",
+    "Because conduct improvised in company follows the company; a rule settled beforehand, and kept whether observed or alone, is what makes behaviour consistent",
+    "So that conversation never surprises you"
+   ],
+   "answer": 2,
+   "explain": "The whole long saying is a pre-commitment: speech, laughter, oaths, theatres, other men's faults. Decide in private what you are, and society loses its power to redraw you nightly.",
+   "quote": "Begin by prescribing to yourself some character and demeanor, such as you may preserve both alone and in company.",
+   "anchor": "Saying XXXIII",
+   "part": 3
+  },
+  {
+   "q": "Within Saying XXXIII's rules for conversation, what should you avoid talking about?",
+   "choices": [
+    "Gladiators, horse races, athletic champions, food and drink, the vulgar topics; and especially men, whether to blame, praise or compare them",
+    "Philosophy, which is too serious for company",
+    "Other men's opinions entirely",
+    "Anything that happened before noon"
+   ],
+   "answer": 0,
+   "explain": "Self-display bores and cheapens; the saying steers talk away from the speaker's adventures and the crowd's stock subjects, and treats citing your own judgment as a last resort rather than a habit.",
+   "quote": "let it not run on any of the common subjects, as gladiators, or horse races, or athletic champions, or food, or drink",
+   "anchor": "Saying XXXIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Saying XXXIII restrict laughter, oaths and talk of other men's faults?",
+   "choices": [
+    "Because all three are illegal in most cities",
+    "Because frequent laughter and swearing coarsen the ruling faculty, and discussing others' failings trains you to excuse your own",
+    "Because silence is worshipped as a god",
+    "Because faults vanish when unmentioned"
+   ],
+   "answer": 1,
+   "explain": "Each rule protects the same organ: the faculty of judgment. What the tongue practises daily, the character becomes; vulgar habits are not decorations on a philosophy, they are counter-training.",
+   "quote": "Let not your laughter be loud, frequent, or abundant.",
+   "anchor": "Saying XXXIII",
+   "part": 3
+  },
+  {
+   "q": "On theatres and public lectures, Saying XXXIII advises what posture?",
+   "choices": [
+    "Attend everything, and cheer the loudest",
+    "Organise applause for your friends",
+    "Never attend anything, on any account",
+    "Do not attend carelessly or take sides in the shouting; if you go, keep your dignity and let your approval be quiet and rare"
+   ],
+   "answer": 3,
+   "explain": "The crowd's enthusiasms are contagious impressions. The saying permits attendance but forbids enlistment: be present as a philosopher, not as a partisan of the games.",
+   "quote": "wish things to be only just as they are, and only the best man to win",
+   "anchor": "Saying XXXIII",
+   "part": 3
+  },
+  {
+   "q": "Why, in Saying XXXIII, is even a pure man in danger at public and vulgar entertainments?",
+   "choices": [
+    "Because if his companion be corrupted, he who converses with him will be corrupted likewise; purity is worn down by company, so attention must be kept on the stretch",
+    "Because such entertainments are illegal for philosophers",
+    "Because the gods watch spectacles with special severity",
+    "Because laughter there is always loud"
+   ],
+   "answer": 0,
+   "explain": "The saying treats character as contagious: slide is imperceptible, which is why the rule is vigilance rather than confidence. The pure man's danger is precisely that he does not feel it happening.",
+   "quote": "if his companion be corrupted, he who converses with him will be corrupted likewise",
+   "anchor": "Saying XXXIII",
+   "part": 3
+  },
+  {
+   "q": "Saying XXXIV gives a technique for a vivid image of pleasure. What are its stages?",
+   "choices": [
+    "Indulge at once, then repent thoroughly",
+    "Announce the temptation publicly",
+    "Substitute a stronger pleasure immediately",
+    "Wait a little and gain a season of reflection; picture both the moment of yielding and the self-reproach after it, then picture the self-approval of having resisted"
+   ],
+   "answer": 3,
+   "explain": "Delay breaks the impression's first violence, and the paired pictures do the arguing: brief sweetness plus long reproach, against brief restraint plus lasting approval. The comparison, once seen whole, decides most cases.",
+   "quote": "let the affair wait your leisure, and procure yourself some delay",
+   "anchor": "Saying XXXIV",
+   "part": 3
+  },
+  {
+   "q": "Why does Saying XXXIV promise that resisting will itself become a source of pleasure?",
+   "choices": [
+    "Because the gods reward resistance with gifts",
+    "Because other men praise the abstinent",
+    "Because self-approval is a pleasure that does not decay into regret, and remembering a victory sweetens the memory instead of staining it",
+    "Because the body forgets denied pleasures at once"
+   ],
+   "answer": 2,
+   "explain": "The saying is shrewd psychology rather than mere prohibition: it offers the imagination a better pleasure to choose, the durable satisfaction of having been master of the impression.",
+   "quote": "how much better it is to be conscious of having gained so great a victory",
+   "anchor": "Saying XXXIV",
+   "part": 3
+  },
+  {
+   "q": "How do Sayings XXXII to XXXIV hang together as a unit?",
+   "choices": [
+    "They are all leftovers from other books",
+    "Each guards a doorway where externals enter: prophecy about the future, company in the present, and pleasure in the moment of desire",
+    "They are addressed to three different students",
+    "They contradict the earlier sayings deliberately, as a test"
+   ],
+   "answer": 1,
+   "explain": "Future, company and appetite are the three great channels of disturbance. The handbook stations a discipline at each: indifference toward outcomes, a pre-set character, and delay with honest pictures.",
+   "quote": "keep your attention upon the stretch, that you may not imperceptibly slide into vulgarity",
+   "anchor": "Sayings XXXII–XXXIV",
+   "part": 3
+  },
+  {
+   "q": "Saying XXXV: when an act is plainly right and fitting, what should you do about being seen doing it?",
+   "choices": [
+    "Do it without caring whether you are seen; shrinking from witnesses over a right act is itself a small dishonesty",
+    "Wait until no one can observe you",
+    "Announce it beforehand for credit",
+    "Ask a friend to do it in your name"
+   ],
+   "answer": 0,
+   "explain": "The saying closes a loophole: some will do right only in hiding, which shows reputation still governs them. If the act is truly fitting, visibility is an indifferent.",
+   "quote": "never shrink from being seen to do it, even though the world should misunderstand it",
+   "anchor": "Saying XXXV",
+   "part": 4
+  },
+  {
+   "q": "Saying XXXVI uses a banquet 'portion' to teach proportion in social life. Its point is:",
+   "choices": [
+    "Always take the largest portion, since life is short",
+    "Portions should be weighed exactly",
+    "What suits the body's appetite may violate what the occasion and company make fitting; each sphere has its own measure, and the wise man reads the right one",
+    "Never eat with others at all"
+   ],
+   "answer": 2,
+   "explain": "As with the paired proposition in logic, a choice can be correct under one description and wrong under another. The saying trains the student to ask which description governs before acting.",
+   "quote": "at a feast, to choose the largest share is very suitable to the bodily appetite, but utterly inconsistent with the social spirit of the entertainment",
+   "anchor": "Saying XXXVI",
+   "part": 4
+  },
+  {
+   "q": "Saying XLI calls it a mark of want of intellect to spend much time on what?",
+   "choices": [
+    "On logic and the interpretation of Chrysippus",
+    "On conversation with the unlearned",
+    "On the management of one's possessions",
+    "On things relating to the body, as immoderate exercise, eating and drinking; these should be done incidentally, and our main strength applied to our reason"
+   ],
+   "answer": 3,
+   "explain": "The body is to be served, not served under. Time is the audit the saying performs: hours spent on the body are withdrawn from the reason, which is where the handbook locates everything that is truly ours.",
+   "quote": "It is a mark of want of intellect to spend much time in things relating to the body",
+   "anchor": "Saying XLI",
+   "part": 4
+  },
+  {
+   "q": "Saying XXXVIII compares guarding the ruling faculty to what everyday caution?",
+   "choices": [
+    "Locking the door at night",
+    "As in walking you take care not to tread on a nail or twist your ankle, so in life take care not to harm the ruling principle in you",
+    "Counting your coins twice",
+    "Avoiding crowds in the marketplace"
+   ],
+   "answer": 1,
+   "explain": "The homeliness is the point: we protect feet without thinking, yet walk carelessly past the impressions that wound the one faculty that is truly ours. Vigilance should at least match the standard we give our ankles.",
+   "quote": "so likewise take care not to hurt the ruling faculty of your mind",
+   "anchor": "Saying XXXVIII",
+   "part": 4
+  },
+  {
+   "q": "In Saying XXXIX, the foot is the measure of the shoe. What does this become when applied to possessions?",
+   "choices": [
+    "Buy the most expensive goods, since quality lasts",
+    "Own nothing at all, not even shoes",
+    "The body's needs are the measure of property; beyond that measure, possessions turn from shoes into fetters",
+    "Let your neighbours set your measure"
+   ],
+   "answer": 2,
+   "explain": "A shoe beyond the foot's need becomes an encumbrance of gold and purple. The saying gives desire a natural limit: usefulness to the life you actually have.",
+   "quote": "The body is to everyone the proper measure of its possessions, as the foot is of the shoe.",
+   "anchor": "Saying XXXIX",
+   "part": 4
+  },
+  {
+   "q": "Why does Saying XLII tell you, when a man treats you badly, to begin from his point of view?",
+   "choices": [
+    "Because he acted as things seemed right to him; starting from his impressions, rather than your injury, keeps you from hatred and error",
+    "Because he is probably stronger than you",
+    "Because all opinions are equally true",
+    "Because retaliation is illegal"
+   ],
+   "answer": 0,
+   "explain": "The discipline is diagnostic: every wrongdoer follows an appearance of the reasonable. Understanding the appearance does not excuse the act, but it dissolves the personal sting that would corrupt your own judgments.",
+   "quote": "you will meekly bear with a person who reviles you, for you will say upon every occasion, \"It seemed so to him.\"",
+   "anchor": "Saying XLII",
+   "part": 4
+  },
+  {
+   "q": "Saying XLIII's famous image: everything has two handles. If your brother wrongs you, which handle do you take?",
+   "choices": [
+    "The handle of his injustice, which cannot be lifted without anger",
+    "The handle that he is your brother, one brought up with you, which can be borne",
+    "The handle of public opinion about the quarrel",
+    "Neither: drop the matter and never speak again"
+   ],
+   "answer": 1,
+   "explain": "The same event offers a grip that wounds and a grip that holds. Taking the event by the relationship rather than the offence is the division of control turned into a household skill.",
+   "quote": "Everything has two handles: one by which it may be borne, another by which it cannot.",
+   "anchor": "Saying XLIII",
+   "part": 4
+  },
+  {
+   "q": "Why is the 'two handles' teaching more than a trick for staying calm?",
+   "choices": [
+    "Because it denies that wrongs ever happen",
+    "Because brothers are always in the wrong",
+    "Because anger is caused by the hands, not the mind",
+    "Because it shows that our judgments select which aspect of an event we engage, and that selection, not the event, decides whether we are harmed"
+   ],
+   "answer": 3,
+   "explain": "Epictetus is consistent from Saying V onward: the event arrives neutral between handles, and assent chooses. Practising the choice on small family offences builds the faculty for large ones.",
+   "quote": "do not lay hold on the affair by the handle of his injustice, for by that it cannot be borne",
+   "anchor": "Saying XLIII",
+   "part": 4
+  },
+  {
+   "q": "Saying XLIV mocks which kind of inference?",
+   "choices": [
+    "'I am richer than you, therefore I am better than you; my estate is finer, therefore I am finer' — conclusions that transfer the quality of possessions to the owner",
+    "'The sun rose yesterday, therefore it will rise tomorrow'",
+    "'Socrates is a man, therefore Socrates is mortal'",
+    "'The ship sailed, therefore the wind blew'"
+   ],
+   "answer": 0,
+   "explain": "Epictetus, who taught logic, marks these as the illogical syllogisms of daily life. Wealth's superiority belongs to the wealth; smuggling it into the owner's worth is the error that feeds both pride and envy.",
+   "quote": "These reasonings have no logical connection: \"I am richer than you, therefore I am your superior.\"",
+   "anchor": "Saying XLIV",
+   "part": 4
+  },
+  {
+   "q": "A man bathes hastily. According to Saying XLV, what should you say?",
+   "choices": [
+    "That he bathes badly",
+    "Nothing, since bathing is beneath notice",
+    "That his haste proves a vicious soul",
+    "Not that he bathes badly, but that he bathes hastily: describe the act, and withhold the judgment you are tempted to add"
+   ],
+   "answer": 3,
+   "explain": "The saying is a grammar of assent. Report what you actually know, the observable act, and notice how much of your verdict was your own addition; this is Saying V practised on trifles.",
+   "quote": "Does anyone bathe hastily? Do not say that he does it ill, but hastily.",
+   "anchor": "Saying XLV",
+   "part": 4
+  },
+  {
+   "q": "Saying XLVI forbids calling yourself a philosopher or talking maxims among the unlearned. What should you do instead?",
+   "choices": [
+    "Hide all learning permanently",
+    "Argue until the unlearned submit",
+    "Digest the principles and show them in action, as sheep do not vomit up the grass to show the shepherd but produce wool and milk",
+    "Write books instead of speaking"
+   ],
+   "answer": 2,
+   "explain": "Undigested doctrine recited aloud is grass shown, not wool produced. The test of a principle is the conduct it becomes, and Epictetus applies it to his own students' dinner-table talk.",
+   "quote": "inwardly digesting their food, they produce it outwardly in wool and milk",
+   "anchor": "Saying XLVI",
+   "part": 4
+  },
+  {
+   "q": "Saying XLVII: if you have adopted a simple diet, what must you not do?",
+   "choices": [
+    "Eat simply on festival days",
+    "Plume yourself on it or announce 'I drink water' at the table; endurance is for yourself, not for display",
+    "Drink water at all",
+    "Mention health to anyone"
+   ],
+   "answer": 1,
+   "explain": "Austerity advertised becomes its opposite, a bid for reputation, which is an external. The saying keeps the training clean by removing the audience.",
+   "quote": "do not pique yourself upon it; nor, if you drink water, be saying upon every occasion, \"I drink water.\"",
+   "anchor": "Saying XLVII",
+   "part": 4
+  },
+  {
+   "q": "Saying XLVIII defines the proficients' mark against the vulgar man's. What is it?",
+   "choices": [
+    "The vulgar man expects help and harm from himself; the proficient, from others",
+    "The proficient expects nothing and sleeps",
+    "The proficient blames himself for everything, loudly",
+    "The vulgar man expects help and harm from external things; the man in progress expects them only from himself, and so blames no one, not even himself in anger"
+   ],
+   "answer": 3,
+   "explain": "This is the handbook's report card: no blame, no boasting, no reliance on others' conduct for one's own state. Where your expectations live is where your master lives, and the proficient has moved them home.",
+   "quote": "The condition and characteristic of a vulgar person is that he never looks for either help or harm from himself, but only from externals.",
+   "anchor": "Saying XLVIII",
+   "part": 4
+  },
+  {
+   "q": "Saying XLIX attacks the student who prides himself on understanding Chrysippus' books. Why is the pride misplaced?",
+   "choices": [
+    "Because explaining an author's meaning is the commentator's skill, not the philosopher's; if the doctrines are not lived, the interpreter deserves no more credit than a grammarian explaining Homer",
+    "Because Chrysippus wrote badly",
+    "Because Chrysippus forbade commentary",
+    "Because books should never be interpreted at all"
+   ],
+   "answer": 0,
+   "explain": "Understanding is not the achievement; digestion is, as with the sheep and the grass in Saying XLVI. Epictetus asks what the interpreter has to show besides the interpretation.",
+   "quote": "if I admire merely the interpretation, what do I become more than a grammarian, instead of a philosopher",
+   "anchor": "Saying XLIX",
+   "part": 5
+  },
+  {
+   "q": "In Saying XLIX, what would make the interpreter of Chrysippus genuinely worth congratulating?",
+   "choices": [
+    "Writing a clearer commentary than the last man",
+    "Memorising all seven hundred treatises",
+    "Being able to show a life that matches the doctrines he explains, so the exposition and the conduct are one",
+    "Defeating rival schools in debate"
+   ],
+   "answer": 2,
+   "explain": "The standard is identity between word and life. Until then, the honest sentence is not 'I understand Chrysippus' but 'I am practising what Chrysippus taught.'",
+   "quote": "I rather blush when I cannot exhibit actions that are harmonious and consonant with his discourse",
+   "anchor": "Saying XLIX",
+   "part": 5
+  },
+  {
+   "q": "Why does Epictetus choose Chrysippus, the Stoics' own great logician, as the example in Saying XLIX?",
+   "choices": [
+    "Because he disliked Chrysippus personally",
+    "Because Chrysippus was the only author his students owned",
+    "Because Chrysippus' books were the cheapest available",
+    "Because the temptation is strongest at home: his own school's students are the ones hiding behind exegesis of their own founder"
+   ],
+   "answer": 3,
+   "explain": "The rebuke is aimed inward. It is easy to mock other schools' bookishness; Epictetus denies his own students that shelter by naming the master they themselves revere.",
+   "quote": "Unless Chrysippus had written obscurely, this person would have had nothing to be vain of.",
+   "anchor": "Saying XLIX",
+   "part": 5
+  },
+  {
+   "q": "Saying L commands: whatever rules of life you have laid down, abide by them as laws. What does it add about other men's talk?",
+   "choices": [
+    "Collect their criticisms carefully and revise monthly",
+    "Pay no regard to what others say of you, since their verdict is not the standard you chose",
+    "Answer every critic in writing",
+    "Only the praise of philosophers counts"
+   ],
+   "answer": 1,
+   "explain": "A rule you renegotiate under every opinion is not a law but a mood. The saying completes Saying XXXIII's pre-commitment: the character was laid down in advance precisely so that talk cannot unsettle it.",
+   "quote": "Whatever rules you have adopted, abide by them as laws, and as if you would be impious to transgress them",
+   "anchor": "Saying L",
+   "part": 5
+  },
+  {
+   "q": "Why does Saying L use the language of law rather than advice for your own rules?",
+   "choices": [
+    "Because the state enforces philosophical rules",
+    "Because Epictetus was trained as a lawyer",
+    "Because laws are not suspended whenever obedience is inconvenient; treating your principles as laws removes the daily vote on whether to keep them",
+    "Because advice is a Greek word he disliked"
+   ],
+   "answer": 2,
+   "explain": "The metaphor does practical work: it moves fidelity from the jurisdiction of feeling to the jurisdiction of commitment, which is where the whole handbook has been trying to relocate the student's life.",
+   "quote": "do not regard what anyone says of you, for this, after all, is no concern of yours",
+   "anchor": "Saying L",
+   "part": 5
+  },
+  {
+   "q": "Saying LI opens the final saying with a rebuke about delay. What exactly is being delayed?",
+   "choices": [
+    "Demanding the best of yourself and entering the contest of life as if it were already upon you, rather than living like an immature child at the games",
+    "Reading the handbook a second time",
+    "Building a school of your own",
+    "Writing your own commentary"
+   ],
+   "answer": 0,
+   "explain": "'How long will you delay?' The contest is not future; the call has already come. Epictetus pictures adults still playing at preparation while the real event, their one life, is under way.",
+   "quote": "How long, then, will you delay to demand of yourself the noblest improvements",
+   "anchor": "Saying LI",
+   "part": 5
+  },
+  {
+   "q": "Saying LI pictures the present moment as the Olympiad already begun. Why can the combat not be put off?",
+   "choices": [
+    "Because the judges of the games are impatient",
+    "Because by one failure and defeat honour may be lost or won, here and now; and procrastination added to procrastination leaves a man living and dying of vulgar mind",
+    "Because Socrates is watching the attempt",
+    "Because old age makes all training impossible"
+   ],
+   "answer": 1,
+   "explain": "The games image from Saying XXIX returns as a deadline: there, count the cost before entering; here, the contest has arrived whether counted or not. Delay is not neutrality but a way of losing by default.",
+   "quote": "now is the combat, now the Olympiad comes on, nor can it be put off",
+   "anchor": "Saying LI",
+   "part": 5
+  },
+  {
+   "q": "Saying LI sets a model character before the student and names Socrates. If you are not yet Socrates, how should you live?",
+   "choices": [
+    "Abandon the attempt until you are ready",
+    "Imitate Socrates' dress and poverty exactly",
+    "Wait for a teacher equal to Socrates",
+    "Live as one who wishes to become Socrates: let the model govern today's choices rather than excuse today's delay"
+   ],
+   "answer": 3,
+   "explain": "The model functions as a direction, not a verdict. 'Not yet Socrates' is the condition of every honest student; the saying turns it from an alibi into a compass.",
+   "quote": "though you are not yet a Socrates, you ought, however, to live as one seeking to be a Socrates",
+   "anchor": "Saying LI",
+   "part": 5
+  },
+  {
+   "q": "Why is Socrates the fitting final example for the whole handbook?",
+   "choices": [
+    "Because his life enacted the division the handbook teaches: externals, prison and hemlock included, never governed his judgments",
+    "Because he wrote the most books of any philosopher",
+    "Because he was Epictetus' personal teacher",
+    "Because he founded the Stoic school"
+   ],
+   "answer": 0,
+   "explain": "From Saying V's death test to the last page, Socrates is the handbook's recurring proof that the doctrine can be lived. Ending on him closes the argument with a life instead of a maxim.",
+   "quote": "Thus Socrates became perfect, improving himself by everything, following reason alone.",
+   "anchor": "Saying LI",
+   "part": 5
+  },
+  {
+   "q": "The handbook's closing argument ranks philosophy's three topics. Which is first and most necessary?",
+   "choices": [
+    "Demonstrations: why it is that we ought not to lie",
+    "The logical topic: what a demonstration, a consequence and a contradiction are",
+    "The memorising of maxims, word for word",
+    "The practical application of principles, as, we ought not to lie; yet we do the contrary, spending all our diligence on the third topic and entirely neglecting the first"
+   ],
+   "answer": 3,
+   "explain": "The ranking is the handbook's self-diagnosis: at the same time that we lie, we are very ready to show how it is demonstrated that lying is wrong. Application ranks first because the other two topics exist only to serve it.",
+   "quote": "The first and most necessary topic in philosophy is the practical application of principles",
+   "anchor": "Sayings XLIX–LI",
+   "part": 5
+  },
+  {
+   "q": "The maxims appended at the end, to be had ready at hand on all occasions, begin with a prayer: 'Conduct me, Zeus, and thou, O Destiny.' What attitude does it teach?",
+   "choices": [
+    "That destiny can be talked round by verse",
+    "That Zeus and Destiny are rival powers to be played off against each other",
+    "Cheerful following: 'I follow cheerfully; and, did I not, wicked and wretched, I must follow still,' since the decrees stand either way",
+    "That prayer makes principles unnecessary"
+   ],
+   "answer": 2,
+   "explain": "The verse is the handbook's doctrine in hymn form: willingness does not change the road, but it changes the traveller. It stands first among the maxims because acquiescence is the posture every other saying assumes.",
+   "quote": "I follow cheerfully; and, did I not, Wicked and wretched, I must follow still.",
+   "anchor": "Appended maxims",
+   "part": 5
+  },
+  {
+   "q": "The handbook's very last words are a saying of Socrates: 'Anytus and Melitus may kill me indeed; but hurt me they cannot.' Why is it the perfect closing line?",
+   "choices": [
+    "Because it predicts the exact manner of Socrates' death",
+    "Because it states the whole doctrine in one sentence: killing belongs to the things beyond our power, hurt to the things within it, and no enemy can reach the part of a man that is truly his",
+    "Because Epictetus admired Athenian law above all constitutions",
+    "Because it is the shortest maxim in the collection"
+   ],
+   "answer": 1,
+   "explain": "The Enchiridion ends where the Apology ends: with Socrates distinguishing what enemies can reach from what they cannot. The reader who can say this sentence and mean it has finished the book in the only sense Saying XLIX allows.",
+   "quote": "Anytus and Melitus may kill me indeed; but hurt me they cannot.",
+   "anchor": "Appended maxims",
+   "part": 5
+  }
+ ]
+}
