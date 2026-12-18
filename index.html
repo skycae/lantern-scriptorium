@@ -134,6 +134,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .heart{position:absolute;font-size:18px;color:var(--rubric);pointer-events:none;animation:float 1.4s ease-out forwards}
 @keyframes float{to{transform:translateY(-60px);opacity:0}}
 .fam-actions{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:4px}
+.degrees{margin:10px 0 4px;padding:8px 10px 10px;background:linear-gradient(#5b2330,#43182a);border:2px solid #2a0f18;border-top:6px solid #7a5230;border-radius:0 0 10px 10px;clip-path:polygon(0 0,100% 0,100% 100%,92% calc(100% - 8px),84% 100%,76% calc(100% - 8px),68% 100%,60% calc(100% - 8px),52% 100%,44% calc(100% - 8px),36% 100%,28% calc(100% - 8px),20% 100%,12% calc(100% - 8px),4% 100%,0 calc(100% - 8px));padding-bottom:18px}
+.degrees h3{font-family:var(--font-head);font-weight:400;font-size:16px;margin:0 0 2px;text-align:center;color:#f6e2b8}
+.degrees .dsub{font-size:12px;text-align:center;color:#e8c9a0;margin-bottom:6px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px}
+.dbadge{background:none;border:0;padding:2px;color:#f6e2b8;font-size:10.5px;line-height:1.1;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.dbadge svg{width:34px;height:40px;image-rendering:pixelated}
+.dbadge.locked svg{opacity:.45;filter:grayscale(.6)}
+.dbadge .dbar{width:40px;height:3px;background:#2a0f18;border-radius:2px;overflow:hidden}.dbadge .dbar i{display:block;height:100%;background:#e8c46a}
+.dbadge.new svg{animation:dpop 1.2s ease-out 2}@keyframes dpop{0%{transform:scale(1)}30%{transform:scale(1.35) rotate(-6deg);filter:drop-shadow(0 0 8px #ffe9a8)}100%{transform:scale(1)}}
 .myshelf{margin:10px 0 4px}.myshelf h3{font-family:var(--font-head);font-weight:400;font-size:17px;margin:0 0 6px;text-align:center;color:#f3e6cf;text-shadow:0 1px 2px #000}
 .shelfrow{display:flex;align-items:flex-end;gap:3px;min-height:128px;padding:8px 10px 0;overflow-x:auto;background:linear-gradient(#0000 calc(100% - 12px),#7a5230 calc(100% - 12px),#5a3a20);border-radius:6px 6px 3px 3px;box-shadow:inset 0 10px 18px rgba(0,0,0,.25);scrollbar-width:thin}
 .bk{position:relative;flex:none;width:30px;border:0;border-radius:3px 3px 0 0;padding:0;margin-bottom:12px;color:#f3e6cf;cursor:pointer;box-shadow:inset -4px 0 0 rgba(0,0,0,.22),inset 3px 0 0 rgba(255,255,255,.12);transition:transform .15s}
@@ -486,6 +495,7 @@ h3.sec:first-child{margin-top:0}
         </div>
       </div>
       <div class="trinkets" id="trinkets" aria-label="Desk trinkets"></div>
+      <section class="degrees" id="degrees" aria-label="Your degrees"></section>
       <section class="myshelf" aria-label="My bookshelf"><h3>My bookshelf</h3><div class="shelfrow" id="myShelf"></div><div class="shelfnote" id="myShelfNote"></div></section>
       <div class="candle-card">
         <svg id="candleSvg" viewBox="0 0 44 84" shape-rendering="crispEdges" aria-hidden="true"></svg>
@@ -1015,7 +1025,38 @@ function finishChapter(){
   renderQuests();
 }
 const SPINES=["#7a2a2a","#2f4a3a","#2a3a5e","#5a3a6a","#6b4a2a","#3a5a5a","#8a5a2a","#4a2a3a","#355a2f","#6a2a4a"];
-function renderShelf(){
+/* ===== degrees: medieval Bachelor, Master and Doctor in each subject ===== */
+const DEG_TIERS=[{k:"B.A.",name:"Bachelor of Arts",parts:6,quiz:1,ink:100,c:"#c08a52"},{k:"M.A.",name:"Master of Arts",parts:20,quiz:4,ink:250,c:"#d7dbe6"},{k:"Dr.",name:"Doctor",parts:50,quiz:10,ink:600,c:"#f1cc6a"}];
+const DEG_ICON={"Philosophy":"owl","Religion":"cross","History":"scroll","Politics":"crown","Oratory & Rhetoric":"mouth","Epics & Plays":"mask","Novels":"quill"};
+const ORDER_TITLES={lantern:["Lamp-trimmer","Lamplighter","Keeper of the Lamp","Lantern Sage"],moth:["Night Reader","Moth-wing Scholar","Seeker of the Flame","Moth Oracle"],oak:["Acorn","Sapling Scholar","Oak-root Reader","Elder of the Grove"],tide:["Shore-walker","Tide Reader","Navigator of Texts","Keeper of the Deep"]};
+function degreeStats(){
+  const st={};for(const b of CATALOG){if(b.upload||!b.shelf)continue;const x=st[b.shelf]||(st[b.shelf]={parts:0,quiz:0});x.parts+=Object.keys(S.progress[b.id]?.done||{}).length}
+  for(const q of S.stats.quizzes||[]){const b=CATALOG.find(c=>c.id===q.book);if(b&&st[b.shelf]&&q.score/q.total>=.6)st[b.shelf].quiz++}
+  for(const k in st){const x=st[k];x.tier=DEG_TIERS.filter(t=>x.parts>=t.parts&&x.quiz>=t.quiz).length;const n=DEG_TIERS[x.tier];x.next=n;x.pct=n?Math.min(1,(Math.min(1,x.parts/n.parts)*.75+Math.min(1,x.quiz/n.quiz)*.25)):1}
+  return st}
+function degreeSVG(tier,subject){const c=tier?DEG_TIERS[tier-1].c:"#8a7a62",O="#1a120c";const px=[];const R=(x,y,w,h,f)=>px.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`);
+  // shield
+  R(2,1,13,1,O);R(1,2,1,9,O);R(15,2,1,9,O);R(2,11,1,2,O);R(14,11,1,2,O);R(3,13,2,1,O);R(12,13,2,1,O);R(5,14,7,1,O);R(8,15,1,1,O);
+  R(2,2,13,9,c);R(3,11,11,2,c);R(5,13,7,1,c);R(2,2,13,1,"#fff6");R(2,2,1,9,"#fff4");R(14,3,1,8,"#0003");
+  const g=O,ic=DEG_ICON[subject]||"book";
+  const I={owl:[[6,4,2,2],[9,4,2,2],[7,6,3,1],[6,7,5,3],[8,6,1,1]],cross:[[8,3,1,8],[6,5,5,1]],scroll:[[5,4,7,1],[6,5,5,5],[5,10,7,1]],crown:[[5,5,1,4],[8,4,1,5],[11,5,1,4],[5,8,7,2]],mouth:[[5,6,7,1],[6,7,5,2],[5,9,7,1]],mask:[[5,4,7,5],[7,9,3,2]],quill:[[10,3,2,2],[9,5,2,2],[8,7,2,2],[7,9,1,2]],book:[[5,4,7,6]]}[ic];
+  for(const [x,y,w,h] of I)R(x,y,w,h,g);if(ic==="mask"){R(6,5,1,1,c);R(10,5,1,1,c);R(7,7,3,1,c)}
+  // tier ribbon stars
+  for(let i=0;i<tier;i++)R(4+i*4,16,3,2,["#c08a52","#d7dbe6","#f1cc6a"][i]);
+  return `<svg viewBox="0 0 17 18" shape-rendering="crispEdges" aria-hidden="true">${px.join("")}</svg>`}
+function renderDegrees(){
+  const box=$("#degrees");if(!box)return;const st=degreeStats();S.degrees=S.degrees||{};let total=0,newly=[];
+  for(const k in st){total+=st[k].tier;const was=S.degrees[k]||0;if(st[k].tier>was){if(loaded)newly.push([k,st[k].tier]);S.degrees[k]=st[k].tier}}
+  const ot=ORDER_TITLES[S.profile.order]||ORDER_TITLES.lantern,title=ot[total>=6?3:total>=3?2:total>=1?1:0];
+  box.textContent="";box.append(el("h3",{text:"Your Degrees"}),el("div",{class:"dsub",text:title+", "+(ORDERS[S.profile.order]||ORDERS.lantern).name+" · "+total+" earned"}));
+  const grid=el("div",{class:"dgrid"});
+  for(const k of Object.keys(st).sort()){const x=st[k],t=x.tier,isNew=newly.some(n=>n[0]===k);
+    const b=el("button",{class:"dbadge"+(t?"":" locked")+(isNew?" new":""),title:k,onclick:()=>{const n=x.next;toast(n?`${k}: ${Math.min(x.parts,n.parts)}/${n.parts} parts read, ${Math.min(x.quiz,n.quiz)}/${n.quiz} quizzes passed toward ${n.name}`:`${k}: Doctor! The highest degree.`)}});
+    b.innerHTML=degreeSVG(t,k);b.append(el("span",{text:k.replace(" & Rhetoric","").replace("Epics & Plays","Epics")}),el("span",{style:"opacity:.8",text:t?DEG_TIERS[t-1].k:"—"}),el("span",{class:"dbar"},el("i",{style:`width:${Math.round(x.pct*100)}%`})));grid.append(b)}
+  box.append(grid);
+  if(newly.length){const [k,t]=newly[0],d=DEG_TIERS[t-1];const sum=newly.reduce((a,[,tt])=>a+DEG_TIERS.slice(0,tt).reduce((x,y)=>x+y.ink,0),0);setTimeout(()=>{chime();gainInk(sum,"degree"+(newly.length>1?"s":"")+": "+newly.map(n=>DEG_TIERS[n[1]-1].k+" "+n[0]).join(", "));toast("🎓 "+d.name+" in "+k+"!",true);say(`<b>${famName()}:</b> A ${esc(d.name)} in ${esc(k)}! The masters have granted you your degree.`);save()},80)}
+}
+function renderShelf(){renderDegrees();
   const row=$("#myShelf");if(!row)return;row.textContent="";
   const ids=Object.keys(S.progress||{}).filter(id=>CATALOG.find(c=>c.id===id));
   let finished=0;
