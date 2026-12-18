@@ -1302,6 +1302,238 @@
 ]
 },
 {
+"id": "henry-v",
+"title": "Henry V",
+"author": "William Shakespeare",
+"year": "1599",
+"blurb": "Young King Henry leads a small, sick English army against France, ending at the battle of Agincourt.",
+"shelf": "Epics & Plays",
+"chapters": 29,
+"chars": 147770,
+"contents": [
+[
+"Act I, Scene I · London. An ante-chamber in the King’s palace",
+1
+],
+[
+"Act I, Scene II · The same. The presence chamber",
+2
+],
+[
+"Act II, Scene I · London. A street",
+4
+],
+[
+"Act II, Scene II · Southampton. A council-chamber",
+5
+],
+[
+"Act II, Scene III · London. Before a tavern",
+6
+],
+[
+"Act II, Scene IV · France. The King’s palace",
+7
+],
+[
+"Act III, Scene I · France. Before Harfleur",
+9
+],
+[
+"Act III, Scene II · The same",
+10
+],
+[
+"Act III, Scene III · Before the gates",
+11
+],
+[
+"Act III, Scene IV · The French King’s palace",
+12
+],
+[
+"Act III, Scene V · The same",
+13
+],
+[
+"Act III, Scene VI · The English camp in Picardy",
+14
+],
+[
+"Act III, Scene VII · The French camp, near Agincourt",
+15
+],
+[
+"Act IV, Scene I · The English camp at Agincourt",
+17
+],
+[
+"Act IV, Scene II · The French camp",
+18
+],
+[
+"Act IV, Scene III · The English camp",
+19
+],
+[
+"Act IV, Scene IV · The field of battle",
+20
+],
+[
+"Act IV, Scene V · Another part of the field",
+21
+],
+[
+"Act IV, Scene VI · Another part of the field",
+22
+],
+[
+"Act IV, Scene VII · Another part of the field",
+23
+],
+[
+"Act IV, Scene VIII · Before King Henry’s pavilion",
+24
+],
+[
+"Act V, Scene I · France. The English camp",
+26
+],
+[
+"Act V, Scene II · France. A royal palace",
+27
+]
+]
+},
+{
+"id": "cymbeline",
+"title": "Cymbeline",
+"author": "William Shakespeare",
+"year": "1610",
+"blurb": "A British princess, a banished husband, a wicked queen and a wager on her faithfulness, in a tale of disguise and reunion.",
+"shelf": "Epics & Plays",
+"chapters": 29,
+"chars": 154959,
+"contents": [
+[
+"Act I, Scene I · Britain. The garden of Cymbeline’s palace",
+0
+],
+[
+"Act I, Scene II · The same",
+1
+],
+[
+"Act I, Scene III · Britain. A public place",
+2
+],
+[
+"Act I, Scene IV · Britain. Cymbeline’s palace",
+3
+],
+[
+"Act I, Scene V · Rome. Philario’s house",
+4
+],
+[
+"Act I, Scene VI · Britain. Cymbeline’s palace",
+5
+],
+[
+"Act I, Scene VII · Britain. The palace",
+6
+],
+[
+"Act II, Scene I · Britain. Before Cymbeline’s palace",
+7
+],
+[
+"Act II, Scene II · Britain. Imogen’s bedchamber in Cymbeline’s palace; a trunk",
+8
+],
+[
+"Act II, Scene III · Cymbeline’s palace. An ante-chamber adjoining Imogen’s",
+9
+],
+[
+"Act II, Scene IV · Rome. Philario’s house",
+10
+],
+[
+"Act II, Scene V · Rome. Another room in Philario’s house",
+11
+],
+[
+"Act III, Scene I · Britain. A hall in Cymbeline’s palace",
+12
+],
+[
+"Act III, Scene II · Britain. Another room in Cymbeline’s palace",
+13
+],
+[
+"Act III, Scene III · Wales. A mountainous country with a cave",
+14
+],
+[
+"Act III, Scene IV · Wales, near Milford Haven",
+15
+],
+[
+"Act III, Scene V · Britain. Cymbeline’s palace",
+16
+],
+[
+"Act III, Scene VI · Wales. Before the cave of Belarius",
+17
+],
+[
+"Act III, Scene VII · The same",
+18
+],
+[
+"Act III, Scene VIII · Rome. A public place",
+19
+],
+[
+"Act IV, Scene I · Wales. Near the cave of Belarius",
+20
+],
+[
+"Act IV, Scene II · Wales. Before the cave of Belarius",
+21
+],
+[
+"Act IV, Scene III · Britain. Cymbeline’s palace",
+22
+],
+[
+"Act IV, Scene IV · Wales. Before the cave of Belarius",
+23
+],
+[
+"Act V, Scene I · Britain. The Roman camp",
+24
+],
+[
+"Act V, Scene II · Britain. A field of battle between the British and Roman",
+25
+],
+[
+"Act V, Scene III · Another part of the field",
+26
+],
+[
+"Act V, Scene IV · Britain. A prison",
+27
+],
+[
+"Act V, Scene V · Britain. Cymbeline’s tent",
+28
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -2434,7 +2666,17 @@
 "blurb": "Christian's wife Christiana and their four sons follow his road to the Celestial City, guarded by Mr. Great-heart.",
 "shelf": "Religion",
 "chapters": 10,
-"chars": 271726
+"chars": 271726,
+"contents": [
+[
+"The Author's Way of Sending Forth His Second Part",
+0
+],
+[
+"Christiana's Journey",
+1
+]
+]
 },
 {
 "id": "gita",
@@ -4008,6 +4250,233 @@
 [
 "Intellect",
 18
+]
+]
+},
+{
+"id": "plutarch-2",
+"title": "Plutarch's Lives, Vol. 2",
+"author": "Plutarch",
+"year": "c. 100",
+"blurb": "Paired lives of famous Greeks and Romans, from Pelopidas to Lucullus, including Cato the Elder, Pyrrhus, Marius and Sulla.",
+"translator": "Aubrey Stewart and George Long",
+"shelf": "History",
+"chapters": 25,
+"chars": 921078,
+"contents": [
+[
+"Life of Pelopidas",
+0
+],
+[
+"Life of Marcellus",
+2
+],
+[
+"Life of Aristeides",
+4
+],
+[
+"Life of Marcus Cato",
+6
+],
+[
+"Comparison of Aristeides and Cato",
+8
+],
+[
+"Life of Philopœmen",
+9
+],
+[
+"Life of Titus Flamininus",
+10
+],
+[
+"Comparison of Philopœmen and Titus",
+11
+],
+[
+"Life of Pyrrhus",
+12
+],
+[
+"Life of Caius Marius",
+14
+],
+[
+"Life of Lysander",
+16
+],
+[
+"Life of Sulla",
+18
+],
+[
+"Comparison of Lysander and Sulla",
+20
+],
+[
+"Life of Kimon",
+21
+],
+[
+"Life of Lucullus",
+22
+],
+[
+"Comparison of Kimon and Lucullus",
+24
+]
+]
+},
+{
+"id": "plutarch-3",
+"title": "Plutarch's Lives, Vol. 3",
+"author": "Plutarch",
+"year": "c. 100",
+"blurb": "Paired lives of famous Greeks and Romans: Crassus, Pompey, Alexander the Great, Julius Caesar and Cato the Younger.",
+"translator": "Aubrey Stewart and George Long",
+"shelf": "History",
+"chapters": 25,
+"chars": 1064527,
+"contents": [
+[
+"Life of Nikias",
+0
+],
+[
+"Life of Crassus",
+2
+],
+[
+"Comparison of Nikias and Crassus",
+4
+],
+[
+"Life of Sertorius",
+5
+],
+[
+"Life of Eumenes",
+6
+],
+[
+"Comparison of Sertorius and Eumenes",
+7
+],
+[
+"Life of Agesilaus",
+8
+],
+[
+"Life of Pompeius",
+10
+],
+[
+"Comparison of Agesilaus and Pompeius",
+13
+],
+[
+"Life of Alexander",
+14
+],
+[
+"Life of C. Cæsar",
+17
+],
+[
+"Life of Phokion",
+20
+],
+[
+"Life of Cato",
+22
+]
+]
+},
+{
+"id": "plutarch-4",
+"title": "Plutarch's Lives, Vol. 4",
+"author": "Plutarch",
+"year": "c. 100",
+"blurb": "Paired lives of famous Greeks and Romans: the Gracchi, Demosthenes and Cicero, Mark Antony, Brutus and more.",
+"translator": "Aubrey Stewart and George Long",
+"shelf": "History",
+"chapters": 26,
+"chars": 1062189,
+"contents": [
+[
+"Life of Agis",
+0
+],
+[
+"Life of Kleomenes",
+1
+],
+[
+"Life of Tiberius Gracchus",
+3
+],
+[
+"Life of Caius Gracchus",
+4
+],
+[
+"Comparison of Tiberius and Caius Gracchus with Agis and Kleomenes",
+5
+],
+[
+"Life of Demosthenes",
+6
+],
+[
+"Life of Cicero",
+7
+],
+[
+"Comparison of Demosthenes and Cicero",
+9
+],
+[
+"Life of Demetrius",
+10
+],
+[
+"Life of Antonius",
+12
+],
+[
+"Comparison of Demetrius and Antonius",
+15
+],
+[
+"Life of Dion",
+16
+],
+[
+"Life of Brutus",
+18
+],
+[
+"Comparison of Dion and Brutus",
+20
+],
+[
+"Life of Artaxerxes",
+21
+],
+[
+"Life of Aratus",
+22
+],
+[
+"Life of Galba",
+24
+],
+[
+"Life of Otho",
+25
 ]
 ]
 },
