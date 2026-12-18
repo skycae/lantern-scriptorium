@@ -69,6 +69,7 @@ JUNK = re.compile(r'(?i)^\W*(the end|finis|f i n i s|end of (vol|part|the)\b.*|l
 
 def build(b):
     raw = open(SRC + b['file'], encoding='utf-8', errors='replace').read().replace('\r', '')
+    for x, y in b.get('fixes', {}).items(): raw = raw.replace(x, y)   # small typing fixes in the source text
     L = raw.split('\n')
     for i, l in enumerate(L):
         if re.search(r'(?i)END OF (THE|THIS) PROJECT GUTENBERG|^End of (the )?Project Gutenberg', l): L = L[:i]; break
@@ -235,8 +236,8 @@ def shk_start(f):
     L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
     sc = next(i for i, l in enumerate(L) if re.match(r'SCENE I\.', l))
     act = max(i for i in range(sc) if re.match(r'ACT I\.?\s*$', L[i]))
-    pro = [i for i in range(act) if re.match(r'THE PROLOGUE\s*$', L[i])]
-    return (pro[-1] if pro and act - pro[-1] < 40 else act) + 1
+    pro = [i for i in range(act) if re.match(r'(THE )?PROLOGUE\.?\s*$', L[i])]
+    return (pro[-1] if pro and act - pro[-1] < 60 else act) + 1
 def shk_tf():
     st = ['']
     def f(t):
@@ -269,6 +270,8 @@ dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', a
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
      blurb="Charlemagne's rear guard makes its last stand in the Pyrenees.", start=48, head=r'^\s*'+R+r'\s*$', merge=9000, unit='Laisses '),
+dict(play('henry-v', 1521, 'Henry V', '1599', 'Young King Henry leads a small, sick English army against France, ending at the battle of Agincourt.'), head=SHK['head'].replace('|THE PROLOGUE', '|(THE )?PROLOGUE')),   # its Chorus opens with "PROLOGUE."
+play('cymbeline', 1538, 'Cymbeline', '1610', 'A British princess, a banished husband, a wicked queen and a wager on her faithfulness, in a tale of disguise and reunion.'),
 play('tempest', 1540, 'The Tempest', '1611', 'A magician on an island raises a storm to bring his old enemies to him; spirits, a monster and young love follow.'),
 play('midsummer', 1514, "A Midsummer Night's Dream", '1595', 'Lovers lost in an enchanted wood, quarrelling fairies, and some very bad actors.'),
 play('much-ado', 1519, 'Much Ado About Nothing', '1599', 'Beatrice and Benedick swear they will never marry; their friends trick them into love.'),
@@ -328,6 +331,12 @@ dict(id='caesar', pg=10657, file='10657.txt', title='The Gallic and Civil Wars',
      blurb="Caesar's own account of conquering Gaul and fighting Pompey.", start=693, head=r'^BOOK '+R+r'\s*$', tf=caesar(), stop=r'^INDEX\s*$'),
 dict(id='plutarch', pg=14033, file='14033.txt', title="Plutarch's Lives, Vol. 1", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
      blurb='Paired lives of famous Greeks and Romans, from Theseus to Pericles.', start=827, head=r'^(LIFE OF|COMPARISON OF)'),
+dict(id='plutarch-2', pg=14114, file='14114.txt', title="Plutarch's Lives, Vol. 2", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
+     blurb='Paired lives of famous Greeks and Romans, from Pelopidas to Lucullus, including Cato the Elder, Pyrrhus, Marius and Sulla.', start=93, head=r'^(LIFE OF|COMPARISON OF)', drop=r'^FOOTNOTES:'),
+dict(id='plutarch-3', pg=14140, file='14140.txt', fixes={'he died.[621] FOOTNOTES:': 'he died.[621]\nFOOTNOTES:'}, title="Plutarch's Lives, Vol. 3", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
+     blurb='Paired lives of famous Greeks and Romans: Crassus, Pompey, Alexander the Great, Julius Caesar and Cato the Younger.', start=94, head=r'^(LIFE OF|COMPARISON OF)', drop=r'^FOOTNOTES:'),
+dict(id='plutarch-4', pg=44315, file='44315.txt', title="Plutarch's Lives, Vol. 4", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
+     blurb='Paired lives of famous Greeks and Romans: the Gracchi, Demosthenes and Cicero, Mark Antony, Brutus and more.', start=125, head=r'^(LIFE OF|COMPARISON OF)', drop=r'^FOOTNOTES:'),
 dict(id='suetonius', pg=6400, file='6400.txt', title='The Twelve Caesars', author='Suetonius', year='121', tr='Alexander Thomson, revised by T. Forester', shelf='History',
      blurb='Gossipy, vivid lives of the first Roman emperors, from Julius Caesar to Domitian.', start=159, head=CAES, stop=r'^THE END OF THE TWELVE CAESARS', tf=lambda t: nice(t.replace('CASAR','CAESAR').split('[')[0])),
 dict(id='tacitus-germany', pg=7524, file='7524.txt', title='Germany and Agricola', author='Tacitus', year='98', tr='Oxford translation', shelf='History',
