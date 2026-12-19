@@ -1,0 +1,3668 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Scyld sails away in splendour — but a shadow already listens to Heorot's joy.",
+  "1": "A strong Geat hears of a king who needs retainers — and a ship is made ready.",
+  "2": "Leave your spears at the door — the hero will do his boasting in person.",
+  "3": "Old debts, a drunken taunt about a swimming match — and a queen with a cup.",
+  "4": "All sleep save one — and in the dark, Grendel comes to the shining hall.",
+  "5": "No sword can bite on Grendel — but a shoulder bursts, and a hand goes up under the roof.",
+  "6": "A king adopts a hero, a silent Unferth stares at claws like steel — and gifts flow.",
+  "7": "A lay of Finn's hall — treachery, a winter of waiting, and vengeance at last.",
+  "8": "A queen's necklace, a hall of sleeping swords — and a mother comes for vengeance.",
+  "9": "Aeschere is dead, the mere is uncanny — 'seek if thou darest,' says the king.",
+  "10": "A day's dive to the bottom, a sword that will not bite — and a giant's blade on the wall.",
+  "11": "The hilt tells of a flood that drowned giants — and an old king preaches against pride.",
+  "12": "Tears from an old king, a sword for a boat-ward — and two queens set side by side.",
+  "13": "Home again, Beowulf tells it all — and doubts a bride can hold a feud at bay.",
+  "14": "Every gift is laid at Higelac's feet — then fifty winters pass, and a dragon wakes.",
+  "15": "Fire on his own hall, an iron shield, and a boyhood remembered at Hrethel's court.",
+  "16": "Last salutations on the barrow's edge — 'bide here; this fight is mine alone.'",
+  "17": "Wiglaf alone stands fast — a broken sword, a bitten neck, and a knife in the dark.",
+  "18": "Gold by armfuls, a barrow on Whale's-Ness, and bitter words for ten who fled.",
+  "19": "A messenger counts the cost: Franks, Frisians and Swedes will hear the king is dead.",
+  "20": "The hoard comes out on a wain, the dragon goes to the sea — and twelve riders sing."
+ },
+ "questions": [
+  {
+   "q": "Why does Scyld's son need to win friends with gifts while he is still young?",
+   "choices": [
+    "So companions will aid him in war when age comes and he needs liegemen",
+    "So he can retire from kingship early",
+    "So neighbouring kings will pay him tribute sooner",
+    "So he can avoid ever having to fight himself"
+   ],
+   "answer": 0,
+   "explain": "The poem's ideal of kingship is reciprocal: generosity in youth earns loyal service when war assaults the ageing king.",
+   "quote": "Eager companions aid him requitingly",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "What happens to Scyld at the hour fated for him?",
+   "choices": [
+    "He is buried in a barrow under Heorot",
+    "His comrades lay him in a ring-stemmed ship with jewels and weapons and send him out to sea",
+    "He is burned on a pyre with his horses",
+    "He dies in battle against the giants"
+   ],
+   "answer": 1,
+   "explain": "Scyld's ship-funeral mirrors his mysterious arrival as a lone infant; no one knows to what haven he went.",
+   "quote": "The beloved leader laid they down there",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "Who rules the Danes after Beowulf, son of Scyld?",
+   "choices": [
+    "Hrothgar directly, his grandson",
+    "Halga the good",
+    "Healfdene, his son, father of Hrothgar",
+    "Heorogar, the eldest grandson"
+   ],
+   "answer": 2,
+   "explain": "Beowulf the Scylding — not the Geatish hero — is followed by great-minded Healfdene, whose children include Hrothgar.",
+   "quote": "Great-minded Healfdene; the Danes in his lifetime",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "Why does Hrothgar build Heorot?",
+   "choices": [
+    "To hide his treasure from Grendel",
+    "To imprison the kin of Cain",
+    "To replace a hall burned by the fire-demon",
+    "To share with young and old the blessings God has given him, in a hall grander than any known"
+   ],
+   "answer": 3,
+   "explain": "Heorot is an act of generous kingship: a great folk-hall where rings and treasure can be shared at banquet.",
+   "quote": "To urge his folk to found a great building",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "What does Hrothgar actually do in Heorot once it is finished?",
+   "choices": [
+    "He keeps his promise, lavishing rings and treasure at banquet",
+    "He locks the hall and forbids feasting",
+    "He gives the hall to the giants",
+    "He never enters it himself"
+   ],
+   "answer": 0,
+   "explain": "The poem stresses that the builder's word held: his promise he broke not, rings he lavished.",
+   "quote": "His promise he brake not, rings he lavished",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "Why does Grendel suffer when he hears Heorot's music?",
+   "choices": [
+    "He has been refused a seat he was promised",
+    "He abides in darkness and is exiled from such joy, while the singer tells of God's creation",
+    "He wants the harp for himself",
+    "He fears the singer knows his name"
+   ],
+   "answer": 1,
+   "explain": "The creation song sharpens the contrast: blessed abundance inside, a wan-mooded being in darkness outside.",
+   "quote": "That light-hearted laughter loud in the building",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "According to the poem, why was Cain's kindred driven away by God?",
+   "choices": [
+    "For stealing treasure from a barrow",
+    "For refusing tribute to Scyld",
+    "For the murder of Abel, his brother",
+    "For building a hall without God's leave"
+   ],
+   "answer": 2,
+   "explain": "Grendel is placed in Cain's lineage: elves, giants and ocean monsters spring from that branded, exiled kindred.",
+   "quote": "For that bitter murder,",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "How many thanes does Grendel seize on his first night in Heorot?",
+   "choices": [
+    "Fifteen thanes",
+    "One thane, Hrothgar's counsellor",
+    "Fifty thanes",
+    "Thirty thanes, carried off after he finds them asleep after supper"
+   ],
+   "answer": 3,
+   "explain": "The first attack falls on men reposing after the banquet, revealing his prowess only at dawn.",
+   "quote": "Thirty of thanemen; thence he departed",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "Why do warriors begin sleeping elsewhere than Heorot?",
+   "choices": [
+    "Grendel returns night after night, so a pleasanter, safer place of repose is sought in the lodges",
+    "Hrothgar orders the hall rebuilt",
+    "The hall is being decorated with gold",
+    "Winter makes the hall too cold"
+   ],
+   "answer": 0,
+   "explain": "After the second night's slaughter, seeking a bed in the bowers becomes the sign of the hall-thane's hatred.",
+   "quote": "A pleasanter place of repose in the lodges",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "How long does Hrothgar's torment by Grendel last?",
+   "choices": [
+    "One winter",
+    "Twelve winters of endless agony",
+    "Seven winters",
+    "Fifty winters"
+   ],
+   "answer": 1,
+   "explain": "The choicest of houses stands empty while the friend of the Scyldings suffers twelve winters' time of torture.",
+   "quote": "Twelve-winters' time torture suffered",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "Why will no settlement end Grendel's attacks?",
+   "choices": [
+    "Hrothgar refuses to offer any gold",
+    "The Danes have no gold left",
+    "He wishes to lift life-woe from no liegeman for money, and expects no handsome amends to be counted on",
+    "Grendel cannot understand speech"
+   ],
+   "answer": 2,
+   "explain": "Feud-settlement, the normal legal remedy, fails against murderous malice cherished winter after winter.",
+   "quote": "The men of the Dane-folk, for money to settle",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "What do Hrothgar's counsellors do when their deliberations fail?",
+   "choices": [
+    "They send a ship to the Geats at once",
+    "They abandon Heorot to the moor",
+    "They challenge Grendel one by one",
+    "They promise gifts at idol shrines and pray for help, though they do not know the true God"
+   ],
+   "answer": 3,
+   "explain": "The poem judges their heathen hope: hell they remembered in spirit, but the Guardian of Heaven they knew not.",
+   "quote": "Hope of the heathen; hell they remembered",
+   "anchor": "Fitts I – III",
+   "part": 0
+  },
+  {
+   "q": "Why does Beowulf decide to sail to Hrothgar?",
+   "choices": [
+    "Higelac's liegeman hears of Grendel's deeds and knows the folk-leader needs retainers",
+    "Hrothgar sends him a formal summons and gold",
+    "He is exiled from Geatland for a feud",
+    "He wants to claim Heorot for himself"
+   ],
+   "answer": 0,
+   "explain": "Beowulf, stoutest and strongest of heroes then living, seeks the war-king over the ocean of his own resolve.",
+   "quote": "Good amid Geatmen, of Grendel's achievements",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "How do Beowulf's companions react to his perilous project?",
+   "choices": [
+    "They refuse to sail until spring",
+    "They chide him little though they love him dearly, egg him on, and augur him glory",
+    "They try to lock his ship in harbour",
+    "They report him to Higelac to stop him"
+   ],
+   "answer": 1,
+   "explain": "Prudent companions support rather than restrain him — a sign the venture fits heroic expectation.",
+   "quote": "They egged the brave atheling, augured him glory",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "How many companions does Beowulf choose for the voyage?",
+   "choices": [
+    "Thirty companions",
+    "Eleven companions",
+    "Fourteen carefully selected, likeliest to prove trustworthy warriors",
+    "Seven companions"
+   ],
+   "answer": 2,
+   "explain": "He picks liegemen from the Geats and a sea-crafty man shows them the bounds of the country.",
+   "quote": "Trustworthy warriors; with fourteen companions",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "How long does the crossing to Dane-land take?",
+   "choices": [
+    "Seven nights on the water",
+    "Half a winter, ice-bound",
+    "Three days and nights",
+    "About twenty-four hours, until the sailors see gleaming sea-cliffs and nesses"
+   ],
+   "answer": 3,
+   "explain": "The foamy-necked floater glides likest a bird, and after a day the sloping embankments appear.",
+   "quote": "Till twenty and four hours thereafter",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "Why does the Danish coast-guard challenge the Geats so sharply?",
+   "choices": [
+    "He has long stood warden lest enemies ravage Danish dominions with war-ships, and no leave was known for them",
+    "He mistakes them for Grendel's kin",
+    "He wants their ship as tribute",
+    "Hrothgar has ordered all Geats turned away"
+   ],
+   "answer": 0,
+   "explain": "His duty is precisely this challenge; bold arrival without kinsmen's approval looks like spying.",
+   "quote": "I have been strand-guard, standing as warden",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "What strikes the coast-guard most about the strangers?",
+   "choices": [
+    "Their ship is larger than any Danish ship",
+    "One of them is the greatest earl he has ever seen, no low-ranking fellow despite his weapons",
+    "They carry no weapons at all",
+    "They sing as they land"
+   ],
+   "answer": 1,
+   "explain": "Beowulf's striking appearance itself argues against deception — looks, the guard says, would have to be lying.",
+   "quote": "Never a greater one",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "Who was Beowulf's father, as he tells the guard?",
+   "choices": [
+    "Hrethel the Geat king",
+    "Higelac, king of the Geats",
+    "Ecgtheow, a noble head-warrior remembered widely among world-folk",
+    "Scyld the Scefing"
+   ],
+   "answer": 2,
+   "explain": "Naming Ecgtheow places Beowulf in a known lineage; every counsellor widely remembers him.",
+   "quote": "My father was known, a noble head-warrior",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "What does Beowulf claim he can offer Hrothgar?",
+   "choices": [
+    "A troop of a thousand Geats at once",
+    "Gold to buy Grendel off",
+    "A new hall to replace Heorot",
+    "Counsel on how the wise king may worst the destroyer and lessen the anguish of sorrow"
+   ],
+   "answer": 3,
+   "explain": "He comes first as counsellor: comfort may come and care-waves grow cooler, or the distress will last while Heorot towers.",
+   "quote": "I am able to render counsel to Hrothgar",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "How does the coast-guard answer Beowulf's confident offer?",
+   "choices": [
+    "A wise shield-bearer must judge the difference between words and works",
+    "He laughs and rides away",
+    "He demands a duel on the beach",
+    "He arrests the whole band"
+   ],
+   "answer": 0,
+   "explain": "The doughty retainer is satisfied of their good intent, but pointedly notes that deeds must prove speech.",
+   "quote": "The difference surely",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "What does the coast-guard promise about their ship?",
+   "choices": [
+    "It will be burned if they fail",
+    "His vassals will guard the fresh-tarred craft against every opposer until it carries the hero home",
+    "It will be given to Hrothgar as a gift",
+    "It will sail home without them at once"
+   ],
+   "answer": 1,
+   "explain": "Care for the vessel is part of hospitality to sea-farers whose return depends on it.",
+   "quote": "To keep from all injury your excellent vessel",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "What sight ends the march inland?",
+   "choices": [
+    "A mere lit by fire at night",
+    "Grendel's footprints in the moor",
+    "Heorot, the wondrous gleaming wassail-hall whose lustre enlightens lands without number",
+    "A pyre burning on the cliff"
+   ],
+   "answer": 2,
+   "explain": "The greatest hall under heaven announces Hrothgar's fame before the Geats ever meet him.",
+   "quote": "The well-fashioned wassail-hall wondrous and gleaming",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "How does the coast-guard take his leave?",
+   "choices": [
+    "He joins their band as fifteenth man",
+    "He demands payment in gold rings",
+    "He refuses to let them proceed",
+    "He commends them to the Almighty Father's grace and returns to his sea-ward against hostile warriors"
+   ],
+   "answer": 3,
+   "explain": "His duty discharged, he wishes them safe on their mission and goes back to the shore.",
+   "quote": "Father Almighty",
+   "anchor": "Fitts IV – V",
+   "part": 1
+  },
+  {
+   "q": "Why does Wulfgar go to Hrothgar before Beowulf enters?",
+   "choices": [
+    "As Hrothgar's servant he will ask the ring-giver whether he will grant the strangers a conference",
+    "To warn Hrothgar to arm himself",
+    "To hide the king's treasure",
+    "To challenge Beowulf himself"
+   ],
+   "answer": 0,
+   "explain": "Court protocol governs even heroic arrivals: Wulfgar, prince of the Wendels, carries the petition in.",
+   "quote": "The folk-chief famous, and inform thee early",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "What does Hrothgar remember about Beowulf on hearing his name?",
+   "choices": [
+    "He remembers Beowulf killed his brother",
+    "He remembers him as a mere stripling, and knew his father Ecgtheow, who received Hrethel's only daughter",
+    "He has never heard the name before",
+    "He remembers him as Grendel's kinsman"
+   ],
+   "answer": 1,
+   "explain": "Old ties bind the houses: Ecgtheow married into Hrethel's family, and his battle-brave son now seeks a trustworthy friend.",
+   "quote": "I remember this man as the merest of striplings.",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "What strength do seafaring sailors report Beowulf has?",
+   "choices": [
+    "The strength of nine sea-monsters",
+    "The strength of fifty men",
+    "The hand-grapple of thirty men",
+    "The strength of twelve winters"
+   ],
+   "answer": 2,
+   "explain": "That reported grapple is exactly the weapon Grendel's fight will require.",
+   "quote": "that he thirty men's grapple",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "Why does Hrothgar believe Beowulf has come?",
+   "choices": [
+    "Chance winds blew his ship ashore",
+    "Higelac ordered him as punishment",
+    "Beowulf seeks Danish gold alone",
+    "The holy Creator has sent him to West-Dane warriors to render gracious assistance against Grendel"
+   ],
+   "answer": 3,
+   "explain": "Hrothgar reads the arrival providentially and promises gift-gems for the good one's courage.",
+   "quote": "The holy Creator usward sent him",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "What must the Geats leave at Heorot's door when they enter?",
+   "choices": [
+    "Their battle-boards, wood-spears and war-shafts, though they enter in corslets and helmets",
+    "Their helmets and corslets",
+    "Their rings and treasure",
+    "Their boots and cloaks"
+   ],
+   "answer": 0,
+   "explain": "Wulfgar's invitation distinguishes armed courtesy from ready weapons: shields and spears await their conferring.",
+   "quote": "Here let your battle-boards,",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "How does Beowulf introduce himself to Hrothgar?",
+   "choices": [
+    "As king of the Geats in his own right",
+    "As Higelac's kinsman and vassal who dared many wonders as a stripling",
+    "As a Dane returning from exile",
+    "As Unferth's old swimming rival"
+   ],
+   "answer": 1,
+   "explain": "Kinship and service come first in the salute before any boast is made.",
+   "quote": "I am Higelac's kinsman",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "What youthful feat does Beowulf cite from the sea?",
+   "choices": [
+    "He swam to Finland in one night unaided",
+    "He slew a dragon under a grey stone",
+    "He bound five of the giant-race, wasted them, and destroyed nickers by night in the waters",
+    "He carried thirty armours home alone"
+   ],
+   "answer": 2,
+   "explain": "His earls themselves beheld him come gore-covered from that contest — witnesses back the boast.",
+   "quote": "Foes I escaped from, where five I had bound,",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "Why does Beowulf ask to fight Grendel unaided with only his war-band?",
+   "choices": [
+    "Danish law forbids Danes to help",
+    "He distrusts every Danish warrior",
+    "Hrothgar has no men left alive",
+    "He asks this single petition so that he and his earlmen may purify Heorot themselves"
+   ],
+   "answer": 3,
+   "explain": "The request is a favour begged of the Bright-Danish chieftain, not a slight on the Danes.",
+   "quote": "That I may unaided, my earlmen assisting me,",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "Why will Beowulf bear no sword or shield against Grendel?",
+   "choices": [
+    "Grendel recks not for weapons, so Beowulf scorns to use them and will grapple foe with foeman",
+    "His sword was left on the ship",
+    "Wayland forbade him to use iron",
+    "He has lost his shield at sea"
+   ],
+   "answer": 0,
+   "explain": "Matching the monster's weaponless warfare makes the hand-grip the test, left to the Lord's doom.",
+   "quote": "only with hand-grip",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "What does Beowulf say will happen if Grendel wins?",
+   "choices": [
+    "Hrothgar must pay Grendel a fee",
+    "Grendel will eat the Geats in the war-hall, and Hrothgar need not trouble to feed or bury Beowulf's body",
+    "The Geats will burn Heorot down",
+    "Higelac will declare war on Denmark"
+   ],
+   "answer": 1,
+   "explain": "The hermit will eat him heedless of pity in the moor-fens — no head-watch or food-finding will be needed.",
+   "quote": "The hermit will eat me, heedless of pity,",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "If Beowulf falls, what must be sent to Higelac?",
+   "choices": [
+    "Grendel's hand as a trophy",
+    "His ship and its gold sail",
+    "The armour shielding his bosom, the richest ring-mail, relic of Hrethla and work of Wayland",
+    "A letter naming his killer"
+   ],
+   "answer": 2,
+   "explain": "Returning the lord's gift-gear honours the gift-bond even in death.",
+   "quote": "Send to Higelac the armor that serveth",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "How does Beowulf close his speech?",
+   "choices": [
+    "With a demand for gold in advance",
+    "With a curse on Grendel's mother",
+    "With a promise never to return home",
+    "With resignation to fate: Weird goes as she must go"
+   ],
+   "answer": 3,
+   "explain": "Boast and submission stand together — he will grapple, and the outcome rests beyond his control.",
+   "quote": "Goes Weird as she must go!",
+   "anchor": "Fitts VI – VII",
+   "part": 2
+  },
+  {
+   "q": "Why does Hrothgar feel bound to Beowulf's father Ecgtheow?",
+   "choices": [
+    "Ecgtheow fled to the Danes after killing Heatholaf, and young Hrothgar settled that feud for a fee and received his oaths",
+    "Ecgtheow once slew Grendel's father",
+    "Ecgtheow built Heorot for him",
+    "Ecgtheow gave him his only daughter"
+   ],
+   "answer": 0,
+   "explain": "Hrothgar sent ornaments over the waters to the Wilfings to compound the feud — clientage Beowulf now repays.",
+   "quote": "That feud thereafter for a fee I compounded;",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "What does Hrothgar say has happened to his war-band under Grendel?",
+   "choices": [
+    "It has grown larger every year",
+    "It is waned and wasted, offcast by Weird to Grendel's clutches",
+    "It has deserted to the Swedes",
+    "It refuses to enter Heorot from pride"
+   ],
+   "answer": 1,
+   "explain": "The hall-troop that should defend the folk has been steadily consumed by the monster.",
+   "quote": "Waned is my war-band, wasted my hall-troop;",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "Why did Hrothgar's boasting thanes fail against Grendel?",
+   "choices": [
+    "They were forbidden to carry swords",
+    "They fell asleep before midnight by a spell",
+    "They promised drunkenly over the ale-vessel to wait for him, and at morning the hall was reeking and bloody with them slain",
+    "They mistook each other for the monster"
+   ],
+   "answer": 2,
+   "explain": "Beer-boasts without Beowulf's strength end as bench-deals flooded and dripping with blood.",
+   "quote": "O'er the ale-vessel promised warriors in armor",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "Why does Unferth challenge Beowulf?",
+   "choices": [
+    "Hrothgar orders him to test the stranger",
+    "Beowulf insulted his father Ecglaf",
+    "He believes Beowulf is a spy",
+    "Jealousy: Beowulf's journey sorrows him because he never grants any man more glory under heaven than himself"
+   ],
+   "answer": 3,
+   "explain": "Unferth, seated at the Scylding lord's feet, opens the jousting from chagrin, not duty.",
+   "quote": "Gain under heaven, more glory than he)",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "What is Unferth's version of the Breca episode?",
+   "choices": [
+    "Beowulf and Breca swam from vaunting pride for seven nights, and Breca outdid him and reached the Heathoremes' shore",
+    "Breca drowned and Beowulf saved him",
+    "They raced boats, not swimming",
+    "Beowulf won easily in one night"
+   ],
+   "answer": 0,
+   "explain": "In Unferth's telling the son of Beanstan soothly accomplished his pledge — Beowulf was beaten.",
+   "quote": "he at swimming outdid thee,",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "How does Beowulf answer the charge of drunken folly?",
+   "choices": [
+    "He admits Breca won and apologises",
+    "Unferth himself is fuddled with beer; in fact Beowulf had greater strength in the waters than any man",
+    "He challenges Unferth to swim at once",
+    "He says the story is wholly invented"
+   ],
+   "answer": 1,
+   "explain": "The rebuttal begins by turning the beer charge back on the taunter.",
+   "quote": "Thou fuddled with beer of Breca hast spoken,",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "Why, on Beowulf's account, did he and Breca stay together five nights?",
+   "choices": [
+    "A storm chained their ships together",
+    "They were hunting the same nickers",
+    "They had promised as striplings to adventure on the ocean together, and neither would outswim or leave the other",
+    "Breca begged him not to go on"
+   ],
+   "answer": 2,
+   "explain": "The match was a kept engagement of youth, swords brandished against sharks — not vain vaunting.",
+   "quote": "We made agreement as the merest of striplings",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "What does Beowulf say saved him when a sea-beast dragged him to the bottom?",
+   "choices": [
+    "Breca's timely arrival",
+    "A ship passing overhead",
+    "The beast released him from pity",
+    "His firm-knotted, gold-braided battle-sark, and being granted to pierce the monster with his weapon's point"
+   ],
+   "answer": 3,
+   "explain": "Corslet and obedient blade together let the hand-blow carry off the mighty mere-creature.",
+   "quote": "help did afford me;",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "How many nickers does Beowulf say fate let him fell that night?",
+   "choices": [
+    "Nine of the nickers, after escaping the monsters' grip and drifting to the Finns' land",
+    "Five nickers",
+    "Thirty nickers",
+    "One nicker only"
+   ],
+   "answer": 0,
+   "explain": "He stresses no harder night-struggle was ever heard of under heaven's dome.",
+   "quote": "Nine of the nickers. Of night-struggle harder",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "What shameful deed does Beowulf throw back at Unferth?",
+   "choices": [
+    "Unferth fled from Grendel's first attack",
+    "Unferth killed his own brothers, his nearest kin, and must suffer damnation for it despite his wisdom",
+    "Unferth stole Hrothgar's necklace",
+    "Unferth broke an oath to the Geats"
+   ],
+   "answer": 1,
+   "explain": "Brother-slaying undercuts Unferth's authority to judge courage — and Beowulf says Grendel would have fared worse with a sturdier heart against him.",
+   "quote": "thou killedst thy brothers,",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "Why does Wealhtheow first carry the cup to Hrothgar?",
+   "choices": [
+    "Beowulf refuses to drink first",
+    "Custom demands the guest drink first",
+    "As consort and hostess she presents the beaker first to the lord of the kingdom, bidding him be blithesome",
+    "Hrothgar must test the beer for poison"
+   ],
+   "answer": 2,
+   "explain": "The Helmingish lady then circles all the liegemen before bearing the overrunning bumper to Beowulf.",
+   "quote": "To the lord of the kingdom, first of the East-Danes,",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "What does Hrothgar entrust to Beowulf before retiring?",
+   "choices": [
+    "His crown and ring-hoard",
+    "Command of the Danish army forever",
+    "His daughter's hand in marriage",
+    "Heorot itself — never, he says, has he entrusted the hall of the Danemen to anyone else since he could heave hand and buckler"
+   ],
+   "answer": 3,
+   "explain": "The wassail-hall is given to Beowulf's care and keeping, with a charge to be mindful of honour.",
+   "quote": "Not to any one else have I ever entrusted,",
+   "anchor": "Fitts VIII – X",
+   "part": 3
+  },
+  {
+   "q": "Why does Beowulf lay aside his iron armour and helmet before sleeping?",
+   "choices": [
+    "He trusts his warlike strength and the Wielder's protection, committing his choicest sword to his henchman",
+    "He expects no attack that night",
+    "The armour is being repaired",
+    "Danish custom forbids sleeping armed"
+   ],
+   "answer": 0,
+   "explain": "The good one then utters defiance before mounting his bed — preparation by disarming.",
+   "quote": "His warlike strength and the Wielder's protection.",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Why will Beowulf not use a sword to put Grendel to sleep?",
+   "choices": [
+    "His sword is cursed by Wayland",
+    "He holds himself no meaner in prowess than Grendel, who has no battle-skill to shatter a shield, so they shall do without edges",
+    "Grendel is immune to all pain",
+    "Hrothgar forbade weapons in the hall"
+   ],
+   "answer": 1,
+   "explain": "Weaponless warfare is the agreed test; the wise Father will apportion glory on whichever hand seems proper.",
+   "quote": "Shall do without edges, dare he to look for",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Why do Beowulf's men think they may never see home again?",
+   "choices": [
+    "Their ship has been wrecked",
+    "Higelac has disowned them",
+    "They have heard how slaughter recently snatched too many Scyldings from the wine-hall",
+    "Grendel has cursed their voyage"
+   ],
+   "answer": 2,
+   "explain": "It seemed unlikely any would again visit hero-friends or the castle where he lived from childhood.",
+   "quote": "Too many by far. But the Lord to them granted",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Who alone is awake when Grendel arrives?",
+   "choices": [
+    "Hrothgar, watching from his bower",
+    "Unferth, repenting his taunt",
+    "A Danish hall-thane on guard",
+    "Beowulf, serving as warder and angrily biding the issue of battle"
+   ],
+   "answer": 3,
+   "explain": "The warriors sleep who should watch the horned building — one only excepted.",
+   "quote": "One only excepted.",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "How does Grendel open Heorot's door?",
+   "choices": [
+    "The door, fastened on fire-hinges, quickly opens when his fingers touch it, flung open in his fury",
+    "He burns it down with fire",
+    "He enters through the roof",
+    "Beowulf opens it to him"
+   ],
+   "answer": 0,
+   "explain": "No barred door holds the fell one once his hand is on it.",
+   "quote": "when his fingers had touched it;",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "What does Grendel do before turning to Beowulf?",
+   "choices": [
+    "He calls out a challenge to the hall",
+    "He seizes a sleeping soldier, tears him, drinks his blood in currents and eats feet and hands entirely",
+    "He steals the treasure from the benches",
+    "He wakes all the Geats at once"
+   ],
+   "answer": 1,
+   "explain": "The first victim shows exactly the fate Beowulf had predicted for himself if he lost.",
+   "quote": "Swallowed in mouthfuls: he soon had the dead man's",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Why is Grendel suddenly afraid in Beowulf's grip?",
+   "choices": [
+    "He recognises Wayland's armour",
+    "He hears Hrothgar returning",
+    "He discovers no hand-grapple greater in any man under heaven, and longs to flee to his covert among the devils",
+    "His arm is already torn off"
+   ],
+   "answer": 2,
+   "explain": "The master of malice finds his calling changed: death he was pondering, not feasting.",
+   "quote": "no hand-grapple greater",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "What does Beowulf remember as he stands and seizes Grendel firmly?",
+   "choices": [
+    "Unferth's taunt about Breca",
+    "Hrothgar's gifts to his father",
+    "The coast-guard's warning about words and works",
+    "His speech of the evening — his boast, which he now determines to fulfil"
+   ],
+   "answer": 3,
+   "explain": "Boast becomes deed in the grapple; his fingers crackle as the giant strains outward.",
+   "quote": "Of Higelac minded his speech of the evening,",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Why does Heorot not collapse during the struggle?",
+   "choices": [
+    "Within and without it is fastened firmly in iron fetters by the armourer's art, though mead-benches are bent from the sill",
+    "God holds the roof up with his hand",
+    "Grendel supports the pillars",
+    "The hall is built of stone"
+   ],
+   "answer": 0,
+   "explain": "The Scylding wise men never weened a man could break the bone-decked hall by main-strength — only fire could consume it.",
+   "quote": "Was fastened so firmly in fetters of iron,",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "What sound terrifies the North Danes outside?",
+   "choices": [
+    "Beowulf singing a victory song",
+    "Grendel's weeping and plaining, the hell-bound song of defeat howled by God's foeman",
+    "The harp playing by itself",
+    "Horses breaking from the stable"
+   ],
+   "answer": 1,
+   "explain": "A novel sound fastens terror of anguish on all who hear the foeman of heaven from the wall.",
+   "quote": "The song of defeat from the foeman of heaven,",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Why can't Grendel escape Beowulf's hold?",
+   "choices": [
+    "His foot is caught in the door",
+    "The Geats block every exit",
+    "Beowulf holds him too firmly — he is the strongest of main-strength of men of that era",
+    "His hand is chained to a bench"
+   ],
+   "answer": 2,
+   "explain": "Held by that grip, the giant's struggle only brings him nearer the wound the next fitt reveals.",
+   "quote": "He held him too firmly",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "What does the poet say God had granted the Weders through this one man?",
+   "choices": [
+    "A new hall stronger than Heorot",
+    "Treasure beyond counting",
+    "Freedom never to fight again",
+    "The weaving of war-speed — aid and comfort by which they worsted and vanquished every opponent by one man's war-might"
+   ],
+   "answer": 3,
+   "explain": "The truth is established, says the poet, that God Almighty has governed kindreds and nations for ages.",
+   "quote": "The weaving of war-speed, to Wederish heroes",
+   "anchor": "Fitts XI – XII",
+   "part": 4
+  },
+  {
+   "q": "Why do the Geats' swords do Grendel no harm?",
+   "choices": [
+    "No finest weapon on earth is willing to injure him; he has dispensed with — charmed himself against — weapons of victory",
+    "Their swords are too dull from the sea",
+    "They are afraid to strike firmly",
+    "Grendel wears a hidden burnie"
+   ],
+   "answer": 0,
+   "explain": "Brave battle-thanes learn it only while waging the warfare and seeking his spirit.",
+   "quote": "Was willing to injure; but weapons of victory",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "What wound does Grendel suffer in the grapple?",
+   "choices": [
+    "A cut across his neck",
+    "A body-wound on his shoulder: his sinews are shivered and his body bursts",
+    "A broken leg from the fall",
+    "A pierced eye"
+   ],
+   "answer": 1,
+   "explain": "Damage incurable is seen on the shoulder — to Beowulf was given glory in battle.",
+   "quote": "Was seen on his shoulder, his sinews were shivered,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Why must Grendel flee to the fen-cliffs?",
+   "choices": [
+    "Dawn is breaking and he fears light",
+    "Hrothgar's army is returning",
+    "Sick unto death, he knows the end of his earthly existence and his life-days' limits are nearing",
+    "He has eaten his fill"
+   ],
+   "answer": 2,
+   "explain": "He seeks an unwinsome dwelling to die in, having laid down his heathen spirit where hell receives him.",
+   "quote": "Sick unto death, his dwelling must look for",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "What does Beowulf hang in Heorot as a manifest token?",
+   "choices": [
+    "Grendel's head on a spear",
+    "His own sword and shield",
+    "A golden banner from Hrothgar",
+    "Grendel's hand, arm and shoulder together, suspended beneath the great-stretching hall-roof"
+   ],
+   "answer": 3,
+   "explain": "The claw displayed proves the night-work to every morning visitor.",
+   "quote": "When the hero-in-battle the hand suspended,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Why do warriors ride out at morning following Grendel's tracks?",
+   "choices": [
+    "Folk-princes come from far and near to look at the wonder of the foeman's footprints",
+    "To hunt Grendel's mother at once",
+    "To fetch Hrothgar from his bower",
+    "To race horses for a prize"
+   ],
+   "answer": 0,
+   "explain": "Few who gaze on the inglorious creature's tracks pain deeply over his parting from life.",
+   "quote": "Through long-stretching journeys to look at the wonder,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "What do they find where Grendel died?",
+   "choices": [
+    "A hoard of gold in the mere",
+    "Bloody billows bubbling, the eddy mingled and seething with gore where he hid himself in the nickers' flood",
+    "His body laid out on the shore",
+    "A second monster waiting"
+   ],
+   "answer": 1,
+   "explain": "There, reaved of joyance, he laid down his life in the lair he fled to.",
+   "quote": "There in bloody billows bubbled the currents,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Why do the riders not disparage Hrothgar while praising Beowulf?",
+   "choices": [
+    "They fear Hrothgar's anger",
+    "Beowulf forbids all speech",
+    "Though none under heaven is deemed better or more worthy to govern, Hrothgar is a good king and no mocking words are uttered against him",
+    "The queen pays them for silence"
+   ],
+   "answer": 2,
+   "explain": "Beowulf is even spoken of as a probable successor, yet the friend-lord's honour is carefully kept.",
+   "quote": "Of Hrothgar the gracious (a good king he).",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "In the scop's song, how does Sigemund kill the dragon?",
+   "choices": [
+    "With Fitela holding its tail",
+    "By grappling it with his hands",
+    "With a giant-sword found in its hoard",
+    "Unaided, without Fitela, he forces his weapon through the marvellous dragon so it stands in the wall, beneath a hoar-grey stone"
+   ],
+   "answer": 3,
+   "explain": "The atheling's son adventured the perilous project alone and loaded his vessel with the ring-hoard.",
+   "quote": "The perilous project; not present was Fitela,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Who is Fitela in relation to Sigemund?",
+   "choices": [
+    "His nephew — uncle to nephew, each ever devoted to the other in every contention",
+    "His son and heir",
+    "His brother and rival",
+    "His lord and ring-giver"
+   ],
+   "answer": 0,
+   "explain": "Their paired ventures and feud are things the children of men knew but little of.",
+   "quote": "Uncle to nephew, as in every contention",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Why is Heremod introduced after Sigemund?",
+   "choices": [
+    "He was Sigemund's dragon in human form",
+    "As contrast: his hero-strength failed, he was delivered to venomous haters and became an ever-great burden to his people",
+    "He ruled the Geats after Beowulf",
+    "He built Heorot before Hrothgar"
+   ],
+   "answer": 1,
+   "explain": "Wise men deplored the journey of a hoped-for helper who brought his athelings sorrow instead.",
+   "quote": "To all the athelings, an ever-great burden;",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "How is Beowulf placed against Heremod at the song's end?",
+   "choices": [
+    "Beowulf is warned he will become Heremod",
+    "Beowulf claims Heremod's kingdom",
+    "Beowulf became far more beloved to kindreds and races, Higelac's kinsman dearer to his friends",
+    "Beowulf is Heremod's descendant"
+   ],
+   "answer": 2,
+   "explain": "The comparison flatters the living hero by the failed king's shadow.",
+   "quote": "He to all men became then far more beloved,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Who comes to Heorot at morning's end to see the wonder?",
+   "choices": [
+    "Only the coast-guard and his vassals",
+    "Higelac arriving by ship",
+    "Unferth alone, in silence",
+    "Hrothgar himself from his wife-bower, glorious with unnumbered troopers, and the queen with her maidens"
+   ],
+   "answer": 3,
+   "explain": "The liegelord treads the mead-ways to the beautiful building where the hand hangs.",
+   "quote": "From his wife-bower wending, warden of treasures,",
+   "anchor": "Fitts XIII – XIV",
+   "part": 5
+  },
+  {
+   "q": "Why does Hrothgar say Beowulf's mother may thank God?",
+   "choices": [
+    "If she still lives, the long-ruling Lord was lavish to her in the birth of such a bairn",
+    "She sent Beowulf to Denmark herself",
+    "She is present in Heorot",
+    "She prayed at the idol shrines"
+   ],
+   "answer": 0,
+   "explain": "Through God's might a doughty retainer has done what all their excellent wisdom failed to perform.",
+   "quote": "What woman soever in all of the nations",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "What new relationship does Hrothgar offer Beowulf?",
+   "choices": [
+    "Brotherhood in arms only",
+    "He will love him in spirit as a bairn of his body, and Beowulf must bear well the new kinship",
+    "A place as a hall-thane",
+    "Marriage into the Scylding line at once"
+   ],
+   "answer": 1,
+   "explain": "Adoption formalises gratitude: no lack of earth-joys Hrothgar can give shall befall him.",
+   "quote": "As bairn of my body; bear well henceforward",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "Why, in Beowulf's reply, did Grendel escape alive from Heorot?",
+   "choices": [
+    "Beowulf spared him from pity",
+    "The Geats' swords broke",
+    "God did not will Beowulf to keep him from going; the foeman was too swift, though he left hand and arm behind",
+    "He slipped on the bloody floor"
+   ],
+   "answer": 2,
+   "explain": "Beowulf would rather Hrothgar could have seen the creature bound on a murder-bed, but providence limited the grapple.",
+   "quote": "Since God did not will it, to keep him from going,",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "What does Beowulf say awaits Grendel now?",
+   "choices": [
+    "A second fight in the mere",
+    "Pardon if he pays a fee",
+    "A place among the giants again",
+    "Sorrow holds him in baleful bonds to wait for the mighty tribunal, where the God of glory gives him his earnings"
+   ],
+   "answer": 3,
+   "explain": "The hated destroyer lives no longer in joy, lashed for his evils until judgment.",
+   "quote": "The man shall wait for the mighty tribunal,",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "Why is Unferth silent now?",
+   "choices": [
+    "Beowulf's deeds speak louder: the princes behold the hanging hand, each finger-nail like strong steel, the heathen's hand-spur",
+    "Hrothgar has banished him",
+    "He is asleep after the feast",
+    "He has lost his voice from drink"
+   ],
+   "answer": 0,
+   "explain": "The son of old Ecglaf keeps silent from boasting since the claw is before everyone's eyes.",
+   "quote": "Then the soldier kept silent, son of old Ecglaf,",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "What state is Heorot in when it is decorated for the banquet?",
+   "choices": [
+    "Completely destroyed by fire",
+    "Broken to pieces inside, its hinges torn off — only the roof is whole and uninjured",
+    "Unharmed, as if nothing happened",
+    "Rebuilt entirely in stone"
+   ],
+   "answer": 1,
+   "explain": "Gold-flashing webs sparkle on the walls of a building the horrible creature fled from hopeless of living.",
+   "quote": "Its hinges torn off: only the roof was",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "Which gifts does Hrothgar first offer Beowulf?",
+   "choices": [
+    "Eight horses and nothing else",
+    "A necklace and two arm-jewels",
+    "A golden standard as victory-reward, an embossed banner, burnie and helmet, and a song-famous weapon borne before him",
+    "A ship laden with gold"
+   ],
+   "answer": 2,
+   "explain": "Four bright jewels with gold-work — friendlier presentation on the ale-bench was never heard of.",
+   "quote": "Four bright jewels with gold-work embellished.",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "Why is the helmet given to Beowulf specially guarded?",
+   "choices": [
+    "It belonged to Scyld himself",
+    "It is made wholly of gold",
+    "It makes the wearer invisible",
+    "A head-guarder braided with wires and bosses stands outside it so battle-hardened swords may fail to harm the hero"
+   ],
+   "answer": 3,
+   "explain": "The helmet's craft anticipates the foe-encounters its wearer will proceed to.",
+   "quote": "Braided with wires, with bosses was furnished,",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "How many horses does Hrothgar command to be led into the hall?",
+   "choices": [
+    "Eight steeds with gold-plated bridles, one bearing an art-broidered, jewelled saddle",
+    "Four horses",
+    "Twelve horses",
+    "Three horses"
+   ],
+   "answer": 0,
+   "explain": "That saddle was the sovereign's seat when Healfdene's son took part in the play of edges.",
+   "quote": "Commanded that eight steeds with bridles",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "What does Hrothgar grant Beowulf power over, with the horses?",
+   "choices": [
+    "The Danish fleet",
+    "Both war-steeds and weapons, bidding him well to enjoy them",
+    "Heorot and its hoard forever",
+    "The coast-guard and its wardens"
+   ],
+   "answer": 1,
+   "explain": "So manly a requital for war-storms, the poem says, none condemns who tells truth with full justice.",
+   "quote": "power over both,",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "Why does the poet pause over Hrothgar and Hrothulf at the feast?",
+   "choices": [
+    "Hrothulf has just challenged Hrothgar",
+    "Their feud has just been settled by Beowulf",
+    "Heorot is filled with friendly ones, and the Folk-Scyldings now practise no falsehood or treachery",
+    "They are dividing the kingdom"
+   ],
+   "answer": 2,
+   "explain": "The note of present peace — uncle and nephew at one — quietly foreshadows that it will not always hold.",
+   "quote": "Hrothgar and Hrothulf. Heorot then inside",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "What does Beowulf not need to do when he drinks the cup amid these gifts?",
+   "choices": [
+    "Thank Hrothgar aloud",
+    "Refuse the helmet",
+    "Swear a new oath",
+    "Blush for the treasure-bestowing in battle-men's presence"
+   ],
+   "answer": 3,
+   "explain": "The gifts are honour publicly earned, not charity to be ashamed of.",
+   "quote": "He needed not blush for in battle-men's presence.",
+   "anchor": "Fitts XV – XVI",
+   "part": 6
+  },
+  {
+   "q": "What does Hrothgar give each of Beowulf's companions?",
+   "choices": [
+    "A costly gift-token and heirloom on the mead-bench",
+    "A horse and a saddle each",
+    "A promise of land in Denmark",
+    "Nothing — Beowulf alone is rewarded"
+   ],
+   "answer": 0,
+   "explain": "The atheling of earlmen rewards the whole band who went the ways of the waters with Beowulf.",
+   "quote": "A costly gift-token gave on the mead-bench,",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "What order is given about the warrior Grendel killed?",
+   "choices": [
+    "His body is to be sent to Geatland",
+    "He is to be paid for in gold, as Grendel would have slaughtered more had God and the hero's mood not averted fate",
+    "His name is never to be spoken",
+    "His sword is to be thrown in the mere"
+   ],
+   "answer": 1,
+   "explain": "Wergild for the slain man extends the settlement logic even to a monster's victim.",
+   "quote": "With gold should be paid for, whom Grendel had erstwhile",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "In the Finn lay, who is Hnaef?",
+   "choices": [
+    "Finn's son and heir",
+    "A Frisian king treacherously slain",
+    "The Half-Danish hero of the Scyldings, fated to perish on the field of the Frisians",
+    "Hildeburg's father"
+   ],
+   "answer": 2,
+   "explain": "Hnaef is treacherously attacked while staying at Finn's castle, opening the lay's feud.",
+   "quote": "The Half-Danish hero, Hnaef of the Scyldings,",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "Why does Hildeburg suffer doubly in the fight?",
+   "choices": [
+    "She caused the attack by a taunt",
+    "She is wounded in the hall herself",
+    "She must choose which side to feed",
+    "Blameless herself, she is shorn of her darlings — bairns and brothers both — wounded with the war-spear"
+   ],
+   "answer": 3,
+   "explain": "Wife of Finn and kinswoman of Hnaef, the daughter of Hoce laments not causelessly.",
+   "quote": "Of bairns and brothers: they bent to their fate",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "Why does Finn offer Hengest a compact?",
+   "choices": [
+    "War has taken all but a handful of his henchmen, so he cannot offer resistance to Hengest's onset",
+    "He fears Hrothgar will invade",
+    "He wants Hengest as his heir",
+    "His hall has burned down"
+   ],
+   "answer": 0,
+   "explain": "The wretched remnant cannot be rescued in war from the atheling's earl, so conditions are offered instead.",
+   "quote": "That he nowise was able to offer resistance",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "What are the compact's chief terms?",
+   "choices": [
+    "Finn pays a single chest of gold and disbands",
+    "A second hall and high-seat shared with the Jutemen's sons, equal gifts day by day, a solemn oath, and no taunting reference to old grudges",
+    "Hengest marries Hildeburg at once",
+    "The Danes leave Friesland that night"
+   ],
+   "answer": 1,
+   "explain": "Finn swears with no thought of revoking, his witan advising, that the agreement no one shall weaken by words or works.",
+   "quote": "A fast-binding compact; Finn unto Hengest",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "What does Hildeburg bid at Hnaef's pyre?",
+   "choices": [
+    "That Finn be burned beside him",
+    "That the treasure be buried with him",
+    "That the bairn of her own bosom be borne to the fire and burned with Hnaef",
+    "That Hengest sing the lament"
+   ],
+   "answer": 2,
+   "explain": "The blood-gory burnie and gilded boar are seen at the pyre as the woe-stricken woman laments in measures.",
+   "quote": "The bairn of her bosom to bear to the fire,",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "Why does Hengest stay with Finn through the winter?",
+   "choices": [
+    "He has sworn never to leave",
+    "He hopes Finn will adopt him",
+    "His men refuse to sail home",
+    "He cannot drive the ring-stemmed vessel over the waters; winter's ice-bonds close up the currents"
+   ],
+   "answer": 3,
+   "explain": "Unsundered with Finn, he thinks of fatherland while the wave-deeps fight with the wind.",
+   "quote": "winter in ice-bonds",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "What does Hengest brood on as winter passes?",
+   "choices": [
+    "Grewsomest vengeance — accomplishing onset-of-anger and remembering the bairns of the Jutemen",
+    "Escaping alone by night",
+    "Claiming Finn's kingdom peacefully",
+    "Building a new hall in Friesland"
+   ],
+   "answer": 0,
+   "explain": "Vengeance outranks even oversea journeys home in the guest's thoughts.",
+   "quote": "on grewsomest vengeance",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "Who finally renew the fight in Finn's hall?",
+   "choices": [
+    "Hildeburg, urging her sons",
+    "Guthlaf and Oslaf, who mournfully mention the mere-journey and half-blame Finn for their sorrows",
+    "Hun, giving the sword Lafing to Finn",
+    "Hnaef's ghost, in a dream"
+   ],
+   "answer": 1,
+   "explain": "Hun's gift of Lafing precedes it, but the grewsome grapple is stirred when the two heroes speak.",
+   "quote": "When the grewsome grapple Guthlaf and Oslaf",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "How does the Finn episode end?",
+   "choices": [
+    "Hengest rules Friesland jointly with Finn",
+    "The compact holds and all feast together",
+    "Finn is slaughtered with his comrades, the queen made prisoner, and Finn's treasures borne to the Scyldings' vessels for Daneland",
+    "Hildeburg persuades both sides to disarm"
+   ],
+   "answer": 2,
+   "explain": "The excellent woman is ferried over the sea to her own land-folk, closing the lay.",
+   "quote": "and Finn too was slaughtered,",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "In Wealhtheow's speech after the lay, what does she trust Hrothulf to do?",
+   "choices": [
+    "Abdicate in favour of Beowulf",
+    "Avenge Finn on the Danes",
+    "Give Heorot to the Geats",
+    "If Hrothgar ends his earth-joys earlier, Hrothulf will honour and care for the young troopers and repay the favour shown him as an infant"
+   ],
+   "answer": 3,
+   "explain": "Her confidence in the nephew, spoken before uncle and nephew at peace, carries the poem's quiet warning.",
+   "quote": "I know good Hrothulf, that the noble young troopers",
+   "anchor": "Fitts XVII – XVIII",
+   "part": 7
+  },
+  {
+   "q": "To what famous jewel is Wealhtheow's collar compared?",
+   "choices": [
+    "The Brosingmen's necklace, which Hama bore away from Eormenric's bright city, fleeing his cunning",
+    "The necklace Hygd gave to Offa",
+    "Scyld's gold-fashioned standard",
+    "The collar of the Waegmundings"
+   ],
+   "answer": 0,
+   "explain": "No hero under the welkin, the poet says, received a more splendid collar than Beowulf's.",
+   "quote": "Since Hama off bore the Brosingmen's necklace,",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Who last had this collar before Beowulf, and how did he lose it?",
+   "choices": [
+    "Hrethel, who gave it to Heardred",
+    "Geatish Higelac, who fell beneath his target in the Frisian fight; Frankmen then took mail-shirt and collar from the king's corpse",
+    "Heregar, who refused it to his son",
+    "Offa, who gave it to Thrytho"
+   ],
+   "answer": 1,
+   "explain": "Higelac bare the ornaments over the currents when for deeds of daring he endured hate from the Frisians.",
+   "quote": "Grandson of Swerting, last had this jewel",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "What does Wealhtheow ask Beowulf to do for her sons?",
+   "choices": [
+    "Take them back to Geatland as hostages",
+    "Give them the collar in turn",
+    "Enjoy the collar in safety, prosper, show himself sturdy, and be mild with instruction to these liegemen — kind to her son",
+    "Swear to make Hrethric king by force"
+   ],
+   "answer": 2,
+   "explain": "Her gift binds the hero to the young princes seated by him, Hrethric and Hrothmund.",
+   "quote": "Be kind to my son, thou",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Why does Wealhtheow say Beowulf's honour will be wide?",
+   "choices": [
+    "Hrothgar has adopted him publicly",
+    "The collar is known in every land",
+    "He will marry a Danish princess",
+    "Earthmen shall honour him far and near forever, even as widely as the ocean surrounds the blustering bluffs"
+   ],
+   "answer": 3,
+   "explain": "The collar speech turns gift into fame: prosperity while he lives, and jewels never failing him.",
+   "quote": "Even so widely as ocean surroundeth",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "What do the warriors do with their gear when they sleep in Heorot that night?",
+   "choices": [
+    "They place bright battle-shields by their heads, with battle-high helmet, ring-mail burnie and mighty war-spear on the ale-bench",
+    "They stack everything at the door",
+    "They send it back to the ships",
+    "They bury it under the benches"
+   ],
+   "answer": 0,
+   "explain": "It was that people's wont to keep constantly equipped for battle, at home or marching.",
+   "quote": "Their battle-shields placed they,",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Why is one thane in the hall specially marked by the poet?",
+   "choices": [
+    "He is a spy for Grendel's mother",
+    "He is doomed unto death as he bows down to his slumber after beer",
+    "He has boasted loudest that day",
+    "He alone refuses to sleep armed"
+   ],
+   "answer": 1,
+   "explain": "Weird, which they know not, is already moving toward the hall as Hrothgar departs.",
+   "quote": "Doomed unto death, down to his slumber",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Why does Grendel's mother come to Heorot?",
+   "choices": [
+    "To reclaim treasure Grendel stole",
+    "To challenge Hrothgar to single combat",
+    "An avenger outlived Grendel: his devil-shaped mother, her woe ever minded, is anxious for vengeance for her son's death",
+    "To bury Grendel under the hall"
+   ],
+   "answer": 2,
+   "explain": "Kin-vengeance drives her mournful mission from the horrible waters she inhabits.",
+   "quote": "Her mournful mission, mindful of vengeance",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "How is her strength compared with a warrior's?",
+   "choices": [
+    "She is twice as strong as Grendel",
+    "She equals thirty warriors",
+    "No comparison is possible",
+    "The fear she causes is less by as much as a maiden's war-strength is reckoned less than a warrior's with his hammered blade"
+   ],
+   "answer": 3,
+   "explain": "Yet less terror does not mean safety, as the hall immediately learns.",
+   "quote": "By even so much as the vigor of maidens,",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Whom does she seize before fleeing?",
+   "choices": [
+    "Hrothgar's liefest hero in rank of retainer, a mighty, broadly-famed shield-warrior murdered at slumber — Aeschere",
+    "Beowulf, sleeping among the Geats",
+    "Unferth, at Hrothgar's feet",
+    "A nameless Danish boy"
+   ],
+   "answer": 0,
+   "explain": "She grapples the atheling fast and firmly as she hies fenward.",
+   "quote": "Soon she had grappled one of the athelings",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "What else does she grasp in the hall?",
+   "choices": [
+    "Beowulf's helmet and burnie",
+    "The famous hand — Grendel's hand in its gore — renewing grief in homes and houses",
+    "Hrothgar's golden standard",
+    "The Brosingmen's necklace"
+   ],
+   "answer": 1,
+   "explain": "Recovering her son's trophy makes the barter of friends' lives no happy arrangement for either quarter.",
+   "quote": "The hand that was famous",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Why was Beowulf not in the hall to stop her?",
+   "choices": [
+    "He had gone back to his ship",
+    "He was feasting with Hygd's kin",
+    "Another apartment had been devoted to the glory-decked Geatman when gold was distributed",
+    "He refused a second night-watch"
+   ],
+   "answer": 2,
+   "explain": "His absence, a mark of honour, leaves Heorot exposed that night.",
+   "quote": "Beowulf was absent,",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "What does Beowulf ask Hrothgar when he is brought at dawn?",
+   "choices": [
+    "For more gold before he will help",
+    "Why Aeschere was left unguarded",
+    "Permission to sail home at once",
+    "Whether the night had fully refreshed him, as he would fain have it"
+   ],
+   "answer": 3,
+   "explain": "The courteous question, from a hero who does not yet know the night's news, sharpens Hrothgar's grief.",
+   "quote": "asked if the night had",
+   "anchor": "Fitts XIX – XX",
+   "part": 8
+  },
+  {
+   "q": "Who was Aeschere to Hrothgar?",
+   "choices": [
+    "His true-hearted counsellor and trusty adviser, his shoulder-companion when heads were protected in battle",
+    "His youngest son",
+    "His coast-guard commander",
+    "A Geatish guest in Heorot"
+   ],
+   "answer": 0,
+   "explain": "Yrmenlaf's older brother was, in Hrothgar's words, what such an earl should ever be.",
+   "quote": "My true-hearted counsellor, trusty adviser,",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "Why does Hrothgar say the hand is now lifeless that availed them?",
+   "choices": [
+    "Grendel's hand has been burned",
+    "Aeschere, whose hand served every wish they cherished, has been killed by the flickering death-spirit in Heorot",
+    "Beowulf's hand is wounded",
+    "His own hand is palsied with age"
+   ],
+   "answer": 1,
+   "explain": "The line turns on Aeschere's loss, mourned by liegemen who loved the treasure-bestower.",
+   "quote": "the hand is now lifeless",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "What had Hrothgar's land-people reported seeing in the moors?",
+   "choices": [
+    "A dragon guarding a barrow",
+    "Nine nickers in a mere",
+    "A pair of mighty march-striding creatures — one in woman's image, the other, huger than any earthman, in man's guise, called Grendel",
+    "A ship sailing over land"
+   ],
+   "answer": 2,
+   "explain": "They know not their father, whether ill-going spirits were ever borne to them before.",
+   "quote": "A pair of such mighty march-striding creatures,",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "Why will even a hounded deer not enter the mere's forest?",
+   "choices": [
+    "The water is too deep to swim",
+    "Hunters guard every entrance",
+    "Wolves hold the shore against it",
+    "Spurred from afar, the firm-antlered deer yields its life on the shore ere it will venture to cover its head there"
+   ],
+   "answer": 3,
+   "explain": "The uncanny place, with fire-flood seen at night and no man wise enough to know the bottom, repels even desperate beasts.",
+   "quote": "his spirit he yieldeth,",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "What does Hrothgar promise Beowulf for this second feud?",
+   "choices": [
+    "To fee him fully with old-time treasure and well-twisted jewels, as he did before, if he comes away alive",
+    "Half his kingdom at once",
+    "His daughter Freawaru's hand",
+    "Command of the Danes in war"
+   ],
+   "answer": 0,
+   "explain": "Help, Hrothgar says, is now to be gotten from Beowulf and Beowulf only.",
+   "quote": "For the feud I will fully fee thee with money,",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "Why does Beowulf tell the old king not to grieve?",
+   "choices": [
+    "Grief will anger the gods",
+    "It is better for each to avenge his friend than to wail him vehemently; each must abide his end-day, and glory ere death is most fitting",
+    "Aeschere may yet be alive",
+    "The Danes have no time to mourn"
+   ],
+   "answer": 1,
+   "explain": "The maxim frames heroic action: arise, and hasten to look at the footprint of Grendel's kinsman.",
+   "quote": "His friend to avenge than with vehemence wail him;",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "What promise does Beowulf make about the monster's escape?",
+   "choices": [
+    "She will be captured alive for judgment",
+    "She will flee back to Cain's kindred",
+    "She will escape to no place — not earth's embrace, mountainous forest, or depths of the ocean, wherever she wanders",
+    "She will be bought off with treasure"
+   ],
+   "answer": 2,
+   "explain": "Patient endurance from Hrothgar, relentless pursuit from Beowulf: the exchange sets the mere expedition.",
+   "quote": "to his place he'll escape not,",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "What sight on the cliff confirms Aeschere's fate?",
+   "choices": [
+    "His shield floating in the mere",
+    "His horse wandering riderless",
+    "His sword stuck in a stone",
+    "Aeschere's head found on the cliff, while the current below seethes with blood and gore"
+   ],
+   "answer": 3,
+   "explain": "Irksome in spirit to all the Danemen, a sorrow unlittle to each earlman present.",
+   "quote": "when to AEschere's head they",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "What fills the mere waters as they gaze?",
+   "choices": [
+    "Many serpents and wondrous mere-dragons trying the waters, and nickers lying on the nesses' cliffs",
+    "Dead fish from the dragon's fire",
+    "Danish ships searching for Beowulf",
+    "Grendel's kin feasting openly"
+   ],
+   "answer": 0,
+   "explain": "One such beast Beowulf sunders from earth-joys with an arrow from the bowstring.",
+   "quote": "Many a serpent, mere-dragons wondrous",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "Why is Beowulf's corslet stressed as he arms for the dive?",
+   "choices": [
+    "It is Grendel-proof by a charm",
+    "Hand-woven and ample, it must explore the wave-deeps so war and the hating one's grasp cannot peril his safety",
+    "It belonged to Scyld",
+    "It will let him breathe underwater"
+   ],
+   "answer": 1,
+   "explain": "Likewise his jewel-encircled helmet, made by the weapon-smith of old, must mix with the bottoms.",
+   "quote": "Must the wave-deeps explore, that war might be powerless",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "Whose sword does Beowulf carry into the mere, and what is it called?",
+   "choices": [
+    "Naegling, his own ancient sword",
+    "The Brosing sword of Hama",
+    "Hrunting, lent by Hrothgar's spokesman Unferth — old, excellent, iron-bladed, blotted with poison and hardened with gore",
+    "Hrethel's heirloom sword"
+   ],
+   "answer": 2,
+   "explain": "Hrunting never failed in battle any hero who brandished it on terrible journeys — until this one.",
+   "quote": "was Hrunting entitled,",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "Why does the poet contrast Unferth with Beowulf at this moment?",
+   "choices": [
+    "Unferth secretly dulled Hrunting's edge",
+    "Unferth begged to go and was refused",
+    "Unferth had already fought the mother once",
+    "Unferth, drunken with wine when he lent the sword to a bolder hero, did not venture his own life beneath the currents, and there forfeited glory"
+   ],
+   "answer": 3,
+   "explain": "Not so the other, who clad in his corslet has equipped himself for battle.",
+   "quote": "himself did not venture",
+   "anchor": "Fitts XXI – XXII",
+   "part": 9
+  },
+  {
+   "q": "What does Beowulf ask Hrothgar to do if he falls in the mere?",
+   "choices": [
+    "Serve evermore in a father's stead to his faithful thanemen and protect his trusty retainers",
+    "Avenge him on Unferth",
+    "Send his body to Geatland at once",
+    "Give Heorot to Higelac"
+   ],
+   "answer": 0,
+   "explain": "The parting speech turns the adoption bond into obligation toward the Geats left behind.",
+   "quote": "thou wouldst evermore serve me",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "Why must the jewels Hrothgar gave be sent to Higelac if Beowulf dies?",
+   "choices": [
+    "Higelac has demanded them as tax",
+    "So the Geat lord may perceive from the gold that Beowulf found a gem-giver good over-measure, and enjoyed him while able",
+    "Danish jewels cannot stay in Denmark",
+    "They are cursed if kept"
+   ],
+   "answer": 1,
+   "explain": "Treasure carries the report of a lord's generosity across the sea.",
+   "quote": "that a gem-giver found I",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "How does Beowulf enter the water?",
+   "choices": [
+    "He is lowered slowly on ropes",
+    "He waits for Hrothgar's blessing first",
+    "Heroic, he hastens and will not wait for any rejoinder; the wave-current swallows the doughty one",
+    "He sends a thane to test the depth"
+   ],
+   "answer": 2,
+   "explain": "Eagerness for the fray marks the dive as much as the fight that follows.",
+   "quote": "not any rejoinder",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "How long before Beowulf can see the bottom?",
+   "choices": [
+    "A few moments only",
+    "Three days and nights",
+    "Until the ninth hour next day",
+    "A day's-length elapses ere he is able to see the sea at its bottom"
+   ],
+   "answer": 3,
+   "explain": "The depth itself is part of the peril she who kept the currents fifty winters commands.",
+   "quote": "Then a day's-length elapsed ere",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "Why can't Grendel's mother injure Beowulf as she grapples him?",
+   "choices": [
+    "His body is unscathed because the burnie out-guards him; she proves powerless to pierce the locked limb-mail with her fingers",
+    "She is weaker than her son in every way",
+    "The water dulls her claws",
+    "God turns her hands aside visibly"
+   ],
+   "answer": 0,
+   "explain": "She bears the ring-prince homeward instead, where he is powerless for a time to deal with his weapons.",
+   "quote": "the burnie out-guarded,",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "What does Beowulf find in her cavern?",
+   "choices": [
+    "A hoard of gold filling the floor",
+    "A roofed hall where no water harms him and the current's clutch cannot come near, with gleaming fire-light flashing resplendent",
+    "Grendel waiting alive for him",
+    "A dry island in the mere"
+   ],
+   "answer": 1,
+   "explain": "Only there can the fight be joined on something like land.",
+   "quote": "brightness a-gleaming",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "Why does Hrunting fail Beowulf in the cavern?",
+   "choices": [
+    "It breaks against the cavern wall",
+    "It melts in the monster's blood",
+    "The sword will not bite and will not injure her life — the first time the excellent jewel ever failed of its fame",
+    "Unferth had swapped it for a copy"
+   ],
+   "answer": 2,
+   "explain": "Erst it had cloven helmets and fated men's armour; now the folk-prince is straitened by its failure.",
+   "quote": "The sword would not bite, her life would not injure,",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "What does Beowulf do with the carved sword after it fails?",
+   "choices": [
+    "He buries it in the cavern floor",
+    "He throws it into the mere",
+    "He breaks it over his knee",
+    "Angry and mindful of glory, he casts the jewel-covered sword to the earth and hopes in his sturdy hand-grapple"
+   ],
+   "answer": 3,
+   "explain": "So must any act, the poet says, who thinks to gain unending glory in battle and is reckless of living.",
+   "quote": "Cast then his carved-sword covered with jewels",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "How does Grendel's mother nearly kill him?",
+   "choices": [
+    "She requites his throw, the strongest warrior stumbles and falls, and she sits on the hall-guest wielding her wide-bladed war-knife for her only bairn",
+    "She summons mere-beasts to bite him",
+    "She collapses the cavern roof",
+    "She poisons the cavern air"
+   ],
+   "answer": 0,
+   "explain": "Vengeance for her son is the knife's whole purpose in that moment.",
+   "quote": "Then she sat on the hall-guest",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "What saves Beowulf from the knife?",
+   "choices": [
+    "Wiglaf arrives in time",
+    "His woven breast-armour on his shoulder guards his life against sword-point and edges — and holy God awards the victory",
+    "The knife breaks on a stone",
+    "Grendel's body falls on her"
+   ],
+   "answer": 1,
+   "explain": "Without corslet and God's righteous arranging, Ecgtheow's son had fatally journeyed in the ocean's arms.",
+   "quote": "It guarded his life, the entrance defended",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "With what weapon does Beowulf kill Grendel's mother?",
+   "choices": [
+    "Hrunting, recovered from the floor",
+    "His own war-knife from his armour",
+    "An ancient giant-sword seen among the war-gems — choicest of weapons, but larger than any other man could bear to battle",
+    "A spear taken from the wall"
+   ],
+   "answer": 2,
+   "explain": "Grasping the hilt hopeless of living, he smites so the sword grapples her neck and breaks through her bone-joints.",
+   "quote": "An ancient giant-sword, of edges a-doughty,",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "Why does Beowulf cut off dead Grendel's head?",
+   "choices": [
+    "To prove Grendel was really dead to himself",
+    "The head is needed to lift a curse",
+    "Hrothgar demanded it in advance",
+    "As requital for the many assaults on the West-Danes — fifteen sleeping retainers swallowed in Heorot and as many carried away"
+   ],
+   "answer": 3,
+   "explain": "He finds the body life-bereaved on its rest-place, as the Heorot battle had scathed it.",
+   "quote": "Give Grendel requital for the many assaults he",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "What convinces the watchers above that Beowulf is dead?",
+   "choices": [
+    "The surging wave-currents are mightily mingled and the mere-flood is gory; by the ninth hour the Scyldings depart for home",
+    "A sword floats to the surface",
+    "Grendel's mother rises alive",
+    "No bubbles rise for a day"
+   ],
+   "answer": 0,
+   "explain": "Many conclude the mere-wolf has killed him, while the strangers sit soul-sick regarding the sea-waves.",
+   "quote": "the mere-flood was gory:",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "What strange thing happens to the giant-sword?",
+   "choices": [
+    "It turns to gold in his hand",
+    "Touched by the blood, its blade melts entirely like ice when the Father unbinds the frost — so hot and poisonous is the strange-spirit's blood",
+    "It grows too heavy to lift",
+    "It shatters into nine pieces"
+   ],
+   "answer": 1,
+   "explain": "Beowulf takes from the dwelling no more jewels than Grendel's head and the handsome hilt.",
+   "quote": "That it melted entirely, likest to ice when",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "How many men are needed to carry Grendel's head to Heorot?",
+   "choices": [
+    "Two men, easily",
+    "Beowulf alone, in one hand",
+    "Four of them, labouring to carry it on a spear to the high gold-hall",
+    "Eight men with a wain"
+   ],
+   "answer": 2,
+   "explain": "Fourteen valiant Geatmen come going straight to the palace as the head is borne in before earlmen and the lady.",
+   "quote": "Four of them had to carry with labor",
+   "anchor": "Fitts XXIII – XXIV",
+   "part": 10
+  },
+  {
+   "q": "According to Beowulf's report, why did his fight under water nearly end at once?",
+   "choices": [
+    "It had been finished quite nearly had God not defended him; with Hrunting he failed to accomplish anything",
+    "His burnie was torn by mere-beasts",
+    "He lost his way in the dark",
+    "Grendel's mother was aided by Grendel"
+   ],
+   "answer": 0,
+   "explain": "The Wielder willingly gave him to see the heavy old hand-sword hanging on the wall in splendour.",
+   "quote": "Performed, and the fight had been finished quite nearly,",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What promise does Beowulf now make Hrothgar?",
+   "choices": [
+    "The Geats will garrison Heorot forever",
+    "Hrothgar may slumber careless in Heorot with his heroes and thanes, and need not fear end-day for earlmen from that direction as before",
+    "He will return every winter",
+    "No Dane need ever bear arms again"
+   ],
+   "answer": 1,
+   "explain": "The cleansing is complete: the murder of Danemen is avenged as he ought.",
+   "quote": "Thou'lt be able in Heorot careless to slumber",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What is given to Hrothgar after Beowulf's report?",
+   "choices": [
+    "The whole giant-sword, restored",
+    "Grendel's hand, to keep",
+    "The gold-fashioned sword-hilt, old-work of giants, which fell to the Danemen's wielder after the fiends' fall",
+    "Beowulf's own helmet"
+   ],
+   "answer": 2,
+   "explain": "The wonder-smith's labour passes to the best of world-kings where waters encircle.",
+   "quote": "The gray-haired chieftain, the gold-fashioned sword-hilt,",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What is engraved on the hilt Hrothgar regards?",
+   "choices": [
+    "Beowulf's name in runes",
+    "The names of Scyld's sons",
+    "A curse on whoever steals it",
+    "The beginning of an old-time contention — how the flood slew the race of the giants, a people loth to the everlasting Lord"
+   ],
+   "answer": 3,
+   "explain": "In rune letters on the golden clasp it was set forth exactly for whom that finest of irons was first wrought.",
+   "quote": "Beginning was graven: the gurgling currents,",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does Hrothgar contrast Heremod again in his praise of Beowulf?",
+   "choices": [
+    "Heremod grew not to please the Scyldings: he slew his table-companions in anger and gave the Danes no ring-gems after custom",
+    "Heremod was Beowulf's grandfather",
+    "Heremod also slew a mere-woman",
+    "Heremod built the giants' sword"
+   ],
+   "answer": 0,
+   "explain": "Strength raised supreme by heaven curdled into a murderous spirit — the anti-king against whom Beowulf is measured.",
+   "quote": "He slew in anger his table-companions,",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "In Hrothgar's sermon, what happens when the soul's warder sleeps?",
+   "choices": [
+    "The king dreams of his own death",
+    "Arrogance waxes and springs within, the slayer aims in malice with bow and arrow, and the man is bruised beneath his helmet by the bitter-toothed missile",
+    "His thanes desert him at once",
+    "He gives away his whole hoard"
+   ],
+   "answer": 1,
+   "explain": "What he long held seems too small; savagely he hoards and forgets the future's fate.",
+   "quote": "Till arrant arrogance inward pervading,",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What counsel does Hrothgar urge Beowulf to choose?",
+   "choices": [
+    "To seize the Danish kingdom now",
+    "To hoard his treasure against old age",
+    "The better part — counsels eternal: beware of arrogance, world-famous champion, for life-vigour lasts but a little while",
+    "To fight a new monster every year"
+   ],
+   "answer": 2,
+   "explain": "Illness, sword-edge, fire, wave, spear-flight, age or darkening eyes will early part him from strength.",
+   "quote": "Beware of arrogance, world-famous champion!",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "How long does Hrothgar say he ruled the Danes?",
+   "choices": [
+    "Twelve winters only",
+    "Twenty-five winters",
+    "Until Grendel came, ten years",
+    "A half-century under heaven, helping them in struggles against many races with ash-wood and edges, unmolested by enemies"
+   ],
+   "answer": 3,
+   "explain": "Then offsetting change came to his manor: grief after joyance, when Grendel became his constant visitor.",
+   "quote": "So the Danes a half-century",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "Why does Hrothgar thank God at the sermon's end?",
+   "choices": [
+    "He has gained in his lifetime, after long-lasting sorrow, to look with his own eyes on the gory head",
+    "Beowulf has accepted adoption",
+    "The hilt has been returned to him",
+    "His sons have come of age"
+   ],
+   "answer": 0,
+   "explain": "Sight of the head closes the sorrow before he bids Beowulf go to the bench and feast.",
+   "quote": "to look on the gory",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What does Beowulf do with Hrunting before leaving Denmark?",
+   "choices": [
+    "He keeps it as part of his reward",
+    "He bids Unferth's offspring bear it back, thanks him for the loan, calls the blade good, mighty and a war-friend, and does not chide it with words",
+    "He throws it into the mere",
+    "He gives it to Hrothgar"
+   ],
+   "answer": 1,
+   "explain": "After Hrunting's failure, the courtesy is pointed: that was a brave-mooded hero.",
+   "quote": "He him thanked for the gift, saying good he accounted",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "Why is Beowulf glad to rest that night?",
+   "choices": [
+    "He is wounded by the war-knife",
+    "He fears another night attack",
+    "The doughty champion, fagged from his faring, hankers greatly to rest and is led out by an earlman who regards a liegeman's needs",
+    "The raven has foretold a storm"
+   ],
+   "answer": 2,
+   "explain": "The big-hearted hero slumbers in the gilded building till the sable raven blithely forebodes heaven's beacon.",
+   "quote": "The champion doughty, greatly, to rest him:",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What marks the morning after the sermon-feast?",
+   "choices": [
+    "A new monster track is found",
+    "Hrothgar announces his abdication",
+    "The Geats' ship has drifted away",
+    "The bright sun comes over the bottoms, warriors hasten, and the farer looks to go again to his people and his vessel"
+   ],
+   "answer": 3,
+   "explain": "Departure, not another danger, drives the close of the Danish episode.",
+   "quote": "Then the bright-shining sun o'er the bottoms came going;",
+   "anchor": "Fitts XXV – XXVI",
+   "part": 11
+  },
+  {
+   "q": "What does Beowulf promise Hrothgar at parting?",
+   "choices": [
+    "Readiness for combat at once if neighbours ever alarm him with terror as haters did whilom — he will bring henchmen by thousands for help",
+    "A yearly tribute of Geatish gold",
+    "To send Higelac to Denmark in his place",
+    "Never to speak of Grendel again"
+   ],
+   "answer": 0,
+   "explain": "The offer extends the single visit into a standing alliance of hand-strength.",
+   "quote": "For help unto heroes henchmen by thousands.",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "Why is Beowulf confident Higelac will support such aid?",
+   "choices": [
+    "Higelac owes Hrothgar a feud-fee",
+    "Though young, Higelac will permit him by words and works fully to furnish forces and bear his lance to relieve Hrothgar",
+    "Higelac fears the Danes",
+    "Higelac has already sent ships"
+   ],
+   "answer": 1,
+   "explain": "He adds that Hrethric, visiting the Geatish court, would find friends in abundance there.",
+   "quote": "he yet will permit me,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "What does Hrothgar say of Beowulf's speaking?",
+   "choices": [
+    "Beowulf speaks too boldly for his years",
+    "His words are good but his deeds lag",
+    "Never has he heard an earlman thus early in life more clever in speaking — cautious of spirit, mighty of muscle, prudent in mouth-answers",
+    "Only God could understand him"
+   ],
+   "answer": 2,
+   "explain": "All-knowing God, says the king, has given his spirit these words.",
+   "quote": "More clever in speaking: thou'rt cautious of spirit,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "What does Hrothgar predict if Higelac should die by missile, battle or illness?",
+   "choices": [
+    "The Geats will choose Heardred's brother in Sweden",
+    "Denmark will claim the Geatish throne",
+    "Beowulf will refuse any crown",
+    "The Sea-Geats will never find a more fitting folk-lord and gem-ward to choose than Beowulf, if he cares to govern the kingdom"
+   ],
+   "answer": 3,
+   "explain": "The prediction, made at parting, quietly prepares the poem's second half.",
+   "quote": "Find a more fitting folk-lord to choose them,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "What has Beowulf brought to pass between the two peoples?",
+   "choices": [
+    "Peace shall be common to Geat-folk and Danemen, strife and secret assailings suffered in yore-days suspended, and gift-gems shared over the ocean",
+    "A marriage alliance with Freawaru",
+    "A joint war against the Swedes",
+    "The merging of the two kingdoms"
+   ],
+   "answer": 0,
+   "explain": "The ring-adorned bark shall bring presents and love-gifts over the currents.",
+   "quote": "To both these peoples peace shall be common,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "How many parting jewels does Hrothgar give Beowulf besides the earlier gifts?",
+   "choices": [
+    "Four jewels",
+    "A dozen jewels, bidding him seek his beloved people safely with the presents and return early",
+    "Eight horses' worth",
+    "One jewel only, the collar"
+   ],
+   "answer": 1,
+   "explain": "The warden of earlmen gives still farther at the farewell itself.",
+   "quote": "a dozen of jewels,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "How does Hrothgar take leave of Beowulf physically?",
+   "choices": [
+    "He kneels before Beowulf",
+    "He turns away without speaking",
+    "The noble-born king kisses the distinguished liegeman, clasps his neck, and tears fall from the grey-headed man",
+    "He gives him his own crown"
+   ],
+   "answer": 2,
+   "explain": "He expects two things, but rather the second — that they may meet thereafter bold in council — and cannot suppress his emotion.",
+   "quote": "Then the noble-born king kissed the distinguished,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "Why does the poet praise Hrothgar as the Geats depart?",
+   "choices": [
+    "He personally slew Grendel's mother",
+    "He built the finest ship in Denmark",
+    "He never wept before his men",
+    "He was a folk-king everyway blameless in his liberal giving, till age debarred him the joys of his might"
+   ],
+   "answer": 3,
+   "explain": "Giving liberally is named the true proof of kingship as his present is frequently referred to on the road.",
+   "quote": "Was frequently referred to: a folk-king indeed that",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "What does Beowulf give the boat-ward on embarking?",
+   "choices": [
+    "A gold-bound brand, so the guard is afterwards honoured more highly on the ale-bench as the heirloom's owner",
+    "The collar Wealhtheow gave him",
+    "A dozen of Hrothgar's jewels",
+    "His own helmet"
+   ],
+   "answer": 0,
+   "explain": "Even the coast-guard who first challenged them is folded into the gift-economy.",
+   "quote": "To the boat-ward a gold-bound brand he presented,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "Who waits for the Geats on their home shore?",
+   "choices": [
+    "Higelac himself, alone",
+    "The port-ward, ready at the ocean, who long outlooked in the distance at water's-edge waiting for well-loved heroes",
+    "A Swedish raiding party",
+    "No one — the shore is empty"
+   ],
+   "answer": 1,
+   "explain": "He binds the broad-bosomed vessel fast lest the waters injure the winsome ocean-wood.",
+   "quote": "the port-ward was ready,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "How is Queen Hygd characterised on Beowulf's return?",
+   "choices": [
+    "Old, wary and silent",
+    "Famous chiefly for her anger",
+    "Very young, fine-mooded and clever, daughter of Haereth — nowise cringing nor niggard of presents to the Geats",
+    "A widow ruling for her son"
+   ],
+   "answer": 2,
+   "explain": "Though few winters had she dwelt in the borough, her generosity is the point.",
+   "quote": "But she nowise was cringing nor niggard of presents,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "Why is Thrytho set against Hygd?",
+   "choices": [
+    "Thrytho refused to give any gifts at all",
+    "Thrytho murdered Offa in his hall",
+    "Thrytho was Hygd's mother",
+    "Thrytho nursed hot-burning hatred: no hero but her husband dared look at her by day, on pain of death-chains and the sword — no womanly custom for a peace-weaver"
+   ],
+   "answer": 3,
+   "explain": "The contrast measures Hygd's mildness; Thrytho mended only after being given, gold-adorned, to Offa.",
+   "quote": "Thrytho nursed anger, excellent folk-queen,",
+   "anchor": "Fitts XXVII – XXVIII",
+   "part": 12
+  },
+  {
+   "q": "Why was Higelac in agony while Beowulf was in Denmark?",
+   "choices": [
+    "He mused in torture, distrusted the beloved liegeman's journey, and long prayed him not to seek the murderous spirit but let the South-Danes decide on Grendel themselves",
+    "He feared Beowulf would not return his gifts",
+    "He was at war with the Swedes",
+    "He believed Beowulf had drowned"
+   ],
+   "answer": 0,
+   "explain": "His thankfulness to God at seeing Beowulf safe frames the whole homecoming interview.",
+   "quote": "I long time did pray thee",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "Who serves the mead-cups as Beowulf sits by Higelac?",
+   "choices": [
+    "Freawaru, visiting from Denmark",
+    "The daughter of Haereth — Hygd — coursing through the building carrying cups, loving the retainers",
+    "Wealhtheow, come by ship",
+    "A servant girl unnamed"
+   ],
+   "answer": 1,
+   "explain": "Formal salutation between kinsman and kinsman precedes Higelac's eager questioning.",
+   "quote": "Coursed through the building, carrying mead-cups:",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "In Beowulf's retelling, what honour did Wealhtheow show in Heorot?",
+   "choices": [
+    "She armed Beowulf herself",
+    "She sang the Finn lay",
+    "The peace-tie of peoples oft passed through the building, cheered the young troopers, and oft tendered a hero a beautiful ring-band",
+    "She gave him Heorot's keys"
+   ],
+   "answer": 2,
+   "explain": "Hrothgar likewise assigned him a seat with the son of his bosom once his errand was understood.",
+   "quote": "Peace-tie of peoples, oft passed through the building,",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "Who is Freawaru, as Beowulf reports?",
+   "choices": [
+    "Higelac's daughter betrothed to a Dane",
+    "Wealhtheow's maid in Heorot",
+    "A Heathobard princess at the Geatish court",
+    "Hrothgar's daughter, who carried the ale-vessel to the earls and whose faith is plighted to Ingeld, the glad son of Froda"
+   ],
+   "answer": 3,
+   "explain": "The friend of the Scyldings counts the marriage a vantage — part of the quarrels to be paid with the woman.",
+   "quote": "Whom Freaware I heard then hall-sitters title,",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "Why does Beowulf doubt the Freawaru marriage will settle the feud?",
+   "choices": [
+    "Somewhere not rarely, though the bride be charming, the life-taking lance relaxes only for a brief breathing-spell after a ruler has fallen",
+    "Ingeld does not love Freawaru",
+    "Froda still lives and opposes it",
+    "The Heathobards have no hall to receive her"
+   ],
+   "answer": 0,
+   "explain": "Peace-weaving by marriage, in his experience, buys a pause rather than an ending.",
+   "quote": "The life-taking lance relaxeth its fury",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "What will Ingeld see on the Danes when he escorts Freawaru into his hall?",
+   "choices": [
+    "Grendel's hand carried as a banner",
+    "The leavings of elders gleaming on them — hard, ring-bright Heathobard treasure the Danes wielded until they misled their own lives to battle",
+    "Swedish swords taken at Ravenswood",
+    "His own father's unburned corpse"
+   ],
+   "answer": 1,
+   "explain": "Old swords on young enemies' hips are the feud's memory made visible at the feast.",
+   "quote": "There gleam on his person the leavings of elders",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "How does the ancient ash-warrior stir Ingeld's thane?",
+   "choices": [
+    "He offers him gold to forget",
+    "He challenges him to single combat",
+    "He asks if he can know the brand his father bore in his latest adventure, where Danemen slew him, while a murderer's progeny now exults in the jewel he should wholly hold",
+    "He sings of Finn and Hnaef"
+   ],
+   "answer": 2,
+   "explain": "Cruel of spirit, he sounds the youthful thane's bosom and wakens war-grief on every occasion.",
+   "quote": "Sadly beginneth sounding the youthful",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "How does Beowulf foresee the Heathobard treaty ending?",
+   "choices": [
+    "With Ingeld ruling Denmark",
+    "With a second, stronger marriage",
+    "With Froda paying a final fee",
+    "The woman's thane sleeps blood-gory, bitten by the bill, for his father's works; oaths on each side are broken and Ingeld's wife-love waxes less warm after sorrow"
+   ],
+   "answer": 3,
+   "explain": "Hence he reckons the Heathobards' favour not faithful and their friendship not fast.",
+   "quote": "Then the oaths of the earlmen on each side are broken,",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "In the retelling, who fell first to Grendel in Heorot?",
+   "choices": [
+    "Hondscio, the girded war-champion, whose well-beloved body Grendel, tooth-weaponed murderer, swallowed all",
+    "Aeschere, Hrothgar's counsellor",
+    "An unnamed soldier only",
+    "Beowulf's henchman with the sword"
+   ],
+   "answer": 0,
+   "explain": "Named only in retrospect, Hondscio gives the anonymous victim of the fight a person and a lord's loss.",
+   "quote": "To Hondscio happened a hopeless contention,",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "What was the wondrous glove Grendel carried, in Beowulf's account?",
+   "choices": [
+    "A glove of iron made by Wayland",
+    "A spacious glove suspended in art-fetters, fashioned entirely from the dragon's skin by the devil's devices, into whose depths he would do victims unsadly",
+    "Beowulf's own gauntlet, stolen",
+    "A bag for carrying gold"
+   ],
+   "answer": 1,
+   "explain": "He could not so do Beowulf, who stood upright in anger.",
+   "quote": "A glove was suspended",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "What did Grendel's mother deny the Danes for Aeschere?",
+   "choices": [
+    "A chance to ransom his body for gold",
+    "Permission to enter the mere",
+    "They were not suffered to consume him with fire or lay the beloved liegeman on the pyre; she had carried the corpse off beneath mountain-brook's flood",
+    "His sword and shield as relics"
+   ],
+   "answer": 2,
+   "explain": "To Hrothgar it was the saddest of pains that ever preyed on the chieftain.",
+   "quote": "She the corpse had offcarried in the clutch of the foeman",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "How does Beowulf end his account of the mere fight?",
+   "choices": [
+    "He grappled her until she fled",
+    "Hrunting at last bit deep",
+    "He burned the cavern with its hoard",
+    "Grendel's fierce mother's head he offhacked in the hall at the bottom with huge-reaching sword-edge, hardly wresting his life from her clutches — he was not doomed then"
+   ],
+   "answer": 3,
+   "explain": "Jewels in quantity from Healfdene's kinsman followed the deed.",
+   "quote": "Head I offhacked in the hall at the bottom",
+   "anchor": "Fitts XXIX – XXX",
+   "part": 13
+  },
+  {
+   "q": "Why does Beowulf hand all Hrothgar's jewels to Higelac?",
+   "choices": [
+    "He had missed no rewards, but the land-prince gave regarding his wishes; still all his affection is Higelac's, his one surviving folk-kin besides a few",
+    "Geatish law requires surrender of foreign gold",
+    "He fears the jewels are cursed",
+    "Higelac demanded an accounting"
+   ],
+   "answer": 0,
+   "explain": "'I'll bring them to thee, atheling of earlmen, offer them gladly' — gift answers gift up the lordship chain.",
+   "quote": "Atheling of earlmen, offer them gladly.",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "What history does Hrothgar bid Beowulf tell Higelac about the armour?",
+   "choices": [
+    "Wayland forged it for Scyld",
+    "King Heregar owned the battle-suit long as Dane-prince, yet wished not to give the mail to his own son Hereward, though he dearly loved him",
+    "It was taken from Grendel's mother",
+    "Heregar stole it from the Frisians"
+   ],
+   "answer": 1,
+   "explain": "The wise-mooded atheling expressly charged him to tell the whole of its history.",
+   "quote": "said King Heregar owned it,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "What follows hard on the jewels into Higelac's hall?",
+   "choices": [
+    "A wain of Danish gold",
+    "Fourteen Geatish horses",
+    "Two braces of stallions of striking resemblance, dappled and yellow — horses and treasures granted to his usance",
+    "The Brosingmen's necklace"
+   ],
+   "answer": 2,
+   "explain": "So a kinsman should bear him: no web of treachery woven for a trusty companion.",
+   "quote": "Two braces of stallions of striking resemblance,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "What does Beowulf give Queen Hygd?",
+   "choices": [
+    "Heregar's armour and banner",
+    "His own gold-bound brand",
+    "A dozen of Hrothgar's jewels",
+    "The wonder-gem necklace Wealhtheow gave him, with a trio of slender, saddle-bright horses; the jewel soon embellishes her bosom"
+   ],
+   "answer": 3,
+   "explain": "Redistributing the queen's gift to his own queen keeps the gift-circuit moving.",
+   "quote": "I am told that to Hygd he proffered the necklace,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "How was Beowulf regarded in his early years at the Geatish court?",
+   "choices": [
+    "Sons of the Geatmen accounted him worthless and the lord was loth to do him much honour at mead-cups; they believed him idle, sluggish, an indolent atheling",
+    "As the obvious heir to the throne",
+    "As a dangerous rival to Heardred",
+    "As a poet and counsellor chiefly"
+   ],
+   "answer": 0,
+   "explain": "Requital came to the honour-blest man for all the cuts he had suffered.",
+   "quote": "They fully believed him idle and sluggish,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "What does Higelac give Beowulf in return?",
+   "choices": [
+    "Heorot's sister-hall in Geatland",
+    "Hrethel's gold-embellished heirloom sword — no richer jewel-weapon among Geats of that era — placed in his keeping, with seven thousands, manor and lordship",
+    "His own crown during his lifetime",
+    "A fleet of war-ships"
+   ],
+   "answer": 1,
+   "explain": "Land was common to both among the people, the second having specially spacious dominions — to the one who was better.",
+   "quote": "In Beowulf's keeping he placed it and gave him",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "How does Beowulf become king of the Geats?",
+   "choices": [
+    "He deposes Heardred on Hygd's advice",
+    "He is elected over Higelac's sons at once",
+    "After Higelac's death, Heardred is murdered with weapons beneath his targets by War-Scylfing heroes, and extensive dominions turn in time to Beowulf's keeping",
+    "Hrothgar leaves him the Geatish crown"
+   ],
+   "answer": 2,
+   "explain": "He fittingly rules them a fifty of winters, a wise, old manor-ward.",
+   "quote": "To Beowulf's keeping",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "How long does Beowulf rule before the dragon appears?",
+   "choices": [
+    "Twelve winters",
+    "Thirty winters",
+    "Seven winters",
+    "A fifty of winters, until a dragon begins on gloom-darkening nights to govern a treasure under a high stone-cliff on a greyish heath"
+   ],
+   "answer": 3,
+   "explain": "The long peace makes the last foe a rupture, not a routine.",
+   "quote": "He fittingly ruled them a fifty of winters",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "How is the dragon's hoard provoked?",
+   "choices": [
+    "Some one of earthmen enters the mountain path unknown to mortals and lays hold ardently of the heathenish hoard",
+    "Beowulf orders the barrow opened",
+    "A Danish thief flees to Geatland",
+    "The dragon steals Geatish gold first"
+   ],
+   "answer": 0,
+   "explain": "The fugitive servant, fleeing hate-blows and seeking shelter, is the thread the next fitts follow.",
+   "quote": "Some one of earthmen entered the mountain,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "What does the last survivor do with his people's treasure?",
+   "choices": [
+    "He melts it into a single cup",
+    "He secretes the dear-valued jewels in a new barrow by the ness-edge, begging Earth to hold the earnings of earlmen since heroes may no more",
+    "He throws it into the sea",
+    "He gives it to the dragon willingly"
+   ],
+   "answer": 1,
+   "explain": "Death had offsnatched all his warriors; the one man who fared longest mourns alone.",
+   "quote": "Hold thou, O Earth, now heroes no more may,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "In the survivor's lament, what has vanished with his heroes?",
+   "choices": [
+    "Only the swords and helmets",
+    "The ships at the shore",
+    "Harp-joy and glee-wood rapture, the falcon swooping through the building, the swift charger grinding the gravel — all scattered by grievous destruction",
+    "The mead and the benches"
+   ],
+   "answer": 2,
+   "explain": "Helmet and burnie moulder with their lord; ring-cleansers slumber who once made visors ready.",
+   "quote": "harp-joy is vanished,",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "How long does the dragon hold the hoard before the theft?",
+   "choices": [
+    "A thousand winters",
+    "Fifty winters",
+    "One winter only",
+    "Three-hundred winters the waster of peoples holds that excellent hoard-hall on earth, till the earlman angers him bitterly with the beat-plated beaker"
+   ],
+   "answer": 3,
+   "explain": "The stolen cup, borne to a chieftain to beg remission, discovers the hoard and renews strife.",
+   "quote": "So three-hundred winters the waster of peoples",
+   "anchor": "Fitts XXXI – XXXII",
+   "part": 14
+  },
+  {
+   "q": "What does the dragon do in revenge for the stolen cup?",
+   "choices": [
+    "He vomits forth fire and burns the great manor; the hateful air-goer is willing to leave nothing living there, circling the folk with brand and burning",
+    "He floods the Geatish lowlands",
+    "He carries off Beowulf's cattle",
+    "He demands a yearly cup of gold"
+   ],
+   "answer": 0,
+   "explain": "By daylight he returns to the well-hidden cavern, trusting in the barrow and his war-might — the weening deceives him.",
+   "quote": "The stranger began then to vomit forth fire,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "What news grieves Beowulf most deeply?",
+   "choices": [
+    "That the thief has escaped overseas",
+    "That his own native homestead, the best of buildings, gift-seat of the Geatmen, is burning and melting",
+    "That his sword has been stolen",
+    "That the Swedes have invaded"
+   ],
+   "answer": 1,
+   "explain": "The greatest of sorrows to the good-mooded hero's spirit sets the last expedition in motion.",
+   "quote": "that his own native homestead,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Why does Beowulf fear he has angered God?",
+   "choices": [
+    "He broke his oath to Hrothgar",
+    "He kept the dragon's cup",
+    "He weens that, wielding his kingdom against the ancient commandments, he has bitterly angered the everlasting Lord — a lorn meditation nowise his custom",
+    "He failed to avenge Heardred"
+   ],
+   "answer": 2,
+   "explain": "Self-accusation, unusual for him, measures the blow of his people's wasting.",
+   "quote": "he had bitterly angered",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Why does Beowulf order a shield wholly of iron?",
+   "choices": [
+    "Iron is lighter for an old man",
+    "His wooden shield was burned in the hall",
+    "Wayland's armour requires iron",
+    "He fully knows wood from the forest is helpless to aid him as a shield against fire"
+   ],
+   "answer": 3,
+   "explain": "The excellent war-shield is made by the warmen's defender's own order, knowing his earth-days are limited.",
+   "quote": "Wholly of iron: fully he knew then",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Why does Beowulf disdain to seek the dragon with a war-band?",
+   "choices": [
+    "He feels no fear of the foeman's assaults and counts the dragon's might for little, having dared a heap of hostility and hazards before",
+    "His army has deserted him",
+    "The barrow path fits only one man",
+    "He wants the hoard for himself alone"
+   ],
+   "answer": 0,
+   "explain": "The ring-prince who cleansed Hrothgar's palace will not now bring an extensive army against the air-going ranger.",
+   "quote": "Then the ring-prince disdained to seek with a war-band,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "What feat followed Higelac's death in Frisia, in this retrospect?",
+   "choices": [
+    "He carried Higelac's body home by ship",
+    "Beowulf came on self-help relying, swimming the waters bearing on his arm, lone-going, thirty outfits of armour when he mounted the ocean",
+    "He slew the Frankish king in single fight",
+    "He hid in a forest until rescue came"
+   ],
+   "answer": 1,
+   "explain": "The Hetwars had no need to boast of their fighting afoot against him; not many returned home.",
+   "quote": "He bare on his arm, lone-going, thirty",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Why did Hygd offer Beowulf treasure and kingdom after Higelac's death?",
+   "choices": [
+    "Heardred had refused the crown",
+    "Beowulf was the eldest kinsman",
+    "She did not trust her son Heardred to keep the kingdom devised him against alien races",
+    "The Swedes demanded a strong king"
+   ],
+   "answer": 2,
+   "explain": "Rings and dominion were tendered — and refused in the form she offered.",
+   "quote": "her son she not trusted,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "How does Beowulf instead treat Heardred?",
+   "choices": [
+    "He serves as Heardred's cup-bearer in exile",
+    "He divides the kingdom with him",
+    "He sends him to Hrothgar's court",
+    "He will not be persuaded to act as suzerain to Heardred or govern the kingdom, but sustains him with friendly counsel and honour until he grows older and wields the Weders"
+   ],
+   "answer": 3,
+   "explain": "Loyalty to the young king, not ambition, defines his regency in all but name.",
+   "quote": "Yet with friendly counsel in the folk he sustained him,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Whom does Beowulf later help against the Swedes?",
+   "choices": [
+    "Eadgils the wretched, Ohthere's son: with war-troop, warriors and weapons over the currents he avenges him and takes the Swedish king's life",
+    "Eanmund, against his own brother",
+    "Onela, against Eadgils",
+    "Higelac's son Heardred, against Ongentheow"
+   ],
+   "answer": 0,
+   "explain": "He planned requital for the folk-leader's ruin in days thereafter, becoming Eadgils' enemy-turned-avenger of Onela.",
+   "quote": "to Eadgils the wretched",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "How many companions go with Beowulf toward the dragon, and who guides them?",
+   "choices": [
+    "Fourteen companions, guided by Wiglaf",
+    "Eleven companions go, and the informer who brought the gem-vessel — thirteenth of the heroes, captive and wretched — must unwillingly point out the cavern",
+    "Seven companions, guided by the thief's lord",
+    "Thirty companions, with no guide"
+   ],
+   "answer": 1,
+   "explain": "Inquiring, he had found how the feud arose; the cup-bearer of the disaster leads the way sad-mooded.",
+   "quote": "That in the throng was thirteenth of heroes,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "At what age was Beowulf taken into Hrethel's keeping?",
+   "choices": [
+    "Three winters old",
+    "Twelve winters old",
+    "Seven winters old, taken at his father's hands; Hrethel gave him treasure and feasting and remembered their kinship",
+    "Newly born, like Scyld's son"
+   ],
+   "answer": 2,
+   "explain": "He was never less dear in the boroughs than Hrethel's own bairns, Herebald, Haethcyn and Higelac.",
+   "quote": "I was seven-winters old when the jewel-prince took me,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Why could no fee compound for Herebald's death?",
+   "choices": [
+    "Herebald was a king, beyond price",
+    "Haethcyn refused to pay",
+    "The killer was never identified",
+    "Haethcyn shot his sheltering chieftain and kinsman with an arrow from the horn-bow, erring in aim — one brother the other, a feeless fight finished in malice of fate"
+   ],
+   "answer": 3,
+   "explain": "Sad to Hrethel's spirit, the folk-prince had to part from existence with vengeance untaken — kin cannot feud with kin.",
+   "quote": "'Twas a feeless fight, finished in malice,",
+   "anchor": "Fitts XXXIII – XXXIV",
+   "part": 15
+  },
+  {
+   "q": "Why could Hrethel not avenge Herebald?",
+   "choices": [
+    "He was unable to follow the warrior — his own son Haethcyn — with hatred and dire deeds, though he held him not dear; pressed by the pang, he gave up glee and elected God-light",
+    "Haethcyn fled to the Swedes at once",
+    "The Geats forbade a father's vengeance",
+    "Herebald was avenged by Higelac"
+   ],
+   "answer": 0,
+   "explain": "He left land and fortress to his sons, as a rich man does, when he departed from life.",
+   "quote": "He was unable to follow the warrior with hatred,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "What follows Hrethel's death between Swedes and Geats?",
+   "choices": [
+    "A lasting peace sealed by marriage",
+    "Crime and hostility over wide water, burdensome hatred, as Ongentheow's offspring wish not to hold peace oversea and work cruel massacre round Hreosna-beorh",
+    "Joint war against the Franks",
+    "The Geats abandon the coast"
+   ],
+   "answer": 1,
+   "explain": "Beowulf's kinsmen avenge the feud and fury, though one pays with forfeit of life-joys.",
+   "quote": "Then was crime and hostility 'twixt Swedes and Geatmen,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "Who falls in that Swedish war, and who kills Ongentheow?",
+   "choices": [
+    "Higelac falls, killed by Ongentheow himself",
+    "Ongentheow escapes to his fastness",
+    "Haethcyn, lord of the Geatmen, falls; at morning one brother avenges the other when Eofor's blow fells the hoary-haired Scylfing, whose hand refuses not the death-blow in return",
+    "Eofor is killed by Ongentheow's first blow"
+   ],
+   "answer": 2,
+   "explain": "The helmet crashes as the sword-smitten king falls at Ravenswood's feud.",
+   "quote": "Fatal to Haethcyn, lord of the Geatmen.",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "How did Beowulf repay Hrethel's gifts, by his own account?",
+   "choices": [
+    "With Danish gold from Hrothgar",
+    "By building Hrethel a barrow",
+    "By sparing Haethcyn's life",
+    "With jewel-bright sword he quitted them in contest as occasion offered, standing ever in the vanguard among foot-soldiers, alone in front"
+   ],
+   "answer": 3,
+   "explain": "Land and life-joy at homestead Hrethel allowed him; little need had his lord to buy a less true trooper from Gepids, Danes or Swedes.",
+   "quote": "with jewel-bright sword I",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "How did Daeghrefn, knight of the Hugmen, die at Beowulf's hands?",
+   "choices": [
+    "No weapon was the slayer: Beowulf's war-grapple broke the surge of his spirit, destroying his body, so he never carried the breast-jewel to the Frisians' king",
+    "Beowulf's sword Naegling shore him down",
+    "He drowned fleeing across the sea",
+    "Wiglaf struck him from behind"
+   ],
+   "answer": 0,
+   "explain": "The banner-possessor bowed in battle, brave-mooded atheling, under the same hand-grip that met Grendel.",
+   "quote": "No weapon was slayer, but war-grapple broke then",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "What is Beowulf's last boast before the dragon fight?",
+   "choices": [
+    "He will certainly kill the dragon by noon",
+    "He braved battles unnumbered in youth and is still willing to look for the struggle and perform fame-deeds if the despoiler seeks him out from his cavern",
+    "He demands the hoard without a fight",
+    "He promises to spare the dragon for gold"
+   ],
+   "answer": 1,
+   "explain": "Boast-words uttered — the latest occasion — precede his last salutation to beloved co-liegemen.",
+   "quote": "Boast-words uttered--the latest occasion:",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "Why will Beowulf carry sword and target against the dragon, unlike the Grendel fight?",
+   "choices": [
+    "His hand-strength has wholly failed",
+    "The dragon demanded armed combat",
+    "He knows no way to accomplish his word-boast else with the monster as with Grendel, and expects hot fire in the battle, furious flame-burning",
+    "Wiglaf persuades him to arm"
+   ],
+   "answer": 2,
+   "explain": "'No brand would I bear, wist I a way else' — fire, not modesty, dictates target and war-mail on his body.",
+   "quote": "No brand would I bear, no blade for the dragon,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "What does Beowulf order his companions to do during the fight?",
+   "choices": [
+    "Surround the cavern at once",
+    "Fetch water against the fire",
+    "Sing the victory song loudly",
+    "Bide on the barrow in burnies protected, earls in armour, to see which of the two may better bear his disaster when the battle is over"
+   ],
+   "answer": 3,
+   "explain": "'Tis no matter of yours, he says — he and he only shall measure strength with the monster of malice.",
+   "quote": "Bide on the barrow with burnies protected,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "How will the fight's outcome be decided, in Beowulf's words?",
+   "choices": [
+    "At the wall it will befall them as Fate decrees — each one's Creator",
+    "By whichever hoard-gem is heavier",
+    "By a casting of lots beforehand",
+    "By the dragon's choice of ground"
+   ],
+   "answer": 0,
+   "explain": "Eager in spirit, he puts away all boasting before the winged war-hero.",
+   "quote": "At the wall 'twill befall us as Fate decreeth,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "What does Beowulf see bubbling from the barrow as he approaches?",
+   "choices": [
+    "The stolen cup lying at the entrance",
+    "Stone-arches standing, and a brook bubbling out whose fountain-flood is fuming with war-flame, so he cannot brave the yawning abyss unburned",
+    "Wiglaf waiting with water",
+    "Gold spilling from a crack"
+   ],
+   "answer": 1,
+   "explain": "The drake's fieriness itself guards the hoard for even the briefest season.",
+   "quote": "Saw a brook from the barrow bubbling out thenceward:",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "What happens to Beowulf's shield in the first onset?",
+   "choices": [
+    "It melts at the first flame",
+    "The dragon tears it away at once",
+    "His high-rising shield and corslet protect his life and body, but for a shorter time than his wish demanded — the first day Fate has not willed him victory as before",
+    "It proves wholly fireproof throughout"
+   ],
+   "answer": 2,
+   "explain": "Intrepidly he stands against it while the dragon coils himself quickly together.",
+   "quote": "The targe well protected, for time-period shorter",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "Why does Beowulf's sword-blow on the dragon disappoint?",
+   "choices": [
+    "The sword shatters on the shield-wall",
+    "He misses the dragon entirely",
+    "His hand is already burned away",
+    "Bright on the bone, the blade-edge weakens and bites more feebly than his folk-leader, burdened with bale-griefs, needs"
+   ],
+   "answer": 3,
+   "explain": "The barrow-protector answers with fierce spirit, flinging his fires afar.",
+   "quote": "Bit more feebly than his folk-leader needed,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "What do Beowulf's companions do when the combat renews?",
+   "choices": [
+    "By no means banded about him, the princes' bairns speed to the forest seeking safety — except one whose soul-deeps are ruffled by kin-love",
+    "They charge the dragon together",
+    "They return to fetch the army",
+    "They build the pyre in advance"
+   ],
+   "answer": 0,
+   "explain": "Kin-love can never waver in him who well considers — the poet's bridge to Wiglaf.",
+   "quote": "but they sped to the forest,",
+   "anchor": "Fitt XXXV",
+   "part": 16
+  },
+  {
+   "q": "Who is Wiglaf?",
+   "choices": [
+    "Weohstan's son, a precious shield-warrior, prince of the Scylfings and Aelfhere's kinsman, who sees his dear liegelord enduring heat beneath helmet and visor",
+    "Higelac's youngest son",
+    "A Danish thane sent by Hrothgar",
+    "The thief who stole the cup"
+   ],
+   "answer": 0,
+   "explain": "His first battle as Beowulf's liegeman becomes the poem's test of loyalty.",
+   "quote": "The son of Weohstan was Wiglaf entitled,",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "What does Wiglaf remember that moves him to act?",
+   "choices": [
+    "A promise made to Hygd",
+    "The holding Beowulf had given him — the Waegmunding warriors' wealth-blessed homestead and the folk-rights his father had wielded",
+    "Hrothgar's adoption of Beowulf",
+    "An old feud with the dragon"
+   ],
+   "answer": 1,
+   "explain": "Gift remembered becomes duty: he seizes his yellow-bark shield and unsheathes his old weapon.",
+   "quote": "Then he minded the holding that erst he had given him,",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "Whose relic is Wiglaf's sword?",
+   "choices": [
+    "Ongentheow's, taken by Eofor",
+    "Hrethel's heirloom, given by Higelac",
+    "Eanmund's — Ohthere's offspring, whom exiled and friendless Weohstan slew, carrying off helmet, burnie and the old giant-weapon Onela had given",
+    "Unferth's Hrunting"
+   ],
+   "answer": 2,
+   "explain": "Weohstan held bill and burnie many half-years until his bairn could accomplish fame-deeds like his father.",
+   "quote": "as the relic of Eanmund,",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "What does Wiglaf remind the fleeing companions they promised?",
+   "choices": [
+    "To guard the ships at the shore",
+    "To sing his praises after death",
+    "To pay a fee if he fell",
+    "Tasting the mead-cup, they promised in hall to the lord who gave them ring-treasures that swords and helmets would requite him should need of such aid befall him"
+   ],
+   "answer": 3,
+   "explain": "Beowulf chose them for this journey spontaneously, stirred them to glory and gave them jewels, deeming them trustworthy spearmen.",
+   "quote": "We promised in the hall the lord of us all",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "Why does Wiglaf say he would rather burn than return home?",
+   "choices": [
+    "God wot, it is much liefer to him that the blaze embrace his body with his treasure-bestower than to bear shields back shieldless of success",
+    "He has nowhere else to go",
+    "His shield is already destroyed",
+    "He hopes to win the hoard alone"
+   ],
+   "answer": 0,
+   "explain": "To defend the Weders' prince is the only seemly course; brand, helmet, shield and burnie shall be common to the pair.",
+   "quote": "The blaze should embrace my body and eat it",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "What does Wiglaf urge Beowulf to do as he joins him?",
+   "choices": [
+    "Retreat behind Wiglaf's shield",
+    "Perform all fully as he said in his youthful years — that while he lived he would never let his honour be lessened — and save his life mighty in actions",
+    "Call the companions back",
+    "Give the dragon the hoard-cup"
+   ],
+   "answer": 1,
+   "explain": "The liegeman throws the lord's own youthful boast back as encouragement, promising assistance.",
+   "quote": "Thou wouldst let thine honor not ever be lessened.",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "What happens to Wiglaf's shield in the dragon's second onset?",
+   "choices": [
+    "It turns the fire aside unharmed",
+    "It is split by Beowulf's sword",
+    "The blaze-billows burn the board to its edges and the fight-armour fails him, so the young spear-hero advances quickly beneath his kinsman's war-target",
+    "He throws it into the barrow"
+   ],
+   "answer": 2,
+   "explain": "Kinship becomes literal shelter when his own shield is ground in the fire's grip.",
+   "quote": "Since his own had been ground in the grip of the fire.",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "What happens to Beowulf's sword Naegling?",
+   "choices": [
+    "It melts like the giant-sword",
+    "It is stolen by the dragon",
+    "It bites deeper than ever before",
+    "It is shivered: Beowulf's brand deceives him in battle, for his hand is too mighty — every weapon he outstrikes in its stroke, and iron edges cannot help him"
+   ],
+   "answer": 3,
+   "explain": "The flaw is excess of strength, a lifelong trait now turned against its owner.",
+   "quote": "Naegling was shivered, the old and iron-made",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "How does the dragon wound Beowulf mortally?",
+   "choices": [
+    "On its third onset, heated and war-grim, it seizes his neck with bitter teeth; he waxes bloody with soul-gore seething in waves",
+    "It crushes him beneath its coils",
+    "Its tail breaks his shield-arm",
+    "He falls into the burning brook"
+   ],
+   "answer": 0,
+   "explain": "Poison, not the bite alone, will swell and burn within his bosom.",
+   "quote": "seized on his neck",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "How is Wiglaf's hand injured?",
+   "choices": [
+    "The dragon bites it off",
+    "He does not guard his own head but strikes the strange-comer lower, and his hand is consumed — burned — as he succours his kinsman, the fire then lessening",
+    "Beowulf's knife cuts it by accident",
+    "It is crushed under a falling stone"
+   ],
+   "answer": 1,
+   "explain": "Proving prowess at the king's need costs the upstanding earlman his hand's safety.",
+   "quote": "Hand was consumed, when he succored his kinsman,",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "How is the dragon finally killed?",
+   "choices": [
+    "Wiglaf alone pierces its head",
+    "Naegling, reforged in the fire, prevails",
+    "Beowulf, retaining consciousness, brandishes the battle-sharp war-knife he bears on his armour and cuts the worm in the middle; the related pair together fell the enemy by puissant prowess",
+    "The companions return and overwhelm it"
+   ],
+   "answer": 2,
+   "explain": "'So a liegeman should prove him, a thaneman when needed' — and to the prince it is the last of his world-deeds.",
+   "quote": "The Weder-lord cut the worm in the middle.",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "Why does Beowulf regret having no son?",
+   "choices": [
+    "A son could have fought the dragon for him",
+    "Custom forbids giving armour to Wiglaf",
+    "His son was killed by the Swedes",
+    "He would give his battle-equipments to a son and heir of his body, had any been granted after him; instead the fifty years' people must pass to another"
+   ],
+   "answer": 3,
+   "explain": "He governed fifty winters with no neighbour king daring to encounter him with terror.",
+   "quote": "My son I would give now my battle-equipments,",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "On what grounds does the dying Beowulf rejoice?",
+   "choices": [
+    "He bided the ordered time at home, kept his own fitly, sought no snares and swore not many oaths in injustice, so the Ruler need not charge him with killing of kinsmen",
+    "He has won the greatest hoard in the north",
+    "He never lost a battle in his life",
+    "All his enemies are dead before him"
+   ],
+   "answer": 0,
+   "explain": "A well-spent life, not the treasure, is his first comfort against the death-wound.",
+   "quote": "Sought me no snares, swore me not many",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "Why does Beowulf send Wiglaf into the barrow?",
+   "choices": [
+    "To check the dragon is truly dead",
+    "That his dying eyes may gaze on the hoard beneath the hoar-grey stone — gold-wealth and ether-bright jewels together — and so yield his life and land-folk more easily",
+    "To hide the treasure from the cowards",
+    "To fetch water for his wound"
+   ],
+   "answer": 1,
+   "explain": "The worm lies sore-wounded sleeping, disseized of his treasure, as Wiglaf hastens.",
+   "quote": "To behold the hoard 'neath the hoar-grayish stone,",
+   "anchor": "Fitts XXXVI – XXXVII",
+   "part": 17
+  },
+  {
+   "q": "What does Wiglaf see spread in the dragon's cavern?",
+   "choices": [
+    "Gold-treasure sparkling on the bottom, wonder on the wall, ancient vessels standing, cups of the ancients bereaved of cleansers, rust-eaten helmets and artfully woven arm-bracelets",
+    "Only the single stolen cup",
+    "Beowulf's own lost armour",
+    "A second dragon sleeping"
+   ],
+   "answer": 0,
+   "explain": "Wealth, the poet warns, can easily turn to vanity for each of earthmen.",
+   "quote": "Gold-treasure sparkling spread on the bottom,",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What hangs high over the hoard?",
+   "choices": [
+    "Grendel's hand, brought by the dragon",
+    "An all-golden banner, greatest of hand-wonders, linked with lacets, from which a light sparkles so Wiglaf can look on the cavern floor and examine the jewels",
+    "A shield of pure gold",
+    "Hrothgar's embossed standard"
+   ],
+   "answer": 1,
+   "explain": "The brightest of beacons is what Wiglaf takes off, with beakers and platters borne on his bosom.",
+   "quote": "an all-golden banner",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "Why does Wiglaf hurry back from the hoard?",
+   "choices": [
+    "The cavern is collapsing",
+    "He hears the cowards returning",
+    "Curiosity — urgency — urges him whether he will find the Weders' lord, mortally wounded, still alive at the place where he left him",
+    "The dragon's mate approaches"
+   ],
+   "answer": 2,
+   "explain": "He finds the famous old chieftain at his life's-end, gory, and laves him with water until words pierce his breast-hoard.",
+   "quote": "Not loth to return, hurried by jewels:",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "For what does Beowulf thank the Ruler on seeing the jewels?",
+   "choices": [
+    "That the dragon died without burning him",
+    "That Wiglaf survived unhurt",
+    "That the hoard was cursed no longer",
+    "That He let him gain such treasures for his people ere death overtook him — he has bartered the aged life granted him for treasure of jewels"
+   ],
+   "answer": 3,
+   "explain": "The purchase is deliberate: attend ye henceforward the wants of the war-thanes, he tells them.",
+   "quote": "Gain for my people ere death overtook me.",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What grave does Beowulf bid his men build?",
+   "choices": [
+    "A grave-hill bright when he is burned, at the brim-current's limit on Whale's-Ness, towering aloft as a memory-mark his men governed — to be called Beowulf's barrow by ocean-earls driving over the waters' darkness",
+    "A stone cavern beside the dragon's",
+    "A mound in Heorot's hall-yard",
+    "A barrow beside Hrethel's grave"
+   ],
+   "answer": 0,
+   "explain": "The barrow turns a king's death into a seamark and memorial.",
+   "quote": "Beowulf's barrow, those who barks ever-dashing",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What is Beowulf's last gift, and to whom?",
+   "choices": [
+    "The golden banner, to the Geatish people",
+    "From his neck he takes the golden ring and gives his liegeman Wiglaf his gold-flashing helmet, collar and war-mail, bidding him well enjoy them",
+    "His sword-hilt, to Hrothgar's sons",
+    "The hoard-cup, to the thief"
+   ],
+   "answer": 1,
+   "explain": "Armour passes to the one thane who stood — the succession the childless king can make.",
+   "quote": "The ring that was golden, gave to his liegeman,",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What are Beowulf's last words about his kindred?",
+   "choices": [
+    "The Waegmundings will rule Sweden next",
+    "His kinsmen wait for him in Geatland",
+    "Wiglaf is latest left of the Waegmunding line; Weird has offcarried all his kinsmen to the Creator's glory, earls in their vigour, and he shall fare after them",
+    "He curses Weird for his wound"
+   ],
+   "answer": 2,
+   "explain": "'Twas the aged liegelord's last-spoken word ere he mounted the fire; his soul departs to seek the sainted ones' glory.",
+   "quote": "Thou art latest left of the line of our kindred,",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "How many cowardly thanes return from the thicket?",
+   "choices": [
+    "Seven thanes",
+    "Eleven thanes",
+    "All eleven companions",
+    "Ten all together, tardy-at-battle truce-breakers who durst not play with lances in their prince's pressing emergency, blushing with shame under their shields"
+   ],
+   "answer": 3,
+   "explain": "They gaze on Wiglaf sitting exhausted by his lord's shoulders, rousing him with water to no help.",
+   "quote": "The timid truce-breakers ten all together,",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "Why, in Wiglaf's taunt, did Beowulf waste his war-gear?",
+   "choices": [
+    "The liegelord who gave them helmet and burnie on the ale-bench wildly wasted his ornament-armour on them, for the troop-king had no need to glory in such comrades",
+    "He gave gifts to Danes instead of Geats",
+    "He armed men too young to fight",
+    "He spent the hoard on armour"
+   ],
+   "answer": 0,
+   "explain": "Yet God permitted Beowulf victory with weapon unaided, himself avenging when vigour was needed.",
+   "quote": "That he wildly wasted his war-gear undoubtedly",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What does Wiglaf say his own aid accomplished?",
+   "choices": [
+    "He killed the dragon single-handed",
+    "Little life-protection could he give, yet helping his kinsman overtaxing his strength, the foe waxed weaker when he smote him and the fire flamed less strongly from his bosom",
+    "He saved Beowulf's life entirely",
+    "Nothing — he arrived too late"
+   ],
+   "answer": 1,
+   "explain": "Too few protectors came round the king at the critical moment — the taunt's factual core.",
+   "quote": "He waxed the weaker when with weapon I smote on",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What future does Wiglaf foretell for the cowards' kindred?",
+   "choices": [
+    "Exile to Denmark within a year",
+    "Service under the Swedes",
+    "Ornament-taking, weapon-bestowing and home-joyance must cease; each warrior must be bereaved of landed rights when faraway nobles learn of their basely leaving their lord",
+    "Loss of their ships and horses only"
+   ],
+   "answer": 2,
+   "explain": "Gift-giving ends with the ring-lord dead, and disgrace travels faster than excuse.",
+   "quote": "Now must ornament-taking and weapon-bestowing,",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "How does Wiglaf close his rebuke?",
+   "choices": [
+    "With a pardon for first offenders",
+    "With a call to divide the hoard",
+    "With a promise to lead them himself",
+    "Death is more pleasant to every earlman than infamous life is"
+   ],
+   "answer": 3,
+   "explain": "The maxim states the heroic economy plainly: honour outvalues survival.",
+   "quote": "Death is more pleasant",
+   "anchor": "Fitts XXXVIII – XXXIX",
+   "part": 18
+  },
+  {
+   "q": "What news does the messenger carry to the troops at the cliff-edge?",
+   "choices": [
+    "The free-giving friend-lord of the Weders lies fast in his death-bed by the dragon's deeds, his life-taking foeman lying with him, slain with knife-wounds",
+    "Beowulf lives but is sorely wounded",
+    "The dragon has fled to Sweden",
+    "Wiglaf has claimed the hoard"
+   ],
+   "answer": 0,
+   "explain": "Little does he reserve of news that is known, discoursing truly to all that could hear him.",
+   "quote": "is fast in his death-bed,",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "What is Wiglaf doing when the messenger speaks?",
+   "choices": [
+    "Leading the troops to the barrow",
+    "Sitting up over Beowulf, earl over another whose end-day has reached him, holding head-watch over heroes unliving, for friend and for foeman",
+    "Dividing the dragon's treasure",
+    "Pursuing the fleeing thanes"
+   ],
+   "answer": 1,
+   "explain": "The lone faithful thane keeps the death-watch the messenger reports.",
+   "quote": "Head-watch holdeth o'er heroes unliving,",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "Why does the messenger expect a season of strife now?",
+   "choices": [
+    "The hoard's curse will draw armies",
+    "Beowulf promised war before dying",
+    "When the folk-king's death is published in far-lands to Frankmen and Frisians, old war-hatred will wake against the leaderless Geats",
+    "The Swedes have already landed"
+   ],
+   "answer": 2,
+   "explain": "A king's protective fame, not just his sword, kept enemies at distance.",
+   "quote": "A season of strife when the death of the folk-king",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "What happened when Higelac came to Friesland, as recalled here?",
+   "choices": [
+    "He conquered the Frisians and took their king",
+    "He escaped by swimming with thirty armours",
+    "He was ransomed for a necklace",
+    "Frankmen in battle humbled him with overmight; the mail-clad warrior sank amid his folk-troop and presented no more fret-gems to earlmen"
+   ],
+   "answer": 3,
+   "explain": "Aye was denied them, the messenger says, Merewing's mercy — the feud's root.",
+   "quote": "Humbled him and bravely with overmight 'complished",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "Why does the messenger trust the Swedes little for truce or truth?",
+   "choices": [
+    "It was widely known that near Ravenswood Ongentheow sundered Haethcyn the Hrethling from life-joys, when the War-Scylfings first sought the Geatmen for pride overweening",
+    "The Swedes broke the Finn compact",
+    "Onela murdered his own brother",
+    "Swedish spies stole the cup"
+   ],
+   "answer": 0,
+   "explain": "Old killings, not present policy, ground his distrust.",
+   "quote": "For truce or for truth trust I but little;",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "How were the beleaguered Geats at Ravenswood relieved?",
+   "choices": [
+    "Ongentheow withdrew from pity",
+    "Aid came at dawn of day after Higelac's bugle and trumpet-sound were heard, the good one proceeding and following with the flower of the troopers",
+    "Eofor opened the fastness gate",
+    "Night rain quenched the fires"
+   ],
+   "answer": 1,
+   "explain": "Ongentheow had promised the sad-hearted troop death by edges at morning, some on the gallows for glee to the fowls.",
+   "quote": "At dawn of the day, after Higelac's bugle",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "How does Wulf fare in his attack on Ongentheow?",
+   "choices": [
+    "He kills Ongentheow at the first blow",
+    "He is killed outright by the return blow",
+    "Wonred's son bursts blood from the old king's body, but Ongentheow speedily requites with worse exchange, hewing Wulf's head-shielding helmet to pieces so he totters gore-flecked — yet springs up again",
+    "He flees into Ravenswood"
+   ],
+   "answer": 2,
+   "explain": "Not fey was he yet then, though an edge-wound had reached him.",
+   "quote": "He feared not however,",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "Who kills Ongentheow, and how?",
+   "choices": [
+    "Wulf, rising from his fall",
+    "Higelac himself, from ambush",
+    "Beowulf, with his hand-grapple",
+    "Eofor, Higelac's vassal, when his brother lies dead, makes his broad-bladed ancient giant-sword bound over the shield-wall and pierces the shepherd of people to the vitals"
+   ],
+   "answer": 3,
+   "explain": "Attendants bind up his kinsman while the slain-place is managed.",
+   "quote": "Shepherd of people, was pierced to the vitals.",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "What does Eofor carry to Higelac from the field?",
+   "choices": [
+    "Ongentheow's iron armour, his hard hilted sword and helmet together — the old one's equipments",
+    "The Swedish queen's gold",
+    "A banner and twelve horses",
+    "Ongentheow's head on a spear"
+   ],
+   "answer": 0,
+   "explain": "Higelac receives the jewels and graciously promises rewards among the troopers — and accomplishes them.",
+   "quote": "The old one's equipments he carried to Higelac.",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "How does Higelac reward Eofor and Wulf?",
+   "choices": [
+    "Seven thousands and a manor each",
+    "To each he grants a hundred of thousands in land and rings wrought of wire, and to Eofor also his one only daughter, the honour of home, as an earnest of favour",
+    "A ship and a hall apiece",
+    "Nothing beyond the armour they took"
+   ],
+   "answer": 1,
+   "explain": "None on mid-earth needed to twit him with the gifts, when glory they conquered.",
+   "quote": "To each of them granted a hundred of thousands",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "What does the messenger say must happen to Beowulf's treasure?",
+   "choices": [
+    "It must be divided among the twelve chiefs",
+    "It must be sent to Denmark",
+    "Not aught of it shall melt with the brave one in vain display alone — rather the mass of bright jewels and ornament-rings bought with his life shall be devoured by fire and covered by flame, no earl to wear a jewel-memento",
+    "It must be returned to the barrow intact"
+   ],
+   "answer": 2,
+   "explain": "No beautiful virgin shall have rings on her neck; bereaved of gold-gems she shall oft be exiled.",
+   "quote": "these fire shall devour,",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "What will replace harp-music in the messenger's vision?",
+   "choices": [
+    "The scop's song of Beowulf",
+    "Church bells over the barrow",
+    "Silence for fifty winters",
+    "Many a war-spear cold from the morning clutched in fingers, and the wan-coated raven gabbling over the fey, telling the eagle how he sped in eating while plundering the slain with the wolf"
+   ],
+   "answer": 3,
+   "explain": "Laughter forsaken by the leader of liegemen turns the soundscape to carrion birds.",
+   "quote": "but the wan-coated raven",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "How long is the dragon that lies before the troop?",
+   "choices": [
+    "Fifty of feet as he lay there, scorched in the fire — he who came forth at night to rejoice in the air and would joy in no other earth-hollowed caverns in death",
+    "Three-hundred feet",
+    "Twelve feet",
+    "A hundred feet"
+   ],
+   "answer": 0,
+   "explain": "Round him stand beakers, vessels and dear-valued weapons rust-eaten after a thousand winters in earth's bosom.",
+   "quote": "Was scorched in the fire; as he lay there he measured",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "Why could no earlman touch the ancient hoard freely?",
+   "choices": [
+    "The dragon's poison soaked every jewel",
+    "That mighty bequest was guarded with magic, gold of the ancients, so no one could touch the ring-hall save Ruling-God only, who gave to whom He wished",
+    "Swedish curses bound it to Eofor",
+    "Beowulf forbade it on his death-bed"
+   ],
+   "answer": 1,
+   "explain": "Access to the hoard was always God's gift, not mere daring — a frame for the theft's disaster.",
+   "quote": "That mighty bequest then with magic was guarded,",
+   "anchor": "Fitts XL – XLI",
+   "part": 19
+  },
+  {
+   "q": "What does Wiglaf say they could not persuade Beowulf to do?",
+   "choices": [
+    "Follow counsel not to go to the guardian of the gold-hoard, but let him lie where he long was and live in his dwelling till the end of the world",
+    "Share the hoard with the Swedes",
+    "Take the whole army with him",
+    "Wait until spring for the fight"
+   ],
+   "answer": 0,
+   "explain": "'Oft many an earlman on one man's account must sorrow endure, as to us it hath happened.'",
+   "quote": "The liegelord beloved we could little prevail on,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "Why does Wiglaf describe the winning of the hoard as grim?",
+   "choices": [
+    "It was easily won once the dragon slept",
+    "It has been looked at and gained very grimly; too grievous was the fate that pricked the people's prince to come thither",
+    "It cost nothing but the stolen cup",
+    "It was a gift from the last survivor"
+   ],
+   "answer": 1,
+   "explain": "Inside the earth-wall he seized a huge-weighing burden of hoard-treasures and bore them out to his still-living lord.",
+   "quote": "Been gained very grimly; too grievous the fate that",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "What does Beowulf's dying request ask the Geats to build?",
+   "choices": [
+    "A new hall on the dragon's barrow",
+    "A stone church at Whale's-Ness",
+    "On the fire-hill of corpses a lofty burial-barrow, broad and far-famous, remembering the deeds of their friend-lord, most honoured among world-dwelling warriors while he revelled in riches",
+    "A fleet to carry the hoard abroad"
+   ],
+   "answer": 2,
+   "explain": "He also commanded them to greet the troop from him, much and mournfully discoursing.",
+   "quote": "Ye build on the fire-hill of corpses a lofty",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "What orders does Wiglaf give for the pyre?",
+   "choices": [
+    "The dragon's body must crown the pyre",
+    "Only seven men may gather wood",
+    "The pyre must be built inside the barrow",
+    "Holders of homesteads and leaders of liegemen must look from far for wood for the good one's pyre; the wan flame shall swallow the warriors' leader who often abided the rain of iron"
+   ],
+   "answer": 3,
+   "explain": "Storm of arrows leaping over linden-wall is his chosen image of the lord's life.",
+   "quote": "With wood for his pyre: \"The flame shall now swallow",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "How many thanes does Wiglaf take into the hoard-cavern?",
+   "choices": [
+    "Seven together, the best of the braves from the ruler's band, one at the front bearing a fire-blazing torch-light in his hand",
+    "Ten, including the cowards",
+    "Twelve chiefs' sons",
+    "Three only, by lot"
+   ],
+   "answer": 0,
+   "explain": "No lot decided who should havoc the hoard, seen lying uncared-for and rusting to ruin.",
+   "quote": "Seven together; 'neath the enemy's roof he",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "What is done with the dragon's body?",
+   "choices": [
+    "It is burned on Beowulf's pyre",
+    "The worm is pushed over the wall and the wave-currents take him; the waters enwind the ward of the treasures",
+    "It is buried in its own barrow",
+    "It is cut up and divided as trophies"
+   ],
+   "answer": 1,
+   "explain": "The fire-drake that ruled the ring-hoards ends in the sea it once flew over.",
+   "quote": "the dragon eke pushed they,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "How is the hoard carried away, and where does Beowulf's body go?",
+   "choices": [
+    "On fourteen horses, to Heorot",
+    "In the dragon's own ship, to Denmark",
+    "Wounden gold in a mass unmeasured is uploaded on a wain, and the hoary hero is carried to Whale's-Ness",
+    "By the seven thanes in their arms, to the hall"
+   ],
+   "answer": 2,
+   "explain": "Transport answers the dying request: lord and treasure move together toward the ness.",
+   "quote": "There wounden gold on a wain was uploaded,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "What is laid on Beowulf's pyre?",
+   "choices": [
+    "All the dragon's gold around him",
+    "His ship and its sail",
+    "The swords of the ten cowards",
+    "A pile strong for burning, behung with helmets, hero-knights' targets and bright-shining burnies, as he begged they should have them; wailing heroes lay their world-famous chieftain in the middle"
+   ],
+   "answer": 3,
+   "explain": "Soldiers then make on the barrow the largest of dead-fires, its smoke-cloud mingled with weeping.",
+   "quote": "Behung with helmets, hero-knights' targets,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "How long does building the barrow take, and how is it made?",
+   "choices": [
+    "In ten-days' space the Weders build a hill on the height, high and extensive, to be seen by sea-sailors from a distance, surrounded with a wall as wisest world-folk could most worthily plan",
+    "One night, of loose stones",
+    "A fifty of winters, of earth and gold",
+    "Seven days, ringed with ships"
+   ],
+   "answer": 0,
+   "explain": "The brave one's beacon stands where the fire was, fulfilling the death-bed charge.",
+   "quote": "In ten-days' space, with a wall surrounded it,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "What is placed in the finished barrow?",
+   "choices": [
+    "Nothing — all is given to Wiglaf",
+    "Rings and jewels, all such ornaments as war-mooded men had won from the treasure; the earnings of earlmen are entrusted to earth, gold to the dust, where it yet remains as useless to mortals as in foregoing eras",
+    "Beowulf's sword and shield only",
+    "The hoard is divided among the poor"
+   ],
+   "answer": 1,
+   "explain": "The treasure's final uselessness is the poem's last word on hoards.",
+   "quote": "The earnings of earlmen to earth they entrusted,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "How many riders circle the dead-mound in lament?",
+   "choices": [
+    "Seven thanes from the cavern",
+    "Ten returned cowards",
+    "Twelve bairns of the chiefs of the people, doughty in battle, who would mourn their ruler, speak in measure, weigh his worth and commend his warlike achievements mightily",
+    "Fifty Geatish earls"
+   ],
+   "answer": 2,
+   "explain": "So it is meet, says the poet, to praise one's liegelord in words and love him in spirit when he fares forth from his body.",
+   "quote": "Bairns of all twelve of the chiefs of the people,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  },
+  {
+   "q": "How does the poem finally sum up Beowulf?",
+   "choices": [
+    "Strongest of warriors and sternest in battle",
+    "Richest of kings and wisest in counsel",
+    "Most feared by enemies and fondest of gold",
+    "Kindest of kings under heaven, gentlest of men, most winning of manner, friendliest to folk-troops and fondest of honour"
+   ],
+   "answer": 3,
+   "explain": "The fond-loving vassals' verdict closes the poem on character, not conquest.",
+   "quote": "Said he was kindest of kings under heaven,",
+   "anchor": "Fitts XLII – XLIII",
+   "part": 20
+  }
+ ]
+}

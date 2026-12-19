@@ -1,0 +1,1893 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "The Author's Way of Sending Forth His Second Part: Bunyan sends his little book out like a pilgrim itself, to knock at every door where Christian was welcomed, answer objectors, and announce that Christiana has opened what her husband left locked up.",
+  "1": "Part 1: Mr. Sagacity tells the dreamer how guilt, a dream, and a golden letter turned Christiana at last; she defies Mrs. Timorous, wins Mercy, crosses the Slough, and knocks — past a barking mastiff — at the wicket-gate.",
+  "2": "Part 2: Mercy is taken in though she came uninvited; the Keeper explains the dog; the boys eat stolen fruit, two ill-favoured ones assault the women, and the Interpreter teaches by muckrake, spider, hen, and robin.",
+  "3": "Part 3: Washed, sealed, and clothed in white, the pilgrims set out with Great-heart, who explains pardon by deed at the cross, shows the hanged hinderers and the muddied spring, and kills Giant Grim at the lions.",
+  "4": "Part 4: A month at the House Beautiful — Mercy dreams of the throne, is courted by Mr. Brisk, and Matthew is nearly killed by Beelzebub's fruit and cured by Mr. Skill's universal pill; the family is shown Eve's apple and Jacob's ladder, and Great-heart is petitioned for the rest of the way.",
+  "5": "Part 5: The Valley of Humiliation proves fruitful and full of lilies; the Valley of the Shadow of Death is crossed in daylight with a guide; Giant Maul falls; and old Mr. Honest joins the company, trading stories of Mr. Fearing.",
+  "6": "Part 6: Mr. Fearing's quiet river and Self-will's base opinions; Honest's catalogue of pilgrims; then Gaius's inn — Christian's martyr ancestry, the match of Mercy and Matthew, a symbolic supper, riddles, and an expedition against Giant Slay-good.",
+  "7": "Part 7: Slay-good is beheaded and Feeble-mind rescued; marriages at Gaius's; Ready-to-halt joins; at Vanity the pilgrims lodge with Mnason, fight the dragon-monster, commit their lambs to the Shepherd, and resolve to demolish Doubting Castle.",
+  "8": "Part 8: Doubting Castle falls and Despair is beheaded; the Shepherds show new mounts and give Mercy her looking-glass; Valiant-for-truth joins, bloody from three thieves, and the company enters the Enchanted Ground.",
+  "9": "Part 9: Through the Enchanted Ground by map and lantern; Stand-fast rescued from Madam Bubble; rest in Beulah; then the summonses come one by one — Christiana's arrow of love, and each pilgrim's last words at the river."
+ },
+ "questions": [
+  {
+   "q": "What errand does Bunyan give his little book at the very start?",
+   "choices": [
+    "To go everywhere the first Pilgrim went, knock, and announce that Christiana has come",
+    "To correct the errors of the first part",
+    "To be sold only in London",
+    "To replace the first part"
+   ],
+   "answer": 0,
+   "explain": "The book is sent as a herald on the same road: 'Call at their door. If any say, Who’s there? Then answer thou, Christiana is here.' Its news is the family, not a retraction.",
+   "quote": "Go now, my little book, to every place,",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "Why might readers doubt this book is truly Bunyan's?",
+   "choices": [
+    "Because he changed his style entirely",
+    "Because counterfeiters have stitched his title and name onto their own books",
+    "Because the first part was anonymous",
+    "Because it is written in verse"
+   ],
+   "answer": 1,
+   "explain": "Objection 1 imagines the doubt, and the Answer admits the piracy: 'some have of late, to counterfeit My Pilgrim, to their own my title set.' The test of the true book is its 'features' and its native language.",
+   "quote": "’Tis true, some have of late, to counterfeit",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "What should the book do at doors where people wish the Pilgrim damned?",
+   "choices": [
+    "Argue until it wins",
+    "Curse the house and leave",
+    "Not fright itself — such bugbears are only ground for groundless fears",
+    "Hide until night"
+   ],
+   "answer": 2,
+   "explain": "Objection 2 fears hostile doors; the Answer steadies the book with the first part's record: it 'has travell'd sea and land' and was never slighted by any kingdom, rich or poor.",
+   "quote": "Fright not thyself, my book, for such bugbears",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "What evidence does Bunyan give that the first Pilgrim was honoured abroad?",
+   "choices": [
+    "It was banned in three countries",
+    "Only England received it",
+    "It was read only by clergy",
+    "In France and Flanders he is esteemed a friend and brother; in Holland worth more than gold to some"
+   ],
+   "answer": 3,
+   "explain": "The catalogue of nations is the book's passport: even 'Highlanders and wild Irish can agree' the Pilgrim should be familiar with them, and in New England he is 'trimm'd, new cloth'd, and deck'd with gems.'",
+   "quote": "In France and Flanders, where men kill each other,",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "How does Bunyan answer the charge that he 'laughs too loud' and writes darkly?",
+   "choices": [
+    "Laughter and tears can live together, and dark sayings allure the godly mind to study them",
+    "He promises to write plainly henceforth",
+    "He says the critics are all wicked",
+    "He blames the printer"
+   ],
+   "answer": 0,
+   "explain": "Objection 3 is met with Jacob, who 'did at the same time both kiss and weep,' and with a defence of obscurity: 'Things that seem to be hid in words obscure Do but the godly mind the more allure.'",
+   "quote": "When Jacob saw his Rachel with the sheep,",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "What does the preface claim the Second Part does that the first left undone?",
+   "choices": [
+    "It corrects Christian's route",
+    "What Christian left locked up and concealed, Christiana opens with her key",
+    "It is longer than the first",
+    "It tells of different countries"
+   ],
+   "answer": 1,
+   "explain": "The two parts are lock and key: 'what my first Pilgrim left conceal'd Thou, my brave second Pilgrim, hast reveal'd.' The wife's story is presented as the completion, not an appendix.",
+   "quote": "What Christian left lock’d up, and went his way,",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "How should Christiana treat those who count the book a romance and throw it away as dust?",
+   "choices": [
+    "Slight them as they slight her",
+    "Strive with them until they yield",
+    "Greet them lovingly, render no reviling for reviling, and smile if they frown",
+    "Avoid all such houses forever"
+   ],
+   "answer": 2,
+   "explain": "Objection 4's answer is a lesson in the pilgrim temper: 'By all means, in all loving-wise, them greet.' Some love no cheese, some no fish — tastes differ, and the book is to 'seek those who to find thee will rejoice.'",
+   "quote": "By all means, in all loving-wise, them greet;",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "Why does the preface linger over Mercy before the journey even starts?",
+   "choices": [
+    "She is the book's heroine instead of Christiana",
+    "She pays for the journey",
+    "She wrote the first part",
+    "Young damsels are to learn from her virgin race to prize the world to come"
+   ],
+   "answer": 3,
+   "explain": "Mercy is held up as the pattern for the young: 'let young damsels learn of her to prize The world which is to come, in any wise.' The preface advertises its cast as examples, each with a lesson.",
+   "quote": "Yea, let young damsels learn of her to prize",
+   "anchor": "The Author's Way of Sending Forth His Second Part",
+   "part": 0
+  },
+  {
+   "q": "Why does Mr. Sagacity say the country now commends Christian, though it called him fool while he lived?",
+   "choices": [
+    "Distance and his evident gains have reversed the verdict — many who would never run his hazards have mouths that water at his gains",
+    "The town has become religious",
+    "Christian sent money home",
+    "His enemies have died"
+   ],
+   "answer": 0,
+   "explain": "Sagacity's report is about reputation's irony: 'though, when he was here, he was fool in every man’s mouth, yet, now he is gone, he is highly commended of all.' Envy of his gains, not imitation of his way, is the common response.",
+   "quote": "yet, now he is gone, he is highly commended of all.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What torments Christiana most after Christian is gone?",
+   "choices": [
+    "Fear of poverty",
+    "The memory of her own churlish carriages — how she hardened her heart against his entreaties",
+    "Loneliness for company",
+    "Shame before the neighbours"
+   ],
+   "answer": 1,
+   "explain": "Her burden is guilt, not grief alone: 'all her unkind, unnatural, and ungodly carriages to her dear friend' clogged her conscience, and his cry 'What shall I do to be saved?' rang in her ears 'most dolefully.'",
+   "quote": "What shall I do to be saved?",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What does Christiana say to her sons when conviction ripens into resolve?",
+   "choices": [
+    "We must sell the house at once",
+    "Your father has forgotten us",
+    "We are all undone — I have sinned away your father, and hindered you of life",
+    "We will wait for a better season"
+   ],
+   "answer": 2,
+   "explain": "Her confession owns both halves of the wrong: 'I have sinned away your father, and he is gone; he would have had us with him, but I would not go myself. I also have hindered you of life.' The boys answer with tears and cries to go after him.",
+   "quote": "Sons, we are all undone. I have sinned away your father, and he is gone;",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What do the two ill-favoured ones at her bedside fear in her dream?",
+   "choices": [
+    "That she will burn the house",
+    "That she will tell the neighbours",
+    "That she will read the parchment aloud",
+    "That if she keeps crying for mercy, waking and sleeping, they will lose her as they lost her husband"
+   ],
+   "answer": 3,
+   "explain": "The fiends' whisper exposes the stakes of her repentance: 'if she be suffered to go on as she begins, we shall lose her as we have lost her husband.' Their remedy — divert her from thoughts of the hereafter — is the temptation strategy of the whole book.",
+   "quote": "if she be suffered to go on as she begins, we shall lose her as we have lost her husband.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What does the messenger Secret bring, and why does its form matter?",
+   "choices": [
+    "A letter from the King, written in letters of gold and smelling of the best perfume, inviting her to come as Christian did",
+    "A map of the road",
+    "A bag of gold for the journey",
+    "A pardon signed by Christian"
+   ],
+   "answer": 0,
+   "explain": "The invitation is sensuous as well as legal: 'it smelt after the manner of the best perfume; also it was written in letters of gold.' Grace comes to Christiana as a love-letter from her husband's King, and she is told to carry it in her bosom and learn it by rote.",
+   "quote": "also it was written in letters of gold.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What warning does Secret give alongside the invitation?",
+   "choices": [
+    "The gate will close at sunset",
+    "The bitter is before the sweet — she must enter through troubles, as Christian did",
+    "Her neighbours will follow her",
+    "The road is shorter for women"
+   ],
+   "answer": 1,
+   "explain": "The King's welcome does not cancel the way's hardships: 'Christiana, the bitter is before the sweet. Thou must through troubles, as did he that went before thee, enter this Celestial City.' Christiana later throws the very phrase back at Timorous.",
+   "quote": "Christiana, the bitter is before the sweet.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why does Mrs. Timorous's strongest argument fail with Christiana?",
+   "choices": [
+    "Christiana has never heard of the lions",
+    "Timorous argues too rudely",
+    "The troubles of the way, meant as a deterrent, prove to Christiana that she is in the right — the bitter comes before the sweet",
+    "Mercy interrupts her"
+   ],
+   "answer": 2,
+   "explain": "Timorous herself reports the backfire to the neighbours: the argument 'is one great argument with her to put her forward on her journey,' for 'The bitter goes before the sweet' — and it makes the sweet the sweeter.",
+   "quote": "The bitter goes before the sweet.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why does Mercy hesitate to leave Timorous's side, in her twofold reasoning?",
+   "choices": [
+    "She fears the road and loves her home equally",
+    "She wants payment first",
+    "She is waiting for her family",
+    "Her bowels yearn over Christiana, and Christiana's words have also taken hold on her own soul"
+   ],
+   "answer": 3,
+   "explain": "Mercy's public reason is kindness — to walk a little way and help; her hidden reason is conviction: 'if I find truth and life in what she shall say, myself with my heart shall also go with her.' Bunyan marks the honesty of the second reason by her keeping it to herself at first.",
+   "quote": "If my neighbour will needs be gone, I will go a little way with her and help her.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What does Christiana offer Mercy to settle her going?",
+   "choices": [
+    "To hire her as a servant, yet share all things in common — and to inquire for her at the gate, with freedom to return if there is no encouragement",
+    "A share of the house money",
+    "A letter of her own from the King",
+    "A promise the road is easy"
+   ],
+   "answer": 0,
+   "explain": "Mercy's obstacle is assurance — 'how shall I be ascertained that I also shall be entertained?' Christiana answers with the book's ecclesiology in miniature: invitation may come by another's word, and the gate itself will decide.",
+   "quote": "The King who hath sent for me and my children is one that delighteth in mercy.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why does Mercy weep on the road, and how does Christiana comfort her?",
+   "choices": [
+    "She is afraid of the Slough",
+    "She laments her relations left in the sinful town with none to tell them what is to come; Christiana answers that bowels become pilgrims, and tears sown are reaped in joy",
+    "She regrets leaving Timorous",
+    "Her feet hurt"
+   ],
+   "answer": 1,
+   "explain": "Her grief is intercession, not homesickness. Christiana sanctifies it from her own history — Christian's tears for her were gathered into God's bottle and are now bearing fruit — and from the psalm: 'They that sow in tears shall reap in joy.'",
+   "quote": "They that sow in tears shall reap in joy",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why is the Slough of Despond worse than in Christian's day, despite the King's command to mend it?",
+   "choices": [
+    "The rains have been heavier",
+    "More pilgrims use it now",
+    "Pretended King's labourers bring dirt and dung instead of stones, marring instead of mending",
+    "The steps were stolen"
+   ],
+   "answer": 2,
+   "explain": "Sagacity's aside is Bunyan's jab at corrupt church work: the place was ordered made good for pilgrims, 'yet it was rather worse than formerly,' because false labourers 'mar instead of mending.'",
+   "quote": "that bring dirt and dung instead of stones, and so mar instead of mending.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "What happens at the wicket-gate that Christian never faced?",
+   "choices": [
+    "The gate is locked and unguarded",
+    "A giant demands a toll",
+    "The Keeper demands the letter first",
+    "A great dog comes barking, so that the women and children dare not knock, nor dare go back lest the Keeper see and be offended"
+   ],
+   "answer": 3,
+   "explain": "The mastiff (later known as the evil one's dog, meant to frighten pilgrims from the gate) creates the episode's trap: 'knock they durst not, for fear of the dog; go back they durst not, for fear the Keeper of that gate should espy them.' Their solution is to knock 'more vehemently than they did at the first.'",
+   "quote": "knock they durst not, for fear of the dog; go back they durst not,",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "How does the Keeper receive the woman who once abhorred the pilgrim life?",
+   "choices": [
+    "He marvels, takes her by the hand, bids the children come, and orders the trumpeter to sound for joy",
+    "He rebukes her lateness first",
+    "He demands proof of her dream",
+    "He sends her to wait outside"
+   ],
+   "answer": 0,
+   "explain": "The gate scene reverses her history in one line — 'What! is she become now a pilgrim that, but a while ago, abhorred that life?' — and then pure welcome: 'Suffer the little children to come unto Me,' and trumpet music fills the air.",
+   "quote": "Suffer the little children to come unto Me;",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why does Sagacity leave the dreamer at this point in the tale?",
+   "choices": [
+    "His road turns another way",
+    "The dream now passes to the dreamer himself — 'I saw in my dream' resumes as Sagacity departs",
+    "He has told all he knows",
+    "He quarrels with the dreamer"
+   ],
+   "answer": 1,
+   "explain": "The frame shifts hands: 'And now Mr. Sagacity left me to dream out my dream by myself.' Sagacity's hearsay has carried us to the gate; from here the narrator witnesses directly, as in Part First.",
+   "quote": "And now Mr. Sagacity left me to dream out my dream by myself.",
+   "anchor": "Christiana's Journey · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why is Mercy's waiting outside the gate so much worse than Christiana's?",
+   "choices": [
+    "Christiana had the King's invitation to plead; Mercy came only on Christiana's, and fears she presumes",
+    "Mercy knocked too softly",
+    "The Keeper dislikes young women",
+    "Mercy has no letter and no faith"
+   ],
+   "answer": 0,
+   "explain": "Her own words state the asymmetry: 'I am come for that unto which I was never invited, as my friend Christiana was. Hers was from the King, and mine was but from her. Wherefore I fear I presume.' She swoons at the gate for it.",
+   "quote": "I am come for that unto which I was never invited, as my friend Christiana was.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What answer does the Keeper give to the invitation problem?",
+   "choices": [
+    "Only the invited may enter",
+    "He prays for all that believe on Him, by what means soever they come to Him",
+    "Mercy must return and wait to be sent for",
+    "A friend's invitation is worthless"
+   ],
+   "answer": 1,
+   "explain": "Grace is not rationed by the channel of the call: 'I pray for all them that believe on Me, by what means soever they come unto Me.' The bundle of myrrh that revives her is the doctrine made visible.",
+   "quote": "I pray for all them that believe on Me, by what means soever they come unto Me.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "How does the Keeper say pardon is granted, and why two ways?",
+   "choices": [
+    "By word only, in the letter",
+    "By deed only, at the journey's end",
+    "By word, in the promise of forgiveness, and by deed, in the way He obtained it",
+    "By word to women, by deed to men"
+   ],
+   "answer": 2,
+   "explain": "'I grant pardon, said He, by word and deed: by word, in the promise of forgiveness; by deed, in the way I obtained it.' The pilgrims are then shown 'by what deed they were saved' from the top of the gate — the cross kept in view for the road.",
+   "quote": "I grant pardon, said He, by word and deed: by word, in the promise of forgiveness; by deed, in the way I obtained it.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why does the Keeper keep — or rather, not keep — so cruel a dog by His gate?",
+   "choices": [
+    "To guard the gate against thieves",
+    "To test pilgrims' courage",
+    "It wandered in and cannot be caught",
+    "The dog is not His: it belongs to the castle at a distance, is kept to fright pilgrims from coming, and its barking He turns to their profit"
+   ],
+   "answer": 3,
+   "explain": "Mercy's bold question gets the book's theodicy of temptation: the dog's owner 'doth not keep him of any goodwill to Me or Mine, but with intent to keep the pilgrims from coming to Me' — yet the barking has 'frighted many an honest pilgrim from worse to better.'",
+   "quote": "He has frighted many an honest pilgrim from worse to better, by the great voice of his roaring.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What is the Keeper's sharpest argument to Mercy about the dog?",
+   "choices": [
+    "Beggars run the hazard of barking and biting for a supposed alms — shall a dog in another man's yard keep anyone from coming to Him?",
+    "Dogs cannot harm the elect",
+    "The dog is chained forever",
+    "She should have brought a stick"
+   ],
+   "answer": 0,
+   "explain": "The comparison shames fear by worldly example: 'The beggars that go from door to door will, rather than they will lose a supposed alms, run the hazard of the bawling, barking, and biting, too, of a dog.' Men risk more for bread than pilgrims for heaven.",
+   "quote": "run the hazard of the bawling, barking, and biting, too, of a dog;",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why do the boys get sick in spirit later from the garden by the wall?",
+   "choices": [
+    "The fruit was unripe",
+    "They plash and eat fruit from trees shooting over the wall — fruit that belongs to the enemy, though their mother only knows it is none of theirs",
+    "They ate too much supper",
+    "The fruit was poisoned by rain"
+   ],
+   "answer": 1,
+   "explain": "Christiana chides them on the lesser ground — 'my sons, you transgress, for that fruit is none of ours' — while the narrator adds the worse: 'she did not know that they did belong to the enemy.' Stolen pleasures at the very start of the way work inwardly, as the sequel shows.",
+   "quote": "my sons, you transgress, for that fruit is none of ours;",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What do the two ill-favoured ones actually want from the women?",
+   "choices": [
+    "Their letter from the King",
+    "Directions to the gate",
+    "Not money — they say so — but the women themselves, body and soul",
+    "Their bundles and provisions"
+   ],
+   "answer": 2,
+   "explain": "Christiana reads them rightly: 'you would have us body and soul, for I know it is for that you are come; but we will die rather upon the spot.' The women shriek 'Murder! murder!' — putting themselves under the laws provided for the protection of women — and relief hears from the gate.",
+   "quote": "you would have us body and soul, for I know it is for that you are come;",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What lesson does the Reliever draw from their not having a conductor?",
+   "choices": [
+    "They should never have left the gate",
+    "Conductors are given only to men",
+    "The assault was their punishment",
+    "They forgot to ask at the gate; things granted unasked are little esteemed, but felt want teaches value — and the Lord will be inquired of"
+   ],
+   "answer": 3,
+   "explain": "His doctrine of prayer is Bunyan's pastoral point: 'It is not always necessary to grant things not asked for, lest, by so doing, they become of little esteem.' The oversight is not fatal — every lodging has provision — 'But, as I said, He will be inquired of by them, to do it for them.'",
+   "quote": "It is not always necessary to grant things not asked for, lest, by so doing, they become of little esteem;",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why is Christiana's guilt over the assault heavier than Mercy's?",
+   "choices": [
+    "She had dreamed of these very two men plotting at her bed's feet before she left home, and still did not provide where provision might be had",
+    "She led the party past the garden",
+    "She told Mercy there was no danger",
+    "She forgot the letter"
+   ],
+   "answer": 0,
+   "explain": "Her confession uncovers the dream: two men 'stand at my bed’s feet, plotting how they might prevent my salvation,' speaking the fiends' words from Part 1. Forewarned and unprovided, she judges herself 'much to be blamed,' where Mercy's innocence excuses much.",
+   "quote": "stand at my bed’s feet, plotting how they might prevent my salvation.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What does the man with the muckrake show, according to the Interpreter?",
+   "choices": [
+    "A diligent labourer rewarded",
+    "A man of this world: his rake is his carnal mind, and he will not look up at the celestial crown proffered for it",
+    "A pilgrim resting",
+    "The Interpreter's gardener"
+   ],
+   "answer": 1,
+   "explain": "The Interpreter glosses each detail: the downward look shows 'earthly things, when they are with power upon men’s minds, quite carry their hearts away from God.' Christiana's cry — 'O deliver me from this muckrake!' — is the room's intended fruit.",
+   "quote": "O deliver me from this muckrake!",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why does the Interpreter call Christiana's prayer against the muckrake a rusty one?",
+   "choices": [
+    "It is forbidden to pray it",
+    "It was answered long ago",
+    "'Give me not riches' is scarce the prayer of one in ten thousand — most pray for straws, sticks, and dust",
+    "Only Christian prayed it"
+   ],
+   "answer": 2,
+   "explain": "The aside measures the church's real desires: 'That prayer, said the Interpreter, has lain by till it is almost rusty.' The women weep at the verdict — 'It is, alas! too true' — which is the room doing its work.",
+   "quote": "That prayer, Said the Interpreter, has lain by till it is almost rusty.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What does the great spider in the best room teach?",
+   "choices": [
+    "That the house is unclean",
+    "That spiders signify death",
+    "That Mercy should not fear spiders",
+    "That sinners, venomous as spiders, may by the hand of faith lay hold and dwell in the best room of the King's house"
+   ],
+   "answer": 3,
+   "explain": "Christiana's quick apprehension unlocks it — there is more than one spider, 'and spiders whose venom is far more destructive.' The Interpreter seals it: 'how full of the venom of sin soever you be, yet you may, by the hand of faith, lay hold of, and dwell in the best room.'",
+   "quote": "yet you may, by the hand of faith, lay hold of, and dwell in the best room that belongs to the King’s house above!",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why does the Interpreter show women a hen and chickens, of all emblems?",
+   "choices": [
+    "Because they are women, he chooses things easy for them — the hen's fourfold call pictures the King's methods with His people",
+    "The house keeps hens for eggs",
+    "It is a jest at their expense",
+    "Chickens signify the boys"
+   ],
+   "answer": 0,
+   "explain": "He says it plainly: 'I chose, My darlings, to lead you into the room where such things are, because you are women, and they are easy for you.' The chick lifting its head to heaven at every drink teaches gratitude; the hen's common call, special call, brooding note, and outcry map God's dealings.",
+   "quote": "because you are women, and they are easy for you.",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "What does the robin with a spider in its mouth expose?",
+   "choices": [
+    "That robins are unclean birds",
+    "Professors who seem pretty and sociable with the godly, but by themselves can catch and gobble up spiders — drink iniquity like water",
+    "That Mercy misjudged a bird",
+    "That the garden is infested"
+   ],
+   "answer": 1,
+   "explain": "Christiana's disappointment is the lesson's hook: the bird she thought lived on crumbs is 'an emblem, very apt to set forth some professors by' — fair in company, spider-eaters alone. Appearances in the Interpreter's house always cut two ways.",
+   "quote": "This robin is an emblem, very apt to set forth some professors by;",
+   "anchor": "Christiana's Journey · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why does the Interpreter wash, seal, and clothe the pilgrims before letting them depart?",
+   "choices": [
+    "They must go orderly: cleansed from the road's soil, marked between the eyes so they will be known where they go, and dressed in white linen",
+    "To make them presentable for company",
+    "Because the road ahead is muddy",
+    "As a disguise against enemies"
+   ],
+   "answer": 0,
+   "explain": "Each stage has its reason — the bath takes off travel's soil, the seal (the sum of the Passover) 'was set between their eyes' for recognition, and the raiment is 'fine linen, white and clean.' The beauty it adds makes them 'a terror one to the other,' each seeing the other's glory but not her own.",
+   "quote": "Fair as the moon.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "What does the sealed company begin to do that Bunyan plainly approves?",
+   "choices": [
+    "Compete in humility speeches",
+    "Each esteems the other better than herself — 'You are fairer than I am,' says one; 'You are more comely than I am,' says another",
+    "Compare their former sins",
+    "Sing in turns"
+   ],
+   "answer": 1,
+   "explain": "The white raiment produces mutual honour, not pride: since each sees the glory on the other that she cannot see on herself, 'they began to esteem each other better than themselves.' The children stand amazed at the fashion they are brought into.",
+   "quote": "For you are fairer than I am,",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "How does Great-heart answer Christiana's sharp question: if Christ parts with His righteousness to us, what will He have for Himself?",
+   "choices": [
+    "He borrows it back at the judgment",
+    "He has none left, and is poor for us",
+    "He has more righteousness than they need or He needs — the justifying righteousness is one He can spare, 'the gift of righteousness'",
+    "The question is improper"
+   ],
+   "answer": 2,
+   "explain": "The discourse distinguishes Christ's essential righteousnesses (which cannot be parted with) from the righteousness of obedience, which He 'for Himself wanteth not, and therefore He giveth it away.' The two-coats saying makes it vivid: 'he hath two coats, one for Himself, and one to spare.'",
+   "quote": "hence it is called “the gift of righteousness.”",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "Besides a covering, what else did pardon by deed require, on Great-heart's showing?",
+   "choices": [
+    "A pilgrimage performed",
+    "A fee at the gate",
+    "Good works to balance the account",
+    "A price paid to God: redemption from the law's curse by the blood of Him who stood in their place and died their death"
+   ],
+   "answer": 3,
+   "explain": "'In order to pardon by deed, there must something be paid to God as a price, as well as something prepared to cover us withal.' Covering and ransom together are the deed — righteousness to wear, blood to wash.",
+   "quote": "there must something be paid to God as a price, as well as something prepared to cover us withal.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "Why could Christian's burden not be loosed by any other means, according to Great-heart?",
+   "choices": [
+    "It was belief of this pardon that cut the strings — and he was suffered to carry it to the Cross as a proof of the virtue of this",
+    "His burden was heavier than most",
+    "The strings were enchanted",
+    "He had not confessed enough"
+   ],
+   "answer": 0,
+   "explain": "'It was the belief of this, that cut those strings, that could not be cut by other means.' Doctrine, believed, does what effort could not — the same sight now makes Christiana's heart 'ten times more lightsome and joyous.'",
+   "quote": "it was the belief of this, that cut those strings, that could not be cut by other means;",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "What caution does Great-heart add to Christiana's warm wish that everyone could see what she has seen?",
+   "choices": [
+    "The wish is too bold to utter",
+    "Not all who saw the blood were moved — some laughed and hardened their hearts; what she has comes by special grace, the hen's special call, not the common",
+    "Others would be jealous",
+    "The sight fades quickly"
+   ],
+   "answer": 1,
+   "explain": "He corrects her arithmetic of feeling: 'There were that stood by, and that saw the blood run from His heart to the ground, and yet were so far off this, that, instead of lamenting, they laughed at Him.' Her experience is 'a peculiar impression' — grace, not the sight alone.",
+   "quote": "instead of lamenting, they laughed at Him;",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "Why are Simple, Sloth, and Presumption hanged in irons beside the way now?",
+   "choices": [
+    "They robbed pilgrims",
+    "They slept on the King's highway",
+    "They would not be pilgrims themselves and hindered all they could — turning several out of the way and bringing ill reports of the Lord, the land, and His servants",
+    "They broke the chains of the byways"
+   ],
+   "answer": 2,
+   "explain": "Sleep has ripened into judgment: they 'taught them to presume that they should do well at last,' and turned Slow-pace, No-heart, Dull, and others aside. Mercy refuses pity: 'let them hang, and their names rot, and their crimes live forever against them.'",
+   "quote": "let them hang, and their names rot, and their crimes live forever against them.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "Why is the spring at the hill's foot dirty now, and what is the remedy?",
+   "choices": [
+    "Sheep have drunk from it",
+    "The well is nearly dry",
+    "Leaves have fallen in",
+    "Some who do not desire pilgrims to quench their thirst have fouled it with their feet; let the water stand in a sweet vessel and the dirt sinks, leaving it clear"
+   ],
+   "answer": 3,
+   "explain": "The muddied spring is Bunyan's figure for corrupted ordinances: the water is still good if handled rightly — 'it will do, if taken up, and put into a vessel that is sweet and good; for then the dirt will sink to the bottom.'",
+   "quote": "for then the dirt will sink to the bottom, and the water come out by itself more clear.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "What amazes Christiana about the two byways, though now chained, posted, ditched, and hedged?",
+   "choices": [
+    "That men will still adventure there rather than take the pains to go up the hill",
+    "That anyone ever found them",
+    "That the chains are broken",
+    "That Formality survived"
+   ],
+   "answer": 0,
+   "explain": "Great-heart's report is of willful ease: warned by the King's servants, the byway-choosers answer, 'we will certainly do whatsoever thing goeth forth out of our own mouth.' Christiana's verdict: 'The way of the slothful man is as an hedge of thorns' — they will 'walk upon a snare' rather than climb.",
+   "quote": "The way of the slothful man is as an hedge of thorns.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "How does little James turn Mercy's proverb against her at the arbour?",
+   "choices": [
+    "He quotes her own song",
+    "She says going down the hill is easy; he answers that the day is coming when going down hill will be the hardest of all",
+    "He refuses to rest",
+    "He says the ladder is for boys only"
+   ],
+   "answer": 1,
+   "explain": "The child had said the way to heaven is as up a ladder and to hell as down a hill, preferring the ladder. When Mercy cites ease, he caps it eschatologically, and Great-heart approves: ''Tis a good boy, thou hast given her a right answer.'",
+   "quote": "The day is coming, when, in my opinion, going down hill will be the hardest of all.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "Why do pilgrims come off losers at resting-places, as Christiana does with her forgotten bottle?",
+   "choices": [
+    "Thieves frequent the arbours",
+    "The bottles are too small",
+    "Sleep or forgetfulness: some sleep when they should watch, and some forget when they should remember, even under their greatest enjoyments",
+    "Rest is forbidden to pilgrims"
+   ],
+   "answer": 2,
+   "explain": "Great-heart generalises from this arbour's history — Christian lost his roll here, Christiana her bottle: 'Pilgrims should watch, and remember what they have already received under their greatest enjoyments; but for want of doing so, ofttimes their rejoicing ends in tears.'",
+   "quote": "Some sleep when they should keep awake; and some forget when they should remember;",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "What is the stage by the road for, with its plate of verses?",
+   "choices": [
+    "It is where pilgrims rest",
+    "It marks the lions' boundary",
+    "It is a preaching place",
+    "To punish, and to warn: Mistrust and Timorous were burned through the tongue with a hot iron there for hindering Christian"
+   ],
+   "answer": 3,
+   "explain": "The inscription says the stage 'was built to punish such upon, who through Timorousness or Mistrust, shall be afraid to go further on pilgrimage.' The false tongue that dissuaded a pilgrim is punished in the tongue — Mercy matches it with the psalm's 'Sharp arrows of the mighty, with coals of juniper.'",
+   "quote": "This stage, was built to punish such upon, who through Timorousness or Mistrust, shall be afraid to go further on pilgrimage;",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "What does Christiana cry as the giant Grim backs the lions and bids them turn aside?",
+   "choices": [
+    "Though the highways have been unoccupied and travellers driven to bypaths, it must not be so now she is risen — 'I am risen a mother in Israel'",
+    "She begs passage for the children's sake",
+    "She offers the giant her letter",
+    "She calls for the Porter"
+   ],
+   "answer": 0,
+   "explain": "Her Deborah-echo is the party's courage at its highest: disuse of the highway is itself part of the enemy's victory, and a mother in Israel refuses it. Great-heart then does the fighting — breaking Grim's helmet and cutting off his arm — but the defiance is hers.",
+   "quote": "I am risen a mother in Israel.",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "What do the boys reveal about themselves at the lions, and how does Great-heart take it?",
+   "choices": [
+    "They run ahead to fight",
+    "They who loved to go before when no danger approached cringe behind when the lions appear — he smiles and names the pattern",
+    "They faint outright",
+    "They hide their faces and sing"
+   ],
+   "answer": 1,
+   "explain": "'How now, my boys, do you love to go before, when no danger doth approach, and love to come behind so soon as the lions appear?' The gentle mockery teaches what the chained lions cannot: the pilgrims pass 'without further hurt,' trembling but through.",
+   "quote": "do you love to go before, when no danger doth approach, and love to come behind so soon as the lions appear?",
+   "anchor": "Christiana's Journey · part 3",
+   "part": 3
+  },
+  {
+   "q": "Why does Great-heart have to leave the pilgrims at the Porter's lodge?",
+   "choices": [
+    "He is at his Lord's commandment — and here, he tells them, they failed at first: they should have begged at the gate that he go quite through with them",
+    "His work is finished",
+    "The Porter forbids conductors",
+    "He is wounded from the fight"
+   ],
+   "answer": 0,
+   "explain": "His parting is a second lesson in asking: 'when He bid me come thus far with you, then you should have begged me of Him to have gone quite through with you, and He would have granted your request.' The omission will be repaired by petition later in this part.",
+   "quote": "then you should have begged me of Him to have gone quite through with you, and He would have granted your request.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Mercy make of her laughing dream of the solitary place and the winged one?",
+   "choices": [
+    "A warning of pride",
+    "Christiana judges it a good dream whose second part she will find fulfilled at last, as the first part has begun to come true",
+    "A mere effect of supper",
+    "A dream to forget"
+   ],
+   "answer": 1,
+   "explain": "In the dream her complaint of a hard heart is answered with 'Peace be to thee,' silver and gold, a crown, and 'Welcome, daughter' at the throne. Christiana's reading rests on experience: 'as you have begun to find the first part true, so you shall find the second at last.'",
+   "quote": "Peace be to thee.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Prudence's catechising of the boys prove about Christiana?",
+   "choices": [
+    "The boys were taught at the Interpreter's",
+    "They learned it on the road",
+    "She has taught them well at home — the youngest answers for the Trinity, and each elder boy builds on the last",
+    "They are naturally gifted only"
+   ],
+   "answer": 2,
+   "explain": "Prudence says it to her face: 'You are to be commended for thus bringing up your children.' James, the youngest, answers who made and saves him; Joseph defines salvation; Samuel describes heaven; Matthew handles eternity and the resurrection. The catechism is Bunyan's brief for household instruction.",
+   "quote": "You are to be commended for thus bringing up your children.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Joseph's answer show about why salvation must be God's work?",
+   "choices": [
+    "Men can free themselves with help",
+    "Salvation is man's design",
+    "Only the willing are in danger",
+    "Sin is so great and mighty a tyrant that none can pull us out of its clutches but God — and God is good enough to do it"
+   ],
+   "answer": 3,
+   "explain": "The boy's logic is the gospel in two clauses: the tyrant's strength and God's goodness. Asked God's design in saving, he adds the end: 'The glorifying of His name, of His grace, and justice, etc., and the everlasting happiness of His creature.'",
+   "quote": "That sin is so great and mighty a tyrant, that none can pull us out of its clutches, but God;",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "Why does Mr. Brisk's courtship of Mercy cool so quickly?",
+   "choices": [
+    "He finds her always making hose and garments for the poor — and her wealth is laid up in good works, not housekeeping gain",
+    "Mercy is rude to him",
+    "He hears she has no dowry",
+    "Prudence forbids the match"
+   ],
+   "answer": 0,
+   "explain": "He had taken her for 'a good housewife' because never idle; seeing the industry is charity — 'Clothe the naked' — 'his countenance fell.' Prudence had predicted it: Mercy and he 'are of tempers so different, that I believe they will never come together.'",
+   "quote": "Clothe the naked, said she. With that his countenance fell.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Mercy resolve if her conditions cost her every suitor?",
+   "choices": [
+    "She will soften her practice",
+    "She will die a maid, or her conditions shall be to her as a husband — she cannot change her nature",
+    "She will marry for safety",
+    "She will leave the pilgrimage"
+   ],
+   "answer": 1,
+   "explain": "'I purpose never to have a clog to my soul.' Her sister Bountiful's fate — cried down at the cross and turned out of doors by a professing churl for the same kindness — stands behind the resolve: the practice of mercy is not negotiable.",
+   "quote": "I will die a maid, or my conditions shall be to me as a husband.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "How does Mr. Skill diagnose Matthew's gripes before anyone tells him of the orchard?",
+   "choices": [
+    "The boy caught a chill at the arbour",
+    "He ate too much lamb",
+    "The boy has been tampering with something that lies in his maw undigested and will not away without means — he must purge or die",
+    "He is homesick"
+   ],
+   "answer": 2,
+   "explain": "The physician reads the case from the boy: undigested matter in the maw. Samuel's memory supplies the cause — the fruit plashed over the wall — and Skill names it: 'It is the fruit of Beelzebub’s orchard. I do marvel that none did warn you of it; many have died thereof.' Sin eaten in Part 2 works as sickness in Part 4.",
+   "quote": "It is the fruit of Beelzebub’s orchard.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "Why does the first purge fail, and what is the effectual one made of?",
+   "choices": [
+    "The boy refused the first",
+    "The dose was too strong",
+    "It was given at the wrong hour",
+    "It was too weak — goat's blood, heifer's ashes, hyssop; the effectual pill is made ex carne et sanguine Christi, taken with a promise or two, salt, and the tears of repentance"
+   ],
+   "answer": 3,
+   "explain": "Bunyan's Latin is the doctrine: the pill is 'made up into pills, with a promise or two, and a proportionable quantity of salt,' taken 'three at a time fasting, in half a quarter of a pint of the tears of repentance.' Legal remedies are weak; Christ applied with promises and repentance works kindly.",
+   "quote": "And it was made up into pills, with a promise or two, and a proportionable quantity of salt.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "Why does Matthew at first refuse the pill, and what persuades him?",
+   "choices": [
+    "It goes against his stomach and he fears vomiting it up; his mother tastes it — 'sweeter than honey' — and pleads by every love he bears",
+    "He distrusts physicians",
+    "He is asleep",
+    "He wants the weaker purge"
+   ],
+   "answer": 0,
+   "explain": "The exchange is pastoral psychology: the cure that heals is first nauseous to the patient. Christiana's tasting converts the medicine's reputation — 'Oh, Matthew, this potion is sweeter than honey' — and love's argument ('If thou lovest thy mother... take it') carries what authority could not.",
+   "quote": "Oh, Matthew, said she, this potion is sweeter than honey.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Skill say the pill is good for, beyond this cure?",
+   "choices": [
+    "Only bowel complaints",
+    "It is an universal pill, good against all diseases pilgrims are incident to, preventive as well as curative — used as prescribed, it will keep good time out of mind",
+    "Only children's sickness",
+    "Only this once"
+   ],
+   "answer": 1,
+   "explain": "The physic is the Word applied: 'if a man will but use this physic as he should, it will make him live forever.' But the prescription binds: given 'no other way but as I have prescribed; for, if you do, they will do no good.' Christiana takes twelve boxes and vows never to take other physic.",
+   "quote": "It is an universal pill; it is good against all the diseases that Pilgrims are incident to;",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Prudence teach Matthew about why physic is bitter and purging?",
+   "choices": [
+    "Bitterness proves strength",
+    "It is a trade secret",
+    "Bitterness shows how unwelcome the Word and its effects are to a carnal heart; purging shows the Word, working effectually, cleanses heart and mind as physic cleanses the body",
+    "To make patients grateful"
+   ],
+   "answer": 2,
+   "explain": "The healed boy's questions turn his sickness into a school: 'look, what the one doth to the body, the other doth to the soul.' The catechism of nature that follows — fire, sunbeams, clouds, rainbow, springs, pelican, cock — trains pilgrims to read the world as God's second book.",
+   "quote": "To show that the Word, when it works effectually, cleanseth the heart and mind.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "Why is Christiana shown Eve's apple in the closet, and what is her answer when asked what it is?",
+   "choices": [
+    "She calls it a relic to worship",
+    "She says it is a common apple",
+    "She refuses to look",
+    "'It is food or poison, I know not which' — the thing itself is ambiguous until its story is opened to her"
+   ],
+   "answer": 3,
+   "explain": "The sights of the house are for meditation on the way: the apple (beware), Jacob's ladder (angels ascending), the golden anchor (to 'lay hold of that within the veil... in case you should meet with turbulent weather'), and Abraham's altar. Prudence's song sums them: do not let the sights suffice 'Until, with Abr’am, you have gave Your best a sacrifice.'",
+   "quote": "It is food or poison, I know not which.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "How is Great-heart's return obtained, and why does the detail matter?",
+   "choices": [
+    "Joseph reminds his mother to petition the Interpreter — she had almost forgot — and the answer comes: 'Go tell them that I will send him'",
+    "He returns of his own accord",
+    "The Porter hires him",
+    "He never left"
+   ],
+   "answer": 0,
+   "explain": "The part bookends the asking lesson: what was omitted at the gate is now supplied by petition, prompted by a child. 'Good boy, said she, I had almost forgot.' Prayer in this book is repeatedly a remembered, written, sent thing.",
+   "quote": "Go tell them that I will send him.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "What does Piety bring running after them at the brow of the hill?",
+   "choices": [
+    "The forgotten bottle of spirits",
+    "A scheme of all the things they saw at the house, to look on when forgetful and call them to remembrance",
+    "A second anchor",
+    "A letter from the Interpreter"
+   ],
+   "answer": 1,
+   "explain": "The map of sights is Bunyan's doctrine of remembrance made portable — meditation needs its helps. It pairs with the country birds' psalmody heard in the grove: creation and the house together furnish the pilgrim's memory for the road.",
+   "quote": "upon which thou mayest look when thou findest thyself forgetful, and call those things again to remembrance for thy edification and comfort.",
+   "anchor": "Christiana's Journey · part 4",
+   "part": 4
+  },
+  {
+   "q": "Why, on Great-heart's showing, did Christian meet Apollyon in the Valley of Humiliation?",
+   "choices": [
+    "The fray was the fruit of the slips he got going down the hill — those who get slips there must look for combats here",
+    "The Valley is haunted by a foul fiend",
+    "Apollyon ambushes all pilgrims there",
+    "Christian provoked him by pride"
+   ],
+   "answer": 0,
+   "explain": "Great-heart corrects the popular superstition: people think the place haunted, 'when, alas! it is for the fruit of their doing, that such things do befall them there.' The pillar in the Valley preaches the same sermon: 'Let Christian’s slips, before he came hither... be a warning to those that come after.'",
+   "quote": "Let Christian’s slips, before he came hither, and the battles that he met with in this place, be a warning to those that come after.",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What does Great-heart claim for the Valley of Humiliation itself?",
+   "choices": [
+    "It is barren and to be hurried through",
+    "It is the best and most useful ground in all those parts — fat soil, beautified with lilies, where labouring men have got good estates",
+    "It is dangerous even to the humble",
+    "It belongs to Apollyon"
+   ],
+   "answer": 1,
+   "explain": "His paradox is the Valley's doctrine: 'for God resisteth the proud, but gives grace unto the humble,' and the soil 'doth bring forth by handfuls.' Some have wished the whole way to the Father's house lay here — 'but the way is the way, and there is an end.'",
+   "quote": "for God resisteth the proud, but gives grace unto the humble,",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What does the shepherd's boy in mean clothes sing, and why does Great-heart bid them hearken?",
+   "choices": [
+    "A song of his father's flock",
+    "A warning against the Valley",
+    "He that is down needs fear no fall; he that is humble shall ever have God for his guide — the boy wears more heart's-ease than silk and velvet",
+    "A lament for his poverty"
+   ],
+   "answer": 2,
+   "explain": "The boy is the Valley's living commentary: content with little or much, craving contentment still. Great-heart's verdict: 'this boy lives a merrier life... than he that is clad in silk and velvet.'",
+   "quote": "He that is down needs fear no fall;",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "Why does Mercy love the Valley so particularly?",
+   "choices": [
+    "It is where she was born",
+    "The lilies remind her of home",
+    "Great-heart praises her there",
+    "It suits her spirit: no rattling of coaches, room to think what she is and what the King has called her to, until her eyes become like the fish-pools of Heshbon"
+   ],
+   "answer": 3,
+   "explain": "Her speech is the Valley's interior: 'here one may, without much molestation, be thinking what he is, whence he came, what he has done, and to what the King has called him.' They that go rightly through the Valley of Baca make it a well.",
+   "quote": "here one may, without much molestation, be thinking what he is, whence he came, what he has done,",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "Why is the narrow passage beyond Forgetful Green the most dangerous place in the Valley?",
+   "choices": [
+    "Pilgrims meet their brunt there when they forget what favours they have received, and how unworthy they are of them",
+    "It is Apollyon's own ground",
+    "The path is narrowest there",
+    "Giants frequent it"
+   ],
+   "answer": 0,
+   "explain": "Great-heart locates the battle's cause in the pilgrim, not the fiend: forgetfulness of grace is the open gate. Christian's blood on the stones and the shivers of Apollyon's darts still testify on the spot.",
+   "quote": "it is when they forget what favours they have received, and how unworthy they are of them.",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "Why do the women and children fare better in the Valley of the Shadow of Death than Christian did?",
+   "choices": [
+    "The Valley has been cleared since",
+    "They have daylight, and they have Mr. Great-heart for their conductor",
+    "They are braver by nature",
+    "They pass by another path"
+   ],
+   "answer": 1,
+   "explain": "The narrator states both mercies plainly. Christian 'went here all alone in the night,' as Christiana now realises: 'Poor man, he went here all alone in the night... Many have spoke of it, but none can tell what the Valley of the Shadow of Death should mean, until they come in it themselves.'",
+   "quote": "Poor man, he went here all alone in the night;",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What happens when the shapeless fiend comes on and the conductor meets it?",
+   "choices": [
+    "Great-heart wounds it",
+    "It speaks and departs",
+    "It vanishes to all their sights — and they remember, 'Resist the devil, and he will flee from you'",
+    "It seizes the foremost boy"
+   ],
+   "answer": 2,
+   "explain": "The episode is James's text enacted: the fiend that Christiana could not describe ('It is like I cannot tell what') cannot stand a faced resistance. Great-heart's only preparation was, 'Let them that are most afraid, keep close to me.'",
+   "quote": "Resist the devil, and he will flee from you.",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What stops the whole company in the middle of the Valley, and what ends the stop?",
+   "choices": [
+    "A river in flood",
+    "The lion returns",
+    "A snare across the path",
+    "A pit across the whole breadth of the way, with mist and darkness so they cannot see — they stand still, cry and pray, and God sends light and deliverance"
+   ],
+   "answer": 3,
+   "explain": "The guide's counsel is stillness, not scrambling: 'Fear not, stand still, and see what an end will be put to this also.' His own confession steadies them — he has been 'much harder put to it than now I am, and yet you see I am alive' — and prayer, not daylight, clears the pit.",
+   "quote": "Fear not, stand still, and see what an end will be put to this also.",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What does Samuel say among the Valley's stinks and smells?",
+   "choices": [
+    "It is not so bad to go through here as to abide here always — perhaps we go this way so that our home may be made the sweeter to us",
+    "He begs to turn back",
+    "He asks for the spirits",
+    "He wishes Christian were there"
+   ],
+   "answer": 0,
+   "explain": "Great-heart commends it: 'Well said, Samuel, thou hast now spoke like a man.' The boy adds that if he gets out again he will 'prize light and good way better than ever I did in all my life' — the Valley teaching valuation by contrast.",
+   "quote": "it is not so bad to go through here, as it is to abide here always;",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "Who lies rent in the ditch among the snares, and what is his lesson?",
+   "choices": [
+    "Take-heed, who escaped",
+    "Heedless, who set out lightly on pilgrimage and came without a guide — one of many killed hereabout",
+    "A robber of Little-faith",
+    "An unknown pilgrim"
+   ],
+   "answer": 1,
+   "explain": "Take-heed was slain with him, though another escaped — the ditch preaches Great-heart's moral: 'men are so foolishly venturous, as to set out lightly on pilgrimage, and to come without a guide.' Christian's escape here was a wonder of love and a good heart.",
+   "quote": "You cannot imagine how many are killed hereabout, and yet men are so foolishly venturous, as to set out lightly on pilgrimage,",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What is Giant Maul's charge against Great-heart, and Great-heart's defence?",
+   "choices": [
+    "Theft of the pilgrims' goods",
+    "Trespass on the giant's ground",
+    "Maul calls him a kidnapper who gathers women and children into a strange country; Great-heart owns the deed and names it his commission — to turn them from darkness to light",
+    "Breaking the lions' peace"
+   ],
+   "answer": 2,
+   "explain": "Maul 'did use to spoil young pilgrims with sophistry' — his weapon is argument, and the parley is the first battle. Great-heart states his trade: 'I am commanded to do my endeavour to turn men, women, and children, from darkness to light, and from the power of Satan unto God.' Then the club and sword decide.",
+   "quote": "from darkness to light, and from the power of Satan unto God:",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What does Great-heart say of his small hurt after the fight with Maul?",
+   "choices": [
+    "He hides it from the women",
+    "He counts it a shame",
+    "He asks for physic",
+    "It is a proof of his love to his Master and to them, and shall be a means, by grace, to increase his reward at last"
+   ],
+   "answer": 3,
+   "explain": "His wound-theology matches his head-on-pillar sermon. Asked if he was afraid, he answers with his rule: 'It is my duty to distrust my own ability, that I may have reliance on Him that is stronger than all.' Knocked to one knee at the first blow, he thought of his Master, 'and yet He it was that conquered at the last.'",
+   "quote": "It is my duty, said he, to distrust my own ability, that I may have reliance on Him that is stronger than all.",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "How does old Honest, found asleep under the oak, account for coming from the town of Stupidity, worse than the City of Destruction?",
+   "choices": [
+    "They lie more off from the sun, and so are more cold and senseless — but if the Sun of Righteousness arises on a man in a mountain of ice, his frozen heart shall thaw",
+    "His town drove him out",
+    "He left by accident",
+    "He is not really from there"
+   ],
+   "answer": 0,
+   "explain": "The geography is spiritual temperature: distance from the sun makes coldness, not impossibility. 'And thus it hath been with me.' His first act on waking — standing on guard, vowing to fight while breath is in him, for 'a Christian can never be overcome, unless he should yield of himself' — proves the thaw.",
+   "quote": "yet if the Sun of Righteousness will arise upon him, his frozen heart shall feel a thaw;",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "Why does Great-heart call Mr. Fearing one of the most troublesome pilgrims, yet bear with him gladly?",
+   "choices": [
+    "Fearing paid him well",
+    "Men of his calling are often entrusted with just such as Fearing was — a man with the root of the matter in him, frighted at every straw",
+    "Fearing was his kinsman",
+    "He did not know him long"
+   ],
+   "answer": 1,
+   "explain": "Honest's character is exact: 'He was a man that had the root of the matter in him; but he was one of the most troublesome pilgrims that ever I met with in all my days.' He lay roaring at the Slough a month, shrank at the gate though the door stood open, and carried, as Great-heart thinks, 'a Slough of Despond in his mind' everywhere.",
+   "quote": "He was a man that had the root of the matter in him;",
+   "anchor": "Christiana's Journey · part 5",
+   "part": 5
+  },
+  {
+   "q": "What was remarkable about Mr. Fearing's crossing of the river where there was no bridge?",
+   "choices": [
+    "The water was lower than Great-heart ever saw it — he went over not much above wet-shod, saying, 'I shall, I shall'",
+    "He was carried by angels visibly",
+    "He refused to cross for a year",
+    "The river was frozen"
+   ],
+   "answer": 0,
+   "explain": "The man who lay a month at the Slough finds the last water the shallowest: the terror was in his mind, not the river. His parting words answer his whole life's doubt — 'I shall, I shall' — and Great-heart 'never had doubt about him.'",
+   "quote": "the water of that river was lower at this time than ever I saw it in all my life.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "How does Great-heart explain why such a good man lived all his days in the dark?",
+   "choices": [
+    "He was secretly in sin",
+    "Some must pipe and some must weep; Fearing played the bass — the string God touches first when He sets a soul in tune",
+    "He lacked a good guide",
+    "He read the wrong books"
+   ],
+   "answer": 1,
+   "explain": "The music metaphor dignifies the temperament: 'The first string that the musician usually touches is the bass, when he intends to put all in tune. God also plays upon this string first.' Fearing's imperfection was only that 'he could play upon no other music but this, till towards his latter end.'",
+   "quote": "The first string that the musician usually touches is the bass, when he intends to put all in tune.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "What does Christiana find comforting in Fearing's story, and wherein does she differ from him?",
+   "choices": [
+    "She had no fears at all",
+    "His fears were about lions, hers about hell",
+    "His troubles broke out and kept him from knocking; hers stayed within and made her knock the louder",
+    "She knocked less than he"
+   ],
+   "answer": 2,
+   "explain": "Her comparison is precise self-knowledge: 'His troubles were so great, they break out; but mine I kept within... my trouble was always such as made me knock the louder.' The same fear, two instruments — the bass in different hands.",
+   "quote": "but my trouble was always such as made me knock the louder.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "What does young James contribute to the discourse on fear?",
+   "choices": [
+    "Fear proves reprobation",
+    "All fear is unbelief",
+    "Fearing should be forgotten",
+    "'No fears, no grace' — there is not always grace where there is fear of hell, but there is no grace where there is no fear of God"
+   ],
+   "answer": 3,
+   "explain": "The boy's distinction earns Great-heart's seal: 'Well said, James, thou hast hit the mark; for the fear of God is the beginning of wisdom; and, to be sure, they that lack the beginning, have neither middle nor end.' Matthew likewise reasons that fear of being graceless may accompany salvation, since it did in so good a man.",
+   "quote": "for the fear of God is the beginning of wisdom; and, to be sure, they that lack the beginning, have neither middle nor end.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "What was Mr. Self-will's principle, and his Scriptures for it?",
+   "choices": [
+    "That those who have the virtues of godly men may also practise their vices — David's adultery, Solomon's wives, Sarah's and Rahab's lies, Jacob's guile",
+    "That pilgrims need no Scripture",
+    "That the gate is unnecessary",
+    "That repentance ends at death"
+   ],
+   "answer": 0,
+   "explain": "Honest's catalogue is a parody of proof-texting: each saint's fall becomes a licence. Great-heart names the fallacy — sins 'of infirmity' in good men are turned into allowance 'of a presumptuous mind'; it is as if a child that stumbled into mire licensed a man to 'willfully lie down and wallow like a boar therein.'",
+   "quote": "therefore he might willfully lie down and wallow like a boar therein.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "Why is Self-will's defence — that sinning openly by opinion is more honest than sinning against one's opinion — judged worse, not better?",
+   "choices": [
+    "It is a logical contradiction",
+    "The one stumbles beholders accidentally; the other pleads them into the snare",
+    "It offends against manners",
+    "It uses Scripture wrongly"
+   ],
+   "answer": 1,
+   "explain": "Great-heart's grading is fine: 'though to let loose the bridle to lusts, while our opinions are against such things, is bad; yet, to sin, and plead a toleration so to do, is worse.' Honest adds the social damage: many share the mind without the mouth, 'and that makes going on pilgrimage of so little esteem as it is.'",
+   "quote": "yet, to sin, and plead a toleration so to do, is worse.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "What has old Honest observed of pilgrims across many days on the road?",
+   "choices": [
+    "All persevere alike",
+    "Only the young succeed",
+    "Every pattern: some set out to drive the world before them and die in the wilderness; some who promised nothing prove very good pilgrims; some run forward and as fast back",
+    "Speed is the surest sign"
+   ],
+   "answer": 2,
+   "explain": "His catalogue is the book's realism about profession — vaunters fleeing at a false alarm, men sure there is a Paradise who return saying there is none. It is why the inn's door is for 'none but pilgrims' and why guides test their company.",
+   "quote": "I have seen some that have promised nothing, at first setting out to be pilgrims,",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "Why does Gaius urge Christiana to give Mercy to Matthew?",
+   "choices": [
+    "To reward Mercy's service",
+    "To settle Mercy before the road",
+    "Because Matthew asked him",
+    "To take her into a nearer relation and preserve a posterity in the earth, that Christian's family may spread and his name not be forgotten"
+   ],
+   "answer": 3,
+   "explain": "The match is dynastic and doctrinal at once: 'Fall it cannot, but be diminished it may.' Gaius's genealogy of Christian's stock — Stephen stoned, James beheaded, Ignatius to the lions, Polycarp in the fire — frames the marriage as the family's continuation under persecution's memory.",
+   "quote": "Fall it cannot, but be diminished it may;",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "What is Gaius's argument 'on the behalf of women, to take away their reproach'?",
+   "choices": [
+    "As death and the curse came by a woman, so did life and health — God sent forth His Son made of a woman, and women ministered to Christ, wept at the cross, and first brought tidings of the resurrection",
+    "Women suffer more than men",
+    "Eve was deceived, not disobedient",
+    "The pilgrimage is easier for women"
+   ],
+   "answer": 0,
+   "explain": "His catalogue answers the reproach from the record: 'I read not, that ever any man did give unto Christ so much as one groat; but the women followed Him, and ministered to Him of their substance.' The conclusion: women 'are sharers with us in the grace of life.'",
+   "quote": "but the women followed Him, and ministered to Him of their substance.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "How does Gaius turn the laying of the supper table into doctrine?",
+   "choices": [
+    "The table must be laid before eating",
+    "All preaching, books, and ordinances here are but the laying of trenchers and setting of salt, compared with the feast the King will make at His house",
+    "Cookery pictures doctrine",
+    "Supper ends the day's talk"
+   ],
+   "answer": 1,
+   "explain": "Matthew's appetite prompts it: 'So let all ministering doctrines to thee, in this life, beget in thee a greater desire to sit at the supper of the great King in His kingdom.' Every dish then preaches — heave-shoulder and wave-breast for prayer and praise, butter and honey for judgment, nuts for hard texts whose shells keep kernels from eaters.",
+   "quote": "are but as the laying of the trenchers, and as setting of salt upon the board,",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "How does Gaius solve Honest's riddle of the man who had the more, the more he cast away?",
+   "choices": [
+    "A merchant and his ballast",
+    "A pilgrim dropping his burden",
+    "He that bestows his goods upon the poor shall have as much again, and ten times more",
+    "A farmer sowing seed"
+   ],
+   "answer": 2,
+   "explain": "Gaius answers from experience, not wit: 'nothing teaches like experience; I have learned of my Lord to be kind; and have found by experience, that I have gained thereby.' His texts are the scatterer who increases and the withholder who tends to poverty.",
+   "quote": "There is that scattereth, and yet increaseth; and there is that withholdeth more than is meet; but it tendeth to poverty.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "Why, in Honest's judgement, does the young man's grace shine clearest beside the old man's?",
+   "choices": [
+    "Young men try harder",
+    "Old men have less grace",
+    "Old age cannot be gracious",
+    "He treads as even against strong corruptions, where the old man's corruptions are decayed by nature — opposition is the fairest discovery of grace's strength"
+   ],
+   "answer": 3,
+   "explain": "His warning is against a common self-deceit: 'old men have blessed themselves with this mistake, namely, taking the decays of nature for a gracious conquest over corruptions.' The old are best for advice, having 'seen most of the emptiness of things' — but evenness under assault proves the work.",
+   "quote": "taking the decays of nature for a gracious conquest over corruptions,",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "How does Great-heart read Isaiah's 'no form or comeliness' and the 'dry ground'?",
+   "choices": [
+    "The Jewish church had lost almost all the sap of religion; and the words are spoken in the person of unbelievers, who lack the eye to see into the Prince's heart and judge by His outside",
+    "Christ was truly deformed",
+    "The prophet erred",
+    "It refers to His childhood"
+   ],
+   "answer": 0,
+   "explain": "His gem analogy carries it: men 'that know not that precious stones are covered over with a homely crust... cast it again away, as men do a common stone.' Unbelief's aesthetic is the error — the same error the townsfolk made with Christian, and the fair made with both pilgrims.",
+   "quote": "because they know not what they have found, cast it again away, as men do a common stone.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "Why does the party arm itself and walk a mile into the fields after breakfast?",
+   "choices": [
+    "To hunt for the robbers",
+    "To clear the King's highway of Slay-good, a giant who annoys these parts and is master of a number of thieves — and they find him rifling Feeble-mind, meaning to pick his bones",
+    "To exercise after supper",
+    "To visit Feeble-mind"
+   ],
+   "answer": 1,
+   "explain": "Gaius proposes the expedition as neighbourly duty: 'it would be well if we could clear these parts of him.' The giant is 'of the nature of flesh-eaters' — the rescue interrupts a murder already begun.",
+   "quote": "He is master of a number of thieves; it would be well if we could clear these parts of him.",
+   "anchor": "Christiana's Journey · part 6",
+   "part": 6
+  },
+  {
+   "q": "What does Feeble-mind say kept him alive in Slay-good's den?",
+   "choices": [
+    "He went not willingly and kept his heart whole towards his Master — by the laws of Providence no such captive dies by the enemy's hand",
+    "His weakness shamed the giant",
+    "He promised a ransom",
+    "He hid in the den"
+   ],
+   "answer": 0,
+   "explain": "His confidence was doctrinal, not lucky: 'not any pilgrim that is taken captive by violent hands, if he keeps heart-whole towards his Master, is, by the laws of Providence, to die by the hand of the enemy.' Robbed he expected to be, 'and robbed to be sure I am; but I am, as you see, escaped with life.'",
+   "quote": "if he keeps heart-whole towards his Master, is, by the laws of Providence, to die by the hand of the enemy.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What is Feeble-mind's resolution for the road, given his strength?",
+   "choices": [
+    "To return home when tired",
+    "To run when he can, to go when he cannot run, and to creep when he cannot go — his mind is fixed beyond the river",
+    "To wait for a conductor forever",
+    "To travel only by day"
+   ],
+   "answer": 1,
+   "explain": "His creed of degrees is the part's motto for the weak: 'to run when I can, to go when I cannot run, and to creep when I cannot go.' He came from the town of Uncertain, was entertained at the gate without objection to his 'weakly looks,' and was carried up the Hill Difficulty — the way has provisions for crawlers.",
+   "quote": "to run when I can, to go when I cannot run, and to creep when I cannot go.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What irony does Feeble-mind sing over Mr. Not-right, struck dead by a thunderbolt?",
+   "choices": [
+    "Not-right was the stronger pilgrim",
+    "The thunderbolt was meant for Feeble-mind",
+    "Not-right escaped the giant by nimble heels and died; Feeble-mind was taken and lives — 'Hands cross’d gives death to him, and life to me'",
+    "Escape is always safer"
+   ],
+   "answer": 2,
+   "explain": "His verses turn providence over honestly: 'That very providence, whose face is death, Doth ofttimes to the lowly life bequeath.' The nimble man's flight and the feeble man's capture exchange ends — a standing rebuke to judging safety by speed.",
+   "quote": "I taken was, he did escape and flee;",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "Why does Gaius charge the pilgrims nothing?",
+   "choices": [
+    "He is rich and needs nothing",
+    "Mnason pays for all",
+    "The King forbids inns to charge",
+    "At his house pilgrims pay nothing — he boards them by the year and looks for his pay from the good Samaritan, who promised to repay all charges at his return"
+   ],
+   "answer": 3,
+   "explain": "The inn is kept on credit against the Samaritan's promise. Great-heart's blessing quotes the epistle back to him: 'Beloved, thou dost faithfully whatsoever thou dost to the brethren, and to strangers.' Hospitality here is an investment held by Another.",
+   "quote": "He boarded them by the year, but looked for his pay from the good Samaritan,",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "Why does Feeble-mind beg to come behind rather than with the company?",
+   "choices": [
+    "He fears his many infirmities — offended at laughter, gay attire, unprofitable questions — will make him a burden to himself and to them",
+    "He prefers solitude",
+    "He doubts the guide",
+    "His sickness is contagious"
+   ],
+   "answer": 0,
+   "explain": "His self-knowledge is exact and tender: 'I do not yet know all the truth; I am a very ignorant Christian man; sometimes, if I hear some rejoice in the Lord, it troubles me, because I can not do so too.' He is 'as a lamp despised' beside the strong.",
+   "quote": "sometimes, if I hear some rejoice in the Lord, it troubles me, because I can not do so too.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What does Great-heart answer to Feeble-mind's plea to be left behind?",
+   "choices": [
+    "The road is too dangerous to refuse",
+    "He has it in commission to comfort the feebleminded and support the weak — the company will wait, help, deny themselves, and avoid doubtful disputations before him, rather than leave him",
+    "Feeble-mind must try harder",
+    "He may follow at a distance"
+   ],
+   "answer": 1,
+   "explain": "The conductor's charter reverses the plea: 'we will be made all things to you, rather than you shall be left behind.' The strong are put under discipline for the weak man's sake — the pilgrim community's constitution in one speech.",
+   "quote": "we will be made all things to you, rather than you shall be left behind.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What gift does Ready-to-halt offer Feeble-mind, and what is Feeble-mind's answer?",
+   "choices": [
+    "His staff",
+    "A ride on his back",
+    "One of his crutches; Feeble-mind thanks him but is not inclined to halt before he is lame — though it may serve against a dog",
+    "His place in the company"
+   ],
+   "answer": 2,
+   "explain": "The meeting answers Feeble-mind's complaint at the very moment of it — 'I was but just now complaining, that I had not a suitable companion, but thou art according to my wish.' The crutch refused-but-kept-in-mind is Bunyan's humour about helps: accept the company, borrow the tool only when occasion comes.",
+   "quote": "I am not inclined to halt before I am lame.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "How does By-ends stand in Great-heart's memory of Christian's road?",
+   "choices": [
+    "A persecutor of pilgrims",
+    "A weak but sincere man",
+    "A reformed character",
+    "The arch hypocrite: religious whichever way the world went, with a mode of religion for every occasion, sure neither to lose nor suffer for it — and he came to an ill end"
+   ],
+   "answer": 3,
+   "explain": "Great-heart's summary is the obituary of timeserving: 'He would turn and change from opinion to opinion; yea, and plead for so doing too.' Nor did his children win esteem 'with any that truly feared God' — the by-end poisons the inheritance too.",
+   "quote": "One that would be religious which way ever the world went;",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What change does Mr. Contrite report in Vanity town since Christian and Faithful's day?",
+   "choices": [
+    "The people are far more moderate — since they burned Faithful they have been ashamed to burn any more, and religion is counted honourable in parts of the town",
+    "The fair has been abolished",
+    "Professors have left the town",
+    "The town is wholly converted"
+   ],
+   "answer": 0,
+   "explain": "His explanation is blood-guilt: 'I think the blood of Faithful lieth with load upon them till now.' Yet fair-time remains spiritually hazardous — 'It is hard keeping our hearts and spirits in any good order, when we are in a cumbered condition' — so the pilgrims still lodge quietly with an old disciple rather than brave the fair.",
+   "quote": "I think the blood of Faithful lieth with load upon them till now;",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What two possessions does Mr. Holy-man say pilgrims must have?",
+   "choices": [
+    "A guide and a staff",
+    "Courage, and an unspotted life — without courage they cannot hold the way; with loose lives they make the very name of Pilgrim stink",
+    "Letters from the gate",
+    "Friends in every town"
+   ],
+   "answer": 1,
+   "explain": "The visitors at Mnason's table each add a stroke: Love-saint laments those who declare themselves 'strangers to pilgrimage, than strangers and pilgrims in the earth'; Dare-not-lie sees the awry feet and ragged hosen 'to the disparagement of their Lord.' The cautions are aimed at professors inside the fair, not the fair itself.",
+   "quote": "If they have not courage, they can never hold on their way;",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What is the monster that comes out of the woods at Vanity, and how is it fought?",
+   "choices": [
+    "A lion escaped from a show",
+    "A giant with many sons",
+    "A dragon-bodied beast with seven heads and ten horns, governed by a woman, carrying off children — the worthies covenant together, watch its seasons, and wound it lame, so that some believe it will die of its wounds",
+    "A beast the town worships openly"
+   ],
+   "answer": 2,
+   "explain": "The apocalyptic beast works by conditions: 'such men as loved their lives more than their souls, accepted of those conditions.' Against it, no single hero suffices — Great-heart, Contrite, Holy-man, Dare-not-lie, and Penitent fight by covenant and season-watching, gaining fame 'of great fame in this town' among those who could value it.",
+   "quote": "such men as loved their lives more than their souls, accepted of those conditions.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "Why do the daughters commit their little ones to the Man by the river of the Delectable Mountains?",
+   "choices": [
+    "The road ahead is too rough for children",
+    "The children are orphans now",
+    "To lighten the company",
+    "He gathers lambs in His bosom, binds the broken, strengthens the sick, will bring back the straying, and will die before one committed to Him is lost — all at the charge of the King"
+   ],
+   "answer": 3,
+   "explain": "The passage is the Good Shepherd as nursery: here they 'will never want meat, and drink, and clothing; here they will be kept from thieves and robbers.' The fruit here contrasts Matthew's — 'fruit that procureth health where there is none,' not Beelzebub's wall-fruit.",
+   "quote": "He will also bind up that which was broken, and will strengthen them that are sick.",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "At Bypath Meadow, what proposal does the company debate, and how is it settled?",
+   "choices": [
+    "Whether, being strong and having Great-heart, to assault Giant Despair and demolish Doubting Castle; Great-heart settles it by his commandment to resist sin and fight the good fight",
+    "To rest in the meadow",
+    "To cross by the stile as Christian did",
+    "To send back for help"
+   ],
+   "answer": 0,
+   "explain": "The scruple is heard — 'one questioned if it were lawful to go upon unconsecrated ground' — and answered: the assertion that a good end licenses it 'cannot be universally true,' yet 'I have a commandment to resist sin, to overcome evil, to fight the good fight of faith; and, I pray, with whom should I fight this good fight, if not with Giant Despair?' Honest and the four sons volunteer; the women stay in the road under guard.",
+   "quote": "I have a commandment to resist sin, to overcome evil, to fight the good fight of faith;",
+   "anchor": "Christiana's Journey · part 7",
+   "part": 7
+  },
+  {
+   "q": "What undoes Giant Despair, who had once made a conquest of angels?",
+   "choices": [
+    "Six men beset him behind and before, Honest cuts down Diffidence at one blow, and Great-heart — though the giant has as many lives as a cat — leaves him not till his head is off",
+    "His own despair turns on him",
+    "The castle is undermined by prayer alone",
+    "He dies of age"
+   ],
+   "answer": 0,
+   "explain": "The fight is corporate: 'these six men made up to him, and beset him behind and before.' Diffidence's fall matters as much as the giant's — doubt's counsellor dies first. The demolition takes seven days, and the dungeon's bones preach what the castle cost.",
+   "quote": "he left him not till he had severed his head from his shoulders.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What do they find inside Doubting Castle besides the bones?",
+   "choices": [
+    "Treasures of the giant",
+    "Mr. Despondency, almost starved to death, and Much-afraid his daughter — honest people, prisoners of the tyrant, saved alive",
+    "Christian's old chains",
+    "Nothing living"
+   ],
+   "answer": 1,
+   "explain": "The rescue justifies the assault: two pilgrims still living in the dark. Despondency is 'for feeding rather than dancing, for that he was almost starved' — Christiana's bottle of spirits and a meal revive him, where Ready-to-halt dances with Much-afraid on one crutch, 'and footed it well.'",
+   "quote": "and in it of pilgrims they found one Mr. Despondency, almost starved to death, and one Much-afraid, his daughter;",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What do the verses under Despair's head warn, even with the castle down?",
+   "choices": [
+    "That other giants remain",
+    "That the head must be guarded",
+    "Sin can rebuild the castle and make Despair live again — the monument is a caution, not a boast",
+    "That pilgrims should boast"
+   ],
+   "answer": 2,
+   "explain": "The marble's triumph is hedged by the stanza above it: 'Though Doubting Castle be demolish’d, And the Giant Despair hath lost his head, Sin can rebuild the Castle, make’t remain, And make Despair the Giant live again.' Victory in this book never licenses sleep.",
+   "quote": "Sin can rebuild the Castle, make’t remain,",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "How do the Shepherds receive the feeble, and what does Great-heart praise in it?",
+   "choices": [
+    "The weak wait outside",
+    "All are treated alike",
+    "The strong are feasted first",
+    "They call Feeble-mind, Ready-to-halt, Despondency, and Much-afraid in by name, because they are most subject to draw back — they have not pushed the diseased with side nor shoulder, but strewed their way with flowers"
+   ],
+   "answer": 3,
+   "explain": "The naming is the pastoral art: those likeliest to draw back are summoned first. Great-heart's commendation quotes the prophet's charge against harsh shepherds — the Prince 'has an eye to what is done to the least of these; therefore infirmity must not be a block to our entertainment.'",
+   "quote": "for that they are most subject to draw back;",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What does Mount Innocent show, with Godly-man in white and the dirt cast at him?",
+   "choices": [
+    "The dirt will not stick: whoever would make an innocent man dirty labours in vain, for God will cause his innocence to break forth as the light",
+    "That white garments are impractical",
+    "That enemies never cease",
+    "That Godly-man ignores them"
+   ],
+   "answer": 0,
+   "explain": "The sight interprets itself through time: 'whatsoever they cast at him, would in little time fall off again.' Prejudice and Ill-will are perpetual, but so is the clearing — 'their righteousness as the noonday.'",
+   "quote": "so it shall be with him that liveth truly innocently in the world.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What does the man at Mount Charity teach, cutting coats from a roll that is never the less?",
+   "choices": [
+    "That charity is a good trade",
+    "He that has a heart to give of his labour to the poor shall never want wherewithal — he that watereth shall be watered himself",
+    "That cloth multiplies miraculously",
+    "That the poor should sew"
+   ],
+   "answer": 1,
+   "explain": "The Shepherds cite the widow's cake that did not lessen her barrel. The mount is Mercy's own life drawn large — her coat-making for the poor, from Gaius's town to Vanity, is the pilgrim economy of the whole Second Part.",
+   "quote": "he that has a heart to give of his labour to the poor, shall never want wherewithal.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What does the washing of the Ethiopian by Fool and Want-wit declare?",
+   "choices": [
+    "That washing is useless",
+    "That the Ethiopian is to blame",
+    "All means used to get a vile person a good name will only make him more abominable — so it was with the Pharisees, and so with all hypocrites",
+    "That names do not matter"
+   ],
+   "answer": 2,
+   "explain": "The sight is the dark twin of Mount Innocent: innocence cannot be stained, and vileness cannot be whitened, by external handling. Reputation-work on an unchanged nature is labour spent backwards — 'the more they washed him the blacker he was.'",
+   "quote": "All means used to get such a one a good name shall, in conclusion, tend but to make him more abominable.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "Why does Mercy long for the looking-glass, and why is her longing called a virtue?",
+   "choices": [
+    "It is worth a fortune",
+    "It shows the future",
+    "It flatters the viewer",
+    "The glass shows a man his own features one way, and turned, the very face of the Prince of Pilgrims — even the crown of thorns and the holes in His hands and side"
+   ],
+   "answer": 3,
+   "explain": "Christiana answers the shame directly: 'it is no shame but a virtue, to long for such a thing as that.' The glass is the Word as mirror and as Christ-shower; Sincere fetches it with 'joyful consent,' and Mercy knows by the gift that she has 'obtained favour in your eyes.'",
+   "quote": "it is no shame but a virtue, to long for such a thing as that.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "Why are this company not given the Shepherds' set cautions, as Christian was?",
+   "choices": [
+    "They have Great-heart for a guide, who can give cautions seasonably, when danger is nigh — whereas Christian's party had lost theirs by the time they needed them",
+    "The Shepherds forgot",
+    "Cautions are no longer used",
+    "The company is stronger"
+   ],
+   "answer": 0,
+   "explain": "The narrator draws the moral of timing: 'What cautions Christian and his companion had received of the Shepherds, they had also lost, by that the time was come that they had need to put them in practice.' A guide's present word beats a stored warning — the same doctrine as the Interpreter's asking.",
+   "quote": "they had also lost, by that the time was come that they had need to put them in practice.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What does Great-heart recall of Turn-away at the place of meeting?",
+   "choices": [
+    "He repented at last",
+    "He would hearken to no counsel; at the Cross he gnashed his teeth and resolved to go back, and resisted Evangelist himself, escaping over the wall",
+    "He was dragged back",
+    "He died at the Cross"
+   ],
+   "answer": 1,
+   "explain": "Turn-away is the anti-Valiant: offered the sight of the Cross, 'he gnashed with his teeth, and stamped'; offered hands to turn him, 'this Turn-away resisted him... and so escaped his hand.' Persuasion has a limit the narrative refuses to hide.",
+   "quote": "he would hearken to no counsel, but once falling, persuasion could not stop him.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What three choices did the thieves put to Valiant-for-truth, and his answer to the third?",
+   "choices": [
+    "Pay, pray, or run",
+    "Fight, flee, or yield",
+    "Join them, go back, or die — and to death: 'My life cost more dear far, than that I should lightly give it away'",
+    "Serve, sing, or starve"
+   ],
+   "answer": 2,
+   "explain": "His refusals are graduated: a true man cannot lot with thieves; the place he left was forsaken for cause; and his life is not theirs to price — 'you have nothing to do thus to put things to my choice; wherefore, at your peril be it, if you meddle.' Three hours against Wild-head, Inconsiderate, and Pragmatic leave their marks on him — and his on them.",
+   "quote": "My life cost more dear far, than that I should lightly give it away.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "Why did Valiant not cry out for succour in the fight?",
+   "choices": [
+    "No one was near",
+    "His voice failed",
+    "Pride forbade him",
+    "He did — to his King, who could hear and afford invisible help, and that was sufficient for him"
+   ],
+   "answer": 3,
+   "explain": "Great-heart's question draws the distinction between solitude and abandonment. His sword, 'a right Jerusalem blade,' cleaved to his hand till 'the blood ran through my fingers, then I fought with most courage' — resisting unto blood, striving against sin.",
+   "quote": "So I did, to my King, who, I knew, could hear, and afford invisible help, and that was sufficient for me.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "What set Valiant on pilgrimage from Dark-land?",
+   "choices": [
+    "Mr. Tell-true's report of Christian — his forsaking all, killing the serpent, and being received with trumpet and bells at the Celestial gates — fired a burning haste no parent could stay",
+    "A dream of his own",
+    "Persecution at home",
+    "His father's command"
+   ],
+   "answer": 0,
+   "explain": "His testimony is the First Part become evangelism: 'that man so told the story of Christian and his travels, that my heart fell into a burning haste to be gone after him.' And Tell-true also taught the gate: 'all would be nothing, if we did not begin to enter this way at the gate.'",
+   "quote": "my heart fell into a burning haste to be gone after him; nor could father or mother stay me!",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "How does Valiant answer the whole catalogue of discouragements his parents recited?",
+   "choices": [
+    "He answered each in turn",
+    "They seemed but as so many nothings to him — he still believed what Mr. Tell-true had said, and that carried him beyond them all",
+    "He delayed a year",
+    "He went in secret"
+   ],
+   "answer": 1,
+   "explain": "The catalogue is nearly the whole First Part retold as terrors — Slough, archers, giants, Fearing's solitude, Despondency's starving, even the lie that Christian drowned in the Black River. His confession reduces the victory to one word: 'Then this was your victory, even your faith.'",
+   "quote": "Then this was your victory, even your faith.",
+   "anchor": "Christiana's Journey · part 8",
+   "part": 8
+  },
+  {
+   "q": "How does Great-heart get the company through the place where a man is apt to lose his way, in the dark?",
+   "choices": [
+    "He strikes a light — he never goes without his tinderbox — and consults his map of all ways to or from the Celestial City, which bids him turn to the right-hand way",
+    "He waits for dawn",
+    "He follows the river's sound",
+    "He sends Valiant ahead"
+   ],
+   "answer": 0,
+   "explain": "Just beyond, 'at the end of the cleanest way too, was a pit, none knows how deep, full of nothing but mud.' The dreamer's aside is every reader's: 'who that goeth on pilgrimage, but would have one of these maps about him, that he may look when he is at a stand, which is the way he must take.'",
+   "quote": "he struck a light, for he never goes also without his tinderbox, and takes a view of his book or map,",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "Why can Heedless and Too-bold not be wakened from the arbour?",
+   "choices": [
+    "They are under a spell of the giant",
+    "They talk in their sleep — 'I will pay you when I take my money' — words governed neither by faith nor reason; none can wake them",
+    "They are dead already",
+    "They pretend sleep"
+   ],
+   "answer": 1,
+   "explain": "The guide's diagnosis is the Ground's whole doctrine: sleep-talk has 'an incoherency in their words now, as there was before, betwixt their going on pilgrimage, and sitting down here.' The company rouses them only under caution 'that themselves did not sit down nor embrace the offered benefit of that arbour.'",
+   "quote": "If you strike them, beat them, or whatever else you do to them, they will answer you after this fashion;",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "Why is the Enchanted Ground placed almost at the end of the way?",
+   "choices": [
+    "The enemy retreated there",
+    "It is nearest his castle",
+    "It is one of the enemy's last refuges, set with advantage: when will fools be so desirous to sit down as when weary, and when so weary as almost at their journey's end?",
+    "The ground is naturally drowsy only there"
+   ],
+   "answer": 2,
+   "explain": "Great-heart reads the strategy aloud: the Ground 'standeth against us with the more advantage' because weariness peaks near Beulah. Hence the lantern, the drawn swords, and the children's cry to Him that loveth pilgrims, answered by a wind that drives away the fog.",
+   "quote": "when so like to be weary, as when almost at their journey’s end?",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What three things did Madam Bubble offer Stand-fast, and how was he delivered?",
+   "choices": [
+    "Land, gold, and a title",
+    "Rest, food, and sleep",
+    "A shortcut, a map, and a horse",
+    "Her body, her purse, and her bed — he repulsed her twice, grew angry, and betook himself to his knees in prayer until she went her way"
+   ],
+   "answer": 3,
+   "explain": "He names his vulnerabilities honestly — 'I was both a-weary and sleepy; I am also as poor as an owlet, and that, perhaps, the witch knew.' The offers escalate to a promise: 'I am the mistress of the world, and men are made happy by me.' Prayer, not argument, ends it: 'just as you came up, the gentlewoman went her way.'",
+   "quote": "If I would be ruled by her, she would make me great and happy; for, said she, I am the mistress of the world,",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "How does Honest know Madam Bubble so exactly, never having stood by her?",
+   "choices": [
+    "He has seen her or read her story: tall, comely, swarthy, smooth-spoken with a smile at a sentence's end, a great purse at her side with her hand often in it",
+    "He was once her servant",
+    "Great-heart described her",
+    "She is his kinswoman"
+   ],
+   "answer": 0,
+   "explain": "Stand-fast confirms each feature: 'had she stood by all this while, you could not more amply have set her forth before me.' Honest's verdict is on portraiture and Scripture together: 'he that drew her picture was a good limner, and he that wrote of her said true.' Great-heart then catalogues her works — Absalom, Jeroboam, Judas, Demas.",
+   "quote": "Then he that drew her picture was a good limner, and he that wrote of her said true.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What is strange about rest in the Land of Beulah?",
+   "choices": [
+    "No one may rest there",
+    "The bells ring and trumpets sound so melodiously that they cannot sleep — yet they receive as much refreshing as if they had slept ever so soundly",
+    "They must work in the orchards",
+    "Sleep is forbidden by the King"
+   ],
+   "answer": 1,
+   "explain": "Beulah inverts the Enchanted Ground: there, sleep was death; here, wakefulness is rest. The streets' noise is news — 'More pilgrims are come to town' — and the river's water, tasted from this side, is 'a little bitterish to the palate, but it proved sweeter when it was down.'",
+   "quote": "they could not sleep; and yet they received as much refreshing, as if they had slept their sleep ever so soundly.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What token does Christiana receive with her summons, and how does it work?",
+   "choices": [
+    "A broken pitcher",
+    "A darkened window",
+    "An arrow with its point sharpened with love, let easily into her heart, which wrought by degrees until at the appointed time she must be gone",
+    "A golden bowl broken"
+   ],
+   "answer": 2,
+   "explain": "Each summons in this part carries its Ecclesiastes token; Christiana's is the gentlest — the letter says the Master 'expecteth that thou shouldest stand in His presence, in clothes of immortality, within these ten days.' She is the first of this company called, and spends the interval blessing children, bequeathing to the poor, and charging Valiant to watch over her sons.",
+   "quote": "The token was, an arrow with a point sharpened with love, let easily into her heart,",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What are Christiana's last recorded words, and what does she leave behind her?",
+   "choices": [
+    "She asks for more time",
+    "She laments the river",
+    "She calls for Christian by name",
+    "'I come, Lord, to be with Thee, and bless Thee' — having read with comfort the mark on her children's foreheads, glad they kept their garments white, and bequeathed her little to the poor"
+   ],
+   "answer": 3,
+   "explain": "Her charges distribute the company: to Valiant, 'be faithful unto death'; to Honest, the guileless Israelite; to Despondency, thankfulness for Doubting Castle's deliverance; to Feeble-mind, repentance of his 'aptness to fear and doubt of His goodness.' The banks beyond the river are 'full of horses and chariots' to accompany her to the gate.",
+   "quote": "I come, Lord, to be with Thee, and bless Thee.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What does Ready-to-halt bequeath, having nothing else?",
+   "choices": [
+    "His crutches, to the son who shall tread in his steps, with a hundred warm wishes that he may prove better than he has done",
+    "His staff and girdle",
+    "His place at Gaius's",
+    "A sum for the poor"
+   ],
+   "answer": 0,
+   "explain": "His summons-token is the broken golden bowl and loosed silver cord; his will converts his infirmity into an inheritance. At the brink he dismisses the crutches himself: 'Now I shall have no more need of these crutches, since yonder are chariots and horses for me to ride on.' His last words: 'Welcome life!'",
+   "quote": "These crutches I bequeath to my son that shall tread in my steps,",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What does Feeble-mind do with his feeble mind in his will?",
+   "choices": [
+    "He bequeaths it to Despondency",
+    "He leaves it behind — no need of it where he goes, not worth bestowing on the poorest pilgrim — and asks Valiant to bury it in a dunghill",
+    "He asks to keep it",
+    "He gives it to the Shepherds"
+   ],
+   "answer": 1,
+   "explain": "His refusal to make a property of his weakness is his soundest act: 'Since I have nothing to bequeath to any, to what purpose should I make a will.' His token is the darkened windows; his last words gather his whole pilgrimage into an imperative for those behind: 'Hold out, faith and patience.'",
+   "quote": "Hold out, faith and patience.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What is Despondency's will concerning his desponds and slavish fears?",
+   "choices": [
+    "They should pass to Much-afraid",
+    "They should be buried with him",
+    "That they be by no man ever received after his departure — they are ghosts the two entertained from their first pilgrimage and could never shake off, and will seek entertainment of others",
+    "They are harmless now"
+   ],
+   "answer": 2,
+   "explain": "Father and daughter make the same will: 'for our sakes, shut ye the doors upon them.' His summons calls him 'Trembling man' and bids him 'shout for joy for thy deliverance from all thy doubtings' — his last words answer it: 'Farewell night, welcome day.' Much-afraid goes through the river singing, 'but none could understand what she said.'",
+   "quote": "Farewell night, welcome day.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "How does Mr. Honest cross, though the river then overflowed its banks?",
+   "choices": [
+    "Great-heart carries him",
+    "He waits for the ebb",
+    "He crosses at a ford",
+    "Good-conscience, whom he had spoken to in his lifetime, meets him there and lends him his hand — his last words are 'Grace reigns'"
+   ],
+   "answer": 3,
+   "explain": "His preparation was made before the summons: the friend engaged in life keeps the appointment at death. He makes no will — 'As for my honesty, it shall go with me; let him that comes after be told of this.' His token: 'All thy daughters of music shall be brought low.'",
+   "quote": "The last words of Mr. Honest were, Grace reigns.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What does Valiant-for-truth bequeath, and what does he carry with him?",
+   "choices": [
+    "His sword to his successor in pilgrimage, his courage and skill to him that can get it — his marks and scars he carries as witness that he fought His battles",
+    "His sword is buried with him",
+    "He leaves his scars behind",
+    "He gives all to Great-heart"
+   ],
+   "answer": 0,
+   "explain": "His summons-token is the pitcher broken at the fountain. Going down into the river he trades the psalms of his fight for the apostle's taunt: 'Death, where is thy sting?' and deeper, 'Grave, where is thy victory?' — 'and all the trumpets sounded for him on the other side.'",
+   "quote": "My sword I give to him that shall succeed me in my pilgrimage, and my courage and skill to him that can get it.",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "What does Stand-fast say of the river, standing halfway in it?",
+   "choices": [
+    "He finds it deeper than feared",
+    "It has been a terror to many and often frightened him, but now he stands easy — his foot fixed where the priests' feet stood bearing the ark, and the thought of the other side lies as a glowing coal at his heart",
+    "He asks to be carried",
+    "He doubts at the last"
+   ],
+   "answer": 1,
+   "explain": "His farewell is the book's fullest deathbed: 'I have formerly lived by hearsay and faith; but now I go where I shall live by sight.' He charges Great-heart to carry news to his wife and five children — of Christian and Christiana too — sending 'prayers and tears,' all he has. His last words: 'Take me, for I come unto Thee.'",
+   "quote": "I have formerly lived by hearsay and faith; but now I go where I shall live by sight,",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  },
+  {
+   "q": "Why do Christian's four sons not cross within the dream?",
+   "choices": [
+    "They turned back at Beulah",
+    "Their summonses were lost",
+    "They are yet alive, and so would be for a time, for the increase of the church in the place where they are",
+    "They are not ready"
+   ],
+   "answer": 2,
+   "explain": "The narrator closes the frame honestly: 'I did not stay where I was till they were gone over.' The family Gaius prophesied would spread upon the earth remains as its increase — the Second Part ends not with extinction but with a church planted on the way, and a promise: 'Shall it be my lot to go that way again, I may give those that desire it an account.'",
+   "quote": "I heard one say that they were yet alive, and so would be for the increase of the church in that place",
+   "anchor": "Christiana's Journey · part 9",
+   "part": 9
+  }
+ ]
+}

@@ -1,0 +1,2894 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Come, lost one — three ladies in Heaven have moved for thee; take the long road with me.",
+  "1": "Mind the gate's dark words, and leave all cowardice behind thee — we go in among the secret things.",
+  "2": "Hold thy pity ready — here love itself is the torment, and the rain never lifts from the gluttons.",
+  "3": "Fortune turns her sphere and hears no blame — come down to the Styx, where the wrathful tear each other.",
+  "4": "Shut thine eyes against the Gorgon; a messenger is crossing the Styx dry-shod to open the gate.",
+  "5": "Pause by the tomb and learn Hell's whole order — then mind the Centaurs' arrows at the river of blood.",
+  "6": "Break no branch lightly here — the trees bleed, and the sand burns under a rain of fire.",
+  "7": "Walk reverently beside thy old master, and hearken — three Florentines are running beneath the rain of fire.",
+  "8": "Geryon waits with a just man's face and a scorpion's tail; mount boldly, and look at the pouches below.",
+  "9": "Stand like a confessor by the planted popes, and dry thy tears for the seers who walk backward evermore.",
+  "10": "Crouch behind the crag; the Malebranche gnash their teeth, and their captain's signal is no trumpet of honour.",
+  "11": "Outrun the Malebranche if thou canst, and spare thy pity for the thief who rises from his own ashes.",
+  "12": "Watch the thieves melt into one another, then lean with desire toward the horned flame that hides two Greeks.",
+  "13": "Hear how a pope's absolution failed a fox, then look on the sower of discord, cleft as he cleft others.",
+  "14": "Do not linger over the brawl of counterfeiters — even thy Master will chide thee for listening to base disputes.",
+  "15": "Descend by a giant's hands into the frozen deep, where traitors gnash in ice and brothers butt like goats.",
+  "16": "Hear Ugolino, keep no pitying promise to a traitor, and climb down the fell worm to rebehold the stars."
+ },
+ "questions": [
+  {
+   "q": "Why can Dante not simply climb the sunlit hill out of the dark wood?",
+   "choices": [
+    "The she-wolf blocks the way and drives him back, and she lets no one pass her road alive",
+    "Virgil forbids him to climb until he has paid a toll",
+    "The hill is too steep for any living man to climb",
+    "A river of fire cuts across the slope"
+   ],
+   "answer": 0,
+   "explain": "Virgil explains that the she-wolf suffers no one to pass her way and harasses travellers until she destroys them, so another road is necessary.",
+   "quote": "Suffers not any one to pass her way,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "What does Virgil prophesy about the Greyhound?",
+   "choices": [
+    "It will be born between Feltro and Feltro and feed on gold and land",
+    "It will guard the gate of Hell against all who enter",
+    "It will hunt the she-wolf through every city and drive her back to Hell",
+    "It will carry Dante safely past the three beasts"
+   ],
+   "answer": 2,
+   "explain": "The Greyhound will feed on wisdom, love and virtue, hunt the wolf from city to city, and drive her back to Hell, whence envy first let her loose.",
+   "quote": "Through every city shall he hunt her down,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "Why does Virgil say he cannot himself lead Dante into the city of God?",
+   "choices": [
+    "He is forbidden to leave Limbo for more than a single journey",
+    "He was rebellious to God's law, so God wills that none come into his city through him",
+    "He fears the Emperor who reigns above",
+    "Beatrice has commanded him to return before the journey ends"
+   ],
+   "answer": 1,
+   "explain": "Virgil, a pagan who lived in rebellion to God's law, says the Emperor wills that through him none enter his city; a worthier soul must guide the final ascent.",
+   "quote": "In that I was rebellious to his law,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "Dante hesitates, comparing himself unfavourably to two earlier travellers to the world of the dead. Who are they?",
+   "choices": [
+    "Odysseus and Orpheus",
+    "Theseus and Hercules",
+    "Moses and Elijah",
+    "Aeneas and Paul"
+   ],
+   "answer": 3,
+   "explain": "Dante names Aeneas, who went bodily to the immortal world, and Paul, the Chosen Vessel; he protests that he is neither.",
+   "quote": "I not Aeneas am, I am not Paul,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "According to Virgil, what fault is really holding Dante back at the start of Canto II?",
+   "choices": [
+    "Pride in his own poetry",
+    "Grief for his lost homeland",
+    "Cowardice that turns a man back from honoured enterprise",
+    "Doubt that Hell truly exists"
+   ],
+   "answer": 2,
+   "explain": "Virgil diagnoses Dante's soul as attainted with cowardice, which encumbers a man and turns him back from honoured enterprise like a beast frightened by a false sight.",
+   "quote": "Thy soul attainted is with cowardice,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "Why is Beatrice not afraid to descend into Hell?",
+   "choices": [
+    "Only things that can harm others should be feared, and God's mercy made her such that Hell's misery cannot touch her",
+    "She carries a safeguard from Saint Peter",
+    "She is invisible to the damned",
+    "Virgil has promised to protect her"
+   ],
+   "answer": 0,
+   "explain": "Beatrice explains that only what has power to harm should be feared; God in his mercy created her so that the misery of Hell does not attain her.",
+   "quote": "Of those things only should one be afraid",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "Who set the rescue of Dante in motion, in the chain Virgil recounts?",
+   "choices": [
+    "Saint Peter sent Beatrice directly to Limbo",
+    "Rachel dreamed of Dante and woke Beatrice",
+    "Virgil himself asked Beatrice for leave to go",
+    "A gentle Lady in Heaven grieved, besought Lucia, and Lucia came to Beatrice"
+   ],
+   "answer": 3,
+   "explain": "A gentle Lady in Heaven (the Virgin, though the poem does not name her here) besought Lucia, Lucia hastened to Beatrice, and Beatrice came down to Virgil.",
+   "quote": "A gentle Lady is in Heaven, who grieves",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "Why does Dante say Virgil is his master and author?",
+   "choices": [
+    "Virgil once taught him in a dream",
+    "From Virgil alone he took the beautiful style that has done him honour",
+    "Virgil gave him the commission for his poem",
+    "Virgil is the only poet whose works survived from Rome"
+   ],
+   "answer": 1,
+   "explain": "Dante tells Virgil that from him alone he took the beautiful style that has done honour to him — Virgil is the source of his art as a poet.",
+   "quote": "Thou art alone the one from whom I took",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "What three beasts bar Dante's ascent, in the order he meets them?",
+   "choices": [
+    "A panther, a lion, and a she-wolf",
+    "A lion, a panther, and a she-wolf",
+    "A she-wolf, a lion, and a panther",
+    "A panther, a she-wolf, and a lion"
+   ],
+   "answer": 0,
+   "explain": "First comes the panther, light and swift with a spotted skin; then the lion with head uplifted; last and worst, the she-wolf laden with all hungerings.",
+   "quote": "A panther light and swift exceedingly,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "Why does Virgil urge Dante to follow him through the eternal place rather than turn back?",
+   "choices": [
+    "Because the wood will burn behind them",
+    "Because Beatrice has threatened Virgil if he returns alone",
+    "Because the journey will show him the damned, the hopeful in the fire, and prepare him for the blessed",
+    "Because Dante's body will die if he stays in the wood"
+   ],
+   "answer": 2,
+   "explain": "Virgil lays out the whole journey: the desperate lamentations of the damned, those content within the fire who hope to reach the blessed, and finally a worthier guide upward.",
+   "quote": "Where thou shalt hear the desperate lamentations,",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "What restores Dante's courage at the end of Canto II?",
+   "choices": [
+    "Virgil's promise that no demon can touch him",
+    "Learning that three blessed ladies in Heaven are caring for him",
+    "The sight of the sun rising over the hill",
+    "Remembering the deeds of Aeneas"
+   ],
+   "answer": 1,
+   "explain": "Virgil asks why he delays when three such Ladies benedight care for him in the court of Heaven; Dante revives like flowerets opening when the sun whitens them.",
+   "quote": "Seeing that three such Ladies benedight",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "How does Dante describe his own state at the poem's opening, and why does it matter?",
+   "choices": [
+    "He was fleeing enemies who had exiled him from Florence",
+    "He was praying when a vision seized him",
+    "He was studying Virgil when the wood appeared",
+    "He was full of slumber when he abandoned the true way — he drifted into error unawares"
+   ],
+   "answer": 3,
+   "explain": "Dante says he cannot tell how he entered, so full of slumber was he when he abandoned the true way — his straying was a kind of sleep, not a deliberate choice.",
+   "quote": "So full was I of slumber at the moment",
+   "anchor": "Canto I – Canto II",
+   "part": 0
+  },
+  {
+   "q": "What does the inscription over the gate declare about Hell's makers?",
+   "choices": [
+    "It was built by fallen angels in secret",
+    "It was made by Minos to hold the souls he judged",
+    "Justice incited its sublime Creator; divine Omnipotence, highest Wisdom and primal Love created it",
+    "It arose when Lucifer fell and struck the earth"
+   ],
+   "answer": 2,
+   "explain": "The gate says Justice moved its maker, and that it was created by divine Omnipotence, the highest Wisdom and the primal Love — Hell is an act of divine justice, not of malice.",
+   "quote": "Justice incited my sublime Creator;",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Why are the neutrals — those who lived without infamy or praise — rejected by both Heaven and Hell?",
+   "choices": [
+    "Heaven expelled them to keep its fairness, and the abyss will not receive them lest the damned have glory from them",
+    "They died without baptism",
+    "They refused to pay Charon's fare",
+    "Minos cannot find a circle that fits their sin"
+   ],
+   "answer": 0,
+   "explain": "The heavens expelled them so as not to be less fair, and the deep abyss refuses them because the truly damned would take glory from being set above such wretches.",
+   "quote": "The heavens expelled them, not to be less fair;",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "What punishment fits the neutrals' life of never choosing?",
+   "choices": [
+    "They are frozen in ice, unable to move at all",
+    "They roll great weights in an endless circle",
+    "They are submerged in boiling pitch",
+    "They chase a whirling banner forever, stung by gadflies and hornets, their blood gathered by worms"
+   ],
+   "answer": 3,
+   "explain": "They run forever after a banner that never rests — a fitting image for those who followed no cause — stung by gadflies and hornets while worms gather their blood and tears.",
+   "quote": "Were naked, and were stung exceedingly",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Why does Dante recognise one shade among the neutrals only as the one 'who made through cowardice the great refusal'?",
+   "choices": [
+    "Because Virgil whispers the man's name to him",
+    "Because the man tries to hide his face in shame",
+    "Because the shade is still wearing papal robes",
+    "Because the shade begs Dante not to name him"
+   ],
+   "answer": 1,
+   "explain": "Dante beholds the shade of him who made through cowardice the great refusal; the poem never names him — Dante comprehends at once that this is the sect of the caitiff wretches.",
+   "quote": "Who made through cowardice the great refusal.",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Why do the damned at Acheron crowd eagerly to cross, when they fear the other shore?",
+   "choices": [
+    "Celestial Justice spurs them on, so that their fear is turned into desire",
+    "Charon beats them with his oar until they board",
+    "They hope to escape back to the world",
+    "They do not know what awaits them"
+   ],
+   "answer": 0,
+   "explain": "Virgil explains that all who perish in God's wrath gather there, and celestial Justice spurs them so that their very fear is turned into desire to cross.",
+   "quote": "Because celestial Justice spurs them on,",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "What does Charon object to when he sees Dante?",
+   "choices": [
+    "Dante has not yet confessed his sins",
+    "Dante is travelling without a guide",
+    "Dante is a living soul among the dead, and must come to the shore by other ways, in a lighter vessel",
+    "Dante has crossed without abandoning hope"
+   ],
+   "answer": 2,
+   "explain": "Charon cries that a living soul must withdraw from the dead, and tells Dante he shall reach the shore by other ports, for a lighter vessel needs must carry him.",
+   "quote": "A lighter vessel needs must carry thee.",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Why are the souls in Limbo punished only with desire without hope?",
+   "choices": [
+    "They sinned, but repented at the moment of death",
+    "They did not sin, but lacked baptism or did not rightly adore God, so they live in desire without hope",
+    "They were children who died before speaking",
+    "They chose Limbo rather than risk judgment"
+   ],
+   "answer": 1,
+   "explain": "Virgil says they sinned not, but merit is not enough without baptism, the portal of the Faith; for such defects, and not for other guilt, they are lost.",
+   "quote": "That without hope we live on in desire.",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "What does Virgil tell Dante about the one time souls were taken out of Limbo?",
+   "choices": [
+    "No soul has ever left Limbo since it was made",
+    "Beatrice once led the ancient poets out for a single day",
+    "The patriarchs escaped during an earthquake",
+    "He saw a Mighty One come crowned with victory and draw out Adam, Abel, Noah, Moses and others, who were made blessed"
+   ],
+   "answer": 3,
+   "explain": "Virgil, a novice in Limbo then, saw a Mighty One come with sign of victory and draw forth Adam, Abel, Noah, Moses, Abraham, David, Israel and Rachel — before these, no human spirits were saved.",
+   "quote": "When I saw hither come a Mighty One,",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "How do the great poets of Limbo honour Dante?",
+   "choices": [
+    "They crown him with laurel beside the castle",
+    "Homer gives Dante his sword to carry",
+    "They make him one of their own band, so that he is the sixth amid so much wit",
+    "They ask him to judge their poems"
+   ],
+   "answer": 2,
+   "explain": "Homer, Horace, Ovid and Lucan, with Virgil, do Dante still more honour: they make him one of their own band, so that he is the sixth among them.",
+   "quote": "So that the sixth was I, 'mid so much wit.",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Why is there light around the noble castle in Limbo, unlike the darkness elsewhere?",
+   "choices": [
+    "The honourable name these spirits won in life wins grace in Heaven that so advances them",
+    "The castle burns with a fire that is never quenched",
+    "Virgil carries a lamp given him by Beatrice",
+    "The castle stands directly beneath a star"
+   ],
+   "answer": 0,
+   "explain": "Virgil explains that the honourable name that sounds of them in the life above wins grace in Heaven, that so advances them — their fame itself earns this hemisphere of light.",
+   "quote": "Wins grace in Heaven, that so advances them.",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Who sits at the centre of the philosophers in Limbo, with all gazing upon him?",
+   "choices": [
+    "Socrates, with Plato beside him",
+    "Plato, teaching his family",
+    "Ptolemy, with Euclid and Galen",
+    "The Master of those who know — Aristotle — with his philosophic family"
+   ],
+   "answer": 3,
+   "explain": "Dante beholds the Master of those who know sitting with his philosophic family; all gaze upon him and all do him honour, with Socrates and Plato nearest before the others.",
+   "quote": "The Master I beheld of those who know,",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "Why does Dante swoon at the end of Canto III?",
+   "choices": [
+    "Charon strikes him with the oar",
+    "The land of tears gives forth wind and a vermilion light that overmasters every sense, and he falls as a man seized by sleep",
+    "A neutral spirit clutches at him in passing",
+    "Virgil pushes him into the boat too suddenly"
+   ],
+   "answer": 1,
+   "explain": "After the crossing, the dusk champaign trembles, the land of tears gives forth a blast of wind and fulminates a vermilion light; overmastered, Dante falls as a man whom sleep has seized.",
+   "quote": "And as a man whom sleep hath seized I fell.",
+   "anchor": "Canto III – Canto IV",
+   "part": 1
+  },
+  {
+   "q": "How does Minos assign each soul its place in Hell?",
+   "choices": [
+    "The soul confesses wholly, and Minos girds himself with his tail as many times as the grades it should be thrust down",
+    "He reads the soul's name from a great book",
+    "He weighs the soul against a feather",
+    "He asks Charon where the soul crossed"
+   ],
+   "answer": 0,
+   "explain": "When the evil-born spirit comes before Minos it confesses wholly; Minos sees what place is meet for it and girds himself with his tail as many times as the grades of its descent.",
+   "quote": "Girds himself with his tail as many times",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why is the punishment of the lustful an endless hurricane?",
+   "choices": [
+    "The wind is meant to cool their burning skin",
+    "They are being carried toward a judgment that never arrives",
+    "They are blown about as they let appetite blow them about, subjugating reason, with no hope even of lesser pain",
+    "The storm hides them from the sight of Heaven"
+   ],
+   "answer": 2,
+   "explain": "The carnal malefactors, who subjugated reason to appetite, are hurtled forever by the infernal hurricane; no hope comforts them, not of repose, but even of lesser pain.",
+   "quote": "Who reason subjugate to appetite.",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why does Dante ask to speak to Paolo and Francesca in particular?",
+   "choices": [
+    "Virgil names them as the most famous of the lustful",
+    "They go together and seem upon the wind to be so light",
+    "Francesca calls out to him by name",
+    "They are the only pair not blaspheming"
+   ],
+   "answer": 1,
+   "explain": "Dante asks willingly to speak to those two who go together and seem upon the wind to be so light; Virgil tells him to implore them by the love that leads them, and they will come.",
+   "quote": "Speak would I to those two, who go together,",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "What does Francesca mean by calling the book 'Galeotto'?",
+   "choices": [
+    "The book was written by a man named Galeotto",
+    "The book was a gift from her husband",
+    "The book contained a spell that compelled them",
+    "The book acted as a go-between, like Galehault for Launcelot and Guinevere, bringing the lovers together"
+   ],
+   "answer": 3,
+   "explain": "Reading of Launcelot, the lovers' eyes met many times, but one point overcame them; Francesca calls the book and its author Galeotto — a pander, a go-between — because the reading did for them what Galehault did for Launcelot.",
+   "quote": "Galeotto was the book and he who wrote it.",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why does Francesca say there is no greater sorrow than remembering happy times in misery?",
+   "choices": [
+    "Because the damned are usually granted forgetfulness",
+    "Because Paolo refuses to remember with her",
+    "Because memory is the one torment the hurricane cannot still, and her Teacher — Virgil — knows it",
+    "Because remembering makes the wind blow harder"
+   ],
+   "answer": 2,
+   "explain": "Francesca prefaces her story with the maxim that no sorrow is greater than recalling the happy time in misery — and notes that Dante's Teacher knows it, a nod to Virgil's own writing on loss.",
+   "quote": "There is no greater sorrow",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why does Dante swoon at the end of Francesca's story?",
+   "choices": [
+    "For pity — he falls, even as a dead body falls, while Paolo weeps",
+    "The hurricane seizes him for a moment",
+    "Francesca's husband appears suddenly",
+    "Virgil commands him to sleep"
+   ],
+   "answer": 0,
+   "explain": "While Francesca speaks, the other spirit weeps so that, for pity, Dante swoons away as if he had been dying, and falls even as a dead body falls.",
+   "quote": "And fell, even as a dead body falls.",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "How does Virgil quiet Cerberus so they can pass through the third circle?",
+   "choices": [
+    "He sings the monster to sleep",
+    "He shows the monster a letter from Beatrice",
+    "He feeds Cerberus one of the gluttons' shadows",
+    "He fills his fists with earth and throws it into Cerberus's rapacious gullets"
+   ],
+   "answer": 3,
+   "explain": "Virgil takes earth with his spans extended and, with fists well filled, throws it into the three rapacious gullets; like a dog quieted by food, Cerberus is stilled.",
+   "quote": "He threw it into those rapacious gullets.",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why does Ciacco say Florence is divided against itself?",
+   "choices": [
+    "Because the city has two popes",
+    "Envy and Arrogance and Avarice are the three sparks that have kindled all hearts there",
+    "Because the Arno floods divide the city each spring",
+    "Because its citizens serve two emperors"
+   ],
+   "answer": 1,
+   "explain": "Asked why so much discord has assailed the divided city, Ciacco answers that Envy and Arrogance and Avarice are the three sparks that have all hearts enkindled.",
+   "quote": "Are the three sparks that have all hearts enkindled.",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "What does Ciacco prophesy for the parties of Florence?",
+   "choices": [
+    "After long contention they will come to bloodshed; the rustic party will drive the other out, then fall within three years",
+    "Lasting peace after a single battle",
+    "The city will be destroyed by fire from Heaven",
+    "Both parties will be exiled together"
+   ],
+   "answer": 0,
+   "explain": "Ciacco foretells bloodshed after long contention: the rustic party drives the other out with much offence, then itself falls within three suns while the other rises and holds its forehead high.",
+   "quote": "Will come to bloodshed; and the rustic party",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why does Virgil say the torments will change after the Last Judgment?",
+   "choices": [
+    "The damned will be released once their term is served",
+    "Hell will be enlarged to hold the newly judged",
+    "As a thing more perfect feels more pleasure and pain, the reunited soul and body will feel their torments more completely",
+    "The circles will be rearranged by Minos"
+   ],
+   "answer": 2,
+   "explain": "Virgil appeals to Dante's science: as the thing more perfect is, the more it feels of pleasure and of pain; after the mighty sentence the damned, made more complete, will feel more.",
+   "quote": "The more it feels of pleasure and of pain.",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why is Ciacco's punishment — lying in cold, heavy rain under Cerberus — fitting for gluttony?",
+   "choices": [
+    "The rain washes away the taste of food forever",
+    "Gluttons are made to wallow like swine in filth, beaten down by a foul rain, howling like dogs",
+    "Cerberus eats whatever food the gluttons reach for",
+    "The cold preserves them for a later feast"
+   ],
+   "answer": 1,
+   "explain": "The gluttons lie prone in the mire under eternal, maledict, cold and heavy rain; the rain makes them howl like dogs — those who lived for the belly are reduced to sodden animals.",
+   "quote": "Howl the rain maketh them like unto dogs;",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "What does Ciacco beg of Dante before he sinks back?",
+   "choices": [
+    "That Dante pray for his release",
+    "That Dante warn Florence of its fate",
+    "That Dante carry a message to Farinata",
+    "That when Dante is again in the sweet world, he bring Ciacco to the mind of others"
+   ],
+   "answer": 3,
+   "explain": "Ciacco's one request is remembrance: when Dante is again in the sweet world, he prays him to bring Ciacco to the mind of others; then he speaks no more.",
+   "quote": "I pray thee to the mind of others bring me;",
+   "anchor": "Canto V – Canto VI",
+   "part": 2
+  },
+  {
+   "q": "Why do the avaricious and the prodigal roll weights against each other, crying 'Why keepest?' and 'Why squanderest thou?'?",
+   "choices": [
+    "They are building a wall neither side may finish",
+    "They are paying Charon in stones for their passage",
+    "Opposite defects meet at two points of the circle: ill giving and ill keeping have placed them in this endless scuffle",
+    "Each side is trying to push the other into the Styx"
+   ],
+   "answer": 2,
+   "explain": "The hoarders and the spendthrifts clash at the two points of the circle where the opposite defect sunders them, each side shouting the other's fault; ill giving and ill keeping have ta'en the fair world from them.",
+   "quote": "Ill giving and ill keeping the fair world",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why can Dante recognise none of the misers, though many were popes and cardinals?",
+   "choices": [
+    "The undiscerning life which made them sordid now makes them unto all discernment dim",
+    "Their faces are hidden beneath their tonsures",
+    "Virgil forbids Dante to look at them closely",
+    "They have all been stripped of their names"
+   ],
+   "answer": 0,
+   "explain": "Virgil corrects Dante's vain thought: the undiscerning life which made them sordid in the world now makes them dim to all discernment — their very obscurity is part of the punishment.",
+   "quote": "Now makes them unto all discernment dim.",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "According to Virgil, why does Fortune change worldly goods from race to race beyond human resistance?",
+   "choices": [
+    "She is a fallen angel rebelling against Heaven",
+    "She delights in making men miserable",
+    "She was bribed by the prayers of the poor",
+    "God ordained her a general ministress and guide over mundane splendours, as the heavens have their guides"
+   ],
+   "answer": 3,
+   "explain": "Virgil teaches that He whose omniscience transcends all ordained Fortune a general ministress and guide of the mundane splendours, to change empty treasures from race to race beyond resistance of human wisdom.",
+   "quote": "Ordained a general ministress and guide,",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Virgil call Fortune blessed despite men cursing her?",
+   "choices": [
+    "She will one day be redeemed from her office",
+    "She is blissful among the primal creatures, turns her sphere, and hears their blame not",
+    "Men curse her only when they are ignorant of her name",
+    "She answers curses with gifts"
+   ],
+   "answer": 1,
+   "explain": "She who is so crucified even by those who ought to praise her is in fact blissful, and hears it not; among the other primal creatures gladsome she turns her sphere and rejoices.",
+   "quote": "But she is blissful, and she hears it not;",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "What distinguishes the sullen, beneath the Styx's surface, from the wrathful fighting on top of it?",
+   "choices": [
+    "The wrathful tear at each other openly, while the sullen, who bore a sluggish reek within in the sweet air, now gurgle their hymn in the mire, unable to speak unbroken words",
+    "The sullen refused baptism; the wrathful accepted it",
+    "The sullen are deeper because their anger was greater",
+    "The sullen are punished for a different sin entirely — sloth of the body"
+   ],
+   "answer": 0,
+   "explain": "Fixed in the mire the sullen say they were sullen in the sweet air gladdened by the sun, bearing within themselves the sluggish reek; now they are sullen in the sable mire, gurgling words they cannot say whole.",
+   "quote": "Now we are sullen in this sable mire.",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Virgil embrace and praise Dante after Dante curses Filippo Argenti?",
+   "choices": [
+    "Dante has finally learned to hate a Florentine",
+    "Dante has passed a test set by Phlegyas",
+    "Virgil blesses the disdainful soul: Argenti was arrogant in the world with no goodness to deck his memory, and righteous scorn fits his fury",
+    "Virgil fears Dante is becoming too pitiful to continue"
+   ],
+   "answer": 2,
+   "explain": "When Dante wishes to see Argenti soused in the broth, Virgil clasps his neck, kisses his face and calls him a disdainful soul, blessed be she who bore him — indignation at such a spirit is approved.",
+   "quote": "Disdainful soul,",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Phlegyas cry out in anger when he ferries the poets across?",
+   "choices": [
+    "Dante refuses to pay the fare",
+    "He hoped to keep a living soul in his realm, but will have them only for the passing of the slough",
+    "Virgil names him a thief of corpses",
+    "The boat nearly capsizes under Dante's weight"
+   ],
+   "answer": 1,
+   "explain": "Like one who listens to some great deceit done to him, Phlegyas gathers his wrath: Virgil tells him he shall not have them longer than in the passing of the slough.",
+   "quote": "thou shalt not have us",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why will the demons at the gate of Dis not simply be argued with, as Charon and Minos were?",
+   "choices": [
+    "They are deaf to all speech",
+    "They have orders from Lucifer never to parley",
+    "Virgil has lost the power of speech for a time",
+    "More than a thousand fallen angels hold the gate, and they demand Virgil come alone and Dante go back by his mad road"
+   ],
+   "answer": 3,
+   "explain": "Rained down out of Heaven, the demons at the portals say: come thou alone, and he begone who has so boldly entered these dominions — this resistance is beyond the earlier wardens' grumbling.",
+   "quote": "Let him return alone by his mad road;",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "How does Virgil reassure Dante when he is left alone outside the gate?",
+   "choices": [
+    "He promises to return within the hour",
+    "He gives Dante his own cloak as a token",
+    "He says their passage none can take from them, for it is given by Such — and he will not leave Dante in this nether world",
+    "He tells Dante the demons are only an illusion"
+   ],
+   "answer": 2,
+   "explain": "Virgil bids Dante fear not, because their passage none can take from them, it by Such is given, and bids him nourish his weary spirit with better hope, for he will not leave him.",
+   "quote": "None can take from us, it by Such is given.",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Virgil hint that this defiance at the gate is nothing new?",
+   "choices": [
+    "The demons once tried the same arrogance at a less secret gate, which still has no fastening — when Christ broke the gate of Hell",
+    "Virgil himself once stormed the gate alone",
+    "The Furies have threatened travellers before",
+    "Minos warned him the demons would resist"
+   ],
+   "answer": 0,
+   "explain": "Virgil says this arrogance of theirs is nothing new; once they used it at less secret gate, which finds itself without a fastening still — the gate whose dead inscription Dante read, broken at the Harrowing.",
+   "quote": "Which finds itself without a fastening still.",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "What do the two flamelets on the tower, and the answering fire far off, signify?",
+   "choices": [
+    "A warning that the Furies are waking",
+    "The changing of the guard among the demons",
+    "A beacon lit for lost souls in the marsh",
+    "A signal that a boat is expected across the turbid waves"
+   ],
+   "answer": 3,
+   "explain": "Virgil bids Dante discern across the turbid waves what is expected, if the reek of the morass does not conceal it — the signal flames announce the coming boat of Phlegyas.",
+   "quote": "What is expected thou canst now discern,",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why does Plutus collapse at Virgil's words about Michael?",
+   "choices": [
+    "Virgil strikes him with a rod",
+    "Virgil invokes the will on high, where Michael wrought vengeance upon the proud adultery — the fall of the rebel angels — and the monster falls like sails when the mast snaps",
+    "Plutus recognises Dante's face",
+    "The ground gives way beneath him"
+   ],
+   "answer": 1,
+   "explain": "Virgil tells the accursed wolf the journey is not causeless: it is willed on high, where Michael wrought vengeance upon the proud adultery; at that, Plutus falls as sails fall when the mast snaps.",
+   "quote": "Vengeance upon the proud adultery.",
+   "anchor": "Canto VII – Canto VIII",
+   "part": 3
+  },
+  {
+   "q": "Why must Dante not look if the Gorgon appears?",
+   "choices": [
+    "If Medusa comes and he sees her, there would be no more returning upward — he would be turned to stone",
+    "Her gaze would blind him for the rest of the journey",
+    "Her face is too beautiful to behold",
+    "Virgil needs Dante's eyes closed to pass the tower unseen"
+   ],
+   "answer": 0,
+   "explain": "The Furies cry for Medusa to come so they may change him to stone; Virgil turns Dante round and blinds him with his own hands, for if the Gorgon appear and he see it, no more returning upward would there be.",
+   "quote": "No more returning upward would there be.",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why do the Furies regret that they did not avenge Theseus's assault?",
+   "choices": [
+    "Theseus stole a treasure from their tower",
+    "Theseus killed their sister the Gorgon",
+    "Theseus once descended into Hell and escaped — had they stopped him, they might have stopped Dante too",
+    "Theseus freed a soul they were tormenting"
+   ],
+   "answer": 2,
+   "explain": "Looking down, the Furies shout that in evil hour they avenged not on Theseus his assault — a living man entered Hell before and got away, and they fear another escape.",
+   "quote": "Avenged we not on Theseus his assault!",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "How does the heavenly messenger open the gate of Dis?",
+   "choices": [
+    "He breaks the gate with a thunderbolt",
+    "He touches it with a little rod, and there is no resistance",
+    "He speaks Dante's name to the demons",
+    "He shows the demons a sign from Beatrice"
+   ],
+   "answer": 1,
+   "explain": "The messenger, passing over the Styx with soles unwet, reaches the gate and with a little rod opens it, for there was no resistance — Heaven's authority needs no force.",
+   "quote": "He opened it, for there was no resistance.",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why does the messenger rebuke the demons for butting against the fates?",
+   "choices": [
+    "They have broken the terms of an ancient treaty",
+    "They delayed a soul that Minos had already judged",
+    "They closed a gate that Beatrice ordered opened",
+    "Their resistance has many times increased their own pain, and Cerberus still bears his chin and gullet peeled for resisting Hercules"
+   ],
+   "answer": 3,
+   "explain": "He asks wherefore they recalcitrate against that will from which the end can never be cut off, and which has many times increased their pain — reminding them Cerberus still bears his peeled chin and gullet from resisting.",
+   "quote": "Your Cerberus, if you remember well,",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why are the heretics kept in fiery tombs whose covers are lifted — for now?",
+   "choices": [
+    "The tombs are being emptied one by one",
+    "The flames need air from above to keep burning",
+    "All the covers will be closed up when the souls return from Jehoshaphat with the bodies they left above",
+    "The heretics are allowed to watch for Dante's coming"
+   ],
+   "answer": 2,
+   "explain": "Virgil explains the sepulchres stand open now, but they all will be closed up when the souls return from Jehoshaphat with their bodies — after the Judgment the tombs are sealed forever.",
+   "quote": "They all will be closed up",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why are Epicurus and his followers placed in this part of the sixth circle?",
+   "choices": [
+    "They make the soul mortal with the body, denying its immortality — a heresy about the soul's nature",
+    "They denied the gods existed at all",
+    "They taught that pleasure should rule the state",
+    "They refused to bury their dead"
+   ],
+   "answer": 0,
+   "explain": "Upon this side have their cemetery Epicurus and all his followers, who with the body mortal make the soul — their denial of the soul's immortality is buried in fire.",
+   "quote": "Who with the body mortal make the soul;",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why does Farinata rise from his tomb 'as if Hell he had in great despite'?",
+   "choices": [
+    "He is trying to escape the flames",
+    "He mistakes Dante for an old enemy",
+    "He cannot bear to lie beside the Epicureans",
+    "His magnanimity is unbroken: erect with breast and front, he disdains Hell itself even while suffering it"
+   ],
+   "answer": 3,
+   "explain": "Farinata uprose erect with breast and front even as if Hell he had in great despite — his proud bearing survives his torment, which is part of his character and his punishment alike.",
+   "quote": "E'en as if Hell he had in great despite.",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "What does Cavalcante de' Cavalcanti misunderstand, and why does he collapse?",
+   "choices": [
+    "He thinks Dante is a demon come to mock him",
+    "Hearing Dante speak of his son Guido in the past tense — 'he had' — he cries out that his son is not still alive and falls back supine",
+    "He believes Virgil has brought news of Florence's fall",
+    "He takes Dante's silence for a refusal to speak"
+   ],
+   "answer": 1,
+   "explain": "Cavalcante rises weeping to ask where his son is and why he is not with Dante; at Dante's past tense — whom in disdain perhaps your Guido had — he cries, 'he had? Is he not still alive?' and falls back, appearing no more.",
+   "quote": "Saidst thou,--he had?  Is he not still alive?",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why can the damned see the future but not the present?",
+   "choices": [
+    "Like those with imperfect sight, they see things distant from them; when events draw near or are, their intellect is wholly vain, unless another brings them news",
+    "Their tombs face only toward what is coming",
+    "Minos forbids them knowledge of the present as an extra torment",
+    "The flames dazzle them when they look near"
+   ],
+   "answer": 0,
+   "explain": "Farinata explains: they see, like those who have imperfect sight, the things that are distant; when things draw near or are, their intellect is wholly vain, and if none brings it to them, they know nothing of the human state.",
+   "quote": "We see, like those who have imperfect sight,",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why does Farinata claim a share of honour even in Florence's wars, when Dante reproaches his party?",
+   "choices": [
+    "He paid for the rebuilding of the city walls",
+    "He refused to fight at Montaperti",
+    "He alone, when every one consented to the laying waste of Florence, defended her with open face",
+    "He warned the city of the Arbia slaughter"
+   ],
+   "answer": 2,
+   "explain": "Farinata answers that he was not alone in the slaughter, but there he was alone, where everyone consented to the laying waste of Florence, as the one who defended her with open face.",
+   "quote": "He who defended her with open face.",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "What earlier errand does Virgil reveal he once made into the depths of Hell?",
+   "choices": [
+    "He guided Aeneas through the lowest circle",
+    "Erictho conjured him, shortly after his death, to enter Dis and bring a spirit from the circle of Judas",
+    "He carried a message from Beatrice to Lucifer",
+    "He fetched water from Cocytus for a spell"
+   ],
+   "answer": 1,
+   "explain": "Virgil tells Dante that once before he here below was conjured by that pitiless Erictho, who made him enter the wall to bring a spirit from the circle of Judas — the lowest and darkest region.",
+   "quote": "Was conjured by that pitiless Erictho,",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why does Virgil urge Dante to remember Farinata's prophecy rather than be bewildered by it?",
+   "choices": [
+    "Because Farinata will repeat it at the Judgment",
+    "Because the prophecy will be fulfilled within fifty moons",
+    "Because Virgil will not be allowed to explain it himself",
+    "Because Beatrice, whose beauteous eyes all things behold, will explain the journey of Dante's life when he stands before her radiance"
+   ],
+   "answer": 3,
+   "explain": "Virgil commands Dante to let memory preserve what he has heard against himself, and promises that when he stands before the radiance sweet of her whose eyes behold all things, he will learn the journey of his life from her.",
+   "quote": "From her thou'lt know the journey of thy life.",
+   "anchor": "Canto IX – Canto X",
+   "part": 4
+  },
+  {
+   "q": "Why, according to Virgil's lecture, do the fraudulent stand lowest in Hell?",
+   "choices": [
+    "Fraud is the most common sin among men",
+    "Fraud injures the most people at once",
+    "Fraud is man's peculiar vice, and so more displeases God; greater dole assails the fraudulent",
+    "Fraud was the sin of Lucifer's first followers"
+   ],
+   "answer": 2,
+   "explain": "Virgil teaches that of every malice injury is the end, wrought by force or fraud; but because fraud is man's peculiar vice, more it displeases God, and so the fraudulent stand lowest.",
+   "quote": "But because fraud is man's peculiar vice,",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why is violence divided into three rounds?",
+   "choices": [
+    "Force may be used against three persons — God, ourselves, and our neighbour — on them and on their things",
+    "Because there are three kinds of weapon",
+    "Because three rivers bound the seventh circle",
+    "Because the Minotaur guards three gates"
+   ],
+   "answer": 0,
+   "explain": "Virgil says force may be used against three persons: to God, to ourselves, and to our neighbour can we use force, on them and on their things — hence the first circle of the Violent is divided into three rounds.",
+   "quote": "To God, to ourselves, and to our neighbour can we",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why are the incontinent — the lustful, gluttons, misers and wrathful — punished outside the red city of Dis?",
+   "choices": [
+    "They are too many to fit inside the walls",
+    "They died before Dis was built",
+    "Their sins were committed in ignorance",
+    "Incontinence less offends God and attracts less blame than malice and insane bestiality, so divine Justice smites them less wrathfully"
+   ],
+   "answer": 3,
+   "explain": "Recalling the Ethics, Virgil names the three dispositions Heaven abides not — Incontinence, Malice, and insane Bestiality — and how Incontinence less God offendeth, and less blame attracts.",
+   "quote": "Incontinence, and Malice, and insane",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why does Virgil say usury offends divine Goodness?",
+   "choices": [
+    "Usurers lend only to the wicked",
+    "Nature is God's child and human art God's grandchild; mankind should gain its life from these, but the usurer takes another way and disdains both",
+    "Usury was forbidden by the city of Florence",
+    "Usurers counterfeit the image of God on coins"
+   ],
+   "answer": 1,
+   "explain": "From Philosophy and Genesis Virgil argues that art follows nature as a disciple the master, so art is as it were God's grandchild; since the usurer takes another way, he disdains Nature and her follower alike.",
+   "quote": "So that your art is, as it were, God's grandchild.",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why does the Minotaur bite himself when he sees the poets?",
+   "choices": [
+    "He is racked by the anger within him — Virgil taunts him that this is not the Duke of Athens come, instructed by his sister",
+    "He is hungry and mistakes them for prey",
+    "Virgil wounds him with a shout",
+    "He is signalling the Centaurs to attack"
+   ],
+   "answer": 0,
+   "explain": "The infamy of Crete, stretched on the broken chasm, bit himself even as one whom anger racks within; Virgil shouts that Dante comes not instructed by his sister, but to behold the punishments.",
+   "quote": "And when he us beheld, he bit himself,",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why must the poets hurry down the landslide while the Minotaur rages?",
+   "choices": [
+    "The stones are about to fall again",
+    "The Centaurs refuse to wait for them",
+    "While he is wroth, it is well to descend — his distraction is their only safe passage",
+    "Virgil fears the stench will overcome Dante"
+   ],
+   "answer": 2,
+   "explain": "Like a bull that breaks loose at the mortal blow and staggers, the Minotaur rages; the wary Virgil cries, 'Run to the passage; while he wroth, 'tis well thou shouldst descend.'",
+   "quote": "While he wroth, 'tis well thou shouldst descend.",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "How do the Centaurs police the river of blood?",
+   "choices": [
+    "They drag out any soul that tries to drink",
+    "Thousands run about the moat shooting with shafts whatever soul emerges out of the blood more than his crime allots",
+    "They ferry tyrants from one bank to the other",
+    "They stir the blood to keep it boiling"
+   ],
+   "answer": 1,
+   "explain": "Centaurs in file run armed with arrows about the moat, shooting whatever soul emerges out of the blood more than his crime allots — each tyrant is sunk to the depth his violence earned.",
+   "quote": "Shooting with shafts whatever soul emerges",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why does Chiron conclude that Dante is alive?",
+   "choices": [
+    "Dante's shadow falls across the blood",
+    "Dante breathes visibly in the cold air",
+    "Virgil tells him so at once",
+    "He notes that the one behind Virgil moves whatever he touches — thus are not wont to do the feet of dead men"
+   ],
+   "answer": 3,
+   "explain": "Chiron uncovers his mouth and asks his companions if they are ware that he behind moveth whate'er he touches — the feet of dead men do not displace stones, so Dante must be living.",
+   "quote": "That he behind moveth whate'er he touches?",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why is Nessus chosen to carry Dante across the ford?",
+   "choices": [
+    "Nessus is the swiftest of the Centaurs",
+    "Nessus volunteers to atone for his crime",
+    "Chiron orders him to guide them, show the ford, carry Dante on his back since he is no spirit that can walk the air, and warn off other bands",
+    "Virgil requests him by name for his knowledge of tyrants"
+   ],
+   "answer": 2,
+   "explain": "Chiron wheels and tells Nessus to turn and guide them, warn aside any other band, show where to pass the ford, and carry Dante on his back, for Dante cannot walk the air.",
+   "quote": "And who may carry this one on his back;",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why do the tyrants in the deepest part of the river stand sunk up to their eyebrows?",
+   "choices": [
+    "The depth of immersion matches the crime: those who dealt in bloodshed and pillaging lament there their pitiless mischiefs",
+    "The river is deepest where it first rises",
+    "Alexander ordered them to stand so",
+    "The Centaurs shot them down to that depth"
+   ],
+   "answer": 0,
+   "explain": "Nessus points out people within up to the eyebrows and says tyrants are these, who dealt in bloodshed and in pillaging; the boiling blood covers each according to his guilt, shallowing as the guilt lessens.",
+   "quote": "Tyrants are these,",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why do the poets pause behind a great tomb before descending into the seventh circle?",
+   "choices": [
+    "To hide from the Minotaur's sight",
+    "Virgil needs time to remember the way",
+    "The tomb's inscription must be read aloud",
+    "So Dante's sense may first be a little used to the sad blast of stench from the deep abyss"
+   ],
+   "answer": 3,
+   "explain": "By reason of the horrible excess of stench the deep abyss throws out, they draw aside behind the tomb's cover; Virgil says their descent must be slow, so the sense be first a little used to the sad blast.",
+   "quote": "So that the sense be first a little used",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "What does Virgil say caused the great landslide at the entrance to the seventh circle?",
+   "choices": [
+    "The Minotaur's raging over many ages",
+    "At Christ's coming, when he bore off the mighty spoil from Dis, the valley trembled and this primeval crag made its overthrow",
+    "An earthquake when Lucifer first fell",
+    "The Centaurs undermined the cliff"
+   ],
+   "answer": 1,
+   "explain": "Virgil recalls that a little before His coming who bore off the mighty spoil from Dis, the deep valley trembled so he thought the Universe was thrilled with love, and this primeval crag made such overthrow.",
+   "quote": "Bore off from Dis, in the supernal circle,",
+   "anchor": "Canto XI – Canto XII",
+   "part": 5
+  },
+  {
+   "q": "Why do the suicides grow as trees in the wood, rather than keeping human form?",
+   "choices": [
+    "Having cast off their bodies, it is not just that they should have them again; at the Judgment they will drag their bodies back and hang them on their own thorns",
+    "They were turned to trees by the Harpies' curse",
+    "Trees were the symbol of their families",
+    "Minos assigns plant form to all the violent"
+   ],
+   "answer": 0,
+   "explain": "The trunk explains that like others they shall return for their spoils, but not that any one may revest them, for 'tis not just to have what one casts off; their bodies shall be suspended each on the thorn of his molested shade.",
+   "quote": "For 'tis not just to have what one casts off.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "How do the Harpies complete the suicides' punishment?",
+   "choices": [
+    "They carry the seeds of the trees to Minos",
+    "They tear the branches at every full moon",
+    "Feeding upon the trees' leaves, they create pain, and for the pain an outlet — the wounds through which the souls can speak",
+    "They guard the trees against all visitors"
+   ],
+   "answer": 2,
+   "explain": "The soul springs a sapling and a forest tree; the Harpies, feeding then upon its leaves, do pain create, and for the pain an outlet — speech and blood issue only from the broken places.",
+   "quote": "Do pain create, and for the pain an outlet.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why did Pier della Vigna kill himself, by his own account?",
+   "choices": [
+    "He was condemned to death by Frederick and chose his own manner",
+    "His spirit, in disdainful exultation, thinking by dying to escape the disdain that envy had kindled against him, made him unjust against himself, the just",
+    "He had betrayed Frederick's secrets and could not bear the guilt",
+    "He despaired of regaining his sight after blinding"
+   ],
+   "answer": 1,
+   "explain": "Pier says the courtesan Envy inflamed all minds against him until his glad honours turned to dismal mournings; his spirit, thinking by dying to escape disdain, made him unjust against himself, the just.",
+   "quote": "Made me unjust against myself, the just.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "What proof does Pier offer that he never broke faith with Frederick?",
+   "choices": [
+    "He shows Dante the two keys of Frederick's heart",
+    "He names the courtiers who framed him",
+    "He recites the secrets he kept",
+    "He swears by the unwonted roots of this wood that he never broke faith unto his lord, who was so worthy of honour"
+   ],
+   "answer": 3,
+   "explain": "Pier, who held both keys of Frederick's heart and turned them so softly in locking and unlocking, swears by the roots unwonted of this wood that he never broke faith with his lord.",
+   "quote": "I am the one who both keys had in keeping",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why are the profligates — those violent against their own goods — hunted by black she-mastiffs through the wood?",
+   "choices": [
+    "They are mistaken by the hounds for suicides",
+    "The hounds are the Harpies in another shape",
+    "As they wasted and tore apart their own substance in life, they are now torn piece by piece, and even the bushes that shelter them are lacerated",
+    "They tried to climb the trees to escape the rain of fire"
+   ],
+   "answer": 2,
+   "explain": "Behind the fleeing squanderers the forest is full of black she-mastiffs, ravenous and swift; on him who crouched they set their teeth and lacerated him piece by piece, bearing away those aching members.",
+   "quote": "And him they lacerated piece by piece,",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why does the bush of Jacopo da Sant' Andrea reproach him as it bleeds?",
+   "choices": [
+    "He used the bush as a screen against the hounds, bringing its laceration for a life in which it had no blame",
+    "Jacopo broke its branches while fleeing",
+    "The bush was his own brother's soul",
+    "He hid his stolen goods in its roots"
+   ],
+   "answer": 0,
+   "explain": "The bush weeps from its bloody lacerations: 'What helped it thee of me to make a screen? What blame have I in thy nefarious life?' — the squanderer's waste now ruins even the innocent tree.",
+   "quote": "What blame have I in thy nefarious life?",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why do the blasphemers, sodomites and usurers share the burning sand, under one law diverse?",
+   "choices": [
+    "All three refused to repent at death",
+    "All three sins were punished by fire in Florence",
+    "Their round is smallest because fewest commit them",
+    "All are violent against God — directly, against Nature his child, or against Art his grandchild — so the smallest round seals Sodom and Cahors together"
+   ],
+   "answer": 3,
+   "explain": "Virgil's scheme from Canto XI places violence against the Deity in the smallest round, which seals with its signet Sodom and Cahors — violence against God, against Nature, and against Art share the sand.",
+   "quote": "And over them seemed set a law diverse.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why is Capaneus punished more by his own rage than by the fire, as Virgil tells him?",
+   "choices": [
+    "Because the fire cannot burn a spirit already dead",
+    "In that his arrogance is not extinguished, he is punished the more; no torment saving his own rage would be complete pain for his fury",
+    "Because Jove has exempted him from the flames",
+    "Because he lies beyond the reach of the falling flakes"
+   ],
+   "answer": 1,
+   "explain": "Virgil speaks louder than Dante has ever heard: 'O Capaneus, in that is not extinguished thine arrogance, thou punished art the more' — his own despites are for his breast the fittest ornaments.",
+   "quote": "Are for his breast the fittest ornaments.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why does Capaneus boast that even Jove's utmost effort could not win a joyous vengeance on him?",
+   "choices": [
+    "Dead as he lived — such as I was living, am I, dead — he holds God in disdain still, defying every bolt from Mongibello's forge",
+    "He believes Jove has forgotten him",
+    "He has made a pact with Lucifer",
+    "He thinks the rain of fire is an illusion"
+   ],
+   "answer": 0,
+   "explain": "Capaneus cries that such as he was living, he is dead; even if Jove wearied out his smith and all the Cyclopes at Mongibello, shooting his bolts with all his might, he would not have thereby a joyous vengeance.",
+   "quote": "Such as I was living, am I, dead.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "What are the tears of the Old Man of Crete, in Virgil's account?",
+   "choices": [
+    "The grief of all the ages of the world",
+    "Rain sent down from Purgatory",
+    "Each part of the statue except the gold is cleft by a fissure dripping with tears, which gather and perforate the cavern to form Hell's rivers",
+    "The weeping of the damned, gathered by demons"
+   ],
+   "answer": 2,
+   "explain": "The grand old man in Mount Ida is gold, silver, brass, iron and clay of foot; each part except the gold is by a fissure asunder cleft, dripping with tears which perforate the cavern.",
+   "quote": "Asunder cleft, that dripping is with tears,",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why do the tears of the Old Man matter to the journey Dante is making?",
+   "choices": [
+    "They will one day flood Hell and free the damned",
+    "Falling from rock to rock they form Acheron, Styx and Phlegethon, and at last Cocytus — the very waters Dante has been crossing",
+    "They mark the boundary between violence and fraud",
+    "They quench the flames above the rivulet of blood"
+   ],
+   "answer": 1,
+   "explain": "Virgil traces the whole hydrology of Hell: the tears fall into this valley, form Acheron, Styx and Phlegethon, then go down the narrow sluice to form Cocytus.",
+   "quote": "Acheron, Styx, and Phlegethon they form;",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why can the poets walk safely on the stony margins of the red rivulet across the sand?",
+   "choices": [
+    "The margins are blessed by Beatrice",
+    "The stream is too shallow to burn anyone",
+    "Virgil carries Dante the whole way",
+    "The present river quenches all the little flames above it, and over its margins all vapours are extinguished"
+   ],
+   "answer": 3,
+   "explain": "Virgil calls the river the most notable thing Dante's eyes have discovered since the gate, which all the little flames above it quenches; a way the margins make that are not burning.",
+   "quote": "Which all the little flames above it quenches.",
+   "anchor": "Canto XIII – Canto XIV",
+   "part": 6
+  },
+  {
+   "q": "Why must Brunetto Latini keep moving, even while he longs to talk with Dante?",
+   "choices": [
+    "The demons drive his company with scourges",
+    "Virgil has forbidden him to stop",
+    "Whoever of his herd stops a moment lies then a hundred years, nor fans himself when the fire smites him",
+    "His companions will leave him behind forever"
+   ],
+   "answer": 2,
+   "explain": "Brunetto explains that whoever of this herd a moment stops, lies then a hundred years, nor fans himself when smiteth him the fire — so he walks at Dante's skirts and then rejoins his band.",
+   "quote": "A moment stops, lies then a hundred years,",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why does Dante hold his head bowed as he walks level with Brunetto?",
+   "choices": [
+    "He goes as one who goeth reverently, for in his mind is fixed the dear and good paternal image of the man who taught him how a man becomes eternal",
+    "He is ashamed of his old teacher's sin",
+    "He dares not look at the flames",
+    "The dike is too narrow to raise his head"
+   ],
+   "answer": 0,
+   "explain": "Dante did not dare go down from the road to walk level with him, but held his head bowed as one who goeth reverently; he tells Brunetto the paternal image is fixed in his mind and heart.",
+   "quote": "Of you, when in the world from hour to hour",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "What does Brunetto prophesy about Dante's future in Florence?",
+   "choices": [
+    "That Dante will be welcomed back as a peacemaker",
+    "That Dante will die in exile within a year",
+    "That his sons will rule the city",
+    "That the ungrateful, malignant people descended from Fiesole will make itself his foe for his good deeds, and both parties shall be hungry for him"
+   ],
+   "answer": 3,
+   "explain": "Brunetto foretells that the people which of old time from Fesole descended will make itself, for Dante's good deeds, his foe; and that one party and the other shall be hungry for him, but far from the goat shall be the grass.",
+   "quote": "One party and the other shall be hungry",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "What single thing does Brunetto ask Dante to remember him by?",
+   "choices": [
+    "His commentary on Cicero",
+    "'Commended unto thee be my Tesoro, in which I still live' — his book, the work by which he sought the eternity he taught",
+    "His tomb in Santa Maria del Fiore",
+    "His service as Florence's chancellor"
+   ],
+   "answer": 1,
+   "explain": "At parting Brunetto asks nothing more than this: commended unto thee be my Tesoro, in which I still live — the book through which the teacher of how man becomes eternal himself endures.",
+   "quote": "Commended unto thee be my Tesoro,",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why do the three Florentine shades form a wheel as they speak with Dante?",
+   "choices": [
+    "They must keep moving under the rain of fire, so each wheels round, directing his face to Dante while his neck and feet make continual opposite journey",
+    "They are performing a dance of honour",
+    "The wheel is the emblem of their guild",
+    "They are trying to shield one another from the flames"
+   ],
+   "answer": 0,
+   "explain": "Like champions stripped and oiled watching for their hold, the three wheel round, each directing his visage to Dante, so that in opposite wise his neck and feet continual journey made.",
+   "quote": "His neck and feet continual journey made.",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Who are the three who run together and beg Dante to speak of them above?",
+   "choices": [
+    "Brunetto, Priscian and Francis of Accorso",
+    "Farinata, Cavalcante and Frederick II",
+    "Guidoguerra, Tegghiaio Aldobrandi, and Jacopo Rusticucci",
+    "Ciacco, Filippo Argenti and Guglielmo Borsier"
+   ],
+   "answer": 2,
+   "explain": "The speaker names them: Guidoguerra, grandson of the good Gualdrada, who did much with wisdom and sword; Tegghiaio Aldobrandi, whose fame should be welcome above; and Jacopo Rusticucci himself.",
+   "quote": "His name was Guidoguerra, and in life",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why does Dante cry out against Florence in answer to their question about valour and courtesy?",
+   "choices": [
+    "He is angry that they left the city undefended",
+    "The new inhabitants and the sudden gains have engendered pride and extravagance in Florence, so that she weeps thereat already",
+    "He has been commanded by Virgil to rebuke them",
+    "He mistakes them for enemies of his party"
+   ],
+   "answer": 1,
+   "explain": "Asked if valour and courtesy still dwell in their city, Dante exclaims with face uplifted that the new inhabitants and the sudden gains, pride and extravagance have in thee engendered, Florence.",
+   "quote": "Pride and extravagance have in thee engendered,",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why does Dante long to throw himself down among the three Florentines, and what stops him?",
+   "choices": [
+    "He wants to escape the dike's narrow path; the heat stops him",
+    "Virgil physically restrains him",
+    "He fears the flames would mark him as one of them",
+    "Sorrow, not disdain, at their condition makes him greedy of embracing them, but he would have burned and baked himself; his terror overmastered his good will"
+   ],
+   "answer": 3,
+   "explain": "Dante says could he have been protected from the fire, below he should have thrown himself among them, and thinks the Teacher would have suffered it; but as he should have burned and baked himself, terror overmastered good will.",
+   "quote": "My terror overmastered my good will,",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why does Virgil throw Dante's cord down into the abyss at the end of Canto XVI?",
+   "choices": [
+    "It is an offering to the river god",
+    "The cord is stained with the sand's fire",
+    "It is a signal: some novelty must respond to the new signal the Master follows with his eye — the cord summons what will carry them down",
+    "Dante no longer needs it against the panther"
+   ],
+   "answer": 2,
+   "explain": "Dante, who once designed with that cord to take the panther with the painted skin, hands it coiled to Virgil, who casts it into the deep abyss; Dante reasons it must needs be some novelty respond to the new signal.",
+   "quote": "It must needs be some novelty respond,",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why does Dante swear so solemnly to the Reader just before Geryon appears?",
+   "choices": [
+    "He is about to report a truth which has the face of falsehood — a figure swimming upward through the dense air — and swears by the notes of his Comedy that he saw it",
+    "He fears the Reader will think the cord was wasted",
+    "He wants the Reader to pray for him",
+    "Virgil commands him to make an oath"
+   ],
+   "answer": 0,
+   "explain": "Dante reflects that to a truth which has the face of falsehood a man should close his lips, but here he cannot; he swears by the notes of this his Comedy that he saw a figure swimming upward come.",
+   "quote": "But here I cannot; and, Reader, by the notes",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why does Virgil turn and look at Dante after Brunetto's prophecy about Fortune?",
+   "choices": [
+    "To warn Dante that Brunetto is lying",
+    "To signal that the interview must end",
+    "To reproach Dante for speaking too long",
+    "Because Dante's answer — let Fortune turn her wheel as it may please her — shows he listens well who notes it"
+   ],
+   "answer": 3,
+   "explain": "Dante declares himself ready for whatsoever Fortune, letting her turn her wheel around as it may please her; the Master turns on his right cheek and says, 'He listeneth well who noteth it.'",
+   "quote": "Therefore let Fortune turn her wheel around",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "What company does Brunetto say runs with him on the sand?",
+   "choices": [
+    "Soldiers and statesmen of Florence",
+    "All of them were clerks, and men of letters great and of great fame, in the world tainted with the selfsame sin",
+    "Popes who sold benefices",
+    "Usurers from Padua and Florence"
+   ],
+   "answer": 1,
+   "explain": "Asked who his most known and eminent companions are, Brunetto answers in sum that all of them were clerks and men of letters great and of great fame, tainted with the selfsame sin — Priscian among them.",
+   "quote": "Know them in sum, that all of them were clerks,",
+   "anchor": "Canto XV – Canto XVI",
+   "part": 7
+  },
+  {
+   "q": "Why is Geryon's shape the fitting image of fraud?",
+   "choices": [
+    "The face was as the face of a just man, outwardly benign, while the trunk is a serpent's and the tail bears an envenomed, scorpion-like fork",
+    "He is larger than any other beast in Hell",
+    "He can speak with a human voice to lure travellers",
+    "He flies silently, like a rumour"
+   ],
+   "answer": 0,
+   "explain": "Virgil calls him the uncleanly image of deceit: his face was as the face of a just man, its semblance outwardly so benign, and of a serpent all the trunk beside, his tail armed like a scorpion's.",
+   "quote": "The face was as the face of a just man,",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why does Virgil sit midway between Dante and Geryon's tail on the flight?",
+   "choices": [
+    "To balance the monster's back",
+    "To hold Dante's hands during the descent",
+    "So that the tail may have no power to harm Dante, who mounts in front",
+    "Because Geryon demands a spokesman"
+   ],
+   "answer": 2,
+   "explain": "Virgil directs the mounting: 'Mount thou in front, for I will be midway, so that the tail may have no power to harm thee' — the guide's own body shields Dante from the sting.",
+   "quote": "So that the tail may have no power to harm thee.",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "How does Dante know they are descending, though he can see nothing but the monster?",
+   "choices": [
+    "Geryon tells him their height as they fall",
+    "He perceives the wheeling descent only by wind upon his face and from below, and by the crashing whirlpool he hears on the right",
+    "Virgil counts the circles aloud",
+    "The air grows colder as they sink"
+   ],
+   "answer": 1,
+   "explain": "Geryon goes onward swimming slowly, slowly; Dante perceives the turning and descending only by wind upon his face and from below, seeing everything extinguished but the monster.",
+   "quote": "By wind upon my face and from below.",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why do the usurers sit gazing at the pouches hung from their necks?",
+   "choices": [
+    "The pouches hold the money they must count forever",
+    "The pouches protect them from the flames",
+    "They are waiting for the pouches to be filled again",
+    "Each pouch has a certain colour and blazon of their families' arms, and thereupon it seems their eyes are feeding — they are known only by the wealth they fed on"
+   ],
+   "answer": 3,
+   "explain": "Dante knows none of them, but perceives that from the neck of each there hung a pouch with certain colour and certain blazon, and thereupon it seems their eyes are feeding — their persons are gone; only the heraldry of their gains remains.",
+   "quote": "And thereupon it seems their eyes are feeding.",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why does one usurer tell Dante to be gone, boasting that his neighbour Vitaliano will sit beside him?",
+   "choices": [
+    "He hopes Vitaliano will bring him news of Padua",
+    "He believes Vitaliano can buy his release",
+    "Even in Hell he takes pride in the company of a greater usurer yet to come — the sin's appetite for rank survives death",
+    "He wants Dante to warn Vitaliano"
+   ],
+   "answer": 2,
+   "explain": "The Paduan with the azure sow tells Dante to get gone, and, since he is still alive, to know that his neighbour Vitaliano will have his seat here on his left-hand side — damnation itself is announced as an honour.",
+   "quote": "Will have his seat here on my left-hand side.",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why does Virgil send Dante alone to see the usurers while he speaks with Geryon?",
+   "choices": [
+    "So that Dante bear away full experience of this round, while Virgil persuades the beast to concede them his stalwart shoulders",
+    "Virgil fears the usurers will attack Dante in a group",
+    "The usurers demanded a living witness",
+    "Virgil cannot bear the sight of the pouches"
+   ],
+   "answer": 0,
+   "explain": "Virgil says: so that full experience of this round thou bear away, now go and see what their condition is; there let thy conversation be concise, till thou returnest I will speak with him.",
+   "quote": "Experience of this round thou bear away,",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why are the panders and seducers driven in opposite directions by horned demons with scourges?",
+   "choices": [
+    "To keep the two bands from plotting together",
+    "One band is newer to Hell than the other",
+    "The demons are practising for the next Bolgia",
+    "In the first Bolgia the sinners are naked and beaten along the rock — one side facing the poets, the other going with them but with greater steps — like the two-way traffic arranged for the Jubilee crowds in Rome"
+   ],
+   "answer": 3,
+   "explain": "Dante compares the two streams to the Romans' arrangement in the year of Jubilee upon the bridge, when all on one side go unto St. Peter's and on the other towards the Mountain — here horned demons with great scourges beat them behind.",
+   "quote": "Beheld I horned demons with great scourges,",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why is Jason punished among the seducers rather than among the violent or the thieves?",
+   "choices": [
+    "Because his voyage was made by fraud",
+    "With tokens and with ornate words he deceived Hypsipyle, left her pregnant and forlorn, and for Medea vengeance is done likewise — his weapon was deceit of women",
+    "Because he abandoned his crew",
+    "Because he stole the Golden Fleece"
+   ],
+   "answer": 1,
+   "explain": "Virgil points out Jason, who by heart and cunning made the Colchians destitute of the Ram; on Lemnos with his tokens and ornate words he deceived Hypsipyle, left her pregnant and forlorn, and also for Medea is vengeance done.",
+   "quote": "Did he deceive Hypsipyle, the maiden",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why is Venedico Caccianimico's confession called unwilling?",
+   "choices": [
+    "Dante's distinct utterance forces him, making him recollect the ancient world; he admits he induced the fair Ghisola to grant the wishes of the Marquis",
+    "A demon threatens him as he speaks",
+    "He fears Dante will not remember him otherwise",
+    "Virgil commands him by name"
+   ],
+   "answer": 0,
+   "explain": "Venedico says unwillingly I tell it, but forces me thine utterance distinct, which makes me recollect the ancient world: he was the one who the fair Ghisola induced to grant the wishes of the Marquis.",
+   "quote": "Induced to grant the wishes of the Marquis,",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why are the flatterers plunged in filth that seems to flow from human privies?",
+   "choices": [
+    "Because their words were sweet but their deeds foul",
+    "The second Bolgia receives whatever the first rejects",
+    "Flattery in life was excrement dressed as praise; Alessio Interminei says the flatteries have submerged him here below, wherewith his tongue was never surfeited",
+    "They are hidden where no one will hear them speak again"
+   ],
+   "answer": 2,
+   "explain": "In the next Bolgia Dante sees a people smothered in a filth that out of human privies seemed to flow; Alessio, belabouring his pumpkin, says the flatteries have submerged him here below.",
+   "quote": "The flatteries have submerged me here below,",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why is Thais pointed out by name among the flatterers?",
+   "choices": [
+    "She was the only woman in the Bolgia",
+    "She replied to her paramour, when he asked if he had great gratitude from her, 'Nay, marvellous' — flattery inflated beyond all measure",
+    "She wrote a treatise on rhetoric",
+    "She flattered a king into a war"
+   ],
+   "answer": 1,
+   "explain": "Virgil shows Dante the uncleanly drab scratching herself with filthy nails: Thais the harlot, who replied unto her paramour, when he said 'Have I great gratitude from thee?' — 'Nay, marvellous.'",
+   "quote": "Great gratitude from thee?'--'Nay, marvellous;'",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why does Dante compare Malebolge to a castle's defences?",
+   "choices": [
+    "Lucifer built it as a fortress against Heaven",
+    "The demons defend it like a garrison",
+    "Its well is shaped like a keep",
+    "As many moats surround castles for the protection of the walls, so the ten valleys are cut between the well and the bank, crossed by little bridges like those from a stronghold's gates"
+   ],
+   "answer": 3,
+   "explain": "Malebolge is wholly of stone and of an iron colour; as where for the protection of the walls many and many moats surround the castles, just such an image those valleys presented there.",
+   "quote": "Many and many moats surround the castles,",
+   "anchor": "Canto XVII – Canto XVIII",
+   "part": 8
+  },
+  {
+   "q": "Why are the simoniac popes planted upside down in holes, with flames on their soles?",
+   "choices": [
+    "They are being prepared for burial",
+    "The holes protect them from the demons",
+    "They turned the Church upside down, pocketing the things of God for gold and silver; the holes recall the baptismal fonts they betrayed, and their successors will thrust them deeper",
+    "They chose the posture in mockery of Saint Peter"
+   ],
+   "answer": 2,
+   "explain": "Dante sees the livid stone filled with round perforations like the baptisers' places in his beautiful Saint John; out of each mouth protrude a transgressor's feet, the soles on fire — the men who sold holy things are planted head-down in them.",
+   "quote": "Are fashioned for the place of the baptisers,",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Pope Nicholas III mistake Dante for Boniface VIII?",
+   "choices": [
+    "Nicholas expects Boniface to be planted above him soon, and cries, 'Dost thou stand there already, Boniface? By many years the record lied to me'",
+    "Dante is dressed in papal white",
+    "All living visitors look alike to the upside-down",
+    "Virgil announces Dante by that name"
+   ],
+   "answer": 0,
+   "explain": "Nicholas, lamenting with his shanks, cries out: 'Dost thou stand there already, Boniface? By many years the record lied to me' — he has been expecting the successor who will push him down and take his hole.",
+   "quote": "Dost thou stand there already, Boniface?",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Nicholas say he pocketed himself here?",
+   "choices": [
+    "He hid treasure in the rock of the Bolgia",
+    "He was buried with his treasury by his family",
+    "He stole the keys of the treasury",
+    "Truly son of the She-bear, he was so eager to advance the cubs that wealth above, and here himself, he pocketed"
+   ],
+   "answer": 3,
+   "explain": "Nicholas confesses he vested was with the great mantle and, truly son of the She-bear — the Orsini — so eager to advance the cubs, that wealth above, and here himself, he pocketed.",
+   "quote": "Above, and here myself, I pocketed.",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "What does Nicholas prophesy about the popes who will follow him into the hole?",
+   "choices": [
+    "That the line of simoniacs will end with him",
+    "Boniface will stay longer planted than Nicholas, and after him shall come from towards the west a Pastor without law, of fouler deed, to cover them both",
+    "That a French pope will free them all",
+    "That the holes will be filled with gold instead"
+   ],
+   "answer": 1,
+   "explain": "Nicholas says he has already toasted longer upside down than Boniface will stay planted; for after him shall come of fouler deed from towards the west a Pastor without law, such as befits to cover him and me.",
+   "quote": "From tow'rds the west a Pastor without law,",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Dante tell Nicholas that Our Lord asked of Saint Peter only 'Follow me'?",
+   "choices": [
+    "To prove the keys were given without price: neither Peter nor the rest asked silver or gold of Matthias, so the simoniacs' treasure-buying is the opposite of the apostolic pattern",
+    "To remind Nicholas of his ordination vows",
+    "To show that Peter was poorer than Nicholas",
+    "To explain why Dante himself may judge a pope"
+   ],
+   "answer": 0,
+   "explain": "Dante asks how great a treasure Our Lord demanded of Saint Peter before he put the keys into his keeping; truly he nothing asked but 'Follow me' — nor did Peter ask gold of Matthias when he was chosen by lot.",
+   "quote": "Truly he nothing asked but 'Follow me.'",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Dante blame Constantine's dower, not his conversion, for the Church's ill?",
+   "choices": [
+    "Constantine's conversion was forced and insincere",
+    "The dower was stolen by Nicholas's family",
+    "Of how much ill was mother, not thy conversion, but that marriage dower which the first wealthy Father took from thee — the gift of temporal wealth corrupted the papacy",
+    "Constantine gave the dower to the wrong church"
+   ],
+   "answer": 2,
+   "explain": "Dante cries: 'Ah, Constantine! of how much ill was mother, not thy conversion, but that marriage dower which the first wealthy Father took from thee!' The poem blames the endowment, not the faith.",
+   "quote": "Not thy conversion, but that marriage dower",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Virgil approve of Dante's harsh speech to Nicholas, when he so often checks Dante's pity?",
+   "choices": [
+    "Virgil dislikes popes personally",
+    "He listens with contented lip ever unto the sound of the true words expressed — righteous denunciation of simony pleases him, as pity for the diviners will not",
+    "Dante has quoted scripture correctly",
+    "The speech shortens their time in the Bolgia"
+   ],
+   "answer": 1,
+   "explain": "Dante thinks in sooth that it his Leader pleased, with such contented lip he listened ever unto the sound of the true words expressed; Virgil then takes him up in both arms and carries him back up the bank.",
+   "quote": "Unto the sound of the true words expressed.",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why do the diviners and soothsayers walk with their faces turned backward?",
+   "choices": [
+    "They are looking for followers they lost",
+    "Their necks were broken by demons",
+    "They are ashamed to face the living",
+    "Because he wished to see too far before him, behind he looks, and backward goes his way — they strained to see the future, so now they cannot look forward at all"
+   ],
+   "answer": 3,
+   "explain": "Of Amphiaraus Virgil says: see, he has made a bosom of his shoulders! Because he wished to see too far before him, behind he looks, and backward goes his way — each is distorted from chin to chest.",
+   "quote": "Behind he looks, and backward goes his way:",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Virgil rebuke Dante's tears over the diviners so sharply?",
+   "choices": [
+    "Tears are dangerous on the crag",
+    "Dante is weeping for a personal friend",
+    "Here pity lives when it is wholly dead; who is a greater reprobate than he who feels compassion at the doom divine?",
+    "The diviners have begged for tears as a trick"
+   ],
+   "answer": 2,
+   "explain": "Dante weeps, leaning upon a peak of the hard crag, until his Escort asks if he too is of the other fools: here pity lives when it is wholly dead — compassion against God's judgment is itself a kind of folly.",
+   "quote": "Here pity lives when it is wholly dead;",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Virgil tell the long story of Manto and the founding of Mantua here?",
+   "choices": [
+    "Manto is among the diviners, and the city named for her is Virgil's own birthplace; he cautions Dante that if he ever hears his city originated otherwise, no falsehood may the verity defraud",
+    "To pass the time on the bridge",
+    "Dante asked for a history of Italy",
+    "Manto was the greatest of all the seers"
+   ],
+   "answer": 0,
+   "explain": "Virgil, born where Manto tarried, recounts how the men scattered round built their city over those dead bones and, after her who first the place selected, Mantua named it, without other omen — and warns Dante to hold the verity against falsehood.",
+   "quote": "Mantua named it, without other omen.",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "What first tells Dante that the figures in the fourth Bolgia are people at all, despite their distortion?",
+   "choices": [
+    "Their voices calling his name",
+    "Their robes of office",
+    "Virgil names them before Dante sees them",
+    "Their weeping: the weeping of the eyes along the fissure bathed the hinder parts, our own image distorted so"
+   ],
+   "answer": 3,
+   "explain": "Dante thinks for himself how he could keep his face unmoistened when our own image near him he beheld distorted so, the weeping of the eyes along the fissure bathed the hinder parts — the tears reveal the twisted shape as human.",
+   "quote": "When our own image near me I beheld",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why does Virgil hurry Dante on at the end of Canto XX?",
+   "choices": [
+    "The diviners are beginning to prophesy at them",
+    "Already Cain and the thorns hold the confines of both hemispheres and touch the ocean-wave under Seville — the moon is setting and their allotted time runs on",
+    "The bridge ahead is about to fall",
+    "Dante's tears have softened the crag"
+   ],
+   "answer": 1,
+   "explain": "Virgil says come now, for already holds the confines of both the hemispheres, and under Seville touches the ocean-wave, Cain and the thorns — the moon with its thorns is setting; the journey has a schedule.",
+   "quote": "Touches the ocean-wave, Cain and the thorns,",
+   "anchor": "Canto XIX – Canto XX",
+   "part": 9
+  },
+  {
+   "q": "Why do the demons dunk the barrator from Lucca under the pitch the moment he surfaces?",
+   "choices": [
+    "'Here the Santo Volto has no place! Here swims one otherwise than in the Serchio' — if he does not wish for their gaffs, he must not uplift himself above the pitch",
+    "They are fishing for other sinners",
+    "The pitch burns hotter at the surface",
+    "They mistake him for a new arrival"
+   ],
+   "answer": 0,
+   "explain": "The demons under the bridge cry that here the Santo Volto — Lucca's holy image — has no place, and here one swims otherwise than in the Serchio; they seize him with more than a hundred rakes.",
+   "quote": "Here swims one otherwise than in the Serchio;",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "What is a barrator, as this Bolgia defines the sin?",
+   "choices": [
+    "A lawyer who defends the guilty",
+    "A soldier who deserts his post",
+    "One who sells public office and justice: in Lucca all are barrators except Bonturo, where No into Yes for money is changed",
+    "A merchant who falsifies weights"
+   ],
+   "answer": 2,
+   "explain": "The devil announces one of the elders of Saint Zita, and boasts the town is well furnished with them: all there are barrators, except Bonturo; No into Yes for money there is changed.",
+   "quote": "No into Yes for money there is changed.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why does Virgil hide Dante behind a crag before parleying with the Malebranche?",
+   "choices": [
+    "So the demons cannot count their number",
+    "That it be not apparent Dante is there; Virgil knows these scuffles, for once before he was in such a one, and faces the demons alone with a steadfast front",
+    "Dante's living smell would enrage them",
+    "The pitch's fumes would overcome Dante"
+   ],
+   "answer": 1,
+   "explain": "The good Master tells Dante to crouch down behind a jag for screen, and for no outrage done to Virgil to be afraid, because these things he knows, for once before was he in such a scuffle.",
+   "quote": "crouch thyself down",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why do the Malebranche let Virgil pass after first rushing him with their grappling-irons?",
+   "choices": [
+    "They are afraid of Virgil's staff",
+    "Dante reveals himself and shames them",
+    "They receive orders from Lucifer to stand down",
+    "Malacoda is persuaded it is willed in Heaven that Virgil show another this savage road, and his arrogance is so humbled he lets his grapnel fall"
+   ],
+   "answer": 3,
+   "explain": "Virgil asks Malacoda if he thinks he has come safe without the will divine and fate auspicious, for it in Heaven is willed that he show another this savage road; then was Malacoda's arrogance so humbled that he let fall his grapnel.",
+   "quote": "That he let fall his grapnel at his feet,",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why does Malacoda's information about the broken bridge prove to be a devil's lie?",
+   "choices": [
+    "The bridge was repaired long ago",
+    "Dante sees the bridge intact from a distance",
+    "He says the sixth arch lies shattered and another crag yields a path — but the hypocrites later reveal the truth about the bridges, and Virgil learns the business was badly recounted by the one who grapples sinners",
+    "The escort demons admit it as they walk"
+   ],
+   "answer": 2,
+   "explain": "Malacoda claims they can go no farther forward because the sixth arch lies all shattered at the bottom, and sends them another way; the hypocrites in the next Bolgia expose the truth about the bridges, and Virgil later strides off in anger at the devil's lie.",
+   "quote": "All shattered, at the bottom, the sixth arch.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "What does Malacoda's dating of the earthquake tell the reader about when Hell's bridges broke?",
+   "choices": [
+    "Yesterday, five hours later than this hour, one thousand and two hundred sixty-six years were complete since the way was broken — at the Crucifixion, in the year of Dante's journey",
+    "They broke when Lucifer fell",
+    "They break anew every Good Friday",
+    "They were broken by the giants' war"
+   ],
+   "answer": 0,
+   "explain": "Malacoda dates the breaking precisely: yesterday, five hours later than this hour, 1266 years were complete that here the way was broken — reckoning from Christ's death to the journey of 1300.",
+   "quote": "Years were complete, that here the way was broken.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why is the Malebranche's marching signal a byword for the canto's tone?",
+   "choices": [
+    "Their captain sounds a silver trumpet",
+    "They sing a hymn in rough chorus",
+    "Barbariccia beats a drum of pitch",
+    "Each demon first thrusts his tongue between his teeth towards their leader for a signal, and he had made a trumpet of his rump — the escort's honour is a parody of an army's"
+   ],
+   "answer": 3,
+   "explain": "Dante, who has seen horsemen move with trumpets and bells, never saw infantry move with bagpipe so uncouth: the demons signal with tongues out, and their leader had made a trumpet of his rump.",
+   "quote": "And he had made a trumpet of his rump.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why does Ciampolo of Navarre offer to whistle up seven more sinners?",
+   "choices": [
+    "He wants company in the pitch",
+    "It is the barrators' custom to whistle when one comes out; he promises Tuscans and Lombards if the Malebranche cease a little, so the others may not fear their revenges",
+    "He hopes to trade them for his own release",
+    "The demons demand more sport"
+   ],
+   "answer": 1,
+   "explain": "Ciampolo asks that the Malebranche cease a little so the others may not their revenges fear, and sitting in this very place, for one that he is will make seven come, when he shall whistle, as their custom is.",
+   "quote": "When I shall whistle, as our custom is",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why does Ciampolo's offer turn out to be a barrator's trick even in Hell?",
+   "choices": [
+    "He confesses it himself: 'I by far too cunning am, when I procure for mine a greater sadness' — the offer baits the demons' eyes away so he can dive free",
+    "He whistles up demons instead of sinners",
+    "The seven sinners refuse to surface",
+    "He names sinners who are in another Bolgia"
+   ],
+   "answer": 0,
+   "explain": "Cagnazzo smells the trick, but Ciampolo answers that he is by far too cunning when he procures for his fellows a greater sadness — and while the demons wrangle, he plants his feet on land and leaps free.",
+   "quote": "When I procure for mine a greater sadness.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why do Calcabrina and Alichino end up in the pitch themselves?",
+   "choices": [
+    "Virgil pushes them in during the confusion",
+    "The heat melts their wings as they fly low",
+    "Calcabrina, infuriate at the mockery, grapples with Alichino above the moat; the other proves a doughty sparhawk, and both fall in, their wings belimed so rising is impossible",
+    "Ciampolo drags them down with him"
+   ],
+   "answer": 2,
+   "explain": "When the barrator disappears, Calcabrina turns his talons upon his companion and grapples with him right above the moat; both fall in the middle of the boiling pond, with wings so belimed that of rising there was naught.",
+   "quote": "Fell in the middle of the boiling pond.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why does Virgil refuse Dante's plea to go on without the demon escort?",
+   "choices": [
+    "Virgil has given his word to Malacoda",
+    "He tells Dante not to fear: let them gnash on according to their fancy, because they do it for those boiling wretches — their threats are meant for the sinners, not the travellers",
+    "The way is unknown without them",
+    "The demons would certainly catch them alone"
+   ],
+   "answer": 1,
+   "explain": "Dante begs to go without escort, seeing the demons gnash their teeth and threaten with their brows; Virgil answers, I will not have thee fear — they do it for those boiling wretches.",
+   "quote": "Because they do it for those boiling wretches.",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "How does the pitch itself serve as the barrators' fitting prison?",
+   "choices": [
+    "It preserves them like flies in amber for display",
+    "It burns away their tongues, which sold the verdicts",
+    "It hardens into a crust they must break daily",
+    "Like meat kept down in the cooks' caldron by hooks so it may not float, they must dance covered — surfacing only to be raked — as their dealing was always underhand and hidden"
+   ],
+   "answer": 3,
+   "explain": "Dante compares the demons to cooks who make their scullions immerse the meat with hooks into the middle of the caldron so it may not float; the barrators, whose trade was concealment, are kept submerged and hooked whenever they rise.",
+   "quote": "Immerse into the middle of the caldron",
+   "anchor": "Canto XXI – Canto XXII",
+   "part": 10
+  },
+  {
+   "q": "Why does Virgil snatch Dante up and slide down the bank like a mother fleeing fire with her child?",
+   "choices": [
+    "The hypocrites have reported them to the demons",
+    "The bridge behind them is collapsing",
+    "The Malebranche come with outstretched wings to seize them; high Providence, which made the demons ministers of the fifth moat, took from them the power of departing thence — the next Bolgia is safety",
+    "Dante has fallen asleep from the pitch's fumes"
+   ],
+   "answer": 2,
+   "explain": "Seeing the demons come not far remote with will to seize upon them, Virgil seizes Dante up even as a mother wakened by noise who takes her son and flies; beyond their own Bolgia the demons cannot follow, for Providence took that power from all of them.",
+   "quote": "The power of thence departing took from all.",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why are the hypocrites' cloaks gilded outside but crushing within?",
+   "choices": [
+    "Without, they gilded are so that it dazzles; but inwardly all leaden and so heavy that Frederick's were of straw — fair seeming over leaden falseness is the sin made visible",
+    "The gold is a disguise painted by demons",
+    "The lead protects them from the demons' hooks",
+    "They were made by monks in Cologne who erred"
+   ],
+   "answer": 0,
+   "explain": "The painted people wear mantles fashioned like those made for monks in Cologne: without, gilded so that it dazzles; but inwardly all leaden and so heavy that Frederick used to put them on of straw — an everlastingly fatiguing mantle.",
+   "quote": "But inwardly all leaden and so heavy",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why is Caiaphas crucified on the ground across the path, rather than walking with the others?",
+   "choices": [
+    "He was the leader of the hypocrites' college",
+    "He attempted to climb out of the Bolgia",
+    "His cloak was heavier than the rest",
+    "He counselled the Pharisees that it was meet to put one man to torture for the people; now crosswise and naked on the path, he must feel whoever passes, first how much he weighs"
+   ],
+   "answer": 3,
+   "explain": "The Friar Catalan explains: this transfixed one counselled the Pharisees that it was meet to put one man to torture for the people; crosswise and naked is he on the path, and needs must feel whoever passes.",
+   "quote": "To put one man to torture for the people.",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "What do Catalano and Loderingo confess about their rule in Florence?",
+   "choices": [
+    "That they enriched themselves from the treasury",
+    "Frati Gaudenti were they, taken together by the city for maintenance of its peace, as one man alone is usually taken — and they were such that it is still apparent round Gardingo, where their peacekeeping ended in ruin",
+    "That they were expelled unjustly",
+    "That they never actually governed"
+   ],
+   "answer": 1,
+   "explain": "The two say they were Frati Gaudenti and Bolognese, taken together by Dante's city for maintenance of its peace, and we were such that still it is apparent round Gardingo — the quarter destroyed in the strife their rule failed to prevent.",
+   "quote": "For maintenance of its peace; and we were such",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why does Virgil marvel at Caiaphas, and then stride off in anger from the Friars?",
+   "choices": [
+    "He marvels at one extended on the cross so vilely in eternal banishment, and then learns from the Friar that the Devil is a liar and the father of lies — Malacoda's bridge report was false, and the Guide goes on with great strides, somewhat disturbed with anger",
+    "He is shocked a priest could fall so low",
+    "The Friars refuse to answer his question",
+    "He recognises Caiaphas from his earlier descent"
+   ],
+   "answer": 0,
+   "explain": "Virgil marvels over him who was extended on the cross so vilely; asking the way out, he hears the true state of the rock, and the Friar adds that the Devil is a liar and the father of lies — whereat the Leader, somewhat disturbed with anger in his looks, departs with great strides.",
+   "quote": "That he's a liar and the father of lies.",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why does Virgil lecture Dante on sloth at the top of the ruined bridge?",
+   "choices": [
+    "Dante has complained about the pace",
+    "Dante wanted to rest among the hypocrites",
+    "Sitting upon down or under quilt one cometh not to fame; without fame, a life leaves a vestige like smoke in air or foam in water — Dante must rise and overcome the anguish",
+    "The lecture is meant for the Friars to hear"
+   ],
+   "answer": 2,
+   "explain": "Dante sits down, his breath milked away; the Master says now it behoves thee thus to put off sloth, for sitting upon down, or under quilt, one cometh not to fame, without which a man leaves such vestige as smoke in air.",
+   "quote": "Or under quilt, one cometh not to fame,",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why are the thieves in the seventh Bolgia bound with serpents and burned to ashes, only to re-form?",
+   "choices": [
+    "The serpents are their stolen goods come alive",
+    "A serpent transfixes one where the neck is knotted to the shoulders; he takes fire and burns to ashes wholly, and the ashes draw together and into himself instantly return — as the great sages confess of the phoenix",
+    "Minos decreed a punishment that could never end",
+    "The burning cleanses them a little each time"
+   ],
+   "answer": 1,
+   "explain": "Dante watches a thief burn: nor 'O' so quickly, nor 'I' was written, as he took fire and burned, and ashes wholly became; then the ashes drew together and of themselves into himself instantly returned, even as the phoenix dies and is born again.",
+   "quote": "The phoenix dies, and then is born again,",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why does Vanni Fucci say it pains him more to be caught here than to have been taken from life?",
+   "choices": [
+    "He fears Dante will pray against him",
+    "He hoped to hide among the serpents forever",
+    "His punishment is about to worsen",
+    "He is ashamed to be seen amid this misery; he confesses he robbed the sacristy of the fair ornaments, and falsely once it was laid upon another"
+   ],
+   "answer": 3,
+   "explain": "Vanni Fucci, dissembling not, says it pains him more that Dante has caught him amid this misery than when he was taken from the other life; he admits he robbed the sacristy of the fair ornaments, and the theft was falsely laid on another.",
+   "quote": "And falsely once 'twas laid upon another;",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why does Vanni Fucci deliver his prophecy of Florence and Pistoia's wars?",
+   "choices": [
+    "To warn Dante as a fellow Tuscan",
+    "Virgil compels him by an oath",
+    "Explicitly so that Dante may not enjoy the sight of him: 'that thou mayst not such a sight enjoy' — the prophecy of woe is his revenge for being recognised",
+    "He hopes the news will earn him pity"
+   ],
+   "answer": 2,
+   "explain": "Vanni Fucci ends his confession with spite: but that thou mayst not such a sight enjoy, if thou shalt e'er be out of the dark places, thine ears to my announcement ope — and closes, 'And this I've said that it may give thee pain.'",
+   "quote": "And this I've said that it may give thee pain.",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why does Dante's mind turn to Aesop's fable of the frog and mouse as the canto opens?",
+   "choices": [
+    "By reason of the present quarrel — the demons' scuffle over Ciampolo — for 'mo' and 'issa' are not more alike than this brawl is to that fable of small creatures destroyed by their own strife",
+    "The pitch reminded him of a pond",
+    "Virgil tells him the fable as they walk",
+    "He is thinking of the hypocrites' cowls"
+   ],
+   "answer": 0,
+   "explain": "Silent and alone the poets go, Dante's thought directed upon the fable of Aesop by reason of the present quarrel, where he has spoken of the frog and mouse — one thought springs from another and doubles his fear of pursuit.",
+   "quote": "Where he has spoken of the frog and mouse;",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why does Virgil carry Dante down the bank on his breast rather than letting him climb?",
+   "choices": [
+    "Dante is wounded by a demon's hook",
+    "The rock is too smooth for living feet",
+    "Dante's cloak would catch on the stones",
+    "Virgil descends supine down the pendent rock bearing Dante with him on his breast away, as his own son and not as a companion — a burden of love, not of duty"
+   ],
+   "answer": 3,
+   "explain": "Ne'er ran so swiftly water through a sluice as did the Master down along that border, bearing Dante with him on his breast away, as his own son, and not as a companion.",
+   "quote": "As his own son, and not as a companion.",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why do the hypocrites walk so slowly that the poets gain new company at each motion of the haunch?",
+   "choices": [
+    "They are praying as they walk",
+    "Owing to the weight of the leaden cloaks, that weary folk came on so tardily — their slowness is the weight of falseness itself",
+    "The path is too narrow for faster walking",
+    "They are listening for Caiaphas's groans"
+   ],
+   "answer": 1,
+   "explain": "Again the poets turn along with them, intent on their sad plaint; but owing to the weight, that weary folk came on so tardily that the poets were new in company at each motion of the haunch.",
+   "quote": "Came on so tardily, that we were new",
+   "anchor": "Canto XXIII – Canto XXIV",
+   "part": 11
+  },
+  {
+   "q": "Why do the serpents become Vanni Fucci's 'friends' after his blasphemy?",
+   "choices": [
+    "He lifts both the figs against God, and from that time forth the serpents were Dante's friends: one entwines his neck as if to say, 'I will not thou speak more,' and another binds his arms",
+    "They approve of his defiance of God",
+    "They mistake him for one of themselves",
+    "Virgil commands them to silence him"
+   ],
+   "answer": 0,
+   "explain": "At the conclusion of his words the thief lifted his hands aloft with both the figs, crying, 'Take that, God, for at thee I aim them'; from that time forth the serpents were Dante's friends, binding his speech and arms.",
+   "quote": "Crying: \"Take that, God, for at thee I aim them.\"",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why is Cacus set apart from the other Centaurs at the river of blood?",
+   "choices": [
+    "He refused to carry travellers",
+    "He was born of a different mother",
+    "By reason of the fraudulent theft he made of the great herd near him, his tortuous actions ceased beneath the mace of Hercules — theft, not open violence, is his crime",
+    "He slew Hercules' cattle on an altar"
+   ],
+   "answer": 2,
+   "explain": "Virgil explains that Cacus goes not on the same road with his brothers by reason of the fraudulent theft he made of the great herd, which he had near to him — whereat his actions ceased beneath the mace of Hercules.",
+   "quote": "By reason of the fraudulent theft he made",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "What happens to Agnello when the six-footed serpent fastens on him, and why is it fitting for a thief?",
+   "choices": [
+    "He is swallowed whole and spat out",
+    "They stick close as if of heated wax, intermix their colour, and the two heads become one: behold, thou now art neither two nor one — the thief who made others' goods his own loses even his own form",
+    "He grows six feet of his own",
+    "He is carried off into the dark"
+   ],
+   "answer": 1,
+   "explain": "The two onlookers cry, 'O me, Agnello, how thou changest! Behold, thou now art neither two nor one.' Every original aspect there was cancelled — the perverted image departs, two and yet none.",
+   "quote": "Behold, thou now art neither two nor one.",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why does Dante challenge Lucan and Ovid to be silent?",
+   "choices": [
+    "Their verses offended the Church",
+    "Lucan described the wrong serpents",
+    "Dante wants no rival poets in this Bolgia",
+    "Because two natures never front to front has Ovid transmuted, so that both the forms to interchange their matter ready were — Dante's thieves exchange forms wholly, man to serpent and serpent to man"
+   ],
+   "answer": 3,
+   "explain": "Henceforth be silent Lucan, and be silent Ovid, of Cadmus and Arethusa; for if him to a snake, her to fountain, converts he fabling, Dante grudges it not — but Ovid never transmuted two natures front to front, each taking the other's form.",
+   "quote": "Because two natures never front to front",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "In the second transformation, what does the wounded man gain and the serpent lose?",
+   "choices": [
+    "The serpent gains speech and loses its tail",
+    "Both keep their own forms but exchange voices",
+    "Together they respond in such wise that to a fork the serpent cleft his tail, and the wounded drew his feet together — each assumes the figure the other one was losing",
+    "The man gains wings and the serpent gains hands"
+   ],
+   "answer": 2,
+   "explain": "He with the cloven tail assumed the figure the other one was losing, and his skin became elastic, and the other's hard; the soul changed to a reptile hisses away while the new man sputters after it.",
+   "quote": "He with the cloven tail assumed the figure",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why does Dante reproach Florence in the middle of the thieves' Bolgia?",
+   "choices": [
+    "Among the thieves five citizens of thine like these he found, whence shame comes unto him — throughout Hell her name is spread abroad",
+    "Florence minted the false florins the thieves stole",
+    "Florence expelled the thieves unjustly",
+    "A Florentine thief mocked him by name"
+   ],
+   "answer": 0,
+   "explain": "Dante cries, 'Rejoice, O Florence, since thou art so great' in bitter irony: among the thieves five citizens of thine like these I found, whence shame comes unto me, and thou thereby to no great honour risest.",
+   "quote": "Among the thieves five citizens of thine",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why is each evil counsellor hidden inside a flame in the eighth Bolgia?",
+   "choices": [
+    "The flames keep them from being recognised by enemies",
+    "The flames are the torches they carried in war",
+    "They are being carried to another circle",
+    "Not one reveals the theft, and every flame a sinner steals away — as their counsel stole secretly in life, the flame steals them now"
+   ],
+   "answer": 3,
+   "explain": "Dante sees the eighth Bolgia resplendent with flames, and such as Elisha saw Elijah's chariot, each flame moves along the gorge; for not one reveals the theft, and every flame a sinner steals away.",
+   "quote": "And every flame a sinner steals away.",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why is the flame of Ulysses and Diomed cleft at the top like a horned flame?",
+   "choices": [
+    "It is the oldest flame in the Bolgia",
+    "Within there are tormented Ulysses and Diomed together — two spirits in one fire, running unto vengeance as unto wrath",
+    "It rises from the pyre of Eteocles and his brother, whose flame divided",
+    "It is about to split into two flames"
+   ],
+   "answer": 1,
+   "explain": "Virgil answers that within there are tormented Ulysses and Diomed, and thus together they unto vengeance run as unto wrath; Dante had taken the cleft flame for one rising from the pyre where Eteocles was placed with his brother.",
+   "quote": "Within there are tormented Ulysses and Diomed,",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "What three deeds does the shared flame of Ulysses and Diomed lament?",
+   "choices": [
+    "The ambush of the horse, the craft by which Deidamia still deplores Achilles, and pain for the Palladium",
+    "The fall of Troy, the death of Hector, and the burning of the ships",
+    "The theft of the Palladium, the slaying of Priam, and the abduction of Helen",
+    "The horse, the Sirens, and the cattle of the Sun"
+   ],
+   "answer": 0,
+   "explain": "Within their flame they lament the ambush of the horse, which made the door whence issued forth the Romans' gentle seed; therein is wept the craft for which, being dead, Deidamia still deplores Achilles; and pain for the Palladium there is borne.",
+   "quote": "The ambush of the horse, which made the door",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why does Virgil insist on speaking to the Greek flame himself?",
+   "choices": [
+    "Dante does not know the Greek tongue",
+    "The flame will only answer a poet",
+    "They might disdain, perchance, since they were Greeks, discourse of Dante's — so Virgil asks Dante to restrain his tongue and let him speak",
+    "Dante is too eager and might fall from the bridge"
+   ],
+   "answer": 2,
+   "explain": "Virgil accepts the entreaty but bids Dante take heed that his tongue restrain itself: leave me to speak, because I have conceived that which thou wishest; for they might disdain, perchance, since they were Greeks, discourse of thine.",
+   "quote": "Perchance, since they were Greeks, discourse of thine.",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why did neither love of son, nor reverence for his old father, nor duty to Penelope hold Ulysses back?",
+   "choices": [
+    "Circe's enchantment had destroyed his memory",
+    "They could not overcome within him the desire he had to be experienced of the world, and of the vice and virtue of mankind",
+    "He believed his family already dead",
+    "The gods commanded him to sail west"
+   ],
+   "answer": 1,
+   "explain": "Ulysses says that when he departed from Circe, nor fondness for his son, nor reverence for his old father, nor the due affection which joyous should have made Penelope, could overcome the desire to be experienced of the world.",
+   "quote": "Could overcome within me the desire",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why does Ulysses call his last voyage a 'mad flight', and what ends it?",
+   "choices": [
+    "The crew mutinied and steered onto rocks",
+    "A storm from Africa drove them back through the pillars",
+    "The ship rotted after five months at sea",
+    "They made wings of their oars for the mad flight past Hercules' landmarks; at the sight of a mountain higher than any beheld, a whirlwind rose out of the new land and whirled the ship until the sea closed above them, as pleased Another"
+   ],
+   "answer": 3,
+   "explain": "Having turned their stern unto the morning, they of the oars made wings for the mad flight; when a mountain appeared, joyful were they, and soon it turned to weeping, for a whirlwind smote the ship until the sea above them closed again.",
+   "quote": "We of the oars made wings for our mad flight,",
+   "anchor": "Canto XXV – Canto XXVI",
+   "part": 12
+  },
+  {
+   "q": "Why is Guido da Montefeltro willing to answer Dante fully?",
+   "choices": [
+    "He recognises Dante as a fellow soldier",
+    "Virgil has promised him a shorter torment",
+    "Inasmuch as never from this depth did any one return, if he hears true, without the fear of infamy he answers — he believes Dante can never carry his words back to the world",
+    "He mistakes Dante for a newly damned soul"
+   ],
+   "answer": 2,
+   "explain": "Guido says if he believed his reply were made to one who to the world would e'er return, this flame without more flickering would stand still; but since none ever returned from this depth, he answers without fear of infamy.",
+   "quote": "Without the fear of infamy I answer,",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why did Guido take the Franciscan cord in old age?",
+   "choices": [
+    "That which before had pleased him then displeased him; penitent and confessing he surrendered, believing thus begirt to make amends — and it would have bestead him, but for the High Priest",
+    "His family begged him to retire",
+    "He sought protection from his enemies",
+    "He wished to die near Assisi"
+   ],
+   "answer": 0,
+   "explain": "Guido says he was a man of arms, then Cordelier, believing thus begirt to make amends; when he saw himself arrived at the age when each ought to lower the sails, penitent and confessing he surrendered — and it would have availed him but for Boniface.",
+   "quote": "Believing thus begirt to make amends;",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "What counsel did Boniface demand of Guido, and on what terms?",
+   "choices": [
+    "How to defeat the Saracens at Acre, for a crusade indulgence",
+    "How to reform the Franciscan order",
+    "How to make peace with the Colonna by treaty",
+    "How to raze Palestrina to the ground; Boniface absolved him beforehand — 'Henceforth I thee absolve' — claiming power to lock and unlock Heaven with his two keys"
+   ],
+   "answer": 3,
+   "explain": "The Leader of the modern Pharisees, warring near Lateran against Christians, sought Guido out as an adept to cure the fever of his pride; counsel he asked, promising absolution in advance, for Heaven he has power to lock and to unlock.",
+   "quote": "Henceforth I thee absolve; and thou instruct me",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "What was the fraudulent advice Guido finally gave?",
+   "choices": [
+    "To poison the wells of Palestrina",
+    "'The promise long with the fulfilment short will make thee triumph in thy lofty seat' — promise the Colonna much, and keep little",
+    "To bribe the garrison with church gold",
+    "To feign a pilgrimage and flee Rome"
+   ],
+   "answer": 1,
+   "explain": "Pressed where his silence was the worst advice, Guido said: 'Father, since thou washest me of that sin into which I now must fall, the promise long with the fulfilment short will make thee triumph in thy lofty seat.'",
+   "quote": "The promise long with the fulfilment short",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why did the black Cherub win Guido's soul from Saint Francis?",
+   "choices": [
+    "He must come down among the Cherub's servitors because he gave the fraudulent advice; for who repents not cannot be absolved, nor can one both repent and will at once",
+    "Francis arrived too late to claim him",
+    "Guido had broken his Franciscan vows by speaking",
+    "Boniface revoked the absolution on his deathbed"
+   ],
+   "answer": 0,
+   "explain": "Francis came for Guido when he was dead, but one of the black Cherubim claimed him: he gave the fraudulent advice, and who repents not cannot be absolved, nor can one both repent and will at once, because of the contradiction which consents not.",
+   "quote": "For who repents not cannot be absolved,",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why does the Cherub mock Guido with the words 'Peradventure thou didst not think that I was a logician'?",
+   "choices": [
+    "Guido had once studied logic at Paris",
+    "The demon is quoting Boniface's bull",
+    "Guido thought a prior absolution could cover a sin he still intended — the demon's syllogism exposes the contradiction at the heart of his bargain",
+    "Guido had boasted of out-arguing demons"
+   ],
+   "answer": 2,
+   "explain": "Guido shudders as the demon seizes him, saying: 'Peradventure thou didst not think that I was a logician!' — the absolution failed not for lack of form but because repentance and willing the sin cannot coexist.",
+   "quote": "Thou didst not think that I was a logician!",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "How does Minos sentence Guido, and where does that place him?",
+   "choices": [
+    "Nine times his tail: to the pit of the traitors",
+    "Minos entwined eight times his tail about his stubborn back and, after biting it in great rage, said: 'Of the thievish fire a culprit this' — the eighth Bolgia of the evil counsellors",
+    "He is sent back to the wood of the suicides",
+    "Minos refuses to judge him at all"
+   ],
+   "answer": 1,
+   "explain": "He bore Guido unto Minos, who entwined eight times his tail about his stubborn back, and after he had bitten it in great rage, said: 'Of the thievish fire a culprit this.'",
+   "quote": "Of the thievish fire a culprit this;",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why are the sowers of discord in the ninth Bolgia cleft by a devil's sword as they circle?",
+   "choices": [
+    "They refused to kneel before Minos",
+    "The sword is the weapon each used in life",
+    "They are rehearsing for a war in Hell",
+    "Disseminators of scandal and of schism while living were, and therefore are cleft thus; their wounds close again as they complete the round, only to be put again to the falchion's edge"
+   ],
+   "answer": 3,
+   "explain": "Mahomet explains that all the others here were disseminators of scandal and of schism while living, and therefore are cleft thus; a devil behind cleaves them anew, by reason that their wounds are closed again ere any one in front of him repass.",
+   "quote": "Disseminators of scandal and of schism",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why does Mahomet ask Dante to warn Fra Dolcino to arm himself with provisions?",
+   "choices": [
+    "Dolcino is Dante's kinsman",
+    "Dolcino owes Mahomet a debt",
+    "So that no stress of snow may give the victory to the Novarese — a prophecy meant to keep Dolcino from soon following Mahomet here",
+    "Mahomet wants Dolcino damned beside him"
+   ],
+   "answer": 2,
+   "explain": "Mahomet charges Dante: say to Fra Dolcino to arm him with provisions, if soon he wish not here to follow me, so that no stress of snow may give the victory to the Novarese, which otherwise to gain would not be easy.",
+   "quote": "So with provisions, that no stress of snow",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why can Curio not speak his own story, and how is it told instead?",
+   "choices": [
+    "His tongue is asunder in his windpipe slit — he who in speaking was so bold — so Pier da Medicina opens a companion's jaw to show the man who submerged every doubt in Caesar by affirming the forearmed always with detriment allowed delay",
+    "His mouth is sewn shut forever",
+    "He refuses out of shame",
+    "He has forgotten his own name"
+   ],
+   "answer": 0,
+   "explain": "Pier lays his hand upon the jaw of a companion and opens his mouth, crying: this is he, and he speaks not — Curio, who counselled Caesar to cross the Rubicon without delay, now bewildering with his tongue slit in his windpipe.",
+   "quote": "In Caesar by affirming the forearmed",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "What does Bertram de Born carry, and why does he call it the counterpoise?",
+   "choices": [
+    "A lantern to light the moat",
+    "A sword that will not leave his hand",
+    "The head of the Young King",
+    "He holds his dissevered head by the hair in fashion of a lantern: because he parted persons so united — father and son — parted he now bears his brain from its beginning in the trunk; thus is observed in him the counterpoise"
+   ],
+   "answer": 3,
+   "explain": "Bertram made the father and the son rebellious, as Achitophel did with Absalom and David; because I parted persons so united, parted do I now bear my brain, alas, from its beginning, which is in this trunk.",
+   "quote": "Thus is observed in me the counterpoise.",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why does Dante add 'and death unto thy race' to Mosca's lament?",
+   "choices": [
+    "Mosca had cursed Dante's family in life",
+    "Mosca said, alas, 'A thing done has an end!' — the counsel that was an ill seed for the Tuscan people, sparking the feuds; Dante's retort makes Mosca accumulate woe on woe and depart crazed",
+    "Virgil prompts him to speak harshly",
+    "Mosca tries to seize Dante's cloak"
+   ],
+   "answer": 1,
+   "explain": "Mosca, with both hands dissevered, cries: thou shalt remember Mosca also, who said 'A thing done has an end!' — which was an ill seed for the Tuscan people; Dante adds 'and death unto thy race,' and Mosca departs, accumulating woe on woe.",
+   "quote": "Which was an ill seed for the Tuscan people.",
+   "anchor": "Canto XXVII – Canto XXVIII",
+   "part": 13
+  },
+  {
+   "q": "Why does Dante linger at the ninth Bolgia, and what has he missed there?",
+   "choices": [
+    "His eyes were inebriated by the wounds; meanwhile he was wholly impeded by Bertram who formerly held Altaforte, and did not look toward his own kinsman Geri del Bello, who pointed and threatened with his finger",
+    "He is counting the wounded shades",
+    "He hopes Mahomet will speak again",
+    "Virgil has stopped to question Pier da Medicina"
+   ],
+   "answer": 0,
+   "explain": "Dante explains that in the cavern where he held his eyes fixed, a spirit of his blood laments the sin; Virgil saw Geri del Bello below the little bridge, pointing at Dante and threatening fiercely, while Dante was impeded by him who held Altaforte.",
+   "quote": "Fiercely, and heard him called Geri del Bello.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why is Geri del Bello disdainful toward Dante, by Dante's own guess?",
+   "choices": [
+    "Dante failed to visit his tomb",
+    "Dante wrote against his faction",
+    "His violent death is not yet avenged by any who is sharer in the shame — the family's unavenged murder makes him disdainful, and thereby pities Dante the more",
+    "He blames Dante for his damnation"
+   ],
+   "answer": 2,
+   "explain": "Dante says his own violent death, which is not yet avenged for him by any who is sharer in the shame, made him disdainful; whence he went away without speaking, and thereby made Dante pity him the more.",
+   "quote": "Which is not yet avenged for him,",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why are the falsifiers afflicted with diseases — scabs, leprosy, dropsy, fever and madness?",
+   "choices": [
+    "Disease was the commonest death of the age",
+    "They falsified things and persons in life, so their own bodies are corrupted and falsified: the tenth Bolgia gathers all the diseases of hospitals into one moat",
+    "The diseases are contagious punishments passed between them",
+    "Minos assigns sickness to all frauds of the body"
+   ],
+   "answer": 1,
+   "explain": "Dante imagines what pain would be if all the diseases of the hospitals of Valdichiana, Maremma and Sardinia were gathered in one moat — such was it here, where infallible Justice punishes forgers.",
+   "quote": "Punishes forgers, which she here records.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why was Griffolino of Arezzo burned in life, yet damned here for something else?",
+   "choices": [
+    "He was burned for heresy and damned for sorcery",
+    "He escaped the fire and died unrepentant",
+    "His alchemy caused Albert's death",
+    "Albert of Siena had him burned for a jesting boast that he could fly; but unto the last Bolgia, for alchemy which in the world he practised, Minos, who cannot err, has condemned him"
+   ],
+   "answer": 3,
+   "explain": "Griffolino says Albert had him burned because, speaking in jest, he claimed he could rise by flight into the air and would not make a Daedalus of Albert; but he is here for alchemy, which in the world he practised.",
+   "quote": "For alchemy, which in the world I practised,",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "How does Capocchio describe his own art, agreeing with Dante's memory of him?",
+   "choices": [
+    "'I was the first to make gold from lead'",
+    "'I served Siena faithfully all my days'",
+    "'Thou must remember, if I well descry thee, how I a skilful ape of nature was' — he falsified metals by alchemy, aping nature's own work",
+    "'I never touched base metals'"
+   ],
+   "answer": 2,
+   "explain": "Capocchio, who metals falsified by alchemy, identifies himself: make sharp thine eye towards me, and remember how I a skilful ape of nature was — the forger as nature's ape.",
+   "quote": "How I a skilful ape of nature was.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why do Gianni Schicchi and Myrrha run rabid, biting the other falsifiers?",
+   "choices": [
+    "They are falsifiers of persons — she counterfeited another's form to sin with her father; he counterfeited Buoso Donati, making a will in due form to gain the lady of the herd",
+    "They are punished by being turned into dogs",
+    "They are demons tormenting the alchemists",
+    "They died of rabies in life"
+   ],
+   "answer": 0,
+   "explain": "The Aretine names the mad sprite Gianni Schicchi, raving and harrying others; the other is the ancient ghost of the nefarious Myrrha, who counterfeited another's form, as Schicchi counterfeited Buoso Donati, making a will and giving it due form.",
+   "quote": "Making a will and giving it due form.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why does Master Adam crave a drop of water above all else?",
+   "choices": [
+    "He is placed beside a dry riverbed",
+    "Sinon has drunk his share",
+    "His counterfeit coins melted in his hands",
+    "The heavy dropsy so disproportions his limbs that his face corresponds not to the belly; he had while living much of what he wished, and now, alas, a drop of water craves — and the rivulets of Casentino stand ever before him, drying him up the more"
+   ],
+   "answer": 3,
+   "explain": "Master Adam, made in fashion of a lute by the dropsy, says: I had while living much of what I wished, and now, alas! a drop of water crave; the rivulets that descend from the verdant hills of Casentino stand ever before him, and not in vain.",
+   "quote": "And now, alas! a drop of water crave.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why does Master Adam say the place of his sin sharpens his punishment?",
+   "choices": [
+    "Romena's lord ordered his torment",
+    "The rigid justice that chastises him draweth occasion from the place in which he sinned — Romena, where he counterfeited the currency imprinted with the Baptist — to put the more his sighs in flight",
+    "He can see Romena from the Bolgia",
+    "His accomplices are placed opposite him"
+   ],
+   "answer": 1,
+   "explain": "Adam explains that the rigid justice that chastises him draws occasion from the very place of his sin to make him sigh the more: there is Romena, where I counterfeited the currency imprinted with the Baptist, for which he left his body burned above.",
+   "quote": "The currency imprinted with the Baptist,",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Who induced Master Adam to coin the false florins?",
+   "choices": [
+    "Guido, Alessandro and their brother of Romena: for them am I in such a family; they did induce me into coining florins which had three carats of impurity",
+    "His own greed alone, unprompted",
+    "The mint-master of Florence",
+    "Capocchio, as a professional favour"
+   ],
+   "answer": 0,
+   "explain": "Adam lays the inducement on the counts of Romena: for them am I in such a family; they did induce me into coining florins, which had three carats of impurity — and one of them, he hears, is within already.",
+   "quote": "Which had three carats of impurity.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why do Sinon and Master Adam trade insults so eagerly?",
+   "choices": [
+    "Each believes the other can free him",
+    "They were partners in life",
+    "Each falsifier's shame is a weapon against the other: Sinon cries, 'If I spake false, thou falsifiedst the coin,' and Adam answers, 'Remember, perjurer, about the horse' — their base dispute is itself part of the Bolgia's degradation",
+    "They are competing for Dante's attention"
+   ],
+   "answer": 2,
+   "explain": "Sinon, the false Greek of Troy, and Adam the false-coiner brawl with words and a blow: 'If I spake false, thou falsifiedst the coin,' said Sinon; 'and for one fault I am here, and thou for more than any other demon.'",
+   "quote": "If I spake false, thou falsifiedst the coin,",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why does Virgil rebuke Dante for listening to the falsifiers' quarrel?",
+   "choices": [
+    "Dante is blocking the path along the bank",
+    "'Now just look, for little wants it that I quarrel with thee' — Dante, wholly fixed in listening, is shamed; for a base wish it is to wish to hear such disputes",
+    "The quarrel might draw the demons of the moat",
+    "Dante laughed aloud at Sinon"
+   ],
+   "answer": 1,
+   "explain": "In listening to them Dante was wholly fixed, when the Master said: now just look, for little wants it that I quarrel with thee. Virgil closes the canto: make account that I am aye beside thee if fortune bring thee where people are in like dispute; for a base wish it is to wish to hear it.",
+   "quote": "For a base wish it is to wish to hear it.",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "How does Virgil absolve Dante's shame after the rebuke?",
+   "choices": [
+    "He explains the quarrel was a test",
+    "He promises to forget the incident",
+    "He blames Sinon for provoking Dante",
+    "'Less shame doth wash away a greater fault than this of thine has been; therefore thyself disburden of all sadness' — the blush itself cleanses the small fault"
+   ],
+   "answer": 3,
+   "explain": "Dante turns with such shame that still it eddies through his memory; the Master comforts him: less shame doth wash away a greater fault than this of thine has been, therefore thyself disburden of all sadness.",
+   "quote": "Less shame doth wash away a greater fault,",
+   "anchor": "Canto XXIX – Canto XXX",
+   "part": 14
+  },
+  {
+   "q": "Why does Dante at first mistake the giants for towers of a town?",
+   "choices": [
+    "The fog is shaped like battlements",
+    "Virgil has told him a city lies below",
+    "Because he peers athwart the darkness at too great a distance, the sense deceives itself by distance; the giants stand in the well around the bank, from navel downward, turreted like Montereggione's parapets",
+    "The giants hold torches like watchmen"
+   ],
+   "answer": 2,
+   "explain": "Virgil explains: because thou peerest forth athwart the darkness at too great a distance, it happens thou errest in thy fancy — these are not towers, but giants, in the well around the bank from navel downward.",
+   "quote": "know that these are not towers, but giants,",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why, in Virgil's reasoning, did Nature do well to stop making giants?",
+   "choices": [
+    "Where the argument of intellect is added unto evil will and power, no rampart can the people make against it — mind, will and might together are irresistible",
+    "Giants consumed too much of the world's food",
+    "The gods demanded their extinction",
+    "Giants could not survive the cold of Cocytus"
+   ],
+   "answer": 0,
+   "explain": "Virgil reasons that Nature did well in leaving the making of such animals, taking such executors from Mars; for where intellect is added unto evil will and power, no rampart can the people make against it.",
+   "quote": "Is added unto evil will and power,",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why can nothing be understood of Nimrod's speech?",
+   "choices": [
+    "He speaks only in his sleep",
+    "His horn drowns out his words",
+    "He has forgotten speech in the cold",
+    "His is the evil thought by which one language in the world is not still used — Babel's confusion: even such to him is every language as his to others, which to none is known"
+   ],
+   "answer": 3,
+   "explain": "Virgil bids Dante leave Nimrod and not speak in vain: this one is Nimrod, by whose evil thought one language in the world is not still used; every language is to him as his is to others — known to none.",
+   "quote": "One language in the world is not still used.",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why is Ephialtes bound in chains, and what does his shaking tell Dante?",
+   "choices": [
+    "He is chained for stealing the gods' weapons",
+    "This proud one wished to make experiment of his own power against the Supreme Jove; the arms he wielded never more he moves — yet his sudden shaking terrifies Dante more than death",
+    "He shook himself trying to greet Antaeus",
+    "His chains are loosening with age"
+   ],
+   "answer": 1,
+   "explain": "Virgil says of the chained giant: this proud one wished to make experiment of his own power against the Supreme Jove, whence he has such a guerdon; Ephialtes showed great prowess what time the giants terrified the gods.",
+   "quote": "Of his own power against the Supreme Jove,",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why does Virgil flatter Antaeus with promises of fame?",
+   "choices": [
+    "Antaeus can speak and is unbound; Virgil asks him to place them below where the cold locks Cocytus, promising that Dante still in the world can restore his fame, because he lives and expects long life",
+    "Antaeus demands payment in advance",
+    "Virgil fears Antaeus will throw them into the well",
+    "Antaeus was Virgil's patron in life"
+   ],
+   "answer": 0,
+   "explain": "Virgil addresses Antaeus, who once brought a thousand lions for his prey: place us below, nor be disdainful of it, there where the cold doth lock Cocytus up — for Dante still in the world can restore thy fame, because he lives.",
+   "quote": "Still in the world can he restore thy fame;",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why does the frozen lake not crack even at its edge under Dante's steps?",
+   "choices": [
+    "The ice is enchanted by Lucifer's gaze",
+    "The traitors' bodies reinforce it",
+    "So thick a veil ne'er made Danube in winter nor the Don beneath the frigid sky; if Tambernich had fallen upon it, or Pietrapana, e'en at the edge 'twould not have given a creak",
+    "Dante walks only where Virgil has walked"
+   ],
+   "answer": 2,
+   "explain": "Dante marvels that the lake, which from the frost had the semblance of glass and not of water, is thicker than the Danube's winter veil or the Don's; a falling mountain would not crack it even at the edge.",
+   "quote": "E'en at the edge 'twould not have given a creak.",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why do the two brothers in Caina butt heads together like he-goats?",
+   "choices": [
+    "They are fighting over a warmer place",
+    "Their tears gush and the frost congeals the tears between their eyes and locks them up again; clamp never bound wood with wood so strongly — so much wrath overcame them even in the ice",
+    "They are trying to break the ice",
+    "Each blames the other for their father's death"
+   ],
+   "answer": 1,
+   "explain": "The two sons of Count Albert, frozen face to face, lift their faces; their eyes gush over the eyelids, and the frost congealed the tears between, and locked them up again — whereat they, like two he-goats, butted together.",
+   "quote": "Butted together, so much wrath o'ercame them.",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why does Camicion de' Pazzi say he waits for Carlino 'to exonerate' him?",
+   "choices": [
+    "Carlino will testify at his trial",
+    "Carlino promised to ransom his soul",
+    "Carlino is still able to repent for both of them",
+    "Carlino's coming treason will be worse, making Camicion's own betrayal of his kinsman seem less by comparison"
+   ],
+   "answer": 3,
+   "explain": "Camicion, who murdered his kinsman Ubertino, names himself and adds that he waits for Carlino to exonerate him — Carlino's later, greater treachery will relatively lighten his own guilt in Caina.",
+   "quote": "And wait Carlino to exonerate me.",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why does Bocca degli Abati refuse to give his name, though Dante seizes him by the scalp?",
+   "choices": [
+    "He does not remember it himself",
+    "His jaws are frozen shut",
+    "He longs for the reverse of fame: 'Take thyself hence, and give me no more trouble; for ill thou knowest to flatter in this hollow' — and Dante learns his name only when another traitor calls it out",
+    "Virgil forbids him to speak"
+   ],
+   "answer": 2,
+   "explain": "Bocca answers Dante's offer of fame: for the reverse I long; take thyself hence, and give me no more trouble. His identity slips out when another cries, 'What doth ail thee, Bocca?'",
+   "quote": "For the reverse I long;",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why does Dante treat Bocca more roughly than any shade before him?",
+   "choices": [
+    "Dante seizes him by the scalp behind and threatens that not a hair shall remain upon him if he will not name himself — and vows to report veracious news of him unto his shame, the opposite of the fame other shades beg for",
+    "Bocca insults Virgil",
+    "Bocca tries to bite Dante's ankle",
+    "Dante mistakes him for a living enemy"
+   ],
+   "answer": 0,
+   "explain": "Dante, who offered remembrance as a bargain, turns it into a threat: I care not to have thee speak, accursed traitor; for unto thy shame I will report of thee veracious news.",
+   "quote": "I will report of thee veracious news.",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "What first reveals the two frozen together in Antenora's last hole as a scene of hatred, not mere punishment?",
+   "choices": [
+    "One shade is laughing",
+    "A demon is feeding one to the other",
+    "Both are shouting curses Dante cannot understand",
+    "Even as bread through hunger is devoured, the uppermost on the other set his teeth there where the brain is to the nape united — as Tydeus gnawed the temples of Menalippus in disdain"
+   ],
+   "answer": 3,
+   "explain": "Dante beholds two frozen in one hole, so that one head a hood was to the other; and even as bread through hunger is devoured, the uppermost set his teeth on the other where the brain joins the nape.",
+   "quote": "And even as bread through hunger is devoured,",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "What bargain does Dante offer the gnawing shade before the canto ends?",
+   "choices": [
+    "A quicker death in exchange for his story",
+    "Tell me the wherefore, with this compact: if thou rightfully of him complain, in knowing who ye are and his transgression, I in the world above repay thee for it",
+    "A place in Dante's poem, whatever the truth",
+    "That Dante will pray for his soul yearly"
+   ],
+   "answer": 1,
+   "explain": "Dante addresses the shade: 'Tell me the wherefore,' with this compact, that if thou rightfully of him complain, in knowing who ye are, and his transgression, I in the world above repay thee for it.",
+   "quote": "I in the world above repay thee for it,",
+   "anchor": "Canto XXXI – Canto XXXII",
+   "part": 15
+  },
+  {
+   "q": "Why does Ugolino agree to tell his story, when telling renews his desperate grief?",
+   "choices": [
+    "If his words be seed that may bear fruit of infamy to the traitor whom he gnaws, speaking and weeping shall Dante see together — the tale itself is his revenge on Ruggieri",
+    "He hopes Dante will avenge him on Pisa",
+    "Virgil commands him under oath",
+    "He wants his sons' innocence forgotten"
+   ],
+   "answer": 0,
+   "explain": "Ugolino wipes his mouth on the hair of the head he has wasted and begins: if my words be seed that may bear fruit of infamy to the traitor whom I gnaw, speaking and weeping shalt thou see together.",
+   "quote": "Of infamy to the traitor whom I gnaw,",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "What did Ugolino's evil dream in the tower foretell?",
+   "choices": [
+    "His sons offering him their flesh",
+    "The tower door sealed with nails",
+    "Ruggieri as lord and master hunting the wolf and whelps upon the mountain — himself and his sons — with gaunt, eager sleuth-hounds, until their flanks seemed ripped open",
+    "A ship waiting to carry him into exile"
+   ],
+   "answer": 2,
+   "explain": "In the mew which bears because of him the title of Famine, Ugolino dreamed the evil dream which of the future rent the veil: this one appeared as lord and master, hunting the wolf and whelps upon the mountain.",
+   "quote": "Hunting the wolf and whelps upon the mountain",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why does Ugolino say 'Then hunger did what sorrow could not do'?",
+   "choices": [
+    "He means he finally ate the food the guards brought",
+    "After watching his sons die one by one between the fifth and sixth days, and calling them three days after they were dead, he was overcome at last — the poem leaves the horror at that threshold and says no more plainly",
+    "He confesses plainly to eating his sons' flesh",
+    "He means hunger killed him before grief could"
+   ],
+   "answer": 1,
+   "explain": "Ugolino tells how Gaddo threw himself down crying, 'My father, why dost thou not help me?' and the three fell one by one; already blind, he groped over each and three days called them after they were dead; then hunger did what sorrow could not do. The poem does not state outright what followed.",
+   "quote": "Then hunger did what sorrow could not do.",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why does Dante cry out against Pisa for the fate of Ugolino's sons?",
+   "choices": [
+    "Pisa refused the children burial",
+    "Pisa starved the whole city in sympathy",
+    "The sons were hostages of Florence",
+    "If Ugolino had the fame of betraying her castles, she should not on such cross have put his sons: guiltless of any crime, their youth made Uguccione and Brigata innocent — Pisa is a modern Thebes"
+   ],
+   "answer": 3,
+   "explain": "Dante cries: Ah! Pisa, thou opprobrium of the people of the fair land — for if Count Ugolino had the fame of having in thy castles thee betrayed, thou shouldst not on such cross have put his sons, guiltless of any crime.",
+   "quote": "Thou shouldst not on such cross have put his sons.",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why can the traitors against guests in Ptolomaea not weep their grief out?",
+   "choices": [
+    "Their eyes are frozen shut from birth",
+    "Lucifer's wind dries every tear",
+    "Weeping itself there does not let them weep: the earliest tears form a cluster, a crystal visor filling the cup beneath the eyebrow, and grief turns itself inward to increase the anguish",
+    "They have forgotten how to weep"
+   ],
+   "answer": 2,
+   "explain": "In Ptolomaea the shades lie reversed, and weeping itself does not let them weep; the earliest tears a cluster form, and in the manner of a crystal visor fill all the cup beneath the eyebrow, so grief turns inward to increase the anguish.",
+   "quote": "And grief that finds a barrier in the eyes",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "What advantage does Friar Alberigo claim Ptolomaea has over the other rounds?",
+   "choices": [
+    "Oftentimes the soul descendeth here sooner than Atropos in motion sets it: as soon as a soul betrays as he did, his body is taken by a demon, who rules it until its time is revolved",
+    "Its souls may still send messages to the world",
+    "Its traitors are released at the Judgment sooner",
+    "Its ice is thinner, so they suffer less"
+   ],
+   "answer": 0,
+   "explain": "Alberigo explains such an advantage has this Ptolomaea, that oftentimes the soul descends here sooner than Atropos cuts the thread; as soon as any soul betrays, his body by a demon is taken from him, who thereafter rules it.",
+   "quote": "That oftentimes the soul descendeth here",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why does Dante break his promise to clear Alberigo's eyes, and why does the poem approve?",
+   "choices": [
+    "Dante's hands are too numb with cold",
+    "Virgil forbids Dante to touch the ice",
+    "The tears cannot be removed by living hands",
+    "Alberigo asked, 'Open mine eyes' — and open them Dante did not, and to be rude to him was courtesy: a traitor to guests has no claim on faith kept"
+   ],
+   "answer": 3,
+   "explain": "Dante had bargained help for a name; Alberigo begs, 'But hitherward stretch out thy hand forthwith, open mine eyes' — and open them I did not, and to be rude to him was courtesy.",
+   "quote": "And to be rude to him was courtesy.",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why does Dante feel a wind in the deepest pit, where every vapour should be quenched?",
+   "choices": [
+    "A crack in the ice lets in air from the world",
+    "Lucifer's six wings, of a bat's fashion, are waving; three winds proceed forth therefrom, and thereby Cocytus wholly was congealed — the wind is the beating that keeps the lake frozen",
+    "The giants above are breathing down the well",
+    "Antaeus is fanning the travellers as he departs"
+   ],
+   "answer": 1,
+   "explain": "One of the wretches cries for help, and Dante asks who sets the wind in motion; at the centre he sees the Emperor of the kingdom dolorous waving his bat-like wings, so that three winds proceeded forth therefrom, and Cocytus was wholly congealed.",
+   "quote": "Thereby Cocytus wholly was congealed.",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why is the biting 'as naught' to Judas compared with the clawing?",
+   "choices": [
+    "To him in front the biting was as naught unto the clawing, for sometimes the spine utterly stripped of all the skin remained — Lucifer's claws rake his back even as the teeth crunch him",
+    "Judas cannot feel his head inside the mouth",
+    "Judas is resigned to his pain",
+    "The other two sinners suffer still worse"
+   ],
+   "answer": 0,
+   "explain": "Virgil names the soul up there which has the greatest pain as Judas Iscariot, with head inside plying his legs without; to him in front the biting was as naught unto the clawing, for sometimes the spine was utterly stripped of skin.",
+   "quote": "That soul up there which has the greatest pain,",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Who share Lucifer's other two mouths, and what unites the three?",
+   "choices": [
+    "Cain, Nimrod and Pharaoh — the first murderers",
+    "The three popes of the simoniacs' hole",
+    "Brutus, who writhes and speaks no word, and Cassius, who so stalwart seems — with Judas, the betrayers of the two supreme benefactors, Christ and Caesar, are crunched in the three jowls",
+    "Guido, Vanni Fucci and Ugolino"
+   ],
+   "answer": 2,
+   "explain": "Of the two others who head downward are, the one who hangs from the black jowl is Brutus — see how he writhes himself, and speaks no word — and the other, who so stalwart seems, is Cassius. With Judas they are the arch-traitors of the poem's two orders, sacred and imperial.",
+   "quote": "The one who hangs from the black jowl is Brutus;",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why do the poets have to climb down Lucifer's body and then find themselves climbing up?",
+   "choices": [
+    "Lucifer turns over as they descend",
+    "When they reach where the thigh revolves on the thickness of the haunch, the Guide turns round his head where he had had his legs: they have passed the point to which things heavy draw from every side — the centre of the earth — and now climb toward the other hemisphere",
+    "Virgil loses the path and doubles back",
+    "The ice breaks and drops them through"
+   ],
+   "answer": 1,
+   "explain": "Virgil explains: thou still imaginest thou art beyond the centre, where I grasped the hair of the fell worm who mines the world; when round I turned me, thou didst pass the point to which things heavy draw from every side.",
+   "quote": "To which things heavy draw from every side,",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why is it morning where Dante now stands, when it was evening when they descended?",
+   "choices": [
+    "The climb took a full day and night",
+    "Time runs backward below the centre",
+    "Dante slept during the climb and lost count",
+    "Here it is morn when it is evening there: he now stands beneath the hemisphere opposite that which overhangs the vast dry-land, on the little sphere which makes the other face of the Judecca"
+   ],
+   "answer": 3,
+   "explain": "Virgil tells him: here it is morn when it is evening there; and he who with his hair a stairway made us still fixed remaineth as he was before. They have come through to the antipodes of Jerusalem's hemisphere.",
+   "quote": "Here it is morn when it is evening there;",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  },
+  {
+   "q": "Why does the poem end not with Lucifer, but with the stars?",
+   "choices": [
+    "Virgil carries Dante out through a gate of light",
+    "Lucifer's wings lift them out",
+    "The Guide and Dante enter the hidden road to return to the bright world, mount up without rest through a round aperture, and come forth to rebehold the stars — the ascent begins where the descent ended",
+    "The rivulet washes them back to the surface"
+   ],
+   "answer": 2,
+   "explain": "Through the chasm gnawed by a small rivulet, the Guide and Dante mount, he first and Dante second, till Dante beholds through a round aperture some of the beauteous things that Heaven doth bear; thence they came forth to rebehold the stars.",
+   "quote": "Thence we came forth to rebehold the stars.",
+   "anchor": "Canto XXXIII – Canto XXXIV",
+   "part": 16
+  }
+ ]
+}

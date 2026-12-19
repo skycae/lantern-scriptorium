@@ -1,0 +1,2849 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Three witches fix an appointment in thunder — with a battle, and with Macbeth.",
+  "1": "A bleeding captain reports a hero; a traitor is executed offstage; a title changes hands.",
+  "2": "The witches hail a thane with a crown he does not have; Banquo asks the question Macbeth never will.",
+  "3": "Duncan marvels that faces hide hearts, then names his heir — and Macbeth's aside hears a death warrant.",
+  "4": "A letter is read; spirits are summoned; a wife instructs her husband in the art of the false face.",
+  "5": "Duncan praises the castle's sweet air and its swallows; his hostess out-courtesies him at the gate.",
+  "6": "Macbeth talks himself out of the murder with perfect logic; his wife talks him back in with perfect contempt.",
+  "7": "Banquo cannot sleep either; a dagger that is not there leads Macbeth to one that is.",
+  "8": "The deed is done offstage; what returns is a man who has murdered sleep itself and cannot say Amen.",
+  "9": "A porter jokes at hell's gate; Macduff finds the king; the murderers perform their grief.",
+  "10": "An old man and Ross catalogue a world upside down; Macduff declines the coronation.",
+  "11": "Banquo, alone, audits the prophecy; Macbeth, crowned, hires his friend's murder as a management problem.",
+  "12": "The crowned couple discover that the deed has purchased nothing: 'Nought's had, all's spent.'",
+  "13": "Three murderers, one lantern, and a son who escapes into the dark.",
+  "14": "A banquet, an empty stool, and a guest no one else can see.",
+  "15": "Hecate scolds the witches for trading with Macbeth without her, and promises him a managed illusion.",
+  "16": "Lennox, in the most careful speech in Scotland, tells a lord what everyone knows and no one says.",
+  "17": "Macbeth demands answers; the apparitions give him three gifts, all of them traps.",
+  "18": "A mother and son discuss treason and fathers; the murderers arrive mid-conversation.",
+  "19": "Malcolm tests Macduff with a false portrait of himself; Ross arrives with news that ends the testing.",
+  "20": "A gentlewoman will not repeat what she has heard; a doctor watches a queen wash her hands in her sleep.",
+  "21": "The Scottish thanes march to join the English army, describing their king in images of a costume that no longer fits.",
+  "22": "Macbeth, armoured in prophecy, abuses his servants, his doctor, and his own fear.",
+  "23": "At Birnam Wood, Malcolm gives an order that turns a forest into an army's disguise.",
+  "24": "A cry of women; a queen's death reported in five words; a wood begins to move.",
+  "25": "Twenty lines: the leafy screens come down, and the trumpets speak.",
+  "26": "Macbeth, tied to a stake, kills young Siward and learns nothing from it; Macduff goes hunting.",
+  "27": "The hell-hound turns; a charm dissolves; a head is carried in; a king is hailed."
+ },
+ "questions": [
+  {
+   "q": "Why do the witches plan to meet 'when the battle's lost and won'?",
+   "choices": [
+    "Because paradox is their native weather: a battle lost by one side is won by the other, and they inhabit the point where the two are the same",
+    "They serve both armies",
+    "They cannot tell who will win",
+    "They mean the war's end generally"
+   ],
+   "answer": 0,
+   "explain": "Their first appointment is set inside a contradiction — the play's moral physics announced before any human speaks.",
+   "quote": "Fair is foul, and foul is fair:",
+   "anchor": "Act I, Scene I · An open Place",
+   "part": 0
+  },
+  {
+   "q": "What does 'Fair is foul, and foul is fair' establish about the world Macbeth will enter?",
+   "choices": [
+    "That the weather will be bad",
+    "That the categories by which he will judge — loyalty, honour, ambition — are about to invert: in this air, a fair day can be foul and a foul deed can look fair",
+    "That the witches cannot tell good from evil",
+    "That the battle will be unfairly judged"
+   ],
+   "answer": 1,
+   "explain": "The line is the witches' creed and the tragedy's thesis: Macbeth's first words in the play will echo it, as if the air had infected him.",
+   "quote": "Fair is foul, and foul is fair:",
+   "anchor": "Act I, Scene I · An open Place",
+   "part": 0
+  },
+  {
+   "q": "Why must the meeting be 'in thunder, lightning, or in rain'?",
+   "choices": [
+    "Their spells need rainwater",
+    "They fear being seen in daylight",
+    "Because the witches belong to disorder: fair weather would be a category error, and the heath they choose is Scotland's ungoverned margin",
+    "The battle will be fought in a storm"
+   ],
+   "answer": 2,
+   "explain": "'When shall we three meet again? In thunder, lightning, or in rain?' The elements are their element.",
+   "quote": "When shall we three meet again?",
+   "anchor": "Act I, Scene I · An open Place",
+   "part": 0
+  },
+  {
+   "q": "Why do they name Macbeth as the meeting's purpose — 'There to meet with Macbeth'?",
+   "choices": [
+    "Macbeth has summoned them with a spell",
+    "They owe Macbeth a debt",
+    "They meet every thane after battle",
+    "Because he is the appointment, not a passerby: the witches have chosen their instrument before he has chosen anything, which is the play's first question about fate and freedom"
+   ],
+   "answer": 3,
+   "explain": "The line is chilling in retrospect: everything Macbeth will do can be read as keeping an appointment he never made.",
+   "quote": "Fair is foul, and foul is fair:",
+   "anchor": "Act I, Scene I · An open Place",
+   "part": 0
+  },
+  {
+   "q": "What do the familiars — Graymalkin the cat, Paddock the toad — tell us about the witches' power?",
+   "choices": [
+    "That it is real but small-scale and domestic: they traffic with animals and weather, not with armies — their danger to Macbeth will be words, not sorcery",
+    "That they can transform into animals",
+    "That they command Scotland's wildlife",
+    "That they are harmless frauds"
+   ],
+   "answer": 0,
+   "explain": "'I come, Graymalkin!' 'Paddock calls.' Their power's pet-shop scale is the point: prophecy, not magic, is the weapon.",
+   "quote": "Hover through the fog and filthy air.",
+   "anchor": "Act I, Scene I · An open Place",
+   "part": 0
+  },
+  {
+   "q": "Why does the scene end with the witches hovering 'through the fog and filthy air'?",
+   "choices": [
+    "They are travelling to the battle",
+    "Because fog is the play's atmosphere made literal: moral visibility in Scotland is about to drop, and the witches exit into the medium Macbeth will live in",
+    "The fog hides them from the army",
+    "They dissolve at sunrise"
+   ],
+   "answer": 1,
+   "explain": "'Hover through the fog and filthy air' — the air of the whole tragedy in five words.",
+   "quote": "Hover through the fog and filthy air.",
+   "anchor": "Act I, Scene I · An open Place",
+   "part": 0
+  },
+  {
+   "q": "Why does Duncan call Macbeth 'valiant cousin' and 'worthy gentleman' on the captain's report?",
+   "choices": [
+    "Macbeth is Duncan's nephew by marriage only",
+    "The captain is Macbeth's servant and exaggerates",
+    "Because the report is of a kinsman carving through Norwegians single-handed: 'For brave Macbeth (well he deserves that name)' — the king's love is earned in the coin the play values most, violence for the crown",
+    "Duncan mistakes Macbeth for Banquo"
+   ],
+   "answer": 2,
+   "explain": "'O valiant cousin! worthy gentleman!' The irony is structural: Duncan's superlatives for Macbeth are all true, and none of them are safeguards.",
+   "quote": "For brave Macbeth (well he deserves that name),",
+   "anchor": "Act I, Scene II · A Camp near Forres",
+   "part": 1
+  },
+  {
+   "q": "What does the detail that Macbeth 'unseam'd' Macdonwald 'from the nave to the chops' establish?",
+   "choices": [
+    "That Macbeth fights dishounourably",
+    "That Macdonwald wore no armour",
+    "That the captain is inventing the feat",
+    "The hero's signature is butchery at close quarters: the same hands and the same thoroughness will be applied, within days, to a sleeping king — the play introduces its murderer as its saviour in one image"
+   ],
+   "answer": 3,
+   "explain": "'Till he unseam’d him from the nave to the chops' — the verb is a tailor's, and it will tailor a shroud.",
+   "quote": "Till he unseam’d him from the nave to the chops,",
+   "anchor": "Act I, Scene II · A Camp near Forres",
+   "part": 1
+  },
+  {
+   "q": "Why is the Thane of Cawdor's treason reported in the same breath as Macbeth's heroism?",
+   "choices": [
+    "Because the title is being vacated and refilled in one scene: Duncan orders Cawdor's death and Macbeth's promotion together — 'What he hath lost, noble Macbeth hath won' — and the audience hears the trap in the gift",
+    "Duncan wishes to save money on titles",
+    "The two men are brothers",
+    "Ross confuses the two reports"
+   ],
+   "answer": 0,
+   "explain": "The sentence is the scene's hinge: a traitor's title passes to the man who will out-treason him, pronounced by the king who will be murdered for it.",
+   "quote": "For brave Macbeth (well he deserves that name),",
+   "anchor": "Act I, Scene II · A Camp near Forres",
+   "part": 1
+  },
+  {
+   "q": "Why does Duncan order Cawdor's 'present death' so briskly?",
+   "choices": [
+    "Cawdor has confessed to witchcraft",
+    "Because treason in wartime is a simple account to a soldier-king: the thane assisted Norway, the sentence is execution, and Duncan's speed shows the decisiveness Macbeth will later parody with murders",
+    "The Norwegian king demanded it",
+    "Duncan fears Cawdor's popularity"
+   ],
+   "answer": 1,
+   "explain": "'Go pronounce his present death' is the last uncomplicated order Duncan gives — the play's politics are about to become all complication.",
+   "quote": "For brave Macbeth (well he deserves that name),",
+   "anchor": "Act I, Scene II · A Camp near Forres",
+   "part": 1
+  },
+  {
+   "q": "What does Ross's report of the Norwegian invasion add to Macbeth's portrait?",
+   "choices": [
+    "That Macbeth nearly lost the second battle",
+    "That Banquo won the second battle alone",
+    "Scale: Macbeth faced a second, larger army 'disdaining fortune' and won again — the reports stack until the audience understands why a crown might seem within this man's reach",
+    "That the Norwegians were unarmed"
+   ],
+   "answer": 2,
+   "explain": "Two victories in one scene: the witches' 'Thane of Cawdor' will land on a man already swollen with the day's evidence of his own greatness.",
+   "quote": "Till he unseam’d him from the nave to the chops,",
+   "anchor": "Act I, Scene II · A Camp near Forres",
+   "part": 1
+  },
+  {
+   "q": "Why does the scene never show the battle itself?",
+   "choices": [
+    "The stage could not hold horses",
+    "Shakespeare had not finished the battle scenes",
+    "The battle is shown later in flashback",
+    "Because the play is interested in reports and their effects: reputations, titles and prophecies are all second-hand goods in Macbeth, and men will die for what they have only heard"
+   ],
+   "answer": 3,
+   "explain": "Everything decisive in this play arrives as a report — the captain's, the witches', Ross's — and Macbeth acts on hearsay all the way to the grave.",
+   "quote": "For brave Macbeth (well he deserves that name),",
+   "anchor": "Act I, Scene II · A Camp near Forres",
+   "part": 1
+  },
+  {
+   "q": "Why does Macbeth's first line — 'So foul and fair a day I have not seen' — matter?",
+   "choices": [
+    "Because he is already speaking the witches' language without having met them: the paradox of the heath is in his mouth, suggesting the infection precedes the prophecy",
+    "He is quoting a proverb about weather",
+    "He means the battle was unfairly won",
+    "He has met the witches before"
+   ],
+   "answer": 0,
+   "explain": "'So foul and fair a day I have not seen' — foul for the weather and the slaughter, fair for the victory: the witches' creed, volunteered.",
+   "quote": "So foul and fair a day I have not seen.",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "Why does Banquo ask the witches 'Speak if you can; what are you?' while Macbeth demands 'Speak, I charge you'?",
+   "choices": [
+    "Banquo is the senior officer",
+    "Because the two men meet the supernatural differently from the first second: Banquo interrogates it as a phenomenon, Macbeth commands it as a servant — the asker will stay free, the commander will be enslaved",
+    "Macbeth fears Banquo will hear the prophecies",
+    "The witches have addressed Macbeth first"
+   ],
+   "answer": 1,
+   "explain": "The contrast is the play's experiment: same stimulus, two souls. Banquo's questions keep him safe; Macbeth's appetite does not.",
+   "quote": "The instruments of darkness tell us truths;",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "What do the prophecies for Banquo — 'Lesser than Macbeth, and greater' — actually promise him?",
+   "choices": [
+    "The throne after Macbeth's death",
+    "A greater title than Cawdor",
+    "Nothing he can use: he will be happier and greater without ever being king, and his children will reign — a prophecy designed to make a contented man and torment an ambitious one by comparison",
+    "Victory in the next battle"
+   ],
+   "answer": 2,
+   "explain": "'Lesser than Macbeth, and greater. Not so happy, yet much happier. Thou shalt get kings, though thou be none.' Banquo receives a riddle; Macbeth receives a temptation.",
+   "quote": "Thou shalt get kings, though thou be none:",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "Why does Macbeth ask why the witches 'dress me in borrow'd robes'?",
+   "choices": [
+    "He believes Cawdor still lives and the title is his",
+    "He dislikes the Cawdor tartan",
+    "He thinks the witches mock his clothing",
+    "Because the Cawdor title feels like a costume on him — he knows, instantly and guiltily, that borrowed robes are what a usurper wears, and the metaphor will return when his own kingship hangs loose like a giant's robe on a thief"
+   ],
+   "answer": 3,
+   "explain": "'The Thane of Cawdor lives. Why do you dress me in borrow’d robes?' The image is his conscience's first costume fitting.",
+   "quote": "In borrow’d robes?",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "What is Banquo's warning — 'the instruments of darkness tell us truths to win us to our harm' — and why does Macbeth not hear it?",
+   "choices": [
+    "It is the play's operating manual, spoken aloud: evil baits with small true prophecies ('honest trifles') to betray in deepest consequence — Macbeth is already inside the 'rapt' aside where warnings cannot reach",
+    "A proverb Banquo has invented on the spot",
+    "A warning about Ross's news only",
+    "Advice to consult the king"
+   ],
+   "answer": 0,
+   "explain": "Banquo states the mechanism exactly, in Macbeth's hearing, minutes after it starts working. The tragedy is not ignorance; it is inattention.",
+   "quote": "Win us with honest trifles, to betray’s",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "Why does Macbeth resolve 'If chance will have me king, why, chance may crown me without my stir' — and why will the resolution fail?",
+   "choices": [
+    "He fears the witches will punish action",
+    "Because his first instinct is orthodox patience: the Glamis and Cawdor prophecies fulfilled themselves, so the crown might too — it fails because Duncan's naming of Malcolm within the hour converts patience into a deadline",
+    "He is too tired from battle to plan",
+    "He expects Banquo to act for him"
+   ],
+   "answer": 1,
+   "explain": "'If chance will have me king, why, chance may crown me' — the resolution lasts until the next scene's announcement, which is the play's speed in miniature.",
+   "quote": "If chance will have me king, why, chance may crown me",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "What does Macbeth mean by 'Nothing is but what is not'?",
+   "choices": [
+    "That the witches have vanished",
+    "That he doubts his own identity",
+    "That the imagined murder has unseated the real world: the actual Duncan, the actual day, have become less substantial to him than the crown that does not yet exist",
+    "That the battle was a dream"
+   ],
+   "answer": 2,
+   "explain": "It is the soliloquy's diagnosis: fantasy has achieved majority share in his mind, and reality is now the minority report.",
+   "quote": "If chance will have me king, why, chance may crown me",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "Why does Macbeth apologise to Banquo for his distraction — 'my thought, whose murder yet is but fantastical' stays private?",
+   "choices": [
+    "Banquo has accused him of treason",
+    "Macbeth is ashamed of his ambition generally",
+    "He fears Banquo reads minds",
+    "Because the aside-world and the social world must now be kept apart: Macbeth's courtesy ('Give me your favour') is the first mask, worn within minutes of the temptation"
+   ],
+   "answer": 3,
+   "explain": "The apology is the tragedy's first act of hypocrisy, and it is flawless — which is the frightening part.",
+   "quote": "If chance will have me king, why, chance may crown me",
+   "anchor": "Act I, Scene III · A heath",
+   "part": 2
+  },
+  {
+   "q": "What does Duncan's 'There's no art to find the mind's construction in the face' confess?",
+   "choices": [
+    "That the executed Cawdor, on whose 'absolute trust' he built, has taught him the lesson he is about to fail again: he speaks it while welcoming the next traitor with both hands",
+    "That portrait painters are unreliable",
+    "That Cawdor wore a disguise",
+    "That Duncan distrusts Banquo"
+   ],
+   "answer": 0,
+   "explain": "'There’s no art to find the mind’s construction in the face' — spoken of one traitor, in the hearing of another, by the victim of both.",
+   "quote": "The Prince of Cumberland: which honour must",
+   "anchor": "Act I, Scene IV · Forres. A Room in the Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does the report that Cawdor died well — 'Nothing in his life became him like the leaving it' — matter to Macbeth?",
+   "choices": [
+    "Macbeth envies Cawdor's courage",
+    "Because it shows a traitor can die with grace and confession: the play's first executed thane sets a standard of repentance that Macbeth, given every chance, will never meet",
+    "Duncan intends it as a warning to Macbeth",
+    "Cawdor was Macbeth's brother"
+   ],
+   "answer": 1,
+   "explain": "'Nothing in his life became him like the leaving it' — Cawdor repented and begged pardon; the new Cawdor will do neither, ever.",
+   "quote": "The Prince of Cumberland: which honour must",
+   "anchor": "Act I, Scene IV · Forres. A Room in the Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Duncan compare Macbeth to a plant he will labour 'to make thee full of growing'?",
+   "choices": [
+    "Duncan is a keen gardener",
+    "Macbeth owns orchards in Glamis",
+    "Because his kingship is horticultural in metaphor — gratitude, planting, harvest — and the metaphor will rot: Macbeth's growth under this care is a weed's, toward the knife",
+    "The court speaks in farming code"
+   ],
+   "answer": 2,
+   "explain": "'I have begun to plant thee, and will labour to make thee full of growing.' Duncan's imagery is all cultivation; the play's is about to become all slaughter.",
+   "quote": "plant thee",
+   "anchor": "Act I, Scene IV · Forres. A Room in the Palace",
+   "part": 3
+  },
+  {
+   "q": "Why is Duncan's naming of Malcolm as Prince of Cumberland the scene's catastrophe?",
+   "choices": [
+    "Malcolm is Macbeth's enemy from childhood",
+    "The title should pass to Banquo by law",
+    "Macbeth had been promised the succession",
+    "Because it converts Macbeth's patient fantasy into an obstacle with a name: 'The Prince of Cumberland!—That is a step on which I must fall down, or else o’erleap' — the crown is no longer chance's gift but Malcolm's possession to be taken"
+   ],
+   "answer": 3,
+   "explain": "The aside is the tragedy's starting gun: before it, murder was 'fantastical'; after it, there is a step, and steps can be leapt.",
+   "quote": "The Prince of Cumberland!—That is a step",
+   "anchor": "Act I, Scene IV · Forres. A Room in the Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Macbeth pray 'Stars, hide your fires'?",
+   "choices": [
+    "Because his desires have become things that cannot survive light: 'Let not light see my black and deep desires' — he asks the universe for the darkness the witches live in",
+    "He plans to travel by night",
+    "He fears an eclipse omen",
+    "He is ashamed of his tiredness"
+   ],
+   "answer": 0,
+   "explain": "'Stars, hide your fires! Let not light see my black and deep desires.' The prayer is answered by the whole play: Scotland goes dark from here.",
+   "quote": "Stars, hide your fires!",
+   "anchor": "Act I, Scene IV · Forres. A Room in the Palace",
+   "part": 3
+  },
+  {
+   "q": "What does Duncan's plan to sleep at Inverness — Macbeth's castle — complete?",
+   "choices": [
+    "A chance for Macbeth to refuse the crown",
+    "The trap's geometry: the king will be murdered under his most trusted subject's roof, as a guest, after a day of that subject's honours — hospitality itself becomes the weapon",
+    "A test of Lady Macbeth's cooking",
+    "A punishment for Macbeth's ambition"
+   ],
+   "answer": 1,
+   "explain": "Duncan rides to Inverness 'in his great pleasure' — the audience watches the victim deliver himself, praising the castle's air as he comes.",
+   "quote": "Stars, hide your fires!",
+   "anchor": "Act I, Scene IV · Forres. A Room in the Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Lady Macbeth judge her husband 'too full o' the milk of human kindness'?",
+   "choices": [
+    "He is too gentle with his soldiers",
+    "He has refused a duel",
+    "Because his ambition, as she reads the letter, lacks 'the illness should attend it': he would not play false, yet would wrongly win — she diagnoses a conscience that must be supplemented by hers",
+    "He drinks too much milk at table"
+   ],
+   "answer": 2,
+   "explain": "'It is too full o’ th’ milk of human kindness to catch the nearest way.' The metaphor is maternal — she will be the nurse of his ambition, and wean him off kindness.",
+   "quote": "It is too full o’ th’ milk of human kindness",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does she summon spirits to 'unsex me here'?",
+   "choices": [
+    "To gain magical powers for the murder",
+    "To frighten Duncan's guards",
+    "As a ritual she performs nightly",
+    "Because she believes her woman's nature — pity, tenderness, the milk in the metaphor — is the obstacle: she asks to be filled 'top-full of direst cruelty' as a vessel is filled, exchanging sexes with her husband in the play's economy of ruthlessness"
+   ],
+   "answer": 3,
+   "explain": "'Come, you spirits that tend on mortal thoughts, unsex me here' — the play's most famous invocation is a request for a transplant of nature.",
+   "quote": "Come, you spirits",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "What does 'Come, thick night, and pall thee in the dunnest smoke of hell' ask for?",
+   "choices": [
+    "The same darkness Macbeth prayed for, in a stronger dose: night thick enough that her knife 'see not the wound it makes' and heaven cannot cry 'Hold, hold!' — she wants the act unwitnessed even by herself",
+    "A fog to hide her escape",
+    "Darkness to frighten the watch",
+    "A storm to cover the noise"
+   ],
+   "answer": 0,
+   "explain": "Husband and wife, apart, pray for identical weather — the marriage's communion is darkness.",
+   "quote": "unsex me here,",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does she coach Macbeth to 'look like the innocent flower, but be the serpent under't'?",
+   "choices": [
+    "Macbeth's face is scarred from battle",
+    "Because Duncan reads faces — has just confessed he cannot — and Macbeth's face, she says, is 'as a book where men may read strange matters': the flower-and-serpent is the countermeasure, Eden's serpent hired as a acting coach",
+    "She fears Banquo suspects them",
+    "Duncan has demanded a pageant"
+   ],
+   "answer": 1,
+   "explain": "'Look like the innocent flower, but be the serpent under’t.' The instruction is the couple's whole method in one image.",
+   "quote": "innocent flower,",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does the news that 'Duncan comes here tonight' accelerate everything?",
+   "choices": [
+    "She fears Duncan will leave Scotland",
+    "The witches set the date",
+    "Because opportunity in this play is a deadline: the king under their roof, for one night, is chance wearing a crown — 'He that's coming must be provided for' converts hospitality to murder in a sentence",
+    "Paris— the thanes assemble tomorrow"
+   ],
+   "answer": 2,
+   "explain": "Her instantaneity is the point: Macbeth deliberated in asides; his wife decides between a messenger's entrance and exit.",
+   "quote": "Come, you spirits",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "What does her 'O, never shall sun that morrow see!' declare?",
+   "choices": [
+    "That a storm is coming",
+    "That she expects to die herself",
+    "That the castle clocks are wrong",
+    "That Duncan will not leave Inverness alive to see another sunrise — the sentence is a death warrant phrased as a weather forecast, and Macbeth's startled response shows even he hears its finality"
+   ],
+   "answer": 3,
+   "explain": "The line's confidence is her gift to the enterprise: where Macbeth sees steps and obstacles, she sees a sun that will simply not rise on Duncan.",
+   "quote": "innocent flower,",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does she tell Macbeth to 'leave all the rest to me'?",
+   "choices": [
+    "Because the division of labour is her seduction: he need only wear the flower; the serpent's work — the planning, the drugging, the daggers — will be hers, and the offer of ease is what a hesitant man most wants to hear",
+    "Macbeth is exhausted from the journey",
+    "She does not trust his sword arm",
+    "The servants obey only her"
+   ],
+   "answer": 0,
+   "explain": "The sentence completes the letter scene's transfer: by its end, the murder has an author, and it is not the man who will hold the dagger.",
+   "quote": "It is too full o’ th’ milk of human kindness",
+   "anchor": "Act I, Scene V · Inverness. A Room in Macbeth’s Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does Duncan's praise — 'This castle hath a pleasant seat' — chill the audience?",
+   "choices": [
+    "The castle is famously unhealthy",
+    "Because we know what is being prepared inside it: the air 'nimbly and sweetly recommends itself' to a man breathing his last day's air, and every courtesy is a countdown",
+    "Duncan is being sarcastic",
+    "The swallows are omens of death"
+   ],
+   "answer": 1,
+   "explain": "'This castle hath a pleasant seat; the air nimbly and sweetly recommends itself unto our gentle senses.' The dramatic irony is total: the victim reviews his murder scene like a guest book.",
+   "quote": "pleasant seat",
+   "anchor": "Act I, Scene VI · The same. Before the Castle",
+   "part": 5
+  },
+  {
+   "q": "What does Banquo's observation of the 'temple-haunting martlet' add?",
+   "choices": [
+    "That birds nest in the murder chamber",
+    "That Banquo suspects the Macbeths",
+    "That the castle's breeding swallows prove, to a naturalist, a wholesome air — Banquo reads the same evidence as Duncan and draws the innocent conclusion, because Banquo's reading of signs is honest where the house is not",
+    "That the martlet is the witches' familiar"
+   ],
+   "answer": 2,
+   "explain": "Banquo the sign-reader is right about the birds and wrong about the house — the play's epistemology in one bird: nature's signs are legible, people's are not.",
+   "quote": "pleasant seat",
+   "anchor": "Act I, Scene VI · The same. Before the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Lady Macbeth's welcome out-do itself — service 'twice done and then done double'?",
+   "choices": [
+    "She is genuinely overwhelmed by the honour",
+    "The court requires doubled formulas",
+    "She hopes Duncan will refuse to stay",
+    "Because excess is the flower's perfume: her arithmetic of gratitude ('In every point twice done, and then done double') is calibrated to make obligation itself seem to bind the hosts, disarming the guest completely"
+   ],
+   "answer": 3,
+   "explain": "'In every point twice done, and then done double' — the welcome's mathematics is the murder's camouflage, measured out like the poison it precedes.",
+   "quote": "In every point twice done, and then done double,",
+   "anchor": "Act I, Scene VI · The same. Before the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Duncan ask for her hand — 'Conduct me to mine host' — and call Macbeth 'a peerless kinsman'?",
+   "choices": [
+    "Because the king's trust is physical: he takes the murderess's hand to be led inside, praising the absent murderer — the staging makes the audience complicit witnesses to a trust being walked to its death",
+    "He is tired and needs support",
+    "Custom demands the hostess lead",
+    "He wishes to inspect the castle"
+   ],
+   "answer": 0,
+   "explain": "'Give me your hand. Conduct me to mine host: we love him highly' in substance — the handclasp is the scene's unbearable image.",
+   "quote": "In every point twice done, and then done double,",
+   "anchor": "Act I, Scene VI · The same. Before the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why is this short scene placed between the plotting scenes?",
+   "choices": [
+    "To allow time for the banquet set",
+    "Because the play needs the victim alive and likeable at full length before the murder: Duncan's courtesy, Banquo's birds, the sweet air — the murder's cost is being itemised in advance",
+    "To introduce the Porter",
+    "To delay the murder to Act II for structure"
+   ],
+   "answer": 1,
+   "explain": "The scene is the tragedy's receipt, printed before the purchase: everything Duncan praises here will be quoted against the Macbeths by the ending.",
+   "quote": "pleasant seat",
+   "anchor": "Act I, Scene VI · The same. Before the Castle",
+   "part": 5
+  },
+  {
+   "q": "What does Duncan's apology for troubling them — 'the love that follows us sometime is our trouble' — reveal?",
+   "choices": [
+    "That Duncan fears he is unwelcome",
+    "That the visit was Macbeth's idea",
+    "A king gracious enough to apologise to his hosts for the honour of his visit: the line completes the portrait of the man Macbeth is about to kill — courteous, trusting, and apologising to his murderers",
+    "That Duncan plans to stay a month"
+   ],
+   "answer": 2,
+   "explain": "The apology is the scene's quietest cruelty: the guest thanks the house for the trouble of killing him.",
+   "quote": "In every point twice done, and then done double,",
+   "anchor": "Act I, Scene VI · The same. Before the Castle",
+   "part": 5
+  },
+  {
+   "q": "What is the argument of 'If it were done when 'tis done, then 'twere well it were done quickly'?",
+   "choices": [
+    "That Duncan is old and will die soon anyway",
+    "That the thanes demand a quick succession",
+    "That the witches require haste",
+    "That the only case for the murder is a world where consequences do not exist: if the blow could 'trammel up the consequence' and end the matter, speed would be mercy — but Macbeth knows judgement 'here' teaches bloody instructions that return 'to plague the inventor'"
+   ],
+   "answer": 3,
+   "explain": "'If it were done when ’tis done, then ’twere well it were done quickly' — the soliloquy is a lawyer's brief against the murder, delivered by its intended perpetrator.",
+   "quote": "If it were done when ’tis done, then ’twere well",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Macbeth say he has 'no spur to prick the sides of my intent, but only vaulting ambition'?",
+   "choices": [
+    "Because his motives audit comes up empty: Duncan is kinsman, king, guest, and virtuous — against that list stands only ambition, which 'o’erleaps itself and falls on the other' like a rider mounting too eagerly",
+    "He lacks a weapon for the deed",
+    "Banquo has refused to help",
+    "He fears Malcolm's claim is stronger"
+   ],
+   "answer": 0,
+   "explain": "'I have no spur to prick the sides of my intent, but only vaulting ambition, which o’erleaps itself.' The metaphor convicts the motive: ambition is not a reason but a riding accident.",
+   "quote": "Vaulting ambition, which o’erleaps itself",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Macbeth conclude 'We will proceed no further in this business'?",
+   "choices": [
+    "Lady Macbeth has been overheard",
+    "Because his own brief has convinced him — plus Duncan 'hath honoured me of late,' and he will not trade the golden opinions he has won 'for the newest gloss' of a crown bought by murder",
+    "He has found a legal path to the crown",
+    "He fears the guards are awake"
+   ],
+   "answer": 1,
+   "explain": "'We will proceed no further in this business' — the decision is rational, honourable, and about ninety seconds old when his wife enters.",
+   "quote": "We will proceed no further in this business:",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "How does Lady Macbeth dismantle the refusal — 'Was the hope drunk wherein you dressed yourself'?",
+   "choices": [
+    "By threatening to kill Duncan herself",
+    "By promising to bribe the guards",
+    "By attacking his manhood and his consistency: the hope was drunk and is now sick; his love is as changeable as his resolution; a man who breaks his desire when it becomes difficult was never the man who wrote that letter",
+    "By quoting the witches' prophecy"
+   ],
+   "answer": 2,
+   "explain": "'Was the hope drunk wherein you dress’d yourself?' The cross-examination treats his conscience as a hangover.",
+   "quote": "We will proceed no further in this business:",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why is her vow — she would have 'dash'd the brains out' of a nursing infant rather than break such a promise — the argument that wins?",
+   "choices": [
+    "Macbeth fears she will actually harm a child",
+    "It proves the spirits answered her prayer",
+    "It reminds him of their dead child",
+    "Because it redefines courage as the refusal to be stopped by any natural feeling: if she, a mother, could override nature itself for a vow, then his scruples are not conscience but cowardice wearing conscience's clothes"
+   ],
+   "answer": 3,
+   "explain": "'I would, while it was smiling in my face, have pluck’d my nipple from his boneless gums, and dash’d the brains out, had I so sworn.' The speech is the unsexing, demonstrated.",
+   "quote": "dash’d the brains out",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Macbeth's surrender take the form 'Bring forth men-children only'?",
+   "choices": [
+    "Because he converts his defeat into admiration: her 'undaunted mettle' should compose nothing but males — he praises her out of the sex she asked to leave, and the compliment is his capitulation dressed as a love speech",
+    "He is changing the subject to heirs",
+    "He hopes she is pregnant",
+    "He is quoting Duncan's blessing"
+   ],
+   "answer": 0,
+   "explain": "'Bring forth men-children only; for thy undaunted mettle should compose nothing but males.' The line will curdle: the couple's line ends with them, and Banquo's flourishes.",
+   "quote": "men-children only",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "What does the final exchange — 'If we should fail?' 'We fail! But screw your courage to the sticking-place' — settle?",
+   "choices": [
+    "That Banquo will take the blame",
+    "The last contingency: failure is named, shrugged at, and answered with a plan (wine for the guards, their own daggers, grief performed loudly) — 'False face must hide what the false heart doth know' is the couple's wedding vow renewed",
+    "That Malcolm will be accused",
+    "That the witches will protect them"
+   ],
+   "answer": 1,
+   "explain": "'But screw your courage to the sticking-place, and we’ll not fail.' The metaphor is of a crossbow wound tight: the scene ends with the weapon loaded.",
+   "quote": "But screw your courage to the sticking-place,",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Macbeth ask 'What beast was't, then, that made you break this enterprise to me?'",
+   "choices": [
+    "He suspects the witches possessed her",
+    "He has forgotten her letter",
+    "To relocate the authorship: if a beast made her propose it, then the murder was her idea and his consent an answer — the question is the first draft of every excuse he will ever make",
+    "He is testing her memory"
+   ],
+   "answer": 2,
+   "explain": "The question matters because Macbeth will spend the play distributing blame — to witches, wife, fate — for a deed his own soliloquy had already audited and approved.",
+   "quote": "If it were done when ’tis done, then ’twere well",
+   "anchor": "Act I, Scene VII · The same. A Lobby in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Banquo say 'There's husbandry in heaven; their candles are all out'?",
+   "choices": [
+    "The castle has run out of candles",
+    "A storm has blown out the torches",
+    "Banquo is quoting a proverb about taxes",
+    "Because the night is unnaturally dark — heaven is economising on light — and the darkness is the medium of the deed being prepared a corridor away"
+   ],
+   "answer": 3,
+   "explain": "'There’s husbandry in heaven; their candles are all out.' Even the sky has gone frugal and dark for the murder.",
+   "quote": "candles are all out",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Banquo confess 'A heavy summons lies like lead upon me, and yet I would not sleep'?",
+   "choices": [
+    "Because his dreams have been visited by the witches too — 'I dreamt last night of the three weird sisters' — and he is fighting the same temptation Macbeth surrendered to, with prayer instead of ambition: 'Merciful powers, restrain in me the cursed thoughts'",
+    "He fears an attack by Norway",
+    "He has eaten too much at the feast",
+    "He is standing guard by rota"
+   ],
+   "answer": 0,
+   "explain": "Banquo's insomnia is the control experiment: the prophecy troubles him too, and he answers it with a prayer Macbeth never says.",
+   "quote": "candles are all out",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Macbeth lie — 'I think not of them' — when Banquo mentions the witches?",
+   "choices": [
+    "He has genuinely forgotten",
+    "Because the topic is now contraband: to discuss the prophecy is to approach the murder, so Macbeth performs indifference and postpones the conversation to 'the king's behalf' of a future that will never come",
+    "He fears Banquo will report him",
+    "He believes the witches were a dream"
+   ],
+   "answer": 1,
+   "explain": "'I think not of them' is the play's most transparent lie — spoken by a man on his way to fulfil them.",
+   "quote": "candles are all out",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "What is the dagger Macbeth sees — 'Is this a dagger which I see before me, the handle toward my hand'?",
+   "choices": [
+    "A witch's trick to guide him",
+    "His servant's dagger left hanging",
+    "A hallucination his own mind projects as a rehearsal: 'a dagger of the mind, a false creation, proceeding from the heat-oppressed brain' — his conscience and his ambition collaborating on a vision that leads him to Duncan's door",
+    "A reflection in a window"
+   ],
+   "answer": 2,
+   "explain": "'Art thou not, fatal vision, sensible to feeling as to sight?' He cross-examines the vision and follows it anyway — the play's method in one gesture.",
+   "quote": "Is this a dagger which I see before me,",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Macbeth say the vision 'marshall'st me the way that I was going'?",
+   "choices": [
+    "The dagger moves toward Banquo's room",
+    "He had planned a different route",
+    "The bell has confused him",
+    "Because the dagger points where he was already headed: the hallucination is not a command but a confirmation — his mind supplies the omen his will had already ordered"
+   ],
+   "answer": 3,
+   "explain": "The admission acquits the supernatural of this one: the dagger is Macbeth's own intention, wearing a vision's clothes.",
+   "quote": "fatal vision, sensible",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does the bell's ringing become 'Hear it not, Duncan, for it is a knell that summons thee to heaven or to hell'?",
+   "choices": [
+    "Because Lady Macbeth's signal converts a household bell into a funeral knell: Macbeth, apostrophising the sleeping king, conducts the murder as a ceremony — the courtesy of the address is the horror of it",
+    "The castle bell rings for prayers",
+    "Duncan is already dying",
+    "Macbeth hopes Duncan will wake and flee"
+   ],
+   "answer": 0,
+   "explain": "'Hear it not, Duncan, for it is a knell that summons thee to heaven or to hell.' He speaks to Duncan more tenderly here than anywhere — at the moment of killing him.",
+   "quote": "Hear it not, Duncan, for it is a knell",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "What does 'I go, and it is done' compress?",
+   "choices": [
+    "Macbeth's travel plans",
+    "The whole moral struggle into five words: the soliloquy's agonies, the wife's arguments, the dagger's guidance — all discharged into a bell and a sentence in the passive voice, as if the deed did itself",
+    "A message to the guards",
+    "The feast's end"
+   ],
+   "answer": 1,
+   "explain": "'I go, and it is done; the bell invites me.' The passive 'it is done' is Macbeth's lifelong grammar for his own acts.",
+   "quote": "bell invites me",
+   "anchor": "Act II, Scene I · Inverness. Court within the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Lady Macbeth say 'That which hath made them drunk hath made me bold'?",
+   "choices": [
+    "She has drunk Duncan's wine cellar dry",
+    "She means Duncan's flattery",
+    "Because she has drugged the guards' possets and drunk from the same cup for courage: the line admits her boldness is chemical, which the play will remember when her courage fails without it",
+    "She has taken a witch's potion"
+   ],
+   "answer": 2,
+   "explain": "'That which hath made them drunk hath made me bold; what hath quench’d them hath given me fire.' Her fire is borrowed — from wine, as her husband's was borrowed from her.",
+   "quote": "made them drunk hath made me bold",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why could Lady Macbeth not kill Duncan herself — 'Had he not resembled my father as he slept, I had done't'?",
+   "choices": [
+    "The guards were too near",
+    "Duncan woke and spoke",
+    "She could not lift the dagger",
+    "Because one resemblance survives her unsexing: the sleeping old man looks like her father, and the daughter in her stays the hand the spirits were supposed to have emptied of daughterhood"
+   ],
+   "answer": 3,
+   "explain": "'Had he not resembled my father as he slept, I had done’t.' The line is the prayer's failure certificate: nature kept one stronghold.",
+   "quote": "Had he not resembled",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why is Macbeth undone by the voice crying 'Sleep no more! Macbeth does murder sleep'?",
+   "choices": [
+    "Because it names the true casualty: he has killed the thing that 'knits up the ravell’d sleave of care' — innocence's daily restoration — and the voice is his conscience already pronouncing his own sentence of lifelong insomnia",
+    "The guards have woken and are shouting",
+    "A witch is cursing him from the roof",
+    "He fears the household heard a real cry"
+   ],
+   "answer": 0,
+   "explain": "'Sleep no more! Macbeth does murder sleep' — the murderer's first punishment is announced in the victim's house, by a voice only he hears.",
+   "quote": "Macbeth does murder sleep,”—the innocent sleep;",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why could Macbeth not say 'Amen' when the grooms prayed?",
+   "choices": [
+    "He had forgotten the prayer",
+    "Because the word stuck 'in my throat' — his soul knows the blessing is no longer available to him, and the failure terrifies him more than the blood: he has been excommunicated by his own mouth",
+    "The grooms were speaking Latin",
+    "He feared waking them"
+   ],
+   "answer": 1,
+   "explain": "'I had most need of blessing, and 'Amen' stuck in my throat.' The stuck word is the murder's spiritual receipt.",
+   "quote": "Macbeth does murder sleep,”—the innocent sleep;",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why does Lady Macbeth call the bloody sight 'a sorry sight' a 'foolish thought'?",
+   "choices": [
+    "She cannot see the blood in the dark",
+    "She believes Duncan is not dead",
+    "Because she is managing him back to the plan: sentiment is a luxury the timetable forbids — the daggers must go back, the grooms must be smeared, and her husband's metaphysics must wait for morning",
+    "She is angry at the guards"
+   ],
+   "answer": 2,
+   "explain": "'A foolish thought, to say a sorry sight' — her practicality is a tourniquet; the play will show what happens when it slips in Act V.",
+   "quote": "sorry sight",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why does she say 'A little water clears us of this deed' — and why is the line famous?",
+   "choices": [
+    "She has a special soap from the witches",
+    "The water is holy water",
+    "She plans to blame the grooms' washing",
+    "Because it is the play's most confident falsehood: within three acts she will be washing her hands in her sleep, crying that all the perfumes of Arabia cannot sweeten them — the line is written to be refuted by its speaker"
+   ],
+   "answer": 3,
+   "explain": "'A little water clears us of this deed. How easy is it, then!' The ease is the delusion the rest of the play invoices.",
+   "quote": "little water clears us",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "What does Macbeth's 'Will all great Neptune's ocean wash this blood clean from my hand?' answer?",
+   "choices": [
+    "His wife's 'little water' with the cosmos: no — the ocean is insufficient, and instead 'the multitudinous seas incarnadine, making the green one red' — his guilt is measured as a dye that would stain the world",
+    "A question about the castle well",
+    "His fear of being seen washing",
+    "A riddle from the witches"
+   ],
+   "answer": 0,
+   "explain": "'Will all great Neptune’s ocean wash this blood clean from my hand?' The husband and wife's two hydrologies — a little water, an ocean — are the marriage's whole disagreement about guilt.",
+   "quote": "Will all great Neptune’s ocean wash this blood",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why does the knocking at the gate terrify Macbeth — 'Wake Duncan with thy knocking! I would thou couldst'?",
+   "choices": [
+    "He believes it is Banquo's ghost",
+    "Because knocking is the world returning: every knock asks the question he cannot answer, and his wish — that the knocking could wake Duncan — is repentance arriving one hour too late and in the wrong form",
+    "The knocking is the Prince's guard",
+    "He expects Malcolm's army"
+   ],
+   "answer": 1,
+   "explain": "'Wake Duncan with thy knocking! I would thou couldst!' The play's most desolate wish: the murderer begging the door to undo the deed.",
+   "quote": "Wake Duncan with thy knocking! I would thou couldst!",
+   "anchor": "Act II, Scene II · The same",
+   "part": 8
+  },
+  {
+   "q": "Why does the Porter's joke — he is 'porter of hell gate' — land so exactly?",
+   "choices": [
+    "The castle is nicknamed Hell Gate",
+    "The Porter is drunk and random",
+    "Because Inverness has become hell overnight by its owner's act: the comedy is a diagnosis, and the equivocator, the farmer and the tailor he imagines admitting are a parliament of the play's sins",
+    "He has guessed about the murder"
+   ],
+   "answer": 2,
+   "explain": "'Here’s a knocking indeed! If a man were porter of hell gate, he should have old turning the key.' The joke is true, which is why it is not funny for long.",
+   "quote": "knocking indeed",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "What does the Porter's discourse on drink — it 'provokes and unprovokes' — contribute?",
+   "choices": [
+    "A warning to Macduff about the grooms",
+    "The Porter's excuse for sleeping late",
+    "A recipe for the possets",
+    "A bawdy philosophy of equivocation: drink provokes desire and takes away performance, 'equivocates him in a sleep' — the play's theme of things that promise and betray, told at the gate by its lowest character"
+   ],
+   "answer": 3,
+   "explain": "'Faith, here’s an equivocator' and the drink speech belong together: equivocation — the witches' art — is the scene's subject in every register.",
+   "quote": "an equivocator",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "Why does Lennox's report of the night — 'The night has been unruly' — matter?",
+   "choices": [
+    "Because nature has registered the murder before any human knows: chimneys blown down, lamentings heard, 'the earth was feverous and did shake' — the cosmos files its report alongside the Porter's comedy",
+    "Lennox is inventing excuses for Macbeth",
+    "The storm killed Duncan's guards",
+    "Lennox slept through the murder"
+   ],
+   "answer": 0,
+   "explain": "'The night has been unruly' — the understatement of a gentleman describing the end of the natural order.",
+   "quote": "The night has been unruly",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "Why can Macduff's horror not be spoken — 'O horror, horror, horror! Tongue nor heart cannot conceive nor name thee'?",
+   "choices": [
+    "Macduff is protecting the ladies' ears",
+    "Because the sight breaks language's contract: the man who will kill Macbeth meets his life's purpose as an unspeakable thing, and his rhetoric of inadequacy is the only adequate response",
+    "Macduff suspects Macbeth and is cautious",
+    "Macduff has lost his voice from shouting"
+   ],
+   "answer": 1,
+   "explain": "'Confusion now hath made his masterpiece!' — Macduff's cry names the murder as a work of art by chaos itself.",
+   "quote": "Confusion now hath made his masterpiece!",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "Why does Lady Macbeth faint — or perform fainting — at the news?",
+   "choices": [
+    "She has been poisoned by the possets",
+    "She is genuinely overcome by Duncan's death",
+    "Because the performance of grief requires an escalation her husband's over-acting ('O, yet I do repent me of my fury') makes necessary: her collapse conveniently removes the one person who might be questioned closely, whether it is feigned or real",
+    "She is signalling Macbeth to stop talking"
+   ],
+   "answer": 2,
+   "explain": "'Look to the lady' — the faint, real or staged, is her best scene management: it ends the interrogation the scene was becoming.",
+   "quote": "Confusion now hath made his masterpiece!",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "Why does Macbeth kill the grooms — in his account, 'in his fury' at the sight of Duncan?",
+   "choices": [
+    "He genuinely believes the grooms did it",
+    "The grooms attacked him",
+    "Duncan's will required it",
+    "To close the only mouths that could contradict the story: the drugged witnesses are murdered as evidence, and the fury he performs ('who can be wise, amazed, temperate and furious in a moment?') is the cover story's passion"
+   ],
+   "answer": 3,
+   "explain": "The killings are the second murder, done in daylight before witnesses, and justified by a rhetoric of love — Macbeth is learning to murder administratively.",
+   "quote": "The night has been unruly",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "Why do Malcolm and Donalbain decide to flee — 'There's daggers in men's smiles'?",
+   "choices": [
+    "Because they read the room correctly: the grief is theatre, the murderer is in it, and as the heirs they are the next targets — 'the near in blood, the nearer bloody' makes kinship itself the danger",
+    "They are guilty and escaping justice",
+    "They fear the Norwegian army",
+    "They have been ordered out by Macbeth"
+   ],
+   "answer": 0,
+   "explain": "'There’s daggers in men’s smiles: the near in blood, the nearer bloody.' Their flight will be used as evidence of their guilt — the murderer's luck, or design.",
+   "quote": "There’s daggers in men’s smiles: the near in blood,",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "What does Donalbain's 'To show an unfelt sorrow is an office which the false man does easy' tell the audience?",
+   "choices": [
+    "That Malcolm weeps insincerely",
+    "That the princes can see the performance for what it is: the Macbeths' grief is exactly the 'unfelt sorrow' the false perform easily — the boys exit the play as its clearest-eyed characters",
+    "That the thanes' grief is genuine",
+    "That sorrow should never be shown"
+   ],
+   "answer": 1,
+   "explain": "The line is a stage direction for the audience: watch the mourners as the princes do, and the scene reads itself.",
+   "quote": "unfelt sorrow",
+   "anchor": "Act II, Scene III · The same",
+   "part": 9
+  },
+  {
+   "q": "Why does the Old Man say he has never seen a night like this in 'threescore and ten' years?",
+   "choices": [
+    "He is exaggerating for attention",
+    "He has been ill and confused",
+    "Because the murder has broken the pattern of a lifetime: his memory is the scene's measuring instrument, and the instrument reports that nature itself has been unnatural since Tuesday",
+    "He means the storm only"
+   ],
+   "answer": 2,
+   "explain": "'Threescore and ten I can remember well' in substance — the old man's seventy years are the baseline the new Scotland has departed from.",
+   "quote": "mousing owl",
+   "anchor": "Act II, Scene IV · The same. Without the Castle",
+   "part": 10
+  },
+  {
+   "q": "What does the falcon killed by a 'mousing owl' signify in Ross's report?",
+   "choices": [
+    "That owls have grown bold from hunger",
+    "That Duncan's falconer was careless",
+    "That the witches sent the owl",
+    "The hierarchy of nature inverted: the lowly mouse-hunter kills the royal bird in its 'pride of place' — a thane has killed a king, and the animal kingdom is filing the same report"
+   ],
+   "answer": 3,
+   "explain": "'A falcon, towering in her pride of place, was by a mousing owl hawk’d at and kill’d.' The omen is a diagram of the regicide.",
+   "quote": "mousing owl",
+   "anchor": "Act II, Scene IV · The same. Without the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why have Duncan's horses 'turn'd wild in nature' and eaten each other?",
+   "choices": [
+    "Because the murder's disorder propagates downward through creation: the king's own horses, 'the minions of their race,' rebel against their training — dominion itself is dissolving from the top",
+    "The horses were starved by the grooms",
+    "A disease has reached the stables",
+    "Ross is inventing omens for Macbeth"
+   ],
+   "answer": 0,
+   "explain": "'Turn’d wild in nature' — the phrase is the scene's thesis: everything with a nature is abandoning it, beginning with the new king.",
+   "quote": "Turn’d wild in nature",
+   "anchor": "Act II, Scene IV · The same. Without the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Macduff refuse to go to Scone for Macbeth's coronation — 'No, cousin, I'll to Fife'?",
+   "choices": [
+    "He is ill from the night's shock",
+    "Because his instincts have already voted: the man who found the body will not attend the chief mourner's crowning — 'Lest our old robes sit easier than our new' is his courteous formula for a suspicion he cannot yet prove",
+    "His castle needs him urgently",
+    "He supports Malcolm's claim openly"
+   ],
+   "answer": 1,
+   "explain": "'Lest our old robes sit easier than our new!' The borrowed-robes image returns: Macduff declines to watch the costume fitted.",
+   "quote": "old robes sit easier",
+   "anchor": "Act II, Scene IV · The same. Without the Castle",
+   "part": 10
+  },
+  {
+   "q": "What does Ross's decision to attend the coronation, against Macduff's refusal, show?",
+   "choices": [
+    "Ross is Macbeth's spy",
+    "Ross fears for his life",
+    "The thanes are sorting themselves by instinct before evidence exists: Ross the accommodator goes to Scone, Macduff the mourner goes home — the civil war's parties are forming in a travel decision",
+    "Ross has been promised Cawdor's lands"
+   ],
+   "answer": 2,
+   "explain": "No one accuses anyone in this scene; the accusations are all in the itineraries.",
+   "quote": "Turn’d wild in nature",
+   "anchor": "Act II, Scene IV · The same. Without the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does the scene end with the Old Man's blessing — 'God's benison go with you'?",
+   "choices": [
+    "The Old Man is a priest in disguise",
+    "He is blessing Macbeth's reign",
+    "He expects a reward",
+    "Because the old world's representative blesses the travellers into a Scotland he will not understand: the benediction is a farewell to the order Duncan embodied, spoken over its grave"
+   ],
+   "answer": 3,
+   "explain": "The blessing's recipients — Ross to the coronation, Macduff away from it — carry the old man's words in opposite directions, which is Scotland now.",
+   "quote": "mousing owl",
+   "anchor": "Act II, Scene IV · The same. Without the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Banquo's soliloquy — 'Thou hast it now: King, Cawdor, Glamis, all' — conclude 'But hush, no more'?",
+   "choices": [
+    "Because he has followed his own thought to its dangerous end: if the witches told Macbeth truth, they may tell him truth too — and he silences the ambition in himself that Macbeth fed in himself",
+    "He hears Macbeth approaching",
+    "He fears the witches listen",
+    "He has decided to kill Macbeth"
+   ],
+   "answer": 0,
+   "explain": "'Thou hast it now: King, Cawdor, Glamis, all, as the weird women promis’d; and I fear thou play’dst most foully for’t.' Banquo suspects everything and does nothing — his integrity and his death warrant in one speech.",
+   "quote": "Thou hast it now, King, Cawdor, Glamis, all,",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "Why does Macbeth say 'To be thus is nothing, but to be safely thus'?",
+   "choices": [
+    "He is bored with kingship",
+    "Because the crown without security is a debt, not an asset: 'Our fears in Banquo stick deep' — the prophecy's second half (Banquo's issue) makes his kingship a tenancy unless the friend is removed",
+    "He fears Duncan's ghost",
+    "He wants to abdicate to Malcolm"
+   ],
+   "answer": 1,
+   "explain": "'To be thus is nothing, but to be safely thus.' The sentence is the tyrant's arithmetic: every possession must be defended by a new crime.",
+   "quote": "To be thus is nothing,",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "What does 'Upon my head they plac'd a fruitless crown, and put a barren sceptre in my gripe' reveal?",
+   "choices": [
+    "That the crown is literally cursed",
+    "That Lady Macbeth is pregnant",
+    "That Macbeth experiences the prophecy as a personal insult from fate: he has damned himself ('for Banquo's issue have I fil’d my mind') to furnish another man's dynasty — the crown is fruitless because it will not descend to a son he does not have",
+    "That Banquo has stolen the sceptre"
+   ],
+   "answer": 2,
+   "explain": "'Upon my head they plac’d a fruitless crown' — the childless king's grievance against the fertile friend is the murder's true motive, beneath the security talk.",
+   "quote": "Upon my head they plac’d a fruitless crown,",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "Why does Macbeth tell the murderers 'in the catalogue ye go for men'?",
+   "choices": [
+    "He is complimenting their breeding",
+    "He is reading from a bestiary",
+    "He doubts they are human",
+    "Because he is recruiting through their masculinity, as his wife recruited him: the catalogue speech ranks them as dogs are ranked — mongrels and curs alike listed as dogs — unless their deeds prove the better breed"
+   ],
+   "answer": 3,
+   "explain": "'Ay, in the catalogue ye go for men' — the insult is the hiring instrument: prove you are not the catalogue's lowest entry by killing Banquo.",
+   "quote": "in the catalogue ye go for men",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "Why does Macbeth blame Banquo for the murderers' misfortunes — 'it was he in the times past'?",
+   "choices": [
+    "Because tyranny outsources its motives: the men must believe the murder is their own revenge, so Macbeth assigns Banquo a history of oppression he has invented — the lie makes the killers owners of the deed",
+    "Banquo really did ruin them",
+    "The men demanded a reason",
+    "Macbeth is testing their loyalty"
+   ],
+   "answer": 0,
+   "explain": "The technique is Duncan's court inverted: where Duncan planted and grew men, Macbeth manufactures grievances and harvests murders.",
+   "quote": "in the catalogue ye go for men",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "What does 'Banquo, thy soul's flight, if it find heaven, must find it out tonight' show about Macbeth's style now?",
+   "choices": [
+    "He has converted to Banquo's faith",
+    "That he has acquired his wife's idiom of the deadline and the dark joke: the friend's soul is scheduled like an appointment — the king who once agonised in soliloquy now issues witticisms about a soul's flight",
+    "He is quoting the witches",
+    "He regrets the order already"
+   ],
+   "answer": 1,
+   "explain": "'It is concluded: Banquo, thy soul’s flight, if it find heaven, must find it out tonight.' The aside is Macbeth fluent in murder at last.",
+   "quote": "must find it out tonight.",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "Why does Macbeth keep the murder secret from Lady Macbeth this time?",
+   "choices": [
+    "She has refused to help again",
+    "He fears she will warn Banquo",
+    "Because the partnership has changed: Duncan's murder was hers, Banquo's is his — 'Be innocent of the knowledge, dearest chuck' will be his tenderness now, and the marriage's centre of gravity has moved into his own dark",
+    "The witches forbade telling her"
+   ],
+   "answer": 2,
+   "explain": "The secrecy is the tragedy's marital plot: the couple who planned together now plan apart, and both will die of the separation.",
+   "quote": "To be thus is nothing,",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "Why does Macbeth invoke Fate as a wrestler — 'come, Fate, into the list, and champion me to the utterance'?",
+   "choices": [
+    "He is challenging Banquo to a duel",
+    "He believes Fate killed Duncan",
+    "He is praying for Banquo's safety",
+    "Because he now conceives the prophecy as an opponent to be fought, not a promise to be awaited: the man who would let chance crown him now challenges destiny itself to single combat over Banquo's line"
+   ],
+   "answer": 3,
+   "explain": "'Come, Fate, into the list, and champion me to the utterance!' The speech is Macbeth declaring war on the future — the war he will lose at Dunsinane.",
+   "quote": "champion me",
+   "anchor": "Act III, Scene I · Forres. A Room in the Palace",
+   "part": 11
+  },
+  {
+   "q": "Why does Lady Macbeth say 'Nought's had, all's spent, where our desire is got without content'?",
+   "choices": [
+    "Because the crown, obtained, does not contain the happiness it advertised: ''Tis safer to be that which we destroy than by destruction dwell in doubtful joy' — the victim's peace now looks preferable to the murderers'",
+    "The treasury is empty",
+    "She misses Duncan's court",
+    "She wants to return the crown"
+   ],
+   "answer": 0,
+   "explain": "The line is the tragedy's balance sheet, audited by its chief accountant: total expenditure, everything; total receipts, nothing.",
+   "quote": "all’s spent",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "Why does she tell Macbeth 'Things without all remedy should be without regard; what's done is done'?",
+   "choices": [
+    "She has forgotten the murder",
+    "Because she is still managing him with the Act I method — brisk finality — but the method is failing: her husband now keeps his own counsel and his own scorpions",
+    "She believes Banquo is dead",
+    "She is quoting the Friar's advice"
+   ],
+   "answer": 1,
+   "explain": "'What’s done is done' — the sentence she will un-say in her sleep ('what's done cannot be undone'), already losing its power in daylight.",
+   "quote": "done is done",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "Why is Macbeth's mind 'full of scorpions'?",
+   "choices": [
+    "He has been poisoned slowly",
+    "The witches have cursed him",
+    "Because suspicion has colonised it: Banquo lives, Fleance lives, the prophecy's unpaid balance stings him hourly — 'O, full of scorpions is my mind, dear wife!' is the crown's interior decoration",
+    "He fears Malcolm's army already"
+   ],
+   "answer": 2,
+   "explain": "'O, full of scorpions is my mind, dear wife!' The image is of a skull become a nest of stinging things — kingship as infestation.",
+   "quote": "O, full of scorpions is my mind, dear wife!",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "What does 'We have scorch'd the snake, not kill'd it' admit?",
+   "choices": [
+    "That Banquo escaped the castle",
+    "That Duncan's sons live in exile",
+    "That the grooms survived",
+    "That Duncan's murder was an incomplete operation: the snake (the threat to Macbeth) will 'close and be herself' while the Macbeths eat their meals 'in fear' — violence has purchased only a programme of more violence"
+   ],
+   "answer": 3,
+   "explain": "'We have scorch’d the snake, not kill’d it.' The metaphor concedes the whole reign in advance: every act of security will be another scorching.",
+   "quote": "We have scorch’d the snake, not kill’d it.",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "Why does Macbeth envy Duncan — 'after life's fitful fever he sleeps well'?",
+   "choices": [
+    "Because the victim has achieved the one good the murderer cannot buy: an end to fear. 'Treason has done his worst; nor steel nor poison, malice domestic, foreign levy, nothing can touch him further' — the dead king is the safest man in Scotland",
+    "Macbeth wishes to abdicate",
+    "He believes Duncan is in heaven",
+    "He is planning his own funeral"
+   ],
+   "answer": 0,
+   "explain": "The envy is the tragedy's bleakest joke: Macbeth murdered Duncan for a crown and now covets Duncan's grave.",
+   "quote": "We have scorch’d the snake, not kill’d it.",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "Why does Macbeth hide the Banquo plan — 'Be innocent of the knowledge, dearest chuck, till thou applaud the deed'?",
+   "choices": [
+    "She is too ill to be told",
+    "Because he has learned her own lesson too well: the deed presented as a finished surprise will please her, he thinks, as Duncan's did not — the tenderness of 'dearest chuck' wrapped around a murder she is excluded from is the marriage's new shape",
+    "Banquo is her kinsman",
+    "He fears she will tell the court"
+   ],
+   "answer": 1,
+   "explain": "'Be innocent of the knowledge, dearest chuck' — the phrase borrows Eden's vocabulary for a wife now cast as the innocent in a garden her husband tends alone.",
+   "quote": "Be innocent of the knowledge, dearest chuck,",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "Why does Macbeth invoke night again — 'Come, seeling night, scarf up the tender eye of pitiful day'?",
+   "choices": [
+    "He plans to hunt at night",
+    "He fears Banquo's spies",
+    "Because darkness remains his only ally and his liturgy: the falconry image (seeling = stitching a hawk's eyes shut) asks night to blind pity itself so the deed can proceed unwatched",
+    "The court is watching him"
+   ],
+   "answer": 2,
+   "explain": "The prayer is Act I's 'Stars, hide your fires' grown ornate: the king now composes poetry for the darkness his wife once summoned in prose commands.",
+   "quote": "Be innocent of the knowledge, dearest chuck,",
+   "anchor": "Act III, Scene II · The same. Another Room in the Palace",
+   "part": 12
+  },
+  {
+   "q": "Why is there a third murderer the first two do not know?",
+   "choices": [
+    "Banquo hired a bodyguard",
+    "The third man is Banquo in disguise",
+    "A clerical error in the muster",
+    "Because Macbeth trusts no one now — not even his own hired killers: the third man, who knows Banquo's habits 'as Macbeth told him,' is the king's insurance policy on his own instruments"
+   ],
+   "answer": 3,
+   "explain": "The unknown colleague is the tyranny's signature: surveillance all the way down.",
+   "quote": "We have lost best half of our affair.",
+   "anchor": "Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+   "part": 13
+  },
+  {
+   "q": "Why does Banquo's 'O, treachery! Fly, good Fleance, fly, fly, fly!' matter more than his death?",
+   "choices": [
+    "Because the father's last act is the son's rescue: 'Thou mayst revenge' commissions the future — Fleance's escape is the prophecy surviving the ambush, and Macbeth's security dying with Banquo",
+    "Fleance carries the crown jewels",
+    "Banquo hopes Fleance will fetch help",
+    "Fleance knows the murderers' names"
+   ],
+   "answer": 0,
+   "explain": "'O, treachery! Fly, good Fleance, fly, fly, fly!' The triple 'fly' is a father's whole remaining wealth spent in one breath.",
+   "quote": "We have lost best half of our affair.",
+   "anchor": "Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+   "part": 13
+  },
+  {
+   "q": "Why do the murderers call Fleance's escape the loss of 'best half of our affair'?",
+   "choices": [
+    "Fleance carried the payment",
+    "Because the commission was dynastic, not personal: Banquo dead with Fleance alive is a job half done — 'We have lost best half of our affair' — and they know their employer's arithmetic as well as he does",
+    "Banquo was only worth half the fee",
+    "The third murderer has fled too"
+   ],
+   "answer": 1,
+   "explain": "'We have lost best half of our affair.' The professionals' understatement will be received by Macbeth as catastrophe.",
+   "quote": "We have lost best half of our affair.",
+   "anchor": "Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+   "part": 13
+  },
+  {
+   "q": "What does the struck-out light — 'Who did strike out the light?' — accomplish?",
+   "choices": [
+    "The murderers planned the darkness",
+    "Banquo struck it out dying",
+    "Darkness as an accomplice one last time: the lantern's extinction covers Fleance's escape, as if the night Macbeth prayed for were now acting on its own initiative, for the other side",
+    "A servant extinguished it by accident"
+   ],
+   "answer": 2,
+   "explain": "'Who did strike out the light?' Nobody answers — the dark has become a character with its own allegiances.",
+   "quote": "strike out the light",
+   "anchor": "Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+   "part": 13
+  },
+  {
+   "q": "Why does the scene end with the murderers carrying Banquo's body to Macbeth — 'to show his head' in effect?",
+   "choices": [
+    "Macbeth demanded the head as proof of payment",
+    "The body must be hidden in the palace",
+    "Banquo may still be alive",
+    "Because the tyrant requires evidence: the body is a receipt, and the murderers' professionalism ('let's away, and say how much is done') contrasts with the king's coming collapse at the sight of what he ordered"
+   ],
+   "answer": 3,
+   "explain": "They bring the king his purchase; the king will shortly be unable to sit at his own table for what the purchase does to the room.",
+   "quote": "We have lost best half of our affair.",
+   "anchor": "Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+   "part": 13
+  },
+  {
+   "q": "Why is Banquo murdered offstage-dark, in a scene of twenty lines, after Duncan's offstage murder?",
+   "choices": [
+    "Because the play's violence accelerates as it cheapens: the king's murder took a night of agony; the friend's takes a paragraph and a struck lantern — the compression is the reign's moral inflation rate",
+    "The scene was cut in performance",
+    "Banquo's actor was unavailable",
+    "The murder is not important"
+   ],
+   "answer": 0,
+   "explain": "Twenty lines for Banquo: the play spends less and less language per corpse as Macbeth spends more and more.",
+   "quote": "strike out the light",
+   "anchor": "Act III, Scene III · The same. A Park or Lawn, with a gate leading to the Palace",
+   "part": 13
+  },
+  {
+   "q": "Why does Macbeth's welcome — 'You know your own degrees; sit down' — collapse within minutes?",
+   "choices": [
+    "The thanes arrive in the wrong order",
+    "Because the ceremony of order is interrupted by the one fact order cannot digest: the murderer returns with Banquo's blood on his face, and the seat Macbeth is offered is occupied by the corpse he ordered",
+    "Lennox brings news of Malcolm",
+    "The food is spoiled"
+   ],
+   "answer": 1,
+   "explain": "The banquet is the state Macbeth killed to create; its collapse in an hour is the reign's whole biography.",
+   "quote": "painting of your fear",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "Why can only Macbeth see Banquo's ghost?",
+   "choices": [
+    "The witches have cursed the banquet",
+    "Banquo's ghost is invisible by nature",
+    "Because the ghost is addressed to the conscience that commissioned it: the thanes see a king talking to a stool, Lady Macbeth sees a fit, and the audience sees guilt given a chair at the table",
+    "The thanes are pretending not to see"
+   ],
+   "answer": 2,
+   "explain": "'Thou canst not say I did it. Never shake thy gory locks at me.' The denial is the confession: no one had accused him.",
+   "quote": "Thou canst not say I did it. Never shake",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "What does Lady Macbeth's cover story — 'my lord is often thus, and hath been from his youth' — accomplish?",
+   "choices": [
+    "It reveals Macbeth's childhood illness",
+    "It blames the wine convincingly",
+    "It accuses Lennox of poisoning",
+    "It converts a haunting into a medical history: the thanes are asked to ignore the fit ('Feed, and regard him not') as a known eccentricity, and the lie nearly works because courts are trained to unsee"
+   ],
+   "answer": 3,
+   "explain": "'This is the very painting of your fear' is her private version — the ghost is Duncan's air-drawn dagger again — but the public version is a childhood ailment, and the court accepts the downgrade.",
+   "quote": "painting of your fear",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "Why does Macbeth challenge the ghost — 'What man dare, I dare: approach thou like the rugged Russian bear'?",
+   "choices": [
+    "Because his courage is real and entirely misplaced: he would fight the ghost in any animal shape — bear, rhinoceros, tiger — but 'take any shape but that' of Banquo, because the shape is not the terror; the accusation is",
+    "He hopes to kill the ghost",
+    "He is performing bravery for the thanes",
+    "He mistakes the ghost for a spy"
+   ],
+   "answer": 0,
+   "explain": "'What man dare, I dare' — the soldier's bravery survives intact inside the tyrant, useless against the one enemy it cannot reach.",
+   "quote": "painting of your fear",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "What does 'I am in blood stepp'd in so far that, should I wade no more, returning were as tedious as go o'er' resolve?",
+   "choices": [
+    "That he will confess to the thanes",
+    "That the account is closed: Macbeth, alone with his wife after the banquet, does the arithmetic of his crimes and concludes that forward and back now cost the same — so forward, into more blood, is the policy",
+    "That he will flee to England",
+    "That Banquo's ghost has forgiven him"
+   ],
+   "answer": 1,
+   "explain": "'I am in blood stepp’d in so far' — the river metaphor makes murder a geography he is too deep in to leave.",
+   "quote": "Stepp’d in so far that, should I wade no more,",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "Why does Macbeth say 'It will have blood, they say: blood will have blood'?",
+   "choices": [
+    "He is quoting the witches' new prophecy",
+    "He plans to kill the informers",
+    "Because he is learning the feud's physics from inside: murders are detected by stones, trees and magpies — the universe itself informs — and each killing therefore commissions the next witness against him",
+    "He believes Banquo's blood was found"
+   ],
+   "answer": 2,
+   "explain": "'Blood will have blood' — the proverb is the reign's law of thermodynamics, and Macbeth states it as a man reading his own forecast.",
+   "quote": "blood will have blood",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "Why does Macbeth resolve to visit the witches again — 'I will tomorrow, and betimes I will, to the weird sisters'?",
+   "choices": [
+    "He hopes they will lift the curse",
+    "He wants to ask about Lady Macbeth",
+    "He intends to kill them",
+    "Because uncertainty has become unendurable: 'More shall they speak' — the man who was destroyed by a prophecy now demands a second dose of the same drug, hoping certainty will anaesthetise what certainty caused"
+   ],
+   "answer": 3,
+   "explain": "The return visit is addiction's logic: the prophecy that ruined his sleep is the only pharmacy he trusts for it.",
+   "quote": "Stepp’d in so far that, should I wade no more,",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "What does the news that Macduff 'denies his person' at the summons add to the banquet's wreckage?",
+   "choices": [
+    "The political bill arriving during the supernatural one: Macduff's refusal to attend is open defiance, and Macbeth's response — a messenger to Fife, and the witches tomorrow — shows the reign's two fronts merging",
+    "Macduff is ill at Fife",
+    "Macduff has fled to Norway",
+    "Macduff is collecting taxes"
+   ],
+   "answer": 0,
+   "explain": "'How say’st thou, that Macduff denies his person at great bidding?' in substance — the empty chair at the banquet turns out to be one of several.",
+   "quote": "blood will have blood",
+   "anchor": "Act III, Scene IV · The same. A Room of state in the Palace",
+   "part": 14
+  },
+  {
+   "q": "Why is Hecate angry — 'Have I not reason, beldams as you are'?",
+   "choices": [
+    "Macbeth has refused to pay the witches",
+    "Because the witches have 'traded and trafficked with Macbeth in riddles and affairs of death' without their mistress: her grievance is professional — unauthorised prophecy — and her remedy is a grander, authorised deception",
+    "The witches have helped Banquo too",
+    "Hecate fears the king's power"
+   ],
+   "answer": 1,
+   "explain": "The scene reframes the earlier prophecies as freelance work: the firm is now taking over the Macbeth account.",
+   "quote": "chiefest enemy",
+   "anchor": "Act III, Scene V · The heath",
+   "part": 15
+  },
+  {
+   "q": "What does Hecate's plan — to raise apparitions that 'by the strength of their illusion shall draw him on to his confusion' — change?",
+   "choices": [
+    "The witches will now lie outright",
+    "Macbeth will be shown Banquo's ghost",
+    "It converts Act IV's prophecies from ambiguous truths into engineered bait: the apparitions will tell Macbeth things designed to make him 'spurn fate, scorn death' and feel secure — security itself is the trap",
+    "The apparitions will kill Macduff"
+   ],
+   "answer": 2,
+   "explain": "'He shall spurn fate, scorn death, and bear his hopes ’bove wisdom, grace and fear.' The programme is psychological, not magical.",
+   "quote": "spurn fate",
+   "anchor": "Act III, Scene V · The heath",
+   "part": 15
+  },
+  {
+   "q": "Why does Hecate call security 'mortals' chiefest enemy'?",
+   "choices": [
+    "Security guards failed Duncan",
+    "Macbeth's castle is too secure",
+    "She means his bodyguard literally",
+    "Because the plan's target is not Macbeth's life but his caution: a frightened Macbeth might repent or pause; a secure one will walk into Dunsinane's trap blessing the prophecies that led him there"
+   ],
+   "answer": 3,
+   "explain": "'And you all know, security is mortals’ chiefest enemy.' The line is the tragedy's epitaph written in advance by its stage manager.",
+   "quote": "chiefest enemy",
+   "anchor": "Act III, Scene V · The heath",
+   "part": 15
+  },
+  {
+   "q": "Why does Hecate depart to sit 'i' the foggy cloud' and prepare the charm?",
+   "choices": [
+    "Because the machinery requires her art's full apparatus — a vaporous drop from the moon's corner, caught before it falls — the scene lingers on stagecraft to tell the audience that what follows is manufactured",
+    "She is avoiding Macbeth",
+    "The charm needs moonlight",
+    "She is meeting the other witches' master"
+   ],
+   "answer": 0,
+   "explain": "The audience is being let backstage: Act IV's cave will look different once we have seen the props department at work.",
+   "quote": "spurn fate",
+   "anchor": "Act III, Scene V · The heath",
+   "part": 15
+  },
+  {
+   "q": "What does this scene do to the question of Macbeth's responsibility?",
+   "choices": [
+    "It proves Macbeth is innocent",
+    "It sharpens rather than softens it: the illusions work only because Macbeth wants them to — Hecate's confidence is that his desires will do the interpreting, as they did on the heath",
+    "It shows the witches control his body",
+    "It reveals Banquo ordered the prophecies"
+   ],
+   "answer": 1,
+   "explain": "Hecate's plan is a mirror aimed at a man who loves his reflection: the responsibility stays where the play has always kept it.",
+   "quote": "chiefest enemy",
+   "anchor": "Act III, Scene V · The heath",
+   "part": 15
+  },
+  {
+   "q": "Why does Hecate call Macbeth a 'wayward son' who 'loves for his own ends'?",
+   "choices": [
+    "Macbeth has cheated the witches",
+    "He refuses to sacrifice to Hecate",
+    "Because even hell finds him a disappointing client: he is 'spiteful and wrathful,' serving the darkness only as an instrument of his ambition — the witches' contempt completes his isolation; not even evil respects him",
+    "He has helped Banquo's son"
+   ],
+   "answer": 2,
+   "explain": "The insult is the scene's coldest note: Macbeth has sold his soul to partners who regard the purchase as small change.",
+   "quote": "spurn fate",
+   "anchor": "Act III, Scene V · The heath",
+   "part": 15
+  },
+  {
+   "q": "Why is Lennox's account of recent history — 'The gracious Duncan was pitied of Macbeth:—marry, he was dead' — so strange?",
+   "choices": [
+    "Lennox genuinely believes the official story",
+    "Lennox is drunk",
+    "Lennox is Macbeth's spy reporting",
+    "Because it is irony used as protective clothing: Lennox recites the official story (Macbeth's grief, the guilty grooms, the pious rage) in a tone that inverts every clause, for a listener he is testing as much as informing"
+   ],
+   "answer": 3,
+   "explain": "'The gracious Duncan was pitied of Macbeth:—marry, he was dead.' The dash is the sound of a man translating his thoughts into survivable speech.",
+   "quote": "marry, he was dead",
+   "anchor": "Act III, Scene VI · Forres. A Room in the Palace",
+   "part": 16
+  },
+  {
+   "q": "What does 'And the right valiant Banquo walk'd too late' insinuate?",
+   "choices": [
+    "That Banquo's murder, officially the work of persons unknown, is being filed by everyone under the same heading as Duncan's: Lennox's deadpan ('walk'd too late') assigns the blame by refusing to assign it",
+    "That Banquo was careless",
+    "That Fleance killed Banquo",
+    "That the murderers were caught"
+   ],
+   "answer": 0,
+   "explain": "The sentence is an accusation wearing an alibi — the whole scene is Scotland learning to speak in this new dialect.",
+   "quote": "marry, he was dead",
+   "anchor": "Act III, Scene VI · Forres. A Room in the Palace",
+   "part": 16
+  },
+  {
+   "q": "Why does Lennox hope his words will be taken as 'my former speeches have but hit your thoughts'?",
+   "choices": [
+    "He is unsure of the facts",
+    "Because dissent under a tyrant is a duet, not a solo: Lennox offers the Lord a version of events and waits to hear it echoed before committing further — the scene stages the birth of an opposition, one careful sentence at a time",
+    "He wants the Lord's office",
+    "He is rehearsing a speech to Macbeth"
+   ],
+   "answer": 1,
+   "explain": "The Lord's answer — a full account of Malcolm in England and Macduff's embassy — is the echo Lennox was fishing for: the resistance now has a foreign policy.",
+   "quote": "marry, he was dead",
+   "anchor": "Act III, Scene VI · Forres. A Room in the Palace",
+   "part": 16
+  },
+  {
+   "q": "What does the Lord's news — Macduff has gone to England to raise an army — do to the play?",
+   "choices": [
+    "It proves Macduff guilty of Duncan's murder",
+    "It means Malcolm has abdicated",
+    "It opens the second front the banquet announced: the tragedy's private haunting becomes a war, and Macbeth's response (the Fife massacre) will be his answer to diplomacy conducted against him",
+    "It ends the thanes' loyalty"
+   ],
+   "answer": 2,
+   "explain": "From this scene the play's two plots — the tyrant's mind and the country's remedy — run in parallel toward Dunsinane.",
+   "quote": "sleep to our nights",
+   "anchor": "Act III, Scene VI · Forres. A Room in the Palace",
+   "part": 16
+  },
+  {
+   "q": "Why does the Lord end with a prayer — 'Give to our tables meat, sleep to our nights'?",
+   "choices": [
+    "The Lord is a priest",
+    "Harvests have failed",
+    "The prayer is for Macbeth's health",
+    "Because the tyranny's costs are itemised domestically: meat, sleep, and freedom from 'the knife' at feasts — the prayer lists what Macbeth has murdered in Scotland, beginning with sleep, as he murdered it in himself"
+   ],
+   "answer": 3,
+   "explain": "'Give to our tables meat, sleep to our nights; free from our feasts and banquets bloody knives.' The prayer's shopping list is the indictment.",
+   "quote": "sleep to our nights",
+   "anchor": "Act III, Scene VI · Forres. A Room in the Palace",
+   "part": 16
+  },
+  {
+   "q": "Why does Lennox end by hoping Macduff's embassy to England succeeds swiftly?",
+   "choices": [
+    "It aligns the audience's hopes with the invading army: Lennox prays the angel fly to England before Macduff, so that 'a swift blessing may soon return to this our suffering country under a hand accursed'",
+    "It reveals Lennox will join Macbeth",
+    "It is a coded order to assassins",
+    "It asks the Lord to spy"
+   ],
+   "answer": 0,
+   "explain": "The scene ends in prayer because politics has exhausted its other instruments — Scotland's opposition is now a congregation waiting for deliverance.",
+   "quote": "sleep to our nights",
+   "anchor": "Act III, Scene VI · Forres. A Room in the Palace",
+   "part": 16
+  },
+  {
+   "q": "Why does the Second Witch's 'By the pricking of my thumbs, something wicked this way comes' reverse the play's moral compass?",
+   "choices": [
+    "Because the witches now call Macbeth the wicked thing approaching: the man who came to consult evil has become the evil others sense coming — the play's most economical character summary",
+    "The witches fear Macbeth's army",
+    "A new witch is arriving",
+    "Macbeth has brought a corpse"
+   ],
+   "answer": 0,
+   "explain": "'By the pricking of my thumbs, something wicked this way comes.' The witches' thumbs prick for him now.",
+   "quote": "By the pricking of my thumbs,",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "What does the cauldron's ingredient list — 'Double, double, toil and trouble' — announce about the scene's products?",
+   "choices": [
+    "That the potion makes two of everything",
+    "That everything brewed here is doubled: double meanings, double senses, 'toil and trouble' for Scotland in duplicate — the charm's refrain is the apparitions' warranty",
+    "That the witches are twins",
+    "That Macbeth will die twice over"
+   ],
+   "answer": 1,
+   "explain": "'Double, double, toil and trouble; fire burn and cauldron bubble.' The doubling is the point: every truth in this scene comes with its fatal twin.",
+   "quote": "Double, double, toil and trouble;",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "Why does Macbeth address the witches as 'secret, black, and midnight hags' and demand 'How now!'?",
+   "choices": [
+    "He hopes to frighten them into honesty",
+    "He is performing for Lennox",
+    "Because he now speaks to evil as its king and customer, not its frightened student: the heath's awed questioner has become a tyrant placing an order — 'I conjure you' — and the change of register is the change of soul",
+    "He has learned their names"
+   ],
+   "answer": 2,
+   "explain": "'How now, you secret, black, and midnight hags! What is’t you do?' The answer — 'A deed without a name' — is the only honest one he gets.",
+   "quote": "midnight hags",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "What does the First Apparition's warning — 'Beware Macduff; beware the Thane of Fife' — accomplish?",
+   "choices": [
+    "It reveals Macduff's invasion date",
+    "It warns Macbeth to flee Scotland",
+    "It is the witches' apology",
+    "It tells Macbeth the one thing he already believes, so that the two prophecies that follow will be believed on its credit: the honest trifle that baits the hook, exactly as Banquo described the method"
+   ],
+   "answer": 3,
+   "explain": "'Macbeth! Macbeth! Macbeth! Beware Macduff.' The true warning is the trap's handle.",
+   "quote": "Beware Macduff;",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "Why is the Second Apparition's 'none of woman born shall harm Macbeth' so effective a deception?",
+   "choices": [
+    "Because it sounds like a universal law and is actually a riddle with one exception: Macbeth hears 'no one,' the audience hears a loophole being filed — the prophecy 'palters with us in a double sense' by grammar",
+    "Macbeth misunderstands the Scots dialect",
+    "The apparition means Banquo's sons",
+    "It refers only to natural death"
+   ],
+   "answer": 0,
+   "explain": "'Be bloody, bold, and resolute... for none of woman born shall harm Macbeth.' The comfort is engineered to be misread.",
+   "quote": "Be bloody, bold, and resolute. Laugh to scorn",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "Why does the Third Apparition's condition — Macbeth shall not be vanquished 'until Great Birnam Wood to high Dunsinane Hill shall come against him' — complete the trap?",
+   "choices": [
+    "The witches are mocking him openly",
+    "Because it converts an impossibility into a sedative: Macbeth reasons 'that will never be; who can impress the forest?' and dismisses the one contingency Malcolm will in fact arrange — the prophecy's absurdity is its camouflage",
+    "Macbeth knows the wood is guarded",
+    "The condition refers to a flood"
+   ],
+   "answer": 1,
+   "explain": "'Macbeth shall never vanquish’d be, until Great Birnam wood to high Dunsinane hill shall come against him.' He leaves the cave insured against the exact event that kills him.",
+   "quote": "Macbeth shall never vanquish’d be, until",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "Why does Macbeth curse the witches when they refuse to answer whether Banquo's issue shall reign?",
+   "choices": [
+    "The cauldron has exploded",
+    "They have demanded payment",
+    "Because the unanswered question is the one that matters to him: crowns for himself are worthless if the dynasty is Banquo's, and his rage ('Let this pernicious hour stand aye accursed') shows the apparitions' comforts have not touched the real wound",
+    "They showed him Fleance alive"
+   ],
+   "answer": 2,
+   "explain": "The show of eight kings that follows — the last with a mirror of more — is the answer given as spectacle instead of words, and it breaks him worse than silence would have.",
+   "quote": "Macbeth shall never vanquish’d be, until",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "What does Macbeth's resolution — 'the very firstlings of my heart shall be the firstlings of my hand' — announce?",
+   "choices": [
+    "That he will write his plans down",
+    "That he will consult Lady Macbeth first",
+    "That his heart condition worsens",
+    "The end of deliberation as policy: thought and act will now be simultaneous ('Time, thou anticipat’st my dread exploits' is his complaint that events outrun him) — the Fife massacre is this doctrine's first application"
+   ],
+   "answer": 3,
+   "explain": "'The very firstlings of my heart shall be the firstlings of my hand.' The soliloquising Macbeth of Act I is abolished by decree.",
+   "quote": "firstlings of my heart",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "Why does the news that Macduff has fled to England trigger the massacre rather than a pursuit?",
+   "choices": [
+    "Because Macduff himself is out of reach, and the new doctrine requires an object within reach: 'The castle of Macduff I will surprise; seize upon Fife; give to the edge o’ the sword his wife, his babes' — the family is murdered as a substitute address for the man",
+    "Macbeth believes the family hides Macduff",
+    "The witches ordered the massacre",
+    "Lady Macduff insulted the queen"
+   ],
+   "answer": 0,
+   "explain": "The decision is taken in the cave's doorway, in one breath — the firstlings doctrine with a body count.",
+   "quote": "anticipat’st my dread",
+   "anchor": "Act IV, Scene I · A dark Cave. In the middle, a Cauldron Boiling",
+   "part": 17
+  },
+  {
+   "q": "Why does Lady Macduff call her husband a traitor — 'His flight was madness'?",
+   "choices": [
+    "Macduff has joined Norway",
+    "Because from inside the abandoned house, flight and treason look identical: 'To leave his wife, to leave his babes, his mansion and his titles in a place from whence himself does fly' — she judges the act by its exposure of them, which the next ten minutes will vindicate",
+    "She has received a false letter",
+    "She wants a divorce"
+   ],
+   "answer": 1,
+   "explain": "Her accusation is wrong about his motives and right about their danger — the scene's tragedy is that both are true.",
+   "quote": "leave his babes",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "What does Ross's discomfort — 'I dare not speak much further; but cruel are the times' — tell us about Scotland now?",
+   "choices": [
+    "Ross is Macbeth's agent",
+    "Ross fears Lady Macduff's temper",
+    "That speech itself has become a casualty: a thane in a friend's hall cannot say what he knows, apologises for his presence, and leaves a woman unprotected because staying is also impossible — the times are cruel in the grammar of every conversation",
+    "Ross has lost his voice"
+   ],
+   "answer": 2,
+   "explain": "'Cruel are the times, when we are traitors and do not know ourselves' in substance — Ross exits apologising, which is the scene's portrait of a country where decency has no safe move.",
+   "quote": "leave his babes",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "Why does Lady Macduff say Macduff 'wants the natural touch' — lacks natural feeling?",
+   "choices": [
+    "Macduff never writes letters",
+    "Macduff dislikes children generally",
+    "She is quoting Macbeth's proclamation",
+    "Because his patriotism is illegible at home: 'He loves us not' is her verdict — a man who loves his country more than his household has, by the household's accounting, a missing organ, and the play lets her accounting stand unanswered"
+   ],
+   "answer": 3,
+   "explain": "'He wants the natural touch' — the phrase will be answered in England, where Macduff's grief proves the touch was there and the leaving was its sacrifice.",
+   "quote": "natural touch",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "What does the boy's wit — his logic about traitors, liars and honest men — accomplish before the murder?",
+   "choices": [
+    "It makes the victim a person at full brightness: the son who reasons that liars and swearers are 'enough to beat the honest men and hang up them' is Scotland's future being extinguished mid-syllogism",
+    "It proves the boy is a genius",
+    "It delays the murderers by an hour",
+    "It reveals the boy knows the plot"
+   ],
+   "answer": 0,
+   "explain": "Shakespeare's cruellest technique: the child is given the scene's best mind so that the audience loses it knowingly.",
+   "quote": "Young fry of treachery",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "Why does the murderer's 'What, you egg! Young fry of treachery!' dehumanise before it kills?",
+   "choices": [
+    "The murderer mistakes the boy for someone else",
+    "Because the language does the tyranny's paperwork: the boy is reclassified as an egg, a fry, a traitor's spawn — categories that can be killed without murder — and the audience hears the administrative voice of the massacre",
+    "The boy is accused of a real crime",
+    "The murderer is mad"
+   ],
+   "answer": 1,
+   "explain": "'What, you egg! Young fry of treachery!' The insult is the regime's dialect: persons become specimens before they become corpses.",
+   "quote": "Young fry of treachery",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "Why does the boy's dying line — 'He has kill’d me, mother: run away, I pray you!' — turn outward to his mother?",
+   "choices": [
+    "He hopes she will fetch Ross",
+    "He is delirious",
+    "Because even dying, the child's instinct is protective: his last information is a warning, spent on her escape — the scene's final proof of the 'natural touch' this family has in abundance and its head was accused of lacking",
+    "He wants her to hide the silver"
+   ],
+   "answer": 2,
+   "explain": "'He has kill’d me, mother: run away, I pray you!' The line is unbearable because it is practical: a child spending his last breath on logistics for his mother.",
+   "quote": "Run away, I pray you",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "What does Lady Macduff's earlier paradox — 'I am in this earthly world, where to do harm is often laudable, to do good sometime accounted dangerous folly' — predict?",
+   "choices": [
+    "That she will betray Macduff",
+    "That Ross will be executed",
+    "That she plans to flee to England",
+    "Her own end: she has done no harm and much good, and the world she describes arrives at her door within the scene — her philosophy is her prophecy, and she knows it even as she jokes with her son"
+   ],
+   "answer": 3,
+   "explain": "The line is the scene's thesis spoken by its victim: under Macbeth, the moral exchange rate has inverted, exactly as the witches promised the air would be.",
+   "quote": "dangerous folly",
+   "anchor": "Act IV, Scene II · Fife. A Room in Macduff’s Castle",
+   "part": 18
+  },
+  {
+   "q": "Why does Malcolm pretend to be a monster of lust and avarice — 'black Macbeth will seem as pure as snow' beside him?",
+   "choices": [
+    "Because he has been burned by Scotland's fair faces: he tests whether Macduff wants a king or merely an anti-Macbeth, and only a man who rejects a worse tyrant can be trusted with an army",
+    "Malcolm is truly vicious and confessing",
+    "Macduff has asked about Malcolm's habits",
+    "It is a Scottish ritual of humility"
+   ],
+   "answer": 0,
+   "explain": "'Black Macbeth will seem as pure as snow' — the self-portrait is a forgery painted to see if Macduff will buy it, and Macduff's horror is the authentication Malcolm needs.",
+   "quote": "pure as snow",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does Macduff's despairing cry — 'O Scotland, Scotland!' — convince Malcolm more than any loyalty oath?",
+   "choices": [
+    "Macduff has a loud voice",
+    "Because it proves Macduff's allegiance is to the country, not to a candidate: a man who grieves that no fit king exists ('Fit to govern? No, not to live') cannot be a fortune-hunter shopping for a patron",
+    "Malcolm is homesick",
+    "Macduff offers money"
+   ],
+   "answer": 1,
+   "explain": "'Fit to govern? No, not to live!' Macduff condemns the man he came to recruit — the most expensive honesty in the play, and Malcolm pays for it with the truth.",
+   "quote": "pure as snow",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "What does Malcolm's retraction — 'I put myself to thy direction' — reveal about the test's design?",
+   "choices": [
+    "Malcolm changes his mind suddenly",
+    "Macduff has threatened him",
+    "That it was a controlled experiment with a pre-set trigger: Malcolm unsays every vice the moment Macduff chooses Scotland over him — 'I am young, but something you may deserve of him through me' was bait from the first line",
+    "Edward has ordered the alliance"
+   ],
+   "answer": 2,
+   "explain": "'I put myself to thy direction' — the prince who could not be read (his father's lesson) has learned to read others by forgery.",
+   "quote": "pure as snow",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does the scene pause for the King's Evil — Edward curing scrofula by touch?",
+   "choices": [
+    "Edward will join the invasion",
+    "Malcolm is ill",
+    "The doctor is Macduff's brother",
+    "Because it exhibits the alternative theory of kingship: a king whose touch heals, who 'solicits heaven' and leaves 'the healing benediction' to his heirs — set beside a king whose touch is the knife, the saint-king is the scene's measuring instrument"
+   ],
+   "answer": 3,
+   "explain": "The miracle-working king is never shown onstage — he exists as a report, like everything true in this play, and his unseen holiness indicts the visible tyrant.",
+   "quote": "pure as snow",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does Ross delay the news — 'Your castle is surpris’d; your wife and babes savagely slaughter’d' — behind generalities about Scotland?",
+   "choices": [
+    "Because the news is unspeakable at conversational speed: Ross circles it ('Let not your ears despise my tongue for ever') while Macduff's questions narrow the circle — the delay is mercy failing in real time",
+    "Ross is unsure of the facts",
+    "Ross fears Macduff will kill him",
+    "Ross hopes Malcolm will leave"
+   ],
+   "answer": 0,
+   "explain": "'Your castle is surpris’d; your wife and babes savagely slaughter’d.' When it comes, it comes in one sentence, as such news must.",
+   "quote": "Savagely slaughter’d",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does Macduff repeat 'All my pretty ones? Did you say all? O hell-kite! All?'?",
+   "choices": [
+    "He did not hear Ross clearly",
+    "Because the mind refuses the plural: he bargains with the sentence word by word — wife, children, 'all my pretty chickens and their dam at one fell swoop' — repetition is grief's attempt to find a smaller number hidden in the news",
+    "He hopes some children were fostered out",
+    "He is counting his household staff"
+   ],
+   "answer": 1,
+   "explain": "'All my pretty ones?' The question is asked three ways and answered once; the scene's rhythm is a man striking a wall.",
+   "quote": "Savagely slaughter’d",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "What does 'He has no children' mean, spoken of Macbeth?",
+   "choices": [
+    "Macbeth's children have died of plague",
+    "Macduff believes Lady Macbeth is barren by curse",
+    "That revenge has no symmetrical object: Macduff cannot make Macbeth feel this, because there are no little Macbeths to murder — the line is grief discovering that justice, in kind, is impossible, and settling for the man himself",
+    "It is a taunt about the succession only"
+   ],
+   "answer": 2,
+   "explain": "'He has no children.' Four words that close the revenge account and open the duel: only Macbeth's own life can pay.",
+   "quote": "He has no children.—All my pretty ones?",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does Malcolm urge 'Dispute it like a man', and Macduff answer 'I shall do so; but I must also feel it as a man'?",
+   "choices": [
+    "Macduff is refusing to fight",
+    "Malcolm doubts Macduff's courage",
+    "Macduff wants to weep publicly",
+    "Because the play's two masculinities meet: Malcolm's (action as cure) and Macduff's (feeling as the price of action) — Macduff's correction is the play's mature verdict, from the man who will do the deed Malcolm prescribes"
+   ],
+   "answer": 3,
+   "explain": "'But I must also feel it as a man' — the line redeems tears in a play where Lady Macbeth called them unsexing.",
+   "quote": "feel it as a man",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "What does Malcolm's prescription — 'Be this the whetstone of your sword: let grief convert to anger' — do with Macduff's grief?",
+   "choices": [
+    "It forges it: grief is the blade, anger the edge, and the metaphor gives Macduff's mourning a military use without denying it — the whetstone does not abolish the steel's nature, it sharpens it",
+    "It orders Macduff to forget",
+    "It is a spell against sorrow",
+    "It postpones the invasion"
+   ],
+   "answer": 0,
+   "explain": "'Be this the whetstone of your sword' — Malcolm, taught by the test, now speaks to Macduff's feeling as material, not weakness.",
+   "quote": "whetstone of your sword",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does Macduff's vow — 'Within my sword’s length set him; if he ’scape, Heaven forgive him too!' — close the scene's account?",
+   "choices": [
+    "Macduff is forgiving Macbeth",
+    "Because it converts the embassy into a duel appointment: Macduff asks heaven for nothing but proximity, and forgives heaven in advance if the tyrant escapes — the humility and the certainty together make him the play's appointed instrument",
+    "Macduff doubts his sword arm",
+    "He expects Macbeth to flee to Norway"
+   ],
+   "answer": 1,
+   "explain": "'If he ’scape, Heaven forgive him too!' — the line's piety is real, and so is its confidence that he will not escape.",
+   "quote": "Heaven forgive him too",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does Macduff cry 'Bleed, bleed, poor country!' before the news arrives?",
+   "choices": [
+    "He has been wounded in a duel",
+    "He is reciting a ballad",
+    "Because his patriotism is already at grief pitch: Scotland 'weeps, it bleeds; and each new day a gash is added to her wounds' — the personal news, when it comes, lands on a man already mourning a nation, and the two griefs fuse into one resolve",
+    "He knows the news already"
+   ],
+   "answer": 2,
+   "explain": "'Bleed, bleed, poor country!' The apostrophe makes Scotland a body — the body Macbeth has been unseaming since Act I.",
+   "quote": "Bleed, bleed, poor country!",
+   "anchor": "Act IV, Scene III · England. Before the King’s Palace",
+   "part": 19
+  },
+  {
+   "q": "Why does the Gentlewoman refuse to report what Lady Macbeth has said in her sleep?",
+   "choices": [
+    "She has forgotten the words",
+    "She is loyal to Macbeth personally",
+    "She fears the Doctor is deaf",
+    "Because the words are treason and murder confessed without a witness she trusts: 'I will not report them, having no witness to confirm my speech' — even the queen's confession needs corroboration in a Scotland where speech kills"
+   ],
+   "answer": 3,
+   "explain": "Her refusal is the scene's first symptom: the castle's servants now practise the caution Lennox practised at court.",
+   "quote": "light by her continually",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does Lady Macbeth keep 'light by her continually' — ''tis her command'?",
+   "choices": [
+    "Because the woman who prayed for thick night now cannot bear darkness: the command for constant light is the prayer's answer reversed — she has seen what the dark contained and will not be alone with it",
+    "The castle is under siege preparations",
+    "She fears assassins in the dark",
+    "A religious festival requires candles"
+   ],
+   "answer": 0,
+   "explain": "'She has light by her continually; ’tis her command.' The invocation of Act I is inverted: night, once her ally, is now her haunting.",
+   "quote": "light by her continually",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "What is Lady Macbeth doing when she cries 'Out, damned spot! Out, I say!'?",
+   "choices": [
+    "Removing a real ink stain",
+    "Washing her hands of a bloodstain that exists only in her conscience: the gesture she performs nightly is the 'little water' speech acted out as damnation — the spot is Duncan's blood, and it will not come out because it is not on her hands but in her mind",
+    "Practising a court dance",
+    "Washing off poison"
+   ],
+   "answer": 1,
+   "explain": "'Out, damned spot! Out, I say!' The play's most famous stage direction is a woman scrubbing at her own soul in public, asleep.",
+   "quote": "Out, damned spot! out, I say!",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does she ask 'Who would have thought the old man to have had so much blood in him?'",
+   "choices": [
+    "She is remembering a hunt",
+    "She means Macbeth's wounds",
+    "Because the sleeping mind keeps the murder's true ledger: Duncan's blood, which her waking self priced at 'a little water,' is measured in sleep by volume — and the volume is inexhaustible",
+    "She is quoting the Porter"
+   ],
+   "answer": 2,
+   "explain": "The line's wonder is a child's and a murderer's at once: the old man's blood has become an ocean — Neptune's ocean, her husband's measure, now hers.",
+   "quote": "the old man to have had so much blood in him",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "What does 'The Thane of Fife had a wife: where is she now?' reveal about her knowledge?",
+   "choices": [
+    "She ordered the Fife murders herself",
+    "She is confusing Lady Macduff with herself",
+    "She fears her own death",
+    "That Macbeth has told her, or she has learned, of the Fife massacre — a crime she had no part in planning has entered her conscience's inventory, which means the marriage's secrets now pool in her sleep regardless of their source"
+   ],
+   "answer": 3,
+   "explain": "'The Thane of Fife had a wife: where is she now?' The question form is a child's; the knowledge is a tyrant's accomplice's.",
+   "quote": "Thane of Fife had a wife",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does 'All the perfumes of Arabia will not sweeten this little hand' answer Act II exactly?",
+   "choices": [
+    "Because it is the same speaker revising her own text: 'a little water clears us of this deed' has become, in sleep, an Arabia of perfume insufficient for one little hand — the play's most exact self-refutation, delivered by the refuted",
+    "She has developed an allergy",
+    "The castle soap is poor",
+    "She is bargaining with the Doctor"
+   ],
+   "answer": 0,
+   "explain": "'All the perfumes of Arabia will not sweeten this little hand.' The diminutive 'little' — the hand of a woman — against the subcontinent of perfume: the arithmetic of guilt again, now correct.",
+   "quote": "perfumes of Arabia",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does she say 'What’s done cannot be undone' — reversing her own 'What’s done is done'?",
+   "choices": [
+    "She is quoting Macbeth",
+    "Because sleep has audited the slogan: what she told Macbeth in daylight ('what's done is done') was management; the sleeping version is metaphysics — the deed is permanent, and the hand-washing is its liturgy",
+    "She has changed her politics",
+    "She means the laundry"
+   ],
+   "answer": 1,
+   "explain": "'What’s done cannot be undone. To bed, to bed, to bed.' The scene's saddest line is a correction issued by the unconscious against the will.",
+   "quote": "What’s done cannot be undone.",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "What does the Doctor's verdict — 'More needs she the divine than the physician' — concede?",
+   "choices": [
+    "The Doctor is a priest in disguise",
+    "He wants a larger fee",
+    "That medicine has reached its border: her disease is 'beyond my practice,' a trouble of the soul whose physician is God — the professional's honesty frames the queen's damnation as a diagnosis",
+    "He fears Macbeth will blame him"
+   ],
+   "answer": 2,
+   "explain": "'More needs she the divine than the physician.' The Doctor exits the case and the play's theology enters it.",
+   "quote": "divine than the physician",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does the Doctor say 'Unnatural deeds do breed unnatural troubles'?",
+   "choices": [
+    "He is blaming the witches' herbs",
+    "He means her diet",
+    "He is speaking of Macbeth's illness",
+    "Because it is the case history in one line: the unnatural deed (a wife unsexed, a guest-king murdered) has bred the unnatural trouble (a queen walking and washing in sleep) — nature's bookkeeping balances, in this play, always"
+   ],
+   "answer": 3,
+   "explain": "'Unnatural deeds do breed unnatural troubles: infected minds to their deaf pillows will discharge their secrets.' The Doctor is the play's last honest professional.",
+   "quote": "breed unnatural troubles",
+   "anchor": "Act V, Scene I · Dunsinane. A Room in the Castle",
+   "part": 20
+  },
+  {
+   "q": "Why do the thanes say Macbeth's commands are obeyed 'only in command, nothing in love'?",
+   "choices": [
+    "Because the tyranny has consumed its own legitimacy: 'Those he commands move only in command, nothing in love' — Angus's formula describes an army that will evaporate at the first shock, which is what armies of obligation do",
+    "The soldiers are unpaid",
+    "Macbeth speaks a foreign dialect",
+    "The thanes are exaggerating for Malcolm"
+   ],
+   "answer": 0,
+   "explain": "'Those he commands move only in command, nothing in love.' The sentence is a desertion forecast.",
+   "quote": "Nothing in love",
+   "anchor": "Act V, Scene II · The Country near Dunsinane",
+   "part": 21
+  },
+  {
+   "q": "What does Angus's image — Macbeth's title hangs 'like a giant's robe upon a dwarfish thief' — complete?",
+   "choices": [
+    "That Macbeth has lost weight",
+    "The borrowed-robes metaphor begun on the heath: the Cawdor robe felt borrowed; the crown robe is grotesque — a stolen garment on a shrunken wearer, measuring how much smaller the man has become inside the office",
+    "That the crown is literally too large",
+    "That a dwarf serves in the castle"
+   ],
+   "answer": 1,
+   "explain": "'Like a giant’s robe upon a dwarfish thief' — the play's clothing imagery delivers its verdict: the title is Duncan's size, the thief is not.",
+   "quote": "dwarfish thief",
+   "anchor": "Act V, Scene II · The Country near Dunsinane",
+   "part": 21
+  },
+  {
+   "q": "Why does Lennox say the army marches 'to dew the sovereign flower and drown the weeds'?",
+   "choices": [
+    "The army carries water supplies",
+    "A drought afflicts Scotland",
+    "Because the invasion is being framed as gardening — Malcolm the flower, Macbeth's party the weeds — Duncan's horticultural kingship returns as a war aim, with the thanes as its gardeners",
+    "The metaphor refers to a river crossing"
+   ],
+   "answer": 2,
+   "explain": "The image reverses Macbeth's reign of scorched snakes and blood: the remedy imagines Scotland as a garden again, watered and weeded.",
+   "quote": "Nothing in love",
+   "anchor": "Act V, Scene II · The Country near Dunsinane",
+   "part": 21
+  },
+  {
+   "q": "Why is the English army's approach reported through Scottish thanes defecting to it?",
+   "choices": [
+    "The thanes fear Dunsinane's walls",
+    "The English pay better wages",
+    "The thanes are lost",
+    "Because the invasion must be a restoration, not a conquest, for the play's politics to heal: the thanes' march to Birnam is Scotland joining its own deliverance — the army that arrives is half Scottish by allegiance already"
+   ],
+   "answer": 3,
+   "explain": "Every thane in the scene is walking away from Macbeth toward Malcolm: the scene is a migration, and the tyrant's isolation is measured in departures.",
+   "quote": "dwarfish thief",
+   "anchor": "Act V, Scene II · The Country near Dunsinane",
+   "part": 21
+  },
+  {
+   "q": "What does Caithness's report — Macbeth 'cannot buckle his distemper’d cause within the belt of rule' — add?",
+   "choices": [
+    "Another clothing measure of the same failure: the cause is a swollen body, rule a belt that will not close — Macbeth's government no longer fits inside government, and his fury is the straining of the seams",
+    "Macbeth is ill with a fever",
+    "The castle stores are short",
+    "Caithness means the siege literally"
+   ],
+   "answer": 0,
+   "explain": "Belt, robe, title: the scene's images all tailor the same verdict — the usurper has outgrown nothing but his welcome.",
+   "quote": "Nothing in love",
+   "anchor": "Act V, Scene II · The Country near Dunsinane",
+   "part": 21
+  },
+  {
+   "q": "Why does the scene end with the march — 'March we on, to give obedience where ’tis truly owed'?",
+   "choices": [
+    "The thanes are mutinying for pay",
+    "Because obedience itself is being repatriated: the thanes define their march as the return of a duty to its rightful address — the play's political vocabulary (owe, obedience, love) is being repossessed from the tyrant",
+    "They are going to a wedding",
+    "They march to arrest Ross"
+   ],
+   "answer": 1,
+   "explain": "The line closes the scene like a door: Scotland's obedience has changed houses, and Macbeth will learn of it from a messenger, alone.",
+   "quote": "dwarfish thief",
+   "anchor": "Act V, Scene II · The Country near Dunsinane",
+   "part": 21
+  },
+  {
+   "q": "Why does Macbeth say 'Bring me no more reports; let them fly all'?",
+   "choices": [
+    "He has gone deaf",
+    "The messengers are lying for Malcolm",
+    "Because the desertions have begun and he has decided on his epistemology: 'Till Birnam Wood remove to Dunsinane, I cannot taint with fear' — the prophecy is now his only intelligence service, and it reports what he wants",
+    "He is preparing to flee"
+   ],
+   "answer": 2,
+   "explain": "'Bring me no more reports' — the tyrant stops his ears with a prophecy, as he once stopped his conscience with one.",
+   "quote": "death and bane",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "What does his treatment of Seyton and the servant ('Thou lily-liver’d boy!') show?",
+   "choices": [
+    "The servant has stolen armour",
+    "Seyton is Malcolm's spy",
+    "Macbeth is drunk",
+    "That the court's interior is now a tyranny in miniature: Macbeth reads a frightened face as treason ('cream-fac’d loon') and answers fear with contempt — the king who was loved by his men now governs by insult"
+   ],
+   "answer": 3,
+   "explain": "The abuse is diagnostic: a ruler who cannot distinguish a pale face from a false one has lost the art Duncan confessed he never had — reading faces — in its cruel form.",
+   "quote": "death and bane",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "Why does Macbeth demand his armour early — 'I’ll fight till from my bones my flesh be hack’d'?",
+   "choices": [
+    "Because armour is his remaining identity: the soldier's body is the one self the prophecies cannot argue with, and dressing for battle is his way of dressing for the only future he can still imagine",
+    "He expects an attack at noon",
+    "The armour needs repair",
+    "He is cold"
+   ],
+   "answer": 0,
+   "explain": "Seyton's '’Tis not needed yet' is the voice of a world that still has schedules; Macbeth's insistence abolishes them — he will live in armour until he dies in it.",
+   "quote": "death and bane",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "Why does he turn on the Doctor — 'Throw physic to the dogs; I’ll none of it'?",
+   "choices": [
+    "The Doctor has poisoned a servant",
+    "Because the Doctor cannot cure the patient Macbeth actually cares about — his wife — nor purge Scotland of the English: medicine's limits are read as medicine's treason, and the king prescribes for the country ('cast the water of my land, find her disease') what he cannot perform on it",
+    "Macbeth prefers the witches' medicine",
+    "The Doctor is English"
+   ],
+   "answer": 1,
+   "explain": "'Throw physic to the dogs; I’ll none of it.' The line's contempt is despair wearing a crown.",
+   "quote": "physic to the dogs",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "What does 'Canst thou not minister to a mind diseas’d?' reveal about Macbeth's understanding of his wife?",
+   "choices": [
+    "Macbeth thinks she has a fever",
+    "He blames the witches' potion",
+    "That he knows exactly what her illness is — a mind diseased, a memory with a rooted sorrow — because it is his own: the question is a confession disguised as a consultation, and the Doctor's answer ('Therein the patient must minister to himself') is addressed to both patients",
+    "He hopes for a sleeping draught"
+   ],
+   "answer": 2,
+   "explain": "'Canst thou not minister to a mind diseas’d, pluck from the memory a rooted sorrow?' The king describes his own case in his wife's name.",
+   "quote": "mind diseas’d",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "Why does the Doctor's answer — 'Therein the patient must minister to himself' — close the door?",
+   "choices": [
+    "The Doctor is refusing out of fear",
+    "Self-medication is illegal",
+    "The Doctor means physical exercise",
+    "Because it assigns the cure to the one physician neither Macbeth will consult: the self, through confession — the remedy exists, is named in the tyrant's hearing, and is impossible for him, which is the tragedy's whole theology in a consultation"
+   ],
+   "answer": 3,
+   "explain": "'Therein the patient must minister to himself.' Macbeth turns from the sentence to his armour — the play's saddest change of subject.",
+   "quote": "minister to himself",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "What does Macbeth's boast — 'I will not be afraid of death and bane, till Birnam Forest come to Dunsinane' — rest on?",
+   "choices": [
+    "A single clause of a manufactured prophecy, repeated as a charm: the line's confidence is borrowed entirely from the apparition, and the audience, who have seen Malcolm's orders about boughs, hear the charm expiring as he speaks it",
+    "His scouts report the wood is still",
+    "He has burned the forest road",
+    "He trusts Dunsinane's walls absolutely"
+   ],
+   "answer": 0,
+   "explain": "'I will not be afraid of death and bane, till Birnam Forest come to Dunsinane.' The condition he treats as impossible is, at that moment, being prepared with axes.",
+   "quote": "death and bane",
+   "anchor": "Act V, Scene III · Dunsinane. A Room in the Castle",
+   "part": 22
+  },
+  {
+   "q": "Why does Malcolm order 'Let every soldier hew him down a bough and bear’t before him'?",
+   "choices": [
+    "To build siege ladders",
+    "To hide his numbers — 'thereby shall we shadow the numbers of our host and make discovery err' — a piece of generalship that, unknown to him, also fulfils the prophecy Macbeth is trusting his life to",
+    "To honour a Scottish custom",
+    "To keep the sun off the march"
+   ],
+   "answer": 1,
+   "explain": "'Let every soldier hew him down a bough and bear’t before him.' The most consequential gardening order in literature.",
+   "quote": "hew him down a bough",
+   "anchor": "Act V, Scene IV · Country near Dunsinane: a Wood in view",
+   "part": 23
+  },
+  {
+   "q": "Why does Siward call Macbeth 'the confident tyrant'?",
+   "choices": [
+    "Macbeth has sent a boastful letter",
+    "Siward admires Macbeth's courage",
+    "Because confidence is now the tyrant's defining oddity: holed in Dunsinane, trusting walls and a prophecy, he 'will endure our setting down before’t' — Siward's adjective is a professional's puzzlement at an amateur's faith",
+    "Macbeth has more men"
+   ],
+   "answer": 2,
+   "explain": "'We learn no other but the confident tyrant keeps still in Dunsinane.' The confidence is the trap Hecate built, working on schedule.",
+   "quote": "confident tyrant",
+   "anchor": "Act V, Scene IV · Country near Dunsinane: a Wood in view",
+   "part": 23
+  },
+  {
+   "q": "What does Macduff's 'Let our just censures attend the true event' counsel?",
+   "choices": [
+    "That the soldiers should pray",
+    "That Macbeth should be tried first",
+    "That the battle is already lost",
+    "Discipline of judgement: soldiers should let the outcome do the accusing — 'industrious soldiership' over speculation — the avenger of Fife speaks like a staff officer, keeping his grief in its sheath until the appointed hour"
+   ],
+   "answer": 3,
+   "explain": "'Let our just censures attend the true event.' Macduff's restraint here is what makes his later 'Turn, hell-hound, turn!' an execution, not a brawl.",
+   "quote": "just censures",
+   "anchor": "Act V, Scene IV · Country near Dunsinane: a Wood in view",
+   "part": 23
+  },
+  {
+   "q": "Why does Malcolm say the time approaches 'that will with due decision make us know what we shall say we have and what we owe'?",
+   "choices": [
+    "Because the battle is an audit: Scotland's accounts — who has what, who owes what, whose title is real — will be settled by the day's decision, and Malcolm speaks of war in the language of a ledger being closed",
+    "Malcolm is worried about army pay",
+    "A tax assessment is due",
+    "He is quoting Edward's letter"
+   ],
+   "answer": 0,
+   "explain": "The accounting metaphor suits the heir: Duncan's son will restore a kingdom where owing and having are knowable again — the opposite of Macbeth's Scotland of forged reports.",
+   "quote": "just censures",
+   "anchor": "Act V, Scene IV · Country near Dunsinane: a Wood in view",
+   "part": 23
+  },
+  {
+   "q": "Why is this scene — an army cutting branches — given its own place in the act?",
+   "choices": [
+    "To allow the castle set to be built",
+    "Because the audience must watch the prophecy being fulfilled by accident: no one in the scene knows about Birnam Wood's role, and the ordinariness of the order (camouflage, standard practice) is the tragedy's point — fate fulfils itself through logistics",
+    "To introduce Siward's son",
+    "To show the army's size"
+   ],
+   "answer": 1,
+   "explain": "The scene is fate at work in work clothes: a thousand axes, no thunder, and a prophecy coming true.",
+   "quote": "hew him down a bough",
+   "anchor": "Act V, Scene IV · Country near Dunsinane: a Wood in view",
+   "part": 23
+  },
+  {
+   "q": "What does Siward's 'Thoughts speculative their unsure hopes relate, but certain issue strokes must arbitrate' add?",
+   "choices": [
+    "Siward doubts the plan",
+    "Siward is reciting a drill manual",
+    "The veteran's philosophy: speculation is cheap and hopes are unsure; strokes arbitrate — the old soldier's couplet is the scene's ground bass beneath Malcolm's strategy and Macduff's patience",
+    "Siward wants single combat"
+   ],
+   "answer": 2,
+   "explain": "Siward will lose his son within the hour and receive the news with this same philosophy — the couplet is his character in advance.",
+   "quote": "confident tyrant",
+   "anchor": "Act V, Scene IV · Country near Dunsinane: a Wood in view",
+   "part": 23
+  },
+  {
+   "q": "Why does Macbeth say 'I have almost forgot the taste of fears'?",
+   "choices": [
+    "He has taken a potion",
+    "He is deaf from the siege",
+    "He never feared anything",
+    "Because horror has been his diet too long: 'I have supped full with horrors; direness, familiar to my slaughterous thoughts, cannot once start me' — the cry that would once have made his heart knock now only makes him ask what it was"
+   ],
+   "answer": 3,
+   "explain": "'I have almost forgot the taste of fears.' The line is a palate ruined by its own cuisine.",
+   "quote": "taste of fears",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "What does 'She should have died hereafter; there would have been a time for such a word' mean?",
+   "choices": [
+    "That his wife's death has arrived at an inconvenient hour for grief: she would have died sometime — hereafter there might have been leisure to mourn — but now there is a battle, and the word 'dead' must wait its turn behind the war",
+    "Macbeth expected her to live longer",
+    "He believes the report is false",
+    "He is angry at Seyton's timing only"
+   ],
+   "answer": 0,
+   "explain": "'She should have died hereafter.' The flattest great line in the play: a husband scheduling his widowhood around a siege.",
+   "quote": "She should have died hereafter.",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "Why does the 'Tomorrow, and tomorrow, and tomorrow' speech follow the queen's death immediately?",
+   "choices": [
+    "Macbeth is reciting a charm",
+    "Because her death removes the last content from his days: time, emptied of the partner who filled it, becomes a syllable repeated — 'creeps in this petty pace from day to day, to the last syllable of recorded time' — the speech is grief with the grief burned out of it",
+    "He has received Malcolm's terms",
+    "He is addressing the soldiers"
+   ],
+   "answer": 1,
+   "explain": "'Tomorrow, and tomorrow, and tomorrow, creeps in this petty pace from day to day.' The most famous speech in the play is a man reading his own calendar after the last appointment has been cancelled.",
+   "quote": "Tomorrow, and tomorrow, and tomorrow,",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "What does 'Out, out, brief candle!' refer to?",
+   "choices": [
+    "A torch in the hall has failed",
+    "The signal fire for the army",
+    "Life itself, apostrophised as a candle to be snuffed: the image answers Lady Macbeth's light-by-her-continually — the play's lights go out one by one, and this is the moment the husband orders the last one extinguished in words",
+    "His wife's bedside candle"
+   ],
+   "answer": 2,
+   "explain": "'Out, out, brief candle!' — the echo of 'Out, damned spot' is deliberate in effect: husband and wife end speaking the same imperative to things that will not obey.",
+   "quote": "The way to dusty death. Out, out, brief candle!",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "Why does Macbeth call life 'a walking shadow; a poor player that struts and frets his hour upon the stage'?",
+   "choices": [
+    "He is mocking Malcolm's acting",
+    "He refers to a court entertainment",
+    "He believes he is dreaming",
+    "Because the theatre metaphor is the final audit: a shadow (insubstantial), a player (pretending), an hour (brief), and then 'no more' — the man who acted king, mourner, host and friend concludes that acting is all there ever was"
+   ],
+   "answer": 3,
+   "explain": "'Life’s but a walking shadow; a poor player.' The speech's nihilism is total because it is autobiographical.",
+   "quote": "Life’s but a walking shadow; a poor player,",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "What does the speech's last phrase — 'a tale told by an idiot, full of sound and fury, signifying nothing' — do to the play we have watched?",
+   "choices": [
+    "It offers the anti-interpretation the play itself refutes: the tale we have seen signified everything — conscience, ambition, love curdled — and the speech's power is that of a man whose own story has ceased to signify to him",
+    "It is Shakespeare's apology for the play",
+    "It refers to the witches' tales",
+    "It describes the messenger's report"
+   ],
+   "answer": 0,
+   "explain": "The audience is trusted to disagree: 'signifying nothing' is Macbeth's epitaph for himself, not the play's for him.",
+   "quote": "Life’s but a walking shadow; a poor player,",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "Why does Macbeth greet the news of Birnam Wood moving with 'Arm, arm, and out!' and 'Blow, wind! come, wrack!'?",
+   "choices": [
+    "He believes he can still win",
+    "Because the prophecy's collapse releases him into the soldier's element: 'At least we’ll die with harness on our back' — certainty of doom is almost a relief after years of signs, and he chooses the storm he once prayed would hide him, now as a funeral escort",
+    "He plans to burn the wood",
+    "He wants to flee in the confusion"
+   ],
+   "answer": 1,
+   "explain": "'Blow, wind! come, wrack! At least we’ll die with harness on our back.' The harness line is the tragedy's last honourable sentence from him.",
+   "quote": "harness on our back",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "Why does Macbeth first order 'Hang out our banners on the outward walls'?",
+   "choices": [
+    "To signal surrender terms",
+    "To dry the banners after rain",
+    "Because defiance is the castle's heraldry and his own: the banners are a message to the besiegers and to himself — 'Our castle’s strength will laugh a siege to scorn' — spoken in the hour before the wood moves",
+    "To honour his wife's death"
+   ],
+   "answer": 2,
+   "explain": "'Hang out our banners on the outward walls.' The gesture is magnificent and obsolete, like everything Macbeth does in this act.",
+   "quote": "Hang out our banners",
+   "anchor": "Act V, Scene V · Dunsinane. Within the castle",
+   "part": 24
+  },
+  {
+   "q": "Why does Malcolm order 'Your leafy screens throw down, and show like those you are'?",
+   "choices": [
+    "The branches are too heavy",
+    "The soldiers are tangled in boughs",
+    "It is a signal to Siward's wing",
+    "Because the camouflage has done its work: the army that approached as a forest now resumes its own shape at trumpet range — the prophecy fulfilled, the disguise is discarded in a sentence"
+   ],
+   "answer": 3,
+   "explain": "'Now near enough: your leafy screens throw down, and show like those you are.' The wood stops walking and becomes an army again.",
+   "quote": "leafy screens throw down",
+   "anchor": "Act V, Scene VI · The same. A Plain before the Castle",
+   "part": 25
+  },
+  {
+   "q": "What does Malcolm's 'Make all our trumpets speak; give them all breath, those clamorous harbingers of blood and death' announce?",
+   "choices": [
+    "The formal opening of the reckoning: trumpets as 'harbingers' — the battle is introduced like a person of rank, blood and death its titles — Malcolm's rhetoric has his father's ceremonial confidence in a just cause",
+    "A signal to the castle to surrender",
+    "A salute to Siward",
+    "The start of a parade"
+   ],
+   "answer": 0,
+   "explain": "'Those clamorous harbingers of blood and death.' The line promises the castle exactly what is coming, in heraldic form.",
+   "quote": "clamorous harbingers",
+   "anchor": "Act V, Scene VI · The same. A Plain before the Castle",
+   "part": 25
+  },
+  {
+   "q": "Why does Malcolm assign the first battle to Siward and his son — 'You, worthy uncle, shall, with my cousin, your right noble son, lead our first battle'?",
+   "choices": [
+    "Malcolm fears the first assault",
+    "Because honour is being distributed by the restored order's rules: the veteran English ally takes the place of danger and dignity, and young Siward's death there will be the price the restoration pays in its first hour",
+    "Siward has demanded it by contract",
+    "The Scots refuse to fight first"
+   ],
+   "answer": 1,
+   "explain": "The assignment is Duncan's court functioning again — honour apportioned by a king who knows names and worth — in the middle of a battlefield.",
+   "quote": "leafy screens throw down",
+   "anchor": "Act V, Scene VI · The same. A Plain before the Castle",
+   "part": 25
+  },
+  {
+   "q": "What does Macduff's part in the disposition — he and Malcolm will 'do all that is left for us to do, according to our order' — conceal?",
+   "choices": [
+    "Macduff plans to desert",
+    "Macduff will guard the baggage",
+    "His private appointment: the order of battle assigns him a sector, but his war has one addressee — the scene's calm dispositions are the frame around a man walking toward a single door in the castle",
+    "Macduff is ill"
+   ],
+   "answer": 2,
+   "explain": "The staff language ('according to our order') is the last bureaucratic sentence spoken over Macduff's grief before it becomes 'Turn, hell-hound, turn!'",
+   "quote": "clamorous harbingers",
+   "anchor": "Act V, Scene VI · The same. A Plain before the Castle",
+   "part": 25
+  },
+  {
+   "q": "Why is the scene so brief — a disposition and a trumpet flourish?",
+   "choices": [
+    "The scene was cut by censors",
+    "Malcolm has few lines in the play",
+    "It is an interval for re-costuming",
+    "Because Act V is now moving at the speed of the events it has spent four acts preparing: the play's remaining business is not talk but settlement, and the scene's brevity is the sound of the account closing"
+   ],
+   "answer": 3,
+   "explain": "Twenty lines and the trumpets: the play has finished explaining itself and begun executing itself.",
+   "quote": "leafy screens throw down",
+   "anchor": "Act V, Scene VI · The same. A Plain before the Castle",
+   "part": 25
+  },
+  {
+   "q": "What does the stage direction implicit in the scene — the army revealing itself — do to Macbeth inside the castle?",
+   "choices": [
+    "It shows him the prophecy's fine print made visible: a wood that walks, an army that was a forest — the sight is aimed at one spectator on the walls, and Malcolm, without knowing the prophecy, has staged it for him",
+    "Macbeth cannot see the plain",
+    "The revelation is for Banquo's ghost",
+    "It signals the navy"
+   ],
+   "answer": 0,
+   "explain": "The leafy screens were for Macbeth all along: the apparition's loophole, produced as theatre.",
+   "quote": "clamorous harbingers",
+   "anchor": "Act V, Scene VI · The same. A Plain before the Castle",
+   "part": 25
+  },
+  {
+   "q": "Why does Macbeth say 'They have tied me to a stake; I cannot fly, but bear-like I must fight the course'?",
+   "choices": [
+    "He is literally chained",
+    "Because the bear-baiting image is his last self-portrait: a baited bear fights because it cannot flee, surrounded by dogs — the king's final metaphor for himself is an animal at a spectacle, and he embraces it because fighting is the only verb left",
+    "He refers to a wound in his leg",
+    "He is quoting Siward's taunt"
+   ],
+   "answer": 1,
+   "explain": "'They have tied me to a stake. I cannot fly, but bear-like I must fight the course.' The baited bear is the usurper's coat of arms at last.",
+   "quote": "They have tied me to a stake. I cannot fly,",
+   "anchor": "Act V, Scene VII · The same. Another part of the Plain",
+   "part": 26
+  },
+  {
+   "q": "Why does young Siward ask Macbeth's name — 'Thou’lt be afraid to hear it' / 'No; though thou call’st thyself a hotter name than any is in hell'?",
+   "choices": [
+    "Siward hopes to negotiate",
+    "The boy mistakes Macbeth for a captain",
+    "Because the boy's courage is formal: he will fight the devil's namesake and calls him 'abhorred tyrant' to his face — the restoration's youngest soldier pays for the army's manners with his life",
+    "He wants to report the name to Malcolm"
+   ],
+   "answer": 2,
+   "explain": "'Thou liest, abhorred tyrant. With my sword I’ll prove the lie thou speak’st.' The boy's chivalry is real, and it is not enough, which is the scene's point.",
+   "quote": "Thou liest, abhorred tyrant. With my sword",
+   "anchor": "Act V, Scene VII · The same. Another part of the Plain",
+   "part": 26
+  },
+  {
+   "q": "Why does Macbeth spare himself any doubt after killing Siward — 'Thou wast born of woman'?",
+   "choices": [
+    "Siward was unarmed",
+    "Macbeth pities the boy's father",
+    "He fears Siward's ghost",
+    "Because the boy's death confirms the charm in his hearing: 'Swords I smile at, weapons laugh to scorn, brandish’d by man that’s of a woman born' — each victory over a woman-born opponent is another dose of the security Hecate prescribed"
+   ],
+   "answer": 3,
+   "explain": "'Weapons laugh to scorn, brandish’d by man that’s of a woman born.' The charm is working exactly as designed — on Macbeth.",
+   "quote": "weapons laugh to scorn",
+   "anchor": "Act V, Scene VII · The same. Another part of the Plain",
+   "part": 26
+  },
+  {
+   "q": "Why does Macduff refuse the general battle — 'If thou be’st slain and with no stroke of mine, my wife and children’s ghosts will haunt me still'?",
+   "choices": [
+    "Because his war is a debt collection with one debtor: any other hand killing Macbeth would leave the account unsettled forever — the ghosts' haunting is the metaphor of a grief that only a specific act can close",
+    "Macduff fears Macbeth's sword",
+    "Malcolm has forbidden him",
+    "He is searching for his sword"
+   ],
+   "answer": 0,
+   "explain": "'My wife and children’s ghosts will haunt me still.' Macduff hunts through a battle like a man looking for one face in a crowd.",
+   "quote": "ghosts will haunt me still",
+   "anchor": "Act V, Scene VII · The same. Another part of the Plain",
+   "part": 26
+  },
+  {
+   "q": "What does Macduff's entrance cry — 'Tyrant, show thy face!' — promise the audience?",
+   "choices": [
+    "Macduff is lost in the castle",
+    "That the play's two solitudes are about to meet: the man who murdered a family and the man who lost it have been walking toward each other since Act IV, and the cry announces the appointment is near",
+    "He is challenging Malcolm by mistake",
+    "He wants Macbeth to surrender"
+   ],
+   "answer": 1,
+   "explain": "'Tyrant, show thy face!' The directness is Macduff's whole style — no prophecy, no disguise, a name and a demand.",
+   "quote": "ghosts will haunt me still",
+   "anchor": "Act V, Scene VII · The same. Another part of the Plain",
+   "part": 26
+  },
+  {
+   "q": "Why does the scene intercut Macbeth's confidence with Malcolm and Siward's report that the castle is 'gently render’d'?",
+   "choices": [
+    "The castle was betrayed by Seyton",
+    "Malcolm has bribed the garrison",
+    "Because the tyranny is ending administratively while its author still glows with the charm: the castle surrenders 'gently,' the thanes yield — Macbeth's confidence is the last room of a house already emptied",
+    "The report is false"
+   ],
+   "answer": 2,
+   "explain": "The contrast is the act's method: the world settles its accounts in prose while Macbeth still speaks in prophecy.",
+   "quote": "bear-like I must fight",
+   "anchor": "Act V, Scene VII · The same. Another part of the Plain",
+   "part": 26
+  },
+  {
+   "q": "Why does Macduff's 'Turn, hell-hound, turn!' open the duel as an address, not an attack?",
+   "choices": [
+    "Macduff is out of breath",
+    "He hopes Macbeth will flee",
+    "He is signalling Malcolm",
+    "Because the account must be presented before it is collected: Macduff wants Macbeth to know whose hand this is and why — 'My voice is in my sword' — the duel is a sentence being read to the condemned"
+   ],
+   "answer": 3,
+   "explain": "'Turn, hell-hound, turn!' The animal name answers Macbeth's bear: the baiting ends with the hound named and faced.",
+   "quote": "Turn, hell-hound, turn!",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "Why does Macbeth refuse at first — 'Of all men else I have avoided thee; but get thee back; my soul is too much charged with blood of thine already'?",
+   "choices": [
+    "Because even now there is a remainder of the man: he has a surfeit of Macduff's blood on his soul and would spare the addition — the refusal is the tragedy's last glimpse of the conscience, immediately before the charm's collapse makes fighting his only option",
+    "He fears Macduff's sword secretly",
+    "He is wounded already",
+    "He hopes for a pardon"
+   ],
+   "answer": 0,
+   "explain": "'My soul is too much charged with blood of thine already.' The line's weariness is real — and it is the closest Macbeth comes to repentance, one scene too late.",
+   "quote": "Turn, hell-hound, turn!",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "What does Macduff's revelation — 'Macduff was from his mother’s womb untimely ripp’d' — do to Macbeth?",
+   "choices": [
+    "It proves Macduff is a witch's child",
+    "It dissolves the charm and the man together: 'Accursed be that tongue that tells me so, for it hath cow’d my better part of man' — the prophecy's loophole, arriving as a biography (a caesarean birth), unmans the courage that four acts of prophecy built",
+    "Macbeth pities Macduff's mother",
+    "It reveals Macduff is Duncan's son"
+   ],
+   "answer": 1,
+   "explain": "'Macduff was from his mother’s womb untimely ripp’d.' The riddle's answer is a surgical fact, as the play's supernatural always resolves into the human on inspection.",
+   "quote": "mother’s womb",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "Why does Macbeth say the apparitions 'palter with us in a double sense; that keep the word of promise to our ear, and break it to our hope'?",
+   "choices": [
+    "He is cursing Macduff's trickery",
+    "He believes Malcolm forged the prophecies",
+    "Because he finally hears Banquo's warning in his own mouth: the prophecies kept their letter and broke their spirit — the lesson of the play arrives to its pupil at the moment it can no longer profit him",
+    "He is bargaining for his life"
+   ],
+   "answer": 2,
+   "explain": "'And be these juggling fiends no more believed, that palter with us in a double sense.' The recognition is complete and useless — the tragedy's definition.",
+   "quote": "mother’s womb",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "Why does Macbeth refuse Macduff's offer to yield and live as a spectacle — 'I will not yield, to kiss the ground before young Malcolm’s feet'?",
+   "choices": [
+    "He expects rescue from his army",
+    "He believes a new prophecy",
+    "He is buying time for Seyton",
+    "Because the last thing left to him is the manner of his death: to live 'painted upon a pole, and underwrit, 'Here may you see the tyrant'' is the one future worse than dying — the soldier's honour, which began his rise, conducts his exit"
+   ],
+   "answer": 3,
+   "explain": "'I will not yield, to kiss the ground before young Malcolm’s feet.' The refusal is the character's final consistency: the man who would not be safely thus will not be safely anything.",
+   "quote": "I will not yield,",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "What does 'lay on, Macduff; and damn’d be him that first cries Hold, enough!' settle?",
+   "choices": [
+    "Everything: Macbeth, undeceived, chooses the fight anyway — 'Though Birnam wood be come to Dunsinane, and thou oppos’d, being of no woman born, yet I will try the last' — courage without hope, which the play has been separating from ambition all along, is finally shown pure",
+    "That Macbeth expects to win",
+    "That the duel is a formal tournament",
+    "That Macduff must not kill him"
+   ],
+   "answer": 0,
+   "explain": "'Lay on, Macduff' in this edition runs lowercase mid-sentence — 'I throw my warlike shield: lay on, Macduff' — the challenge is thrown down with the shield, in one motion.",
+   "quote": "I throw my warlike shield: lay on, Macduff;",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "Why does Siward receive his son's death with 'Why, then, God’s soldier be he!'?",
+   "choices": [
+    "Siward did not love his son",
+    "Because the old soldier's philosophy completes itself: the boy died 'like a man,' his hurts before him, his score paid — 'God’s soldier be he' enlists him in heaven's army, and the father's composure is the restoration's first act of statecraft over grief",
+    "Siward mistakes the report",
+    "Siward is in shock only"
+   ],
+   "answer": 1,
+   "explain": "'Your son, my lord, has paid a soldier’s debt' — and the father asks only whether the wounds were in front. The exchange is the new Scotland's tone: grief, audited and borne.",
+   "quote": "Your son, my lord, has paid a soldier’s debt:",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "What does Malcolm's final speech — promising to call home exiles and reckon 'the time, the place, and occasion' — restore?",
+   "choices": [
+    "Malcolm plans revenge on all Macbeth's servants",
+    "Malcolm will abolish the thanes",
+    "Government as accounting and grace: thanes become earls (the first in Scotland), exiles are recalled, and 'this dead butcher and his fiend-like queen' are entered in the ledger under their final names — the speech's orderliness is the antidote the whole play has been prescribing",
+    "Malcolm intends to rule from England"
+   ],
+   "answer": 2,
+   "explain": "'This dead butcher and his fiend-like queen' — the epitaph is Malcolm's, and its butcher echoes the captain's first report: the hero of Act I is filed, at last, under his trade.",
+   "quote": "dead butcher",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  },
+  {
+   "q": "Why does Macduff's 'Hail, King! for so thou art' — presenting Macbeth's head — belong to him and not to Malcolm's heralds?",
+   "choices": [
+    "Macduff claims the throne himself",
+    "Malcolm is wounded",
+    "Custom gives the honour to the executioner",
+    "Because the account's collector delivers the receipt: the man whose family paid the tragedy's highest price carries in its settlement, and his hail — 'Behold, where stands the usurper’s cursed head: the time is free' — declares Scotland's time un-occupied at last"
+   ],
+   "answer": 3,
+   "explain": "'Behold, where stands the usurper’s cursed head: the time is free.' The time that crept in petty pace is free — the play's two timepieces, Macbeth's and Scotland's, stop and start in one line.",
+   "quote": "usurper’s cursed head",
+   "anchor": "Act V, Scene VIII · The same. Another part of the field",
+   "part": 27
+  }
+ ]
+}

@@ -1,0 +1,1203 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "One simple principle, bravely stated — let us see where Mill draws his line.",
+  "1": "May a true opinion be silenced? Mill opens the great argument for free discussion.",
+  "2": "Even true beliefs need enemies, Mill says — dead dogmas help no one.",
+  "3": "Now for individuality itself — why your own way of living matters to everyone.",
+  "4": "Where does society's writ run out? Mill walks the boundary line.",
+  "5": "Principles meet practice: poisons, trade, schools, and the limits of government."
+ },
+ "questions": [
+  {
+   "q": "What is this Essay actually about, as Mill defines its subject?",
+   "choices": [
+    "Civil or social liberty: the nature and limits of the power society can legitimately exercise over the individual",
+    "The liberty of the will, as opposed to the doctrine of philosophical necessity",
+    "How rulers can best keep order among their subjects",
+    "The history of political parties in Greece, Rome and England"
+   ],
+   "answer": 0,
+   "explain": "Mill explicitly sets aside free will versus necessity; his question is how much power society, not just government, may rightly use over a person.",
+   "quote": "Civil, or Social Liberty: the nature and limits of the power which can be legitimately exercised by society over the individual",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "In the older struggle for liberty, what was the second, later way patriots tried to limit a ruler's power?",
+   "choices": [
+    "Winning recognition of certain immunities or political rights",
+    "Electing rulers for short terms and recalling them at pleasure",
+    "Establishing constitutional checks, so some important acts of government needed the community's consent",
+    "Persuading the ruler to share power voluntarily with the people"
+   ],
+   "answer": 2,
+   "explain": "Mill lists two expedients: first recognised rights, and second, generally later, constitutional checks making consent a condition of important acts.",
+   "quote": "A second, and generally a later expedient, was the establishment of constitutional checks",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why, for Mill, does making rulers elective and responsible to the people not end the need to limit power?",
+   "choices": [
+    "Elected rulers always become a hereditary caste in time",
+    "The people exercising power are not always the same people over whom it is exercised, so a majority can oppress a part of the number",
+    "Voters are too uninformed to choose good rulers",
+    "Responsible government is impossible in a large country"
+   ],
+   "answer": 1,
+   "explain": "Self-government, Mill argues, really means each person governed by all the rest; the majority's will can therefore tyrannise over a minority.",
+   "quote": "The \"people\" who exercise the power are not always the same people with those over whom it is exercised",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why is society's own tyranny, for Mill, more formidable than many kinds of political oppression?",
+   "choices": [
+    "It is always backed by heavier legal penalties than the state can impose",
+    "It can only be resisted by armed rebellion",
+    "It operates only through the acts of public authorities",
+    "It leaves fewer means of escape, penetrating deeply into the details of life and enslaving the soul itself"
+   ],
+   "answer": 3,
+   "explain": "Social tyranny usually lacks extreme penalties, but it reaches into everyday life and character, leaving the dissenter nowhere to hide.",
+   "quote": "penetrating much more deeply into the details of life, and enslaving the soul itself",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why is protection against the magistrate not enough, on Mill's account?",
+   "choices": [
+    "Magistrates are usually weaker than the people they govern",
+    "Political despotism has already disappeared from modern states",
+    "Public opinion always agrees with the magistrate's decisions",
+    "Society also needs protection against the tyranny of prevailing opinion and feeling, imposed by means other than civil penalties"
+   ],
+   "answer": 3,
+   "explain": "Mill says society can execute its own mandates through opinion and feeling, fettering individuality without using law at all.",
+   "quote": "there needs protection also against the tyranny of the prevailing opinion and feeling",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "What, according to Mill, is the real practical principle behind most people's rules about others' conduct?",
+   "choices": [
+    "A careful calculation of what benefits society as a whole",
+    "Each person's feeling that everybody should be required to act as he and those he sympathises with would like them to act",
+    "The express commands of their religious creed alone",
+    "Rules handed down unchanged from the earliest ages"
+   ],
+   "answer": 1,
+   "explain": "An opinion on conduct unsupported by reasons, Mill says, counts only as one person's preference, however many people share it.",
+   "quote": "an opinion on a point of conduct, not supported by reasons, can only count as one person's preference",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why may society not compel a person to do something simply because it would be better for him, make him happier, or seem wise and right to others?",
+   "choices": [
+    "Because no one can ever know what would make another person happier",
+    "Because happiness is never a legitimate aim of any action",
+    "His own good, physical or moral, is not a sufficient warrant; compulsion is justified only to prevent harm to others",
+    "Because such compulsion is always against the law as it stands"
+   ],
+   "answer": 2,
+   "explain": "These are good grounds for reasoning or persuading, Mill says, but the conduct must be calculated to produce evil to someone else before compulsion is justified.",
+   "quote": "His own good, either physical or moral, is not a sufficient warrant",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "When others disapprove of a person's self-regarding conduct, what may they legitimately do instead of compelling him?",
+   "choices": [
+    "Remonstrate with him, reason with him, persuade him, or entreat him",
+    "Punish him with legal penalties proportioned to their disapproval",
+    "Subject him to organised public shaming until he conforms",
+    "Compel him, provided a majority agrees he is in the wrong"
+   ],
+   "answer": 0,
+   "explain": "Mill lists remonstrance, reasoning, persuasion and entreaty as legitimate responses; compulsion and visiting him with evil are not.",
+   "quote": "These are good reasons for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Over what, on Mill's principle, is the individual sovereign?",
+   "choices": [
+    "Over his household and everyone who depends on him",
+    "Over himself, over his own body and mind",
+    "Over any conduct of his that others merely dislike",
+    "Over the share of public resources allotted to him"
+   ],
+   "answer": 1,
+   "explain": "The only part of conduct for which anyone is amenable to society is the part that concerns others; in what merely concerns himself, his independence is absolute.",
+   "quote": "Over himself, over his own body and mind, the individual is sovereign",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Why does Mill exclude children and young persons from his doctrine of liberty?",
+   "choices": [
+    "Children have no opinions worth protecting",
+    "The law has already fixed complete rules for their conduct",
+    "Liberty matters only to those who pay taxes and vote",
+    "Those still needing to be taken care of by others must be protected against their own actions as well as against external injury"
+   ],
+   "answer": 3,
+   "explain": "The doctrine applies only to human beings in the maturity of their faculties; the immature are still in a state requiring others' care.",
+   "quote": "Those who are still in a state to require being taken care of by others, must be protected against their own actions",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "On what ground does Mill ultimately rest his whole argument, instead of abstract right?",
+   "choices": [
+    "Utility in the largest sense, grounded on the permanent interests of man as a progressive being",
+    "The idea of abstract right, independent of utility",
+    "The moral sense, which needs no reasons to support it",
+    "The customs of the most civilised nations"
+   ],
+   "answer": 0,
+   "explain": "Mill expressly foregoes any advantage from abstract right and makes utility, understood through man's permanent interests as a progressive being, the ultimate appeal.",
+   "quote": "I regard utility as the ultimate appeal on all ethical questions",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "How can a person cause evil to others without acting at all, in Mill's account?",
+   "choices": [
+    "By holding opinions others find offensive",
+    "By setting a bad example in his private life",
+    "By inaction: he may be accountable for not preventing evil, though compulsion here needs much more caution than for positive harm",
+    "By refusing to follow the customs of his class"
+   ],
+   "answer": 2,
+   "explain": "Mill says a person may cause evil by inaction as well as action, and is justly accountable, though making him answerable for not preventing evil is the exception, not the rule.",
+   "quote": "A person may cause evil to others not only by his actions but by his inaction",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "Which liberty follows, for Mill, from the liberty of each individual, within the same harm limit?",
+   "choices": [
+    "Liberty to bind future generations by permanent contracts",
+    "Liberty to combine in order to suppress opinions the group dislikes",
+    "Liberty of combination: freedom to unite for any purpose not involving harm to others, by persons of full age, not forced or deceived",
+    "Liberty to enforce the group's rules on non-members"
+   ],
+   "answer": 2,
+   "explain": "Mill's third region of liberty is combination among individuals, under the same limits: full age, no force or deception, and no harm to others.",
+   "quote": "freedom to unite, for any purpose not involving harm to others",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "What is the only freedom which, for Mill, deserves the name?",
+   "choices": [
+    "Pursuing our own good in our own way, so long as we do not deprive others of theirs or impede their efforts to obtain it",
+    "Freedom from all restraint, including restraint that protects others",
+    "Freedom to live exactly as the majority thinks best",
+    "Freedom granted by a government that can also withdraw it"
+   ],
+   "answer": 0,
+   "explain": "Each person, Mill says, is the proper guardian of his own health, bodily, mental and spiritual; mankind gain more by letting each live as seems good to himself.",
+   "quote": "pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs",
+   "anchor": "Chapter I",
+   "part": 0
+  },
+  {
+   "q": "What is the first hypothesis Mill asks us to consider about a suppressed opinion?",
+   "choices": [
+    "The opinion it is attempted to suppress by authority may possibly be true",
+    "The opinion is certainly false, since authority has condemned it",
+    "The opinion is harmless whether true or false",
+    "The opinion matters only if a majority already holds it"
+   ],
+   "answer": 0,
+   "explain": "Mill divides the argument: first, the silenced opinion may be true; second, even if true opinions are assumed, the manner of holding them still needs discussion.",
+   "quote": "First: the opinion which it is attempted to suppress by authority may possibly be true",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "What does all silencing of discussion amount to, in Mill's famous charge?",
+   "choices": [
+    "A proof that the silenced opinion is dangerous",
+    "A necessary condition of social order",
+    "An assumption of infallibility",
+    "A sign that discussion has already settled the question"
+   ],
+   "answer": 2,
+   "explain": "Those who suppress an opinion deny its truth, but they are not infallible, and have no authority to decide the question for everyone else.",
+   "quote": "All silencing of discussion is an assumption of infallibility",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why would mankind be no more justified in silencing one dissenter than that dissenter, if he had the power, would be in silencing mankind?",
+   "choices": [
+    "Because one person's opinion always outweighs a majority's",
+    "Silencing robs the whole human race, present and future, of the chance to exchange error for truth or to hold truth more clearly",
+    "Because majorities are always wrong on important questions",
+    "Because the dissenter might one day become the ruler"
+   ],
+   "answer": 1,
+   "explain": "If all mankind minus one held an opinion, Mill argues, they would be no more justified in silencing the one than he would be in silencing them.",
+   "quote": "mankind would be no more justified in silencing that one person",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "What do would-be suppressors lack, even when they are quite sure an opinion is false?",
+   "choices": [
+    "The legal power to enforce their decision",
+    "Evidence that the opinion has ever misled anyone",
+    "Support from the wisest members of society",
+    "Authority to decide the question for all mankind and exclude everyone else from the means of judging"
+   ],
+   "answer": 3,
+   "explain": "Certainty, Mill insists, is not the same as absolute certainty; deciding for others without letting them judge assumes far more than private conviction warrants.",
+   "quote": "They have no authority to decide the question for all mankind, and exclude every other person from the means of judging",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "How does Mill answer the objection that, since judgment must be used despite fallibility, governments may act on their opinions and forbid contrary discussion?",
+   "choices": [
+    "Governments, unlike individuals, are in fact infallible when they act",
+    "Discussion should be forbidden only on religious questions",
+    "No one should ever act on an opinion that might be mistaken",
+    "Acting on our best judgment is necessary, but silencing discussion assumes much more: there is assurance sufficient for life without any absolute certainty"
+   ],
+   "answer": 3,
+   "explain": "Mill grants we must act to the best of our ability, but forbidding others to contradict our opinion claims a certainty we never have.",
+   "quote": "There is no such thing as absolute certainty, but there is assurance sufficient for the purposes of human life",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why, on Mill's account, is a person's judgment really deserving of confidence when it is?",
+   "choices": [
+    "Because he has never changed his mind on any important question",
+    "Because he has kept his mind open to criticism of his opinions and conduct, and listened to all that could be said against them",
+    "Because his opinions agree with those of the wisest authorities",
+    "Because he feels complete confidence in his own opinions"
+   ],
+   "answer": 1,
+   "explain": "Trustworthy judgment, Mill says, is earned by inviting and surviving criticism, not by shielding an opinion from everything that could unsettle it.",
+   "quote": "Because he has kept his mind open to criticism of his opinions and conduct",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "By what means, according to Mill, can fallible human beings correct their mistakes?",
+   "choices": [
+    "By experience alone, since facts tell their own story",
+    "By deferring to whoever has studied the subject longest",
+    "By discussion and experience, neither of which works alone: facts need discussion to show how they are to be interpreted",
+    "By waiting until opinion becomes unanimous"
+   ],
+   "answer": 2,
+   "explain": "Not by experience only, Mill insists; there must be discussion to interpret experience, since very few facts tell their own story unaided.",
+   "quote": "He is capable of rectifying his mistakes, by discussion and experience",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "What exactly does Mill denounce when someone claims the right to decide a question for others?",
+   "choices": [
+    "Deciding it without allowing them to hear what can be said on the contrary side",
+    "Holding a strong conviction on a solemn subject",
+    "Arguing publicly against a popular opinion",
+    "Doubting an opinion that most people accept"
+   ],
+   "answer": 0,
+   "explain": "Mill says he denounces this pretension not the less when it is put forth on the side of his own most solemn convictions.",
+   "quote": "It is the undertaking to decide that question for others, without allowing them to hear what can be said on the contrary side",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why does Mill dwell on the case of Socrates in an argument about suppressing opinion?",
+   "choices": [
+    "Socrates proved that persecuted opinions always triumph quickly",
+    "Socrates was put to death by his country, on a charge of impiety and corrupting the youth, though he was among the best men of his age",
+    "Socrates himself had argued that unpopular opinions should be silenced",
+    "Socrates was acquitted once public opinion heard his defence"
+   ],
+   "answer": 1,
+   "explain": "Mill presents the collision between Socrates and the legal authorities and public opinion of his time as a warning about what confident majorities can do.",
+   "quote": "Mankind can hardly be too often reminded that there was once a man named Socrates",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why is Marcus Aurelius, for Mill, the most striking example of all of a persecutor's error?",
+   "choices": [
+    "He was a cruel tyrant who persecuted every new opinion alike",
+    "He persecuted Christianity without ever examining its teachings himself",
+    "He recanted his persecution once discussion was allowed",
+    "A ruler of unblemished justice and tender heart, as good a Christian in all but the dogmatic sense as any Christian sovereign, still persecuted Christianity"
+   ],
+   "answer": 3,
+   "explain": "The impressiveness of the error, Mill says, is measured by the wisdom and virtue of the man who falls into it; even the best of rulers assumed infallibility.",
+   "quote": "if the impressiveness of an error is measured by the wisdom and virtue of him who falls into it",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "What does Mill say about the saying that truth always triumphs over persecution?",
+   "choices": [
+    "It is one of those pleasant falsehoods men repeat until it passes into a commonplace, but which all experience refutes",
+    "It is the strongest practical reason for allowing persecution",
+    "It holds true in religion but not in politics",
+    "It was proved by the survival of the Socratic philosophy"
+   ],
+   "answer": 0,
+   "explain": "History, Mill argues, teems with instances of truth put down by persecution, and if not suppressed for ever, thrown back for centuries.",
+   "quote": "the dictum that truth always triumphs over persecution, is one of those pleasant falsehoods",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "What example does Mill give to show persecution has often succeeded for long stretches?",
+   "choices": [
+    "Christianity was never in danger in the Roman Empire",
+    "Every heresy before Luther spread freely once it appeared",
+    "The Reformation broke out at least twenty times before Luther, and was put down each time",
+    "Persecution in Spain and Italy left religious dissent untouched"
+   ],
+   "answer": 2,
+   "explain": "Mill points to the repeated suppression of early reform movements, and to persecution succeeding wherever it was persisted in and heretics were not too strong a party.",
+   "quote": "To speak only of religious opinions: the Reformation broke out at least twenty times before Luther, and was put down",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "In Mill's own age, what is the chief mischief of the remaining legal penalties against opinion?",
+   "choices": [
+    "They put large numbers of heretics to death",
+    "They prevent all discussion of heretical opinions from taking place",
+    "They strengthen the social stigma, which does the real work of silencing people",
+    "They are imposed by governments against the public's wishes"
+   ],
+   "answer": 2,
+   "explain": "Modern penalties are comparatively light, Mill says, but they lend authority to the social stigma that makes heretics keep their opinions to themselves.",
+   "quote": "For a long time past, the chief mischief of the legal penalties is that they strengthen the social stigma",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "What price, according to Mill, is paid for keeping peace in the intellectual world by discouraging dissent?",
+   "choices": [
+    "The sacrifice of the entire moral courage of the human mind",
+    "A temporary decline in the number of new books published",
+    "The loss of a few original thinkers in each generation",
+    "Greater respect for established authorities"
+   ],
+   "answer": 0,
+   "explain": "Intellectual pacification looks convenient, Mill argues, but it produces a people who hold opinions without daring to avow or examine them.",
+   "quote": "But the price paid for this sort of intellectual pacification, is the sacrifice of the entire moral courage of the human mind",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why, according to Mill, does a person who has only heard his own side of a question not really know his case?",
+   "choices": [
+    "Because his reasons are necessarily bad if no one has refuted them",
+    "He who knows only his own side of the case knows little of that: his reasons may be good, but he cannot defend them against objections he has never heard",
+    "Because truth can only be known by those who invent it themselves",
+    "Because opinions held by a majority are always better grounded"
+   ],
+   "answer": 1,
+   "explain": "If he cannot refute the reasons on the opposite side, Mill says, he has no ground for preferring either opinion, and rational assurance is impossible.",
+   "quote": "He who knows only his own side of the case, knows little of that",
+   "anchor": "Chapter II · part 1",
+   "part": 1
+  },
+  {
+   "q": "Why is it not enough, Mill argues, that specialists stand ready to answer objections to received opinions?",
+   "choices": [
+    "Unless objectors can show the answer unsatisfactory, no one can know it is satisfactory; the refutation must be open to challenge",
+    "Specialists are usually less able than ordinary readers",
+    "Objections lose their force unless the public invents them itself",
+    "Received opinions change too quickly for specialists to follow"
+   ],
+   "answer": 0,
+   "explain": "Mill concedes something to the view that common men need not refute every fallacy, but insists the answering itself must happen under free discussion.",
+   "quote": "how can the answer be known to be satisfactory, if the objectors have no opportunity of showing that it is unsatisfactory?",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "How does Mill describe the Catholic Church's way of handling the problem of letting people encounter heretical arguments?",
+   "choices": [
+    "It requires every believer to refute heresy personally",
+    "It forbids even its clergy all knowledge of opposing arguments",
+    "It distinguishes two classes of persons, allowing its teachers to know heretical works while strictly limiting what ordinary believers may read",
+    "It leaves the choice of reading entirely to each believer"
+   ],
+   "answer": 2,
+   "explain": "Mill uses the Church's two-tier practice to show that even it admits truth needs knowledge of the other side, while denying that knowledge to most people.",
+   "quote": "The Catholic Church has its own way of dealing with this embarrassing problem",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What happens to a doctrine's words when it is no longer contested, on Mill's account?",
+   "choices": [
+    "They become more precise as scholars refine them",
+    "They cease to suggest ideas, or suggest only a small portion of those they were originally employed to communicate",
+    "They are replaced by clearer words within a generation",
+    "They gain authority the longer they go unquestioned"
+   ],
+   "answer": 1,
+   "explain": "This is the dead-dogma mechanism: the living meaning drains out of a formula that is recited but never tested against objections.",
+   "quote": "The words which convey it, cease to suggest ideas, or suggest only a small portion of those they were originally employed to communicate",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "When, in Mill's history of a doctrine, does its living power usually begin to decline?",
+   "choices": [
+    "As soon as its originator dies",
+    "When it is first attacked by a strong opponent",
+    "When governments begin to persecute it",
+    "When controversy on the subject flags and gradually dies away, after the doctrine has triumphed over its rivals"
+   ],
+   "answer": 3,
+   "explain": "Doctrines are full of vitality to their originators and direct disciples; once belief becomes hereditary and discussion ceases, the decline in living power begins.",
+   "quote": "They are all full of meaning and vitality to those who originate them, and to the direct disciples of the originators",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why does Mill contrast the early Christians with later, professing believers?",
+   "choices": [
+    "The early Christians held their doctrines without ever discussing them",
+    "Later believers understood the grounds of their faith better than the first disciples",
+    "The early Christians relied entirely on authority to spread their faith",
+    "Had belief been the mere passive assent of later times, Christianity would never have expanded from an obscure sect into the religion of the Roman Empire"
+   ],
+   "answer": 3,
+   "explain": "For the first Christians the doctrines were a living power shaping conduct; Mill doubts they have the same hold on ordinary believers who have never heard them discussed.",
+   "quote": "Had it been thus, Christianity never would have expanded from an obscure sect of the despised Hebrews into the religion of the Roman empire",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What image does Mill use for teachers and learners once a doctrine faces no opposition?",
+   "choices": [
+    "They polish their arguments like weapons for a coming battle",
+    "Both teachers and learners go to sleep at their post, as soon as there is no enemy in the field",
+    "They hand the doctrine on with ever-increasing energy",
+    "They seek out new opponents in order to stay alert"
+   ],
+   "answer": 1,
+   "explain": "Mill applies the point to all traditional doctrines, of prudence and knowledge of life as well as morals and religion.",
+   "quote": "Both teachers and learners go to sleep at their post, as soon as there is no enemy in the field",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What were the Socratic dialogues, in Mill's account of how truth was once kept alive?",
+   "choices": [
+    "A record of doctrines meant to be memorised without question",
+    "A method for silencing sophists by authority",
+    "A contrivance for directing the mind to realise the meaning of a doctrine, by forcing it to confront difficulties and objections",
+    "A substitute for discussion, once truth had been found"
+   ],
+   "answer": 2,
+   "explain": "Mill laments that such contrivances, including the school disputations of the middle ages, have been lost rather than replaced.",
+   "quote": "The Socratic dialectics, so magnificently exemplified in the dialogues of Plato, were a contrivance of this description",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What is Mill's claim about popular opinions on subjects not palpable to sense?",
+   "choices": [
+    "They are often true, but seldom or never the whole truth",
+    "They are usually the whole truth, needing only to be enforced",
+    "They are false whenever a heretical opinion opposes them",
+    "They become the whole truth once a majority accepts them"
+   ],
+   "answer": 0,
+   "explain": "Heretical opinions, Mill says, are generally suppressed and neglected truths; only the collision of adverse opinions supplies the remainder of the truth.",
+   "quote": "Popular opinions, on subjects not palpable to sense, are often true, but seldom or never the whole truth",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why do even revolutions of opinion fail to install the whole truth, according to Mill?",
+   "choices": [
+    "Revolutions are always led by persecutors",
+    "One-sidedness is the rule in the human mind, so one part of the truth usually sets while another rises",
+    "The public refuses to listen during periods of change",
+    "Each revolution restores exactly the opinion it overthrew"
+   ],
+   "answer": 1,
+   "explain": "The rising doctrine is as exclusive as the one it displaces, so progress in opinion still leaves part of the truth in eclipse.",
+   "quote": "Hence, even in revolutions of opinion, one part of the truth usually sets while another rises",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "Why does Mill call parties of order and of progress both necessary in politics?",
+   "choices": [
+    "Because elections require exactly two parties to function",
+    "Because stability alone guarantees that truth will prevail",
+    "Because progress unchecked always produces the whole truth at once",
+    "Each keeps the other from degenerating, until one or the other shall have expanded to include the truth the other holds"
+   ],
+   "answer": 3,
+   "explain": "Mill treats political parties like opinions: each embodies a partial truth the other neglects, and a healthy state needs both elements.",
+   "quote": "a party of order or stability, and a party of progress or reform, are both necessary elements of a healthy state of political life",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "How does Mill characterise the so-called Christian morality when it is claimed to be the whole truth on its subject?",
+   "choices": [
+    "It has all the characters of a reaction, being in great part a protest against Paganism, and so is only part of a complete moral doctrine",
+    "It is a complete system needing no element from any other source",
+    "It differs in no respect from the precepts of Christ himself",
+    "It was formed without reference to any earlier morality"
+   ],
+   "answer": 0,
+   "explain": "Mill distinguishes the morality of the churches from Christ's own precepts, and argues a complete ethics needs truths that a merely reactive morality omits.",
+   "quote": "Christian morality (so called) has all the characters of a reaction; it is, in great part, a protest against Paganism",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What is the first of the four grounds on which Mill rests the necessity of freedom of opinion?",
+   "choices": [
+    "Uncontested opinions are always held more firmly",
+    "Silenced opinions are usually errors with nothing to teach us",
+    "If any opinion is compelled to silence, that opinion may, for anything we can certainly know, be true",
+    "Freedom of opinion matters only for opinions already proved true"
+   ],
+   "answer": 2,
+   "explain": "To deny this first ground, Mill says, is to assume our own infallibility; it is the opening head of his summary of the whole chapter.",
+   "quote": "First, if any opinion is compelled to silence, that opinion may, for aught we can certainly know, be true",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What is the second ground in Mill's summary, about a silenced opinion that turns out to be an error?",
+   "choices": [
+    "An error, once silenced, can do no further harm to truth",
+    "Errors contain nothing worth preserving once refuted",
+    "It may, and very commonly does, contain a portion of truth, which only the collision of adverse opinions can supply",
+    "The prevailing opinion already contains every portion of truth"
+   ],
+   "answer": 2,
+   "explain": "Since the prevailing opinion is rarely or never the whole truth, suppressing the error also suppresses the fragment of truth mixed with it.",
+   "quote": "though the silenced opinion be an error, it may, and very commonly does, contain a portion of truth",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What happens, on the third ground, even when the received opinion is the whole truth but is never contested?",
+   "choices": [
+    "It will be held in the manner of a prejudice, with little comprehension or feeling of its rational grounds",
+    "It will be understood better, because nothing distracts from it",
+    "It will spread more quickly among ordinary people",
+    "It will become a living truth through repetition alone"
+   ],
+   "answer": 0,
+   "explain": "Mill's third ground concerns not the truth's content but the manner of holding it: uncontested truth degenerates into dead dogma and prejudice.",
+   "quote": "it will, by most of those who receive it, be held in the manner of a prejudice",
+   "anchor": "Chapter II · part 2",
+   "part": 2
+  },
+  {
+   "q": "What limit does Mill set at the outset on freedom of action, as distinct from freedom of opinion?",
+   "choices": [
+    "Actions are not as free as opinions: the liberty of the individual must be limited so that he does not make himself a nuisance to other people",
+    "Actions should be exactly as free as opinions in all cases",
+    "Actions may be restrained whenever a majority disapproves of them",
+    "Actions need no limit once a person's opinions are free"
+   ],
+   "answer": 0,
+   "explain": "Mill says opinions lose immunity when expressed so as to instigate an evil act, and actions in general may be controlled when they injure others.",
+   "quote": "The liberty of the individual must be thus far limited; he must not make himself a nuisance to other people",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "Why, for Mill, are our faculties exercised only in making choices?",
+   "choices": [
+    "Because custom supplies ready-made choices that need no faculty at all",
+    "Because faculties develop best when other people choose for us",
+    "Perception, judgment, discriminative feeling, mental activity and even moral preference are exercised only in making a choice",
+    "Because choice is valuable only when it agrees with experience"
+   ],
+   "answer": 2,
+   "explain": "He who does anything because it is the custom, Mill says, makes no choice, and gains no practice in discerning or desiring what is best.",
+   "quote": "The human faculties of perception, judgment, discriminative feeling, mental activity, and even moral preference, are exercised only in making a choice",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "What does a person gain by simply following custom, according to Mill?",
+   "choices": [
+    "A reliable guarantee that his life suits his character",
+    "No practice either in discerning or in desiring what is best",
+    "The full benefit of all recorded human experience",
+    "Stronger mental and moral powers, through obedience"
+   ],
+   "answer": 1,
+   "explain": "Customs are made for customary circumstances and characters; a person's own circumstances or character may be uncustomary, so copying leaves his faculties idle.",
+   "quote": "He gains no practice either in discerning or in desiring what is best",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "How does Mill compare the mental and moral powers to the muscular powers?",
+   "choices": [
+    "They grow strongest when protected from all exertion",
+    "They are fixed at birth and cannot be improved",
+    "They improve most rapidly under strict direction by others",
+    "Like the muscular powers, they are improved only by being used"
+   ],
+   "answer": 3,
+   "explain": "Choosing one's own plan, Mill argues, employs all the faculties; letting the world choose requires only the ape-like faculty of imitation.",
+   "quote": "The mental and moral, like the muscular powers, are improved only by being used",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "What faculty alone does a person need who lets the world choose his plan of life for him?",
+   "choices": [
+    "The highest faculty of judgment and discrimination",
+    "A strong conscience, to resist his own desires",
+    "The faculty of original genius",
+    "No other faculty than the ape-like one of imitation"
+   ],
+   "answer": 3,
+   "explain": "He who chooses his plan for himself employs all his faculties; the imitator, Mill says, need not use reason, judgment or moral preference at all.",
+   "quote": "has no need of any other faculty than the ape-like one of imitation",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "Why does Mill deny that strong impulses and desires are themselves a danger to be suppressed?",
+   "choices": [
+    "Strong impulses always produce a strong conscience automatically",
+    "Strong impulses are but another name for energy; people act ill not because their desires are strong but because their consciences are weak",
+    "Desires become harmless once custom has approved them",
+    "Energy is dangerous only in people of genius"
+   ],
+   "answer": 1,
+   "explain": "The raw material of character, Mill argues, is strong feeling; cultivation should strengthen conscience alongside it, not starve the impulses themselves.",
+   "quote": "Strong impulses are but another name for energy",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "What, for Mill, distinguishes a person who has a character from one who has none?",
+   "choices": [
+    "He follows the customs of his station without exception",
+    "He has learned to desire nothing strongly",
+    "His desires and impulses are his own, formed by his own nature and culture; one whose desires are not his own has no character, like a steam-engine",
+    "His impulses have been entirely suppressed by education"
+   ],
+   "answer": 2,
+   "explain": "A person whose desires and impulses are his own, Mill says, has a character; the steam-engine comparison marks the absence of any self-formed nature.",
+   "quote": "One whose desires and impulses are not his own, has no character, no more than a steam-engine has a character",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "What does Mill identify as the one great offence of man on the Calvinistic theory he criticises?",
+   "choices": [
+    "Self-will: all the good of which humanity is capable is comprised in obedience",
+    "Excessive cultivation of individuality",
+    "Failure to follow the customs of one's nation",
+    "Allowing different persons to lead different lives"
+   ],
+   "answer": 0,
+   "explain": "Mill opposes this pinched theory of life, in which human nature is cramped and dwarfed, with his own ideal of developed, energetic character.",
+   "quote": "According to that, the one great offence of man is Self-will",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "What metaphor does Mill use to reject the idea that human nature should be built to a single model?",
+   "choices": [
+    "Human nature is a machine whose parts society must assemble",
+    "Human nature is not a machine to be built after a model, but a tree, which requires to grow and develop itself on all sides",
+    "Human nature is a river that custom must dam for safety",
+    "Human nature is a book whose text authority must correct"
+   ],
+   "answer": 1,
+   "explain": "A tree grows according to the inward forces that make it a living thing; Mill uses the image against prescribing one pattern for all lives.",
+   "quote": "Human nature is not a machine to be built after a model",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "Why must different persons be allowed to lead different lives, on Mill's argument?",
+   "choices": [
+    "Because agreement on one way of life is impossible to reach",
+    "Because diversity of life is pleasant for onlookers to observe",
+    "Because custom loses its authority unless it is sometimes broken",
+    "To give any fair-play to the nature of each: different lives let each person's nature grow and thrive rather than be cramped"
+   ],
+   "answer": 3,
+   "explain": "Mill ties the point to the worth of an age to posterity: in proportion as this latitude has been exercised, an age has been noteworthy.",
+   "quote": "To give any fair-play to the nature of each, it is essential that different persons should be allowed to lead different lives",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "How does Mill describe the few original people in a society that discourages originality?",
+   "choices": [
+    "They are the salt of the earth; without them, human life would become a stagnant pool",
+    "They are a danger the majority must watch closely",
+    "They matter only when they write poems or paint pictures",
+    "They are useful only after their inventions are complete"
+   ],
+   "answer": 0,
+   "explain": "Originality, Mill argues, is the source of everything new; even those who cannot originate benefit from those who can break ground for them.",
+   "quote": "But these few are the salt of the earth; without them, human life would become a stagnant pool",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "In what atmosphere alone, according to Mill, can genius breathe freely?",
+   "choices": [
+    "An atmosphere of strict discipline and obedience",
+    "An atmosphere in which mediocrity is ascendant",
+    "An atmosphere of freedom",
+    "An atmosphere of universal approval for conformity"
+   ],
+   "answer": 2,
+   "explain": "Genius, Mill insists, must be allowed to unfold itself freely in thought and practice, which an atmosphere of mental and social compulsion prevents.",
+   "quote": "Genius can only breathe freely in an atmosphere of freedom",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "Why is the mere example of nonconformity itself a service in Mill's own age?",
+   "choices": [
+    "Because nonconformity always proves the nonconformist right",
+    "Because eccentricity guarantees material progress",
+    "Because so few now dare to be eccentric: refusing to bend the knee to custom breaks the spell of the despotism of custom",
+    "Because custom has already lost all power over conduct"
+   ],
+   "answer": 2,
+   "explain": "Exceptional individuals, Mill says, should be encouraged in acting differently from the mass precisely when collective mediocrity is ascendant.",
+   "quote": "In this age the mere example of nonconformity, the mere refusal to bend the knee to custom, is itself a service",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "To what does Mill say Europe owes its progressive, many-sided development?",
+   "choices": [
+    "Its plurality of paths: diversity of character, culture and experiments in living, rather than any single pattern imposed on all",
+    "Its early adoption of one uniform system of education",
+    "The complete despotism of custom across the continent",
+    "The suppression of singularity in favour of uniform progress"
+   ],
+   "answer": 0,
+   "explain": "Mill contrasts Europe with the stationary East, where the despotism of custom is complete, and warns Europe is advancing towards making all people alike.",
+   "quote": "Europe is, in my judgment, wholly indebted to this plurality of paths for its progressive and many-sided development",
+   "anchor": "Chapter III",
+   "part": 3
+  },
+  {
+   "q": "What question opens Mill's inquiry into the limits of society's authority?",
+   "choices": [
+    "How much of human life should be assigned to individuality, and how much to society?",
+    "At what age does a person cease to need society's protection?",
+    "Which customs should the law enforce first?",
+    "How can society make all its members equally virtuous?"
+   ],
+   "answer": 0,
+   "explain": "Mill asks where the sovereignty of the individual over himself ends and the authority of society begins, then assigns each sphere what more particularly concerns it.",
+   "quote": "How much of human life should be assigned to individuality, and how much to society?",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "What rule does Mill give for dividing life between individuality and society?",
+   "choices": [
+    "Society should take the larger share in all doubtful cases",
+    "Individuality should govern everything except taxation and defence",
+    "Each will receive its proper share if each has that which more particularly concerns it",
+    "The division should follow the customs of each country"
+   ],
+   "answer": 2,
+   "explain": "To individuality belongs the part of life in which the individual is chiefly interested; to society, the part which chiefly interests society.",
+   "quote": "Each will receive its proper share, if each has that which more particularly concerns it",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "Although society is not founded on a contract, what does everyone who receives its protection owe, for Mill?",
+   "choices": [
+    "Complete obedience to all of society's preferences",
+    "A return for the benefit: observing a certain line of conduct towards the rest, beginning with not injuring their interests",
+    "A formal promise to follow the majority's way of life",
+    "Nothing, since no contract was ever signed"
+   ],
+   "answer": 1,
+   "explain": "Mill derives the obligation from living in society itself: not injuring others' rights, and bearing a fair share of the labours of common defence.",
+   "quote": "every one who receives the protection of society owes a return for the benefit",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "What may society do to someone who withholds the conditions of living together, such as not injuring others and bearing his share of common defence?",
+   "choices": [
+    "Express disapproval, but never use compulsion",
+    "Wait until the offender also breaks a religious rule",
+    "Leave enforcement entirely to the injured parties",
+    "Enforce those conditions at all costs to those who endeavour to withhold fulfilment"
+   ],
+   "answer": 3,
+   "explain": "These conditions, Mill says, society is justified in enforcing; they are the price of the protection each member receives.",
+   "quote": "These conditions society is justified in enforcing, at all costs to those who endeavour to withhold fulfilment",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "When a person's acts are hurtful to others, or disregard their welfare, without violating any constituted right, how may he justly be punished?",
+   "choices": [
+    "By law, with the same penalties as for violating a right",
+    "By neither opinion nor law, since no right was violated",
+    "By exclusion from all social intercourse",
+    "By opinion, though not by law"
+   ],
+   "answer": 3,
+   "explain": "Mill distinguishes offences against rights, which law may punish, from hurtful conduct short of that, where opinion is the proper tribunal.",
+   "quote": "The offender may then be justly punished by opinion though not by law",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "When does society acquire jurisdiction over a person's conduct, in Mill's formula?",
+   "choices": [
+    "As soon as his conduct departs from the prevailing custom",
+    "As soon as any part of his conduct affects prejudicially the interests of others",
+    "As soon as his conduct sets an example others might follow",
+    "As soon as his conduct offends the feelings of the majority"
+   ],
+   "answer": 1,
+   "explain": "Once others' interests are prejudicially affected, Mill says, whether interfering will promote the general welfare becomes an open question; before that, it does not arise.",
+   "quote": "As soon as any part of a person's conduct affects prejudicially the interests of others, society has jurisdiction over it",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "Why is it a misunderstanding to call Mill's doctrine one of selfish indifference?",
+   "choices": [
+    "Mill holds that no one should ever concern himself with anyone else",
+    "Mill requires the law to enforce benevolence in all cases",
+    "Human beings do have business with each other's conduct: there is need of a great increase of disinterested exertion to promote the good of others",
+    "Mill thinks self-regarding virtues do not matter at all"
+   ],
+   "answer": 2,
+   "explain": "The doctrine limits compulsion, not concern; benevolence should persuade people to their good by other instruments than whips and scourges, literal or metaphorical.",
+   "quote": "Instead of any diminution, there is need of a great increase of disinterested exertion to promote the good of others",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "What instruments should disinterested benevolence use, instead of compulsion?",
+   "choices": [
+    "Other instruments to persuade people to their good, than whips and scourges, either of the literal or the metaphorical sort",
+    "Legal penalties, applied gently and gradually",
+    "Social penalties severe enough to guarantee improvement",
+    "Public opinion organised as a formal tribunal"
+   ],
+   "answer": 0,
+   "explain": "Mill is the last person, he says, to undervalue the self-regarding virtues; education should cultivate them, but by persuasion, not coercion.",
+   "quote": "But disinterested benevolence can find other instruments to persuade people to their good, than whips and scourges",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "How may other people legitimately respond to a person's self-regarding faults, short of treating them as offences against others?",
+   "choices": [
+    "They may punish him as if he had violated their rights",
+    "They may give others a preference over him in optional good offices, except those which tend to his improvement",
+    "They may compel him to repair his character by law",
+    "They must treat him exactly as if the faults did not exist"
+   ],
+   "answer": 1,
+   "explain": "Loss of consideration is, for Mill, a natural and unavoidable consequence of self-regarding faults; reprobation and punishment belong only to offences against others.",
+   "quote": "We may give others a preference over him in optional good offices, except those which tend to his improvement",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "When are what are called duties to ourselves socially obligatory, according to Mill?",
+   "choices": [
+    "Always, because society has an interest in every member's virtue",
+    "Whenever a person's failure in them lowers public opinion of him",
+    "Only when religious authorities declare them to be duties",
+    "They are not socially obligatory unless circumstances render them at the same time duties to others"
+   ],
+   "answer": 3,
+   "explain": "A person may be despised for failing in self-regarding duties, Mill says, but he becomes amenable to society only when a duty to others is also breached.",
+   "quote": "What are called duties to ourselves are not socially obligatory, unless circumstances render them at the same time duties to others",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "Why may a soldier or policeman be punished for being drunk on duty, when no one ought to be punished simply for being drunk?",
+   "choices": [
+    "Because drunkenness on duty breaches a specific duty to others, while being drunk by itself is a self-regarding fault",
+    "Because soldiers and policemen have surrendered all their liberty",
+    "Because drunkenness is a greater moral fault in uniform",
+    "Because public opinion demands punishment in uniformed cases"
+   ],
+   "answer": 0,
+   "explain": "Mill's example turns on the distinction itself: the same act becomes punishable when circumstances make it a violation of a duty owed to others.",
+   "quote": "No person ought to be punished simply for being drunk; but a soldier or a policeman should be punished for being drunk on duty",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "What is the strongest of all arguments, for Mill, against public interference with purely personal conduct?",
+   "choices": [
+    "The public never has enough information to detect personal misconduct",
+    "Personal conduct is too unimportant to be worth regulating",
+    "When the public does interfere, the odds are that it interferes wrongly, and in the wrong place",
+    "Interference always costs more than it can possibly achieve"
+   ],
+   "answer": 2,
+   "explain": "On questions of personal conduct, Mill argues, the public's judgment is likely to be that of an indifferent onlooker applying his own preferences as law.",
+   "quote": "when it does interfere, the odds are that it interferes wrongly, and in the wrong place",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "Why does Mill use the example of a majority that finds eating a particular food revolting and forbidden by its religion?",
+   "choices": [
+    "Because dietary rules are the one case where public opinion may rightly rule",
+    "Because religious persecution is justified when feelings are sincere",
+    "A person's taste is as much his own peculiar concern as his opinion or his purse, so sincere disgust and belief do not make suppressing it legitimate",
+    "Because the example shows majorities usually tolerate such practices"
+   ],
+   "answer": 2,
+   "explain": "Mill asks Protestants to judge by their own feelings about enforced observances: the interference rests on taste and belief, not on any injury to others.",
+   "quote": "And a person's taste is as much his own peculiar concern as his opinion or his purse",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "How does Mill treat the act of selling fermented liquors differently from the act of drinking them?",
+   "choices": [
+    "Selling is trading, and trading is a social act, so it falls within society's competence in a way the self-regarding act of drinking does not",
+    "Selling and drinking are both purely self-regarding acts",
+    "Selling is protected absolutely, while drinking may be prohibited",
+    "Neither act may ever be regulated for any reason"
+   ],
+   "answer": 0,
+   "explain": "Mill uses the distinction to examine prohibition laws: restrictions aimed at the buyer through the seller still trench on the buyer's liberty, but trade itself is social conduct.",
+   "quote": "Selling fermented liquors, however, is trading, and trading is a social act",
+   "anchor": "Chapter IV",
+   "part": 4
+  },
+  {
+   "q": "What is the first of the two maxims that together form the entire doctrine of the Essay?",
+   "choices": [
+    "The individual is not accountable to society for his actions in so far as they concern the interests of no person but himself",
+    "The individual is accountable for all actions that society dislikes",
+    "Society may regulate any action that affects its customs",
+    "No action of any kind is ever accountable to society"
+   ],
+   "answer": 0,
+   "explain": "Chapter V restates the doctrine as two maxims for application; the first protects the self-regarding sphere from accountability altogether.",
+   "quote": "the individual is not accountable to society for his actions, in so far as these concern the interests of no person but himself",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "By what measures alone may society justifiably express its dislike of a person's self-regarding conduct?",
+   "choices": [
+    "Legal penalties and organised social punishment",
+    "Taxes designed to make the conduct ruinously expensive",
+    "Advice, instruction, persuasion, and avoidance by other people, if thought necessary by them for their own good",
+    "Compulsory instruction enforced by fines"
+   ],
+   "answer": 2,
+   "explain": "These, Mill says, are the only measures by which society can justifiably express disapprobation of conduct that concerns no one but the agent.",
+   "quote": "Advice, instruction, persuasion, and avoidance by other people if thought necessary by them for their own good",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "Why does the harm a winner does to disappointed competitors not justify society in interfering with competition?",
+   "choices": [
+    "Competitors consent to be harmed, so no harm is done",
+    "It is better for the general interest that persons pursue their objects undeterred by this sort of consequence",
+    "Competition never really causes loss to anyone",
+    "Society lacks the machinery to regulate contests"
+   ],
+   "answer": 1,
+   "explain": "Whoever succeeds in an overcrowded profession reaps benefit from others' loss, Mill grants, but society admits no right to immunity from that kind of suffering.",
+   "quote": "But it is, by common admission, better for the general interest of mankind, that persons should pursue their objects undeterred by this sort of consequences",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "In what kind of case, connected with competition, does society rightly interfere?",
+   "choices": [
+    "Whenever the loser suffers serious disappointment",
+    "Whenever the winner's success lowers a rival's income",
+    "Whenever a contest has more losers than winners",
+    "When means of success have been employed that it is contrary to the general interest to permit, namely fraud or treachery, and force"
+   ],
+   "answer": 3,
+   "explain": "Mill draws the line at the means: disappointed competitors have no claim against fair success, but fraud, treachery and force are another matter.",
+   "quote": "society admits no rights, either legal or moral, in the disappointed competitors, to immunity from this kind of suffering",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "Why does trade, unlike drinking or other self-regarding acts, come in principle within society's jurisdiction?",
+   "choices": [
+    "Traders have voluntarily surrendered their liberty",
+    "Trade always harms someone, so it may always be restricted",
+    "Governments have historically regulated trade, and custom settles the question",
+    "Trade is a social act: whoever sells goods to the public does what affects the interests of other persons and of society in general"
+   ],
+   "answer": 3,
+   "explain": "That jurisdiction, Mill adds, does not vindicate most trade restrictions, which are wrong because they do not produce the results desired from them.",
+   "quote": "Again, trade is a social act",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "On what grounds does the doctrine of Free Trade rest, according to Mill?",
+   "choices": [
+    "On the principle of individual liberty alone",
+    "On grounds different from, though equally solid with, the principle of individual liberty asserted in the Essay",
+    "On the ground that all restraint on anyone is always an infringement of liberty",
+    "On the customs of commercial nations"
+   ],
+   "answer": 1,
+   "explain": "Mill is careful to separate the two: free trade is defended because leaving producers and sellers free best secures cheapness and quality, not because selling is self-regarding.",
+   "quote": "This is the so-called doctrine of Free Trade, which rests on grounds different from, though equally solid with, the principle of individual liberty",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "When a law makes it difficult or impossible to obtain a commodity such as a drug or drink, whose liberty does Mill say the interference chiefly infringes?",
+   "choices": [
+    "The seller's only, since trade is a social act",
+    "No one's, because commodities are not actions",
+    "The buyer's, not the producer's or seller's",
+    "The government's, which loses revenue from the trade"
+   ],
+   "answer": 2,
+   "explain": "Restrictions like the Maine Law or limits on poison sales are objectionable, Mill argues, as infringements on the liberty of the buyer.",
+   "quote": "These interferences are objectionable, not as infringements on the liberty of the producer or seller, but on that of the buyer",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "In what case would it be right, Mill says, to prohibit the manufacture and sale of poisons outright?",
+   "choices": [
+    "If poisons were never bought or used for any purpose except the commission of murder",
+    "Whenever poisons can possibly be misused by someone",
+    "Whenever a majority regards poisons as dangerous",
+    "In all cases, because prevention always outweighs liberty"
+   ],
+   "answer": 0,
+   "explain": "Poisons may be wanted for innocent and useful purposes, so restrictions cannot be imposed for the criminal case without operating in the innocent one too.",
+   "quote": "If poisons were never bought or used for any purpose except the commission of murder",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "Why is seizing a man about to cross an unsafe bridge, and turning him back, no real infringement of his liberty?",
+   "choices": [
+    "Because public officers may override any person's judgment of danger",
+    "Liberty consists in doing what one desires, and he does not desire to fall into the river",
+    "Because crossing a bridge is a social, not a personal, act",
+    "Because safety always overrides liberty in Mill's system"
+   ],
+   "answer": 1,
+   "explain": "Mill's bridge case marks a limit of the preventive function: there is no time to warn him, and the interference serves his own actual desire.",
+   "quote": "liberty consists in doing what one desires, and he does not desire to fall into the river",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "Which precaution on the sale of poisons does Mill say may be enforced without violation of liberty?",
+   "choices": [
+    "Requiring every buyer to prove a virtuous character",
+    "Registering buyers in order to shame them publicly",
+    "Forbidding the sale to anyone without official permission",
+    "Labelling the drug with some word expressive of its dangerous character, since the buyer cannot wish not to know what he possesses"
+   ],
+   "answer": 3,
+   "explain": "Mill allows precautions that inform or give preappointed evidence, distinguishing them from restrictions that make the substance hard to obtain for legitimate uses.",
+   "quote": "labelling the drug with some word expressive of its dangerous character, may be enforced without violation of liberty",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "Why may a person not be left free to sell himself into slavery, on Mill's principle?",
+   "choices": [
+    "By selling himself for a slave he abdicates his liberty and defeats the very purpose that justifies allowing him to dispose of himself",
+    "Because slavery contracts are always made under deception",
+    "Because society, not the individual, owns each person's future liberty",
+    "Because no contract of any kind should be enforced"
+   ],
+   "answer": 0,
+   "explain": "The principle of freedom, Mill argues, cannot require that a man should be free not to be free; it is not freedom to be allowed to alienate his freedom.",
+   "quote": "The principle of freedom cannot require that he should be free not to be free",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "By what instrument, Mill argues, should the duty of educating children be enforced, rather than by a state system of teaching?",
+   "choices": [
+    "State schools teaching one uniform curriculum to all",
+    "Fines on parents who choose the wrong school",
+    "Public examinations, extending to all children and beginning at an early age, testing what the child has actually learned",
+    "Inspection of the opinions taught in every school"
+   ],
+   "answer": 2,
+   "explain": "Mill would have the state require education and certify it by examination, while leaving how and where a child is taught to parents and diverse providers.",
+   "quote": "The instrument for enforcing the law could be no other than public examinations, extending to all children, and beginning at an early age",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "What is the first of Mill's three objections to government interference that does not itself infringe liberty?",
+   "choices": [
+    "Government action always infringes someone's liberty",
+    "Individuals are always infallible in their own affairs",
+    "The thing to be done is likely to be better done by individuals than by the government",
+    "Government should never act except to punish crime"
+   ],
+   "answer": 2,
+   "explain": "Mill's three objections concern competence, development, and power: things are often better done by individuals, and government doing them also weakens people's own faculties.",
+   "quote": "The first is, when the thing to be done is likely to be better done by individuals than by the government",
+   "anchor": "Chapter V",
+   "part": 5
+  },
+  {
+   "q": "What does Mill call the third, and most cogent, reason for restricting the interference of government?",
+   "choices": [
+    "The great evil of adding unnecessarily to its power",
+    "The expense of maintaining a large bureaucracy",
+    "The tendency of officials to favour their friends",
+    "The slowness of all government operations"
+   ],
+   "answer": 0,
+   "explain": "Every added function, Mill warns, strengthens government's influence over hopes and fears and turns active citizens into dependents of a bureaucracy.",
+   "quote": "The third, and most cogent reason for restricting the interference of government, is the great evil of adding unnecessarily to its power",
+   "anchor": "Chapter V",
+   "part": 5
+  }
+ ]
+}
