@@ -1,0 +1,1094 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A wedding in four days, a daughter commanded to die or obey, and love already plotting flight.",
+  "1": "Six workmen cast a tragedy — and Bottom wants every part in it.",
+  "2": "Two royal marriages quarrel in the wood, and a flower is fetched that can rewrite love.",
+  "3": "Songs to sleep by; a juice misapplied; a lover waking to the wrong face.",
+  "4": "The mechanicals rehearse; Bottom gains an ass's head and a queen's love.",
+  "5": "Puck reports his triumph; Oberon sees the error; four lovers collide in the dark.",
+  "6": "Bottom wakes from a dream; the lovers wake into the right arms; dukes go hunting.",
+  "7": "Bottom is lost, Bottom is found — and the play, incredibly, is chosen.",
+  "8": "A duke discourses on imagination; then the worst play in the world delights everyone."
+ },
+ "questions": [
+  {
+   "q": "What choices does Theseus give Hermia if she refuses to marry Demetrius?",
+   "choices": [
+    "Death, or life in a nunnery — 'either to die the death, or to abjure for ever the society of men'",
+    "Marriage to Lysander after a year's delay",
+    "Exile to Thebes with her dowry",
+    "Service in Diana's temple for seven years only"
+   ],
+   "answer": 0,
+   "explain": "Athenian law, as Theseus states it, makes a father's choice a god's decree; the comedy begins under a death sentence.",
+   "quote": "Either to die the death, or to abjure",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why does Theseus tell Hermia her father 'should be as a god' to her?",
+   "choices": [
+    "Because Egeus is a priest of Zeus",
+    "Because a father composed and fashioned his child, he claims the right to dispose of her as a form in wax he may leave or efface",
+    "Because fathers in Athens elect the Duke",
+    "Because Hermia is still legally an infant in all matters"
+   ],
+   "answer": 1,
+   "explain": "The image is chilling: the child as wax, the parent as the seal — the law the lovers must escape into the wood.",
+   "quote": "To you your father should be as a god",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why does Lysander argue he is as good a match as Demetrius?",
+   "choices": [
+    "He is Theseus's nephew",
+    "He is richer than Egeus himself",
+    "He matches Demetrius in birth, wealth and reputation — and, unlike him, has Hermia's love rather than a discarded Helena's",
+    "Demetrius has already married in secret"
+   ],
+   "answer": 2,
+   "explain": "Lysander's public accusation — Demetrius made love to Helena and won her soul — plants the wrong the wood must right.",
+   "quote": "To you your father should be as a god",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "What does Lysander's 'The course of true love never did run smooth' catalogue prove to Hermia?",
+   "choices": [
+    "That true love is impossible and they should part",
+    "That Demetrius's love is the true one",
+    "That they should marry in secret that night",
+    "That every obstacle they face — difference in blood, age, friends' choices, war, sickness — belongs to love's ancient pattern, and is therefore bearable"
+   ],
+   "answer": 3,
+   "explain": "The speech is consolation by precedent: their case is hard because all true cases are.",
+   "quote": "The course of true love never did run smooth",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why do the lovers plan to flee to Lysander's aunt's house?",
+   "choices": [
+    "Her house lies seven leagues outside Athens, beyond the reach of Athenian law, where they can marry freely",
+    "She is a priestess who can annul Egeus's claim",
+    "She has promised to hide them from Theseus forever",
+    "She is Demetrius's mother and can persuade him"
+   ],
+   "answer": 0,
+   "explain": "The plan gives the comedy its geography: law in the city, licence in the wood between.",
+   "quote": "The course of true love never did run smooth",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why does Helena decide to tell Demetrius of the flight?",
+   "choices": [
+    "She wants Demetrius to stop the marriage to Lysander",
+    "She hopes to earn his thanks — and at least see him — by betraying her friend's secret; love makes her trade Hermia's safety for a glimpse of Demetrius",
+    "She believes Egeus will reward her",
+    "She hopes Theseus will banish Hermia"
+   ],
+   "answer": 1,
+   "explain": "Her soliloquy is honest about the bargain: 'I will go tell him of fair Hermia's flight.' The betrayal sets the wood's chase in motion.",
+   "quote": "The course of true love never did run smooth",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "What does Helena's speech about Cupid's blindness argue?",
+   "choices": [
+    "That Helena has literally lost her sight",
+    "That Demetrius has bewitched her with a potion",
+    "Love looks not with the eyes but with the mind; hence winged Cupid is painted blind, and Helena's own judgement has dissolved in Demetrius's favour",
+    "That love should be decided by fathers"
+   ],
+   "answer": 2,
+   "explain": "'Love looks not with the eyes, but with the mind' — the play's thesis, which the love-juice will shortly demonstrate by force.",
+   "quote": "Swift as a shadow, short as any dream",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why does Lysander list love's brevity — 'swift as a shadow, short as any dream'?",
+   "choices": [
+    "He is warning Hermia that his love will fade",
+    "He is describing the coming night in the wood literally",
+    "He is quoting a song Helena sang",
+    "Even when love prospers it is momentary, 'brief as the lightning in the collied night' — which is why the lovers must seize their chance now"
+   ],
+   "answer": 3,
+   "explain": "The poetry of transience justifies the elopement's urgency: delay is death to a thing so brief.",
+   "quote": "Swift as a shadow, short as any dream",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why does Theseus open the play impatient for his own wedding?",
+   "choices": [
+    "Four days until the moon he marries Hippolyta by seem to him an age — the Duke's desire frames the lovers': everyone in Athens is waiting on love and law",
+    "He fears Hippolyta will change her mind",
+    "The wedding must precede a war",
+    "He wants to upstage Egeus's complaint"
+   ],
+   "answer": 0,
+   "explain": "'Four happy days bring in another moon: but, O, methinks, how slow this old moon wanes!' Authority itself is a lover here.",
+   "quote": "Swift as a shadow, short as any dream",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "What has Theseus promised about the wedding festivities that matters later?",
+   "choices": [
+    "To ban all plays during the feast",
+    "To hold the marriage with pomp and revelling — the occasion for which the mechanicals will rehearse their play",
+    "To execute Egeus if he complains again",
+    "To send the lovers to his aunt's house"
+   ],
+   "answer": 1,
+   "explain": "Philostrate is charged to stir up merriment; the play-within-the-play exists because a duke wants entertainment.",
+   "quote": "Either to die the death, or to abjure",
+   "anchor": "Act I, Scene I · Athens. A room in the Palace of Theseus",
+   "part": 0
+  },
+  {
+   "q": "Why is the mechanicals' choice of play ironic for a wedding?",
+   "choices": [
+    "The play has no female characters at all",
+    "The play is in a language none of them knows",
+    "Pyramus and Thisbe is a tale of lovers who die by misunderstanding — a tragedy of separated sweethearts offered as wedding entertainment",
+    "Pyramus was Theseus's enemy"
+   ],
+   "answer": 2,
+   "explain": "The rude mechanicals choose the lovers' own story in its darkest form; the wood will nearly enact it before the court laughs at it.",
+   "quote": "Let me play the lion too",
+   "anchor": "Act I, Scene II · The Same. A Room in a Cottage",
+   "part": 1
+  },
+  {
+   "q": "Why does Bottom want to play every part?",
+   "choices": [
+    "Quince has promised double pay for extra parts",
+    "The other actors are too shy to perform",
+    "Bottom is the only one who can read",
+    "His enthusiasm and self-regard are boundless: Pyramus, Thisbe, the lion — each role seems to him wasted on anyone else"
+   ],
+   "answer": 3,
+   "explain": "'Let me play the lion too' — Bottom's appetite is the company's engine and its running joke.",
+   "quote": "Let me play the lion too",
+   "anchor": "Act I, Scene II · The Same. A Room in a Cottage",
+   "part": 1
+  },
+  {
+   "q": "Why does Quince refuse Bottom the lion's part as he imagines it?",
+   "choices": [
+    "Bottom would roar so terribly he would frighten the Duchess and the ladies — and that, Quince says, would hang them all",
+    "The lion's costume has not been made",
+    "Snug has already learned the part",
+    "Lions are forbidden on stage by law"
+   ],
+   "answer": 0,
+   "explain": "Bottom's compromise — roaring 'as gently as any sucking dove' — shows the troupe's terror of giving offence at court.",
+   "quote": "Let me play the lion too",
+   "anchor": "Act I, Scene II · The Same. A Room in a Cottage",
+   "part": 1
+  },
+  {
+   "q": "Why must Snug the joiner play the lion, in Quince's casting logic?",
+   "choices": [
+    "He owns a real lion skin",
+    "He is slow of study, but the lion's part is nothing but roaring — a part with no lines to learn suits him exactly",
+    "He is the strongest man in Athens",
+    "He resembles a lion in the face"
+   ],
+   "answer": 1,
+   "explain": "The casting is a comedy of aptitudes: each workman is fitted to the part his capacities can bear.",
+   "quote": "Let me play the lion too",
+   "anchor": "Act I, Scene II · The Same. A Room in a Cottage",
+   "part": 1
+  },
+  {
+   "q": "Why does Bottom want to play Thisbe in a 'monstrous little voice'?",
+   "choices": [
+    "Quince has asked him to understudy Flute",
+    "Flute has refused the woman's part",
+    "He cannot resist demonstrating every effect himself; his Thisbe — 'Thisne, Thisne!' — is as irresistible to him as his lion's roar",
+    "He believes women's parts pay best"
+   ],
+   "answer": 2,
+   "explain": "'And I may hide my face, let me play Thisbe too' — the weaver would weave the whole play out of himself.",
+   "quote": "And I may hide my face, let me play Thisbe too. I’ll speak in a",
+   "anchor": "Act I, Scene II · The Same. A Room in a Cottage",
+   "part": 1
+  },
+  {
+   "q": "Why do they agree to rehearse in the wood by moonlight?",
+   "choices": [
+    "The wood has better acoustics than the cottage",
+    "Quince hopes the fairies will watch",
+    "They are forbidden to rehearse indoors",
+    "For secrecy: if they rehearse in the city they will be dogged and their devices known — the palace wood a mile outside town is private"
+   ],
+   "answer": 3,
+   "explain": "Their innocent errand puts the third plot into the wood on the same night as the lovers and the fairies — the comedy's machinery requires it.",
+   "quote": "And I may hide my face, let me play Thisbe too. I’ll speak in a",
+   "anchor": "Act I, Scene II · The Same. A Room in a Cottage",
+   "part": 1
+  },
+  {
+   "q": "Why are Oberon and Titania quarrelling?",
+   "choices": [
+    "Over a changeling boy from India whom Titania keeps for his dead mother's sake and Oberon wants as his attendant — each accuses the other of jealousy and old loves",
+    "Over who shall rule the wood in winter",
+    "Over a mortal child Titania has killed",
+    "Over Oberon's love for Hippolyta, which Titania invented"
+   ],
+   "answer": 0,
+   "explain": "'Ill met by moonlight, proud Titania' — the fairy war is a marriage war, and its weather is ruining the mortal harvests.",
+   "quote": "Ill met by moonlight, proud Titania",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "What does Titania say the quarrel has done to the natural world?",
+   "choices": [
+    "The moon has stopped shining on Athens",
+    "Seasons have altered in confusion — frosts in summer, floods, failed harvests — because the fairies' discord has disordered nature itself",
+    "The rivers have run dry for a year",
+    "Wolves have entered the city"
+   ],
+   "answer": 1,
+   "explain": "Her great speech makes the fairies' marriage a climate: private discord, public disorder — the play's politics in miniature.",
+   "quote": "Ill met by moonlight, proud Titania",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "Why will Titania not give up the boy?",
+   "choices": [
+    "The boy is her own son by a mortal",
+    "Oberon has offered too little for him",
+    "His mother was her votaress and dear friend who died in childbirth; for her sake Titania rears him and will not part with him",
+    "The boy can sing the fairies to sleep"
+   ],
+   "answer": 2,
+   "explain": "Loyalty to the dead, not spite, holds her — which makes Oberon's trick to steal him the uglier.",
+   "quote": "Ill met by moonlight, proud Titania",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "What is the flower 'love-in-idleness' and how did it get its power?",
+   "choices": [
+    "A rose Ariel gathered from Prospero's island",
+    "A herb Titania blessed at her wedding",
+    "A mushroom that grows where lovers have died",
+    "A pansy struck by Cupid's bolt as he missed the vestal Diana's priestess; its juice, laid on sleeping eyes, makes the sleeper dote on the first creature seen on waking"
+   ],
+   "answer": 3,
+   "explain": "'Fetch me that flower; the herb I showed thee once' — Oberon's revenge is to make Titania love some vile thing and yield the boy in her distraction.",
+   "quote": "Fetch me that flower",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "Why does Oberon also decide to anoint Demetrius's eyes?",
+   "choices": [
+    "He has overheard Demetrius scorn Helena and Helena's devoted pursuit; pity moves him to make Demetrius love her in return",
+    "He wants to punish Helena for entering the wood",
+    "Titania has asked him to help Helena",
+    "He hopes Demetrius will kill Lysander"
+   ],
+   "answer": 0,
+   "explain": "The second anointing is Oberon's one kind impulse — and Puck's mistake with it will create the night's chaos.",
+   "quote": "the herb I showed thee once",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "Why does Oberon describe Titania's bank in such loving detail?",
+   "choices": [
+    "Ariel has reported her movements hourly",
+    "He knows exactly where she sleeps — among thyme, oxlips and violets — because, for all their war, her habits are his intimate knowledge",
+    "He plans to burn the bank",
+    "He slept there himself as a boy"
+   ],
+   "answer": 1,
+   "explain": "'I know a bank where the wild thyme blows' — the plot to shame her is spoken in the language of a lover.",
+   "quote": "I know a bank where the wild thyme blows",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "What does Puck's account of his own tricks establish?",
+   "choices": [
+    "That he serves Titania against Oberon",
+    "That he fears Oberon's anger greatly",
+    "That he is the wood's mischief incarnate — frightening maidens, skimming milk, misleading travellers — so the coming errors are his nature, not accidents",
+    "That he cannot distinguish mortals apart"
+   ],
+   "answer": 2,
+   "explain": "Robin Goodfellow's catalogue warns us: the agent of the night's confusions enjoys them.",
+   "quote": "Fetch me that flower",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "Why does Oberon specify the Athenian whose eyes Puck must anoint by his garments?",
+   "choices": [
+    "Lysander wears different colours by night",
+    "Demetrius has changed his clothes",
+    "Puck knows Demetrius personally",
+    "Oberon has not seen Lysander; he identifies Demetrius only as the Athenian who scorned a lady — and there are two Athenian lovers in the wood in like weeds"
+   ],
+   "answer": 3,
+   "explain": "The vague identification — an Athenian youth with a disdainful lady — fits Lysander exactly as Puck finds him. The error is built into the order.",
+   "quote": "the herb I showed thee once",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "What does Demetrius threaten Helena with in the wood, and why does she persist?",
+   "choices": [
+    "He warns he will do her mischief and leave her to wild beasts; she answers that even his dog is treated better, and that his virtue is her privilege — she will follow anyway",
+    "He threatens to marry Hermia that night",
+    "He promises to pay her to leave",
+    "He threatens to tell Theseus of the flight"
+   ],
+   "answer": 0,
+   "explain": "Helena's abasement is total and clear-eyed: 'I am your spaniel' — the scene makes her love both pitiable and indestructible.",
+   "quote": "I know a bank where the wild thyme blows",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "Why is the fairies' quarrel placed before the lovers enter the wood?",
+   "choices": [
+    "To give the mechanicals time to arrive",
+    "So the audience knows the wood's rulers are themselves disordered in love — the mortals wander into a place where love's government is already broken",
+    "Because Titania must sing the lovers asleep",
+    "To explain the weather in Athens"
+   ],
+   "answer": 1,
+   "explain": "Oberon and Titania are Hermia's case at cosmic scale: desire, jealousy and a disputed child. The wood magnifies Athens.",
+   "quote": "Where oxlips and the nodding violet grows",
+   "anchor": "Act II, Scene I · A wood near Athens",
+   "part": 2
+  },
+  {
+   "q": "Why does Titania order her fairies to sing her to sleep with such ceremony?",
+   "choices": [
+    "She fears Oberon's soldiers will attack",
+    "She is ill and needs quiet",
+    "She is the queen at her nightly rest, and the lullaby's charms against spiders, beetles and snakes show the wood's dangers her court must ward off",
+    "She wants to avoid meeting Demetrius"
+   ],
+   "answer": 2,
+   "explain": "The lullaby is beautiful and sinister: enchantment is being prepared over a sleeping queen who does not know her husband approaches.",
+   "quote": "What thou seest when thou dost wake",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "What exactly does Oberon's charm over Titania command?",
+   "choices": [
+    "That she shall sleep for a hundred years",
+    "That she shall forget Oberon's name",
+    "That she shall give him the boy in a dream",
+    "That what she sees when she wakes — lion, bear, wolf, bull, ape — she shall take for her true love, and wake when some vile thing is near"
+   ],
+   "answer": 3,
+   "explain": "'What thou seest when thou dost wake, do it for thy true love take' — the spell is written to humiliate as much as to win.",
+   "quote": "What thou seest when thou dost wake",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "Why does Puck anoint Lysander instead of Demetrius?",
+   "choices": [
+    "He finds an Athenian in Athenian weeds lying apart from a lady who dares not lie near him — matching Oberon's description, but the wrong couple entirely",
+    "Oberon secretly ordered the mistake",
+    "Lysander bribed Puck with honey",
+    "Puck cannot tell any mortals apart and guesses"
+   ],
+   "answer": 0,
+   "explain": "'Through the forest have I gone, and Athenian found I none' — until this one; modesty, not scorn, is what separates the sleepers he finds.",
+   "quote": "Through the forest have I gone",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "Why were Lysander and Hermia lying apart?",
+   "choices": [
+    "They had quarrelled over the route",
+    "Hermia, for modesty's sake, asked Lysander to lie further off — the very propriety that makes Puck misread them as the scornful couple",
+    "Lysander feared wild beasts",
+    "Hermia was angry at Helena's betrayal"
+   ],
+   "answer": 1,
+   "explain": "The error's mechanism is exquisite: Hermia's virtue creates the distance that reads, to Puck, as Demetrius's disdain.",
+   "quote": "Through the forest have I gone",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "What happens when Helena wakes Lysander?",
+   "choices": [
+    "He mistakes her for Titania",
+    "He runs from her in terror",
+    "The juice works instantly: he sees Helena first and loves her 'not Hermia' — reason, he argues, now tells him Helena is the worthier",
+    "He falls back into deeper sleep"
+   ],
+   "answer": 2,
+   "explain": "'Reason becomes the marshal to my will' — the speech parodies logic: the conclusion is chemical, the reasoning is rationalisation.",
+   "quote": "Love and languish for his sake",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "Why does Helena believe Lysander is mocking her?",
+   "choices": [
+    "Lysander has mocked her before at court",
+    "Demetrius has warned her of Lysander's jokes",
+    "She knows about the love-juice",
+    "A man who loved Hermia at sunset cannot, she thinks, sincerely court Helena at midnight — she reads his vows as cruel sport"
+   ],
+   "answer": 3,
+   "explain": "Her disbelief is the sane response — which is why the night's victims suffer doubly: enchanted lovers sound like liars.",
+   "quote": "Love and languish for his sake",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "Why does Hermia wake alone and frightened?",
+   "choices": [
+    "She has dreamed a serpent ate her heart while Lysander watched and smiled — a true dream of his enchanted desertion, in the language of nightmare",
+    "A real snake has entered her bower",
+    "Puck has whispered threats in her ear",
+    "Lysander has left a farewell letter"
+   ],
+   "answer": 0,
+   "explain": "The dream translates the plot into symbol: her lover's heart-eating indifference is exactly what the juice has made.",
+   "quote": "What thou seest when thou dost wake",
+   "anchor": "Act II, Scene II · Another part of the wood",
+   "part": 3
+  },
+  {
+   "q": "Why do the mechanicals worry about the ladies seeing Pyramus's suicide?",
+   "choices": [
+    "The Duke has banned stage deaths",
+    "They fear the ladies will be frightened, so a prologue must assure them Pyramus is not killed indeed — and the lion must announce he is Snug the joiner",
+    "The actors cannot make a convincing death",
+    "The sword is real and dangerous"
+   ],
+   "answer": 1,
+   "explain": "Their solution — explain everything beforehand — is the death of illusion, lovingly arrived at by literal minds.",
+   "quote": "I will sing, that they shall hear I am not afraid",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why does Bottom insist on a prologue for the lion too?",
+   "choices": [
+    "Snug refuses to roar without one",
+    "Quince has lost the lion's headpiece",
+    "If the lion frightens the ladies, they might be hanged for it; the lion must show half his face and declare he is a man, not a beast",
+    "The audience in Athens hates surprises"
+   ],
+   "answer": 2,
+   "explain": "Fear of the audience governs every device: Moonshine, Wall and prologues all exist because the workmen cannot trust imagination.",
+   "quote": "I will sing, that they shall hear I am not afraid",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why does Puck transform Bottom specifically?",
+   "choices": [
+    "Bottom has insulted Puck's family",
+    "Bottom is the only mortal awake",
+    "Oberon ordered Bottom by name",
+    "Bottom's self-importance makes him the perfect 'vile thing' for Titania to wake and love — an ass for the queen, and a joke Puck reports with delight"
+   ],
+   "answer": 3,
+   "explain": "Puck's 'I see their knavery: this is to make an ass of me' belongs to Bottom's friends — but the ass's head is Puck's knavery, fitted to the vainest head available.",
+   "quote": "I see their knavery. This is to make an ass of me, to fright me, if",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why do Bottom's companions flee from him?",
+   "choices": [
+    "They see the ass's head and take him for a monster or a spirit — 'O Bottom, thou art changed!' — while he, seeing nothing, thinks it a trick to fright him",
+    "Bottom has threatened them with the sword",
+    "Ariel has told them to run",
+    "They are late for the wedding feast"
+   ],
+   "answer": 0,
+   "explain": "The comedy doubles: the transformed man is the only calm person on stage, singing to prove he is not afraid.",
+   "quote": "What do you see? You see an ass-head of your own, do you?",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why does Bottom sing when left alone?",
+   "choices": [
+    "He is practising for the wedding performance",
+    "To show his fleeing friends — and himself — that he is not afraid; the song is what wakes Titania at the spell's appointed moment",
+    "Titania has commanded a song",
+    "He hopes to frighten the supposed spirit away"
+   ],
+   "answer": 1,
+   "explain": "'I will sing, that they shall hear I am not afraid' — courage as performance, which is Bottom's whole character.",
+   "quote": "I will sing, that they shall hear I am not afraid",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "What does Titania's waking speech to Bottom show about the juice's power?",
+   "choices": [
+    "She recognises Bottom as an old friend",
+    "She is pretending love to spite Oberon",
+    "She falls instantly and absolutely: 'Mine ear is much enamour'd of thy note; so is mine eye enthralled to thy shape' — love at first sight of an ass",
+    "She mistakes him for Oberon in disguise"
+   ],
+   "answer": 2,
+   "explain": "The spell makes no distinctions: the queen's rapture over a weaver with an ass's head is Oberon's revenge complete.",
+   "quote": "What do you see? You see an ass-head of your own, do you?",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why does Bottom respond to a fairy queen's love with requests for food and scratching?",
+   "choices": [
+    "He is testing whether she is real",
+    "He fears fairy food is poisoned",
+    "He wants to insult her into leaving",
+    "His nature is unaltered by enchantment: appetite and itch are his philosophy, and he receives a goddess's courtship as a chance to order oats and a good scratch"
+   ],
+   "answer": 3,
+   "explain": "Bottom translated is Bottom still — the joke is that the ass's head changes nothing essential.",
+   "quote": "I see their knavery. This is to make an ass of me, to fright me, if",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why does Titania order her fairies to serve Bottom?",
+   "choices": [
+    "To bind him in her bower with music, food and attendance — love, in her enchanted state, expresses itself as royal service to a weaver",
+    "She wants to fatten him for a feast",
+    "She is punishing her fairies",
+    "She hopes to trade him for the changeling boy"
+   ],
+   "answer": 0,
+   "explain": "Peaseblossom, Cobweb, Moth and Mustardseed wait on an ass — the wood's hierarchy turned upside down by a flower.",
+   "quote": "What do you see? You see an ass-head of your own, do you?",
+   "anchor": "Act III, Scene I · The Wood",
+   "part": 4
+  },
+  {
+   "q": "Why is Oberon first pleased, then dismayed, by Puck's report?",
+   "choices": [
+    "Puck has lost the flower entirely",
+    "Puck has anointed the wrong Athenian — Oberon knows it when Demetrius enters still pursuing Hermia, whom he should, by the design, now scorn for Helena",
+    "Titania has woken too early",
+    "Bottom has escaped the bower"
+   ],
+   "answer": 1,
+   "explain": "'This is the woman, but not this the man' — Oberon must repair the night himself, anointing Demetrius while Puck watches the mortals quarrel.",
+   "quote": "Lord, what fools these mortals be!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Oberon call mortals fools through Puck's famous line?",
+   "choices": [
+    "The mortals have insulted the fairies",
+    "The mortals cannot see in the dark",
+    "The lovers' reversals — each swearing eternal love to a new object within the hour — make human constancy itself look like folly to the watching spirits",
+    "The mortals refuse to sleep"
+   ],
+   "answer": 2,
+   "explain": "'Lord, what fools these mortals be!' is Puck's delight; but the juice, not the mortals, made the folly — the line judges the audience's world too.",
+   "quote": "Lord, what fools these mortals be!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Helena conclude all three others are conspiring to mock her?",
+   "choices": [
+    "She has found a letter describing the plot",
+    "Demetrius has confessed Puck's trick",
+    "She believes Hermia envies her height",
+    "Both men now court her and Hermia rages at her as a thief of Lysander's love; the only explanation she can find is a joint plot 'to set against me for your merriment'"
+   ],
+   "answer": 3,
+   "explain": "'O spite! O hell! I see you all are bent to set against me for your merriment' — sanity, in the wood, reads enchantment as conspiracy.",
+   "quote": "O spite! O hell! I see you all are bent",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Hermia attack Helena as a 'painted maypole' and vixen?",
+   "choices": [
+    "She believes Helena has stolen Lysander by cunning — her oldest friend become a 'canker-blossom' — and grief makes her reach for insults about Helena's height and her own smallness",
+    "Helena has struck her first",
+    "Helena has married Demetrius in secret",
+    "Helena mocked Hermia's father"
+   ],
+   "answer": 0,
+   "explain": "The friendship of the 'school-days' speech dissolves in minutes: the juice ruins not only loves but the play's dearest bond.",
+   "quote": "To set against me for your merriment",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "What does Helena's appeal to their childhood friendship argue?",
+   "choices": [
+    "That Hermia owes her money from school",
+    "That they grew together like a double cherry — two bodies, one heart — and Hermia should not 'rent our ancient love asunder' for a man's sake",
+    "That they swore never to speak again",
+    "That Demetrius belongs to Helena by promise"
+   ],
+   "answer": 1,
+   "explain": "'And will you rent our ancient love asunder?' The speech is the scene's moral centre: the men are enchanted, but the women's wound is real.",
+   "quote": "And will you rent our ancient love asunder",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why do Lysander and Demetrius leave to fight a duel?",
+   "choices": [
+    "Theseus has ordered a trial by combat",
+    "They are rehearsing Pyramus's fight",
+    "Each now loves Helena and despises Hermia; honour demands they settle the claim by the sword — the juice has armed the quarrel Athens's law began",
+    "They hope to impress Titania"
+   ],
+   "answer": 2,
+   "explain": "Oberon must intervene with fog and mimicry, leading them in circles until they sleep — the duel is prevented by the same art that caused it.",
+   "quote": "Hang off, thou cat, thou burr!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Lysander call Hermia a 'cat' and 'burr' and worse?",
+   "choices": [
+    "Hermia has bitten him in anger",
+    "He has learned Egeus is her real father",
+    "He is quoting Demetrius's insults",
+    "The juice has inverted his love into contempt as total as his devotion was — he shakes her off as an impediment to his new passion"
+   ],
+   "answer": 3,
+   "explain": "'Hang off, thou cat, thou burr!' The cruelty measures the spell: love-juice does not fade love, it reverses its sign.",
+   "quote": "Hang off, thou cat, thou burr!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Oberon order Puck to lead the men astray with imitated voices?",
+   "choices": [
+    "So the rivals exhaust themselves chasing phantoms in the fog and sleep without bloodshed, while Oberon corrects the anointings",
+    "To punish Puck for his earlier mistake",
+    "To frighten the mechanicals away",
+    "To bring the men to Titania's bower"
+   ],
+   "answer": 0,
+   "explain": "Puck's ventriloquism is stage-management as mercy: the wood's mischief turned, for once, to preventing harm.",
+   "quote": "Lord, what fools these mortals be!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Puck apply the remedy to Lysander only, and not to Demetrius?",
+   "choices": [
+    "There is not enough juice left",
+    "Demetrius's enchanted love for Helena is the desired end-state — it restores his original love; Lysander's must be undone so he returns to Hermia",
+    "Demetrius has already woken",
+    "Oberon has forgotten Demetrius"
+   ],
+   "answer": 1,
+   "explain": "The asymmetry is the plot's resolution in embryo: one spell is an error, the other a cure disguised as one.",
+   "quote": "Lord, what fools these mortals be!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "What does Puck's closing couplet promise as he finishes the work?",
+   "choices": [
+    "That the lovers will be punished at dawn",
+    "That Bottom will keep his ass's head",
+    "That when the sleepers wake, the night's errors will seem a dream and a fond pageant — Jack shall have Jill, and all shall be well",
+    "That Oberon will banish him"
+   ],
+   "answer": 2,
+   "explain": "'Jack shall have Jill; nought shall go ill' — the repair is announced before it is seen, in the wood's own rhyming confidence.",
+   "quote": "Lord, what fools these mortals be!",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why is Hermia's exhaustion — 'I can no further crawl' — more than physical?",
+   "choices": [
+    "She has been wounded by Demetrius",
+    "She has eaten fairy food",
+    "She is falling under a sleeping spell of her own",
+    "She has chased a lover who curses her, fought her dearest friend, and lost the plot of her own life; the body gives out where the heart already has"
+   ],
+   "answer": 3,
+   "explain": "She sleeps near Lysander without knowing it — the wood arranges the pairs in darkness that their eyes, waking, will confirm.",
+   "quote": "And will you rent our ancient love asunder",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does the scene need Oberon onstage watching the quarrel?",
+   "choices": [
+    "A presiding intelligence must witness the damage so the audience trusts it will be repaired; Oberon's commentary frames chaos as a play within the wood",
+    "Oberon is trapped by his own spell",
+    "Oberon hopes to recruit Demetrius",
+    "Oberon cannot find his way out"
+   ],
+   "answer": 0,
+   "explain": "Like Prospero, Oberon is author and audience at once — the quarrel is his production, gone wrong and then corrected.",
+   "quote": "O spite! O hell! I see you all are bent",
+   "anchor": "Act III, Scene II · Another part of the wood",
+   "part": 5
+  },
+  {
+   "q": "Why does Oberon release Titania from the spell before waking her?",
+   "choices": [
+    "Titania has agreed to divorce him",
+    "He has the changeling boy now, and seeing her dote on an ass has satisfied his revenge — pity replaces triumph, and he removes the juice so she wakes herself again",
+    "Ariel begs him to stop",
+    "The flower's power has expired"
+   ],
+   "answer": 1,
+   "explain": "With the boy yielded, the quarrel's object is gone; Oberon's music wakes a queen who will loathe her recent love — and reconcile.",
+   "quote": "I have had a most rare vision",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why does Titania's waking cry — 'what visions have I seen!' — matter?",
+   "choices": [
+    "She believes Bottom was a god in disguise",
+    "She wants to find Bottom and marry him",
+    "She remembers loving an ass as a dreamlike horror; Oberon's forgiveness is sealed by her disgust at what the spell made of her",
+    "She has forgotten the changeling entirely"
+   ],
+   "answer": 2,
+   "explain": "'Methought I was enamour'd of an ass' — the shame is the penance, and it is accepted in silence between them.",
+   "quote": "I have had a most rare vision",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why do Oberon and Titania dance and bless Theseus's house?",
+   "choices": [
+    "They are celebrating the boy's birthday",
+    "They hope Theseus will feed them",
+    "They are fleeing Puck's anger",
+    "Their reconciliation restores the wood's government; the fairy blessing on the coming marriages answers the discord that once spoiled the seasons"
+   ],
+   "answer": 3,
+   "explain": "The royal marriage healed, the royal marriages below can proceed — the play's scales settle together.",
+   "quote": "I have had a most rare vision",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why does Theseus overrule Egeus when he finds the lovers?",
+   "choices": [
+    "The pairs are now rightly matched — Demetrius himself renounces Hermia — and Theseus, on his wedding day, chooses joy over the law he upheld in Act I",
+    "Egeus has died in the night",
+    "Demetrius has bribed Theseus",
+    "Helena begs him on her knees"
+   ],
+   "answer": 0,
+   "explain": "'Egeus, I will overbear your will' — the Duke's mercy, not the wood's magic, is what finally frees Hermia.",
+   "quote": "Methinks I see these things with parted eye",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why does Demetrius's explanation of his changed love satisfy Theseus?",
+   "choices": [
+    "He produces a letter from Hermia releasing him",
+    "He describes his love for Hermia melting like snow and his old love for Helena returning as health returns after sickness — a recovery, not a new enchantment, as far as anyone onstage knows",
+    "He claims the fairies ordered it",
+    "He offers Egeus compensation in gold"
+   ],
+   "answer": 1,
+   "explain": "The audience knows a flower did it; the court hears a conversion. The play lets both accounts stand.",
+   "quote": "When everything seems double",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "What does Bottom's 'most rare vision' speech confess?",
+   "choices": [
+    "That he remembers nothing at all",
+    "That he believes he is still dreaming",
+    "That his time with Titania exceeds his wit to expound — a dream past the wit of man — and he will have Quince write it as a ballad, 'Bottom's Dream'",
+    "That he wants to marry Titania"
+   ],
+   "answer": 2,
+   "explain": "'I have had a most rare vision. I have had a dream, past the wit of man to say what dream it was' — the weaver becomes the play's unlikely mystic.",
+   "quote": "I have had a dream, past the wit of man to say what dream it was",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why is Bottom's garbled scripture — 'The eye of man hath not heard' — funny and touching at once?",
+   "choices": [
+    "He is deliberately parodying a priest",
+    "He has been drinking since dawn",
+    "He is quoting Quince's prologue",
+    "He scrambles the senses (eye hearing, ear seeing) exactly as his experience scrambled the world; the muddle is the truest report of the night anyone gives"
+   ],
+   "answer": 3,
+   "explain": "'The eye of man hath not heard, the ear of man hath not seen' — nonsense that conveys the inexpressible better than sense could.",
+   "quote": "The eye of man hath not heard",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why do the lovers agree to treat the night as a dream?",
+   "choices": [
+    "Each remembers reversals too strange and shameful for daylight; Theseus will call them fairy toys, and the couples prefer the explanation that lets them marry in peace",
+    "They have all lost their memories entirely",
+    "Puck has ordered them to forget",
+    "The law punishes belief in fairies"
+   ],
+   "answer": 0,
+   "explain": "'Methinks I see these things with parted eye, when everything seems double' — Hermia's double vision is the night's official verdict.",
+   "quote": "Methinks I see these things with parted eye",
+   "anchor": "Act IV, Scene I · The Wood",
+   "part": 6
+  },
+  {
+   "q": "Why are the mechanicals in despair at the scene's opening?",
+   "choices": [
+    "Quince has lost the script",
+    "Bottom is missing, and without their Pyramus the play is undone — no man in Athens can play the part but he",
+    "The Duke has banned their play",
+    "Snug has broken the lion's head"
+   ],
+   "answer": 1,
+   "explain": "'If he come not, then the play is marred' — the company's grief measures Bottom's indispensability, as he would wish.",
+   "quote": "O most courageous day! O most happy hour!",
+   "anchor": "Act IV, Scene II · Athens. A Room in Quince’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Bottom refuse to tell his friends what happened to him?",
+   "choices": [
+    "He has sworn an oath to Titania",
+    "He cannot remember anything",
+    "He is savouring his secret: 'I am to discourse wonders' — he will not 'tell you' yet, keeping the marvel as his property and their suspense as his triumph",
+    "He fears they will laugh at him"
+   ],
+   "answer": 2,
+   "explain": "The returned hero's reticence is pure Bottom: the dream has made him, in his own eyes, a man of depths.",
+   "quote": "Masters, I am to discourse wonders",
+   "anchor": "Act IV, Scene II · Athens. A Room in Quince’s House",
+   "part": 7
+  },
+  {
+   "q": "What news does Bottom bring that transforms the mourning?",
+   "choices": [
+    "The Duke has doubled their payment in advance",
+    "A second company has withdrawn",
+    "The wedding has been postponed for their sake",
+    "Their play is chosen — 'our play is preferred' — and they must hurry to court with appetites sharp and Bottom's beard trimmed and ribbons ready"
+   ],
+   "answer": 3,
+   "explain": "'O most courageous day! O most happy hour!' The lament becomes a scramble for pomanders and clean linen.",
+   "quote": "O most courageous day! O most happy hour!",
+   "anchor": "Act IV, Scene II · Athens. A Room in Quince’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Bottom order his friends not to eat onions or garlic?",
+   "choices": [
+    "They must 'utter sweet breath' before the court — the workmen's etiquette reaches its height in anxiety about their smell",
+    "The Duke is allergic to garlic",
+    "Onions are Titania's sacred plant",
+    "They must fast before performing by law"
+   ],
+   "answer": 0,
+   "explain": "The detail is the company's whole ambition in miniature: to be, for one night, courtly.",
+   "quote": "Masters, I am to discourse wonders",
+   "anchor": "Act IV, Scene II · Athens. A Room in Quince’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Starveling say Bottom was 'transported'?",
+   "choices": [
+    "He believes Bottom was kidnapped by sailors",
+    "The word means both carried away and transformed — the company senses, without understanding, that something beyond absence happened to him",
+    "He means Bottom took a cart to the palace",
+    "He is quoting the prologue"
+   ],
+   "answer": 1,
+   "explain": "'Where are these hearts?' asks Quince of the missing company — but 'transported' is the scene's accidental truth.",
+   "quote": "Where are these hearts?",
+   "anchor": "Act IV, Scene II · Athens. A Room in Quince’s House",
+   "part": 7
+  },
+  {
+   "q": "What does this little scene do between the wood and the wedding?",
+   "choices": [
+    "It introduces a new villain",
+    "It explains Athenian tax law",
+    "It returns us to daylight, wages and rehearsals — the mortal world reasserting itself — while Bottom's untold dream keeps the night alive inside it",
+    "It delays the wedding by a day"
+   ],
+   "answer": 2,
+   "explain": "The comedy's last movement needs the mechanicals restored and eager; their joy is the bridge to Act V.",
+   "quote": "O most courageous day! O most happy hour!",
+   "anchor": "Act IV, Scene II · Athens. A Room in Quince’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Theseus group 'the lunatic, the lover, and the poet' together?",
+   "choices": [
+    "All three are forbidden at his court",
+    "All three have wronged him personally",
+    "All three are played by the same actor",
+    "All three are 'of imagination all compact' — each sees more than cool reason comprehends: devils, Helen's beauty, forms of things unknown given a local habitation and a name"
+   ],
+   "answer": 3,
+   "explain": "The speech is the play's ars poetica: imagination, condemned as madness, is also the faculty that makes poetry — and this play.",
+   "quote": "The lunatic, the lover, and the poet",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why does Hippolyta answer that the lovers' story is nevertheless 'strange and admirable'?",
+   "choices": [
+    "All their minds, transfigured together, report the same night — a consistency that grows 'to something of great constancy' beyond mere fancy",
+    "She believes in fairies from her Amazon youth",
+    "She wants to contradict Theseus for sport",
+    "She has spoken to Puck herself"
+   ],
+   "answer": 0,
+   "explain": "Her reply is the audience's case: four independent witnesses dreaming alike is evidence, not delusion.",
+   "quote": "These antique fables, nor these fairy toys",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why does Theseus choose the mechanicals' play over the other entertainments?",
+   "choices": [
+    "The other performers have cancelled",
+    "He prefers honest, misguided effort — 'never anything can be amiss when simpleness and duty tender it' — and rejects polished pieces and personal satire",
+    "Egeus demands it as compensation",
+    "The play is the shortest on the list"
+   ],
+   "answer": 1,
+   "explain": "His choice is the court's charity in action: duty offered in clumsiness will be received with grace.",
+   "quote": "The lunatic, the lover, and the poet",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why does Philostrate warn Theseus the play is 'nothing in the world'?",
+   "choices": [
+    "He hates Quince personally",
+    "The play insults Theseus's ancestors",
+    "He has seen the rehearsal and knows its absurdity; his warning sets up the court's real test — to laugh without cruelty",
+    "The actors are drunk"
+   ],
+   "answer": 2,
+   "explain": "'Hard-handed men that work in Athens here, which never labour'd in their minds till now' — Philostrate's contempt is what Theseus's courtesy must answer.",
+   "quote": "These antique fables, nor these fairy toys",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why do the courtiers' jokes during the play not ruin it?",
+   "choices": [
+    "The actors cannot hear the jokes",
+    "Theseus forbids laughing on pain of death",
+    "The play is actually excellent",
+    "Because the play's failure is its success: the workmen's sincerity survives every blunder, and the court, laughing, is celebrating its own wedding in the mirror of botched love"
+   ],
+   "answer": 3,
+   "explain": "Pyramus dies at enormous length to general joy — the tragedy the lovers escaped, performed as farce at their wedding.",
+   "quote": "The lunatic, the lover, and the poet",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why does Bottom, as Pyramus, keep breaking character to answer the audience?",
+   "choices": [
+    "He cannot let an error or a joke pass uncorrected — the actor keeps stepping out of the fiction to defend it, which is the company's whole style",
+    "He has forgotten his lines entirely",
+    "Theseus has commanded explanations",
+    "He is angry at Demetrius personally"
+   ],
+   "answer": 0,
+   "explain": "Bottom correcting the Duke's court mid-death-scene is the mechanicals' glory: illusion never stood a chance against his helpfulness.",
+   "quote": "Are of imagination all compact",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "What does Theseus mean by saying the best plays are 'but shadows'?",
+   "choices": [
+    "That plays should be performed in darkness",
+    "Even fine theatre is imitation; if the worst play is received with imagination's help, the audience's own fancy does half the work — a defence of this play too",
+    "That actors are like ghosts",
+    "That he prefers hunting to theatre"
+   ],
+   "answer": 1,
+   "explain": "'The best in this kind are but shadows; and the worst are no worse, if imagination amend them' — the newlyweds are instructed how to watch, as we are.",
+   "quote": "Are of imagination all compact",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why does Puck enter with a broom after the mortals leave?",
+   "choices": [
+    "He is punishing himself for his errors",
+    "He has been hired by Theseus",
+    "To sweep the dust behind the door — the fairy world's humble housekeeping — before Oberon and Titania enter to bless the house",
+    "He is hiding from Oberon"
+   ],
+   "answer": 2,
+   "explain": "The broom is the play's scale in an image: cosmic blessings begin with sweeping up.",
+   "quote": "If we shadows have offended",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "What does Oberon's blessing of the bridal beds promise?",
+   "choices": [
+    "That the couples will never quarrel again",
+    "That Athens will win its next war",
+    "That the mechanicals will be ennobled",
+    "That the couples' children shall be fortunate and free of nature's marks — moles, harelips, scars — the fairy peace extended into generations"
+   ],
+   "answer": 3,
+   "explain": "The blessing answers Act I's death sentence: the house that threatened Hermia is now consecrated to her children's happiness.",
+   "quote": "If we shadows have offended",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  },
+  {
+   "q": "Why does Puck's epilogue ask the audience to think they have 'but slumber'd here'?",
+   "choices": [
+    "It offers the whole play as the audience's own dream — if they pardon its shadows, Robin will restore amends and the fiction dissolves kindly",
+    "The play was performed at midnight only",
+    "Puck fears prosecution for the juice",
+    "The actors are actually asleep backstage"
+   ],
+   "answer": 0,
+   "explain": "'Think but this, and all is mended' — the epilogue hands the night's events to us as our dream, asking applause as the price of waking.",
+   "quote": "Think but this, and all is mended",
+   "anchor": "Act V, Scene I · Athens. An Apartment in the Palace of Theseus",
+   "part": 8
+  }
+ ]
+}

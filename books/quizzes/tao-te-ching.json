@@ -1,0 +1,837 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Names, water, and emptiness to start, friend — the opening chapters lay down the whole way.",
+  "1": "The sage stands apart from the banquet here — humility, stillness, and knowing when to stop.",
+  "2": "The second book opens with a falling ladder — virtue, benevolence, righteousness, propriety — and climbs back by softness.",
+  "3": "Small fish, three treasures, and the softest thing in the world — the closing chapters, lamp lit."
+ },
+ "questions": [
+  {
+   "q": "Why does the book open by saying the Tao that can be trodden is not the enduring and unchanging Tao?",
+   "choices": [
+    "Because only sages are permitted to walk the true road",
+    "Because the Tao changes its course every generation",
+    "Because anything that can be named or followed as a fixed way is already a fixed form, not the unchanging source",
+    "Because Laozi had not yet settled on a name for it"
+   ],
+   "answer": 2,
+   "explain": "Chapter 1 sets the terms for everything after it: once the Tao is named and treated as a definite path, it has been divided into a thing among things, and the enduring source is precisely what precedes all naming.",
+   "quote": "The Tao that can be trodden is not the enduring and unchanging Tao.",
+   "anchor": "Ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Conceived of as having no name, the Tao is called what?",
+   "choices": [
+    "The Originator of heaven and earth",
+    "The Mother of all things",
+    "The ruler of the spirits",
+    "The pattern of the sage"
+   ],
+   "answer": 0,
+   "explain": "Chapter 1 gives the Tao two aspects: nameless, it is the Originator of heaven and earth; named, it is the Mother of all things. The pair frames the book's constant movement between the source and its manifestations.",
+   "quote": "(Conceived of as) having no name, it is the Originator of heaven and earth",
+   "anchor": "Ch. 1",
+   "part": 0
+  },
+  {
+   "q": "Why do beauty and ugliness, difficulty and ease, arise together in Chapter 2?",
+   "choices": [
+    "Because heaven decreed that all things come in pairs",
+    "Because the sage teaches people to compare things",
+    "Because men agreed on the words at the same council",
+    "Because each is known only through its opposite — fixing one term calls the other into being"
+   ],
+   "answer": 3,
+   "explain": "Chapter 2 argues that opposites are not found in the world but produced by our discriminating: to know the beautiful as beautiful is already to have ugliness. This is why the sage, who sees through the pairs, can act without forcing.",
+   "quote": "existence and non-existence give birth the one to (the idea of) the other",
+   "anchor": "Ch. 2",
+   "part": 0
+  },
+  {
+   "q": "The sage 'manages affairs without doing anything, and conveys his instructions without the use of speech.' This is the book's first statement of which practice?",
+   "choices": [
+    "Ritual propriety",
+    "Wu wei — acting without forced purpose",
+    "Government by law and punishment",
+    "Filial obedience"
+   ],
+   "answer": 1,
+   "explain": "Chapter 2 introduces wu wei, the book's central art: the sage does not impose designs on things, so things order themselves, and his teaching works by example rather than proclamation.",
+   "quote": "Therefore the sage manages affairs without doing anything, and conveys his instructions without the use of speech.",
+   "anchor": "Ch. 2",
+   "part": 0
+  },
+  {
+   "q": "Why does the sage of Chapter 3 refuse to value and employ men of superior ability?",
+   "choices": [
+    "Because superior ability is always a fraud",
+    "Because the people cannot recognise ability when they see it",
+    "Because exalting worthies sets the people competing and contending for honour and place",
+    "Because a ruler should reserve every office for his own family"
+   ],
+   "answer": 2,
+   "explain": "Chapter 3 traces disorder to desire stirred up by display: prize rare things and people steal; honour the able and people rival one another. The sage therefore empties minds of covetous knowledge and fills bellies instead.",
+   "quote": "Not to value and employ men of superior ability is the way to keep the people from rivalry among themselves",
+   "anchor": "Ch. 3",
+   "part": 0
+  },
+  {
+   "q": "The Tao is like the emptiness of a vessel. What warning does Chapter 4 attach to using it?",
+   "choices": [
+    "Never use it, lest it be exhausted",
+    "Guard against all fulness in employing it",
+    "Fill it before others can claim it",
+    "Break the vessel to set the Tao free"
+   ],
+   "answer": 1,
+   "explain": "Chapter 4's vessel is useful because it is empty and is never filled up in use. The warning generalises: fulness — of knowledge, desire, or self — is what blocks the Tao's working.",
+   "quote": "The Tao is (like) the emptiness of a vessel; and in our employment of it we must be on our guard against all fulness.",
+   "anchor": "Ch. 4",
+   "part": 0
+  },
+  {
+   "q": "Heaven and earth deal with all things 'as the dogs of grass are dealt with.' What does the image claim?",
+   "choices": [
+    "That heaven hates mankind and delights in sacrifice",
+    "That the people should be punished like animals",
+    "That straw dogs are sacred objects to be worshipped",
+    "That heaven, earth and the sage act without sentimental benevolence — things serve their turn in the rite and are set aside without favour"
+   ],
+   "answer": 3,
+   "explain": "Straw dogs were offerings used in a ceremony and discarded afterwards, neither loved nor hated. Chapter 5 uses them to deny that nature runs on human-style benevolence — a hard saying the sage copies by not ruling from personal feeling.",
+   "quote": "they deal with all things as the dogs of grass are dealt with",
+   "anchor": "Ch. 5",
+   "part": 0
+  },
+  {
+   "q": "Why does the sage who 'puts his own person last' find it 'in the foremost place' in Chapter 7?",
+   "choices": [
+    "Because the people are easily deceived by a show of humility",
+    "Because heaven repays humility with rank after death",
+    "Because by not striving for place he is given place — selflessness is what completes the self",
+    "Because he seizes power quietly once trusted"
+   ],
+   "answer": 2,
+   "explain": "Chapter 7 reasons from heaven and earth, which endure because they do not live for themselves. The sage's self-forgetting is not self-denial for its own sake; it is the mechanism by which his person is preserved and advanced.",
+   "quote": "Therefore the sage puts his own person last, and yet it is found in the foremost place",
+   "anchor": "Ch. 7",
+   "part": 0
+  },
+  {
+   "q": "Why is water, in Chapter 8, the nearest image of the highest excellence?",
+   "choices": [
+    "It benefits all things and, without striving, settles in the low place which all men dislike",
+    "It is the strongest of the elements in battle",
+    "It is rare, pure, and difficult to obtain",
+    "It always flows upward toward heaven"
+   ],
+   "answer": 0,
+   "explain": "Chapter 8 makes water the book's master image: it nourishes everything, seeks the low ground men avoid, and precisely by not contending is never at fault. The sage-ruler of later chapters is water-like in the same way.",
+   "quote": "The highest excellence is like (that of) water.",
+   "anchor": "Ch. 8",
+   "part": 0
+  },
+  {
+   "q": "'It is better to leave a vessel unfilled, than to attempt to carry it when it is full.' What lesson does Chapter 9 draw?",
+   "choices": [
+    "Wealth should be buried where thieves cannot find it",
+    "A full vessel makes the best impression on guests",
+    "Stop before the brim: what is over-sharpened, over-filled, or over-accumulated cannot be kept",
+    "Never begin anything that cannot be finished"
+   ],
+   "answer": 2,
+   "explain": "Chapter 9 strings together the sharpened point that blunts, the hall of gold and jade that cannot be guarded, and riches that breed arrogance. Knowing when to stop — a theme Chapter 32 and Chapter 44 take up again — is the practical form of the vessel's emptiness.",
+   "quote": "It is better to leave a vessel unfilled, than to attempt to carry it when it is full.",
+   "anchor": "Ch. 9",
+   "part": 0
+  },
+  {
+   "q": "In Chapter 11, what is it that makes the wheel, the clay vessel, and the room actually useful?",
+   "choices": [
+    "The spokes, clay, and walls they are made of",
+    "The reputation of the craftsman who made them",
+    "Their painted decoration",
+    "The empty space at their centre — the nothing they contain"
+   ],
+   "answer": 3,
+   "explain": "Chapter 11 is the book's clearest statement that non-being does the work: thirty spokes share one hub, but the axle-hole turns the wheel. What has positive existence serves adaptation; what has not provides the usefulness.",
+   "quote": "The thirty spokes unite in the one nave; but it is on the empty space (for the axle), that the use of the wheel depends.",
+   "anchor": "Ch. 11",
+   "part": 0
+  },
+  {
+   "q": "Why is the Tao named 'the Equable,' 'the Inaudible,' and 'the Subtle' in Chapter 14?",
+   "choices": [
+    "Because it hides in three separate places",
+    "Because it is looked for and not seen, listened for and not heard, grasped for and not held — it escapes every sense",
+    "Because three rival schools gave it three names",
+    "Because it appears only in dreams"
+   ],
+   "answer": 1,
+   "explain": "Chapter 14 insists the Tao cannot be made the subject of description: the three failed senses blend into 'The One.' This is Chapter 1's unnameable Tao stated from the side of human perception.",
+   "quote": "We look at it, and we do not see it, and we name it 'the Equable.'",
+   "anchor": "Ch. 14",
+   "part": 0
+  },
+  {
+   "q": "When growing things have displayed their luxuriant growth, Chapter 16 says we see each of them do what?",
+   "choices": [
+    "Multiply without end",
+    "Pass into the possession of men",
+    "Return to its root — the stillness that reports its appointed end fulfilled",
+    "Rise up to heaven"
+   ],
+   "answer": 2,
+   "explain": "Chapter 16 makes return the law of all processes: vacancy and stillness let the sage watch things flourish and come back to their root. Knowing this 'unchanging rule' is what the chapter calls intelligence, and it grounds the book's politics of non-interference.",
+   "quote": "This returning to their root is what we call the state of stillness",
+   "anchor": "Ch. 16",
+   "part": 0
+  },
+  {
+   "q": "In the highest antiquity, how did the people stand toward their rulers, according to Chapter 17?",
+   "choices": [
+    "They loved them and praised them",
+    "They did not know that there were rulers at all",
+    "They feared them",
+    "They despised them"
+   ],
+   "answer": 1,
+   "explain": "Chapter 17 ranks ages by how visible rule is: best, when the people barely know rulers exist; then loved and praised; then feared; then despised. The ranking measures every later chapter's advice on governing by non-action.",
+   "quote": "In the highest antiquity, (the people) did not know that there were (their rulers).",
+   "anchor": "Ch. 17",
+   "part": 0
+  },
+  {
+   "q": "Why do benevolence and righteousness only 'come into vogue' after the Great Tao has ceased to be observed (Chapter 18)?",
+   "choices": [
+    "Because Confucius invented them in a degenerate age",
+    "Because rulers commanded them by law",
+    "Because in the earliest age men were too poor to practise virtue",
+    "Because they are named substitutes: the virtues are preached only when the spontaneous wholeness they imitate has been lost"
+   ],
+   "answer": 3,
+   "explain": "Chapter 18 gives the book's decline story in miniature — when the Tao is lost, benevolence and righteousness appear, and with wisdom and shrewdness comes great hypocrisy. Chapter 38 repeats the same sequence as a formal ladder.",
+   "quote": "When the Great Tao (Way or Method) ceased to be observed, benevolence and righteousness came into vogue.",
+   "anchor": "Ch. 18",
+   "part": 0
+  },
+  {
+   "q": "In Chapter 20, how does the speaker contrast himself with the multitude of men?",
+   "choices": [
+    "They feast and climb the spring tower, satisfied and pleased, while he alone seems listless, still, and benighted",
+    "They are poor and hungry while he alone is rich",
+    "They study books while he alone refuses all learning",
+    "They fear death while he alone laughs at it"
+   ],
+   "answer": 0,
+   "explain": "Chapter 20 is the book's most personal chapter: the crowd enjoys the banquet and the spring tower, while the follower of the Tao appears dull and drifting, prizing 'the nourishment that comes from the mother.' The contrast explains why the sage of Chapter 17 rules without being noticed.",
+   "quote": "The multitude of men look satisfied and pleased; as if enjoying a full banquet, as if mounted on a tower in spring.",
+   "anchor": "Ch. 20",
+   "part": 1
+  },
+  {
+   "q": "'He is free from self-display, and therefore he shines.' Why does Chapter 22 credit humility with this effect?",
+   "choices": [
+    "Because onlookers mistake humility for weakness and yield to it",
+    "Because heaven keeps a ledger and repays the humble",
+    "Because it is through not striving that no one in the world is able to strive with him — nothing he asserts can be contested",
+    "Because self-display is forbidden by the rites"
+   ],
+   "answer": 2,
+   "explain": "Chapter 22 builds its paradoxes ('the partial becomes complete; the crooked, straight') into a portrait of the sage who embraces the One: he does not display, assert, boast, or pride himself, so the world acknowledges what he never claimed.",
+   "quote": "He is free from self-display, and therefore he shines",
+   "anchor": "Ch. 22",
+   "part": 1
+  },
+  {
+   "q": "What does the violent wind that 'does not last for a whole morning' teach in Chapter 23?",
+   "choices": [
+    "That weather omens should govern the calendar",
+    "That even Heaven and Earth cannot sustain spasmodic, forced action — how much less can man; nature's way is unforced and mostly silent",
+    "That armies should not march in the rain",
+    "That speech is always dangerous"
+   ],
+   "answer": 1,
+   "explain": "Chapter 23 opens by tying abstinence from speech to obeying nature's spontaneity: storms are heaven and earth's most violent efforts, and even they cannot last. Forced exertion in government or self-cultivation fails for the same reason.",
+   "quote": "A violent wind does not last for a whole morning; a sudden rain does not last for the whole day.",
+   "anchor": "Ch. 23",
+   "part": 1
+  },
+  {
+   "q": "Chapter 24 opens with a man standing on tiptoe and a man stretching his legs. What is wrong with both?",
+   "choices": [
+    "They are practising forbidden exercises",
+    "They offend against the rites of the court",
+    "They are too poor to own shoes",
+    "Straining beyond one's natural measure defeats itself — the tiptoe man does not stand firm, the strider does not walk easily"
+   ],
+   "answer": 3,
+   "explain": "Chapter 24 turns bodily strain into a moral law: self-display and self-assertion are the tiptoeing of the soul, and the chapter calls such excess 'superfluous' — the same failure Chapter 9 found in the over-filled vessel.",
+   "quote": "He who stands on his tiptoes does not stand firm",
+   "anchor": "Ch. 24",
+   "part": 1
+  },
+  {
+   "q": "Chapter 25 describes 'something undefined and complete, coming into existence before Heaven and Earth.' Why does the speaker only 'give it the designation of the Tao'?",
+   "choices": [
+    "Because its true name is a state secret",
+    "Because he does not know its name — the designation is an effort made for want of a better word",
+    "Because the name was revealed to him in a dream",
+    "Because naming it is forbidden on pain of death"
+   ],
+   "answer": 1,
+   "explain": "Chapter 25 returns to Chapter 1's problem: the thing existed before heaven and earth and may be regarded as the Mother of all things, but the speaker confesses he does not know its name. 'Tao' is a makeshift label, not a definition.",
+   "quote": "There was something undefined and complete, coming into existence before Heaven and Earth.",
+   "anchor": "Ch. 25",
+   "part": 1
+  },
+  {
+   "q": "'Man takes his law from the Earth; the Earth takes its law from Heaven; Heaven takes its law from the Tao.' What, then, is the Tao's law?",
+   "choices": [
+    "The commands of the first emperor",
+    "The rites handed down by the ancients",
+    "Its being what it is — the Tao follows only its own nature",
+    "The movements of the stars"
+   ],
+   "answer": 2,
+   "explain": "Chapter 25 ends its chain of models with a deliberate circle-breaker: everything else takes its law from something above it, but the Tao's law is its own being. This is why no rule, name, or rite can be imposed on it from outside.",
+   "quote": "Man takes his law from the Earth; the Earth takes its law from Heaven; Heaven takes its law from the Tao.",
+   "anchor": "Ch. 25",
+   "part": 1
+  },
+  {
+   "q": "'Gravity is the root of lightness; stillness, the ruler of movement.' Why does Chapter 26 warn the wise prince never to stray far from his baggage waggons?",
+   "choices": [
+    "Because thieves target a prince's baggage",
+    "Because the waggons carry the state's sacred vessels",
+    "Because an army marches on its stomach",
+    "Because the heavy and still are the root of the light and moving — losing touch with the root, however splendid the view, is losing one's base"
+   ],
+   "answer": 3,
+   "explain": "Chapter 26 makes logistics into metaphysics: the baggage train is the prince's gravity. A ruler seduced by lightness and motion abandons the root that makes rule possible — the same stillness Chapter 16 called the state of return.",
+   "quote": "Gravity is the root of lightness; stillness, the ruler of movement.",
+   "anchor": "Ch. 26",
+   "part": 1
+  },
+  {
+   "q": "Why does the skilful traveller of Chapter 27 leave 'no traces of his wheels or footsteps'?",
+   "choices": [
+    "Because he travels only by night",
+    "Because mastery works without forcing anything, so nothing bears its mark — the skilled leave the world as they found it",
+    "Because he is fleeing from his enemies",
+    "Because his carriage is drawn by spirits"
+   ],
+   "answer": 1,
+   "explain": "Chapter 27 lists masters — traveller, speaker, reckoner, gaoler — whose perfection is tracelessness: nothing to be blamed, no tally needed, nothing shut out. It ends by making the man of skill a teacher to the unskilled, and the unskilled his capital.",
+   "quote": "The skilful traveller leaves no traces of his wheels or footsteps",
+   "anchor": "Ch. 27",
+   "part": 1
+  },
+  {
+   "q": "Chapter 28 speaks of the 'unwrought material' that, divided, forms vessels. What is the sage's relation to it?",
+   "choices": [
+    "He carves it into as many vessels as possible",
+    "He sells it to the highest bidder",
+    "Undivided, it is the uncarved simplicity he keeps; when employed, he becomes head of the officers without cutting or dividing the people",
+    "He burns it as an offering"
+   ],
+   "answer": 2,
+   "explain": "The uncarved block is the book's image for the Tao's simplicity before names and offices divide it. Chapter 28's sage, 'when employed, becomes the Head of all the Officers' precisely by not lopping the whole into functions — Chapter 37 ends the first book on the same 'nameless simplicity.'",
+   "quote": "The unwrought material, when divided and distributed, forms vessels.",
+   "anchor": "Ch. 28",
+   "part": 1
+  },
+  {
+   "q": "Why does Chapter 30 say that wherever a host is stationed, 'briars and thorns spring up'?",
+   "choices": [
+    "Because soldiers trample the crops by accident",
+    "Because war is followed by bad years and devastation — force used for mastery defeats the very order it claims to serve",
+    "Because thorns are planted as defences",
+    "Because the gods curse every battlefield"
+   ],
+   "answer": 1,
+   "explain": "Chapter 30 advises the counsellor of a prince never to assert mastery by force of arms: armies leave thorn-fields and famine years behind them. The skilful commander strikes a decisive blow and stops — the military form of knowing when to stop.",
+   "quote": "Wherever a host is stationed, briars and thorns spring up.",
+   "anchor": "Ch. 30",
+   "part": 1
+  },
+  {
+   "q": "In Chapter 32, once the Tao 'proceeds to action, it has a name.' What should men do at that point, and why?",
+   "choices": [
+    "Invent more names, to honour it fully",
+    "Forget the name and return to war",
+    "Sacrifice to the name at the ancestral temple",
+    "Know to rest in it — knowing when to stop is what frees them from risk of failure and error"
+   ],
+   "answer": 3,
+   "explain": "Chapter 32 holds the book's doctrine of limits: names are necessary once action begins, but safety lies in knowing where to stop within them. It is Chapter 9's unfilled vessel restated as a rule for language and ambition alike.",
+   "quote": "When it once has that name, (men) can know to rest in it.",
+   "anchor": "Ch. 32",
+   "part": 1
+  },
+  {
+   "q": "Chapter 33 ranks two kinds of knowledge and two kinds of strength. Which pairing is higher in each case?",
+   "choices": [
+    "Knowing others, and overcoming others",
+    "Knowing oneself, and overcoming oneself",
+    "Knowing heaven, and overcoming heaven",
+    "Knowing the ancients, and overcoming the ancients"
+   ],
+   "answer": 1,
+   "explain": "Chapter 33 turns Chapter 25's cosmology inward: discerning is knowing other men, intelligence is knowing oneself; strength overcomes others, but might overcomes oneself. The chapter also defines riches as being satisfied with one's lot.",
+   "quote": "He who knows other men is discerning; he who knows himself is intelligent.",
+   "anchor": "Ch. 33",
+   "part": 1
+  },
+  {
+   "q": "Chapter 36 calls its doctrine 'Hiding the light of his procedure.' Which of these is one of its sayings?",
+   "choices": [
+    "The hard overcomes the soft by pressure",
+    "The soft overcomes the hard; and the weak the strong",
+    "The strong should announce their plans openly",
+    "Fishes should be shown to all the people"
+   ],
+   "answer": 1,
+   "explain": "Chapter 36 lists reversals — weakening begins with strengthening, overthrow with raising up — and draws the moral that softness and weakness overcome hardness and strength. It also warns that a state's sharp instruments, like fish in the deep, should not be displayed.",
+   "quote": "The soft overcomes the hard; and the weak the strong.",
+   "anchor": "Ch. 36",
+   "part": 1
+  },
+  {
+   "q": "Chapter 37 closes the first book: the Tao 'does nothing (for the sake of doing it), and so there is nothing which it does not do.' How does this bear on princes and kings?",
+   "choices": [
+    "They should abdicate and become hermits",
+    "They should double their decrees so nothing is left undone",
+    "If they could maintain the Tao, all things would of themselves be transformed — rule by non-action, not by intervention",
+    "They should conquer the neighbouring states"
+   ],
+   "answer": 2,
+   "explain": "Chapter 37 is the hinge of the whole book: the Tao's purposeless doing-nothing leaves nothing undone, and a ruler who keeps it governs a world that transforms itself. The 'nameless simplicity' it ends on answers Chapter 28's uncarved block.",
+   "quote": "The Tao in its regular course does nothing (for the sake of doing it), and so there is nothing which it does not do.",
+   "anchor": "Ch. 37",
+   "part": 1
+  },
+  {
+   "q": "Chapter 38 arranges a sequence of decline. When the Tao was lost, what appeared in its place?",
+   "choices": [
+    "Benevolence",
+    "Its attributes (virtue)",
+    "Righteousness",
+    "The proprieties"
+   ],
+   "answer": 1,
+   "explain": "Chapter 38 formalises Chapter 18's story into a ladder: Tao lost, its attributes appear; attributes lost, benevolence; benevolence lost, righteousness; righteousness lost, the proprieties. Each step is a thinner, more external substitute for the step above it.",
+   "quote": "when the Tao was lost, its attributes appeared; when its attributes were lost, benevolence appeared",
+   "anchor": "Ch. 38",
+   "part": 2
+  },
+  {
+   "q": "Why is propriety called 'the attenuated form of leal-heartedness and good faith, and the commencement of disorder'?",
+   "choices": [
+    "Because ceremonies are expensive to maintain",
+    "Because propriety is the husk that remains when inward sincerity is gone — rule by outward form is where disorder begins",
+    "Because the ancients had no ceremonies at all",
+    "Because good faith is a modern invention"
+   ],
+   "answer": 1,
+   "explain": "Chapter 38 judges by fruit versus flower: propriety is leal-heartedness worn thin, all show and enforcement, and where form must compel what feeling no longer supplies, disorder has already started. The great man therefore dwells with the fruit, not the flower.",
+   "quote": "propriety is the attenuated form of leal-heartedness and good faith, and is also the commencement of disorder",
+   "anchor": "Ch. 38",
+   "part": 2
+  },
+  {
+   "q": "Chapter 39 says dignity finds its root in meanness and the lofty its stability in lowliness. What practice follows for the ruler?",
+   "choices": [
+    "He should hide his rank from the people",
+    "He should take the low names for himself — 'orphan,' 'small,' 'unworthy' — as kings and princes in fact do",
+    "He should abolish all titles",
+    "He should live in a cottage outside the capital"
+   ],
+   "answer": 1,
+   "explain": "Chapter 39 lists what has 'got the One' — heaven, earth, spirits, valleys, kings — and notes that kings keep their root by styling themselves orphans and unworthy ones. Lowliness is not humility theatre; it is the load-bearing base of height, as Chapter 66's rivers argue again.",
+   "quote": "dignity finds its (firm) root in its (previous) meanness",
+   "anchor": "Ch. 39",
+   "part": 2
+  },
+  {
+   "q": "Chapter 40 traces all things back through existence to non-existence. What does this origin imply about the Tao's mode of working?",
+   "choices": [
+    "That the world is an illusion to be despised",
+    "That nothing can ever be known about origins",
+    "That being itself springs from non-being — the Tao works by reversal and weakness, not by force",
+    "That men should return to a state of savagery"
+   ],
+   "answer": 2,
+   "explain": "Chapter 40 is the book's shortest cosmology: the movement of the Tao proceeds by contraries, weakness marks its course, and existence itself is born of non-existence. Chapters 43 and 78 draw the practical conclusion — the softest overcomes the hardest.",
+   "quote": "All things under heaven sprang from It as existing (and named)",
+   "anchor": "Ch. 40",
+   "part": 2
+  },
+  {
+   "q": "How do the three classes of scholars in Chapter 41 respond when they hear about the Tao?",
+   "choices": [
+    "All three reject it as nonsense",
+    "The highest earnestly practise it; the middle waver between belief and disbelief; the lowest laugh at it aloud",
+    "The highest laugh; the lowest write commentaries",
+    "All three demand proof before listening further"
+   ],
+   "answer": 1,
+   "explain": "Chapter 41 measures the Tao by its receptions: earnest practice, half-belief, and laughter — and adds that without the laughter it would not be the Tao. The paradox protects the teaching from being graded by popular response.",
+   "quote": "Scholars of the highest class, when they hear about the Tao, earnestly carry it into practice.",
+   "anchor": "Ch. 41",
+   "part": 2
+  },
+  {
+   "q": "'The Tao produced One; One produced Two; Two produced Three; Three produced All things.' What does this sequence in Chapter 42 describe?",
+   "choices": [
+    "The genealogy of the first emperors",
+    "The divisions of the calendar",
+    "How the undifferentiated source unfolds, step by step, into the multiplicity of the world",
+    "The ranks of the civil service"
+   ],
+   "answer": 2,
+   "explain": "Chapter 42 gives the book's cosmogony in one line: unity differentiates until 'all things' stand forth, each leaving the dark behind and embracing the light. It is Chapter 40's 'existence from non-existence' told as a generation series.",
+   "quote": "The Tao produced One; One produced Two; Two produced Three; Three produced All things.",
+   "anchor": "Ch. 42",
+   "part": 2
+  },
+  {
+   "q": "Chapter 43 says the softest thing in the world 'dashes against and overcomes the hardest.' What does the speaker say he learns from this?",
+   "choices": [
+    "That cavalry should replace infantry",
+    "That water should be worshipped as a god",
+    "That fortresses are useless",
+    "The advantage of doing nothing with a purpose — the teaching without words and benefit of non-action that few attain"
+   ],
+   "answer": 3,
+   "explain": "Chapter 43 generalises from the softest thing entering where there is no crevice: what has no substantial existence penetrates the hardest. This is the physical proof behind wu wei, and the chapter admits few in the world reach it.",
+   "quote": "The softest thing in the world dashes against and overcomes the hardest",
+   "anchor": "Ch. 43",
+   "part": 2
+  },
+  {
+   "q": "Why, in Chapter 46, are the swift horses sent back to the dung-carts when the Tao prevails?",
+   "choices": [
+    "Because the roads have fallen into ruin",
+    "Because when the Tao prevails there is no war to breed cavalry for — horses return to farm work, and war-horses are bred in the border lands only when the Tao is disregarded",
+    "Because the people have grown too poor for horses",
+    "Because dung is needed for the altars"
+   ],
+   "answer": 1,
+   "explain": "Chapter 46 reads a society by its horses: cavalry on the frontier means the Tao is lost; plough-horses mean it prevails. The chapter locates the root of war not in enemies but in ambition and discontent at home.",
+   "quote": "When the Tao prevails in the world, they send back their swift horses to (draw) the dung-carts.",
+   "anchor": "Ch. 46",
+   "part": 2
+  },
+  {
+   "q": "'Without going outside his door, one understands (all that takes place) under the sky.' Why does Chapter 47 say the farther one goes out, the less one knows?",
+   "choices": [
+    "Because foreign countries corrupt the traveller",
+    "Because books of travel are full of lies",
+    "Because knowledge of the Tao is not accumulated by ranging abroad — the sage knows without travelling and acts without striving",
+    "Because the roads beyond the door are dangerous"
+   ],
+   "answer": 2,
+   "explain": "Chapter 47 opposes two epistemologies: the traveller's, which thins as it spreads, and the sage's, which knows by stillness at the centre. It prepares Chapter 48's contrast between learning, which daily increases, and the Tao, which daily diminishes.",
+   "quote": "Without going outside his door, one understands (all that takes place) under the sky",
+   "anchor": "Ch. 47",
+   "part": 2
+  },
+  {
+   "q": "Chapter 48 contrasts learning with the pursuit of the Tao. How do they differ from day to day?",
+   "choices": [
+    "Learning diminishes; the Tao increases",
+    "Both increase together",
+    "Learning increases knowledge day by day; the Tao diminishes doing day by day, until one arrives at doing nothing on purpose",
+    "Both are abandoned after the first year"
+   ],
+   "answer": 2,
+   "explain": "Chapter 48 is the book's discipline in one contrast: study adds, the Tao subtracts — purposes, contrivances, interferences — 'he diminishes it and again diminishes it' until non-action is reached and, by it, the kingdom is gained without trouble.",
+   "quote": "he who devotes himself to the Tao (seeks) from day to day to diminish (his doing)",
+   "anchor": "Ch. 48",
+   "part": 2
+  },
+  {
+   "q": "'The sage has no invariable mind of his own; he makes the mind of the people his mind.' What follows from this in Chapter 49?",
+   "choices": [
+    "The sage flatters every faction in turn",
+    "The sage abandons judgement and lets crime go unchecked",
+    "The sage holds referendums on every decree",
+    "Having no fixed mind of his own to impose, he is good to the good and to the not-good alike, and keeps his mind in indifference to all"
+   ],
+   "answer": 3,
+   "explain": "Chapter 49's sage rules by receptivity rather than programme: goodness is met with goodness and badness also with goodness, 'and thus all become good.' It is the political application of Chapter 5's impartiality.",
+   "quote": "The sage has no invariable mind of his own; he makes the mind of the people his mind.",
+   "anchor": "Ch. 49",
+   "part": 2
+  },
+  {
+   "q": "Chapter 52 counsels keeping the mouth closed and shutting the portals of the senses. What is promised to the one who does?",
+   "choices": [
+    "Wealth and long life",
+    "Exemption from laborious exertion all his life — while the open mouth, spent on promoting affairs, leaves no safety",
+    "The gift of prophecy",
+    "The praise of his neighbours"
+   ],
+   "answer": 1,
+   "explain": "Chapter 52 traces safety to economy of the senses: knowing the mother (the Tao) and keeping to her, one guards the gateways through which trouble enters. It echoes Chapter 47 — the less spent outward, the more kept within.",
+   "quote": "Let him keep his mouth closed, and shut up the portals (of his nostrils), and all his life he will be exempt from laborious exertion.",
+   "anchor": "Ch. 52",
+   "part": 2
+  },
+  {
+   "q": "Why is the man full of the Tao's attributes, in Chapter 55, 'like an infant'?",
+   "choices": [
+    "Because he has forgotten everything he learned",
+    "Because infants are praised by everyone",
+    "Because in him harmony is complete and unspent — poisonous insects will not sting him, nor fierce beasts seize him; his wholeness has not yet hardened into striving",
+    "Because he must be carried by others"
+   ],
+   "answer": 2,
+   "explain": "Chapter 55's infant has bones weak and sinews soft yet a firm grasp: vitality at its fullest before desire and knowledge divide it. The chapter warns that whatever grows strong and hardens has begun to age against the Tao — Chapter 76's doctrine in embryo.",
+   "quote": "He who has in himself abundantly the attributes (of the Tao) is like an infant.",
+   "anchor": "Ch. 55",
+   "part": 2
+  },
+  {
+   "q": "'He who knows (the Tao) does not (care to) speak (about it).' What does Chapter 56 infer about the ready speaker?",
+   "choices": [
+    "He should be appointed to high office",
+    "He who is ever ready to speak about it does not know it",
+    "He should be silenced by law",
+    "He knows a lesser but genuine part of it"
+   ],
+   "answer": 1,
+   "explain": "Chapter 56 closes the part by returning to Chapter 1: the nameable is not the enduring. The knower shuts his mouth, blunts his sharp points, and becomes someone who can be neither courted nor shunned — beyond profit, injury, honour, and meanness alike.",
+   "quote": "He who knows (the Tao) does not (care to) speak (about it)",
+   "anchor": "Ch. 56",
+   "part": 2
+  },
+  {
+   "q": "For governing oneself and serving heaven, Chapter 59 says 'there is nothing like' what?",
+   "choices": [
+    "Sacrifice",
+    "Learning",
+    "Moderation",
+    "Severity"
+   ],
+   "answer": 2,
+   "explain": "Chapter 59 makes moderation the engine of return: by it a man effects 'an early return' to his normal state and accumulates the Tao's attributes until no obstacle stands. It is knowing when to stop, from Chapters 9 and 32, applied to the whole economy of life.",
+   "quote": "For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation.",
+   "anchor": "Ch. 59",
+   "part": 2
+  },
+  {
+   "q": "'Governing a great state is like cooking small fish.' What is the point of the comparison in Chapter 60?",
+   "choices": [
+    "Small fish are ruined by poking and stirring — a state governed by the Tao must be handled lightly, or it falls apart",
+    "A great state needs a master chef at its head",
+    "Rulers should eat simply",
+    "Fish symbolise the people who must be netted"
+   ],
+   "answer": 0,
+   "explain": "Chapter 60's kitchen image is wu wei in government: over-handling breaks the dish. Governed according to the Tao, the state is left so undisturbed that even the spirits of the departed do not trouble it.",
+   "quote": "Governing a great state is like cooking small fish.",
+   "anchor": "Ch. 60",
+   "part": 3
+  },
+  {
+   "q": "What makes a state great, according to Chapter 61's opening image?",
+   "choices": [
+    "Its armies and its walls",
+    "Its wealth in grain and horses",
+    "Its being like a low-lying, down-flowing stream — the centre to which all the small states under heaven tend",
+    "Its ancient lineage of kings"
+   ],
+   "answer": 2,
+   "explain": "Chapter 61 extends Chapter 66's river logic to foreign policy: the great state wins others not by height but by lowness, as streams gather in the low ground. Condescension, not conquest, is what unites and nourishes.",
+   "quote": "What makes a great state is its being (like) a low-lying, down-flowing (stream)",
+   "anchor": "Ch. 61",
+   "part": 3
+  },
+  {
+   "q": "Why does the master of the Tao, in Chapter 63, deal with difficult things 'while they are easy'?",
+   "choices": [
+    "Because he is afraid of hard work",
+    "Because all difficult things arise from a previous state in which they were easy, and all great things from one in which they were small",
+    "Because easy things impress observers more",
+    "Because the difficult things belong to his ministers"
+   ],
+   "answer": 1,
+   "explain": "Chapter 63 is the book's doctrine of beginnings: handle trouble at the sprout, and the sage 'never does what is great' yet accomplishes the greatest things. Chapter 64's tree and tower grow from the same insight.",
+   "quote": "(The master of it) anticipates things that are difficult while they are easy",
+   "anchor": "Ch. 63",
+   "part": 3
+  },
+  {
+   "q": "'The tree which fills the arms grew from the tiniest sprout.' What practice does Chapter 64 build on this?",
+   "choices": [
+    "Plant trees on every frontier",
+    "Measure every tree before felling it",
+    "Begin every journey at dawn",
+    "Deal with things before they appear and act before disorder starts — what is at rest is easily held, what has not shown itself is easily planned for"
+   ],
+   "answer": 3,
+   "explain": "Chapter 64 stacks its beginnings — sprout, heap of earth, single step — into a method: intervene at the stage when things are still small and still. It closes by warning that acting with an ulterior purpose harms, and grasping loses.",
+   "quote": "The tree which fills the arms grew from the tiniest sprout",
+   "anchor": "Ch. 64",
+   "part": 3
+  },
+  {
+   "q": "Why are the rivers and seas able to receive 'the homage and tribute of all the valley streams' in Chapter 66?",
+   "choices": [
+    "Because they are larger than the streams",
+    "Because the streams fear the sea",
+    "Because they excel in being lower than the streams — their kingship is their lowness",
+    "Because the mountains compel the streams downward"
+   ],
+   "answer": 2,
+   "explain": "Chapter 66 draws the ruler's lesson from hydrology: placed above the people, the sage is not felt as a weight; placed before them, he does them no hurt — because, like the sea, he keeps the low place and does not strive.",
+   "quote": "That whereby the rivers and seas are able to receive the homage and tribute of all the valley streams",
+   "anchor": "Ch. 66",
+   "part": 3
+  },
+  {
+   "q": "What are the three precious things the speaker prizes and holds fast in Chapter 67?",
+   "choices": [
+    "Gold, jade, and a long life",
+    "Gentleness; economy; and shrinking from taking precedence of others",
+    "Wisdom, courage, and justice",
+    "A strong army, full granaries, and loyal ministers"
+   ],
+   "answer": 1,
+   "explain": "Chapter 67 answers those who say the Tao is great but impractical with the speaker's 'three precious things.' Each treasure is a form of restraint, and each yields its opposite-seeming fruit: from gentleness, boldness; from economy, liberality; from not presuming, leadership.",
+   "quote": "The first is gentleness; the second is economy; and the third is shrinking from taking precedence of others.",
+   "anchor": "Ch. 67",
+   "part": 3
+  },
+  {
+   "q": "Why does Chapter 67 call gentleness 'sure to be victorious even in battle'?",
+   "choices": [
+    "Because gentleness maintains its ground without spending itself in attack — it wins as water wins, by not striving",
+    "Because gentle soldiers frighten the enemy",
+    "Because heaven protects the gentle commander with a guard",
+    "Because battles are decided by omens"
+   ],
+   "answer": 0,
+   "explain": "Chapter 67 extends Chapter 43's physics into war: what does not harden itself in aggression cannot be broken by resistance. The chapter says Heaven 'will save its possessor and defend him' — the gentleness of the three treasures is a strategy, not a sentiment.",
+   "quote": "Gentleness is sure to be victorious even in battle",
+   "anchor": "Ch. 67",
+   "part": 3
+  },
+  {
+   "q": "The master of war quoted in Chapter 69 says, 'I do not dare to be the host (to commence the war).' What does he prefer to be?",
+   "choices": [
+    "The arbiter between the two armies",
+    "The guest — to prefer being the guest, retreating rather than advancing an inch, is the posture the chapter commends",
+    "The spy within the enemy camp",
+    "The chronicler of the campaign"
+   ],
+   "answer": 1,
+   "explain": "Chapter 69 makes war the extreme case of Chapter 30's counsel: dare to receive rather than to commence, retreat rather than advance. Its warning — 'there is no calamity greater than lightly engaging in war' — is losing the treasure of gentleness from Chapter 67.",
+   "quote": "I do not dare to be the host (to commence the war)",
+   "anchor": "Ch. 69",
+   "part": 3
+  },
+  {
+   "q": "'To know and yet (think) we do not know is the highest (attainment).' Why does Chapter 71 call the opposite state a disease?",
+   "choices": [
+    "Because false knowledge offends the ancestors",
+    "Because not to know, and yet think we know, is the sickness itself — and being pained by the disease is what preserves us from it",
+    "Because scholars are punished for boasting",
+    "Because knowledge must be certified by the state"
+   ],
+   "answer": 1,
+   "explain": "Chapter 71 turns Chapter 33's self-knowledge into an epistemology of humility: the disease is not ignorance but ignorance unaware of itself. The sage is free of it precisely because he feels it as a disease.",
+   "quote": "To know and yet (think) we do not know is the highest (attainment)",
+   "anchor": "Ch. 71",
+   "part": 3
+  },
+  {
+   "q": "Man at birth is 'supple and weak'; at death, 'firm and strong.' What conclusion does Chapter 76 draw?",
+   "choices": [
+    "That the old should rule the young",
+    "That exercise should harden the body",
+    "That trees should be felled when young",
+    "That firmness and strength are the concomitants of death, softness and weakness the concomitants of life — so the strong place is below and the soft above"
+   ],
+   "answer": 3,
+   "explain": "Chapter 76 states the book's great reversal as biology: living things are soft, dead things rigid — in men, trees, and armies alike. It is Chapter 40's 'weakness marks the course of Tao's mighty deeds' proven from the body.",
+   "quote": "Man at his birth is supple and weak; at his death, firm and strong.",
+   "anchor": "Ch. 76",
+   "part": 3
+  },
+  {
+   "q": "To what is the Way of Heaven compared in Chapter 77?",
+   "choices": [
+    "To a scale weighing all deeds",
+    "To the bending of a bow — what is high is brought low and what is low raised; Heaven diminishes superabundance and supplements deficiency",
+    "To a river that never returns",
+    "To a judge dividing an inheritance"
+   ],
+   "answer": 1,
+   "explain": "Chapter 77's bow bends Heaven's way into an economics: surplus is drawn down, deficiency made up. The way of man does the opposite — taking from the deficient to serve the superabundant — which is why only the possessor of the Tao can give his surplus away.",
+   "quote": "May not the Way (or Tao) of Heaven be compared to the (method of) bending a bow?",
+   "anchor": "Ch. 77",
+   "part": 3
+  },
+  {
+   "q": "Chapter 78 returns to water: 'nothing in the world more soft and weak,' yet nothing better for attacking the firm and strong. Why does no one act on this knowledge?",
+   "choices": [
+    "Because the knowledge is a guarded secret",
+    "Because everyone knows the soft overcomes the hard but no one is able to practise it — the truth of the book sounds like paradox",
+    "Because water is too common to be respected",
+    "Because the strong forbid the teaching"
+   ],
+   "answer": 1,
+   "explain": "Chapter 78 closes the water argument begun in Chapter 8: the doctrine is universally known and universally unpractised, which is why the chapter ends, 'Words that are strictly true seem to be paradoxical.' The ruler who can bear the state's disgrace is fit to be its lord.",
+   "quote": "There is nothing in the world more soft and weak than water",
+   "anchor": "Ch. 78",
+   "part": 3
+  },
+  {
+   "q": "In Chapter 80's little state, a neighbouring state is 'within sight, and the voices of the fowls and dogs should be heard' from it. Why will the people never visit it?",
+   "choices": [
+    "Because they think their coarse food sweet, their plain clothes beautiful, and their poor dwellings places of rest — content, they grow old and die without intercourse",
+    "Because war has closed the border",
+    "Because boats and carriages have been destroyed by decree",
+    "Because the river between them cannot be crossed"
+   ],
+   "answer": 0,
+   "explain": "Chapter 80 draws the book's utopia: few people, tools unused, knotted cords instead of writing, and neighbours audible but unvisited. It is Chapter 3's desirelessness and Chapter 46's contentment made into a constitution.",
+   "quote": "the voices of the fowls and dogs should be heard all the way from it to us",
+   "anchor": "Ch. 80",
+   "part": 3
+  },
+  {
+   "q": "'Sincere words are not fine; fine words are not sincere.' With what picture of the sage does the book end in Chapter 81?",
+   "choices": [
+    "The sage accumulates treasures against old age",
+    "The sage withdraws to the mountains and speaks no more",
+    "The sage writes down the whole Tao for posterity",
+    "The sage does not accumulate: the more he expends for others the more he possesses, and the more he gives the more he has"
+   ],
+   "answer": 3,
+   "explain": "Chapter 81's final paradox gathers the book's economics into one figure: possession by expenditure. It answers Chapter 9's guarded hall of gold — what is kept is lost, what is given away is kept — and ends on the sage who acts and does not strive.",
+   "quote": "The sage does not accumulate (for himself).",
+   "anchor": "Ch. 81",
+   "part": 3
+  },
+  {
+   "q": "How does the book's last line describe the Way of Heaven and the way of the sage together?",
+   "choices": [
+    "It rewards the diligent and punishes the idle",
+    "It is sharp in all things yet injures not; the sage does in all things yet does not strive",
+    "It hides from the wise and reveals itself to fools",
+    "It demands sacrifice and repays it with honour"
+   ],
+   "answer": 1,
+   "explain": "The closing sentence seals the whole argument of both books: efficacy without injury, action without contention. From Chapter 1's unnameable source to this final line, the Tao's power is always the power that does not force.",
+   "quote": "with all the doing in the way of the sage he does not strive",
+   "anchor": "Ch. 81",
+   "part": 3
+  }
+ ]
+}

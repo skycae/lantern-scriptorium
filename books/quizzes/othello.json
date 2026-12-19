@@ -1,0 +1,1828 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Two men wake a senator at midnight with the foulest possible account of his daughter's marriage.",
+  "1": "Othello, told a mob is coming for him, declines to hide and declines to draw.",
+  "2": "The Senate hears a war report and a love story; the love story wins, and a father curses it with the play's most dangerous sentence.",
+  "3": "A storm destroys the Turkish fleet and delivers every principal safely to an island with nothing to do.",
+  "4": "A herald proclaims the revels: Othello's wedding and the Turks' drowning are to be feasted together.",
+  "5": "Wine, a song, a brawl: Cassio falls, Montano bleeds, and a bell wakes the general.",
+  "6": "Cassio hires music for his general's window and sends Emilia to beg an audience with Desdemona.",
+  "7": "Fifteen lines: Othello, paperwork in hand, walks with Iago toward the fortifications — and past his wife's meeting.",
+  "8": "The long temptation: Iago says almost nothing, and Othello destroys himself with what he hears in it.",
+  "9": "A handkerchief is demanded that is already in an enemy's pocket; a clown plays with the word 'lie'.",
+  "10": "Othello, hidden, watches Cassio laugh — about Bianca — and files it under Desdemona.",
+  "11": "The brothel that isn't: Othello interrogates Emilia as a bawd and Desdemona as a whore, in a room in his own castle.",
+  "12": "The willow scene: two women undress a bride and discuss, very quietly, the philosophy of marriage.",
+  "13": "Darkness, two ambushers, and a wound that lands on the wrong man — then Iago arrives with a light and a knife.",
+  "14": "A candle, a sleeping woman, and the most terrible soliloquy in English; then the room fills with the consequences."
+ },
+ "questions": [
+  {
+   "q": "Why does Iago hate Othello — what is his stated grievance in the opening exchange?",
+   "choices": [
+    "Cassio's promotion: 'Preferment goes by letter and affection, and not by old gradation' — Iago, a veteran soldier, was passed over for a Florentine 'arithmetician' who has never led a squadron, and the slight is the engine he shows Roderigo",
+    "Othello stole Iago's wife",
+    "Iago was demoted for theft",
+    "Othello owes Iago money"
+   ],
+   "answer": 0,
+   "explain": "'Preferment goes by letter and affection' — the grievance is real, specific, and entirely insufficient for what it will power, which is the play's standing mystery.",
+   "quote": "Preferment goes by letter and affection,",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "What does Iago's 'I follow him to serve my turn upon him' tell Roderigo — and us?",
+   "choices": [
+    "That Iago plans to resign",
+    "That his service is an ambush in uniform: 'In following him, I follow but myself' — Iago declares his method to Roderigo (and the audience) while concealing it from everyone else, making us his only confidants",
+    "That Iago serves Venice, not Othello",
+    "That Roderigo should enlist too"
+   ],
+   "answer": 1,
+   "explain": "'I follow him to serve my turn upon him.' The play's villain introduces himself by his strategy, in the first scene, to a fool.",
+   "quote": "serve my turn upon him",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Iago say 'I am not what I am'?",
+   "choices": [
+    "He is in disguise tonight",
+    "He means his rank is temporary",
+    "Because it is his creed in five words — an inversion of God's 'I am that I am': Iago exists as performance, and the line warns the audience that every subsequent appearance of honesty is a costume",
+    "He is quoting a proverb"
+   ],
+   "answer": 2,
+   "explain": "'I am not what I am.' The most honest sentence Iago ever speaks is the announcement that he is never honest.",
+   "quote": "I am not what I am",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Iago describe Othello to Brabantio as 'an old black ram tupping your white ewe'?",
+   "choices": [
+    "Iago is reporting a farm incident",
+    "Brabantio demanded plain speech",
+    "Iago believes Othello is literally bewitched",
+    "Because the description is a weapon chosen for its target: to a Venetian father, Iago translates a lawful marriage into bestial theft — the racism is instrumental, calibrated to make Brabantio act before he can think"
+   ],
+   "answer": 3,
+   "explain": "'Even now, now, very now, an old black ram is tupping your white ewe.' The filth is the strategy: outrage first, facts never.",
+   "quote": "an old black ram",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Iago add that Brabantio's daughter is 'cover’d with a Barbary horse' and he'll have 'coursers for cousins and gennets for germans'?",
+   "choices": [
+    "To make the marriage a contamination of the bloodline in the father's imagination: grandchildren as horses — Iago is writing Brabantio's nightmare for him, in breeding language",
+    "Iago is selling horses to Brabantio",
+    "Brabantio collects Barbary horses",
+    "It is a coded message to Roderigo"
+   ],
+   "answer": 0,
+   "explain": "'You’ll have your daughter cover’d with a Barbary horse.' The imagery is chosen to be un-unseeable — Iago's true weapon is other people's imaginations.",
+   "quote": "cover’d with a Barbary horse;",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Iago abandon Roderigo before Brabantio comes down — 'it is not meet I be found in this'?",
+   "choices": [
+    "He fears Brabantio's servants",
+    "Because his whole position depends on Othello's trust: the instigator must never be visible at the scene of the alarm, so he exits to reappear at Othello's side as the loyal ancient warning him of the same trouble he created",
+    "He has another appointment",
+    "He wants Roderigo arrested"
+   ],
+   "answer": 1,
+   "explain": "Within the hour Iago will be counselling Othello to be patient about the very mob he summoned — the double game is the character.",
+   "quote": "I am not what I am",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "What does Roderigo's role in this scene reveal about him?",
+   "choices": [
+    "Roderigo is Iago's commanding officer",
+    "Roderigo plans the whole intrigue",
+    "He is the money and the mouth, never the mind: Iago's purse ('That thou, Iago, who hast had my purse') and his loudhailer — a rich fool whose love for Desdemona is the lever Iago will pull for five acts",
+    "Roderigo is Brabantio's spy"
+   ],
+   "answer": 2,
+   "explain": "'That thou, Iago, who hast had my purse' — the play's first line establishes the economy: Roderigo pays, Iago thinks.",
+   "quote": "Iago, who hast had my purse,",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Iago say he must 'show out a flag and sign of love, which is indeed but sign'?",
+   "choices": [
+    "He is describing the Venetian flag ceremony",
+    "He plans to signal the fleet",
+    "He is ashamed of his low rank",
+    "Because his ensign's office is the perfect emblem of his method: he carries Othello's colours as a profession while serving only himself — the flag is real, the allegiance is signage"
+   ],
+   "answer": 3,
+   "explain": "The ancient's flag speech is Iago's coat of arms: display without substance, loyalty as a visual effect.",
+   "quote": "must show out a flag and sign of love",
+   "anchor": "Act I, Scene I · Venice. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Othello refuse to hide from Brabantio's party — 'Not I, I must be found'?",
+   "choices": [
+    "Because his defence is his record: 'My parts, my title, and my perfect soul shall manifest me rightly' — a man whose conscience is his brief does not flee a street confrontation",
+    "He does not believe the danger",
+    "He wants to fight Brabantio",
+    "He is waiting for the Senate's summons anyway"
+   ],
+   "answer": 0,
+   "explain": "'My parts, my title, and my perfect soul shall manifest me rightly.' The confidence is the man: Othello's self-knowledge is his armour, until Iago teaches him to doubt it.",
+   "quote": "My parts, my title, and my perfect soul",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "Why does Othello stop the drawn swords with 'Keep up your bright swords, for the dew will rust them'?",
+   "choices": [
+    "He fears the Senate will see a brawl",
+    "Because command, for him, is a tone before it is an order: the gentle joke ('Good signior, you shall more command with years than with your weapons') disarms both parties while asserting exactly who commands the street",
+    "The swords are ceremonial only",
+    "He is unarmed himself"
+   ],
+   "answer": 1,
+   "explain": "'Keep up your bright swords, for the dew will rust them.' The play will measure Othello's fall by the distance from this voice to the one in the bedchamber.",
+   "quote": "Keep up your bright swords, for the dew will rust them",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "What does Iago's whispered report — he nearly killed Roderigo 'in the dark' for his words about Desdemona — accomplish?",
+   "choices": [
+    "It warns Othello of a real plot",
+    "It is entirely true",
+    "It performs the loyalty it describes: Iago presents himself as Othello's near-murderer-by-devotion while omitting that the words he resented were spoken at his own instigation — the lie is in the framing, not the facts",
+    "It excuses Iago's lateness"
+   ],
+   "answer": 2,
+   "explain": "Iago's technique in embryo: true events, poisoned arrangement. Othello hears a loyal friend; the audience watches a stage manager take credit for his own fire.",
+   "quote": "My parts, my title, and my perfect soul",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "Why does Brabantio's charge — 'thou hast enchanted her' — get a hearing in the street?",
+   "choices": [
+    "Venice has outlawed mixed marriage",
+    "Othello is a known sorcerer",
+    "Desdemona confessed to spells",
+    "Because it is the only explanation Venice can process for a senator's daughter choosing a Moor: enchantment preserves everyone's theory of the world except the lovers'"
+   ],
+   "answer": 3,
+   "explain": "'Thou hast enchanted her' — the accusation will be refuted by Desdemona's own testimony in the Senate, but the thinking behind it never quite leaves the play.",
+   "quote": "thou hast enchanted her,",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "Why does the Senate's summons arrive at exactly this moment?",
+   "choices": [
+    "Because Venice needs its general more than its senator needs satisfaction: the Turkish fleet is moving on Cyprus, and the state's emergency will reorder the private quarrel — Brabantio's grievance must queue behind the war",
+    "The Duke is Othello's friend",
+    "Cassio has bribed the Senate",
+    "The summons is a forgery by Iago"
+   ],
+   "answer": 0,
+   "explain": "The timing is the play's machinery: Othello is saved from the street trial by the state trial, where his story will win — and cost Brabantio his daughter in public.",
+   "quote": "Keep up your bright swords, for the dew will rust them",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "Why does Othello confide his heart's economics to Iago — 'But that I love the gentle Desdemona, I would not my unhoused free condition put into circumscription'?",
+   "choices": [
+    "He is warning Iago not to marry",
+    "Because the ancient is his confidant by office and by affection: Othello tells Iago that marriage itself was a confinement he accepted only for Desdemona — an intimacy of trust that the audience must register at full strength, because Iago is its audience too",
+    "He is justifying the elopement legally",
+    "He wants Iago to tell Brabantio"
+   ],
+   "answer": 1,
+   "explain": "'But that I love the gentle Desdemona' — the confidence is the trust Iago will spend the play betraying, deposited in this scene at full value.",
+   "quote": "But that I love the gentle Desdemona,",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "Why does Othello ask Iago to go with him to the Senate — 'honest Iago'?",
+   "choices": [
+    "Iago is a senator's nephew",
+    "Othello needs a witness to the marriage",
+    "Because the epithet is being installed: Iago's performance of reluctant loyalty in this scene earns the adjective he will spend the play spending — 'honest' is the currency Iago mints and Othello bankrolls",
+    "Iago knows the way through Venice"
+   ],
+   "answer": 2,
+   "explain": "The scene ends with Othello's trust at its maximum — which is where Iago's plot requires it to start.",
+   "quote": "My parts, my title, and my perfect soul",
+   "anchor": "Act I, Scene II · Venice. Another street",
+   "part": 1
+  },
+  {
+   "q": "Why does Othello begin 'Most potent, grave, and reverend signiors' with such formality?",
+   "choices": [
+    "He is reading a prepared statement",
+    "He fears immediate arrest",
+    "The Duke has demanded Latin formality",
+    "Because he knows the room: a foreign soldier accused of sorcery addresses the Venetian state in its own ceremonial language, and the courtesy is his first evidence that the marriage was no mountebank's trick"
+   ],
+   "answer": 3,
+   "explain": "'Most potent, grave, and reverend signiors.' Othello's rhetoric is a general's: he reconnoitres the audience before he advances the argument.",
+   "quote": "Most potent, grave, and reverend signiors,",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does Othello insist his tale will be unvarnished — 'Rude am I in my speech'?",
+   "choices": [
+    "Because plainness is his credential: the soldier's disclaimer is itself a rhetorical art, and the story that follows — battles, sieges, hair-breadth escapes — is anything but artless in its effect on its hearer",
+    "He truly cannot speak well",
+    "He is apologising for his accent",
+    "The Senate has complained before"
+   ],
+   "answer": 0,
+   "explain": "'Rude am I in my speech' — the disclaimer precedes the most seductive speech in the play, the one that won Desdemona. The audience is about to be seduced the same way.",
+   "quote": "Most potent, grave, and reverend signiors,",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "What does 'She lov’d me for the dangers I had pass’d, and I lov’d her that she did pity them' actually describe?",
+   "choices": [
+    "A marriage arranged by the Duke",
+    "A courtship conducted through storytelling: Desdemona fell for the protagonist of Othello's autobiography, and Othello fell for her pity — the marriage is founded on a narrative, which is why a counter-narrative (Iago's) can destroy it",
+    "Love at first sight at a feast",
+    "A courtship by letters"
+   ],
+   "answer": 1,
+   "explain": "'She lov’d me for the dangers I had pass’d, and I lov’d her that she did pity them.' The sentence is the marriage's foundation stone — and its fault line.",
+   "quote": "She lov’d me for the dangers I had pass’d,",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does Desdemona's speech — 'I do perceive here a divided duty' — win the case?",
+   "choices": [
+    "She threatens to elope again",
+    "The Duke is her godfather",
+    "Because she argues like a lawyer of her own heart: she concedes her duty to her father, transfers it by the precedent of her mother's own marriage, and asks to accompany Othello as a wife's office, not a girl's adventure",
+    "She offers to renounce her dowry"
+   ],
+   "answer": 2,
+   "explain": "'I do perceive here a divided duty' — Desdemona's public voice is precise, filial and unanswerable; the Senate hears what Brabantio cannot: a mind.",
+   "quote": "She lov’d me for the dangers I had pass’d,",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does the Duke's consolation to Brabantio — proverb after proverb — fail so completely?",
+   "choices": [
+    "Brabantio is deaf to reason generally",
+    "The Duke speaks in code",
+    "Brabantio wanted money instead",
+    "Because proverbs are what people offer when they will not offer help: 'The robbed that smiles steals something from the thief' is philosophy as dismissal, and Brabantio's rhymed resentment ('words are words') names it exactly"
+   ],
+   "answer": 3,
+   "explain": "The Duke's couplets are the state washing its hands musically — Venice needs its general, and the father's loss is priced in proverbs.",
+   "quote": "She lov’d me for the dangers I had pass’d,",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "What does Brabantio's parting warning — 'She has deceiv’d her father, and may thee' — do to the rest of the play?",
+   "choices": [
+    "It plants the seed Iago will only have to water: the sentence is a father's curse phrased as a syllogism, and Othello's answer ('My life upon her faith!') shows it has already lodged where it can be quoted back",
+    "It is a formal legal curse",
+    "It reveals Brabantio knows of Cassio",
+    "It is Brabantio's blessing in disguise"
+   ],
+   "answer": 0,
+   "explain": "'Look to her, Moor, if thou hast eyes to see: she has deceiv’d her father, and may thee.' Iago will cite this scene; the curse is the plot's true begetter.",
+   "quote": "And I lov’d her that she did pity them",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does Othello refuse a 'corrigible' posting — he asks that Desdemona accompany him to Cyprus?",
+   "choices": [
+    "He distrusts the Cyprus garrison",
+    "Because the marriage and the command are, to him, one life: 'I therefore beg it not to please the palate of my appetite' — he asks for his wife's presence as a soldier's due, and the Senate's grant puts the marriage inside the war camp where Iago works",
+    "Desdemona has demanded it",
+    "The Duke orders it as punishment"
+   ],
+   "answer": 1,
+   "explain": "The request is honourable and fatal: Cyprus gives Iago his laboratory — an island, a garrison, a festival night, and no Venice to appeal to.",
+   "quote": "Most potent, grave, and reverend signiors,",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does Iago's closing soliloquy — 'I have’t. It is engender’d. Hell and night must bring this monstrous birth to the world’s light' — matter?",
+   "choices": [
+    "Iago is praying for guidance",
+    "He is writing a letter to Roderigo",
+    "Because the plot is conceived onstage, in obstetric language: Iago midwifes his own idea — Cassio's weakness, Othello's openness ('The Moor is of a free and open nature') — and the audience is made the birth's only witness",
+    "He fears the plot already"
+   ],
+   "answer": 2,
+   "explain": "'I have’t. It is engender’d. Hell and night must bring this monstrous birth to the world’s light.' The soliloquy is the tragedy's true conception scene.",
+   "quote": "I have’t. It is engender’d. Hell and night",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "What does Iago's assessment — Othello 'will as tenderly be led by th’ nose as asses are' — get right and wrong?",
+   "choices": [
+    "Othello is known to be gullible",
+    "Iago means the army's mules",
+    "It is a compliment to Othello's gentleness",
+    "Right about the mechanism, wrong about the man: Othello's openness is real, but it is the openness of trust, not stupidity — Iago's contempt ('free and open nature') misprices the quality he exploits, which is why the exploitation reads as tragedy rather than farce"
+   ],
+   "answer": 3,
+   "explain": "'As asses are.' Iago's zoology of contempt — asses, goats, monkeys — is his tell: he can only value people by pricing them as animals.",
+   "quote": "As asses are.",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does Iago tell Roderigo to 'put money in thy purse' — repeatedly?",
+   "choices": [
+    "Because Roderigo's hope must be kept solvent: the purse refrain is the sound of a con being maintained — sell your land, follow the wars, Desdemona will tire of the Moor — each repetition a payment extracted against a fiction",
+    "Roderigo keeps losing his purse",
+    "It is a military savings scheme",
+    "Iago is Roderigo's banker"
+   ],
+   "answer": 0,
+   "explain": "'Put money in thy purse' — the refrain is the plot's cash register, ringing at intervals through the Cyprus acts.",
+   "quote": "money in thy purse; follow thou the wars",
+   "anchor": "Act I, Scene III · Venice. A council chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does the storm — which drowns the Turkish war — create the tragedy's conditions?",
+   "choices": [
+    "The storm delays Othello's ship for a month",
+    "Because it removes the war that justified everyone's presence: Cyprus becomes a garrison on holiday, with a festival, wine, night watches and idle officers — Iago's laboratory conditions, delivered by weather",
+    "The storm kills Cassio's rivals",
+    "The storm is Iago's magic"
+   ],
+   "answer": 1,
+   "explain": "The Turks drown offstage and the real enemy disembarks smiling: the play's war ends so its tragedy can begin.",
+   "quote": "If after every tempest come such calms",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "Why does Cassio's rapture over Desdemona — 'the divine Desdemona' — matter to Iago's plot?",
+   "choices": [
+    "Cassio is truly in love with her",
+    "Desdemona encourages him",
+    "Because it supplies the raw footage: Cassio's courtly worship, conducted in the hyperbolic style of a gentleman, is exactly the material Iago will re-caption for Othello — the hand-kissing on the quay is the plot's first exhibit",
+    "Iago records it in a letter"
+   ],
+   "answer": 2,
+   "explain": "Cassio's courtesy is innocent and photogenic — the two qualities Iago's method requires of its evidence.",
+   "quote": "The divine Desdemona.",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "What does Iago's aside — 'With as little a web as this will I ensnare as great a fly as Cassio' — tell us about his method's scale?",
+   "choices": [
+    "Iago plans to use a literal net",
+    "He underestimates Cassio",
+    "He is describing fishing on Cyprus",
+    "That it works by accumulation of trifles: a web, not a sword — courtesies, hand-holdings, a smile held a beat too long — each thread nothing, the sum a net a lieutenant can be hanged in"
+   ],
+   "answer": 3,
+   "explain": "'With as little a web as this will I ensnare as great a fly as Cassio' in substance — the web speech is Iago's ars poetica: small threads, great flies.",
+   "quote": "as this will I ensnare as great a fly as Cassio",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "Why does Iago's wit-combat with Desdemona and Emilia on the quay matter?",
+   "choices": [
+    "Because it establishes his public instrument: the improvising jester whose misogynist couplets ('You are pictures out of doors, bells in your parlours') are the garrison's entertainment — a licence to say anything, which he will use to say the unsayable to Othello as honesty",
+    "Iago is courting Emilia publicly",
+    "Desdemona has challenged him formally",
+    "It is a Cyprus custom"
+   ],
+   "answer": 0,
+   "explain": "The jesting is Iago's camouflage at full brightness: a man this funny about women, the garrison thinks, has no depths to hide.",
+   "quote": "as this will I ensnare as great a fly as Cassio",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "Why does Iago tell Roderigo that Desdemona will soon tire of Othello — 'her eye must be fed'?",
+   "choices": [
+    "Iago has Desdemona's confidence",
+    "Because Roderigo's hope needs a theory: Iago supplies a cynical physiology of desire (eyes fed on novelty, blood made dull by habit) that flatters Roderigo's chances and, incidentally, rehearses the exact speech he will later make to Othello about Desdemona's nature",
+    "It is Venetian medical doctrine",
+    "Roderigo has asked for honesty"
+   ],
+   "answer": 1,
+   "explain": "The speech is a draft: Iago road-tests his Desdemona theory on the fool before performing it for the husband.",
+   "quote": "you are pictures out of doors",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "What does Othello's arrival speech — 'O my fair warrior!' — and the kiss establish before the festival?",
+   "choices": [
+    "That Othello is showing off for the garrison",
+    "That the marriage is already strained",
+    "The marriage at its zenith, in public: 'My soul’s joy' — the play pauses to register the height ('If it were now to die, ’twere now to be most happy') so that the fall has a measured altitude",
+    "That Desdemona is ill from the voyage"
+   ],
+   "answer": 2,
+   "explain": "'O my fair warrior!' — the reunion is the tragedy's summit photograph, taken minutes before Iago begins work.",
+   "quote": "as this will I ensnare as great a fly as Cassio",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "Why does Iago note Cassio's hand-holding — 'did he take the palm of your hand?' in his questions to himself?",
+   "choices": [
+    "Cassio has injured his hand",
+    "It is a Cypriot greeting Iago dislikes",
+    "Iago is jealous of Cassio himself",
+    "Because he is cataloguing usable gestures in real time: the aside ('Ay, smile upon her, do; I will gyve thee in thine own courtesies') shows the plot being assembled from courtesies as they happen"
+   ],
+   "answer": 3,
+   "explain": "The audience watches evidence being manufactured from etiquette — the scene is a workshop tour of the tragedy's method.",
+   "quote": "as this will I ensnare as great a fly as Cassio",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "Why does the herald's proclamation of a festival — 'full liberty of feasting' — matter?",
+   "choices": [
+    "Because it schedules the plot: a night of licensed drinking, a watch to be kept by a man with no head for wine, and a general whose wedding night will be interrupted — Iago's plan is written into the island's social calendar",
+    "The festival honours Iago's promotion",
+    "It is Othello's birthday",
+    "The Turks have surrendered formally"
+   ],
+   "answer": 0,
+   "explain": "Othello proclaims revels and retires to his wedding bed; Iago stays up with the wine and the watch roster.",
+   "quote": "Her eye must be fed.",
+   "anchor": "Act II, Scene I · A seaport in Cyprus. A Platform",
+   "part": 3
+  },
+  {
+   "q": "Why does the herald proclaim feasting 'from this present hour of five till the bell have told eleven'?",
+   "choices": [
+    "The curfew is a Cyprus law",
+    "Because licensed disorder needs a timetable: the state that has just won a war by weather permits its garrison six hours of holiday — and Iago's plot is scheduled inside the licence like a tenant",
+    "Othello fears a night attack",
+    "The wine supply is limited"
+   ],
+   "answer": 1,
+   "explain": "The proclamation's precision is the point: even revelry in Othello's Cyprus is administered — which is why Cassio on the watch matters.",
+   "quote": "full liberty of feasting from this present hour of five till the bell have told eleven",
+   "anchor": "Act II, Scene II · A street",
+   "part": 4
+  },
+  {
+   "q": "What two victories does the proclamation join — 'the mere perdition of the Turkish fleet' and the 'nuptials'?",
+   "choices": [
+    "The fleet's sinking and Cassio's promotion",
+    "The storm and Iago's arrival",
+    "The public and the private triumph, feasted as one: the general's war and the general's marriage are the island's twin holidays, and Iago's plot will use the first's festival to destroy the second",
+    "Cyprus Day and a saint's day"
+   ],
+   "answer": 2,
+   "explain": "The herald's sentence yokes the marriage to the war in the island's calendar — Iago will spend the night unyoking them.",
+   "quote": "the mere perdition of the Turkish fleet",
+   "anchor": "Act II, Scene II · A street",
+   "part": 4
+  },
+  {
+   "q": "Why does this tiny scene exist at all — forty lines of proclamation?",
+   "choices": [
+    "It was written for the King's Men herald",
+    "It fills time during a costume change",
+    "It introduces a new character",
+    "Because the plot needs the festival to be official: Cassio's drunkenness must occur on a licensed night, under orders, so that his disgrace is a military matter and not a private failing — the herald is Iago's unwitting accomplice"
+   ],
+   "answer": 3,
+   "explain": "The scene is a permit being issued onstage: everything Iago does tonight will be done under its authority.",
+   "quote": "every man put himself into triumph",
+   "anchor": "Act II, Scene II · A street",
+   "part": 4
+  },
+  {
+   "q": "Why is the proclamation delivered by a herald rather than by Othello himself?",
+   "choices": [
+    "Because Othello has retired to his wedding night: the general's absence from his own festival is the plot's first condition — authority delegated, the island handed to its officers, and its ancient",
+    "Othello is ill",
+    "Protocol forbids generals proclaiming",
+    "Othello is still at sea"
+   ],
+   "answer": 0,
+   "explain": "The voice of command in this scene is a substitute's — Cyprus is already being governed by delegation.",
+   "quote": "it is the celebration of his nuptial",
+   "anchor": "Act II, Scene II · A street",
+   "part": 4
+  },
+  {
+   "q": "What does 'every man put himself into triumph' command, in effect?",
+   "choices": [
+    "That soldiers wear their medals",
+    "Individual licence under collective order: each soldier is ordered to celebrate in his own way — the formula under which Cassio will be plied, Roderigo provoked, and a brawl staged as a spontaneous excess of joy",
+    "That the men sing in choir",
+    "That the fleet be decorated"
+   ],
+   "answer": 1,
+   "explain": "The command is Iago's charter: a night when every man's excess is obedience.",
+   "quote": "All offices are open",
+   "anchor": "Act II, Scene II · A street",
+   "part": 4
+  },
+  {
+   "q": "Why does the scene specify the kitchens and 'every Cypriot citizen' invited?",
+   "choices": [
+    "Othello is generous by nature",
+    "The town must be appeased",
+    "Because the festival is total — garrison and town, officers and citizens — which guarantees the audience, the noise and the confusion in which a staged brawl will look like a riot and demand a general's midnight judgement",
+    "The food would spoil otherwise"
+   ],
+   "answer": 2,
+   "explain": "The wider the feast, the better the cover: Iago's brawl needs a crowd to be legible as disorder.",
+   "quote": "Heaven bless the isle of Cyprus",
+   "anchor": "Act II, Scene II · A street",
+   "part": 4
+  },
+  {
+   "q": "Why is Cassio so vulnerable to Iago's wine — 'I have very poor and unhappy brains for drinking'?",
+   "choices": [
+    "Cassio is allergic to wine",
+    "The wine is drugged",
+    "Cassio has not eaten",
+    "Because his weakness is known, confessed, and therefore weaponisable: Cassio names his own flaw to the one man cataloguing flaws — the confession is the plot's loading dose"
+   ],
+   "answer": 3,
+   "explain": "'I have very poor and unhappy brains for drinking' — Cassio's honesty about his limit is Iago's targeting information.",
+   "quote": "Reputation, reputation, reputation!",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Iago's drinking song — 'And let me the canakin clink' — matter beyond conviviality?",
+   "choices": [
+    "Because the song is an instrument: it normalises the next cup, makes refusal churlish, and dresses the dosing of the watch-commander as fellowship — Iago sings his victim under the table in public",
+    "It is Cassio's favourite song",
+    "The song is a coded signal to Roderigo",
+    "Iago is genuinely drunk"
+   ],
+   "answer": 0,
+   "explain": "The canakin song is the sound of a trap being set to music.",
+   "quote": "Reputation, reputation, reputation!",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Cassio's lament — 'Reputation, reputation, reputation! I have lost the immortal part of myself' — exceed the offence?",
+   "choices": [
+    "Cassio faces execution for the brawl",
+    "Because Cassio's identity is his reputation: a gentleman-officer's honour is his capital, and its loss feels like a death of the soul ('what remains is bestial') — the disproportion is what Iago counted on to drive him to Desdemona's intercession",
+    "He has lost a fortune gambling",
+    "He believes Montano is dead"
+   ],
+   "answer": 1,
+   "explain": "'I have lost the immortal part of myself, and what remains is bestial.' Cassio's hyperbole is sincere — and it is the plot's transmission belt.",
+   "quote": "have lost the immortal part of myself, and what remains is bestial",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "How does Iago answer the reputation speech — 'Reputation is an idle and most false imposition'?",
+   "choices": [
+    "He offers Cassio money",
+    "He advises Cassio to duel Montano",
+    "With a philosophy lecture that is also a steering wheel: reputation is vapour, the loss recoverable, and the way back runs through the general's wife — Iago consoles Cassio directly into the next stage of the plot",
+    "He tells Cassio to flee Cyprus"
+   ],
+   "answer": 2,
+   "explain": "'Reputation is an idle and most false imposition, oft got without merit and lost without deserving.' The cynicism is a signpost: this way to Desdemona.",
+   "quote": "most false imposition, oft got without merit and lost without",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Iago advise Cassio to sue to Desdemona — 'she is of so free, so kind, so apt, so blessed a disposition'?",
+   "choices": [
+    "Desdemona is the garrison's chaplain",
+    "Cassio is secretly engaged to her",
+    "Iago wants Cassio out of Cyprus",
+    "Because the advice is the plot's hinge disguised as kindness: Cassio's innocent suit to the general's wife will generate the scenes, the handkerchief's occasion, and the 'evidence' — Iago prescribes the disease as the cure"
+   ],
+   "answer": 3,
+   "explain": "Every word of the advice is true — Desdemona is kind, apt, and will plead for him — and the truth is the trap.",
+   "quote": "most false imposition, oft got without merit and lost without",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Othello's judgement fall as it does — Cassio cashiered on the spot, at 3 a.m., half-heard?",
+   "choices": [
+    "Because a general woken from his wedding bed to a riot must perform order instantly: the enquiry is cursory ('What’s the matter, masters?'), Iago's 'reluctant' testimony is the only narrative available, and the sentence is written by the man who staged the crime",
+    "Othello has already decided to dismiss Cassio",
+    "Montano demands Cassio's death",
+    "The Senate's rules require it"
+   ],
+   "answer": 0,
+   "explain": "The midnight tribunal is Iago's masterpiece of procedure: he supplies the facts, the reluctance, and the mitigating plea — and keeps the office warm for himself.",
+   "quote": "Reputation, reputation, reputation!",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "What does Iago's 'reluctant' account — 'I had rather have this tongue cut from my mouth than it should do offence to Michael Cassio' — accomplish?",
+   "choices": [
+    "It is genuinely reluctant",
+    "It makes the damning testimony unimpeachable: a witness who visibly suffers to testify is believed absolutely, and Iago's performance of friendship is the most expensive acting in the scene — it buys Othello's trust at the moment of spending it",
+    "It accuses Roderigo instead",
+    "It clears Cassio entirely"
+   ],
+   "answer": 1,
+   "explain": "'I had rather have this tongue cut from my mouth than it should do offence to Michael Cassio.' The tongue in question will do far worse offence before the play ends.",
+   "quote": "Than it should do offence to Michael Cassio.",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Othello say 'My blood begins my safer guides to rule' as he sentences?",
+   "choices": [
+    "He is wounded in the brawl",
+    "He is quoting regulations",
+    "Because he feels his passion outrunning his judgement and names it as he yields: the general who stopped swords with a joke in Venice now governs by blood-heat at 3 a.m. — the line is the first tremor of the tragedy's main earthquake",
+    "He means the army's surgeons"
+   ],
+   "answer": 2,
+   "explain": "The admission is Othello's self-knowledge flickering: he knows his guides are being outvoted, and sentences anyway.",
+   "quote": "Reputation, reputation, reputation!",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Iago ask Cassio — in effect — whether he is hurt, and then soliloquise 'What’s he then that says I play the villain?'?",
+   "choices": [
+    "He is repenting privately",
+    "He fears Cassio heard him",
+    "He is rehearsing for Othello",
+    "Because the soliloquy is his defence brief to the only jury that knows the facts: us. His argument — the advice was good, the counsel honest in form — is technically sound, which is the horror: villainy that can footnote itself"
+   ],
+   "answer": 3,
+   "explain": "'What’s he then that says I play the villain?' The question is the play's challenge to its audience: identify the exact sentence where the advice became a crime.",
+   "quote": "most false imposition, oft got without merit and lost without",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "What does the brawl's choreography — Roderigo provoking, Montano intervening, Cassio wounding — prove about Iago's stagecraft?",
+   "choices": [
+    "That he directs by temperament, not by script: he needs no orders given, only a drunk Cassio, a tasked Roderigo and a peacemaker in the wrong place — the brawl is improvised by its victims inside Iago's parameters",
+    "That Roderigo is a skilled swordsman",
+    "That Montano is Iago's agent",
+    "That the watch was bribed"
+   ],
+   "answer": 0,
+   "explain": "Iago's plots are weather systems, not machines: he arranges pressures and lets men brawl by their own physics.",
+   "quote": "Reputation, reputation, reputation!",
+   "anchor": "Act II, Scene III · A Hall in the Castle",
+   "part": 5
+  },
+  {
+   "q": "Why does Cassio serenade Othello's window with musicians at dawn?",
+   "choices": [
+    "He hopes to wake Desdemona for a meeting",
+    "Because the cashiered officer's only grammar is courtesy: the music is an apology in the period's standard format — and its dismissal ('the General's music' is unwanted) tells Cassio the formal channels are closed, leaving only the informal one Iago prescribed",
+    "It is his wedding gift returned",
+    "The musicians are owed wages"
+   ],
+   "answer": 1,
+   "explain": "The dawn music is Cassio's respectability performing itself — and being sent away unheard, which is his new condition in Cyprus.",
+   "quote": "I will content your pains,",
+   "anchor": "Act III, Scene I · Cyprus. Before the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does the Clown's wordplay on 'wind instruments' open the scene?",
+   "choices": [
+    "The Clown is Iago's informant",
+    "Cassio hired the Clown as well",
+    "Because the play's low comedy keeps touching its theme: instruments that lie by wind, tales that are wind — the Clown's jokes about music that cannot be heard for its notes are the tragedy's method in miniature (sound without substance, believed)",
+    "It is a traditional morning custom"
+   ],
+   "answer": 2,
+   "explain": "Even the throwaway clowning is about false signals — Cyprus is a place where everything heard is suspect, except by Othello.",
+   "quote": "Are these, I pray you, wind instruments?",
+   "anchor": "Act III, Scene I · Cyprus. Before the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Cassio ask Emilia, rather than approaching Desdemona directly?",
+   "choices": [
+    "Cassio fears Othello's jealousy already",
+    "Emilia is Desdemona's superior",
+    "Cassio cannot write",
+    "Because access is the plot's currency: Emilia is the gatekeeper of the women's apartments, and Cassio's suit must travel through her — a chain of intermediaries that Iago will later describe to Othello as assignations"
+   ],
+   "answer": 3,
+   "explain": "The innocent errand — a message through a wife to a wife — is exactly the shape Iago will re-narrate as intrigue.",
+   "quote": "there’s one Cassio entreats her a little favour of speech",
+   "anchor": "Act III, Scene I · Cyprus. Before the Castle",
+   "part": 6
+  },
+  {
+   "q": "What does Emilia's news — Desdemona is already pleading Cassio's case, and Othello 'protests he loves him' — establish?",
+   "choices": [
+    "That the suit is working through legitimate channels at full speed: Desdemona needs no persuading, Othello is softening, and the tragedy's machinery is therefore gratuitous — left alone, the Cassio affair would have healed by Thursday",
+    "That Othello has forgiven Cassio already",
+    "That Desdemona loves Cassio",
+    "That Emilia is deceiving Cassio"
+   ],
+   "answer": 0,
+   "explain": "The scene's quiet information is devastating: the plot's problem was solving itself, and only Iago's narration will re-poison it.",
+   "quote": "she speaks for you stoutly",
+   "anchor": "Act III, Scene I · Cyprus. Before the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Cassio want a 'short' audience with Desdemona 'alone' — 'to obtain her utmost help'?",
+   "choices": [
+    "He intends to propose marriage",
+    "Because privacy is the form his desperation takes: a public plea would be a spectacle, so he asks for the one configuration — a private interview with the general's wife — that Iago's lens can photograph as guilt",
+    "He fears Iago will overhear",
+    "He is ashamed to beg publicly"
+   ],
+   "answer": 1,
+   "explain": "Cassio asks for privacy for honour's sake; the play will make him pay for the request as if it were for love's.",
+   "quote": "Give me advantage of some brief discourse",
+   "anchor": "Act III, Scene I · Cyprus. Before the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Iago's entrance — 'I’ll send her to you' — and his aside about fetching Othello matter?",
+   "choices": [
+    "Iago hopes Cassio will fail",
+    "Iago is Emilia's messenger by duty",
+    "Because the trap's two halves are assembled in one gesture: Iago volunteers to bring Emilia (helping the suit) and resolves to bring Othello to watch it (framing the suit) — the same errand, run in both directions, is his whole method",
+    "He wants to warn Desdemona"
+   ],
+   "answer": 2,
+   "explain": "The audience watches the helpful friend schedule the viewing: Cassio's gratitude to Iago in this scene is the tragedy's most painful politeness.",
+   "quote": "I’ll devise a mean to draw the Moor",
+   "anchor": "Act III, Scene I · Cyprus. Before the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Othello hand Iago letters — 'These letters give, Iago, to the pilot'?",
+   "choices": [
+    "The letters are Cassio's dismissal papers",
+    "Iago is literate, unlike the pilot",
+    "The letters contain the plot",
+    "Because the scene's business is trust in its administrative form: dispatches to Venice, a tour of fortifications — the general and his ancient on routine duty, minutes before the ancient begins the destruction"
+   ],
+   "answer": 3,
+   "explain": "The errand is the tragedy's baseline: this is what their relationship looked like — paperwork and trust — on the morning it ended.",
+   "quote": "These letters give, Iago, to the pilot,",
+   "anchor": "Act III, Scene II · Cyprus. A Room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "What does Othello's plan to view the fortifications — 'I’ll see the fortifications' — do for Iago?",
+   "choices": [
+    "It removes the husband on a schedule Iago controls: the tour gives Cassio's interview its window and gives Iago the walk back on which the first insinuations can be planted, timed to the minute",
+    "Othello suspects an attack",
+    "The fortifications are Iago's post",
+    "It is a daily ritual"
+   ],
+   "answer": 0,
+   "explain": "Iago does not need to invent opportunities in this play; he needs only to know the general's diary.",
+   "quote": "This fortification, gentlemen, shall we see’t?",
+   "anchor": "Act III, Scene II · Cyprus. A Room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Othello send his duties to the Senate by Iago's hand — 'by him do my duties to the senate'?",
+   "choices": [
+    "The pilot cannot read",
+    "Because the dispatch is routine staff work, and Iago is the staff: the errand shows the machinery of trust running on rails — the general's duties to the Senate travel by the ancient as naturally as orders travel by a chain of command",
+    "Iago is travelling to Venice himself",
+    "The letters are secret even from the gentlemen"
+   ],
+   "answer": 1,
+   "explain": "The brevity is the point: fifteen lines of ordinary duty, and then the garden, and III.III.",
+   "quote": "And by him do my duties to the senate.",
+   "anchor": "Act III, Scene II · Cyprus. A Room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why is this the shortest scene in the play?",
+   "choices": [
+    "The scene was cut by the censor",
+    "It is a scribal error",
+    "Because it is a hinge, not a room: its whole function is to move Othello from paperwork to the garden by Iago's side, with Cassio's suit already granted in spirit — the play hurries because Iago is hurrying",
+    "It covers a scene change to the garden"
+   ],
+   "answer": 2,
+   "explain": "Short scenes in this act are corridors — and this one leads directly into the longest and most terrible scene Shakespeare wrote.",
+   "quote": "Well, my good lord, I’ll do’t.",
+   "anchor": "Act III, Scene II · Cyprus. A Room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "What does the gentlemen's presence — witnesses to the errand — contribute?",
+   "choices": [
+    "They are Iago's spies",
+    "They will testify later",
+    "They are Cassio's friends",
+    "Normality: Cyprus is functioning, officers attend, letters move — the tragedy's poison is administered inside a working headquarters, which is why nobody, including Othello, thinks to audit the ancient's conversation"
+   ],
+   "answer": 3,
+   "explain": "The witnesses see nothing because there is nothing yet to see: two men walking to look at walls.",
+   "quote": "We’ll wait upon your lordship.",
+   "anchor": "Act III, Scene II · Cyprus. A Room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Othello take Iago, specifically, on the fortifications tour?",
+   "choices": [
+    "Because the ancient is the general's right hand by custom — the intimacy that makes the coming conversation possible is institutional, not personal: Othello does not choose Iago's company so much as inherit it with the office",
+    "Iago engineered the fortifications",
+    "Othello is testing Iago",
+    "No other officer is awake"
+   ],
+   "answer": 0,
+   "explain": "The tragedy exploits a chain of command: the man closest to the general's ear is there by establishment, and the establishment cannot be audited.",
+   "quote": "Repair there to me.",
+   "anchor": "Act III, Scene II · Cyprus. A Room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Iago's technique begin with an echo — 'Ha! I like not that' — rather than an accusation?",
+   "choices": [
+    "Because an accusation can be answered, but an insinuation must be investigated by the victim himself: Iago's reluctance ('Nothing, my lord; or if— I know not what') forces Othello to drag the poison out, so that Othello experiences the suspicion as his own discovery",
+    "Iago fears Cassio will overhear",
+    "Iago has no evidence prepared yet",
+    "It is a military code"
+   ],
+   "answer": 0,
+   "explain": "The scene's engine is withholding: every 'honest' hesitation makes Othello lean further over the well.",
+   "quote": "Ha, I like not that.",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does 'Men should be what they seem' do in Iago's mouth?",
+   "choices": [
+    "It accuses Cassio of disguise",
+    "It is the villain's credo worn as a compliment to candour: Iago praises the identity of seeming and being while being its refutation — and Othello, hearing the proverb, applies it to the speaker and certifies him honest",
+    "It is Iago's family motto",
+    "It warns Othello about Desdemona"
+   ],
+   "answer": 1,
+   "explain": "'Men should be what they seem.' The line is the scene's deepest irony: spoken by the one man in Cyprus who is not.",
+   "quote": "Men should be what they seem;",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Iago warn Othello against jealousy — 'O, beware, my lord, of jealousy; it is the green-ey’d monster'?",
+   "choices": [
+    "He genuinely fears for Othello",
+    "He is quoting a medical text",
+    "Because the warning is the infection: naming the disease as a monster that 'doth mock the meat it feeds on' gives Othello's formless unease a name, a colour and an appetite — Iago inoculates with the disease itself",
+    "He wants Othello to dismiss Cassio calmly"
+   ],
+   "answer": 2,
+   "explain": "'O, beware, my lord, of jealousy! It is the green-ey’d monster which doth mock the meat it feeds on.' The most famous warning in literature is the poisoner's label on his own bottle.",
+   "quote": "It is the green-ey’d monster which doth mock",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Othello insist 'I’ll see before I doubt; when I doubt, prove'?",
+   "choices": [
+    "He is quoting Venetian law",
+    "He distrusts Iago already",
+    "He wants a formal trial",
+    "Because he is stating the evidentiary standard the scene will corrupt: sight and proof — and Iago's genius is to supply exactly those currencies in counterfeit (a handkerchief seen, a dream reported, a confession overheard) until the standard itself convicts the innocent"
+   ],
+   "answer": 3,
+   "explain": "'I’ll see before I doubt; when I doubt, prove.' The standard is honourable; the evidence market is rigged.",
+   "quote": "Ha, I like not that.",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Iago's doctrine — 'Trifles light as air are to the jealous confirmations strong as proofs of holy writ' — predict about the handkerchief?",
+   "choices": [
+    "Everything: once jealousy is installed, the evidentiary exchange rate collapses — a napkin becomes scripture. Iago states the law of the tragedy's physics in the scene where he enacts it",
+    "That handkerchiefs are sacred in Cyprus",
+    "That Othello is illiterate in scripture",
+    "That Desdemona will confess"
+   ],
+   "answer": 0,
+   "explain": "'Trifles light as air are to the jealous confirmations strong as proofs of holy writ.' The handkerchief is the trifle; the play is the demonstration.",
+   "quote": "Trifles light as air",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Othello's farewell — 'Farewell the tranquil mind! Farewell content!' — come before any proof exists?",
+   "choices": [
+    "Cassio has confessed to Iago",
+    "Because the loss precedes the evidence: Othello mourns his occupation ('Othello’s occupation’s gone!') on the strength of an atmosphere — the farewell proves Iago's method complete: the husband has convicted on a mood",
+    "The handkerchief has been found",
+    "Othello is resigning his command"
+   ],
+   "answer": 1,
+   "explain": "'Farewell the tranquil mind! Farewell content!' The great aria of loss is sung over a suspicion — the tragedy's disproportion in its hero's own voice.",
+   "quote": "Farewell the tranquil mind! Farewell content!",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Othello kneel and vow — 'Now, by yond marble heaven, in the due reverence of a sacred vow I here engage my words'?",
+   "choices": [
+    "He is praying for Desdemona's soul",
+    "It is a Moorish custom",
+    "Because he converts jealousy into liturgy: the kneeling, the heaven invoked, the vow's formality — Othello needs the murder to be a sacrament ('Arise, black vengeance') because a mere suspicion cannot bear the weight of what he intends",
+    "Iago has demanded an oath"
+   ],
+   "answer": 2,
+   "explain": "'Now by yond marble heaven' — the scene's staging (both men kneeling) makes the conspiracy a black mass, with Iago as priest.",
+   "quote": "Now by yond marble heaven,",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Iago's counter-vow — 'I am your own forever' — complete?",
+   "choices": [
+    "Iago's promotion papers",
+    "A military oath of allegiance",
+    "Iago's repentance",
+    "The parody wedding: Othello has just divorced Desdemona in his heart ('Now art thou my lieutenant' makes Iago his officer of vengeance), and Iago's vow of eternal service is the marriage ceremony of the tragedy's second couple"
+   ],
+   "answer": 3,
+   "explain": "'I am your own forever.' The vow answers Othello's as a bride's answers a groom's — the scene ends with a wedding, and it is the wrong one.",
+   "quote": "Now by yond marble heaven,",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Othello demand 'ocular proof' — 'Villain, be sure thou prove my love a whore'?",
+   "choices": [
+    "Because his standard ('see before I doubt') has survived his reason: he still believes he is being rigorous while accepting a dream, a handkerchief and a reported conversation as sight — the demand for proof is the form his credulity wears",
+    "He plans a court-martial for Desdemona",
+    "He wants to catch Cassio in the act personally",
+    "He distrusts Iago's eyesight"
+   ],
+   "answer": 0,
+   "explain": "'Villain, be sure thou prove my love a whore, be sure of it; give me the ocular proof.' The violence of the demand measures the collapse it claims to prevent.",
+   "quote": "ocular proof",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Othello seize on Desdemona's lost handkerchief — the one object Emilia has just given Iago?",
+   "choices": [
+    "Othello planted it himself",
+    "Because the plot's trifle has reached its market: Emilia's theft ('I am glad I have found this napkin') delivers the prop, and Iago's planting of it in Cassio's lodging converts Desdemona's dropped keepsake into the ocular proof's centrepiece",
+    "Cassio stole it from Desdemona",
+    "It is a different handkerchief"
+   ],
+   "answer": 1,
+   "explain": "The handkerchief's itinerary — Desdemona drops it, Emilia steals it, Iago plants it, Cassio gives it to Bianca — is the tragedy's supply chain, and every link is an accident except one.",
+   "quote": "Trifles light as air",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Othello's 'When I love thee not, chaos is come again' — spoken to Desdemona mid-scene — reveal?",
+   "choices": [
+    "Othello is quoting a love poem",
+    "He fears a storm at sea",
+    "That his love and his cosmology are one system: Desdemona is the order of his world ('my soul’s joy'), and her imagined falseness is not a private sorrow but the dissolution of creation — which is why the response will be murder, not divorce",
+    "He is rehearsing a speech"
+   ],
+   "answer": 2,
+   "explain": "'When I love thee not, chaos is come again' in substance — the line prices Desdemona's honesty at the value of the universe, and the bill will be collected accordingly.",
+   "quote": "Chaos is come again.",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Desdemona's pleading for Cassio — timed, by Iago's arrangement, to this exact hour — do the damage it does?",
+   "choices": [
+    "Desdemona knows of the suspicion and defies it",
+    "She is in love with Cassio after all",
+    "Othello has forbidden the topic",
+    "Because she advocates with a wife's persistence ('I am obedient' is her self-description even while pressing) for the man her husband has just been taught to suspect: every renewal of the suit ('If I have any grace or power to move you') is, through Iago's lens, a lover's urgency misread in real time"
+   ],
+   "answer": 3,
+   "explain": "The scene's cruelty is calendrical: the suit was innocent on Monday; by Wednesday, through no act of hers, it is evidence.",
+   "quote": "Chaos is come again.",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Iago's exit line — after planting everything, he will 'let him find it' — no; what does his management of Emilia's errand show?",
+   "choices": [
+    "That the plot now runs on other people's virtues: Emilia's obedience to her husband procures the handkerchief, Desdemona's kindness prosecutes the suit, Cassio's gratitude maintains the interviews — Iago's remaining work is scheduling",
+    "That Emilia is his accomplice by choice",
+    "That Iago has lost control of events",
+    "That the handkerchief was his idea from the start"
+   ],
+   "answer": 0,
+   "explain": "Emilia gives him the napkin asking nothing; the tragedy's most consequential theft is committed as a wifely whim to please a husband who scorns her for it.",
+   "quote": "Trifles light as air",
+   "anchor": "Act III, Scene III · Cyprus. The Garden of the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Othello test Desdemona with the handkerchief — 'Fetch me the handkerchief: my mind misgives'?",
+   "choices": [
+    "He wants to check its embroidery",
+    "Because the test is rigged by design: he demands the one object she cannot produce (it is already planted with Cassio), so her failure to fetch it will function as the ocular proof's confirmation — a trial whose evidence was destroyed by the prosecution",
+    "He suspects she gave it to Emilia",
+    "It is a wedding ritual"
+   ],
+   "answer": 1,
+   "explain": "'Fetch me the handkerchief: my mind misgives.' The demand is an examination with the answer sheet already burned.",
+   "quote": "Fetch me the handkerchief! My mind misgives.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "What does Othello's story of the handkerchief — 'There’s magic in the web of it' — add to its power over him?",
+   "choices": [
+    "The story is a Venetian folktale",
+    "Othello invented it on the spot entirely",
+    "A mythology: an Egyptian charmer, a sibyl who numbered two hundred years, silk from sacred worms, dye from maidens' hearts — the napkin is a relic of his mother's marriage and its fidelity charm, so losing it reads to Othello as the charm's verdict, not a laundry accident",
+    "The handkerchief is genuinely magical"
+   ],
+   "answer": 2,
+   "explain": "'There’s magic in the web of it.' Whether the myth is old or improvised for the occasion, its function is the same: it converts a lost object into a broken spell.",
+   "quote": "There’s magic in the web of it.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why does Desdemona keep returning to Cassio's suit — 'shall’t be shortly?' — during the handkerchief interrogation?",
+   "choices": [
+    "She is deliberately provoking him",
+    "She hopes Cassio will overhear",
+    "She has forgotten the handkerchief entirely",
+    "Because she does not know she is on trial: her conversational compass points at the promise she made Cassio, and each return to the topic, in Othello's hearing, is another count in an indictment she cannot see being written"
+   ],
+   "answer": 3,
+   "explain": "The scene's engine is her innocence of the charges: she answers a question about a napkin while standing trial for her life.",
+   "quote": "Fetch me the handkerchief! My mind misgives.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "What does Othello's exit cry — 'O, ’tis foul in her' in effect; his 'Away!' — mark?",
+   "choices": [
+    "The moment the test's verdict is entered: Desdemona's inability to produce the handkerchief, plus her advocacy for Cassio, equals guilt in the court Iago built — Othello leaves the scene a judge who has sentenced without a hearing",
+    "That he has found the handkerchief with Cassio",
+    "That Desdemona has confessed",
+    "That he is called to the fortifications"
+   ],
+   "answer": 0,
+   "explain": "He exits mid-sentence, as if the sight of her were the evidence's final item.",
+   "quote": "There’s magic in the web of it.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why does Emilia ask 'Is he not jealous?' and Desdemona answer 'I ne’er saw this before'?",
+   "choices": [
+    "Emilia is teasing Desdemona",
+    "Because the diagnosis is being made by the two people who cannot act on it: Emilia names the disease in one line, Desdemona — who has never seen jealousy in him — files it as weather ('Sure, there’s some wonder in this handkerchief') rather than as a death sentence",
+    "Desdemona is concealing her fear",
+    "Jealousy is a new word in Cyprus"
+   ],
+   "answer": 1,
+   "explain": "The women's scene is a diagnosis without a surgery: they identify everything except the cause, which is walking the castle in an ancient's uniform.",
+   "quote": "Fetch me the handkerchief! My mind misgives.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "What does Cassio's giving the handkerchief to Bianca — 'I would have it copied' — accomplish for the plot?",
+   "choices": [
+    "Cassio knows the handkerchief's history",
+    "Bianca is Iago's agent",
+    "It moves the prop to its final display position: Bianca, jealous herself, will return it publicly in IV.I, in Othello's sight, with Cassio's laughter as accompaniment — the chain of accidents delivers the evidence to its staged exhibition",
+    "Cassio wants to marry Bianca"
+   ],
+   "answer": 2,
+   "explain": "Cassio's commission — copy the embroidery — is the most innocent errand in the play, and it schedules the tragedy's most damaging spectacle.",
+   "quote": "There’s magic in the web of it.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why does Bianca's jealousy at receiving another woman's handkerchief matter?",
+   "choices": [
+    "Bianca is Desdemona's rival",
+    "Bianca knows the handkerchief is Desdemona's",
+    "Bianca plans to return it to Othello",
+    "Because she performs, in miniature and in the open, the emotion Othello is performing in secret: her suspicion ('This is some token from a newer friend') is reasonable, voiced, and survivable — the play shows jealousy handled by everyone except its hero as an argument, not a murder"
+   ],
+   "answer": 3,
+   "explain": "Bianca is the control group: given the same evidence, she complains — and nobody dies of it.",
+   "quote": "Fetch me the handkerchief! My mind misgives.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "What does the Clown's play on 'lie' — to lie down vs. to lie falsely — contribute at the scene's opening?",
+   "choices": [
+    "A pun that is the plot's summary: Othello asks where Cassio 'lies' (lodges), and the Clown hears the other sense — in Cyprus now, every verb of rest is a verb of deception, and even the fool's grammar has been infected",
+    "The Clown misunderstands orders",
+    "It is a traditional pun with no purpose",
+    "Cassio is hiding from Othello"
+   ],
+   "answer": 0,
+   "explain": "The clowning is diagnostic again: language itself has become double in Cyprus, which is Iago's climate.",
+   "quote": "There’s magic in the web of it.",
+   "anchor": "Act III, Scene IV · Cyprus. Before the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why does Iago stage the eavesdropping — Othello withdrawn, Cassio questioned about Bianca?",
+   "choices": [
+    "Othello demanded to confront Cassio",
+    "Because it manufactures the ocular proof to order: Othello will see Cassio's laughter, gestures and the handkerchief, and hear a conversation whose subject he has been pre-assigned — 'I will question Cassio of Bianca' while Othello believes the topic is Desdemona",
+    "Cassio refuses to speak to Othello",
+    "It is a military interrogation"
+   ],
+   "answer": 1,
+   "explain": "The scene is a theatre production with one spectator and a forged programme: everything Othello sees is real, and everything he understands is false.",
+   "quote": "My medicine, work! Thus credulous fools are caught,",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "What does Iago's aside — 'My medicine, work! Thus credulous fools are caught' — confess about the fit Othello has just suffered?",
+   "choices": [
+    "Iago is a trained physician",
+    "The medicine is literal poison in wine",
+    "That the epileptic collapse was the drug's intended effect: Iago watches his patient convulse ('Work on, my medicine' in his earlier phrasing of the same thought) as a physician of poison — the metaphor makes the temptation a dosing schedule completed",
+    "Iago regrets the fit"
+   ],
+   "answer": 2,
+   "explain": "'My medicine, work! Thus credulous fools are caught.' The aside is the tragedy's pharmacology: jealousy, administered in drops, now works by itself.",
+   "quote": "My medicine, work! Thus credulous fools are caught,",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Cassio's laughter — at Bianca's love for him — destroy Othello more than any words could?",
+   "choices": [
+    "Cassio laughs at Othello personally",
+    "The laughter is a signal to Bianca",
+    "Othello misunderstands a joke's words",
+    "Because laughter is unanswerable: Othello watches a man laugh about 'her' (as he thinks) with a soldier's casual contempt — 'O, ’tis foul' — and mirth reads as the final proof of possession enjoyed and discounted"
+   ],
+   "answer": 3,
+   "explain": "Words could be denied; the laughter is filed as behaviour, and behaviour was the currency Othello demanded — ocular proof, delivered as a grin.",
+   "quote": "My medicine, work! Thus credulous fools are caught,",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Bianca's entrance with the handkerchief — 'This is some minx’s token' — complete the spectacle?",
+   "choices": [
+    "Because the prop arrives on cue from a hand Iago did not direct: Bianca's genuine jealousy returns the handkerchief publicly, Cassio laughs it off, and Othello sees his wife's keepsake bandied between his lieutenant and a courtesan — the accident outperforms Iago's design",
+    "Bianca has been bribed to appear",
+    "Cassio summons her deliberately",
+    "Othello planted the handkerchief with Bianca"
+   ],
+   "answer": 0,
+   "explain": "Iago could not have scripted Bianca's timing; the play's providence of accidents is his silent partner, and this is its finest contribution.",
+   "quote": "My medicine, work! Thus credulous fools are caught,",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "What does Othello's reaction — 'By heaven, that should be my handkerchief!' — show about the proof's status now?",
+   "choices": [
+    "He is unsure it is the same one",
+    "That recognition has replaced reasoning: the object identifies itself, the case closes, and Othello's remaining speeches in the scene are a sentencing memorandum ('Get me some poison, Iago; this night') interrupted only by Iago's refinement of the method",
+    "He plans to ask Desdemona about it",
+    "He believes Bianca stole it"
+   ],
+   "answer": 1,
+   "explain": "'By heaven, that should be my handkerchief!' The 'should be' is the last ghost of doubt, and it does not survive the sentence.",
+   "quote": "My medicine, work! Thus credulous fools are caught,",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Iago correct the method — 'Do it not with poison; strangle her in her bed, even the bed she hath contaminated'?",
+   "choices": [
+    "Poison is unavailable in Cyprus",
+    "Iago fears poison will be traced to him",
+    "Because he is directing the murder's symbolism as he directed everything else: poison is a coward's distance, but the bed makes the punishment fit the imagined crime — Iago's aesthetic of justice ensures Othello will perform the killing as a rite, which is what makes V.II a ceremony instead of a brawl",
+    "Venetian law requires strangling"
+   ],
+   "answer": 2,
+   "explain": "'Do it not with poison, strangle her in her bed, even the bed she hath contaminated.' Even the murder weapon is Iago's stage direction.",
+   "quote": "strangle her in her bed, even the bed she hath",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Othello say of the proposed method 'The justice of it pleases'?",
+   "choices": [
+    "He is quoting the Duke's judgement",
+    "He plans a public execution",
+    "He means Cassio's death only",
+    "Because he needs the murder to be justice, not jealousy: the bed-for-bed symmetry lets him file the killing under law — the self-deception Iago has cultivated all along reaches its final form, a sentence looking for a court"
+   ],
+   "answer": 3,
+   "explain": "'The justice of it pleases; very good.' The murderer is now a magistrate in his own mind — the transformation Iago was hired by his own hatred to perform is complete.",
+   "quote": "strangle her in her bed, even the bed she hath",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "What does Lodovico's arrival — with the Senate's order recalling Othello and deputing Cassio — do to the scene?",
+   "choices": [
+    "It introduces the world's counter-order at the worst moment: Venice promotes Cassio and recalls Othello in the hour Othello has resolved to kill Cassio — the letter is the tragedy's last exit ramp, and Othello's striking of Desdemona in response shows the ramp being demolished",
+    "Lodovico is Cassio's cousin",
+    "The letter is forged by Iago",
+    "The order concerns the Turkish war"
+   ],
+   "answer": 0,
+   "explain": "The recall could have dissolved everything — a voyage home, a public accounting — and instead it becomes the occasion of the play's most public brutality.",
+   "quote": "My medicine, work! Thus credulous fools are caught,",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Othello strike Desdemona before Lodovico — 'Devil!' — and what does Lodovico's shock register?",
+   "choices": [
+    "Desdemona has insulted Lodovico",
+    "Because the poison has abolished the public man: the general who kept up bright swords in Venice now strikes his wife before the Senate's envoy, and Lodovico's 'Is this the noble Moor whom our full senate call all in all sufficient?' is Venice discovering what Cyprus has made",
+    "It is a Cyprus custom of greeting",
+    "Othello mistakes her for someone else"
+   ],
+   "answer": 1,
+   "explain": "'Is this the noble Moor, whom our full senate call all in all sufficient?' The question is the reputation's obituary, delivered by its issuing authority.",
+   "quote": "Is this the noble Moor, whom our full senate",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Iago answer Lodovico's doubts with 'He is much changed' — and refuse more?",
+   "choices": [
+    "Iago fears Lodovico's rank",
+    "Iago is genuinely at a loss",
+    "Because understatement is his armour to the end: to the envoy he is the concerned friend deploring a change he will not explain ('I am sorry that I am deceived in him') — the performance that worked on Othello is road-tested on Venice's representative and works again",
+    "Lodovico is Cassio's spy"
+   ],
+   "answer": 2,
+   "explain": "'He is much changed.' Four words, no evidence, total effect — Iago's method in its diplomatic register.",
+   "quote": "Is this the noble Moor, whom our full senate",
+   "anchor": "Act IV, Scene I · Cyprus. Before the Castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Othello question Emilia as if she were a brothel-keeper — 'You have seen nothing, then?'",
+   "choices": [
+    "Emilia has a known past in Venice",
+    "Othello is testing Emilia's loyalty to him",
+    "He mistakes the room for another",
+    "Because his imagination has rebuilt the castle as a brothel and its staff accordingly: Emilia is cast as the paid door-keeper of Desdemona's 'lewdness,' and her plain answers ('I durst, my lord, to wager she is honest' in substance) are processed as a bawd's professional lying"
+   ],
+   "answer": 3,
+   "explain": "The interrogation is the tragedy's epistemology at rock bottom: honesty testifies, and is heard as its opposite, because the listener has already moved into Iago's building.",
+   "quote": "You have seen nothing, then?",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "What does Emilia's oath — she would wager her soul on Desdemona's honesty — fail to do?",
+   "choices": [
+    "It fails to be evidence: Emilia stakes everything ('my soul at stake') on the truth, and Othello files the oath under corruption — the scene proves that in the tragedy's court, the strength of testimony no longer correlates with its truth",
+    "Emilia is not believed because she is a woman only",
+    "Othello has proof Emilia lies",
+    "The oath is interrupted by Iago"
+   ],
+   "answer": 0,
+   "explain": "Emilia will make the same wager in V.II with the facts in her hands, and be killed for the testimony — this scene is its rehearsal.",
+   "quote": "I durst, my lord, to wager she is honest,",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Othello call Desdemona 'O thou public commoner!' and demand 'Was this fair paper, this most goodly book, made to write 'whore' upon?'",
+   "choices": [
+    "He is quoting Iago's letter",
+    "Because his language has been repossessed by Iago's lexicon: the book-and-paper metaphor (Desdemona as a fair text inscribed with filth) is the husband thinking in the ancient's imagery — even his metaphors are now supplied",
+    "It is a Moorish proverb",
+    "He has found a written confession"
+   ],
+   "answer": 1,
+   "explain": "The fair-paper speech is Othello's eloquence turned against its owner: the storyteller who won her with narrative now narrates her as a defaced book.",
+   "quote": "Was this fair paper, this most goodly book,",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Desdemona's answer — 'Your wife, my lord, your true and loyal wife' — wound the audience?",
+   "choices": [
+    "She is being sarcastic",
+    "She has been coached by Emilia",
+    "Because loyalty is her whole self-description and it is precisely what is not believed: she offers the truth of her character in one sentence, and Othello hears a whore's professional humility — the scene's dialogue is two languages with one vocabulary",
+    "She fears a beating"
+   ],
+   "answer": 2,
+   "explain": "'Your wife, my lord, your true and loyal wife.' Desdemona's epitaph is spoken by herself, in advance, to her executioner, as a defence that cannot be heard.",
+   "quote": "Your wife, my lord, your true and loyal wife.",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "What does Desdemona's kneeling question — 'What shall I do to win my lord again?' — ask Emilia, and why is it unanswerable?",
+   "choices": [
+    "Emilia advises divorce",
+    "Desdemona plans to flee to Venice",
+    "The question is rhetorical only",
+    "Because there is no offence to repair: she asks for a technique to recover a love lost to an imaginary crime, and Emilia's honest bewilderment ('I know not how he lost it') is the only accurate answer available in Cyprus"
+   ],
+   "answer": 3,
+   "explain": "'What shall I do to win my lord again?' The question assumes a fault; the play's agony is that the assumption is the only false thing about her.",
+   "quote": "What shall I do to win my lord again?",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Emilia's suspicion fall on 'some most villainous knave' — 'some base notorious knave' who has slandered Desdemona?",
+   "choices": [
+    "Because she reconstructs the crime exactly, without the name: 'some most insolent knave' has devised this slander 'to get some office' — Emilia solves the play in a subordinate clause and cannot promote the solution to a belief anyone will act on",
+    "She suspects Roderigo specifically",
+    "She is deflecting from herself",
+    "She means Cassio"
+   ],
+   "answer": 0,
+   "explain": "Emilia's deduction is the tragedy's most painful near-miss: the truth is spoken in the castle, by the culprit's wife, as a hypothetical.",
+   "quote": "What shall I do to win my lord again?",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Iago, entering, play the comforter — 'Why, how now, general! no more of that' — to the man he has destroyed?",
+   "choices": [
+    "Iago is repenting at last",
+    "Because the role of comforter is the plot's final camouflage: Othello weeps on the shoulder of his disease, Desdemona begs the disease to intercede ('I am a child to chiding' in her plea for his advocacy), and Iago accepts the commission to plead with himself",
+    "He fears Emilia suspects him",
+    "He wants a private word with Desdemona"
+   ],
+   "answer": 1,
+   "explain": "The scene's staging is the tragedy's emblem: both victims petition the villain for help against the villain.",
+   "quote": "What shall I do to win my lord again?",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "What does Roderigo's complaint — Iago has fed him promises and taken his money — threaten?",
+   "choices": [
+    "Roderigo will expose Iago to Othello",
+    "Roderigo is leaving Cyprus",
+    "The plot's one loose thread: Roderigo, at the end of his purse and patience, demands results, and Iago must refinance the conspiracy with a new prospectus — Cassio's death tonight, which converts the fool from creditor into assassin",
+    "Roderigo has fallen for Emilia"
+   ],
+   "answer": 2,
+   "explain": "Iago's management of Roderigo is the plot's accounts department: every complaint is settled with a larger promissory note drawn on Desdemona.",
+   "quote": "What shall I do to win my lord again?",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Iago recruit Roderigo to kill Cassio tonight — 'you may have a double knavery to make up' in effect?",
+   "choices": [
+    "Cassio has challenged Iago",
+    "Othello has ordered Cassio's death openly",
+    "Roderigo volunteered unasked",
+    "Because Cassio alive is now Iago's exposure: Cassio might clear himself with Othello, and his new lieutenancy (by the Senate's letter) makes him Iago's superior — the murder is Iago's insurance policy, taken out in Roderigo's name"
+   ],
+   "answer": 3,
+   "explain": "The recruitment speech is Iago's coldest bookkeeping: one murder solves his promotion, his exposure and his creditor, at a price of one fool.",
+   "quote": "What shall I do to win my lord again?",
+   "anchor": "Act IV, Scene II · Cyprus. A Room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Desdemona ask for her wedding sheets on the bed — 'Prithee, tonight lay on my bed my wedding sheets'?",
+   "choices": [
+    "Because her instinct is already funerary: the sheets that began the marriage are requested for the night it ends, and her instruction ('if I do die before thee, prithee shroud me in one of those same sheets') makes the request a will spoken as housekeeping",
+    "The other sheets are at the laundry",
+    "It is a Cyprus bridal custom repeated nightly",
+    "She hopes to remind Othello of the wedding"
+   ],
+   "answer": 0,
+   "explain": "'Prithee, tonight lay on my bed my wedding sheets.' Desdemona prepares her own shroud believing she is preparing a reconciliation.",
+   "quote": "Sing all a green willow.",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why does the willow song — her mother's maid Barbary's song — possess her tonight?",
+   "choices": [
+    "She is practising for a concert",
+    "Because it is the inheritance of abandoned women set to music: Barbary died singing of a false love, and Desdemona, singing it while undressing for a husband who calls her whore, is auditioning for the same ending with her eyes open",
+    "Emilia has requested it",
+    "The song is a Cyprus lullaby"
+   ],
+   "answer": 1,
+   "explain": "'Sing all a green willow must be my garland.' The song is the scene's prophecy in folk form — forsaken love, sung by the forsaken in advance.",
+   "quote": "Sing all a green willow.",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "What does 'Let nobody blame him; his scorn I approve' — the song's line she sings wrong and corrects — reveal?",
+   "choices": [
+    "She has forgotten the words from age",
+    "Emilia corrects her",
+    "That even in the folk song she edits toward absolution: her slip and self-correction show a mind rehearsing forgiveness as a discipline — she will die with 'Nobody; I myself' on her lips, and this is its first draft",
+    "The line is about Cassio"
+   ],
+   "answer": 2,
+   "explain": "The mis-sung line is Desdemona's theology in miniature: blame migrates from him to herself, automatically, even in a song.",
+   "quote": "Sing all a green willow.",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why does Emilia's marriage philosophy — 'I do think it is their husbands’ faults if wives do fall' — matter in this scene?",
+   "choices": [
+    "Emilia is confessing her own affair",
+    "Emilia is advising Desdemona to stray",
+    "It is a comic set-piece only",
+    "Because it is the play's only systematic counter-argument, delivered while unpinning a bride: wives have senses, souls and revenges as husbands do, and infidelity, where it exists, is manufactured by husbands' faults — the speech acquits Desdemona by acquitting womankind, in the hearing of the audience that will judge Othello"
+   ],
+   "answer": 3,
+   "explain": "'But I do think it is their husbands’ faults if wives do fall.' The speech is the tragedy's defence summation, delivered to an empty court.",
+   "quote": "But I do think it is their husbands’ faults",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "What does Emilia's 'I am to pray you not to strain my speech' — no; what does her willingness to 'do such a deed for all the world' debate with Desdemona establish?",
+   "choices": [
+    "The two women's moral scales: Desdemona would not commit adultery 'for the whole world,' Emilia prices it at the world exactly — the exchange is tender, funny and diagnostic: it proves Desdemona's standard is not naivety but a considered absolute, spoken hours before she dies for it",
+    "That Emilia has committed adultery already",
+    "That Desdemona is tempted by Cassio",
+    "That the women are drunk"
+   ],
+   "answer": 0,
+   "explain": "The debate's lightness is its evidence: this is what Desdemona's honesty sounds like when no one is performing — the audience is given the character reference Othello never requests.",
+   "quote": "But I do think it is their husbands’ faults",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why does Desdemona say 'Heaven me such uses send, not to pick bad from bad, but by bad mend!'?",
+   "choices": [
+    "She is ending the conversation politely",
+    "Because her moral method is the opposite of the tragedy's: she proposes to learn goodness even from Emilia's worldly doctrine — the couplet is her exit line and her epitaph's first version, a woman metabolising the world's bad into instruction",
+    "She fears Emilia's influence on the servants",
+    "She is quoting her mother"
+   ],
+   "answer": 1,
+   "explain": "The couplet's optimism is unbearable in context: she will be given no time to mend anything by anything.",
+   "quote": "Sing all a green willow.",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why is the scene set during an undressing — Emilia unpinning her mistress?",
+   "choices": [
+    "To delay the murder for suspense",
+    "A costume change is required",
+    "Because the intimacy is the evidence: the audience is admitted to the one room where Desdemona is entirely unperformed, on the last night of her life — the scene exists so that the murder in V.II is committed against a person we have seen at her most unguarded, not a character in a plot",
+    "Emilia is searching for the handkerchief"
+   ],
+   "answer": 2,
+   "explain": "The willow scene is the play's character witness, called at the last possible hour.",
+   "quote": "Sing willow, willow, willow.",
+   "anchor": "Act IV, Scene III · Cyprus. Another Room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why does Iago set Roderigo to kill Cassio as Cassio leaves Bianca's?",
+   "choices": [
+    "Cassio is armed and dangerous by day",
+    "Othello has ordered it for midnight",
+    "Roderigo demanded a fair duel",
+    "Because the ambush needs a stage where Cassio is predictably alone and unarmoured by company: the street outside Bianca's lodgings at night — and Iago stations himself as the rescue that will arrive in time to finish whichever man survives"
+   ],
+   "answer": 3,
+   "explain": "The choreography is Iago's insurance in physical form: two blades, one target, and the underwriter waiting in the dark with a lantern.",
+   "quote": "O damn’d Iago! O inhuman dog!",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "Why does the ambush fail of its purpose — Roderigo wounded, Cassio only maimed?",
+   "choices": [
+    "Because Cassio is the better swordsman even surprised: 'I am maim’d forever' is his cry, but Roderigo is down — the plot's instruments keep surviving their assignments, and Iago must enter personally, in the dark, to stab Cassio in the leg and murder Roderigo under cover of helping",
+    "Bianca warns Cassio",
+    "Othello intervenes",
+    "Roderigo loses his nerve entirely"
+   ],
+   "answer": 0,
+   "explain": "'I am maim’d forever. Help, ho! Murder, murder!' The botched ambush forces Iago's own hand out of the dark for the first time — and Bianca sees the light he carries.",
+   "quote": "I am maim’d forever.",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "Why does Iago kill Roderigo while pretending to aid him — 'O damned villain!' as he stabs?",
+   "choices": [
+    "Roderigo attacks Iago first",
+    "Because Roderigo alive is a witness with a grievance and a purse full of Iago's receipts: the murder is performed as assistance, in darkness, before an audience of the wounded — Iago's last improvisation is his most accomplished, a killing disguised as a rescue in real time",
+    "Iago mistakes him for Cassio",
+    "Roderigo confesses too loudly"
+   ],
+   "answer": 1,
+   "explain": "Roderigo's dying recognition — 'O damn’d Iago! O inhuman dog!' — is the plot's first true testimony, spoken to no one who can use it.",
+   "quote": "O damn’d Iago! O inhuman dog!",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "What does Bianca's arrival — and Iago's instant framing of her ('I do suspect this trash to be a party in this injury') — accomplish?",
+   "choices": [
+    "Bianca really was part of the plot",
+    "Iago is protecting Emilia",
+    "It gives the night's work a defendant: Iago, lantern in hand, arrests the narrative by accusing the one witness whose character Cyprus will discount — a courtesan's testimony is pre-devalued, and Iago spends that discount immediately",
+    "The watch demands a suspect"
+   ],
+   "answer": 2,
+   "explain": "The framing is reflexive: Iago accuses before he can be wondered at, and the scene ends with the investigation already pointed the wrong way.",
+   "quote": "O damn’d Iago! O inhuman dog!",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "Why does Othello, hearing Cassio's cry from his chamber, take it as the signal to proceed — 'The voice of Cassio! Iago keeps his word'?",
+   "choices": [
+    "He believes Cassio attacked first",
+    "He is answering the watch's alarm",
+    "He thinks the cry is Desdemona's",
+    "Because he has subcontracted his conscience to the same schedule: Cassio's supposed death is the starting gun for Desdemona's, and Othello's relief that Iago 'keeps his word' shows the murderer experiencing his partner's reliability as a comfort"
+   ],
+   "answer": 3,
+   "explain": "The line is the tragedy's division of labour confessed: two murders, synchronised by a cry in the street, each man trusting the other's punctuality.",
+   "quote": "I am maim’d forever.",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "What does Lodovico's and Gratiano's hesitation at the cries — 'It is a heavy night' in effect — contribute?",
+   "choices": [
+    "The sound of the world's conscience arriving slowly: the Venetian gentlemen hear murder and debate the safety of answering it — their caution gives Iago his working window, and the play notes that respectability's delay is an accomplice in every dark street",
+    "They are Iago's confederates",
+    "They cannot find the street",
+    "They are unarmed by law"
+   ],
+   "answer": 0,
+   "explain": "Their debate lasts exactly as long as a murder requires: the play times it.",
+   "quote": "O damn’d Iago! O inhuman dog!",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "Why does Iago arrive 'in his shirt, with light and weapons' — half-dressed as a roused neighbour?",
+   "choices": [
+    "He was truly asleep",
+    "Because the costume is the alibi: a man surprised from bed, carrying light (the investigator's prop) and a sword (the rescuer's) — Iago stages his own innocence with wardrobe, and the light he brings is the one by which he will misdirect the enquiry",
+    "His clothes were stolen",
+    "He is on watch duty"
+   ],
+   "answer": 1,
+   "explain": "The light is the scene's bitterest prop: the man who works in darkness arrives carrying illumination, and everyone follows it.",
+   "quote": "I am maim’d forever.",
+   "anchor": "Act V, Scene I · Cyprus. A Street",
+   "part": 13
+  },
+  {
+   "q": "Why does Othello enter with 'It is the cause, it is the cause, my soul' — refusing to name the cause?",
+   "choices": [
+    "He has forgotten the charge",
+    "He fears Desdemona will hear",
+    "Because the word 'adultery' would make him a jealous husband, and he needs to be an instrument of justice: the cause stays unnamed ('Let me not name it to you, you chaste stars') so that the killing can proceed as a sacrament rather than a crime of passion",
+    "It is a religious taboo"
+   ],
+   "answer": 2,
+   "explain": "'It is the cause, it is the cause, my soul.' The triple refusal to name it is the sound of a man protecting his self-image at the edge of murder.",
+   "quote": "It is the cause, it is the cause, my soul",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "What does 'Put out the light, and then put out the light' distinguish?",
+   "choices": [
+    "The candle and the moon",
+    "His torch and the watch's lantern",
+    "Youth and age",
+    "Two lights: the candle's, which can be relit, and Desdemona's, which cannot — 'If I quench thee, thou flaming minister, I can again thy former light restore... I know not where is that Promethean heat that can thy light relume' — the speech is Othello's last moment of knowing exactly what he is about to do"
+   ],
+   "answer": 3,
+   "explain": "'Put out the light, and then put out the light.' The parallel syntax performs the equation his conscience is refusing: candle = life, except in the one property that matters.",
+   "quote": "Put out the light, and then put out the light:",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does he kiss her — 'Be thus when thou art dead, and I will kill thee, and love thee after'?",
+   "choices": [
+    "Because the murder must be a lover's rite to be bearable to him: he kisses the sleeping woman three times, weeps ('O balmy breath, thou dost almost persuade justice to break her sword'), and converts his tears into 'cruel tears' of a heaven that sorrows as it strikes — the tenderness is real, which is the horror",
+    "He hopes she will wake and confess",
+    "It is a Moorish farewell custom",
+    "He is checking that she sleeps"
+   ],
+   "answer": 0,
+   "explain": "'Be thus when thou art dead, and I will kill thee, and love thee after.' The sentence is the whole tragedy in one breath: love and killing in a single future tense.",
+   "quote": "Be thus when thou art dead, and I will kill thee,",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Desdemona's waking defence — she begs for one night, half an hour, one prayer — fail?",
+   "choices": [
+    "Othello fears the watch will come",
+    "Because time is the one mercy his liturgy excludes: 'It is too late' answers every interval she names — the man who once granted her a hearing before the Senate now rations her remaining life in minutes and denies those too",
+    "She will not name Cassio",
+    "He believes delay is a trick"
+   ],
+   "answer": 1,
+   "explain": "'It is too late.' The tragedy's coldest line is a scheduling decision.",
+   "quote": "It is the cause, it is the cause, my soul",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does the news that Cassio is NOT dead — 'Cassio, my lord? No, certainly he is not dead' in Desdemona's hearing — not stop the murder?",
+   "choices": [
+    "Othello does not hear her",
+    "Cassio's death was confirmed by Iago onstage",
+    "Because it arrives as her plea, not as evidence: Desdemona's true report ('I am sure Cassio lives') is processed as a dying whore's protectiveness toward her lover — the fact that would save her is spoken by the one voice Othello has been trained to discount completely",
+    "The smothering has already begun irrevocably"
+   ],
+   "answer": 2,
+   "explain": "The tragedy's mechanism completes itself: truth, delivered by the victim, at the last minute, in the form least likely to be believed.",
+   "quote": "It is the cause, it is the cause, my soul",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Emilia's knocking — and her news of Roderigo's murder — interrupt at exactly this moment?",
+   "choices": [
+    "Emilia has been sent by Iago",
+    "The knocking is the watch's routine",
+    "Emilia heard the whole murder",
+    "Because the world's evidence arrives one minute after it could save: Emilia brings the street's news (Roderigo dead, Cassio wounded, Iago the killer of one) into the bedchamber as the murder completes — the play's timing, which served Iago all night, now serves the reckoning"
+   ],
+   "answer": 3,
+   "explain": "'Yonder's foul murders done' is Emilia's news from the door — the street's evidence, carried by the one person in Cyprus who will spend her life in the next ten minutes to earn the truth a hearing.",
+   "quote": "yonder’s foul murders done!",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Desdemona's dying answer — 'Nobody; I myself' — to Emilia's 'O, who hath done this deed?' matter so much?",
+   "choices": [
+    "Because it is the willow song's absolution perfected: she spends her last breath exonerating her murderer ('Commend me to my kind lord') — the lie is the most truthful thing about her, a fidelity that survives the fact it denies",
+    "She fears Othello will be executed",
+    "She does not know who killed her",
+    "She is protecting Cassio"
+   ],
+   "answer": 0,
+   "explain": "'Nobody; I myself. Farewell. Commend me to my kind lord.' Emilia's verdict on it — 'She was too fond of her most filthy bargain' in spirit — cannot diminish what the audience has seen: love answering murder with a pardon.",
+   "quote": "Nobody; I myself. Farewell.",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Emilia repeat 'My husband?' three times when Othello names Iago as his source?",
+   "choices": [
+    "She is hard of hearing from the knocking",
+    "Because the revelation arrives in instalments her mind refuses to bulk-process: each repetition is a door opening — the handkerchief, the lies, the years — and her crescendo from question to denunciation ('Thou art a devil') is the sound of a marriage and a worldview collapsing in real time",
+    "She is stalling for the watch",
+    "She doubts Othello's sanity"
+   ],
+   "answer": 1,
+   "explain": "'My husband?' — three times, rising. The repetitions are the tragedy's true climax: the evidence finally reaches a mind that will act on it.",
+   "quote": "My husband?",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Emilia choose to die speaking — '’Twill out, ’twill out. I peace? No, I will speak as liberal as the north'?",
+   "choices": [
+    "She hopes to save her own life by talking",
+    "She is delirious from her wound",
+    "Because silence has been her marriage's price and she resigns from it: Iago's command to hold her peace is the order she has obeyed for years (she stole the handkerchief in that obedience), and her refusal — at sword-point — is the tragedy's first free act by its most obedient character",
+    "She wants to accuse Desdemona"
+   ],
+   "answer": 2,
+   "explain": "'’Twill out, ’twill out. I peace?' The woman who fetched and carried for the plot spends her death un-fetching it, at full volume, in front of witnesses.",
+   "quote": "’Twill out, ’twill out. I peace?",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "What does Othello's 'O cursed, cursed slave!' — of himself, over the bodies — recognise?",
+   "choices": [
+    "He is cursing Cassio",
+    "He believes he is possessed literally",
+    "He is performing for Lodovico",
+    "That the categories have reversed: the Moor who was Venice's sword is a slave (to Iago, to passion, to a fiction), and his self-curse — 'Whip me, ye devils, from the possession of this heavenly sight' — is the first accurate sentence he has spoken since III.III"
+   ],
+   "answer": 3,
+   "explain": "'O cursed, cursed slave!' The self-knowledge arrives complete and useless, as the play's recognitions do.",
+   "quote": "O cursed, cursed slave! Whip me, ye devils,",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Iago answer every question with 'Demand me nothing. What you know, you know. From this time forth I never will speak word'?",
+   "choices": [
+    "Because silence is his last weapon and his only remaining pleasure: explanation would give the survivors a story, and Iago refuses them even that — the villain who lived by speech retires into it, leaving his motives ('Demand me nothing') as the play's permanent open file",
+    "He is protecting Emilia's memory",
+    "He fears torture will loosen worse secrets",
+    "He has lost his voice"
+   ],
+   "answer": 0,
+   "explain": "'Demand me nothing. What you know, you know.' The refusal is perfectly in character: the man who weaponised other people's words will not donate his own.",
+   "quote": "Demand me nothing. What you know, you know.",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Othello's final speech ask to be remembered as 'one that loved not wisely, but too well'?",
+   "choices": [
+    "It is a confession extracted by Lodovico",
+    "Because it is his own edited epitaph, and the editing is the last act of the storyteller: the Aleppo anecdote that follows (he once killed a Turk who traduced Venice, and now performs the same execution on himself) converts his suicide into a state execution — Othello dies as both criminal and officer, by his own narrative arrangement",
+    "He is quoting Desdemona's words",
+    "He believes he will be acquitted"
+   ],
+   "answer": 1,
+   "explain": "'Of one that loved not wisely, but too well.' The phrase is true and insufficient, which is why it has lasted: it is the murderer's own minority report on himself.",
+   "quote": "Of one that loved not wisely, but too well;",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "What does Othello's last act — 'I kiss’d thee ere I kill’d thee. No way but this, killing myself, to die upon a kiss' — complete?",
+   "choices": [
+    "He is imitating a Venetian custom",
+    "He hopes to be buried with her by this act",
+    "The bedchamber's liturgy: he dies on the bed, by the kiss, in the posture of the marriage — the suicide is staged by its author as the wedding night finally consummated in the only tense left to him",
+    "He mistakes her for alive"
+   ],
+   "answer": 2,
+   "explain": "'I kiss’d thee ere I kill’d thee. No way but this, killing myself, to die upon a kiss.' The storyteller's last line is a stage direction for his own corpse.",
+   "quote": "I kiss’d thee ere I kill’d thee. No way but this,",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Lodovico close the play by ordering the bed's curtains drawn — 'The object poisons sight; let it be hid'?",
+   "choices": [
+    "He fears the sight will spread the story",
+    "It is a Cypriot funeral custom",
+    "He is protecting Desdemona's modesty only",
+    "Because the state reasserts itself as housekeeping: the tragedy is covered, the letters will be written, Iago reserved for torture — Venice's paperwork resumes over the bodies, and the audience is left with the covered bed as the play's final image of what procedure does with horror"
+   ],
+   "answer": 3,
+   "explain": "'Look on the tragic loading of this bed' is his other instruction — the two orders together (look, then hide) are the audience's own sentence: we are made to look, and then the looking is taken away.",
+   "quote": "It is the cause, it is the cause, my soul",
+   "anchor": "Act V, Scene II · Cyprus. A Bedchamber in the castle",
+   "part": 14
+  }
+ ]
+}

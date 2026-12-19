@@ -1,0 +1,1985 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Two tribunes strip Caesar's statues and scold the crowd that once climbed walls for Pompey.",
+  "1": "A soothsayer cries his warning; Cassius, in a long private conversation, begins the manufacture of Brutus.",
+  "2": "A night of fire and lions: Casca reports the prodigies, Cassius recruits them, and Cicero files his warning about interpretation.",
+  "3": "Brutus, pacing at 3 a.m., talks himself into a murder with a metaphor about a snake; Portia, watching, demands her share of the secret.",
+  "4": "Calphurnia's dream, a storm of prodigies, and a husband talked out of staying home by a reinterpretation and a compliment.",
+  "5": "Artemidorus, alone, reads aloud the most important document in Rome — a list of names, correctly spelled.",
+  "6": "Portia, who was never told, sends a boy to the Capitol with nothing to say and everything to watch.",
+  "7": "A petition is refused with a lecture on constancy; twenty-three daggers answer it; Antony shakes the bloody hands.",
+  "8": "Two speeches over a corpse: Brutus's prose of reasons, Antony's verse of wounds — and the crowd changes hands.",
+  "9": "The mob, looking for conspirators, finds a poet with the wrong name.",
+  "10": "Three men divide the world and cross out names, including their own relatives', between courses.",
+  "11": "Cassius arrives with a grievance; Brutus, who has heard this weather before, takes the quarrel indoors.",
+  "12": "The quarrel and the reconciliation; a wife's death reported twice; a tide taken at the flood; a ghost keeps its appointment's first half.",
+  "13": "A parley of insults; two eagles replaced by ravens; two friends say goodbye in advance, in case.",
+  "14": "Twenty lines: Brutus, sensing a slackening, sends Messala riding with the bills.",
+  "15": "Cassius, misreading a wreath for a capture, dies on his own sword by his freedman's hand; Titinius crowns the corpse and follows.",
+  "16": "Lucilius, captured in Brutus's armour of reputation, is brought before Antony — who declines the bargain.",
+  "17": "Brutus, on a rock with his remaining friends, arranges his death as he arranged Caesar's: by asking, in order, for help no one will give — until Strato holds the sword."
+ },
+ "questions": [
+  {
+   "q": "Why does Marullus call the crowd 'You blocks, you stones, you worse than senseless things'?",
+   "choices": [
+    "Because their ingratitude is geological: the same Romans who climbed 'to walls and battlements' to see Pompey now deck the streets for Pompey's conqueror — the tribune's insult prices a people's memory at less than masonry",
+    "The crowd has blocked the street",
+    "They threw stones at the tribunes",
+    "It is a traditional festival greeting"
+   ],
+   "answer": 0,
+   "explain": "'You blocks, you stones, you worse than senseless things! O you hard hearts, you cruel men of Rome.' The speech is the play's first lesson in the crowd: it will be re-taught in every act.",
+   "quote": "You blocks, you stones, you worse than senseless things!",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "What does Marullus's question — 'Wherefore rejoice? What conquest brings he home?' — expose?",
+   "choices": [
+    "The crowd cannot hear him",
+    "That the triumph is over Romans: Caesar returns from defeating Pompey's sons, so the holiday celebrates a civil wound as a foreign victory — the tribune's arithmetic (what tributaries? what captives?) has no answer the crowd can give",
+    "Caesar has not yet returned",
+    "The triumph is for a religious feast"
+   ],
+   "answer": 1,
+   "explain": "'Wherefore rejoice? What conquest brings he home? What tributaries follow him to Rome to grace in captive bonds his chariot wheels?' The questions are the republic's last audit, shouted at a party.",
+   "quote": "Wherefore rejoice? What conquest brings he home?",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Marullus remind them 'Knew you not Pompey?'",
+   "choices": [
+    "Pompey is about to return",
+    "The crowd are all Pompey's veterans",
+    "Because Pompey is the control case: this crowd once ran 'to see Pompey pass the streets of Rome' with the same throats now shouting for Caesar — the reminder is not nostalgia but evidence, in a trial of the people's constancy that the people are losing by cheering",
+    "He is Pompey's brother"
+   ],
+   "answer": 2,
+   "explain": "'Knew you not Pompey? Many a time and oft have you climb’d up to walls and battlements.' The past tense is the accusation.",
+   "quote": "Knew you not Pompey?",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "Why do the tribunes resolve to strip the statues — 'disrobe the images, if you do find them deck’d with ceremonies'?",
+   "choices": [
+    "The statues are fire hazards",
+    "It is their legal duty every feast",
+    "Caesar has ordered it himself",
+    "Because ceremony is the coup's clothing: the scarves on Caesar's statues are the visible form of a kingship being test-marketed, and the tribunes' counter-measure is sartorial — remove the decorations and you delay the coronation they signify"
+   ],
+   "answer": 3,
+   "explain": "Flavius's plan — 'I’ll about and drive away the vulgar from the streets' — is crowd control as constitutional defence: the republic's immune system, working a street at a time.",
+   "quote": "Knew you not Pompey?",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "What does the Cobbler's wit — a 'mender of bad soles' — establish about the crowd the tribunes face?",
+   "choices": [
+    "That it is quicker than its rulers think: the cobbler's puns (soles/souls, awls, 'all' trades) run rings around the tribunes' interrogation — the people's folly is not stupidity but holiday, a chosen lightness the play will watch turn murderous in III.III",
+    "The cobbler is a spy for Caesar",
+    "He is the crowd's elected leader",
+    "His jokes are a coded signal"
+   ],
+   "answer": 0,
+   "explain": "The cobbler out-puns two tribunes and exits unpunished: the scene's comedy is the crowd's intelligence introducing itself before its fickleness does.",
+   "quote": "You blocks, you stones, you worse than senseless things!",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Flavius compare the crowd to geese and the tribunes' work to plucking feathers — 'these growing feathers pluck’d from Caesar’s wing will make him fly an ordinary pitch'?",
+   "choices": [
+    "Caesar is literally at the games",
+    "Because the metaphor prices Caesar's power as borrowed altitude: his flight depends on the feathers of popular ceremony, and clipping them keeps him at 'ordinary pitch' — the tribunes understand, as Brutus will not quite, that Caesarism is a relationship between a man and a crowd",
+    "The metaphor refers to the Lupercal race",
+    "Flavius keeps geese"
+   ],
+   "answer": 1,
+   "explain": "The image is the play's political physics in advance: remove the crowd's contribution and the Colossus is a man of ordinary pitch.",
+   "quote": "Knew you not Pompey?",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "Why is this scene — two officials dispersing a holiday — the play's overture?",
+   "choices": [
+    "It introduces the Soothsayer",
+    "It is a historical pageant",
+    "Because it states the tragedy's terms before its hero appears: a republic whose people celebrate their own subjection, officials reduced to heckling, and a great man's statues being dressed for a crown — Caesar never appears, and he is already the whole subject",
+    "The tribunes are the play's heroes"
+   ],
+   "answer": 2,
+   "explain": "The scene is a tuning fork: ingratitude, ceremony, and the crowd — the three notes the tragedy will sound for five acts.",
+   "quote": "Wherefore rejoice? What conquest brings he home?",
+   "anchor": "Act I, Scene I · Rome. A street",
+   "part": 0
+  },
+  {
+   "q": "Why does Caesar dismiss the Soothsayer — 'He is a dreamer; let us leave him'?",
+   "choices": [
+    "Caesar cannot hear him in the crowd",
+    "The Soothsayer is a known fraud",
+    "Antony has advised ignoring him",
+    "Because Caesar's public theology requires omens to be beneath him: the man who will be unmade by warnings must first be shown declining one, genially, in front of the whole procession — the dismissal is the tragedy's first exhibit of the confidence that kills him"
+   ],
+   "answer": 3,
+   "explain": "'Beware the Ides of March.' 'He is a dreamer; let us leave him.' The exchange lasts ten seconds and contains the whole plot.",
+   "quote": "Beware the Ides of March.",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "What does Brutus's self-description — 'I am not gamesome: I do lack some part of that quick spirit that is in Antony' — tell Cassius?",
+   "choices": [
+    "That his target is in the right condition: Brutus is distracted, self-divided ('Vex’d with passions of some difference' in his fuller account), and aware of it — Cassius's seduction begins from an accurate diagnosis supplied by the patient",
+    "Brutus dislikes Antony personally",
+    "He is ill from the games",
+    "He wants to leave Rome"
+   ],
+   "answer": 0,
+   "explain": "'I am not gamesome: I do lack some part of that quick spirit that is in Antony.' Brutus's honesty about his distraction is the door Cassius walks through.",
+   "quote": "I am not gamesome: I do lack some part",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Cassius's argument proceed through stories — Caesar's fever, his near-drowning, his epileptic fit?",
+   "choices": [
+    "Cassius is writing a biography",
+    "Because constitutions are not argued, they are illustrated: Cassius replaces the Colossus with a body that cried 'Give me some drink, Titinius, as a sick girl' — the anecdotes shrink Caesar to a patient, so that killing him can be reclassified from regicide to pest control",
+    "The stories are medical reports for the Senate",
+    "Brutus has asked for gossip"
+   ],
+   "answer": 1,
+   "explain": "The stories' truth is beside their point: Cassius is not informing Brutus but resizing Caesar in his imagination, one humiliation at a time.",
+   "quote": "I am not gamesome: I do lack some part",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "What does 'Why, man, he doth bestride the narrow world like a Colossus, and we petty men walk under his huge legs' actually accuse?",
+   "choices": [
+    "That Caesar is unusually tall",
+    "That the statues are oversized",
+    "Not Caesar's ambition but the Romans' posture: the Colossus is tall because the petty men walk under him — Cassius's metaphor relocates the tyranny from the tyrant's nature to the subjects' habits, which is the seduction's genius: Brutus is not asked to hate Caesar but to stand up",
+    "That Rome is too crowded"
+   ],
+   "answer": 2,
+   "explain": "'Why, man, he doth bestride the narrow world like a Colossus.' The image flatters its hearer: the legs are huge, but the men beneath them chose the route.",
+   "quote": "Why, man, he doth bestride the narrow world Like a Colossus, and we pe",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Cassius insist 'The fault, dear Brutus, is not in our stars, but in ourselves, that we are underlings'?",
+   "choices": [
+    "Cassius disbelieves in astrology professionally",
+    "He is quoting a Stoic text verbatim",
+    "He blames Brutus personally",
+    "Because it converts resentment into responsibility: if subjection is self-inflicted, then resistance is merely the correction of an error — the sentence gives Brutus a philosophy under which assassination can be filed as self-respect"
+   ],
+   "answer": 3,
+   "explain": "'The fault, dear Brutus, is not in our stars, but in ourselves, that we are underlings.' The most quoted sentence of the seduction is also its most respectable — which is why it works.",
+   "quote": "The fault, dear Brutus, is not in our stars,",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "What does Cassius's comparison of the names — 'Brutus and Caesar: what should be in that Caesar? Why should that name be sounded more than yours?' — attack?",
+   "choices": [
+    "The magic of the name itself: written together, weighed together, conjured with, the names are equal — Cassius performs a little ceremony of equivalence to dissolve the aura that protects Caesar, reducing majesty to typography",
+    "Caesar's spelling is incorrect",
+    "Brutus is jealous of the name's fame",
+    "It is a school exercise"
+   ],
+   "answer": 0,
+   "explain": "The name-weighing is the seduction's most intellectual moment: if 'Caesar' is only letters, then the thing the letters name can be opposed as one opposes a word — by writing a different sentence.",
+   "quote": "that we are underlings. “Brutus” and “Caesar”: what should be in that “Caesar”? Wh",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Caesar say of Cassius — 'Yond Cassius has a lean and hungry look; he thinks too much: such men are dangerous'?",
+   "choices": [
+    "Caesar is joking for Antony",
+    "Because Caesar's political zoology is exact and useless: he reads Cassius perfectly (reads much, observes, looks 'quite through the deeds of men,' loves no plays, hears no music) and then files the reading under entertainment — 'Fear him not, Caesar; he’s not dangerous' is Antony's answer, and Caesar accepts the filing",
+    "He means a different Cassius",
+    "He is testing Antony's loyalty"
+   ],
+   "answer": 1,
+   "explain": "'Yond Cassius has a lean and hungry look; he thinks too much: such men are dangerous.' The diagnosis is flawless and the patient declines the medicine — Caesar's tragedy in one aside.",
+   "quote": "Yond Cassius has a lean and hungry look;",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Caesar add 'Seldom he smiles; and smiles in such a sort as if he mock’d himself'?",
+   "choices": [
+    "Caesar has read Cassius's diary",
+    "It is a proverb about scholars",
+    "Because he is reading Cassius's interior from his face with a clinician's patience: the self-mocking smile is the sign of a man whose spirit is 'not to be moved' by the world's pleasures — Caesar's portrait is the best character-sketch in the play, delivered by its intended victim as small talk",
+    "He is describing Brutus"
+   ],
+   "answer": 2,
+   "explain": "'Seldom he smiles; and smiles in such a sort as if he mock’d himself and scorn’d his spirit.' The accuracy is the tragedy: Rome's best reader of men cannot act on his own reading.",
+   "quote": "Seldom he smiles; and smiles in such a sort As if he mock’d himself an",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "What does Casca's report — Caesar refused the crown thrice, 'and the third time, he fell down in the market-place, and foam’d at mouth' — do to Cassius's work?",
+   "choices": [
+    "It proves Caesar will never be king",
+    "Casca is Caesar's press officer",
+    "The fall was a religious omen only",
+    "It supplies the seduction's public evidence: the crown refusal can be read two ways (modesty, or theatre that failed), and Casca's contemptuous narration ('he was very loath to lay his fingers off it') teaches Brutus which reading the republic's friends prefer"
+   ],
+   "answer": 3,
+   "explain": "Casca's prose is the anti-Antony: where the funeral oration will make the same facts sacred, Casca makes them squalid — the play's facts are constant, its narrators are the variable.",
+   "quote": "Yond Cassius has a lean and hungry look;",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Cassius plan to throw forged letters through Brutus's window — 'in several hands, as if they came from several citizens'?",
+   "choices": [
+    "Because Brutus must believe the conspiracy is Rome's idea, not Cassius's: the letters manufacture a public that exists only as handwriting — Cassius, who argued that the fault is in ourselves, is unwilling to leave Brutus's self-persuasion to chance",
+    "Brutus has asked for petitions",
+    "The letters are from real citizens",
+    "It is a Lupercal custom"
+   ],
+   "answer": 0,
+   "explain": "The forgery is the seduction's insurance policy: Brutus will read 'Rome' demanding what Cassius wants, in several hands, all of them Cassius's.",
+   "quote": "The fault, dear Brutus, is not in our stars,",
+   "anchor": "Act I, Scene II · The same. A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Casca describe the night — 'I have seen tempests, when the scolding winds have riv’d the knotty oaks' — only to say this night exceeds them?",
+   "choices": [
+    "Casca is drunk",
+    "Because the prodigies must be priced above experience: Casca, the play's most prosaic man, testifies that tonight's sky (a slave's hand flaming unburnt, a lion at the Capitol, men on fire) is outside nature's catalogue — the republic's most literal witness certifies the supernatural, so the audience must take the weather seriously",
+    "He is frightening Cicero for fun",
+    "He has been paid by Cassius"
+   ],
+   "answer": 1,
+   "explain": "'I have seen tempests, when the scolding winds have riv’d the knotty oaks.' The speech's authority is its speaker's dullness: when Casca is amazed, the amazement is data.",
+   "quote": "I have seen tempests, when the scolding winds",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "What does Casca's 'a tempest dropping fire' — the slave's hand 'which did flame and burn like twenty torches join’d' and yet was not consumed — signify to him?",
+   "choices": [
+    "A Greek fire demonstration",
+    "A lightning strike he misread",
+    "That the elements have stopped obeying their natures: fire that does not burn is a sign whose grammar Casca cannot read, so he delivers it raw to better interpreters — which is exactly the vacancy Cassius steps into",
+    "A festival torch display"
+   ],
+   "answer": 2,
+   "explain": "'Did I go through a tempest dropping fire.' Casca's reportage is a pile of uninterpreted evidence looking for a theory — the scene is about who gets to supply it.",
+   "quote": "tempest dropping fire. Either there is a civil strife in heaven,",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "Why does Cassius answer the prodigies with 'the strange impatience of the Heavens' — and then immediately name Caesar as their meaning?",
+   "choices": [
+    "Cassius is a professional augur",
+    "He has caused the prodigies",
+    "He fears the signs point at himself",
+    "Because interpretation is the coup's first act: Cassius concedes the signs are heaven's impatience and assigns their target ('they are portentous things unto the climate that they point upon' — and the climate is Caesar's Rome) before Cicero's caution can circulate"
+   ],
+   "answer": 3,
+   "explain": "'To see the strange impatience of the Heavens.' Cassius reads the sky as a headline about Caesar within seconds — the speed is the tell that the reading preceded the evidence.",
+   "quote": "strange impatience of the Heavens:",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "What does Cicero's caution — men 'may construe things after their fashion, clean from the purpose of the things themselves' — warn the scene (and the audience) about?",
+   "choices": [
+    "Exactly what Cassius is doing: interpretation is a fashion, and the prodigies' purpose may have nothing to do with the use being made of them. Cicero exits with the play's hermeneutic warning label attached, and the conspirators proceed to ignore it for five acts",
+    "That Casca's Latin is poor",
+    "That the storm will pass",
+    "That Caesar should be consulted"
+   ],
+   "answer": 0,
+   "explain": "Cicero's line is the scene's footnote and the play's method statement: every faction in Rome will construe the same events after its fashion, including Caesar's corpse.",
+   "quote": "strange impatience of the Heavens:",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "Why does Cassius walk the storm bare-chested — 'I have strode the streets, submitting myself to the perilous night, and... have unbraced my bosom to the thunder-stone'?",
+   "choices": [
+    "He is trying to be struck by lightning",
+    "Because he is auditioning for the role of heaven's opponent-or-instrument: if the gods are angry, Cassius offers himself as the address — the gesture is a pagan courage that impresses Casca precisely as designed, recruiting him by spectacle",
+    "It is a religious rite of his family",
+    "He has lost his cloak"
+   ],
+   "answer": 1,
+   "explain": "The bared bosom is Cassius's campaign poster: the man unafraid of the sky is offering himself as the sky's alternative government.",
+   "quote": "tempest dropping fire. Either there is a civil strife in heaven,",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "What does Cassius's recruitment pitch to Casca — Caesar is 'a man no worthier than myself or you' in substance; the Romans are 'peevish sheep' and Caesar a wolf who 'found them' — reuse from I.II?",
+   "choices": [
+    "Nothing; Casca is recruited by bribery",
+    "A threat against Casca's family",
+    "The whole seduction, abridged: Caesar diminished to a man, the Romans' subjection blamed on the Romans ('we are underlings' become sheep), and the conclusion pre-drawn. Casca, unlike Brutus, requires no philosophy — the pitch to him is mostly weather and contempt",
+    "A promise of the consulship"
+   ],
+   "answer": 2,
+   "explain": "Cassius calibrates by customer: philosophy for Brutus, prodigies for Casca — the scene is a sales manual with two pitches.",
+   "quote": "strange impatience of the Heavens:",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "Why does the lion at the Capitol — 'who glared upon me, and went surly by, without annoying me' — matter to Casca's report?",
+   "choices": [
+    "The lion escaped from Caesar's menagerie that day",
+    "It is Casca's pet",
+    "The lion killed a senator",
+    "Because it is the prodigy that touches the state's heart: a lion loose at the Capitol, sparing the reporter, is the republic's heraldic animal off its leash — Casca's catalogue ascends from weather to beasts to the seat of government, in the order of a man arranging his terrors for maximum effect"
+   ],
+   "answer": 3,
+   "explain": "'Against the Capitol I met a lion, who glared upon me, and went surly by.' The lion's restraint is the omen's point: even the beasts are waiting for something.",
+   "quote": "Against the Capitol I met a lion,",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "What does the scene's ending — Cassius announcing that the conspirators will meet at Pompey’s porch and visit Brutus tonight — establish?",
+   "choices": [
+    "That the storm has been converted into a schedule: by the scene's end, heaven's impatience has become an appointment in a dead rival's theatre — the conspiracy now has a venue (Pompey's porch, under Pompey's statue's future significance) and a deadline (tonight)",
+    "The meeting is a religious service",
+    "Brutus has summoned them",
+    "They are fleeing the storm"
+   ],
+   "answer": 0,
+   "explain": "The prodigies end as logistics: the play's pattern is set — signs above, appointments below.",
+   "quote": "I have seen tempests, when the scolding winds",
+   "anchor": "Act I, Scene III · The same. A street",
+   "part": 2
+  },
+  {
+   "q": "What is the structure of Brutus's soliloquy — 'It must be by his death: and for my part, I know no personal cause to spurn at him, but for the general'?",
+   "choices": [
+    "A legal brief against Caesar's taxes",
+    "A verdict in search of a charge: the conclusion is first ('it must be by his death'), the evidence is confessed absent ('no personal cause'), and the justification is prospective — Caesar must die for what he might become, 'he would be crown’d: how that might change his nature, there’s the question'",
+    "A prayer for guidance",
+    "A letter he is drafting"
+   ],
+   "answer": 1,
+   "explain": "'It must be by his death.' The soliloquy is the tragedy's central document: a good man reasoning himself, step by honest step, to an assassination of a friend for a hypothetical.",
+   "quote": "It must be by his death: and for my part,",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does the serpent’s egg — 'And therefore think him as a serpent’s egg, which, hatch’d, would, as his kind, grow mischievous; and kill him in the shell' — decide the argument?",
+   "choices": [
+    "Brutus has found an actual omen of snakes",
+    "It is a proverb his father used",
+    "Because it converts a man into a species: Caesar the person (who has never, Brutus admits, let passion overrule reason in his treatment of Brutus) is replaced by Caesar the kind, whose nature is knowable in advance — the metaphor does the killing before the daggers do, by reclassifying the victim",
+    "Cassius suggested the image in a letter"
+   ],
+   "answer": 2,
+   "explain": "'And therefore think him as a serpent’s egg.' The egg is the argument's whole machinery: kill the potential, call it prevention.",
+   "quote": "And therefore think him as a serpent’s egg",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Brutus refuse an oath — 'No, not an oath. If not the face of men, the sufferance of our souls, the time’s abuse'?",
+   "choices": [
+    "Oaths are illegal in Rome",
+    "Cassius has forgotten the words",
+    "Brutus fears the gods' anger specifically",
+    "Because Romans of his stamp should need no binding beyond the motive: an oath would imply the cause might not hold them — Brutus's honour is the conspiracy's constitution, and its purity is both the enterprise's dignity and its operational weakness (Cicero excluded, Antony spared, no oath, no plan for the morning after)"
+   ],
+   "answer": 3,
+   "explain": "'No, not an oath.' The refusal is beautiful and fatal: Brutus keeps optimising the conspiracy for nobility while Cassius watches its chances narrow.",
+   "quote": "No, not an oath. If not the face of men,",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Brutus insist 'Let us be sacrificers, but not butchers, Caius'?",
+   "choices": [
+    "Because the killing must be a rite to be bearable to him: 'Let’s carve him as a dish fit for the gods, not hew him as a carcass fit for hounds' — the aesthetic is a moral technology, converting assassination into liturgy so that the assassins can remain, in their own filing, priests",
+    "Roman law prescribes the method",
+    "Caesar must be killed in the temple",
+    "It is a butcher's guild rule"
+   ],
+   "answer": 0,
+   "explain": "'Let us be sacrificers, but not butchers, Caius.' The sentence is Brutus's whole tragedy in a distinction: he will spend the play discovering what the Forum thinks of the difference.",
+   "quote": "Let us be sacrificers, but not butchers, Caius.",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Brutus spare Antony — 'For he can do no more than Caesar’s arm when Caesar’s head is off'?",
+   "choices": [
+    "Antony has bribed Brutus",
+    "Because his theory of the deed is surgical: the conspiracy targets 'the spirit of Caesar,' not his friends, and Antony is filed as a limb. The error is the play's most expensive act of taxonomy — the limb will bury the body, inherit the will, and let slip the dogs of war",
+    "Brutus fears Antony's soldiers",
+    "Antony is Brutus's cousin"
+   ],
+   "answer": 1,
+   "explain": "'And for Mark Antony, think not of him.' Cassius's dissent is overruled by the distinction between spirit and limbs — the tragedy's costliest metaphor.",
+   "quote": "And for Mark Antony, think not of him;",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "What does Brutus's 'O conspiracy, sham’st thou to show thy dangerous brow by night, when evils are most free?' confess?",
+   "choices": [
+    "He is addressing an actual masked man",
+    "It is a line from a play he admires",
+    "That he knows the enterprise's native hour is darkness: the apostrophe is Brutus catching his own reflection — the conspiracy hides its brow by day 'where smiles and affability are masks' — and proceeding anyway, which is his tragedy's definition: full knowledge, unaltered course",
+    "He fears being seen by Portia"
+   ],
+   "answer": 2,
+   "explain": "'O conspiracy, sham’st thou to show thy dangerous brow by night.' Brutus names his own shame accurately and files it under poetry.",
+   "quote": "O conspiracy, Sham’st thou to show thy dangerous brow by night,",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Portia's plea — 'You have some sick offence within your mind, which, by the right and virtue of my place, I ought to know of' — claim a right, not a favour?",
+   "choices": [
+    "Portia is quoting Roman marriage law verbatim",
+    "She has been sent by Cassius",
+    "She threatens divorce",
+    "Because marriage, in her argument, is a constitution: she is 'a woman that Lord Brutus took to wife' and therefore a shareholder in his mind — the plea's legalism ('by the right and virtue of my place') is Portia's version of Brutus's own reasoning, turned on its author"
+   ],
+   "answer": 3,
+   "explain": "Portia argues like a Brutus because she is one (Cato's daughter, Brutus's wife): the scene is the soliloquy's method applied to the soliloquist.",
+   "quote": "You have some sick offence within your mind,",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "What does Portia's proof — 'I have made strong proof of my constancy, giving myself a voluntary wound here in the thigh' — establish?",
+   "choices": [
+    "That she has already paid the entrance fee to his world: the self-inflicted wound is her credential, presented as evidence ('can I bear that with patience, and not my husband’s secrets?') — in a play of staged wounds (Edmund's arm, Caesar's corpse), Portia's is the only one offered as a certificate of love",
+    "She was wounded in an accident",
+    "It is a religious scar",
+    "Brutus wounded her in a quarrel"
+   ],
+   "answer": 0,
+   "explain": "The thigh wound is the scene's counter-argument to 'sacrificers, not butchers': Portia has carved herself as a dish fit for her husband's confidence.",
+   "quote": "You have some sick offence within your mind,",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Brutus answer 'O ye gods, render me worthy of this noble wife!' — and then get interrupted by Ligarius's knock before telling her?",
+   "choices": [
+    "Brutus never intended to tell her",
+    "Because the telling is deferred by the plot's own machinery: Brutus is on the point of confiding when the conspiracy knocks — the interruption is the tragedy's scheduling again, and Portia will extract the secret's shape (never its words) from the night's noises instead",
+    "Ligarius is Portia's agent",
+    "The knock is Caesar's guard"
+   ],
+   "answer": 1,
+   "explain": "The deferral matters: Portia acts in II.IV on a secret she was never told, which makes her courage a different kind from her husband's — uninformed, and therefore purer.",
+   "quote": "I am not well in health, and that is all.",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Brutus tell Portia 'I am not well in health, and that is all' — a lie, or a filing?",
+   "choices": [
+    "Brutus is actually feverish",
+    "It is a code Portia understands",
+    "A filing: Brutus classifies his conspiracy as a health matter to close the enquiry, and the lie's thinness (Portia dismantles it in one speech — wise men do not run bareheaded in the rain for their health) shows a husband whose honesty, the conspiracy's constitution, does not survive contact with his own household",
+    "He is quoting his physician"
+   ],
+   "answer": 2,
+   "explain": "'I am not well in health, and that is all.' The man who refused an oath because Romans need no binding begins his conspiracy's domestic front with an evasion.",
+   "quote": "I am not well in health, and that is all.",
+   "anchor": "Act II, Scene I · Rome. Brutus’ orchard",
+   "part": 3
+  },
+  {
+   "q": "Why does Caesar report — 'Nor heaven nor earth have been at peace tonight: thrice hath Calphurnia in her sleep cried out for help against his murder' — with more curiosity than fear?",
+   "choices": [
+    "Caesar is deaf to her cries",
+    "He does not believe in dreams professionally",
+    "He has already decided to stay home",
+    "Because prodigies are, to Caesar, a genre he has mastered: he narrates his own murder's preview as a court bulletin — the calm is his public character performing itself at 3 a.m., and the performance is what Decius will shortly learn to operate"
+   ],
+   "answer": 3,
+   "explain": "'Nor heaven nor earth have been at peace tonight.' The sentence's balance is the man: heaven and earth weighed, found interesting.",
+   "quote": "Nor heaven nor earth have been at peace tonight:",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "What does Calphurnia's catalogue — 'a lioness hath whelped in the streets, and graves have yawn’d, and yielded up their dead' — add to I.III's prodigies?",
+   "choices": [
+    "A domestic witness: the storm's signs have moved indoors, into the wife's dreams and the palace's reports — the prodigies are converging on the house, and Calphurnia reads them with the accuracy her husband's philosophy forbids him",
+    "She has read Casca's report",
+    "The prodigies are her invention",
+    "She is a professional interpreter"
+   ],
+   "answer": 0,
+   "explain": "'And graves have yawn’d, and yielded up their dead.' Calphurnia's list is Casca's, continued by a better reader.",
+   "quote": "And graves have yawn’d, and yielded up their dead;",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Calphurnia's maxim — 'When beggars die, there are no comets seen; the heavens themselves blaze forth the death of princes' — persuade Caesar, briefly?",
+   "choices": [
+    "Caesar fears comets specifically",
+    "Because it flatters the cosmology he lives by: heaven's semaphores are ranked by the rank of the dying — Caesar accepts the premise (the signs are about someone great) and is moved, for one scene, to stay home. The argument works because it agrees with him about his importance",
+    "It is a quotation from his own book",
+    "The augurers have confirmed it"
+   ],
+   "answer": 1,
+   "explain": "'When beggars die, there are no comets seen; the heavens themselves blaze forth the death of princes.' The sentence saves him for ten minutes — the only argument that ever does is one that compliments him.",
+   "quote": "When beggars die, there are no comets seen;",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "What does Caesar's answer — 'Cowards die many times before their deaths; the valiant never taste of death but once' — do to Calphurnia's case?",
+   "choices": [
+    "It quotes the augurers' report",
+    "It is a military regulation",
+    "It reclassifies caution as cowardice: by Caesar's philosophy, fearing death is dying repeatedly, so staying home would be a multiple death — the maxim is magnificent and it is the trap, since the man who utters it will taste death once, today, by appointment",
+    "It ends the marriage's debate permanently"
+   ],
+   "answer": 2,
+   "explain": "'Cowards die many times before their deaths; the valiant never taste of death but once.' The line is the tragedy's epitaph for its hero's philosophy, spoken by the philosophy.",
+   "quote": "Cowards die many times before their deaths;",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Decius's reinterpretation of the dream — the statue's spouts of blood are 'reviving blood,' Romans will dip handkerchiefs in it as relics — succeed where the augurers failed?",
+   "choices": [
+    "Decius is a certified dream interpreter",
+    "The augurers were bribed by Decius",
+    "Caesar trusts Decius as his heir",
+    "Because it offers Caesar a better story about himself: the dream is not corrected but re-captioned, its horror converted into a pageant of devotion — Decius, who announced his method in advance ('I can o’ersway him'), knows that Caesar does not fear death but cannot resist a flattering interpretation"
+   ],
+   "answer": 3,
+   "explain": "Decius's reading is Cassius's method applied to a dream: the facts (blood, statue, smiling Romans) are constant; the caption is the coup.",
+   "quote": "Most mighty Caesar, let me know some cause,",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "What is the clincher Decius holds in reserve — 'the Senate have concluded to give this day a crown to mighty Caesar'?",
+   "choices": [
+    "The one fact Caesar cannot file under vanity without cost: if he stays home, 'they may change their minds' — Decius prices attendance at a crown, and Caesar's philosophy (cowards, valiant) is revealed as negotiable against a diadem. The crown that Cassius said Caesar refused is the bait that lands him",
+    "A legal summons he cannot refuse",
+    "A threat against Calphurnia",
+    "News of a war"
+   ],
+   "answer": 0,
+   "explain": "'Most mighty Caesar, let me know some cause, lest I be laugh’d at when I tell them so.' Decius's embarrassment is the lever; the crown is the load.",
+   "quote": "Most mighty Caesar, let me know some cause,",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Caesar apologise to Calphurnia — 'How foolish do your fears seem now, Calphurnia! I am ashamed I did yield to them'?",
+   "choices": [
+    "He is genuinely sorry for frightening her",
+    "Because the reinterpretation has restored his self-image, and the apology is its ceremony: yielding to a wife's fears was the shame; the dream's new caption lets him reclassify the yielding as a momentary embarrassment — the marriage's last exchange is a husband apologising for having almost been saved",
+    "He plans to stay home after all",
+    "He is performing for Decius"
+   ],
+   "answer": 1,
+   "explain": "The apology is the scene's saddest line: Caesar is ashamed of the only prudent impulse he has had in the play.",
+   "quote": "Cowards die many times before their deaths;",
+   "anchor": "Act II, Scene II · A room in Caesar’s palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Artemidorus's letter begin 'Caesar, beware of Brutus; take heed of Cassius; come not near Casca'?",
+   "choices": [
+    "It is a horoscope",
+    "He is guessing at random",
+    "Because it is the conspiracy as a dramatis personae: the letter names every danger in the order of its importance, from the beloved friend to the recruit — Artemidorus, a teacher of rhetoric, has written the play's plot as a memorandum, and it is accurate in every particular",
+    "The names are a code for senators"
+   ],
+   "answer": 2,
+   "explain": "'Caesar, beware of Brutus; take heed of Cassius; come not near Casca; have an eye to Cinna.' The letter is the tragedy's counterfactual in writing: read, it saves everything.",
+   "quote": "Caesar, beware of Brutus; take heed of Cassius;",
+   "anchor": "Act II, Scene III · A street near the Capitol",
+   "part": 5
+  },
+  {
+   "q": "What does 'There is but one mind in all these men, and it is bent against Caesar' diagnose?",
+   "choices": [
+    "That the conspirators share a horoscope",
+    "That Brutus leads them formally",
+    "That they are all one family",
+    "The conspiracy's unity as a single organism: Artemidorus has understood that the names are not separate threats but one mind in several bodies — the insight Caesar most needs, phrased in the letter's most analytical sentence"
+   ],
+   "answer": 3,
+   "explain": "'There is but one mind in all these men, and it is bent against Caesar.' The letter's author has solved the conspiracy completely; his only problem is delivery.",
+   "quote": "There is but one mind in all these men, and it is bent against Caesar.",
+   "anchor": "Act II, Scene III · A street near the Capitol",
+   "part": 5
+  },
+  {
+   "q": "Why does Artemidorus plan to deliver it as a suitor — 'I will this present be suitor to your Majesty' in effect, standing in Caesar's path?",
+   "choices": [
+    "Because petitions are the day's traffic and the only channel a private man has to a dictator's hand: the letter must disguise itself as the ordinary paperwork of empire to reach its reader — the tragedy's communications war again, this time at the level of a single sheet",
+    "He hopes for a teaching post",
+    "Caesar reads all petitions personally by law",
+    "He is Caesar's secretary"
+   ],
+   "answer": 0,
+   "explain": "The plan is sound and will fail by seconds: in III.I the letter competes with Metellus's petition, and Caesar's courtesy ('What touches us ourself shall be last served') will queue it behind the assassination.",
+   "quote": "Caesar, beware of Brutus; take heed of Cassius;",
+   "anchor": "Act II, Scene III · A street near the Capitol",
+   "part": 5
+  },
+  {
+   "q": "Why does the scene last only a dozen lines?",
+   "choices": [
+    "The rest was lost",
+    "Because it is a single fact being loaded into the play: a true warning exists, is written, is accurate, and is on its way. The brevity is the tragedy's timing made visible — salvation, in this play, is always a short scene away from the long ones",
+    "Artemidorus has little to say",
+    "It covers Caesar's entrance preparations"
+   ],
+   "answer": 1,
+   "explain": "Twelve lines carry the whole alternative history of Rome: the scene is short because the play cannot afford to let us live in it.",
+   "quote": "There is but one mind in all these men, and it is bent against Caesar.",
+   "anchor": "Act II, Scene III · A street near the Capitol",
+   "part": 5
+  },
+  {
+   "q": "What does Artemidorus's 'My heart grieves that no virtue in this man can find a fit expression but by sufferance' in effect — his closing reflection on Caesar — admit?",
+   "choices": [
+    "He doubts his own letter",
+    "He is Caesar's enemy really",
+    "That even Caesar's rescuer prices the rescue low: virtue in Caesar must suffer to be expressed — the teacher's valediction is a character assessment folded into a delivery plan, and its pessimism is the scene's weather",
+    "He plans to warn Brutus instead"
+   ],
+   "answer": 2,
+   "explain": "Artemidorus loves Caesar the way the play does: accurately, and without much hope.",
+   "quote": "Caesar, beware of Brutus; take heed of Cassius;",
+   "anchor": "Act II, Scene III · A street near the Capitol",
+   "part": 5
+  },
+  {
+   "q": "Why does Artemidorus sign himself 'thy lover, Artemidorus' — using the language of devotion for a warning?",
+   "choices": [
+    "He is Caesar's actual favourite",
+    "It is a forgery by Cassius",
+    "A legal formula for petitions",
+    "Because access requires the dialect: a subject's urgent truth must wear a lover's subscription to be handed to power — the signature is the letter's passport, and its pathos is that the passport will not be inspected in time"
+   ],
+   "answer": 3,
+   "explain": "The letter is the play's purest document: true, complete, devoted — and unread. Its fate is the tragedy's filing system in miniature.",
+   "quote": "There is but one mind in all these men, and it is bent against Caesar.",
+   "anchor": "Act II, Scene III · A street near the Capitol",
+   "part": 5
+  },
+  {
+   "q": "Why does Portia say 'I have a man’s mind, but a woman’s might'?",
+   "choices": [
+    "Because she has audited her own position exactly: the mind has followed the conspiracy's logic to the Capitol; the might — the social power to act, intervene, even ask — is rationed by her sex. The sentence is the tragedy's gender economics in one antithesis",
+    "She is quoting her father Cato",
+    "She means her health is poor",
+    "She is rehearsing a speech to Brutus"
+   ],
+   "answer": 0,
+   "explain": "'I have a man’s mind, but a woman’s might. How hard it is for women to keep counsel!' The line is Portia's soliloquy and her epitaph in advance.",
+   "quote": "I have a man’s mind, but a woman’s might.",
+   "anchor": "Act II, Scene IV · Another part of the same street, before the house of Brutus",
+   "part": 6
+  },
+  {
+   "q": "What does her prayer — 'O constancy, be strong upon my side, set a huge mountain ’tween my heart and tongue!' — ask for?",
+   "choices": [
+    "That Brutus will return soon",
+    "A geography of silence: a mountain range interposed between what she knows and what she might say — Portia, who demanded the secret as a right, now prays to survive possessing it, and the mountain is the measure of the secret's pressure",
+    "That Lucius will keep the secret",
+    "That she may forget the plot"
+   ],
+   "answer": 1,
+   "explain": "'O constancy, be strong upon my side, set a huge mountain ’tween my heart and tongue!' The woman who proved constancy with a wound now prays for it as a garrison.",
+   "quote": "O constancy, be strong upon my side,",
+   "anchor": "Act II, Scene IV · Another part of the same street, before the house of Brutus",
+   "part": 6
+  },
+  {
+   "q": "Why does Portia send Lucius to the Capitol with no message — 'bring me word how thy master fares' and whether Caesar 'hath sued and spoken to' — in substance, to look?",
+   "choices": [
+    "Lucius carries a hidden letter",
+    "She is testing Lucius's speed",
+    "Because looking is the only action her might allows: the boy is a periscope — she needs to know whether the deed is done and whether Brutus 'look cheerfully,' and the errand's emptiness (no letter, no instruction) is the shape of her exclusion from the event she is enduring most intensely",
+    "Caesar has summoned Brutus formally"
+   ],
+   "answer": 2,
+   "explain": "The errand is a masterpiece of the powerless: information as the only available form of participation.",
+   "quote": "I have a man’s mind, but a woman’s might.",
+   "anchor": "Act II, Scene IV · Another part of the same street, before the house of Brutus",
+   "part": 6
+  },
+  {
+   "q": "Why does Portia nearly betray herself to Lucius — starting, correcting, inventing errands ('tell him I am merry')?",
+   "choices": [
+    "Lucius is deaf",
+    "She is testing the boy's discretion",
+    "She has actually gone mad",
+    "Because the mountain keeps slipping: her agitation invents and discards instructions in real time, and the boy's bewilderment ('Madam, what shall I do?') is the audience's measure of a mind at the edge of its constancy — the scene is a pressure gauge, read aloud"
+   ],
+   "answer": 3,
+   "explain": "Portia's self-corrections are the scene's action: a woman holding a mountain in place with her bare hands, sentence by sentence.",
+   "quote": "O constancy, be strong upon my side,",
+   "anchor": "Act II, Scene IV · Another part of the same street, before the house of Brutus",
+   "part": 6
+  },
+  {
+   "q": "What does the Soothsayer's passing — 'I shall do so [meet Caesar]; if he will hear me, I will speak to him' in substance — add?",
+   "choices": [
+    "A parallel errand of warning: the Soothsayer, like Portia, is trying to reach the Capitol with knowledge; the street is full of people carrying truths toward a man who will not stop for any of them — the scene's traffic is the tragedy's postal service at its busiest and most futile",
+    "The Soothsayer is Portia's agent",
+    "He is going to join the conspiracy",
+    "He has mistaken the day"
+   ],
+   "answer": 0,
+   "explain": "Two warners cross in one street, neither reaching the warned: the play's communications theme at street level.",
+   "quote": "I have a man’s mind, but a woman’s might.",
+   "anchor": "Act II, Scene IV · Another part of the same street, before the house of Brutus",
+   "part": 6
+  },
+  {
+   "q": "Why does Portia hear the Capitol's noise as 'a bustling rumour' and imagine 'some enterprise' — what does her listening accomplish?",
+   "choices": [
+    "She has supernatural hearing",
+    "It makes the audience listen with her: the assassination happens offstage, in a sound effect, experienced by the person who loves the chief assassin — the play stages its climax as it is heard from a doorway by a wife, which re-prices the deed from history to domestic acoustics",
+    "The noise is a festival",
+    "She is imagining it entirely"
+   ],
+   "answer": 1,
+   "explain": "The rumour from the Capitol reaches Portia as it will reach history: as noise first, then as news. Her doorway is the tragedy's press gallery.",
+   "quote": "O constancy, be strong upon my side,",
+   "anchor": "Act II, Scene IV · Another part of the same street, before the house of Brutus",
+   "part": 6
+  },
+  {
+   "q": "Why does Caesar refuse Artemidorus's letter — 'What touches us ourself shall be last served'?",
+   "choices": [
+    "Because his courtesy is a constitution: the ruler who serves his own concerns last is performing the public character that made him — and the performance queues the one document that could save him behind the ceremony of his own assassination",
+    "He cannot read without glasses",
+    "He distrusts Artemidorus personally",
+    "Decius has warned him about petitions"
+   ],
+   "answer": 0,
+   "explain": "'What touches us ourself shall be last served.' The sentence is Caesar's nobility and his death warrant in one courtesy.",
+   "quote": "The Ides of March are come.",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "What does Caesar's exchange with the Soothsayer — 'The Ides of March are come.' 'Ay, Caesar; but not gone.' — do in the assassination's doorway?",
+   "choices": [
+    "Caesar is testing the Soothsayer",
+    "It lets the warning expire in real time: Caesar files the prophecy as fulfilled-and-survived at the very threshold of its fulfilment, and the Soothsayer's correction, heard by everyone, is the play's last offered exit, declined with a smile",
+    "The calendar has been reformed",
+    "The Soothsayer is being arrested"
+   ],
+   "answer": 1,
+   "explain": "'The Ides of March are come.' 'Ay, Caesar; but not gone.' Four words of correction, unacted upon — the tragedy's timing in its smallest compass.",
+   "quote": "The Ides of March are come.",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why does Metellus's petition — 'Most high, most mighty, and most puissant Caesar, Metellus Cimber throws before thy seat an humble heart' — open the assassination?",
+   "choices": [
+    "Metellus genuinely seeks his brother's pardon",
+    "It is the Senate's first agenda item",
+    "Because flattery is the approach formation: the kneeling petitioner fixes Caesar's attention and his posture (standing, lecturing, exposed) while the conspirators close in under cover of joining the suit — the petition is a military formation wearing a suppliant's clothes",
+    "Caesar has demanded the ceremony"
+   ],
+   "answer": 2,
+   "explain": "'Most high, most mighty, and most puissant Caesar.' The superlatives are a firing squad taking position.",
+   "quote": "Most high, most mighty, and most puissant Caesar,",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why does Caesar answer with the northern star — 'But I am constant as the northern star, of whose true-fix’d and resting quality there is no fellow in the firmament'?",
+   "choices": [
+    "He is quoting his horoscope",
+    "The speech is a legal ruling formula",
+    "He suspects the plot and is warning them",
+    "Because his self-image requires the refusal to be cosmic: to relent would be to be 'as the air' — Caesar lectures the petitioners on his own immutability at the moment they are about to demonstrate his mortality. The speech is the Colossus's last self-portrait, framed by daggers"
+   ],
+   "answer": 3,
+   "explain": "'But I am constant as the northern star.' The firmament speech is timed to the second: constancy, proclaimed, is answered by the least constant act in Roman history.",
+   "quote": "But I am constant as the northern star,",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "What does Caesar's scorn — 'These couchings and these lowly courtesies might fire the blood of ordinary men' — get wrong about the room?",
+   "choices": [
+    "Everything: he reads the kneeling as flattery that might melt a lesser ruler, when it is in fact the assassination's choreography — Caesar's contempt for the performance blinds him to its function, and his lecture on being unmoved is delivered from inside the trap it describes",
+    "The petitioners are actors",
+    "He mistakes Metellus for Casca",
+    "He believes kneeling is illegal"
+   ],
+   "answer": 0,
+   "explain": "'These couchings and these lowly courtesies might fire the blood of ordinary men.' The sentence's confidence is the sound of a man grading a performance that is about to kill him.",
+   "quote": "These couchings and these lowly courtesies",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why is 'Et tu, Brute?—Then fall, Caesar!' the death's turning point rather than Casca's first strike?",
+   "choices": [
+    "Brutus's stab is the fatal wound physically",
+    "Because Caesar resists the others — he fights, he is 'more dangerous than danger' — and stops at Brutus: the beloved's dagger converts assassination into betrayal, and betrayal is the wound Caesar declines to survive. 'Then fall' is a decision: the body obeys the heart's verdict",
+    "Caesar is exhausted by then",
+    "It is a signal to the others"
+   ],
+   "answer": 1,
+   "explain": "'Et tu, Brute?—Then fall, Caesar!' The most famous exit line in history is a surrender, not a defeat.",
+   "quote": "Et tu, Brute?—Then fall, Caesar!",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why do the conspirators cry 'Liberty! Freedom! Tyranny is dead!' and bathe their arms in the blood — 'Stoop then, and wash'?",
+   "choices": [
+    "It is a Roman religious requirement",
+    "They are marking themselves for identification",
+    "Because Brutus's sacrificial theory requires a ceremony: the blood-bathing is the 'sacrificers, not butchers' doctrine performed for the crowd — a liturgy intended to fix the deed's meaning before Rome can file it as murder. The Forum speeches will test whether the liturgy worked",
+    "Cassius is in a frenzy"
+   ],
+   "answer": 2,
+   "explain": "'Liberty! Freedom! Tyranny is dead!' The cries are a press release shouted over a body; the bathing is its illustration.",
+   "quote": "Liberty! Freedom! Tyranny is dead!",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why does Brutus grant Antony safe conduct and, later, the funeral speech — against Cassius's judgement?",
+   "choices": [
+    "Antony has bribed Brutus with the will",
+    "Brutus believes Antony is harmless because he wept",
+    "The Senate has ordered a public funeral",
+    "Because Brutus's theory of the deed requires generosity to be legible as justice: a conspiracy that fears a funeral oration confesses itself. The permission is the 'sacrificers' doctrine applied to public relations — and Cassius's dissent ('You know not what you do') is the play's clearest statement of the counter-theory, overruled on grounds of nobility"
+   ],
+   "answer": 3,
+   "explain": "Brutus permits the speech as he spared the man: by classification. Antony the 'limb' is permitted to speak for the body — the taxonomy error, compounded.",
+   "quote": "Liberty! Freedom! Tyranny is dead!",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "What does Antony's soliloquy over the corpse — 'O, pardon me, thou bleeding piece of earth, that I am meek and gentle with these butchers' — reveal about the handshakes?",
+   "choices": [
+    "That they were an armistice purchased with acting: Antony apologises to the corpse for the courtesy he showed its murderers, and prophesies the counter-stroke ('Domestic fury and fierce civil strife shall cumber all the parts of Italy') — the meekness was a bridge loan, and the soliloquy is its repayment schedule",
+    "Antony is genuinely forgiving them",
+    "He fears the conspirators overhear",
+    "He is mad with grief only"
+   ],
+   "answer": 0,
+   "explain": "'Pardon me, Julius! Here wast thou bay’d, brave hart.' The apology to the dead for the diplomacy with the living is the tragedy's moral bookkeeping at its most exact.",
+   "quote": "Pardon me, Julius!",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "What does Antony's prophecy — 'And Caesar’s spirit, ranging for revenge, with Ate by his side come hot from hell, shall in these confines with a monarch’s voice cry havoc and let slip the dogs of war' — promise the rest of the play?",
+   "choices": [
+    "Antony is summoning literal spirits",
+    "Civil war as a haunting: Caesar dead will be more powerful than Caesar alive, because his spirit is now a cause, a corpse, a will and a name — the prophecy is Antony's programme announced as a curse, and Acts IV–V are its fulfilment in order",
+    "It is a threat to Brutus personally only",
+    "A poetic exaggeration with no sequel"
+   ],
+   "answer": 1,
+   "explain": "'Cry havoc and let slip the dogs of war.' The line is a mobilisation order issued by a ghost's press secretary.",
+   "quote": "Cry havoc and let slip the dogs of war,",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why does Antony send Octavius's servant with a message — and ask him to report how Rome receives the news — before the funeral?",
+   "choices": [
+    "He fears Octavius will arrive too late",
+    "The servant carries the will",
+    "Because Antony is polling before he speaks: the servant is a weather balloon sent into the city to report the crowd's pressure ('how Rome took it'), and Antony's funeral oration will be calibrated to the reading. The conspirators staged a liturgy; Antony conducts market research",
+    "It is a courtesy to Octavius"
+   ],
+   "answer": 2,
+   "explain": "The errand is the difference between the two sides in one instruction: Brutus trusts the deed to speak; Antony measures the audience before opening his mouth.",
+   "quote": "Pardon me, Julius!",
+   "anchor": "Act III, Scene I · Rome. Before the Capitol; the Senate sitting",
+   "part": 7
+  },
+  {
+   "q": "Why does Brutus speak in prose — 'Romans, countrymen, and lovers! Hear me for my cause' — and structure his defence as a syllogism?",
+   "choices": [
+    "Prose is customary for funerals",
+    "Brutus cannot speak verse when grieved",
+    "He is reading a prepared decree",
+    "Because prose is his credential: the speech offers reasons in a row (Caesar was ambitious; ambition is Rome's death; therefore) and asks to be judged as logic. Its form is its argument — a reasonable man addressing reasonable citizens — and its failure is the discovery that the Forum is not a court"
+   ],
+   "answer": 3,
+   "explain": "Brutus's prose is the sound of the conspiracy's theory of Rome: citizens as jurors. Antony's verse will introduce them as mourners, heirs and a mob, in that order.",
+   "quote": "If it were so, it was a grievous fault,",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "What is the load-bearing sentence of Brutus's defence — 'Not that I loved Caesar less, but that I loved Rome more'?",
+   "choices": [
+    "An antithesis that prices the murder as a sacrifice of feeling to duty: it asks the crowd to admire the exchange rate. The sentence is true, noble, and completely unequipped to compete with a corpse, a will, and seventy-five drachmas a man",
+    "A quotation from Cato",
+    "A legal formula of treason trials",
+    "Brutus's family motto"
+   ],
+   "answer": 0,
+   "explain": "The antithesis is the best sentence Brutus ever speaks, and it loses to a handkerchief's worth of theatre — the play's verdict on rhetoric is delivered by the crowd's feet.",
+   "quote": "If it were so, it was a grievous fault,",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Brutus end by offering his own dagger — 'I have the same dagger for myself, when it shall please my country to need my death'?",
+   "choices": [
+    "He is threatening suicide if they disagree",
+    "Because his theory requires the offer: the assassin who will not submit to his own medicine is a butcher; the one who offers is a sacrificer. The crowd's answer ('Live, Brutus, live!') shows the offer working — and its working is the tragedy's irony, since the dagger will indeed be needed, at Philippi, by his own hand",
+    "It is a ritual of the Lupercal",
+    "He wants the crowd to kill him now"
+   ],
+   "answer": 1,
+   "explain": "The offer is sincere, which is what makes the sequel unbearable: Brutus keeps every term of his own bargain, including this one.",
+   "quote": "If it were so, it was a grievous fault,",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Antony's opening — 'Friends, Romans, countrymen, lend me your ears; I come to bury Caesar, not to praise him' — concede everything?",
+   "choices": [
+    "Antony is genuinely neutral",
+    "He fears the conspirators in the crowd",
+    "Because concession is the infiltration route: Antony accepts Brutus's terms (burial, not praise; the conspirators are honourable) in order to be heard at all, and then spends the speech repossessing every term he surrendered — the opening is a white flag carried by an army",
+    "He has not prepared a speech"
+   ],
+   "answer": 2,
+   "explain": "'I come to bury Caesar, not to praise him.' The most famous funeral opening in literature is a lie told in the grammar of surrender.",
+   "quote": "Friends, Romans, countrymen, lend me your ears;",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "How does the refrain 'For Brutus is an honourable man' change meaning across the speech?",
+   "choices": [
+    "The crowd misunderstands the phrase",
+    "Antony changes his mind mid-speech",
+    "It is a legal formula losing force",
+    "By accumulation: each repetition follows a fact that dishonours the honourable men (the ransoms, the weeping, the thrice-refused crown) until the phrase inverts in the crowd's ear without Antony ever withdrawing it — the refrain is a solvent, applied in coats"
+   ],
+   "answer": 3,
+   "explain": "'For Brutus is an honourable man; so are they all, all honourable men.' Antony never calls Brutus a liar; he merely repeats the title in the presence of the evidence until the title indicts itself.",
+   "quote": "For Brutus is an honourable man,",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Antony stage his grief — 'My heart is in the coffin there with Caesar, and I must pause till it come back to me'?",
+   "choices": [
+    "Because the pause is the speech's engine room: while Antony 'recovers,' the crowd talks itself into the conclusion ('Methinks there is much reason in his sayings') — Antony's silence is the only part of the oration the crowd writes itself, and self-written conclusions are the kind mobs keep",
+    "He is truly overcome and cannot continue",
+    "It is a rhetorical trick he learned from Brutus",
+    "He is waiting for Octavius"
+   ],
+   "answer": 0,
+   "explain": "'My heart is in the coffin there with Caesar, and I must pause till it come back to me.' The pause is the most effective sentence in the speech, and it contains no words.",
+   "quote": "My heart is in the coffin there with Caesar,",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Antony call the Brutus wound 'the most unkindest cut of all'?",
+   "choices": [
+    "It was medically the deepest wound",
+    "Because he is re-grading the assassination by intimacy: Casca's cut was a traitor's, Brutus's was a lover's — 'For when the noble Caesar saw him stab, ingratitude, more strong than traitors’ arms, quite vanquish’d him' — the oration teaches the crowd to read the corpse as a story of betrayal, not of tyranny",
+    "Brutus cut from behind literally",
+    "The phrase is a quotation from Caesar"
+   ],
+   "answer": 1,
+   "explain": "'This was the most unkindest cut of all.' Antony's superlative does what Brutus's syllogism could not: it gives the crowd a feeling with a name.",
+   "quote": "This was the most unkindest cut of all;",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Antony call Caesar's wounds 'poor poor dumb mouths, and bid them speak for me'?",
+   "choices": [
+    "The wounds are literally numbered for a trial",
+    "He is quoting the conspirators' liturgy",
+    "Because the corpse is his best witness: the wounds, displayed under the mantle, testify without cross-examination — Antony's ventriloquism ('Show you sweet Caesar’s wounds') converts evidence into oratory, and the crowd, shown the holes, supplies the verdict he has been forbidden to utter",
+    "A religious rite of Roman funerals"
+   ],
+   "answer": 2,
+   "explain": "'Show you sweet Caesar’s wounds, poor poor dumb mouths, and bid them speak for me.' The line confesses the method while performing it: the mouths are dumb; the voice is Antony's.",
+   "quote": "Show you sweet Caesar’s wounds, poor poor dumb mouths,",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Antony protest 'I am no orator, as Brutus is... a plain blunt man, that love my friend'?",
+   "choices": [
+    "Antony is genuinely modest",
+    "He fears being charged with ambition",
+    "It is an apology for his tears",
+    "Because the disclaimer is the oration's final credential: after out-orating Brutus for a hundred lines, Antony files himself as a blunt friend with 'neither wit, nor words, nor worth' — the crowd, flattered to have been moved by sincerity rather than art, completes its conversion"
+   ],
+   "answer": 3,
+   "explain": "'I am no orator, as Brutus is; but, as you know me all, a plain blunt man, that love my friend.' The plain blunt man has just dismantled a republic's government in a speech — the disclaimer is the victory lap.",
+   "quote": "I am no orator, as Brutus is;",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why is the will — 'To every Roman citizen he gives, to every several man, seventy-five drachmas' — held back until the crowd demands it?",
+   "choices": [
+    "Because Antony prices the revelation by its scarcity: the will is mentioned, withheld ('It is not meet you know how Caesar loved you'), demanded, and only then read — the inheritance (drachmas, orchards, walks 'to your heirs forever') converts the crowd from mourners into beneficiaries, and beneficiaries into a mob with a material interest in revenge",
+    "The will was sealed by law until read",
+    "Antony forgot it initially",
+    "Brutus must be absent first by law"
+   ],
+   "answer": 0,
+   "explain": "'Here is the will, and under Caesar’s seal.' The will is the oration's closing argument: love, itemised, with a cash value per citizen.",
+   "quote": "Here is the will, and under Caesar’s seal.",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "What does the crowd's exit — 'We’ll burn his body in the holy place, and with the brands fire the traitors’ houses' — do to Brutus's Forum?",
+   "choices": [
+    "The crowd has been bribed by Octavius",
+    "It repurposes it: the citizens who cried 'Live, Brutus, live!' an hour ago now carry the corpse out as a torch. The Forum has not changed its mind; it has changed its management — which was Cassius's whole theory of the crowd, and the refutation of Brutus's",
+    "A riot was always scheduled",
+    "The citizens mistake the body"
+   ],
+   "answer": 1,
+   "explain": "'We’ll burn his body in the holy place, and with the brands fire the traitors’ houses.' The funeral becomes an arson with a liturgy — Brutus's 'sacrificers' answered by Antony's congregation.",
+   "quote": "And with the brands fire the traitors’ houses.",
+   "anchor": "Act III, Scene II · The same. The Forum",
+   "part": 8
+  },
+  {
+   "q": "Why does Cinna's defence — 'Truly, my name is Cinna' — condemn him?",
+   "choices": [
+    "Cinna really is the conspirator",
+    "The poet is a spy in disguise",
+    "Because the name is the charge: the mob has been issued a list of categories (conspirators) and Cinna the poet matches the list's sound. His precision ('I am Cinna the poet, I am Cinna the poet') is processed as a distinction without a difference — the crowd has stopped parsing sentences and started parsing names",
+    "The crowd cannot hear him"
+   ],
+   "answer": 2,
+   "explain": "'Truly, my name is Cinna.' The scene is the oration's harvest: Antony's crowd, wound up and released, applies its instructions phonetically.",
+   "quote": "Truly, my name is Cinna.",
+   "anchor": "Act III, Scene III · The same. A street",
+   "part": 9
+  },
+  {
+   "q": "Why do the citizens answer 'Tear him for his bad verses, tear him for his bad verses' when he proves he is the wrong Cinna?",
+   "choices": [
+    "His verses really are treasonous",
+    "The crowd are literary critics by trade",
+    "They mistake verses for a password",
+    "Because the mob's logic has become self-sealing: a reason to tear him is required, and if conspiracy fails, poetry will do — the joke is the tragedy's coldest, since it shows the violence no longer needs its pretext, only a rhythm to chant while working"
+   ],
+   "answer": 3,
+   "explain": "'Tear him for his bad verses.' The line is funny for exactly one second, which is the play's point about what Antony has made.",
+   "quote": "Tear him for his bad verses, tear him for his bad verses.",
+   "anchor": "Act III, Scene III · The same. A street",
+   "part": 9
+  },
+  {
+   "q": "What does Cinna's protest — 'I am not Cinna the conspirator' / 'I am Cinna the poet' — fail to understand about his audience?",
+   "choices": [
+    "That identity is no longer adjudicated by evidence: the Fourth Citizen's ruling ('It is no matter, his name’s Cinna; pluck but his name out of his heart, and turn him going') abolishes the distinction between the man and the name — the republic of readers has become a republic of sounds",
+    "That the crowd is deaf",
+    "That he should run instead",
+    "That the conspirator is his brother"
+   ],
+   "answer": 0,
+   "explain": "The ruling on the name is the scene's jurisprudence: pluck the name out, turn the remainder loose — the man is incidental to his label.",
+   "quote": "Truly, my name is Cinna.",
+   "anchor": "Act III, Scene III · The same. A street",
+   "part": 9
+  },
+  {
+   "q": "Why does the scene exist — a minor character, a mistaken identity, thirty lines?",
+   "choices": [
+    "It is comic relief by design",
+    "Because the tragedy needs a control measurement of the mob: Brutus's crowd listened to reason; Antony's crowd tears a poet for his verses. The scene is the oration's lab report, filed immediately, before the triumvirate's lists make the same logic official",
+    "Cinna is a major conspirator in disguise",
+    "It covers the triumvirate's entrance"
+   ],
+   "answer": 1,
+   "explain": "Thirty lines measure what the Forum speeches purchased: a Rome where a name is a death sentence and bad verses are a capital charge.",
+   "quote": "Tear him for his bad verses, tear him for his bad verses.",
+   "anchor": "Act III, Scene III · The same. A street",
+   "part": 9
+  },
+  {
+   "q": "Why do the citizens keep asking catechism questions — 'Are you a married man or a bachelor?' — mid-lynching?",
+   "choices": [
+    "They are conducting a census",
+    "It is a traditional street game",
+    "Because the interrogation is a parody of due process: forms are observed (questions asked, answers recorded) while the verdict precedes them — the mob has learned the republic's procedures as Antony taught them, as theatre with a foregone conclusion",
+    "Cinna's answers might save him"
+   ],
+   "answer": 2,
+   "explain": "The catechism is the scene's darkest comedy: a lynching conducted as an interview, because Rome still loves its forms.",
+   "quote": "Truly, my name is Cinna.",
+   "anchor": "Act III, Scene III · The same. A street",
+   "part": 9
+  },
+  {
+   "q": "What does the mob's exit — 'Come, brands, ho! Fire, brands!' toward the conspirators' houses — complete?",
+   "choices": [
+    "They are going to a festival bonfire",
+    "Octavius has ordered the fires",
+    "They are burning Cinna's house only",
+    "Antony's programme, itemised in III.I's prophecy and III.II's peroration, now executing itself without him: the brands are lit from Caesar's funeral pyre as instructed, and the citizens carry the war into the streets as a domestic errand"
+   ],
+   "answer": 3,
+   "explain": "The mob exits chanting for firebrands: the dogs of war, let slip, turn out to be citizens with torches and a list of addresses.",
+   "quote": "Tear him for his bad verses, tear him for his bad verses.",
+   "anchor": "Act III, Scene III · The same. A street",
+   "part": 9
+  },
+  {
+   "q": "Why does Antony's 'These many then shall die; their names are prick’d' open the scene without preamble?",
+   "choices": [
+    "Because the proscription is the triumvirate's founding act: the list is the new government's first document, and the pricking of names (a dot against each) is administration as murder — the scene's horror is its tone, which is that of a committee settling an agenda",
+    "The names are of soldiers volunteering",
+    "It is a list for a dinner party",
+    "The scene is a dream"
+   ],
+   "answer": 0,
+   "explain": "'These many then shall die; their names are prick’d.' The sentence's clerical calm is the point: this is what replaced the Forum.",
+   "quote": "These many then shall die; their names are prick’d.",
+   "anchor": "Act IV, Scene I · Rome. A room in Antony’s house",
+   "part": 10
+  },
+  {
+   "q": "What does Octavius's 'Your brother too must die; consent you, Lepidus?' — and Lepidus's instant consent, traded for Antony's nephew — establish?",
+   "choices": [
+    "The brother and nephew are already dead",
+    "That kinship is now a currency with an exchange rate: a brother for a nephew, settled in two lines. The triumvirs price their families as the market requires, and the speed of the trade is the new Rome's measure of a man",
+    "It is a legal formality about inheritance",
+    "Lepidus is being tested for loyalty to Caesar"
+   ],
+   "answer": 1,
+   "explain": "The exchange is the proscription's emblem: even the executioners' own blood is negotiable at par.",
+   "quote": "These many then shall die; their names are prick’d.",
+   "anchor": "Act IV, Scene I · Rome. A room in Antony’s house",
+   "part": 10
+  },
+  {
+   "q": "Why does Antony wait for Lepidus to leave before calling him 'a slight unmeritable man, meet to be sent on errands'?",
+   "choices": [
+    "Antony is jealous of Lepidus's army",
+    "He is quoting Octavius's opinion",
+    "Because the triumvirate is a partnership of users: Lepidus's function is to bear odium ('to lay the blame on him' for the unpopular acts) and be discarded — Antony's contempt, confided to Octavius, shows the alliance's internal market already pricing its weakest member for disposal",
+    "Lepidus has asked to be relieved"
+   ],
+   "answer": 2,
+   "explain": "'This is a slight unmeritable man, meet to be sent on errands.' The third of the world is assessed as a delivery boy, in his absence, by his partners.",
+   "quote": "This is a slight unmeritable man,",
+   "anchor": "Act IV, Scene I · Rome. A room in Antony’s house",
+   "part": 10
+  },
+  {
+   "q": "What does Antony's plan for Caesar's will — 'how to cut off some charge in legacies' — reveal about the funeral oration's promises?",
+   "choices": [
+    "The will was forged by the conspirators",
+    "The treasury is genuinely empty",
+    "Antony never read the will",
+    "That they were instruments with an expiry date: the seventy-five drachmas and the orchards, which purchased the mob, are now a budget line to be trimmed by the will's own executor. The scene is III.II's audit, and the auditor is Antony"
+   ],
+   "answer": 3,
+   "explain": "The will that made Antony master of Rome is, by Act IV, a liability to be managed — the tragedy's paper trail ends in an accountant's office.",
+   "quote": "This is a slight unmeritable man,",
+   "anchor": "Act IV, Scene I · Rome. A room in Antony’s house",
+   "part": 10
+  },
+  {
+   "q": "Why does Octavius resist — 'I do not cross you; but I will do so' in substance, and his defence of Lepidus as 'a tried and valiant soldier'?",
+   "choices": [
+    "Because the junior partner is already the senior one's future problem: Octavius's mild demurrals (Lepidus is valiant; Antony should not monopolise blame) are the sound of the next civil war clearing its throat — the scene plants Act V's real sequel inside this one's courtesies",
+    "Octavius is Lepidus's nephew",
+    "He fears Antony's popularity",
+    "He is delaying for Brutus's sake"
+   ],
+   "answer": 0,
+   "explain": "Octavius's corrections are small and immovable: the audience is watching the future Augustus practise on Antony.",
+   "quote": "These many then shall die; their names are prick’d.",
+   "anchor": "Act IV, Scene I · Rome. A room in Antony’s house",
+   "part": 10
+  },
+  {
+   "q": "Why does the scene end with armies — 'therefore let our alliance be combin’d, our best friends made, our means stretch’d'?",
+   "choices": [
+    "They fear a slave revolt",
+    "Because the proscription was the domestic front; Philippi is the foreign one. The triumvirs' meeting converts murder at home into war abroad in a single sitting — the republic's government is now a syndicate whose business plan is written in this scene's two halves: lists, then legions",
+    "The Parthians have invaded",
+    "Brutus has already won a battle"
+   ],
+   "answer": 1,
+   "explain": "The scene's arc — from a dotted list to a world war in ten minutes — is the new regime's whole method: administration, then armies.",
+   "quote": "This is a slight unmeritable man,",
+   "anchor": "Act IV, Scene I · Rome. A room in Antony’s house",
+   "part": 10
+  },
+  {
+   "q": "Why does Brutus say 'Stand, ho!' and insist the quarrel move inside the tent — 'Cassius, you are come to see me' in public, the rest in private?",
+   "choices": [
+    "Brutus fears assassination",
+    "The tent is warmer",
+    "Because armies have ears: two generals quarrelling at the tent door would be a bulletin for the enemy and a demoralisation for the ranks. Brutus's stage management of the quarrel (public warmth, private war) is the conspiracy's discipline surviving into its command",
+    "Cassius is deaf in crowds"
+   ],
+   "answer": 2,
+   "explain": "The move indoors is the scene's whole content in one decision: the republic's last army must not hear its generals become its disease.",
+   "quote": "Stand, ho!",
+   "anchor": "Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+   "part": 11
+  },
+  {
+   "q": "What does Lucilius's report — Cassius received him 'with courtesy and with respect, but not with such familiar instances' as before — tell Brutus?",
+   "choices": [
+    "Lucilius is exaggerating",
+    "Cassius is ill",
+    "The report concerns a different Cassius",
+    "That the alliance is cooling by measurable degrees: Brutus translates the report instantly into his proverb — 'Thou hast describ’d a hot friend cooling' — and the two men read Cassius's manners as a thermometer because the army's survival depends on the reading"
+   ],
+   "answer": 3,
+   "explain": "'Thou hast describ’d a hot friend cooling.' Brutus's proverb is a general's intelligence summary: friendship, like weather, is a military factor.",
+   "quote": "Thou hast describ’d A hot friend cooling.",
+   "anchor": "Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+   "part": 11
+  },
+  {
+   "q": "Why does Brutus add the general law — 'When love begins to sicken and decay, it useth an enforced ceremony'?",
+   "choices": [
+    "Because he is diagnosing from doctrine: cooling love puts on ceremony (formality as a symptom), and the observation lets him receive Cassius's elaborate courtesy at the tent door as a clinical sign rather than an insult — the philosophy is his preparation for the quarrel's first exchange",
+    "He is quoting a medical treatise",
+    "He suspects a spy in Cassius's train",
+    "He wants Lucilius to intervene"
+   ],
+   "answer": 0,
+   "explain": "The law of cooling love is the scene's key: everything Cassius does at the door — the formal salute, the withheld familiarity — is legible in advance.",
+   "quote": "Thou hast describ’d A hot friend cooling.",
+   "anchor": "Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+   "part": 11
+  },
+  {
+   "q": "Why does Cassius open with a formal charge — 'Most noble brother, you have done me wrong' — rather than an embrace?",
+   "choices": [
+    "Cassius is drunk",
+    "Because the grievance must be filed before the friendship can resume: Cassius's wrong (the condemned Lucius Pella, the unanswered letter) is presented as an indictment, and the formality is the cooling love's ceremony performing itself exactly as Brutus predicted",
+    "He is performing for his officers",
+    "Brutus has demanded a tribunal"
+   ],
+   "answer": 1,
+   "explain": "The charge's legalism is the tragedy's friendship in its late style: two men who killed a Caesar together now open with a bill of complaints.",
+   "quote": "Stand, ho!",
+   "anchor": "Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+   "part": 11
+  },
+  {
+   "q": "What does Brutus's 'Judge me, you gods! Wrong I mine enemies? And, if not so, how should I wrong a brother?' accomplish as the tent flap closes?",
+   "choices": [
+    "Brutus is praying literally",
+    "He suspects Cassius of treason",
+    "It frames the quarrel as a trial with heaven as jury — Brutus's habitual move (the Forum syllogism, the oath refused) now applied to a friendship: if the premise holds (he wrongs no one), the conclusion follows (Cassius is not wronged). The tent scene will test the premise against a story about gold",
+    "He is addressing the soldiers"
+   ],
+   "answer": 2,
+   "explain": "The appeal to the gods is Brutus's signature: every dispute in his life is immediately referred to a higher court, including the one he is about to lose his temper in.",
+   "quote": "Thou hast describ’d A hot friend cooling.",
+   "anchor": "Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+   "part": 11
+  },
+  {
+   "q": "Why is this short scene — an arrival, a report, a proverb — given its own place before the great quarrel?",
+   "choices": [
+    "It covers a set change to the tent",
+    "Cassius's actor needs rest",
+    "It is a scribal duplication",
+    "Because the quarrel needs its weather report filed first: the audience must know the friendship is cooling before it boils, so that IV.III's reconciliation (and the deaths that follow it) register as a recovery from a measured low, not a squall from a clear sky"
+   ],
+   "answer": 3,
+   "explain": "The scene is a thermometer held up for ten lines: the reading is 'cooling,' and the next scene will show the fever and the crisis.",
+   "quote": "Stand, ho!",
+   "anchor": "Act IV, Scene II · Before Brutus’ tent, in the camp near Sardis",
+   "part": 11
+  },
+  {
+   "q": "Why does the quarrel escalate from Pella's bribery to 'itching palms' — 'Let me tell you, Cassius, you yourself are much condemn’d to have an itching palm, to sell and mart your offices for gold to undeservers'?",
+   "choices": [
+    "Because Brutus's case is not the incident but the system: Cassius's fundraising methods are, to Brutus, the republic's disease reproducing itself in its defenders. The accusation's generality is what wounds — Cassius hears his whole conduct arraigned by the one man whose opinion is his conscience's address",
+    "Brutus wants the gold for himself",
+    "Pella was Brutus's client",
+    "The quarrel is staged for the army"
+   ],
+   "answer": 0,
+   "explain": "'You yourself are much condemn’d to have an itching palm.' The charge converts a disciplinary dispute into a character trial, which is why Cassius's answer is about his life, not his accounts.",
+   "quote": "Are much condemn’d to have an itching palm,",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "What does Cassius's 'I an itching palm! You know that you are Brutus that speak this, or, by the gods, this speech were else your last' confess?",
+   "choices": [
+    "Cassius is afraid of Brutus",
+    "That the friendship is the only thing disarming him: any other man would die for the sentence — Cassius's threat names its own exception, and the exception is the relationship the quarrel is destroying. The line is a love declaration in the grammar of a duel",
+    "He is quoting regulations",
+    "He plans to kill Brutus later"
+   ],
+   "answer": 1,
+   "explain": "'I an itching palm!' The repetition is a man struck in his identity; the rider about Brutus is the sound of the blow being absorbed by twenty years of friendship.",
+   "quote": "I an itching palm! You know that you are Brutus that speak this,",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "Why does Brutus's counter-confession — 'By Heaven, I had rather coin my heart and drop my blood for drachmas, than to wring from the hard hands of peasants their vile trash' — not settle the matter?",
+   "choices": [
+    "The sums involved are too large",
+    "Cassius cannot hear him",
+    "Because it answers an accusation of corruption with a profession of purity, which is a different conversation: Brutus is defending his honour when Cassius is asking for his friendship. The quarrel's tragedy is that both men are right in different courts, and neither court is in session",
+    "Brutus is lying about the gold"
+   ],
+   "answer": 2,
+   "explain": "'I had rather coin my heart, and drop my blood for drachmas.' The image is magnificent and entirely beside Cassius's point — which is the point.",
+   "quote": "By Heaven, I had rather coin my heart,",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "What breaks the quarrel — Cassius's 'There is my dagger, and here my naked breast; within, a heart dearer than Plutus’ mine, richer than gold'?",
+   "choices": [
+    "Brutus is frightened by the dagger",
+    "A messenger interrupts",
+    "Cassius faints",
+    "An offer of the body: Cassius, like Portia with her thigh, presents a wound as a credential — strike here, if your opinion of me is that. Brutus cannot strike a breast offered in that grammar, and the quarrel dissolves into the embrace the offer was designed to purchase"
+   ],
+   "answer": 3,
+   "explain": "The dagger-and-breast is the scene's sacrament: the conspiracy's two halves re-fuse over an offered wound, as they first fused over a planned one.",
+   "quote": "I an itching palm! You know that you are Brutus that speak this,",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "Why does Brutus reveal Portia's death only after the reconciliation — and then reveal that he already knew when Messala raises it?",
+   "choices": [
+    "Because Brutus's Stoicism is a discipline he performs for his army's sake: 'With meditating that she must die once, I have the patience to endure it now' — he has metabolised the news in private and rations it in public, and the double revelation (Cassius first, then Messala's 'news' borne in silence) shows the performance's cost being paid twice",
+    "Brutus forgot he had told Cassius",
+    "He doubts the first report",
+    "Messala's letter is a forgery"
+   ],
+   "answer": 0,
+   "explain": "'Portia is dead.' The sentence is delivered to Cassius as an aside inside a quarrel's peace treaty — Brutus's grief is filed where his army files everything: under discipline.",
+   "quote": "Portia is dead.",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "What does 'Speak no more of her' — and the bowl of wine, 'In this I bury all unkindness, Cassius' — accomplish as stagecraft of the self?",
+   "choices": [
+    "Brutus is an alcoholic",
+    "A burial performed with tableware: Brutus interrs his wife's memory and his quarrel in the same cup, because the army cannot afford either above ground. The line's briskness is the tragedy's price list for Stoicism: everything is affordable, and everything costs",
+    "The wine is poisoned by Cassius",
+    "It is a Roman funeral custom"
+   ],
+   "answer": 1,
+   "explain": "'Speak no more of her. Give me a bowl of wine. In this I bury all unkindness, Cassius.' Two burials, one bowl: the scene's economy of grief in a single gesture.",
+   "quote": "Speak no more of her.",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "Why does Brutus's tide speech — 'There is a tide in the affairs of men, which, taken at the flood, leads on to fortune' — win the strategy argument?",
+   "choices": [
+    "Cassius is tired of arguing",
+    "The tide metaphor is a naval order",
+    "Because it converts his error into a philosophy of the moment: the army is at its flood (men ready, enemy unready), and delay is the shallows. The speech is beautiful, famous, and wrong — Philippi is where the tide goes out — and Cassius's yielding ('Then, with your will, go on') is the friendship's reconciliation purchased at the price of the campaign",
+    "Brutus threatens to go alone"
+   ],
+   "answer": 2,
+   "explain": "'There is a tide in the affairs of men, which, taken at the flood, leads on to fortune.' The most famous tide in literature is a losing general's metaphor, believed by his colleague out of love.",
+   "quote": "There is a tide in the affairs of men,",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "What does the Ghost's identification — 'Thy evil spirit, Brutus' — and its message, 'thou shalt see me at Philippi,' do to Brutus's philosophy?",
+   "choices": [
+    "The Ghost is a trick by Cassius",
+    "Brutus is dreaming awake",
+    "It is Portia's spirit really",
+    "It files the tide speech's optimism under a death sentence: Brutus, who blamed Cato for suicide and resolved to 'live with looking on' whatever comes, is told the appointment is kept — the ghost is Caesar's spirit doing to Brutus what Brutus's philosophy cannot answer: scheduling his end"
+   ],
+   "answer": 3,
+   "explain": "'Thy evil spirit, Brutus.' The ghost's self-description is the tragedy's theology in three words: Caesar has become Brutus's personal daemon.",
+   "quote": "Thy evil spirit, Brutus.",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "Why does Brutus question the servants — 'Didst thou dream, Lucius?' — after the Ghost vanishes?",
+   "choices": [
+    "Because he is auditing his own senses like a good Stoic: the apparition must be verified against witnesses (Varro and Claudius slept, Lucius saw nothing) before it can be filed — the man who killed a friend on a metaphor now cross-examines a ghost, and the cross-examination fails to acquit his eyes",
+    "He fears the servants saw his fear",
+    "He wants the tent guarded",
+    "He is looking for the Ghost's accomplice"
+   ],
+   "answer": 0,
+   "explain": "'Why, I will see thee at Philippi then.' Brutus accepts the appointment with a general's calm — the verification was for the record; the acceptance was immediate.",
+   "quote": "Why, I will see thee at Philippi then.",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "Why does the scene end with the army marching at dawn — Brutus overruling Cassius's strategy and his own foreboding in one motion?",
+   "choices": [
+    "The enemy forces their hand that night",
+    "Because the reconciliation has made disagreement unaffordable: Cassius yields the strategy as the price of the friendship, Brutus yields his foreboding to his own tide philosophy, and the army marches to Philippi as the quarrel's peace treaty, written in an order of march",
+    "Brutus has new intelligence",
+    "Octavius has landed behind them"
+   ],
+   "answer": 1,
+   "explain": "The march is the scene's final transaction: friendship restored, strategy surrendered, ghost accepted — the bill for all three arrives at Philippi.",
+   "quote": "There is a tide in the affairs of men,",
+   "anchor": "Act IV, Scene III · Within the tent of Brutus",
+   "part": 12
+  },
+  {
+   "q": "Why does the parley — Antony and Octavius against Brutus and Cassius — produce nothing but insults ('Villains, you did not so when your vile daggers hack’d one another in the sides of Caesar')?",
+   "choices": [
+    "The translators fail",
+    "Both sides fear a trap",
+    "Because parley at this point is a ceremony of the already-decided: the battle is the argument, and the conference is its overture — each side performs its contempt for the record, and Antony's taunt (the conspirators flattered Caesar while stabbing him) is the only sentence in it aimed at history rather than the day",
+    "Octavius is late"
+   ],
+   "answer": 2,
+   "explain": "The parley's futility is its function: the play shows diplomacy reduced to a flyting match because every negotiable thing was spent in the Forum.",
+   "quote": "Their bloody sign of battle is hung out,",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "What has happened to Cassius's philosophy — 'You know that I held Epicurus strong, and his opinion. Now I change my mind, and partly credit things that do presage'?",
+   "choices": [
+    "Cassius is ill",
+    "He is performing for Messala",
+    "Epicurus has been disproved by a book",
+    "The omens have converted him: the man who mocked Gloucester-style superstition in another play's idiom — here, the scoffer at prodigies (I.III's Cicero scene made Cassius their interpreter, never their believer) — now reads eagles and ravens as his death notice. Defeat begins as a change of metaphysics"
+   ],
+   "answer": 3,
+   "explain": "'You know that I held Epicurus strong, and his opinion. Now I change my mind.' The sentence is a general's morale collapsing in the form of a philosophy seminar.",
+   "quote": "You know that I held Epicurus strong,",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "Why do the eagles matter — 'two mighty eagles fell... gorging and feeding from our soldiers’ hands' at Sardis, replaced by 'ravens, crows, and kites' at Philippi?",
+   "choices": [
+    "Because Cassius reads the substitution as his army's obituary: the imperial birds that fed from his soldiers' hands have been relieved by carrion birds who 'fly o’er our heads... as we were sickly prey' — the omen's zoology is exact: eagles for an army advancing, kites for an army about to be eaten",
+    "The eagles were Caesar's trained birds",
+    "It is a supply problem with the camp's meat",
+    "Messala dismisses it as weather"
+   ],
+   "answer": 0,
+   "explain": "'And in their steads do ravens, crows, and kites fly o’er our heads.' Cassius's Epicureanism dies of ornithology.",
+   "quote": "ravens, crows, and kites Fly o’er our heads,",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "Why do Brutus and Cassius stage their farewell — 'Now, most noble Brutus, the gods today stand friendly, that we may, lovers in peace, lead on our days to age' — before the battle?",
+   "choices": [
+    "They expect to be separated by postings",
+    "Because both men have read the omens and the ghost story: the farewell is a pre-emptive elegy, spoken in the conditional ('If we do lose this battle, then is this the very last time we shall speak together') — the friendship, repaired in the tent, is now formally bequeathed to memory in case the day collects it",
+    "It is a Roman custom before battles",
+    "Cassius is resigning his command"
+   ],
+   "answer": 1,
+   "explain": "'If we do lose this battle, then is this the very last time we shall speak together.' The sentence is spoken as a contingency and received, by the audience, as a fact.",
+   "quote": "If we do lose this battle, then is this The very last time we shall sp",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "What does Brutus's answer — 'Even by the rule of that philosophy by which I did blame Cato for the death which he did give himself, I know not how, but I do find it cowardly and vile' (to kill oneself in anticipation) — commit him to?",
+   "choices": [
+    "That he will surrender if beaten",
+    "That Cato was right after all",
+    "To endurance as doctrine: Brutus will not pre-empt the gods' schedule by suicide, however the day goes — the commitment is sincere, famous, and will last exactly as long as the battle does. The play measures the distance between the philosophy at noon and the sword at evening as the size of Philippi's defeat",
+    "That Cassius should not fight"
+   ],
+   "answer": 2,
+   "explain": "'Even by the rule of that philosophy by which I did blame Cato.' Brutus's Stoicism files its position paper on the morning of its bankruptcy.",
+   "quote": "Even by the rule of that philosophy By which I did blame Cato for the",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "Why does Cassius send Messala with the bills to the far legions — the order that will produce the fatal misreading in V.III?",
+   "choices": [
+    "Cassius is clearing his tent of witnesses",
+    "Messala has asked for the duty",
+    "The order is a forgery by Antony",
+    "Because the battle's coordination requires it: Titinius is sent to check whether troops are friends, Messala to carry orders — the machinery of a large battle generates the exact errands whose reports, misread at distance, will kill Cassius. The tragedy of V.III is staff work"
+   ],
+   "answer": 3,
+   "explain": "Philippi's deaths are administrative: a hill, a distant wreath, a report — the play's last mechanism is the fog of war, which Cassius's eyes ('my sight was ever thick') are personally unsuited to penetrate.",
+   "quote": "Their bloody sign of battle is hung out,",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "Why does Brutus's 'We must take the current when it serves' — no; why does the scene open with Octavius's 'Now, Antony, our hopes are answered' defiance of Antony's prediction?",
+   "choices": [
+    "Because the junior triumvir is already correcting the senior in public: Antony predicted the enemy would not come down; Octavius, watching them descend, files the correction with relish. The victors' alliance is cracking in the hour of its victory — the play's last political fact, delivered before its last battle",
+    "Octavius is merely reporting",
+    "Antony has asked to be corrected",
+    "It is a signal to Lepidus"
+   ],
+   "answer": 0,
+   "explain": "The exchange is the sequel clearing its throat again: Philippi will settle Brutus and Cassius, and unsettle Antony and Octavius, in the same afternoon.",
+   "quote": "Their bloody sign of battle is hung out,",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "What does Cassius's birthday — 'This day I breathed first' is the tradition; in this scene he notes the day compels him 'against his will' to end where he began — contribute?",
+   "choices": [
+    "It is a Roman holiday",
+    "Circularity: Cassius's life closes on its own anniversary, and the man of the stars ('the fault is not in our stars') dies by a calendar — the play's ironies are all calendrical at the end: the Ides for Caesar, a birthday for Cassius, an appointment at Philippi for Brutus",
+    "Cassius is sixty",
+    "He plans a feast after the battle"
+   ],
+   "answer": 1,
+   "explain": "The birthday is the omens' signature: Cassius, who changed his philosophy that morning, is given a date to die on that a poet would have chosen.",
+   "quote": "You know that I held Epicurus strong,",
+   "anchor": "Act V, Scene I · The plains of Philippi",
+   "part": 13
+  },
+  {
+   "q": "Why does Brutus order 'Ride, ride, Messala, ride, and give these bills unto the legions on the other side'?",
+   "choices": [
+    "Brutus is retreating in disguise",
+    "The bills are peace terms",
+    "Because he reads a momentary advantage — Octavius's wing is yielding ('It is but change') and the pressure must be doubled before it closes: the order is the tide philosophy in action, taken at what looks like the flood",
+    "Messala has the fastest horse by lot"
+   ],
+   "answer": 2,
+   "explain": "'Ride, ride, Messala, ride.' The triple imperative is the sound of a general spending his last reserve of tempo.",
+   "quote": "Ride, ride, Messala, ride, and give these bills",
+   "anchor": "Act V, Scene II · The same. The field of battle",
+   "part": 14
+  },
+  {
+   "q": "What does Brutus's urgency — 'Let them set on at once' in substance — risk?",
+   "choices": [
+    "The bills are forged",
+    "Messala will desert",
+    "The legions are already routed",
+    "Coordination: the far legions, committed on a written order carried at a gallop, will be invisible to Cassius's wing — and Cassius, watching through his thick sight, will read Titinius's ride among them as a capture. The bills are the tragedy's last letters, and they kill as letters do in this play: by being misread at a distance"
+   ],
+   "answer": 3,
+   "explain": "The scene is a dispatch being written on the tragedy's last morning: its consequences are already riding toward V.III.",
+   "quote": "Ride, ride, Messala, ride, and give these bills",
+   "anchor": "Act V, Scene II · The same. The field of battle",
+   "part": 14
+  },
+  {
+   "q": "Why is the scene only a handful of lines — an entrance, an order, an exit?",
+   "choices": [
+    "Because Act V has reached the speed of events themselves: the play's remaining business is outcomes, and this scene is a pure outcome-generator — an order given, a rider gone. Its brevity is the battle's tempo made formal",
+    "The scene was cut by the censors",
+    "Brutus has few lines left in the play",
+    "It covers a costume change"
+   ],
+   "answer": 0,
+   "explain": "Twenty lines and a gallop: the play is now all mechanism, and the mechanism is a man on a horse with a piece of paper.",
+   "quote": "Ride, ride, Messala, ride, and give these bills",
+   "anchor": "Act V, Scene II · The same. The field of battle",
+   "part": 14
+  },
+  {
+   "q": "What does Messala's errand repeat from earlier in the play?",
+   "choices": [
+    "Messala carried the will in Act III",
+    "The courier pattern that has decided everything: Artemidorus's letter unread, Goneril's — no, in this play: Decius's errand, the forged letters through the window, Antony's servant polling Rome. Messala's bills are the motif's final instance: Rome's fate, again, is in a rider's saddlebag",
+    "He is Artemidorus's brother",
+    "He delivered Portia's news"
+   ],
+   "answer": 1,
+   "explain": "The play's communications war ends where it began: with a man riding fast, carrying words that will arrive in the wrong meaning.",
+   "quote": "Ride, ride, Messala, ride, and give these bills",
+   "anchor": "Act V, Scene II · The same. The field of battle",
+   "part": 14
+  },
+  {
+   "q": "Why does Brutus himself not ride to the far legions?",
+   "choices": [
+    "Brutus is wounded",
+    "His horse is dead",
+    "Because a general's place is the command, not the courier's saddle: Brutus must stay to read the whole field — the delegation is correct, professional, and fatal, since the man who stays will misread nothing and the man who watches from Cassius's hill will misread everything",
+    "He fears the far legions' commander"
+   ],
+   "answer": 2,
+   "explain": "The correctness is the tragedy's late style: at Philippi, even the right decisions are load-bearing for the catastrophe.",
+   "quote": "Ride, ride, Messala, ride, and give these bills",
+   "anchor": "Act V, Scene II · The same. The field of battle",
+   "part": 14
+  },
+  {
+   "q": "What does the alarum — the scene is played against battle noise — do to the order's delivery?",
+   "choices": [
+    "The noise is a trick by Antony",
+    "Brutus is deafened by a wound",
+    "It signals a retreat",
+    "It makes the order an act of faith: Brutus shouts a disposition into a noise he cannot fully read ('I perceive but cold demeanour' on the far side in his later report) — the general is commanding a battle he can no longer see whole, which is the definition of the moment the tide turns"
+   ],
+   "answer": 3,
+   "explain": "The alarum is the sound of information failing: orders go out, reports come back wrong, and the day is decided in the gap.",
+   "quote": "Ride, ride, Messala, ride, and give these bills",
+   "anchor": "Act V, Scene II · The same. The field of battle",
+   "part": 14
+  },
+  {
+   "q": "Why does Cassius send Titinius to identify the distant troops — 'Regard Titinius, and tell me what thou notest about the field' is his instruction to Pindarus?",
+   "choices": [
+    "Because his eyes are the tragedy's designated failure: 'My sight was ever thick' — Cassius, who read Caesar, Brutus and Rome unerringly, cannot read a hillside. The general who lived by interpretation dies of a misreading at two hundred yards",
+    "Cassius is wounded in the eyes",
+    "Pindarus is his official scout",
+    "Titinius has the only horse"
+   ],
+   "answer": 0,
+   "explain": "'My sight was ever thick.' The confession is the scene's mechanism stated by its victim: the play's best reader, issued the one text he cannot parse.",
+   "quote": "My sight was ever thick.",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "What does Pindarus report — Titinius 'enclosed' by horsemen, taken — and what is the truth?",
+   "choices": [
+    "Pindarus is lying for Antony",
+    "The report is an honest misreading of a welcome: Titinius was met by Brutus's victorious troops, who shouted and crowned him with a wreath of victory for Cassius. Pindarus, from the hill, reads celebration as capture — the fog of war's masterpiece, delivered by a freedman doing his best",
+    "Titinius really is captured briefly",
+    "The horsemen are Antony's disguised men"
+   ],
+   "answer": 1,
+   "explain": "The wreath and the capture are the same picture at different resolutions: the scene is the play's epistemology (construe things after your fashion) with a body count.",
+   "quote": "My sight was ever thick.",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "Why does Cassius make Pindarus — the slave he freed — hold the sword, 'and thou be free' as the price?",
+   "choices": [
+    "Pindarus volunteered eagerly",
+    "Cassius cannot hold the sword himself",
+    "Because the suicide must be outsourced to the one man bound to him by manumission: Cassius, who would not be taken, purchases his death with a freedom — the transaction is the republic's founder-generation settling its accounts in the currency of slaves and swords",
+    "It is a Parthian custom he admires"
+   ],
+   "answer": 2,
+   "explain": "'Come, Pindarus, come.' The freedman's hand on the sword is Cassius's last arrangement — and Pindarus flees the play forever, free and damned in one errand.",
+   "quote": "My sight was ever thick.",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "What does Titinius's entrance with the wreath — 'And did not they put on my brows this wreath of victory, and bid me give it thee?' — do to the scene?",
+   "choices": [
+    "Titinius is mocking the corpse",
+    "The wreath is from Antony",
+    "Titinius has been bribed",
+    "It converts the death into an error with a timestamp: the wreath arrives minutes after the sword. Titinius's question is addressed to a corpse that died of not knowing its answer — the tragedy's last misdelivery, and its most purely accidental"
+   ],
+   "answer": 3,
+   "explain": "'Didst thou not hear their shouts?' The shouts were joy. The scene is constructed so that the audience hears both meanings and Cassius only one.",
+   "quote": "this wreath of victory,",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "Why does Titinius die on the same sword — 'This is a Roman’s part: come, Cassius’ sword, and find Titinius’ heart'?",
+   "choices": [
+    "Because loyalty, in the play's late economy, is payable in one currency: Titinius crowns Cassius with the victory wreath and then pays the balance with his life — the gesture is magnificent, futile, and the exact measure of what the republic's friendships were worth at the end",
+    "Titinius fears capture",
+    "He is ordered by Messala",
+    "He mistakes Cassius for sleeping"
+   ],
+   "answer": 0,
+   "explain": "'This is a Roman’s part.' The line is a casting decision: Titinius assigns himself the role of the faithful friend, and plays it to the death the role requires.",
+   "quote": "This is a Roman’s part.",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "What does Messala's verdict — 'O hateful error, melancholy’s child' — name as the killer?",
+   "choices": [
+    "A specific spy named Error",
+    "Not Antony, not Brutus's orders, but Error itself: Messala's apostrophe files the deaths under a misreading's parentage (melancholy, Cassius's humour, is error's father) — the scene's official cause of death is epistemological, and the play signs the certificate",
+    "Cassius's physician",
+    "The omens"
+   ],
+   "answer": 1,
+   "explain": "Messala's line is the tragedy's autopsy report: the cause was error, the instrument a sword, the occasion a wreath.",
+   "quote": "this wreath of victory,",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "Why does Brutus, over the bodies, say 'O Julius Caesar, thou art mighty yet! Thy spirit walks abroad, and turns our swords in our own proper entrails'?",
+   "choices": [
+    "Brutus believes Caesar's ghost held the sword",
+    "He is blaming Titinius",
+    "Because the account has come due in the play's own terms: Caesar's spirit, prophesied by Antony over the corpse, is now collecting the conspirators with their own weapons — Brutus reads Cassius's suicide as Caesar's agency, and the reading is the ghost's appointment being kept by instalments",
+    "He is quoting Antony's curse verbatim"
+   ],
+   "answer": 2,
+   "explain": "'O Julius Caesar, thou art mighty yet!' The line is Brutus's concession speech: the serpent's egg hatched a spirit, and the spirit is winning.",
+   "quote": "O Julius Caesar, thou art mighty yet!",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "What does Brutus's 'The last of all the Romans, fare thee well!' — over Cassius — claim, and why is it premature?",
+   "choices": [
+    "Cassius was literally the last Roman citizen",
+    "Brutus is being modest falsely",
+    "He means the last senator",
+    "It claims the republic's line ends with Cassius: 'It is impossible that ever Rome should breed thy fellow.' The superlative is a friend's and a historian's — and it is premature by one scene, since the man speaking it has a prior claim to the title, which Antony will confer on him in V.V as 'the noblest Roman of them all'"
+   ],
+   "answer": 3,
+   "explain": "'The last of all the Romans, fare thee well!' The title is passed, within the hour, to its speaker — the play's superlatives are all transferable at death.",
+   "quote": "The last of all the Romans, fare thee well!",
+   "anchor": "Act V, Scene III · Another part of the field",
+   "part": 15
+  },
+  {
+   "q": "Why does Lucilius let himself be taken as Brutus — 'I am Brutus, Marcus Brutus, I; Brutus, my country’s friend; know me for Brutus'?",
+   "choices": [
+    "Because the impersonation is a military asset: a captured 'Brutus' draws the enemy's attention and honour while the real one escapes — Lucilius spends his own identity as a decoy, the last service a staff officer can render a lost cause",
+    "Lucilius hopes for a ransom",
+    "He has actually become commander",
+    "He is confused by a wound"
+   ],
+   "answer": 0,
+   "explain": "The impersonation is the tent quarrel's friendship doctrine extended to the whole army: any of Brutus's friends will be Brutus, at need, with their lives.",
+   "quote": "Brutus is safe enough.",
+   "anchor": "Act V, Scene IV · Another part of the field",
+   "part": 16
+  },
+  {
+   "q": "What does Lucilius's assurance — 'I dare assure thee that no enemy shall ever take alive the noble Brutus' — promise Antony?",
+   "choices": [
+    "That Brutus has already escaped by sea",
+    "That the hunt's object is not capturable, only killable: Lucilius, a prisoner, negotiates from certain knowledge of his general's intentions — the assurance is a prisoner's gift of accurate intelligence, offered because it can no longer harm the giver's cause",
+    "That Brutus is dead already",
+    "That the soldiers will mutiny"
+   ],
+   "answer": 1,
+   "explain": "'I dare assure thee that no enemy shall ever take alive the noble Brutus.' The line is a eulogy delivered as a military assessment, in advance.",
+   "quote": "I dare assure thee that no enemy Shall ever take alive the noble Brutus",
+   "anchor": "Act V, Scene IV · Another part of the field",
+   "part": 16
+  },
+  {
+   "q": "Why does Antony refuse to kill Lucilius — 'This is not Brutus, friend; I am sorry for it' and then orders him kept 'with all kindness'?",
+   "choices": [
+    "Antony mistakes him for a relation",
+    "Octavius has ordered prisoners kept",
+    "Because Antony is already governing: a brave enemy is an asset to be acquired ('I would rather have such men my friends than enemies') — the clemency is policy and, characteristically with Antony, also genuine feeling for valour, the two being indistinguishable in him by design",
+    "Lucilius has bribed his captors"
+   ],
+   "answer": 2,
+   "explain": "Antony's clemency is the new regime's style announcing itself: magnanimity as an instrument of absorption.",
+   "quote": "Brutus is safe enough.",
+   "anchor": "Act V, Scene IV · Another part of the field",
+   "part": 16
+  },
+  {
+   "q": "Why do the soldiers who captured Lucilius demand 'Yield, or thou diest' — and accept his 'Only I yield to die'?",
+   "choices": [
+    "The soldiers are Cassius's men",
+    "Lucilius is unarmed by choice",
+    "They are following Antony's standing orders",
+    "Because the battlefield's economy runs on prisoners of rank: a living Brutus is a fortune; Lucilius's counter-offer ('there is so much in a word' — kill me and be paid in honour) is the decoy's last negotiation, converting his captors' greed into his general's escape time"
+   ],
+   "answer": 3,
+   "explain": "'Yield, or thou diest.' 'Only I yield to die.' The exchange prices a life in the day's two currencies — ransom and honour — and Lucilius chooses the second for both of them.",
+   "quote": "Yield, or thou diest.",
+   "anchor": "Act V, Scene IV · Another part of the field",
+   "part": 16
+  },
+  {
+   "q": "What does young Cato's death — crying his father's name and his own as he falls — add to the scene?",
+   "choices": [
+    "The republic's genealogy closing its account: Cato's son dies announcing his lineage ('A son of Marcus Cato am I') as his whole military value — the name that Brutus's philosophy revered (the Cato of the suicide doctrine) is spent on the field by its heir, in a charge, for the cause that name created",
+    "Cato is Brutus's son",
+    "He is signalling his father",
+    "He wants to be captured for ransom"
+   ],
+   "answer": 0,
+   "explain": "Young Cato's fall is the doctrine's family price: the philosophy that blamed Cato's suicide buries Cato's son.",
+   "quote": "Yield, or thou diest.",
+   "anchor": "Act V, Scene IV · Another part of the field",
+   "part": 16
+  },
+  {
+   "q": "Why does the scene end with Antony sending men after the real Brutus — 'see whether Brutus be alive or dead' in substance?",
+   "choices": [
+    "Antony wants to negotiate",
+    "Because the decoy has done its work and the account is still open: Antony's enquiry after Brutus's state is the victor's bookkeeping — and the audience, who will watch Brutus die in the next scene by his own arrangement, knows the enquiry's answer is being composed at that moment on a nearby rock",
+    "He fears Brutus will rally",
+    "He is protecting Brutus secretly"
+   ],
+   "answer": 1,
+   "explain": "The enquiry is the tragedy's last piece of staff work: a general asking after a general, while the answer is being arranged by the asked-about himself.",
+   "quote": "Brutus is safe enough.",
+   "anchor": "Act V, Scene IV · Another part of the field",
+   "part": 16
+  },
+  {
+   "q": "Why does Brutus ask Clitus, Dardanius and Volumnius in turn to kill him — and each refuse?",
+   "choices": [
+    "Roman law forbids assisting",
+    "They hope for a rescue",
+    "Because the request must be witnessed failing: Brutus seeks a hand for his death as he once sought hands for Caesar's, and the refusals ('Not I, by any means'; 'That’s not an office for a friend') measure the difference between the two enterprises — the conspiracy found volunteers instantly; the suicide finds none",
+    "They are all wounded"
+   ],
+   "answer": 2,
+   "explain": "The refusals are the scene's liturgy: Brutus's friends will die for him in battle but will not be his instrument — the office, as Volumnius says, is not a friend's.",
+   "quote": "Caesar, now be still:",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "What does Brutus's report — 'I found the ghost of Caesar hath appear’d to me two several times by night... and I know my hour is come' — settle?",
+   "choices": [
+    "Brutus is hallucinating from exhaustion",
+    "The ghost is Strato in disguise",
+    "He is quoting Cassius's dream",
+    "The appointment's second keeping: the ghost at Sardis promised Philippi; at Philippi it has appeared again, and Brutus files his death under the schedule announced. The Stoic who would not anticipate the gods' timing now reads their timetable accurately and complies with it by his own hand"
+   ],
+   "answer": 3,
+   "explain": "The ghost's itinerary is the tragedy's appointment book: Sardis, Philippi, and now the hour — Brutus keeps the final meeting himself.",
+   "quote": "Caesar, now be still:",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "Why does Brutus choose Strato — a man he barely knows, 'a fellow of a good life' met since the wars — to hold the sword?",
+   "choices": [
+    "Because the office requires a hand not paralysed by love: Strato's qualification is precisely his distance ('I am a stranger to you' in effect) — the man who could not be killed by his friends is held by a courteous stranger, whose tears ('he was as good a man' in his later report) are the scene's permitted grief",
+    "Strato is the only one unwounded",
+    "Brutus owes Strato money",
+    "Strato volunteered first"
+   ],
+   "answer": 0,
+   "explain": "The choice is the tragedy's final personnel decision: intimacy disqualifies; a good stranger is hired for the office friendship refused.",
+   "quote": "Caesar, now be still:",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "What do Brutus's last words — 'Caesar, now be still: I kill’d not thee with half so good a will' — confess?",
+   "choices": [
+    "That he loved Caesar more than himself",
+    "That the suicide is easier than the assassination was: Brutus runs on the sword 'with half so good a will' inverted — he kills himself more willingly than he killed Caesar. The line is his final audit of the two deaths, and its arithmetic acquits his conscience of everything except the first one",
+    "That Strato pushed him",
+    "That he expects to meet Caesar as a friend"
+   ],
+   "answer": 1,
+   "explain": "'Caesar, now be still: I kill’d not thee with half so good a will.' The last line of Brutus is a comparison of his two killings, and the comparison is his epitaph's first draft.",
+   "quote": "Caesar, now be still:",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "Why does Antony deliver the eulogy — 'This was the noblest Roman of them all' — over his enemy's body?",
+   "choices": [
+    "Antony is performing for Octavius",
+    "He has been bribed by Brutus's will",
+    "Because Antony can afford it, and because it is true in his accounting: the conspirators acted 'in envy of great Caesar' except Brutus, who acted 'in a general honest thought and common good to all.' The victor's generosity is also a verdict that acquits the cause by convicting the company — Antony's praise buries Brutus and indicts Cassius in one sentence",
+    "It is a Roman legal formula"
+   ],
+   "answer": 2,
+   "explain": "'This was the noblest Roman of them all.' The eulogy is the play's final act of interpretation — Antony, construing Brutus after his fashion, and for once the fashion is generous.",
+   "quote": "This was the noblest Roman of them all.",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "What does Antony's distinction — 'He only, in a general honest thought and common good to all, made one of them' — do to the conspiracy's memory?",
+   "choices": [
+    "It acquits Cassius too",
+    "It is sarcastic throughout",
+    "It blames Brutus most of all",
+    "It splits the assassination's legacy in two: Brutus is filed under honest thought, the rest under envy — the distinction is the history the victors will teach, and it is exactly the distinction Brutus spent his life trying to make legible. His enemy grants it, over his body, as a favour"
+   ],
+   "answer": 3,
+   "explain": "'He only, in a general honest thought and common good to all, made one of them.' The sentence is Brutus's acquittal, delivered by the prosecution.",
+   "quote": "He only, in a general honest thought",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "What does 'His life was gentle, and the elements so mix’d in him that Nature might stand up and say to all the world, This was a man, add to the eulogy?",
+   "choices": [
+    "The elements — the play's weather system of humours and storms — are called as character witnesses: in Brutus they were mixed in the proportion that makes a man, where Caesar's were a Colossus's and Cassius's a famine's. The praise is cosmological: Brutus is filed as nature's balanced work, by the man who loosed its dogs of war",
+    "It refers to Brutus's horoscope",
+    "Antony is quoting Caesar's opinion",
+    "It is a medical report"
+   ],
+   "answer": 0,
+   "explain": "'His life was gentle, and the elements so mix’d in him.' The eulogy's physics complete the play's: the elements that warred in Lear-like storms over Rome settle, in this sentence, into a man's proportions.",
+   "quote": "His life was gentle, and the elements So mix’d in him that Nature migh",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  },
+  {
+   "q": "Why does Octavius close the play — 'According to his virtue let us use him with all respect and rites of burial... let’s away, to part the glories of this happy day'?",
+   "choices": [
+    "Octavius is the play's secret hero",
+    "Because the future has the last word, and it is administrative: Octavius converts the tragedy into a funeral arrangement and a division of glories — the boy who corrected Antony in V.I now adjourns the play. The flatness is the point: empire succeeds tragedy, and its first act is scheduling",
+    "He is eager to leave for Rome's wars",
+    "He disliked Brutus least"
+   ],
+   "answer": 1,
+   "explain": "'According to his virtue let us use him with all respect and rites of burial.' The republic ends not with a howl but with arrangements — which is how republics end.",
+   "quote": "According to his virtue let us use him",
+   "anchor": "Act V, Scene V · Another part of the field",
+   "part": 17
+  }
+ ]
+}

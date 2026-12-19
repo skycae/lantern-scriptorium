@@ -1,0 +1,2211 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A cold platform, a nervous watch — something has been walking here.",
+  "1": "A new king, a hasty wedding, and one man still in mourning black.",
+  "2": "A father and brother hand out advice; Ophelia is told what to believe.",
+  "3": "Midnight again. Hamlet waits, and the cold air fills with doubt.",
+  "4": "The Ghost speaks. A murder, a command, and a burden Hamlet cannot put down.",
+  "5": "Polonius spies on his son; Ophelia reports a frightening visit.",
+  "6": "Old friends, a fishmonger, some players — and a plan to catch a king.",
+  "7": "A staged meeting, hidden listeners, and the most famous question ever asked.",
+  "8": "Hamlet directs the players — and the King rises from his seat.",
+  "9": "A king tries to pray; a prince decides not to strike.",
+  "10": "Behind the curtain: a cry, a thrust, and a mother's conscience woken too late.",
+  "11": "A body dragged away, and a king who finally says what he fears.",
+  "12": "Hamlet will not say where the body is — only riddles about dust and supper.",
+  "13": "Supper riddles, a hasty ship, and a king alone with his real orders.",
+  "14": "Fortinbras's army crosses for a worthless scrap of Poland — and Hamlet reads the lesson.",
+  "15": "Ophelia enters with flowers no one can see, singing of a dead father.",
+  "16": "A letter from the sea: pirates, mercy, and a prince returned.",
+  "17": "Two plots are laid in one room: a rigged duel, and a girl drowned in a brook.",
+  "18": "Two clowns dig a grave and argue law; a prince holds a jester's skull.",
+  "19": "A story told on the way to a fencing match; then the court drinks, fences, and falls."
+ },
+ "questions": [
+  {
+   "q": "Why is Francisco relieved when Barnardo comes to relieve him?",
+   "choices": [
+    "He has stood watch in bitter cold and darkness, tense at every sound, and is glad his watch is over",
+    "He has been ordered to arrest Barnardo for desertion",
+    "He is wounded and needs a surgeon",
+    "He wants to desert his post and flee Elsinore"
+   ],
+   "answer": 0,
+   "explain": "The scene opens mid-watch: Francisco is jumpy enough to challenge his own relief, and thanks Barnardo for coming 'most carefully upon your hour.'",
+   "quote": "Who's there?",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "Why has Marcellus brought Horatio onto the platform tonight?",
+   "choices": [
+    "So Horatio can take over the watch permanently",
+    "So that Horatio, a scholar, can see the Ghost himself and speak to it if it comes",
+    "So Horatio can report the Ghost to the King",
+    "So Horatio can perform an exorcism"
+   ],
+   "answer": 1,
+   "explain": "Marcellus says the thing has appeared twice; a scholar's witness will confirm their eyes and Horatio may be able to address it.",
+   "quote": "What, has this thing appear'd again to-night?",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "What does the Ghost look like, according to Horatio?",
+   "choices": [
+    "It looks like a pale, unarmed old man in mourning clothes",
+    "It resembles the Queen in her nightdress",
+    "It wears the very armour the old King wore when he fought Norway",
+    "It has no fixed shape, only a voice"
+   ],
+   "answer": 2,
+   "explain": "Horatio recognises the armour from the day old Hamlet defeated the King of Norway — a detail that makes the apparition ominous for Denmark.",
+   "quote": "Thus twice before, and jump at this dead hour",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "Why does the Ghost's appearance make Horatio think of war?",
+   "choices": [
+    "The Ghost carries a letter declaring war on Poland",
+    "The Ghost orders the watch to open fire on Norway's fleet",
+    "The Ghost is followed by an army of spirits",
+    "It is armed head to foot, and Denmark is frantically preparing ships and cannon for a threatened invasion"
+   ],
+   "answer": 3,
+   "explain": "An armed king stalking the watch, plus the nightly shipbuilding, points to young Fortinbras's threatened revenge.",
+   "quote": "With martial stalk hath he gone by our watch",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "Why does Horatio charge the Ghost to speak rather than simply watch it?",
+   "choices": [
+    "As a scholar he may compel or question a spirit; the watch believes it may reveal something important for the state",
+    "He hopes to sell the story to the court",
+    "He wants to frighten Marcellus and Barnardo",
+    "He believes the Ghost is a Norwegian spy in disguise"
+   ],
+   "answer": 0,
+   "explain": "Spirits were thought answerable to learned men; Horatio tries every possible reason — buried treasure, foreknowledge, a wrong to be righted.",
+   "quote": "Stay! speak, speak! I charge thee speak!",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "What stops Horatio's questioning of the Ghost?",
+   "choices": [
+    "The watch attacks it with their spears and it vanishes",
+    "The morning cock crows, and the Ghost starts and fades away like a guilty thing",
+    "The King arrives and orders it seized",
+    "It speaks one word and dissolves in fire"
+   ],
+   "answer": 1,
+   "explain": "At cockcrow the spirit fades — folklore held that spirits must return to their confines before daylight.",
+   "quote": "It is offended",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "What does Horatio decide to do once the Ghost has gone?",
+   "choices": [
+    "Keep it secret so as not to frighten the court",
+    "Report it to Claudius and ask for a reward",
+    "Tell young Hamlet what they have seen, since the Ghost may speak to his son",
+    "Follow the Ghost alone to learn its errand"
+   ],
+   "answer": 2,
+   "explain": "The Ghost resembles Hamlet's father; Horatio judges this duty falls to Hamlet, and the scene ends with that resolve.",
+   "quote": "See, it stalks away!",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "What mood does the opening scene establish for the whole play?",
+   "choices": [
+    "Festive relief that the old king's wars are over",
+    "Calm confidence in the new king's rule",
+    "Comic confusion among drunken guards",
+    "Unease and watchfulness: a kingdom on guard, where something unnatural is already abroad"
+   ],
+   "answer": 3,
+   "explain": "Short frightened questions, darkness, cold, and an armed ghost set the tone of suspicion that governs Elsinore.",
+   "quote": "Who's there?",
+   "anchor": "Act I, Scene I · Elsinore. A platform before the Castle",
+   "part": 0
+  },
+  {
+   "q": "Why does Claudius open by speaking of grief and joy together?",
+   "choices": [
+    "He is justifying his marriage to his brother's widow as a balanced act of state, mourning and celebration at once",
+    "He is announcing that mourning is now forbidden by law",
+    "He is apologising for cancelling the funeral",
+    "He is proposing a toast to Fortinbras"
+   ],
+   "answer": 0,
+   "explain": "Claudius presents the marriage as politic wisdom — 'with mirth in funeral and with dirge in marriage' — smoothing over its haste.",
+   "quote": "A little more than kin, and less than kind",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "How does Claudius deal with the threat from young Fortinbras?",
+   "choices": [
+    "He declares war on Norway at once",
+    "He sends ambassadors to the King of Norway, Fortinbras's uncle, asking him to restrain his nephew",
+    "He offers Fortinbras the Danish crown",
+    "He hires Laertes to assassinate Fortinbras"
+   ],
+   "answer": 1,
+   "explain": "Claudius's first act of statecraft is diplomatic: a letter to the bedridden old Norway, who does not know of his nephew's levies.",
+   "quote": "A little more than kin, and less than kind",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "Why is Laertes allowed to return to France while Hamlet is asked to stay?",
+   "choices": [
+    "Laertes has bribed the King with gold",
+    "Hamlet is being punished for a crime",
+    "Laertes's request is a private wish easily granted; Hamlet is heir to the throne and Claudius wants him kept at court, under his eye",
+    "Laertes is needed as ambassador to Norway"
+   ],
+   "answer": 2,
+   "explain": "Claudius calls Hamlet 'the joy' of his eye and begs him not to return to Wittenberg — keeping the prince close is both affection's show and policy.",
+   "quote": "A little more than kin, and less than kind",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "What does Hamlet's first soliloquy reveal about why he is grieving?",
+   "choices": [
+    "He has been passed over for the throne in an election",
+    "He has been forbidden to marry Ophelia",
+    "He believes his father died of a fever he caught at war",
+    "Not only his father's death, but his mother's marriage to Claudius within a month of the funeral"
+   ],
+   "answer": 3,
+   "explain": "The wound is Gertrude's speed: the funeral meats served the wedding. His grief is disgust as much as sorrow.",
+   "quote": "Did coldly furnish forth the marriage tables",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "What does Hamlet mean by calling woman 'frailty'?",
+   "choices": [
+    "He is generalising his mother's weakness — remarrying so soon — into a verdict on all women",
+    "He is quoting a law that bars women from inheriting",
+    "He is praising Gertrude's strength in grief",
+    "He is speaking of Ophelia's illness"
+   ],
+   "answer": 0,
+   "explain": "One woman's haste becomes, in his bitterness, a universal law; this poisoning of his view of women drives his later cruelty to Ophelia.",
+   "quote": "Frailty, thy name is woman!",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Hamlet say he must hold his tongue at the end of the soliloquy?",
+   "choices": [
+    "He has taken a vow of silence for Lent",
+    "He has no proof and no power; speaking treason against the new King and Queen would destroy him",
+    "He has lost his voice from weeping",
+    "He promised Polonius he would say nothing"
+   ],
+   "answer": 1,
+   "explain": "His feelings are explosive but unspeakable at court — the pressure that will later burst out as 'madness.'",
+   "quote": "Frailty, thy name is woman!",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "Why do Horatio's first words to Hamlet matter — what has he come to Elsinore for?",
+   "choices": [
+    "To take a post as tutor to the prince",
+    "To ask Hamlet for money for his studies",
+    "Officially for the old king's funeral; in fact, after seeing the Ghost, to tell Hamlet of it",
+    "To enlist in the army against Fortinbras"
+   ],
+   "answer": 2,
+   "explain": "Hamlet teases him — it was the wedding, not the funeral, that brought him so soon. Horatio's real errand changes everything.",
+   "quote": "Thrift, thrift, Horatio! The funeral bak'd meats",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "How does Hamlet react to the news of the Ghost before he has seen it?",
+   "choices": [
+    "He laughs it off as a drunken tale",
+    "He orders Horatio arrested for lying",
+    "He faints and must be carried out",
+    "With instant, intense suspicion — he asks rapid questions and resolves to watch that night"
+   ],
+   "answer": 3,
+   "explain": "His questions — armed? what colour? did it frown? — show a mind already prepared to believe the worst of the new reign.",
+   "quote": "Did coldly furnish forth the marriage tables",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Hamlet ask his friends to keep the Ghost secret for now?",
+   "choices": [
+    "He wants to see it himself before the court hears of it and the news can be managed or mocked",
+    "He plans to sell the story to the players",
+    "He fears the Ghost will vanish if spoken of",
+    "He wants to frighten Claudius at a feast first"
+   ],
+   "answer": 0,
+   "explain": "Secrecy gives him control of the revelation; he swears them to silence about the watch.",
+   "quote": "Did coldly furnish forth the marriage tables",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "What contrast does this scene set up between Claudius and Hamlet?",
+   "choices": [
+    "Claudius is a coward and Hamlet a soldier",
+    "Claudius performs public reason and balance; Hamlet feels private truth that cannot be performed",
+    "Claudius loves Gertrude and Hamlet hates her openly in public",
+    "Claudius is poor and Hamlet is rich"
+   ],
+   "answer": 1,
+   "explain": "The court scene is all show — and Hamlet's black clothes are the one honest thing in it, which is why Claudius lectures him about seeming.",
+   "quote": "A little more than kin, and less than kind",
+   "anchor": "Act I, Scene II · Elsinore. A room of state in the Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Laertes warn Ophelia against Hamlet's love?",
+   "choices": [
+    "Hamlet is already secretly married in Wittenberg",
+    "Hamlet has sworn an oath of celibacy",
+    "Hamlet, as prince, cannot choose for himself; his vows may be sincere now but his duty to the state will override them",
+    "Hamlet plans to become a monk"
+   ],
+   "answer": 2,
+   "explain": "Laertes's argument is about rank, not character: a prince's will 'is not his own,' so Ophelia must not stake her honour on it.",
+   "quote": "Do not believe his vows",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "Why does Polonius question Ophelia so closely after Laertes leaves?",
+   "choices": [
+    "He hopes to arrange their marriage at once",
+    "He is gathering material for a poem",
+    "He suspects her of stealing money",
+    "He wants to know exactly what has passed between her and Hamlet so he can manage it"
+   ],
+   "answer": 3,
+   "explain": "His interrogation treats her romance as a matter of household policy — and ends with him forbidding her to see Hamlet.",
+   "quote": "Do not believe his vows",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "What is the flavour of Polonius's famous advice to Laertes?",
+   "choices": [
+    "Worldly prudence: be reserved, avoid quarrels and debt, dress well but plainly, and above all be true to yourself",
+    "A call to reckless adventure and glory",
+    "Instructions to spy on the French court",
+    "A sermon on the vanity of all learning"
+   ],
+   "answer": 0,
+   "explain": "The speech is a handbook of cautious self-interest — sensible, and oddly hollow from a man who will spy on his own son.",
+   "quote": "Give thy thoughts no tongue",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "Why is 'neither a borrower nor a lender be' in the advice?",
+   "choices": [
+    "Because usury has just been outlawed in Denmark",
+    "Lending, Polonius says, loses both the money and the friend; borrowing dulls thrift",
+    "Because Laertes has already lost money at dice",
+    "Because the King has ordered nobles not to lend"
+   ],
+   "answer": 1,
+   "explain": "It is pure household economics — friendship and finance must never be mixed.",
+   "quote": "Neither a borrower nor a lender be",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "Why does Polonius call Ophelia's belief in Hamlet's vows foolish?",
+   "choices": [
+    "He has proof Hamlet loves someone else",
+    "He believes Hamlet is mad already",
+    "He claims Hamlet's tender words are mere snares — 'springes to catch woodcocks' — aimed at her virtue",
+    "He wants Ophelia to marry Fortinbras instead"
+   ],
+   "answer": 2,
+   "explain": "Polonius reduces the prince's courtship to a seducer's trick, and orders Ophelia to 'tender' herself more dearly.",
+   "quote": "Do not believe his vows",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "How does Ophelia respond to being forbidden Hamlet's company?",
+   "choices": [
+    "She vows to elope with Hamlet that night",
+    "She argues that her father is jealous",
+    "She laughs and refuses outright",
+    "She obeys: 'I shall obey, my lord' — her obedience will later be used as a tool against Hamlet"
+   ],
+   "answer": 3,
+   "explain": "Her submission is total, and it is this obedience that lets Polonius use her as bait in Act III.",
+   "quote": "Give thy thoughts no tongue",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "What irony hangs over Polonius's advice about honesty and reserve?",
+   "choices": [
+    "The speaker is a schemer who will shortly send a spy after Laertes and use his own daughter as a decoy",
+    "The advice was written by Claudius, not Polonius",
+    "Laertes ignores every word of it on stage",
+    "Ophelia wrote the speech for him"
+   ],
+   "answer": 0,
+   "explain": "'To thine own self be true' comes from a man whose whole method is indirection — the gap between his maxims and his practice defines him.",
+   "quote": "This above all,--to thine own self be true;",
+   "anchor": "Act I, Scene III · A room in Polonius's house",
+   "part": 2
+  },
+  {
+   "q": "Why does Hamlet explain the Danish custom of heavy drinking to Horatio?",
+   "choices": [
+    "To excuse his own drunkenness that night",
+    "The trumpet and cannon announce Claudius's carousing; Hamlet is ashamed that this custom makes Danes seem drunkards abroad",
+    "To warn Horatio that the King is coming",
+    "To explain why the Ghost appears at night"
+   ],
+   "answer": 1,
+   "explain": "The King's rouse, heard from the platform, prompts Hamlet's complaint that one defect can corrupt a whole reputation — a thought that applies to himself.",
+   "quote": "Angels and ministers of grace defend us!",
+   "anchor": "Act I, Scene IV · The platform",
+   "part": 3
+  },
+  {
+   "q": "What is Hamlet's first question to the Ghost, in effect?",
+   "choices": [
+    "Whether it brings news of Fortinbras's army",
+    "Whether it wants money for its funeral",
+    "Whether it is a spirit of health or a damned goblin — a blessing or a temptation",
+    "Whether it can foretell the next king"
+   ],
+   "answer": 2,
+   "explain": "His address is a catalogue of possibilities: air from heaven or blasts from hell. The doubt never fully leaves him.",
+   "quote": "Angels and ministers of grace defend us!",
+   "anchor": "Act I, Scene IV · The platform",
+   "part": 3
+  },
+  {
+   "q": "Why do Horatio and Marcellus try to hold Hamlet back from following the Ghost?",
+   "choices": [
+    "They believe the Ghost is a Norwegian trick",
+    "They want the reward for speaking to it themselves",
+    "They are under orders from Claudius to keep him indoors",
+    "They fear it may tempt him to madness or death — to the cliff's edge or a terrible form that robs him of reason"
+   ],
+   "answer": 3,
+   "explain": "Their fear is rational within the scene's world: a lone spirit beckoning a man apart is exactly how damnation was imagined to work.",
+   "quote": "Angels and ministers of grace defend us!",
+   "anchor": "Act I, Scene IV · The platform",
+   "part": 3
+  },
+  {
+   "q": "What does Marcellus's famous line actually conclude?",
+   "choices": [
+    "That the Ghost's walking signals deep corruption in Denmark itself — the state, not just the night, is disordered",
+    "That the guards should be given warmer clothes",
+    "That Denmark should declare war at once",
+    "That Hamlet has gone mad already"
+   ],
+   "answer": 0,
+   "explain": "'Something is rotten in the state of Denmark' turns a haunting into a diagnosis of the kingdom.",
+   "quote": "Something is rotten in the state of Denmark",
+   "anchor": "Act I, Scene IV · The platform",
+   "part": 3
+  },
+  {
+   "q": "Why does Hamlet insist on going with the Ghost despite the danger?",
+   "choices": [
+    "He believes the Ghost cannot harm a prince",
+    "He says his life is worth no more than a pin's fee, and his soul is immortal like the thing that calls him",
+    "He wants to prove his courage to the watch",
+    "He hopes the Ghost will lead him to treasure"
+   ],
+   "answer": 1,
+   "explain": "His recklessness is despair speaking: a man who has wished his flesh would melt does not value his safety.",
+   "quote": "Something is rotten in the state of Denmark",
+   "anchor": "Act I, Scene IV · The platform",
+   "part": 3
+  },
+  {
+   "q": "Why does Hamlet draw his sword on his own friends?",
+   "choices": [
+    "He mistakes them for the Ghost in the dark",
+    "He is already mad from the cold",
+    "They physically restrain him, and he threatens them to break free and follow the Ghost",
+    "He believes they are Claudius's spies"
+   ],
+   "answer": 2,
+   "explain": "The moment shows how the Ghost's summons overrides friendship and rank — he will 'make a ghost of him that lets me.'",
+   "quote": "Something is rotten in the state of Denmark",
+   "anchor": "Act I, Scene IV · The platform",
+   "part": 3
+  },
+  {
+   "q": "What does the Ghost reveal about the old king's death?",
+   "choices": [
+    "He died of a fever caught in Norway",
+    "He was killed in single combat by Fortinbras",
+    "He took his own life in despair",
+    "He was murdered — poison poured in his ear as he slept in his orchard — not stung by a serpent as officially told"
+   ],
+   "answer": 3,
+   "explain": "The serpent story was Claudius's cover; the Ghost names the real serpent: the brother who now wears the crown.",
+   "quote": "Revenge his foul and most unnatural murder",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "Why is the Ghost's murder 'most foul' beyond ordinary killing?",
+   "choices": [
+    "It combined fratricide, regicide, and cutting the king off unshriven — without confession or last rites",
+    "Because poison was imported from abroad",
+    "Because it happened on a holy day",
+    "Because the king was unarmed at the time"
+   ],
+   "answer": 0,
+   "explain": "The Ghost stresses the spiritual theft: killed 'unhouseled, disappointed, unaneled,' his sins unpurged — hence his own purgatorial suffering.",
+   "quote": "Murder most foul, as in the best it is",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "What limit does the Ghost place on Hamlet's revenge?",
+   "choices": [
+    "He must act within three days",
+    "However he pursues it, he must not contrive anything against his mother — leave her to heaven and her own conscience",
+    "He must use no weapon but a sword",
+    "He must spare Polonius at all costs"
+   ],
+   "answer": 1,
+   "explain": "The command splits Hamlet's task: Claudius is his, Gertrude is heaven's — a restraint he will strain against in the closet scene.",
+   "quote": "Revenge his foul and most unnatural murder",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does the Ghost hurry away at the end of his speech?",
+   "choices": [
+    "He hears Claudius approaching",
+    "He has forgotten the murderer's name",
+    "The morning is near — the glow-worm pales — and he must return to his prison-house of fire",
+    "He is afraid of Horatio's sword"
+   ],
+   "answer": 2,
+   "explain": "His parting charge is memory itself: 'Adieu, adieu! Hamlet, remember me.'",
+   "quote": "Adieu, adieu! Hamlet, remember me",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does Hamlet curse his mother and uncle in the same breath here?",
+   "choices": [
+    "Because Gertrude ordered the poisoning herself",
+    "Because Gertrude has just entered and mocked him",
+    "Because the Ghost ordered him to kill her too",
+    "The Ghost's tale confirms both the murder and the adultery that, to Hamlet, made Gertrude part of the crime's reward"
+   ],
+   "answer": 3,
+   "explain": "'O most pernicious woman! O villain, villain, smiling, damned villain!' — the two betrayals fuse in his mind.",
+   "quote": "O most pernicious woman!",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does Hamlet make his friends swear on his sword, and swear again and again?",
+   "choices": [
+    "The news is so dangerous that only a solemn, repeated oath can bind them to silence about the Ghost and what follows",
+    "He is testing whether the sword is magical",
+    "He wants them to join a conspiracy to kill Claudius that night",
+    "He is performing a knighting ceremony"
+   ],
+   "answer": 0,
+   "explain": "The Ghost's voice from under the stage cries 'Swear' — the oath seals the secret that will shape the rest of the play.",
+   "quote": "Adieu, adieu! Hamlet, remember me",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "What does Hamlet mean by his remark about philosophy to Horatio?",
+   "choices": [
+    "That philosophy should be banned from the university",
+    "The world contains more — ghosts, murders, providence — than Horatio's learned systems can explain",
+    "That Horatio is a poor scholar who must study more",
+    "That he himself no longer believes in ghosts"
+   ],
+   "answer": 1,
+   "explain": "'There are more things in heaven and earth, Horatio, than are dreamt of in your philosophy' rebukes tidy rationalism.",
+   "quote": "There are more things in heaven and earth, Horatio",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does Hamlet announce he will put on an 'antic disposition'?",
+   "choices": [
+    "He has genuinely lost his mind from the shock",
+    "He hopes Claudius will send him to Wittenberg",
+    "Feigning madness will let him observe, speak dangerously, and buy time while he tests the Ghost's story",
+    "He wants Ophelia to pity and marry him"
+   ],
+   "answer": 2,
+   "explain": "The decision, announced in this scene, creates the play's central ambiguity: how much of the later madness is feigned?",
+   "quote": "There are more things in heaven and earth, Horatio",
+   "anchor": "Act I, Scene V · A more remote part of the Castle",
+   "part": 4
+  },
+  {
+   "q": "Why does Polonius send Reynaldo to Paris?",
+   "choices": [
+    "To deliver Laertes's allowance and letters only",
+    "To challenge a man who insulted Laertes",
+    "To bring Laertes home for the coronation",
+    "To spy on Laertes — even to invent small faults for him — so that others' gossip will reveal the truth about his conduct"
+   ],
+   "answer": 3,
+   "explain": "The method is pure Polonius: 'by indirections find directions out' — bait of falsehood to catch the carp of truth.",
+   "quote": "By indirections find directions out",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "What does the Reynaldo errand show about Polonius as a father?",
+   "choices": [
+    "His love works through surveillance and manipulation; he trusts no one's report, not even his son's",
+    "He is too poor to visit Paris himself",
+    "He openly despises Laertes and wants him ruined",
+    "He is training Reynaldo as a diplomat"
+   ],
+   "answer": 0,
+   "explain": "The same man who preached 'to thine own self be true' governs his family by espionage.",
+   "quote": "Your bait of falsehood takes this carp of truth",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "What has Hamlet done that terrifies Ophelia in this scene?",
+   "choices": [
+    "He struck her father in the corridor",
+    "He came to her closet dishevelled, held her wrist, studied her face in silence, and left sighing without a word",
+    "He proposed marriage before witnesses",
+    "He threatened to kill himself in her room"
+   ],
+   "answer": 1,
+   "explain": "Her report is of a lover unhinged — or of a prince performing madness where it will certainly be reported to her father.",
+   "quote": "Lord Hamlet,--with his doublet all unbrac'd;",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "Why does Polonius instantly conclude Hamlet is mad for love?",
+   "choices": [
+    "He has read Hamlet's medical records",
+    "Hamlet has confessed his love to Polonius directly",
+    "It flatters his own earlier judgement — he forbade the match — and gives him a simple, presentable explanation to take to the King",
+    "Ophelia tells him Hamlet tried to elope"
+   ],
+   "answer": 2,
+   "explain": "Love-madness is the theory he will sell at court; the scene shows how quickly a courtier's guess hardens into policy.",
+   "quote": "This is the very ecstasy of love;",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "Why is Ophelia's obedience important to what happened?",
+   "choices": [
+    "She disobeyed and met Hamlet secretly every night",
+    "She burned all of Hamlet's letters unread",
+    "She told Claudius about the Ghost",
+    "Having obeyed her father and repelled Hamlet's letters and visits, she may have helped produce the very distraction Polonius now reports"
+   ],
+   "answer": 3,
+   "explain": "Polonius asks, 'Have you given him any hard words of late?' — her dutiful rejection is the hinge of his theory.",
+   "quote": "I did repel his letters and denied",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "What does Polonius decide to do with Ophelia's story?",
+   "choices": [
+    "Take it straight to the King — 'I will go seek the king' — turning a private fright into court business",
+    "Keep it secret to protect Ophelia's name",
+    "Write to Hamlet demanding an apology",
+    "Send Ophelia to a nunnery for safety"
+   ],
+   "answer": 0,
+   "explain": "His instinct is always to carry information upward; the love-madness theory now becomes the court's working diagnosis.",
+   "quote": "Come, go with me: I will go seek the king.",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "Why does Shakespeare show us Hamlet's 'madness' first through Ophelia's report rather than directly?",
+   "choices": [
+    "Because Hamlet does not appear again in the play",
+    "We see it as the court will see it — second-hand, interpreted, and already being fitted into other people's theories",
+    "Because the scene was too expensive to stage",
+    "Because Ophelia is the play's narrator"
+   ],
+   "answer": 1,
+   "explain": "The reported scene lets every character — and the audience — wonder how much is act and how much is real collapse.",
+   "quote": "Lord Hamlet,--with his doublet all unbrac'd;",
+   "anchor": "Act II, Scene I · A room in Polonius's house",
+   "part": 5
+  },
+  {
+   "q": "Why have Rosencrantz and Guildenstern come to Elsinore?",
+   "choices": [
+    "Claudius and Gertrude summoned them to spy out the cause of Hamlet's transformation and report back",
+    "They have come uninvited to surprise Hamlet for his birthday",
+    "They are fleeing a plague at Wittenberg",
+    "They have been hired as the court's new jesters"
+   ],
+   "answer": 0,
+   "explain": "The King admits they were sent for; Hamlet guesses it almost at once, which poisons the reunion.",
+   "quote": "brevity is the soul of wit",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Polonius's 'brevity is the soul of wit' speech undercut itself?",
+   "choices": [
+    "He delivers it in a single short sentence",
+    "He proclaims brevity while rambling endlessly around his point, trying the Queen's patience",
+    "He speaks it in Latin so no one understands",
+    "He forgets what he was going to say"
+   ],
+   "answer": 1,
+   "explain": "The joke is structural: the apostle of brevity cannot stop talking, and Gertrude begs for 'more matter, with less art.'",
+   "quote": "brevity is the soul of wit",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "What does Polonius produce as proof that Hamlet loves Ophelia?",
+   "choices": [
+    "A ring Hamlet gave her at Wittenberg",
+    "A confession signed by Hamlet's confessor",
+    "A love letter from Hamlet to Ophelia, which he reads aloud to the King and Queen",
+    "Ophelia's diary describing secret meetings"
+   ],
+   "answer": 2,
+   "explain": "The letter is his evidence for the love-madness theory he has already sold to the court.",
+   "quote": "brevity is the soul of wit",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Hamlet call Polonius a fishmonger?",
+   "choices": [
+    "He genuinely mistakes him for a tradesman in the dark",
+    "Polonius is carrying a basket of fish",
+    "He is quoting a line from the players' play",
+    "As part of his antic performance — and as a sly insult, since a fishmonger was slang for a pander who trades in flesh"
+   ],
+   "answer": 3,
+   "explain": "The insult lands because Polonius has in effect been marketing his daughter; Hamlet's 'madness' keeps telling truths.",
+   "quote": "Words, words, words",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "What is Hamlet reading when Polonius asks him?",
+   "choices": [
+    "A book of satire describing old men — which he turns, pointedly, into a description of Polonius himself",
+    "A treatise on fencing",
+    "His father's diary",
+    "A Danish prayer book"
+   ],
+   "answer": 0,
+   "explain": "'Words, words, words' evades the question; the book's portrait of age — grey beards, weak hams — is aimed at the old man beside him.",
+   "quote": "Words, words, words",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Hamlet tell Rosencrantz that Denmark is a prison?",
+   "choices": [
+    "Because Claudius has literally locked him in the castle",
+    "Because to a mind in his state the whole world has narrowed to confinement, ambition and suspicion",
+    "Because he has been sentenced for insulting Polonius",
+    "Because the court is under quarantine for plague"
+   ],
+   "answer": 1,
+   "explain": "'There is nothing either good or bad but thinking makes it so' — the prison is his condition, not the place.",
+   "quote": "for there is nothing either good",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "What does the 'What a piece of work is man' speech confess?",
+   "choices": [
+    "That Hamlet has converted to a new religion",
+    "That he despises learning and books",
+    "That Hamlet has lost all delight in man and the world, though he can still recite humanity's praises by rote",
+    "That he plans to become a monk"
+   ],
+   "answer": 2,
+   "explain": "The speech is a eulogy spoken by a man who can no longer feel what it says — the quintessence of dust.",
+   "quote": "What a piece of work is man!",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Hamlet claim he is only mad 'north-north-west'?",
+   "choices": [
+    "He is describing the direction of the Ghost's walks",
+    "He believes cold weather causes his fits",
+    "He is reciting a sailor's proverb about storms",
+    "He is warning Rosencrantz and Guildenstern that his madness is selective — when the wind is southerly he knows a hawk from a handsaw"
+   ],
+   "answer": 3,
+   "explain": "It is a confession hidden in a riddle: his madness has a method and an aim, and they are not its masters.",
+   "quote": "I am but mad north-north-west",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why is Hamlet so delighted by the players' arrival?",
+   "choices": [
+    "They give him both joy in his old passion for theatre and the instrument he needs — a play that can test the Ghost's story",
+    "He hopes to leave Denmark with their troupe",
+    "He wants them to perform at Ophelia's wedding",
+    "He plans to hire them to murder Claudius"
+   ],
+   "answer": 0,
+   "explain": "The players are the one honest company at court — and their art becomes his experiment.",
+   "quote": "What's Hecuba to him, or he to Hecuba",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "What shames Hamlet in the First Player's speech about Hecuba?",
+   "choices": [
+    "The actor mispronounces the Latin names",
+    "The actor weeps for a mythical queen he never knew, while Hamlet, with a real father murdered, has done nothing",
+    "The actor refuses to perform for a prince",
+    "The actor weeps because he has been paid too little"
+   ],
+   "answer": 1,
+   "explain": "'What's Hecuba to him, or he to Hecuba, that he should weep for her?' — feigned grief outacts real grief, and Hamlet calls himself a coward for it.",
+   "quote": "What's Hecuba to him, or he to Hecuba",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Hamlet distrust the Ghost enough to need the play at all?",
+   "choices": [
+    "Horatio has told him ghosts cannot speak truth",
+    "The Ghost contradicted itself about the murder weapon",
+    "The spirit may be the devil wearing his father's shape, exploiting his melancholy to damn him into murder",
+    "He fears the Ghost is Claudius in disguise"
+   ],
+   "answer": 2,
+   "explain": "This is the intellectual core of his delay: he will have 'grounds more relative than this' before he kills a king.",
+   "quote": "May be the devil: and the devil hath power",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "What exactly is Hamlet's plan at the end of this scene?",
+   "choices": [
+    "To poison the players' wine at supper",
+    "To flee to England with the troupe",
+    "To denounce Claudius in a public speech",
+    "To have the players perform a murder like his father's before Claudius, and watch whether the King betrays guilt"
+   ],
+   "answer": 3,
+   "explain": "'The play's the thing wherein I'll catch the conscience of the king' — theatre becomes a trap for truth.",
+   "quote": "Wherein I'll catch the conscience of the king",
+   "anchor": "Act II, Scene II · A room in the Castle",
+   "part": 6
+  },
+  {
+   "q": "Why is Ophelia placed in Hamlet's path with a prayer book?",
+   "choices": [
+    "Polonius and Claudius hide to spy on the meeting and test whether love is the cause of Hamlet's madness",
+    "She is genuinely on her way to chapel",
+    "Hamlet has demanded a private audience",
+    "Gertrude hopes the two will become engaged"
+   ],
+   "answer": 0,
+   "explain": "The book makes her look devoutly occupied while two men watch from hiding — devotion used as bait.",
+   "quote": "Get thee to a nunnery",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "What question opens Hamlet's soliloquy, and what is he really weighing?",
+   "choices": [
+    "Whether to kill Claudius that day or wait",
+    "'To be, or not to be' — whether to endure a painful life or end it, and what may come after death",
+    "Whether to marry Ophelia or leave Denmark",
+    "Whether the Ghost spoke truth or lies"
+   ],
+   "answer": 1,
+   "explain": "The speech generalises his crisis: suffering, action, and the fear that death may not be an ending at all.",
+   "quote": "To be, or not to be,--that is the question",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why, in the soliloquy, do people choose to bear life's evils rather than end them?",
+   "choices": [
+    "Because suicide is punished by confiscation of goods",
+    "Because life in Denmark is actually pleasant",
+    "Conscience — the dread of something after death, the undiscovered country — makes cowards of us all",
+    "Because the church has hidden all weapons"
+   ],
+   "answer": 2,
+   "explain": "'To die,--to sleep' tempts him until he remembers dreams may come; that thought 'puzzles the will.'",
+   "quote": "To die,--to sleep",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Hamlet suddenly turn on Ophelia with 'Get thee to a nunnery'?",
+   "choices": [
+    "He has just learned she is engaged to Laertes",
+    "She has insulted his father's memory",
+    "He wants her to become abbess of a convent he admires",
+    "He has likely guessed she is a decoy and that her father is listening; his disgust at women's falseness, fed by Gertrude, erupts at her"
+   ],
+   "answer": 3,
+   "explain": "Whether he knows of the spies or not, Ophelia becomes the target for everything he believes about women and seeming.",
+   "quote": "Get thee to a nunnery",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "What does Hamlet's 'I did love you once' followed by 'I loved you not' do to Ophelia?",
+   "choices": [
+    "It leaves her deceived and bewildered — 'I was the more deceived' — destroying her trust in his words entirely",
+    "It persuades her to marry him secretly",
+    "It convinces her he is only joking",
+    "It makes her angry enough to slap him"
+   ],
+   "answer": 0,
+   "explain": "The contradiction is the cruelty: she can no longer tell which Hamlet, if either, was true.",
+   "quote": "I did love you once",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "What does Ophelia's lament after Hamlet leaves reveal?",
+   "choices": [
+    "That she believes he never loved her at all",
+    "That she sees his madness as a noble mind overthrown — the courtier, soldier and scholar all ruined in one man",
+    "That she plans to tell Fortinbras of his weakness",
+    "That she blames herself for his condition"
+   ],
+   "answer": 1,
+   "explain": "'O, what a noble mind is here o'erthrown!' is the play's clearest statement of what has been lost in Hamlet.",
+   "quote": "O, what a noble mind is here o'erthrown!",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Claudius reject Polonius's love theory at the end of the scene?",
+   "choices": [
+    "Ophelia has confessed the whole plot to him",
+    "Hamlet has threatened Gertrude's life in his hearing",
+    "What he overheard was not love's madness; Hamlet's words, though lacking form, hid a brooding danger Claudius intends to remove to England",
+    "He believes Hamlet is possessed by an evil spirit"
+   ],
+   "answer": 2,
+   "explain": "'Madness in great ones must not unwatch'd go' — the spy scene convinces the King that Hamlet is a threat, not a lovesick boy.",
+   "quote": "Madness in great ones must not unwatch'd go",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "Why does Polonius still want one more test after this failure?",
+   "choices": [
+    "He wants to challenge Hamlet to a duel",
+    "He hopes to read Hamlet's private diary",
+    "He plans to send Ophelia to him again at midnight",
+    "He proposes hiding behind the arras in Gertrude's closet to hear Hamlet with his mother — the scheme that will kill him"
+   ],
+   "answer": 3,
+   "explain": "His faith in eavesdropping is fatal: the next hidden listener will be found by a sword through the curtain.",
+   "quote": "Madness in great ones must not unwatch'd go",
+   "anchor": "Act III, Scene I · A room in the Castle",
+   "part": 7
+  },
+  {
+   "q": "What acting advice does Hamlet give the players?",
+   "choices": [
+    "Speak naturally, suit the action to the word, and do not saw the air or overact to please the groundlings",
+    "Always shout the verse as loudly as possible",
+    "Improvise jokes whenever the crowd seems bored",
+    "Play every part as broadly as a clown"
+   ],
+   "answer": 0,
+   "explain": "His lecture is Shakespeare's own ars poetica: hold the mirror up to nature, neither overdone nor tame.",
+   "quote": "Speak the speech, I pray you",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Hamlet insist on inserting lines of his own into The Murder of Gonzago?",
+   "choices": [
+    "To show off his skill as a poet",
+    "To make the play mirror his father's murder as exactly as possible, so Claudius cannot miss the resemblance",
+    "To lengthen the play so the court stays late",
+    "To insult the leading actor, whom he dislikes"
+   ],
+   "answer": 1,
+   "explain": "He has written a speech of some dozen or sixteen lines to sharpen the trap.",
+   "quote": "suit the action to the word, the word to the action",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Hamlet behave so wildly during the performance — lying in Ophelia's lap, narrating the play aloud?",
+   "choices": [
+    "He is drunk on the court's wine",
+    "He is trying to ruin the players' performance",
+    "Partly his antic role, partly rising excitement: he is watching Claudius as much as the play, and cannot contain himself",
+    "He has genuinely forgotten where he is"
+   ],
+   "answer": 2,
+   "explain": "His commentary makes the dumb show and the poisoning impossible for Claudius to ignore — the trap is deliberately public.",
+   "quote": "The lady protests too much, methinks",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Gertrude's comment on the Player Queen reveal?",
+   "choices": [
+    "She believes the actress is speaking too quietly",
+    "She recognises the actor as an old friend",
+    "She objects to plays about Vienna",
+    "Watching a widow swear she will never remarry, Gertrude remarks that the lady protests too much — an unwitting self-judgement"
+   ],
+   "answer": 3,
+   "explain": "The Player Queen's vows of eternal widowhood are Gertrude's own broken vows, held up to her face.",
+   "quote": "The lady protests too much, methinks",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Claudius call for light and break up the performance?",
+   "choices": [
+    "The staged poisoning — a nephew pouring poison in a sleeping king's ear — tells him Hamlet knows, and he cannot sit through his own crime enacted",
+    "A candle has set fire to the hangings",
+    "He has received urgent news from Norway",
+    "He finds the play tedious and poorly acted"
+   ],
+   "answer": 0,
+   "explain": "'Give me some light:--away!' The experiment works: the King's blenching is the ground of proof Hamlet demanded.",
+   "quote": "Give me some light:--away!",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Hamlet conclude from the King's reaction?",
+   "choices": [
+    "That Claudius is innocent and the Ghost lied",
+    "That the Ghost spoke truth — he crows with triumph to Horatio, who watched the King too and confirms it",
+    "That Gertrude ordered the murder herself",
+    "That Polonius staged the whole reaction"
+   ],
+   "answer": 1,
+   "explain": "Two witnesses, one verdict: 'O good Horatio, I'll take the ghost's word for a thousand pound.'",
+   "quote": "Give me some light:--away!",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Hamlet refuse to go gently when summoned to his mother?",
+   "choices": [
+    "He plans to kill Gertrude as well as Claudius",
+    "He believes the summons is a trap by Polonius",
+    "He resolves to speak daggers to Gertrude but use none — to be cruel only in words, as the Ghost commanded",
+    "He wants to fetch his sword first"
+   ],
+   "answer": 2,
+   "explain": "He repeats the Ghost's limit to himself: let not the Neronian soul enter his breast — he will wound with speech only.",
+   "quote": "Give me some light:--away!",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "What does Hamlet's teasing of Rosencrantz with the recorder prove?",
+   "choices": [
+    "That Hamlet is a skilled musician",
+    "That Rosencrantz has lied about his lessons",
+    "That the court orchestra has been dismissed",
+    "That he knows they are instruments played by the King — and that he, unlike a pipe, cannot be played by them"
+   ],
+   "answer": 3,
+   "explain": "'You would play upon me... do you think I am easier to be played on than a pipe?' The metaphor exposes the whole spying friendship.",
+   "quote": "Give me some light:--away!",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Hamlet mock Polonius about the shapes of clouds in this scene?",
+   "choices": [
+    "To show the old man will agree with anything a prince says — camel, weasel, whale — exposing his courtier's pliability",
+    "To teach Polonius natural philosophy",
+    "Because he genuinely cannot see the sky",
+    "To test whether Polonius is deaf"
+   ],
+   "answer": 0,
+   "explain": "Polonius assents to every shape in turn; the comedy underlines why his 'wisdom' is worthless.",
+   "quote": "Give me some light:--away!",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "What is dramatically ironic about Hamlet's triumph at the play's success?",
+   "choices": [
+    "The players are arrested before they can leave",
+    "He has his proof at last — and within the hour will kill the wrong man and set his own destruction in motion",
+    "Claudius has already left for England",
+    "Horatio denies seeing anything"
+   ],
+   "answer": 1,
+   "explain": "Certainty does not bring control; the mousetrap catches the King but springs the rest of the tragedy.",
+   "quote": "Give me some light:--away!",
+   "anchor": "Act III, Scene II · A hall in the Castle",
+   "part": 8
+  },
+  {
+   "q": "Why does Claudius send Rosencrantz and Guildenstern to England with Hamlet?",
+   "choices": [
+    "To reward Hamlet with an embassy",
+    "To let Hamlet finish his studies abroad",
+    "He now fears Hamlet openly and is removing him — with sealed orders that will in fact demand Hamlet's death",
+    "To separate Hamlet from the players"
+   ],
+   "answer": 2,
+   "explain": "What the court hears as a diplomatic errand is an execution dressed as one.",
+   "quote": "O, my offence is rank, it smells to heaven",
+   "anchor": "Act III, Scene III · A room in the Castle",
+   "part": 9
+  },
+  {
+   "q": "What does Claudius confess in his soliloquy?",
+   "choices": [
+    "That he plans to murder Gertrude next",
+    "That he doubts whether he loves the Queen",
+    "That he forged the old king's will",
+    "That he murdered his brother, knows the guilt clings to him, and cannot truly repent while he keeps the crown and queen he gained by it"
+   ],
+   "answer": 3,
+   "explain": "'O, my offence is rank, it smells to heaven' — he names the primal eldest curse, a brother's murder, upon himself.",
+   "quote": "O, my offence is rank, it smells to heaven",
+   "anchor": "Act III, Scene III · A room in the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why can't Claudius pray, though he kneels and tries?",
+   "choices": [
+    "Repentance requires surrendering the profit of the sin; he would keep crown, ambition and queen, so his words fly up while his thoughts remain below",
+    "Because Hamlet is watching him from the doorway",
+    "Because he has forgotten the words of prayer",
+    "Because a thunderstorm interrupts the service"
+   ],
+   "answer": 0,
+   "explain": "His own diagnosis is exact: 'Words without thoughts never to heaven go.'",
+   "quote": "My words fly up, my thoughts remain below",
+   "anchor": "Act III, Scene III · A room in the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why does Hamlet not kill Claudius when he finds him kneeling?",
+   "choices": [
+    "He loses his nerve at the sight of the King unarmed",
+    "He believes Claudius is praying, so killing him now would send his soul to heaven — a reward, not revenge; he wants him damned instead",
+    "His sword sticks in its scabbard",
+    "He hears Gertrude approaching and hides"
+   ],
+   "answer": 1,
+   "explain": "'Now might I do it pat, now he is praying; and now I'll do't;--and so he goes to heaven' — the reasoning is as terrible as it is logical to him.",
+   "quote": "Now might I do it pat, now he is praying",
+   "anchor": "Act III, Scene III · A room in the Castle",
+   "part": 9
+  },
+  {
+   "q": "What is the cruel irony of Hamlet's decision to spare Claudius?",
+   "choices": [
+    "Claudius has already taken poison and will die anyway",
+    "Claudius was in fact Hamlet's real father",
+    "Claudius is not actually repenting at all — his prayer is empty — so Hamlet spares him on a false premise and loses his cleanest chance",
+    "The Ghost appears and forbids the blow"
+   ],
+   "answer": 2,
+   "explain": "The audience knows what Hamlet cannot: the kneeling king's heart is untouched. Delay here costs every life in Act V.",
+   "quote": "Words without thoughts never to heaven go",
+   "anchor": "Act III, Scene III · A room in the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why is this scene the hinge of the play's argument about revenge?",
+   "choices": [
+    "It proves revenge is always rewarded by heaven",
+    "It shows Claudius repenting sincerely at last",
+    "It reveals the Ghost ordered Claudius's damnation",
+    "It shows revenge corrupting the revenger: Hamlet no longer wants justice but the damnation of his enemy's soul"
+   ],
+   "answer": 3,
+   "explain": "Wanting more than death — wanting hell for Claudius — Hamlet crosses from avenger into something darker, and the delay deepens.",
+   "quote": "and so he goes to heaven",
+   "anchor": "Act III, Scene III · A room in the Castle",
+   "part": 9
+  },
+  {
+   "q": "Why has Polonius hidden behind the arras in Gertrude's room?",
+   "choices": [
+    "To overhear Hamlet's interview with his mother and report the prince's true state to the King",
+    "To steal the Queen's jewels",
+    "To escape from Claudius's anger",
+    "To surprise Gertrude with a gift"
+   ],
+   "answer": 0,
+   "explain": "It is his last act of eavesdropping — the method that has governed his career, practised once too often.",
+   "quote": "How now? a rat?",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Hamlet stab through the curtain?",
+   "choices": [
+    "He knows it is Polonius and wants him dead",
+    "Hearing a voice cry out, he assumes it is Claudius spying on him and strikes in a flash of the resolve he suppressed in the prayer scene",
+    "He is aiming at a real rat behind the hangings",
+    "Gertrude tells him to strike"
+   ],
+   "answer": 1,
+   "explain": "'How now? a rat?' — the irony is bitter: the blow he withheld from the praying king falls on the wrong man.",
+   "quote": "How now? a rat?",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "What does Hamlet say over Polonius's body that shows his state of mind?",
+   "choices": [
+    "He begs Polonius's ghost for forgiveness at once",
+    "He hides the body and denies everything",
+    "'Thou wretched, rash, intruding fool, farewell!' — he is more annoyed than horrified, calling the killing a lesson in meddling",
+    "He sends immediately for a priest"
+   ],
+   "answer": 2,
+   "explain": "His coldness — 'I took thee for thy better' — marks how far the antic disposition and the man have merged.",
+   "quote": "Thou wretched, rash, intruding fool, farewell!",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "Why does Hamlet force Gertrude to look at the two portraits?",
+   "choices": [
+    "To ask her which portrait she prefers for the hall",
+    "To prove Claudius has been stealing paintings",
+    "To show her the Ghost's likeness",
+    "To make her see the contrast between his father's godlike dignity and Claudius, 'a king of shreds and patches,' and so wake her conscience"
+   ],
+   "answer": 3,
+   "explain": "The comparison is his sermon: Hyperion against a satyr, a mountain against a moor — her choice becomes unbearable to her.",
+   "quote": "A king of shreds and patches",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "What does Gertrude's cry — 'Thou turn'st mine eyes into my very soul' — tell us?",
+   "choices": [
+    "Hamlet's words have worked: she sees the black and grained spots of her guilt for the first time",
+    "She has gone blind from weeping",
+    "She believes Hamlet has bewitched her",
+    "She is pretending to agree so he will leave"
+   ],
+   "answer": 0,
+   "explain": "For all his violence of speech, this is the scene where his mission to his mother, as the Ghost limited it, actually succeeds.",
+   "quote": "A king of shreds and patches",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "Why can Gertrude not see the Ghost when it appears in this scene?",
+   "choices": [
+    "The Ghost is hiding behind the arras",
+    "The Ghost is visible only to Hamlet now — whether because it comes for his eyes alone or because her guilt cannot perceive it, the effect is to make her think him mad",
+    "Gertrude has closed her eyes in prayer",
+    "The room is too dark for her to see"
+   ],
+   "answer": 1,
+   "explain": "She sees 'nothing at all; yet all that is I see' — the scene's most frightening evidence, to her, of his madness.",
+   "quote": "A king of shreds and patches",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "What charge does the Ghost give Hamlet in this scene?",
+   "choices": [
+    "To kill Gertrude before she betrays him",
+    "To flee Denmark that night",
+    "To step between Gertrude and her fighting soul, and to sharpen Hamlet's almost blunted purpose — not to harm her",
+    "To confess the murder to Claudius"
+   ],
+   "answer": 2,
+   "explain": "The Ghost returns as a reminder of limits and purpose: 'This visitation is but to whet thy almost blunted appetite.'",
+   "quote": "A king of shreds and patches",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "What does Hamlet ask Gertrude to do as the price of his mercy?",
+   "choices": [
+    "Marry Fortinbras's uncle at once",
+    "Poison Claudius at supper",
+    "Leave Denmark for a convent",
+    "Repent, avoid Claudius's bed, and keep Hamlet's secret that he is not truly mad — 'essentially not in madness, but mad in craft'"
+   ],
+   "answer": 3,
+   "explain": "He gives her a path back — confession and abstinence — and entrusts her with the truth about his feigned madness.",
+   "quote": "Mother, you have my father much offended",
+   "anchor": "Act III, Scene IV · Another room in the castle",
+   "part": 10
+  },
+  {
+   "q": "What does Gertrude report to Claudius about the closet scene?",
+   "choices": [
+    "That Hamlet, in a brainish apprehension, killed Polonius behind the arras — she protects Hamlet by presenting it as pure madness",
+    "That Hamlet confessed to murdering his father",
+    "That the Ghost ordered Polonius's death",
+    "That she herself struck the blow"
+   ],
+   "answer": 0,
+   "explain": "Her report keeps faith with Hamlet's charge: she describes the act but not his sanity or his accusations.",
+   "quote": "Mad as the sea and wind",
+   "anchor": "Act IV, Scene I · A room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Claudius say 'It had been so with us, had we been there'?",
+   "choices": [
+    "He wishes he had witnessed the interview",
+    "He realises the blow through the curtain was meant, in effect, for a king — he might have been the man behind the arras",
+    "He believes Polonius died in his service nobly",
+    "He is planning his own hiding place"
+   ],
+   "answer": 1,
+   "explain": "The line is Claudius understanding his danger precisely: Hamlet's violence has now drawn blood, and his own is the intended kind.",
+   "quote": "It had been so with us, had we been there",
+   "anchor": "Act IV, Scene I · A room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why must Claudius handle Hamlet's crime diplomatically rather than punish it openly?",
+   "choices": [
+    "Danish law forbids trying a prince",
+    "Gertrude threatens to leave him if he acts",
+    "Hamlet is loved by the general multitude, and Claudius's own position is too new and guilty to risk a public reckoning",
+    "Fortinbras has demanded Hamlet's release"
+   ],
+   "answer": 2,
+   "explain": "He compares it to a disease to be cured in secret — hence the sudden urgency of the England voyage.",
+   "quote": "Mad as the sea and wind",
+   "anchor": "Act IV, Scene I · A room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "What does Claudius order Rosencrantz and Guildenstern to do in this scene?",
+   "choices": [
+    "Arrest Gertrude for questioning",
+    "Search the castle for the Ghost",
+    "Sail to Norway with gifts",
+    "Find Hamlet and bring Polonius's body into the chapel"
+   ],
+   "answer": 3,
+   "explain": "Even the corpse becomes an errand of state management — the body must be found before rumour finds it.",
+   "quote": "Mad as the sea and wind",
+   "anchor": "Act IV, Scene I · A room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Gertrude describe Hamlet as 'mad as the sea and wind'?",
+   "choices": [
+    "She is performing the madness story for Claudius, giving her son the only protection she can: the plea of insanity",
+    "She truly believes a storm has addled him",
+    "She is quoting a letter from Ophelia",
+    "She wants Claudius to send Hamlet to Wittenberg"
+   ],
+   "answer": 0,
+   "explain": "The simile does double duty — it reports his wildness and argues he cannot be held responsible for it.",
+   "quote": "Mad as the sea and wind",
+   "anchor": "Act IV, Scene I · A room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "What decision does this short scene force on Claudius?",
+   "choices": [
+    "To abdicate in favour of Hamlet",
+    "To ship Hamlet to England immediately — the removal he had planned becomes an emergency",
+    "To confess his crime to the court",
+    "To marry Gertrude again in public"
+   ],
+   "answer": 1,
+   "explain": "Polonius's death removes the last delay: Hamlet must be out of Denmark before the story spreads.",
+   "quote": "It had been so with us, had we been there",
+   "anchor": "Act IV, Scene I · A room in the Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Hamlet refuse to tell Rosencrantz and Guildenstern where Polonius's body is?",
+   "choices": [
+    "He has forgotten where he dragged it",
+    "He fears the Ghost will be angry",
+    "He despises them as sponges of the King who soak up royal favour and information, and will not be wrung out by them",
+    "He is waiting for Gertrude's permission"
+   ],
+   "answer": 2,
+   "explain": "The sponge metaphor is his contempt made exact: they absorb the King's rewards and are squeezed when he needs what they have gathered.",
+   "quote": "Hide fox, and all after",
+   "anchor": "Act IV, Scene II · Another room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "What game does Hamlet's 'Hide fox, and all after' evoke, and why does he end with it?",
+   "choices": [
+    "A Danish funeral rite for counsellors",
+    "A card game played at court",
+    "A hunting cry used for real foxes",
+    "A children's chasing game — he runs off inviting pursuit, turning a manhunt for a murderer into mocking play"
+   ],
+   "answer": 3,
+   "explain": "The antic performance is at its most reckless here: a prince who has just killed a counsellor plays tag with his pursuers.",
+   "quote": "Hide fox, and all after",
+   "anchor": "Act IV, Scene II · Another room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why is Hamlet's refusal to answer 'compounded' with the King significant?",
+   "choices": [
+    "He will not be interrogated by inferiors; he demands to face Claudius himself, keeping rank even in disgrace",
+    "He is saving his confession for a priest",
+    "He wants Claudius to come to the chapel",
+    "He hopes to escape during the transfer"
+   ],
+   "answer": 0,
+   "explain": "'Compounded' means dealt with — he insists the matter is between princes, not errand-boys.",
+   "quote": "Hide fox, and all after",
+   "anchor": "Act IV, Scene II · Another room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "What does this scene show about Rosencrantz and Guildenstern's position?",
+   "choices": [
+    "They are secretly loyal to Hamlet against Claudius",
+    "They are now openly the King's instruments, sent to extract information, and Hamlet treats them as enemies",
+    "They have resigned from the King's service",
+    "They are unaware Hamlet has killed anyone"
+   ],
+   "answer": 1,
+   "explain": "The schoolfellows' errand has curdled: what began as a friendly visit is now a police errand, and both sides know it.",
+   "quote": "Hide fox, and all after",
+   "anchor": "Act IV, Scene II · Another room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Why does Hamlet call himself a coward in earlier scenes but play games here?",
+   "choices": [
+    "He has been drinking since the funeral",
+    "He believes Polonius's death fulfils the revenge",
+    "His recklessness after the killing is the release of long-suppressed action — having finally struck, he is giddy rather than careful",
+    "He thinks Claudius has already fled"
+   ],
+   "answer": 2,
+   "explain": "The mood swing is the point: action, even wrong action, intoxicates a man who has lived in thought.",
+   "quote": "Hide fox, and all after",
+   "anchor": "Act IV, Scene II · Another room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "Where has Hamlet actually put Polonius's body?",
+   "choices": [
+    "In the chapel, under the altar",
+    "In the castle moat",
+    "In Ophelia's chamber",
+    "He has dragged it into the lobby adjoining his mother's room — 'safely stowed' but not, as he jokes, where searchers will easily find it"
+   ],
+   "answer": 3,
+   "explain": "'Safely stowed' is all he will say — the body is near, and the joke is on the searchers' noses.",
+   "quote": "Safely stowed",
+   "anchor": "Act IV, Scene II · Another room in the Castle",
+   "part": 12
+  },
+  {
+   "q": "What does Hamlet mean by saying Polonius is 'at supper'?",
+   "choices": [
+    "That worms are supping on him — a king's body and a beggar's end in the same diet of worms",
+    "That Polonius's ghost dines with the court",
+    "That the body has been laid out for a funeral feast",
+    "That Polonius is hiding and eating in the kitchens"
+   ],
+   "answer": 0,
+   "explain": "'Not where he eats, but where he is eaten' — the jest levels king and beggar into food for the same company.",
+   "quote": "Not where he eats, but where he is eaten",
+   "anchor": "Act IV, Scene III · Another room in the Castle",
+   "part": 13
+  },
+  {
+   "q": "Why is the worm speech more than a jest?",
+   "choices": [
+    "It is a coded message to Horatio about poison",
+    "It is Hamlet's philosophy of death in miniature: all greatness, even a king's, passes through the guts of a beggar via worm and fish",
+    "It quotes the gravediggers' guild rules",
+    "It describes the court's actual menu"
+   ],
+   "answer": 1,
+   "explain": "'A man may fish with the worm that hath eat of a king' — majesty reduced to bait is his answer to Claudius's power.",
+   "quote": "A man may fish with the worm that hath eat of a king",
+   "anchor": "Act IV, Scene III · Another room in the Castle",
+   "part": 13
+  },
+  {
+   "q": "Why does Claudius pretend the England voyage is for Hamlet's safety and health?",
+   "choices": [
+    "He genuinely hopes sea air will cure Hamlet",
+    "Gertrude has begged him to spare the prince",
+    "He must hide the execution order from the court and from Hamlet; concern is the only cover that will get the prince aboard quietly",
+    "The English king has requested Hamlet's visit"
+   ],
+   "answer": 2,
+   "explain": "The tenderness of the send-off — 'dear Hamlet' — is performed for the witnesses; the sealed letters carry the truth.",
+   "quote": "Not where he eats, but where he is eaten",
+   "anchor": "Act IV, Scene III · Another room in the Castle",
+   "part": 13
+  },
+  {
+   "q": "What does Claudius reveal when he is alone at the end of the scene?",
+   "choices": [
+    "That he intends to follow Hamlet and kill him personally",
+    "That he has repented and will recall the ship",
+    "That Gertrude wrote the death warrant",
+    "That England owes Denmark tribute and obedience, and his letters order Hamlet's immediate execution — 'do it, England'"
+   ],
+   "answer": 3,
+   "explain": "Alone, the diplomacy drops: England is his 'good' tool, bound by old scars and tribute to do the deed.",
+   "quote": "Not where he eats, but where he is eaten",
+   "anchor": "Act IV, Scene III · Another room in the Castle",
+   "part": 13
+  },
+  {
+   "q": "Why does Hamlet go aboard so willingly, even cheerfully?",
+   "choices": [
+    "He suspects nothing fatal, trusts the voyage as escape from Elsinore, and perhaps welcomes action over thought",
+    "He knows about the pirates in advance",
+    "He plans to swim back to Denmark",
+    "He believes Claudius has forgiven him"
+   ],
+   "answer": 0,
+   "explain": "His brisk farewells — and his earlier willingness to be sent — show how completely the trap is hidden from him.",
+   "quote": "At supper",
+   "anchor": "Act IV, Scene III · Another room in the Castle",
+   "part": 13
+  },
+  {
+   "q": "What is Claudius's stated fear if Hamlet remains at large?",
+   "choices": [
+    "That Hamlet will convert the court to his religion",
+    "That Hamlet's madness, left free, threatens every heart — in truth, that a sane and popular prince who knows too much threatens Claudius himself",
+    "That Hamlet will marry Ophelia without consent",
+    "That Fortinbras will recruit Hamlet"
+   ],
+   "answer": 1,
+   "explain": "The public reason (a madman is dangerous) and the private one (a witness is dangerous) are spoken in the same breath to different audiences.",
+   "quote": "At supper",
+   "anchor": "Act IV, Scene III · Another room in the Castle",
+   "part": 13
+  },
+  {
+   "q": "Why is Fortinbras marching an army across Denmark?",
+   "choices": [
+    "To invade Denmark and seize the crown",
+    "To escort the Norwegian king home",
+    "To attack a small patch of Polish ground that has no profit in it but the name — a fight for honour over almost nothing",
+    "To arrest Hamlet at the coast"
+   ],
+   "answer": 2,
+   "explain": "The Captain admits the ground is worth less than the cost of farming it; the expedition is pure point of honour.",
+   "quote": "Rightly to be great",
+   "anchor": "Act IV, Scene IV · A plain in Denmark",
+   "part": 14
+  },
+  {
+   "q": "Why does Hamlet ask the Captain so many questions about the expedition?",
+   "choices": [
+    "He hopes to join the army as a soldier",
+    "He is gathering intelligence for Claudius",
+    "He suspects the army is a Danish illusion",
+    "He is measuring his own inaction against these men who will risk death for a straw while he, with a father's murder to avenge, does nothing"
+   ],
+   "answer": 3,
+   "explain": "'How all occasions do inform against me, and spur my dull revenge!' — even strangers' quarrels become his accusers.",
+   "quote": "How all occasions do inform against me",
+   "anchor": "Act IV, Scene IV · A plain in Denmark",
+   "part": 14
+  },
+  {
+   "q": "What does Hamlet conclude about what makes a man truly great?",
+   "choices": [
+    "Greatness is not standing still for great argument, but finding quarrel in a straw when honour is at stake",
+    "Greatness is inherited and cannot be earned",
+    "Greatness consists in avoiding all violence",
+    "Greatness means amassing land and treasure"
+   ],
+   "answer": 0,
+   "explain": "'Rightly to be great is not to stir without great argument, but greatly to find quarrel in a straw when honour's at the stake.'",
+   "quote": "Rightly to be great",
+   "anchor": "Act IV, Scene IV · A plain in Denmark",
+   "part": 14
+  },
+  {
+   "q": "Why does the soliloquy end with 'My thoughts be bloody, or be nothing worth'?",
+   "choices": [
+    "He is vowing to kill the Captain",
+    "Hamlet resolves, yet again, that from now on only violent action will count — thought alone has proved worthless to him",
+    "He is renouncing the revenge forever",
+    "He is promising to write a tragedy"
+   ],
+   "answer": 1,
+   "explain": "It is the last of his great self-reproaches — and characteristically, the play will still make him wait for his moment.",
+   "quote": "My thoughts be bloody, or be nothing worth",
+   "anchor": "Act IV, Scene IV · A plain in Denmark",
+   "part": 14
+  },
+  {
+   "q": "What contrast does Fortinbras provide to Hamlet in this scene?",
+   "choices": [
+    "Fortinbras is a coward who sends others to die",
+    "Fortinbras has no cause at all, not even honour",
+    "Fortinbras acts decisively for a fiction of honour; Hamlet delays over a real and righteous cause — the foil is deliberate",
+    "Fortinbras is Hamlet's secret ally"
+   ],
+   "answer": 2,
+   "explain": "The prince who will end the play on Denmark's throne first appears as Hamlet's opposite: all action, little reflection.",
+   "quote": "How all occasions do inform against me",
+   "anchor": "Act IV, Scene IV · A plain in Denmark",
+   "part": 14
+  },
+  {
+   "q": "Why does Hamlet call human reason into question in this soliloquy?",
+   "choices": [
+    "He believes reason should be abolished by law",
+    "He has decided books are useless",
+    "He thinks the Captain is cleverer than any scholar",
+    "Man was given godlike reason not to 'fust in us unused' — his own unused reason, spent in delay, shames him"
+   ],
+   "answer": 3,
+   "explain": "The speech turns his education against himself: capability that is never exercised is indistinguishable from bestial oblivion.",
+   "quote": "My thoughts be bloody, or be nothing worth",
+   "anchor": "Act IV, Scene IV · A plain in Denmark",
+   "part": 14
+  },
+  {
+   "q": "Why has Ophelia gone mad?",
+   "choices": [
+    "Her father's violent death — and burial in secrecy, without rites — on top of Hamlet's rejection and departure, has broken her mind",
+    "She has been poisoned by Claudius",
+    "She is pretending, as Hamlet pretended",
+    "She has fallen and struck her head"
+   ],
+   "answer": 0,
+   "explain": "Her madness is the real thing set against Hamlet's feigned one: grief without a role to play in it.",
+   "quote": "There's rosemary, that's for remembrance",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "What do Ophelia's flowers mean as she hands them out?",
+   "choices": [
+    "They are ingredients for a poison she is brewing",
+    "Each is an emblem: rosemary for remembrance, fennel and columbines for flattery and ingratitude, rue for sorrow and repentance",
+    "They are a coded map to Polonius's grave",
+    "They are simply the court's garden flowers, without meaning"
+   ],
+   "answer": 1,
+   "explain": "The distribution is a judgement scene in disguise — she gives each hearer the flower their conduct has earned.",
+   "quote": "There's fennel for you, and columbines",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Ophelia say she would give violets but they withered?",
+   "choices": [
+    "The garden has run out of violets this season",
+    "Claudius has forbidden violets at court",
+    "Violets are faithfulness; hers all withered when her father died — the world's fidelity died with him, in her mind",
+    "She has forgotten where she planted them"
+   ],
+   "answer": 2,
+   "explain": "'I would give you some violets, but they wither'd all when my father died' — even her symbolism is grief-stricken and exact.",
+   "quote": "I would give you some violets, but they wither'd all",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Claudius feel Ophelia's madness as a personal danger?",
+   "choices": [
+    "He fears she knows about the old king's murder",
+    "He believes her singing will offend the ambassadors",
+    "He thinks she has bewitched Gertrude",
+    "Her grief advertises Polonius's secret burial and stirs the public; her brother Laertes will come home to a court already whispering"
+   ],
+   "answer": 3,
+   "explain": "He orders her watched closely — a mad girl's songs are moving the people to 'dangerous conjectures.'",
+   "quote": "Where is the beauteous majesty of Denmark?",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Laertes burst into the castle with a mob behind him?",
+   "choices": [
+    "News of his father's death and its stealthy burial has brought him home in fury, and the people, ripe for revolt, would make him king",
+    "He has been recalled by Claudius as a witness",
+    "He is escorting Fortinbras's army",
+    "He believes Hamlet has seized the throne"
+   ],
+   "answer": 0,
+   "explain": "'Choose we! Laertes shall be king!' — the rabble at the doors shows how thin Claudius's legitimacy has worn.",
+   "quote": "Where is the beauteous majesty of Denmark?",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "What does the sight of mad Ophelia do to Laertes's rage?",
+   "choices": [
+    "It convinces him his father died naturally",
+    "It turns his anger to grief — 'this nothing's more than matter' — and deepens his vow of revenge rather than cooling it",
+    "It makes him laugh at her songs",
+    "It persuades him to forgive Hamlet"
+   ],
+   "answer": 1,
+   "explain": "Her madness is the evidence that moves him most: 'Hadst thou thy wits, and didst persuade revenge, it could not move thus.'",
+   "quote": "There's rosemary, that's for remembrance",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Claudius ask Laertes to let him explain before acting?",
+   "choices": [
+    "He hopes to confess his own crimes",
+    "He wants Laertes to arrest Gertrude",
+    "He needs to redirect Laertes's revenge from himself — the man who buried Polonius in secret — onto Hamlet alone",
+    "He is stalling until his guards arrive"
+   ],
+   "answer": 2,
+   "explain": "Claudius survives by aiming other men's anger; the next scene will complete the aim at Hamlet.",
+   "quote": "Where is the beauteous majesty of Denmark?",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "What is the effect of Ophelia's songs being about death and betrayed love together?",
+   "choices": [
+    "They are traditional songs with no relation to events",
+    "They prove she never loved Hamlet",
+    "They show she has joined the players",
+    "They fuse her two losses — the dead father and the false-seeming lover — into one broken music that judges the whole court"
+   ],
+   "answer": 3,
+   "explain": "Her ballads of a maid betrayed and a corpse carried to the grave are the play's truths, sung by the one person no longer able to hide them.",
+   "quote": "There's fennel for you, and columbines",
+   "anchor": "Act IV, Scene V · Elsinore. A room in the Castle",
+   "part": 15
+  },
+  {
+   "q": "Why were the pirates who captured Hamlet 'thieves of mercy'?",
+   "choices": [
+    "They treated him well because they knew he could repay the favour — their mercy was an investment, not kindness",
+    "They were secretly Danish agents",
+    "They feared Hamlet's swordsmanship too much to harm him",
+    "They mistook him for their own captain"
+   ],
+   "answer": 0,
+   "explain": "Hamlet's phrase is dry: they 'knew what they did; I am to do a good turn for them.'",
+   "quote": "thieves of mercy",
+   "anchor": "Act IV, Scene VI · Another room in the Castle",
+   "part": 16
+  },
+  {
+   "q": "What has happened to Rosencrantz and Guildenstern, according to the letter?",
+   "choices": [
+    "They were captured by the same pirates",
+    "They sail on to England without Hamlet, carrying the King's letters — and Hamlet has much to tell Horatio about them",
+    "They have drowned in a storm",
+    "They have confessed everything to Hamlet"
+   ],
+   "answer": 1,
+   "explain": "The letter separates Hamlet from his escort at the crucial moment — the escort that carries, unknown to them, a death warrant.",
+   "quote": "thieves of mercy",
+   "anchor": "Act IV, Scene VI · Another room in the Castle",
+   "part": 16
+  },
+  {
+   "q": "Why does Hamlet ask Horatio to come to him 'as he would fly death'?",
+   "choices": [
+    "He is wounded and dying aboard ship",
+    "He wants Horatio to join the pirates",
+    "He has urgent, dangerous news — about the commission to England — that can only be spoken in person",
+    "He needs money for his ransom"
+   ],
+   "answer": 2,
+   "explain": "'I have words to speak in thine ear will make thee dumb' — the discovery he made in the ship's cabin changes his whole position.",
+   "quote": "thieves of mercy",
+   "anchor": "Act IV, Scene VI · Another room in the Castle",
+   "part": 16
+  },
+  {
+   "q": "Why does Horatio's aside about the letter matter?",
+   "choices": [
+    "It reveals Horatio is illiterate and needs help",
+    "It shows Horatio plans to betray Hamlet",
+    "It proves Horatio expected the pirates",
+    "It shows his loyalty is instant and unquestioning — he drops everything to reach Hamlet, the play's one faithful friend in action"
+   ],
+   "answer": 3,
+   "explain": "Horatio is the still point of the play: every summons from Hamlet finds him ready.",
+   "quote": "thieves of mercy",
+   "anchor": "Act IV, Scene VI · Another room in the Castle",
+   "part": 16
+  },
+  {
+   "q": "What does this tiny scene do for the plot?",
+   "choices": [
+    "It returns Hamlet to Denmark in secret, unknown to Claudius, reversing the King's whole England design in a single letter",
+    "It introduces a new villain, the pirate captain",
+    "It explains Danish naval law",
+    "It delays the action for comic relief"
+   ],
+   "answer": 0,
+   "explain": "In thirteen lines the trap is turned: the intended victim is home, and the King does not know it.",
+   "quote": "thieves of mercy",
+   "anchor": "Act IV, Scene VI · Another room in the Castle",
+   "part": 16
+  },
+  {
+   "q": "Why does Hamlet sign himself 'He that thou knowest thine'?",
+   "choices": [
+    "It is a code phrase agreed at Wittenberg",
+    "The letter's intimate close assures Horatio of its authenticity and of their friendship amid a court of forgeries and sealed orders",
+    "He fears to sign his full name in case of pirates",
+    "He is quoting the Ghost's farewell"
+   ],
+   "answer": 1,
+   "explain": "Against Claudius's sealed commission, Hamlet's letter is personal trust — the difference between the two regimes in miniature.",
+   "quote": "thieves of mercy",
+   "anchor": "Act IV, Scene VI · Another room in the Castle",
+   "part": 16
+  },
+  {
+   "q": "Why does Claudius argue that he could not simply punish Hamlet for Polonius's murder?",
+   "choices": [
+    "Danish law gives princes immunity for life",
+    "There were no witnesses to the killing",
+    "Gertrude loves him and Claudius loves her; and the public loves Hamlet — a trial would endanger the King himself",
+    "Hamlet has already been acquitted by the council"
+   ],
+   "answer": 2,
+   "explain": "His explanation to Laertes is candid statecraft: affection and popularity are the prince's armour.",
+   "quote": "One woe doth tread upon another's heel",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "What is the plan Claudius and Laertes settle on?",
+   "choices": [
+    "To challenge Hamlet to open battle",
+    "To poison Hamlet's food that night",
+    "To exile Laertes until Hamlet leaves",
+    "A friendly fencing match in which Laertes's rapier will be unbated and poisoned, with a poisoned cup as Claudius's backup"
+   ],
+   "answer": 3,
+   "explain": "Sport as murder: the duel's rules are the disguise, and the double backup shows how little Claudius trusts any single thread.",
+   "quote": "One woe doth tread upon another's heel",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "Why does Laertes want a poisoned weapon rather than a fair fight?",
+   "choices": [
+    "His revenge has consumed his honour — he says he will cut Hamlet's throat in church if it serves his vengeance",
+    "He knows he cannot beat Hamlet fairly",
+    "Hamlet has insulted his fencing master",
+    "Claudius forbids a fair duel"
+   ],
+   "answer": 0,
+   "explain": "'To hell, allegiance' in the previous scene is completed here: revenge 'should have no bounds' — the son becomes what Hamlet refused to be.",
+   "quote": "One woe doth tread upon another's heel",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "What news does Gertrude bring that interrupts the plotting?",
+   "choices": [
+    "Hamlet has returned and demands audience",
+    "Ophelia has drowned — she fell from a willow into the brook, singing, as her clothes bore her up, until they dragged her down",
+    "Fortinbras has invaded Denmark",
+    "The Queen has found Polonius's grave"
+   ],
+   "answer": 1,
+   "explain": "'Your sister's drown'd, Laertes' — the plot against Hamlet is answered, mid-sentence, by the death his actions helped cause.",
+   "quote": "your sister's drown'd, Laertes",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "Why is Gertrude's account of the drowning so detailed and beautiful?",
+   "choices": [
+    "She witnessed the drowning from the bank",
+    "She is reading from a letter by the gardener",
+    "It turns Ophelia's end into a pastoral elegy — garlands, songs, a mermaid-like floating — softening a suspected suicide into a watery accident",
+    "She wants Laertes to write a poem about it"
+   ],
+   "answer": 2,
+   "explain": "'There is a willow grows aslant a brook' — the poetry does the work of mercy, for Ophelia and for the teller.",
+   "quote": "There is a willow grows aslant a brook",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "Why does Claudius follow Laertes out at the scene's end?",
+   "choices": [
+    "To comfort Gertrude, who is weeping",
+    "To arrest the messenger who brought the news",
+    "To inspect the brook where Ophelia died",
+    "He fears Laertes's renewed grief will break the calm he has just built — 'how much I had to do to calm his rage' — and undo the plot"
+   ],
+   "answer": 3,
+   "explain": "The King must manage grief as carefully as he manages policy; one unmanaged mourner could still turn on him.",
+   "quote": "One woe doth tread upon another's heel",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "What does 'one woe doth tread upon another's heel' summarise about Act IV?",
+   "choices": [
+    "Calamities now arrive faster than anyone can answer them — murder, madness, drowning, invasion — each tripping over the last",
+    "It is Claudius's motto, inscribed on his seal",
+    "It describes the Danish weather that winter",
+    "It refers only to the weather at sea"
+   ],
+   "answer": 0,
+   "explain": "Claudius speaks it of the messengers' news; the whole act is built on that rhythm of compounding disaster.",
+   "quote": "One woe doth tread upon another's heel",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "Why is Laertes's grief at the news a danger to Claudius's plot?",
+   "choices": [
+    "Laertes might drown himself in the same brook",
+    "A Laertes overwhelmed by sorrow might act openly or forgive; the plot needs his anger aimed, timed and concealed",
+    "Laertes will now refuse to leave his sister's side",
+    "Laertes has forgotten how to fence"
+   ],
+   "answer": 1,
+   "explain": "Claudius follows him precisely because managed revenge is a fragile instrument — feeling keeps escaping the plan.",
+   "quote": "your sister's drown'd, Laertes",
+   "anchor": "Act IV, Scene VII · Another room in the Castle",
+   "part": 17
+  },
+  {
+   "q": "Why do the gravediggers argue about whether Ophelia deserves Christian burial?",
+   "choices": [
+    "They believe she was murdered by Hamlet",
+    "They object to burials on weekdays",
+    "She drowned herself, they think, and only a coroner's verdict of accident — secured by her rank — has won her the rites",
+    "They have not been paid for the grave"
+   ],
+   "answer": 2,
+   "explain": "Their logic-chopping over 'se offendendo' opens the scene's real subject: how rank bends even the law of burial.",
+   "quote": "Alas, poor Yorick!",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "What does the skull of Yorick make Hamlet remember?",
+   "choices": [
+    "A fencing master who taught him at Wittenberg",
+    "A Norwegian prisoner his father executed",
+    "A priest who christened him",
+    "The jester who carried him on his back as a child and kissed him — now reduced to a grinning skull he asks where its jokes have gone"
+   ],
+   "answer": 3,
+   "explain": "'Alas, poor Yorick! I knew him, Horatio' — affection and disgust meet in his hands.",
+   "quote": "I knew him, Horatio",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "Why does Hamlet trace Alexander the Great to a bung-hole?",
+   "choices": [
+    "To complete the graveyard's lesson: the conqueror of the world ends as dust that may stop a beer-barrel — greatness is no defence against base uses",
+    "To prove Alexander was poisoned",
+    "To insult the gravedigger's learning",
+    "To plan a monument for his father"
+   ],
+   "answer": 0,
+   "explain": "'To what base uses we may return, Horatio!' Alexander died, was buried, returned to dust, became loam, and stops a hole.",
+   "quote": "To what base uses we may return, Horatio!",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "What does 'Imperious Caesar, dead and turn'd to clay' add to the meditation?",
+   "choices": [
+    "It accuses Caesar of murdering the old king",
+    "Even Caesar, who ruled the world, may end as clay patching a wall against the winter wind — the levelling is universal",
+    "It suggests Hamlet admires Claudius as a Caesar",
+    "It is a song the gravedigger taught him"
+   ],
+   "answer": 1,
+   "explain": "The examples climb — jester, conqueror, emperor — and the conclusion is the same dust for all.",
+   "quote": "Imperious Caesar, dead and turn'd to clay",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "Why does Hamlet leap into Ophelia's grave?",
+   "choices": [
+    "He believes Ophelia is still alive",
+    "He is trying to hide from Claudius",
+    "Laertes's theatrical grief provokes him to outbid it — he proclaims his love for Ophelia in the grave itself, louder than any brother's",
+    "The gravediggers push him in"
+   ],
+   "answer": 2,
+   "explain": "'I lov'd Ophelia: forty thousand brothers could not, with all their quantity of love, make up my sum.'",
+   "quote": "Alas, poor Yorick!",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "What does the grave-fight reveal about Hamlet and Laertes as mirrors?",
+   "choices": [
+    "That they are secretly brothers",
+    "That Laertes taught Hamlet to fence",
+    "That neither of them loved Ophelia",
+    "Both perform grief competitively over the same woman, each accusing the other of excess — two revengers wrestling in the grave their feud dug"
+   ],
+   "answer": 3,
+   "explain": "The scene stages their likeness before the duel does: matched in loss, in rhetoric, and in the violence grief licenses.",
+   "quote": "I knew him, Horatio",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "Why does Claudius urge patience on Laertes at the graveside?",
+   "choices": [
+    "His plot needs the duel, not a brawl; he reminds Laertes of 'our son's' coming occasion — the rigged match — to hold him in check",
+    "He has decided to pardon Hamlet after all",
+    "He fears the Queen will faint",
+    "He wants the funeral finished before dark"
+   ],
+   "answer": 0,
+   "explain": "'Strengthen your patience in our last night's council' — the funeral itself becomes a briefing for the murder to come.",
+   "quote": "To what base uses we may return, Horatio!",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "Why does Hamlet ask, of the gravedigger, how long a man may lie in the earth before he rots?",
+   "choices": [
+    "He is planning his father's exhumation",
+    "His meditation has turned practical and morbid: he is calculating decay itself, as if mastering death's timetable could master death",
+    "He wants to become a gravedigger",
+    "He is testing the man's arithmetic"
+   ],
+   "answer": 1,
+   "explain": "The questions — tanner's nine years, Yorick's twenty-three — show a mind still analysing what it cannot accept.",
+   "quote": "Why may not imagination trace the noble dust of Alexander",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "What tone do the gravediggers bring that no courtier could?",
+   "choices": [
+    "Reverent awe at the prince's presence",
+    "Scholarly Latin disputation",
+    "Earthy, unimpressed common sense: to them princes, lawyers and lovers are all future skulls, and their jokes level the court from below",
+    "Terror of the plague"
+   ],
+   "answer": 2,
+   "explain": "The clowns are the play's chorus of mortality — the groundlings of the graveyard out-reasoning their betters.",
+   "quote": "Why may not imagination trace the noble dust of Alexander",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "Why is Ophelia's funeral so curtailed, and why does Gertrude scatter flowers?",
+   "choices": [
+    "The church has run out of candles",
+    "Gertrude is celebrating a secret wedding",
+    "The priest is a Norwegian spy",
+    "Her death was doubtful, so the rites are maimed; Gertrude's flowers — 'sweets to the sweet' — are the tenderness the ceremony withholds"
+   ],
+   "answer": 3,
+   "explain": "The shortened service provokes Laertes's curse on Hamlet and the grave-fight; even burial becomes a battlefield.",
+   "quote": "Imperious Caesar, dead and turn'd to clay",
+   "anchor": "Act V, Scene I · A churchyard",
+   "part": 18
+  },
+  {
+   "q": "What did Hamlet discover in Rosencrantz and Guildenstern's commission?",
+   "choices": [
+    "Orders for his own immediate execution in England — which he rewrote, sealing the new order with his father's signet, sending his escorts to their deaths instead",
+    "A marriage contract between Claudius and England",
+    "Orders to arrest Fortinbras",
+    "A pardon for Polonius's killer"
+   ],
+   "answer": 0,
+   "explain": "'There's a divinity that shapes our ends, rough-hew them how we will' — the forged commission is his proof that providence works through his improvisation.",
+   "quote": "There's a divinity that shapes our ends",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "Why does Hamlet say he does not pity Rosencrantz and Guildenstern?",
+   "choices": [
+    "They stole his money at Wittenberg",
+    "They thrust themselves into his danger, serving a king's plot against him; their deaths, he argues, are their own officiousness repaid",
+    "They mocked his father's ghost",
+    "They refused to carry his letters"
+   ],
+   "answer": 1,
+   "explain": "His coldness is debatable by design — the audience must judge whether the revenger has become what he hunts.",
+   "quote": "There's a divinity that shapes our ends",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "What has changed in Hamlet's attitude to action in this scene?",
+   "choices": [
+    "He has decided never to act again",
+    "He now plans every step in writing",
+    "He has stopped rehearsing and started trusting occasion: 'the readiness is all' — he will meet what comes, including the duel he half-suspects",
+    "He has become a devout monk"
+   ],
+   "answer": 2,
+   "explain": "The man who could not act on proof now walks into an obvious trap in calm — readiness has replaced deliberation.",
+   "quote": "the readiness is all",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "Why does Hamlet apologise to Laertes before the duel?",
+   "choices": [
+    "Claudius has ordered him to apologise",
+    "He hopes Laertes will refuse to fight",
+    "He is mocking Laertes's grief",
+    "He blames his madness for Polonius's death and Ophelia's, asking Laertes to accept that Hamlet himself was the first victim of Hamlet's madness"
+   ],
+   "answer": 3,
+   "explain": "The apology is sincere in form and evasive in substance — Laertes accepts it in honour but not in conscience, and the poisoned foil waits.",
+   "quote": "the readiness is all",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "Why does Gertrude drink from the poisoned cup despite Claudius's warning?",
+   "choices": [
+    "She is toasting her son's success, in high spirits and defiant of her husband's whispered restraint — she will carouse to Hamlet's fortune",
+    "She knows it is poisoned and chooses death",
+    "She mistakes the cup for water",
+    "Laertes forces her to drink"
+   ],
+   "answer": 0,
+   "explain": "'I will, my lord; I pray you, pardon me' — the one order of Claudius she disobeys is the one that could have saved her.",
+   "quote": "Good night, sweet prince",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "How does the truth about the duel come out?",
+   "choices": [
+    "Gertrude accuses Claudius in her last words",
+    "The dying Laertes confesses: the point was envenomed, the King is to blame, and he exchanges forgiveness with Hamlet",
+    "Horatio finds the poison bottle",
+    "Claudius confesses to the whole court"
+   ],
+   "answer": 1,
+   "explain": "'The King, the King's to blame' — the plot is exposed by its own instrument, too late to save anyone it touched.",
+   "quote": "Good night, sweet prince",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "Why does Hamlet force Claudius to drink the remaining poison after stabbing him?",
+   "choices": [
+    "To prevent Claudius from fleeing",
+    "Because the sword wound was not fatal",
+    "To complete the revenge publicly and exactly: the King dies by his own device, before the court that now knows his crimes",
+    "To follow the Ghost's written instructions"
+   ],
+   "answer": 2,
+   "explain": "Poison answers poison — the cup Claudius prepared becomes his execution, and the court's cry of treason turns against him.",
+   "quote": "the rest is silence",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "Why does Hamlet beg Horatio to live rather than die with him?",
+   "choices": [
+    "Horatio is needed to govern Denmark",
+    "Hamlet wants Horatio to marry Gertrude",
+    "Horatio must carry a letter to England",
+    "Someone must survive to tell the story truly and clear his wounded name — 'report me and my cause aright'"
+   ],
+   "answer": 3,
+   "explain": "'I am dead, Horatio' — his last care is not revenge but reputation: the story must not be left to his enemies.",
+   "quote": "I am dead, Horatio",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "What are Hamlet's last significant political acts?",
+   "choices": [
+    "He gives his dying voice to Fortinbras as the next king of Denmark, settling the succession his own death leaves open",
+    "He names Horatio as king",
+    "He orders Denmark divided between Norway and Poland",
+    "He abolishes the monarchy"
+   ],
+   "answer": 0,
+   "explain": "The election lights on Fortinbras — the man of action from Act IV takes the stage Hamlet's hesitation vacated.",
+   "quote": "the rest is silence",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  },
+  {
+   "q": "Why does Horatio's farewell call Hamlet a 'noble heart'?",
+   "choices": [
+    "It is the formal phrase for any dead prince",
+    "For all the wreckage, Horatio judges the prince's heart noble — cracked by an impossible task, not base — and wishes him flights of angels",
+    "Horatio is being sarcastic at last",
+    "The phrase refers to Claudius, not Hamlet"
+   ],
+   "answer": 1,
+   "explain": "'Now cracks a noble heart. Good night, sweet prince, and flights of angels sing thee to thy rest' — the play's verdict spoken by its most honest witness.",
+   "quote": "And flights of angels sing thee to thy rest",
+   "anchor": "Act V, Scene II · A hall in the Castle",
+   "part": 19
+  }
+ ]
+}

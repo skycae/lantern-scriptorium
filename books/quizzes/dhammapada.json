@@ -1,0 +1,1161 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Mind first, pilgrim — the twin verses open the road, and earnestness keeps your feet on it.",
+  "1": "Fools, wise men, and the slow ripening of deeds — mind your company and your conquests, friend.",
+  "2": "The rod, old age, and the lordship of self — then the Awakened himself. Steady your lamp, friend.",
+  "3": "Happiness among the hating, anger mastered like a chariot — the just are known by deeds, not titles.",
+  "4": "The eightfold way, the guarded frontier fort, and the elephant who endures the arrow — walk steadily, friend.",
+  "5": "Thirst like a creeper, monks restrained in all things, and who truly earns the name Brahmana."
+ },
+ "questions": [
+  {
+   "q": "The book opens: 'All that we are is the result of what we have thought.' Why does this make the mind the first chapter's subject?",
+   "choices": [
+    "Because thoughts are recorded by the gods",
+    "Because what we are is founded on our thoughts and made up of them — speak or act with an evil thought and suffering follows as the wheel follows the ox",
+    "Because thinking is the only sense that cannot err",
+    "Because the body is an illusion with no effects"
+   ],
+   "answer": 1,
+   "explain": "The Twin-Verses are paired conditionals: an evil thought brings suffering as surely as the wheel follows the ox's foot; a pure thought brings happiness like a shadow that never leaves. Everything later in the book — vigilance, restraint, self-conquest — is this opening claim worked out.",
+   "quote": "All that we are is the result of what we have thought",
+   "anchor": "Verse 1 (Ch. I. The Twin-Verses)",
+   "part": 0
+  },
+  {
+   "q": "Of the man who keeps rehearsing 'He abused me, he beat me, he defeated me, he robbed me,' the text says what?",
+   "choices": [
+    "His case will be heard by the king",
+    "His enemies will eventually apologise",
+    "In those who harbour such thoughts hatred will never cease",
+    "His suffering will purify him automatically"
+   ],
+   "answer": 2,
+   "explain": "Verses 3 and 4 are a true twin pair: harbour the grievance and hatred never ceases; drop it and hatred ceases. The mechanism is the mind doctrine of verse 1 — the thought rehearsed is the suffering continued.",
+   "quote": "in those who harbour such thoughts hatred will never cease",
+   "anchor": "Verses 3-4 (Ch. I. The Twin-Verses)",
+   "part": 0
+  },
+  {
+   "q": "'Hatred does not cease by hatred at any time: hatred ceases by love.' Why does the verse call this 'an old rule'?",
+   "choices": [
+    "Because it was carved on the oldest temple",
+    "Because it states a standing law of the mind, not a new invention — retaliation feeds the very thing it fights, as verse 3's grievance showed",
+    "Because kings once punished hatred by law",
+    "Because love is the oldest of the gods"
+   ],
+   "answer": 1,
+   "explain": "Verse 5 gives the positive counterpart to verses 3–4 and presents it as timeless ('an old rule'), a pattern the Dhammapada repeats whenever a practice is grounded in how things are rather than in command. The Tao of the other shelf would call it softness overcoming hardness.",
+   "quote": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+   "anchor": "Verse 5 (Ch. I. The Twin-Verses)",
+   "part": 0
+  },
+  {
+   "q": "Why will Mara 'certainly overthrow' the man who lives looking for pleasures, as the wind throws down a weak tree?",
+   "choices": [
+    "Because Mara hates pleasure on principle",
+    "Because his senses are uncontrolled, his food immoderate, his life idle and weak — he has no root to withstand temptation",
+    "Because weak trees grow only in Mara's country",
+    "Because pleasure is punished after death, not before"
+   ],
+   "answer": 1,
+   "explain": "Verses 7 and 8 form another twin: the uncontrolled man falls like a weak tree; the controlled man stands like a rocky mountain the wind cannot move. Mara — named in the text itself as 'the tempter' — overthrows only what is already unrooted.",
+   "quote": "Mara (the tempter) will certainly overthrow him, as the wind throws down a weak tree.",
+   "anchor": "Verse 7 (Ch. I. The Twin-Verses)",
+   "part": 0
+  },
+  {
+   "q": "'Earnestness is the path of immortality (Nirvana), thoughtlessness the path of death.' Why does Chapter II treat earnestness as a matter of life and death?",
+   "choices": [
+    "Because the earnest are rewarded with long life by the gods",
+    "Because those who are in earnest do not die, while the thoughtless are as if dead already — heedlessness is the one condition in which every other virtue fails",
+    "Because death spares only those who meditate at dawn",
+    "Because earnestness is required by the monastic rule"
+   ],
+   "answer": 1,
+   "explain": "Chapter II (Vigilance) makes heedfulness the master virtue: it is the guard on all the others. The chapter's logic is verse 1's — the unguarded mind manufactures its own suffering — stated as a fork between two paths.",
+   "quote": "Earnestness is the path of immortality (Nirvana), thoughtlessness the path of death.",
+   "anchor": "Verse 21 (Ch. II. Vigilance)",
+   "part": 0
+  },
+  {
+   "q": "The wise man 'keeps earnestness as his best jewel.' Why a jewel, in the terms of Chapter II?",
+   "choices": [
+    "Because jewels are the proper offering for monks",
+    "Because fools follow after vanity, while earnestness is the one possession that protects all the others and is guarded accordingly",
+    "Because the wise are richer than kings",
+    "Because earnestness can be sold in a crisis"
+   ],
+   "answer": 1,
+   "explain": "Verse 26 contrasts fools who chase vanity with the wise man who guards earnestness as his best jewel — a treasure whose whole value is that it is kept. Chapter II returns to this custody image in the fortress of verse 40.",
+   "quote": "The wise man keeps earnestness as his best jewel.",
+   "anchor": "Verse 26 (Ch. II. Vigilance)",
+   "part": 0
+  },
+  {
+   "q": "Why is thought compared to 'a fish taken from his watery home and thrown on dry ground' in Chapter III?",
+   "choices": [
+    "Because fish are the emblem of the Buddha",
+    "Because the mind in meditation is out of its element by choice",
+    "Because our thought trembles all over to escape Mara's dominion — restlessness is the mind's first response to being restrained",
+    "Because fishermen are warned against their trade"
+   ],
+   "answer": 2,
+   "explain": "Chapter III (Thought) opens the training of the mind itself: taken out of its watery home of sense-pleasure, thought thrashes. The chapter's answer is not suppression but bridling — verse 37's mind, far-travelling and bodiless, is to be mastered, not killed.",
+   "quote": "As a fish taken from his watery home and thrown on dry ground, our thought trembles all over",
+   "anchor": "Verse 34 (Ch. III. Thought)",
+   "part": 0
+  },
+  {
+   "q": "Those who 'bridle their mind which travels far, moves about alone, is without a body,' gain what, according to verse 37?",
+   "choices": [
+    "Fame as great meditators",
+    "Freedom from the bonds of Mara",
+    "The power to read other minds",
+    "Exemption from old age"
+   ],
+   "answer": 1,
+   "explain": "Verse 37 describes the mind with the book's fullest psychology — far-travelling, solitary, bodiless, hiding in the heart's chamber — and promises that bridling it breaks Mara's bonds. The image returns in Chapter XXIII, where the mind is an elephant to be held by the rider's hook.",
+   "quote": "Those who bridle their mind which travels far, moves about alone, is without a body",
+   "anchor": "Verse 37 (Ch. III. Thought)",
+   "part": 0
+  },
+  {
+   "q": "Verse 40 tells the disciple to make his thought 'firm like a fortress' and attack Mara 'with the weapon of knowledge.' Why the military imagery?",
+   "choices": [
+    "Because monks once served as soldiers",
+    "Because the body, known to be fragile as a jar, must be defended at its weak point — the unguarded mind through which Mara enters",
+    "Because knowledge is literally a weapon in the law",
+    "Because the king commands the war against Mara"
+   ],
+   "answer": 1,
+   "explain": "Verse 40 joins Chapter II's custody to Chapter III's training: the body is a jar (fragile, temporary), so the defence is mounted in thought, and even victory is not rest — 'one should watch him when conquered, and should never rest.'",
+   "quote": "Knowing that this body is (fragile) like a jar, and making this thought firm like a fortress",
+   "anchor": "Verse 40 (Ch. III. Thought)",
+   "part": 0
+  },
+  {
+   "q": "He who knows the body is 'like froth' and 'as unsubstantial as a mirage' will do what, in verse 46?",
+   "choices": [
+    "Despair of ever attaining anything",
+    "Flee to the forest and abandon the law",
+    "Mortify the body with austerities",
+    "Break the flower-pointed arrow of Mara, and never see the king of death"
+   ],
+   "answer": 3,
+   "explain": "Verse 46 is Chapter III's conclusion: seeing the body's insubstantiality disarms Mara's flower-pointed arrow — the temptation that works through the senses — and such a one passes out of death's sight. The Flowers chapter that follows turns the same imagery to gathering virtue.",
+   "quote": "He who knows that this body is like froth, and has learnt that it is as unsubstantial as a mirage",
+   "anchor": "Verse 46 (Ch. III. Thought)",
+   "part": 0
+  },
+  {
+   "q": "Why should a sage dwell in his village as the bee dwells among the flowers (verse 49)?",
+   "choices": [
+    "Because bees are sacred to the gods",
+    "The bee collects nectar and departs without injuring the flower, its colour, or its scent — the sage takes his alms and teaching-round without damaging those he lives among",
+    "Because a sage should never settle anywhere",
+    "Because honey is the sage's proper food"
+   ],
+   "answer": 1,
+   "explain": "Chapter IV (Flowers) opens with choosing which flowers to gather — the verses of the law — and verse 49 turns the image to conduct: extraction without injury. It is the Dhammapada's version of acting without forcing, set beside the Tao's water that benefits all things.",
+   "quote": "As the bee collects nectar and departs without injuring the flower, or its colour or scent, so let a sage dwell in his village.",
+   "anchor": "Verse 49 (Ch. IV. Flowers)",
+   "part": 0
+  },
+  {
+   "q": "'As many kinds of wreaths can be made from a heap of flowers, so many good things may be achieved by a mortal when once he is born.' What is verse 53's point?",
+   "choices": [
+    "Garland-making is a meritorious trade",
+    "A single human birth is raw material for many good deeds — the heap is given; what is woven from it is up to the mortal",
+    "Flowers should be offered daily at the shrine",
+    "Mortals are born as often as flowers bloom"
+   ],
+   "answer": 1,
+   "explain": "Verse 53 keeps Chapter IV's double sense of 'flowers' — the verses gathered and the deeds done. The heap of flowers is the given life; the wreaths are what earnestness (Chapter II) makes of it.",
+   "quote": "As the bee collects nectar and departs without injuring the flower, or its colour or scent",
+   "anchor": "Verse 53 (Ch. IV. Flowers)",
+   "part": 0
+  },
+  {
+   "q": "The part closes with the lily growing on a heap of rubbish by the highway. What does the image claim about the disciple?",
+   "choices": [
+    "That disciples should live apart from towns",
+    "That sweet things are always found in foul places",
+    "That even from the rubbish-heap of ordinary blind mankind, the disciple of the truly enlightened rises fragrant and delightful — origin does not fix worth",
+    "That Mara plants lilies to deceive travellers"
+   ],
+   "answer": 2,
+   "explain": "Verses 58–59 end the Flowers chapter by reversing the heap image of verse 53: there the heap was opportunity, here it is the blind multitude itself, and the lily is the disciple. The Fool chapter, next, shows the heap ungathered.",
+   "quote": "As on a heap of rubbish cast upon the highway the lily will grow full of sweet perfume and delight",
+   "anchor": "Verses 58-59 (Ch. IV. Flowers)",
+   "part": 0
+  },
+  {
+   "q": "'Long is the night to him who is awake; long is a mile to him who is tired; long is life to the foolish.' Why is life long to the foolish, in verse 60?",
+   "choices": [
+    "Because fools are granted extra years",
+    "Because they do not know the true law — without it, the round of life is an endless, weary journey rather than a road with an end",
+    "Because fools sleep too little",
+    "Because the wise die young by choice"
+   ],
+   "answer": 1,
+   "explain": "Verse 60 opens the Fool chapter by measuring suffering subjectively: night, mile, and life itself stretch for the one who lacks what would shorten them. The fool's problem is not punishment from outside but ignorance of the law that ends the journey.",
+   "quote": "Long is the night to him who is awake; long is a mile to him who is tired",
+   "anchor": "Verse 60 (Ch. V. The Fool)",
+   "part": 1
+  },
+  {
+   "q": "If a traveller meets no one better or equal, verse 61 tells him to keep to his solitary journey. Why is solitude preferable?",
+   "choices": [
+    "Because all companionship is forbidden to seekers",
+    "Because there is no companionship with a fool — a bad companion drags the traveller down, while the road alone at least does not",
+    "Because equals are rivals by nature",
+    "Because the road is too narrow for two"
+   ],
+   "answer": 1,
+   "explain": "Verse 61 sets the Fool chapter's social rule, which Chapter VI answers positively: follow the wise who reprove you. The Dhammapada treats company as a causal force — verse 78 will say plainly, have for friends the best of men.",
+   "quote": "If a traveller does not meet with one who is his better, or his equal, let him firmly keep to his solitary journey",
+   "anchor": "Verse 61 (Ch. V. The Fool)",
+   "part": 1
+  },
+  {
+   "q": "'The fool who knows his foolishness, is wise at least so far.' Why only 'so far' (verse 63)?",
+   "choices": [
+    "Because knowledge of folly is worthless",
+    "Because the gods cap every man's wisdom",
+    "Because self-knowledge opens the door to wisdom but is not yet wisdom — while the fool who thinks himself wise is a fool indeed, beyond correction",
+    "Because a fool can learn only one thing"
+   ],
+   "answer": 2,
+   "explain": "Verse 63 grades folly by self-awareness: the knowing fool has the one opening through which teaching can enter; the self-satisfied fool has closed it. Verse 64's spoon — which never tastes the soup it sits in — shows the closed case.",
+   "quote": "The fool who knows his foolishness, is wise at least so far.",
+   "anchor": "Verse 63 (Ch. V. The Fool)",
+   "part": 1
+  },
+  {
+   "q": "Why does the fool associated with a wise man all his life perceive the truth 'as little as a spoon perceives the taste of soup' (verse 64)?",
+   "choices": [
+    "Because the wise man refuses to teach him",
+    "Because proximity is not receptivity — the spoon is in the soup but has no organ of taste; the fool lacks the attention that would let contact become knowledge",
+    "Because a lifetime is too short for the truth",
+    "Because soup is the wrong food for students"
+   ],
+   "answer": 1,
+   "explain": "Verse 64 answers verse 61's question from the other side: bad company harms, but good company does not automatically save. Verse 65 contrasts the tongue, which perceives the taste of soup in a moment — the ready mind learns from brief contact.",
+   "quote": "he will perceive the truth as little as a spoon perceives the taste of soup",
+   "anchor": "Verse 64 (Ch. V. The Fool)",
+   "part": 1
+  },
+  {
+   "q": "Why does the fool think his evil deed 'is like honey' for a time (verse 69)?",
+   "choices": [
+    "Because evil deeds are sweetened by the gods",
+    "Because as long as the deed has not borne fruit, its sweetness is all he tastes; when it ripens, then the fool suffers grief",
+    "Because honey is the wage of temple servants",
+    "Because the fool cannot distinguish tastes"
+   ],
+   "answer": 1,
+   "explain": "Verse 69 introduces the Evil chapter's great theme early: deeds ripen on their own schedule, not ours. Verse 71's smouldering fire and verse 119's ripening carry the same doctrine — delay is not escape.",
+   "quote": "As long as the evil deed done does not bear fruit, the fool thinks it is like honey",
+   "anchor": "Verse 69 (Ch. V. The Fool)",
+   "part": 1
+  },
+  {
+   "q": "An evil deed is 'like newly-drawn milk' and like 'fire covered by ashes' in verse 71. What do the two images together claim?",
+   "choices": [
+    "That milk and fire are both sacred",
+    "That evil should be hidden like ashes",
+    "That the deed does not turn suddenly but smoulders on, following the fool until it breaks out in sorrow",
+    "That deeds perish quickly like milk"
+   ],
+   "answer": 2,
+   "explain": "Verse 71 corrects two mistakes at once: the deed does not sour at once (the milk), and its quietness is not extinction (the fire under ashes). The fool's security between act and fruit is the book's most dangerous illusion.",
+   "quote": "An evil deed, like newly-drawn milk, does not turn (suddenly); smouldering, like fire covered by ashes, it follows the fool.",
+   "anchor": "Verse 71 (Ch. V. The Fool)",
+   "part": 1
+  },
+  {
+   "q": "Why should you follow the intelligent man who 'administers reproofs' (verse 76)?",
+   "choices": [
+    "Because reproof is a sign of high rank",
+    "Because he tells you where true treasures are to be found and shows what is to be avoided — it will be better, not worse, for those who follow him",
+    "Because the good love to be scolded",
+    "Because his reproofs excuse you from self-examination"
+   ],
+   "answer": 1,
+   "explain": "Verse 76 opens the Wise Man chapter with its criterion: the true guide is known by his willingness to point out danger and fault, like a revealer of hidden treasure. Verse 77 accepts the cost — he will be beloved of the good and hated by the bad.",
+   "quote": "who shows what is to be avoided, and administers reproofs, follow that wise man",
+   "anchor": "Verse 76 (Ch. VI. The Wise Man)",
+   "part": 1
+  },
+  {
+   "q": "'Well-makers lead the water; fletchers bend the arrow; carpenters bend a log of wood; wise people fashion themselves.' What is verse 80's claim?",
+   "choices": [
+    "That manual trades are the highest calling",
+    "That the wise man's material is himself — self-fashioning is his craft, as water, arrows, and wood are the crafts of others",
+    "That the self should be bent by others",
+    "That wisdom is a hereditary trade"
+   ],
+   "answer": 1,
+   "explain": "Verse 80 gives Chapter VI its programme: the wise are self-made in the literal sense, worked on themselves as craftsmen work their materials. Verse 81's rock unshaken by wind and verse 82's deep, still lake show the finished product.",
+   "quote": "Well-makers lead the water (wherever they like); fletchers bend the arrow; carpenters bend a log of wood; wise people fashion themselves.",
+   "anchor": "Verse 80 (Ch. VI. The Wise Man)",
+   "part": 1
+  },
+  {
+   "q": "Why are wise people compared to 'a solid rock' in verse 81?",
+   "choices": [
+    "Because they are hard-hearted toward others",
+    "Because they never speak in public",
+    "Because as a rock is not shaken by the wind, they falter not amidst blame and praise — the two winds that move everyone else",
+    "Because they live in mountain caves"
+   ],
+   "answer": 2,
+   "explain": "Verse 81 names the two forces that destabilise the untrained mind — blame and praise — and the wise man's immunity to both. The Dhammapada will return to this at verse 227: everyone on earth is blamed, so the only freedom is not to be moved by it.",
+   "quote": "As a solid rock is not shaken by the wind, wise people falter not amidst blame and praise.",
+   "anchor": "Verse 81 (Ch. VI. The Wise Man)",
+   "part": 1
+  },
+  {
+   "q": "Why is 'one word of sense' better than a speech of a thousand senseless words (verse 100)?",
+   "choices": [
+    "Because brevity is a rule of the order",
+    "Because long speeches are taxed by the king",
+    "Because the hearer forgets long speeches",
+    "Because the measure of speech is its effect — one word of sense, heard, makes a man quiet; a thousand senseless words change nothing"
+   ],
+   "answer": 3,
+   "explain": "Chapter VIII (The Thousands) runs one comparison through everything: verses, battles, sacrifices, and years of worship are all weighed against a single real attainment. Verse 100's criterion — 'which if a man hears, he becomes quiet' — is effect, not bulk.",
+   "quote": "one word of sense is better, which if a man hears, he becomes quiet",
+   "anchor": "Verse 100 (Ch. VIII. The Thousands)",
+   "part": 1
+  },
+  {
+   "q": "Of all conquerors, why is the self-conqueror 'the greatest of conquerors' (verse 103)?",
+   "choices": [
+    "Because armies are forbidden to monks",
+    "Because conquering a thousand times thousand men is an outer victory that can be reversed, while the victory over oneself cannot be changed into defeat even by gods or by Mara with Brahman",
+    "Because self-conquest wins the largest kingdom",
+    "Because battles are decided by chance"
+   ],
+   "answer": 1,
+   "explain": "Verses 103–105 give the Thousands chapter its climax: the battlefield number (a thousand times thousand) is deliberately enormous, and still the inward victory outranks it because it is irreversible. This is Chapter III's bridled mind stated as a triumph.",
+   "quote": "If one man conquer in battle a thousand times thousand men, and if another conquer himself, he is the greatest of conquerors.",
+   "anchor": "Verse 103 (Ch. VIII. The Thousands)",
+   "part": 1
+  },
+  {
+   "q": "Why is one moment's homage to a man 'whose soul is grounded' better than a hundred years of monthly sacrifice (verse 106)?",
+   "choices": [
+    "Because sacrifice has been abolished by law",
+    "Because the fire god prefers homage",
+    "Because merit is measured by its object and the homage-giver's transformation, not by duration — a century of ritual is not worth a quarter of reverence shown to the righteous",
+    "Because a hundred years is too long to keep accounts"
+   ],
+   "answer": 2,
+   "explain": "Verses 106–108 press Chapter VIII's arithmetic to its limit: sacrifice for a whole year 'is not worth a quarter (a farthing)' beside reverence to the righteous. The chapter relocates religion from expenditure to encounter.",
+   "quote": "better is that homage than sacrifice for a hundred years",
+   "anchor": "Verse 106 (Ch. VIII. The Thousands)",
+   "part": 1
+  },
+  {
+   "q": "'If a man would hasten towards the good, he should keep his thought away from evil.' Why does verse 116 add that slothful goodness lets the mind delight in evil?",
+   "choices": [
+    "Because the gods test the good with temptations",
+    "Because evil is stronger than good by nature",
+    "Because the mind left unoccupied by prompt good returns to its old food — the Evil chapter's whole doctrine is that deeds and thoughts ripen by accumulation, in either direction",
+    "Because good deeds expire at sunset"
+   ],
+   "answer": 2,
+   "explain": "Verse 116 opens Chapter IX (Evil) with urgency as a mental law: delay is not neutral. Verse 121's water-pot, filled drop by drop, is the same law drawn out — evil is gathered little by little by the man who thinks lightly of it.",
+   "quote": "If a man would hasten towards the good, he should keep his thought away from evil",
+   "anchor": "Verse 116 (Ch. IX. Evil)",
+   "part": 1
+  },
+  {
+   "q": "Why does verse 121 warn against thinking lightly of evil, 'saying in his heart, It will not come nigh unto me'?",
+   "choices": [
+    "Because evil spirits hear such boasts",
+    "Because the water-pot is filled by falling drops — the fool becomes full of evil even if he gathers it little by little; no single drop looks like the flood it becomes",
+    "Because small sins are punished more than great ones",
+    "Because the heart's speech is recorded by scribes"
+   ],
+   "answer": 1,
+   "explain": "Verse 121 is the Evil chapter's answer to verse 69's honey: the fool's mistake is bookkeeping — judging each deed by its size instead of its accumulation. Verse 122 makes the identical point for good, drop by drop into the same pot.",
+   "quote": "Even by the falling of water-drops a water-pot is filled; the fool becomes full of evil, even if he gather it little by little.",
+   "anchor": "Verse 121 (Ch. IX. Evil)",
+   "part": 1
+  },
+  {
+   "q": "Chapter X opens: 'All men tremble at punishment, all men fear death.' What command is built on this fact?",
+   "choices": [
+    "That kings should abolish all punishment",
+    "That you should remember you are like unto them — and therefore not kill, nor cause slaughter",
+    "That fear should be used to govern the people",
+    "That death should never be spoken of"
+   ],
+   "answer": 1,
+   "explain": "Verse 129 grounds non-killing in shared vulnerability rather than in command: the argument is empathy made logical — your own trembling is the measure of every other being's. Verse 130 repeats it with 'all men love life.'",
+   "quote": "All men tremble at punishment, all men fear death; remember that you are like unto them, and do not kill, nor cause slaughter.",
+   "anchor": "Verse 129 (Ch. X. Punishment)",
+   "part": 2
+  },
+  {
+   "q": "Why will the man who, 'seeking his own happiness, punishes or kills beings who also long for happiness,' not find happiness after death (verse 131)?",
+   "choices": [
+    "Because the gods keep a register of killings",
+    "Because happiness cannot be built out of the suffering of fellow-seekers — the deed ripens, as the Evil chapter taught, and its fruit is the opposite of its aim",
+    "Because the dead remember their killers",
+    "Because punishment is reserved for kings to give"
+   ],
+   "answer": 1,
+   "explain": "Verses 131–132 are a twin pair applying verse 119's ripening to violence: the means contradict the end, so the end is never reached. Chapter X's ethic is thus causal, not merely prohibitive.",
+   "quote": "He who seeking his own happiness punishes or kills beings who also long for happiness, will not find happiness after death.",
+   "anchor": "Verse 131 (Ch. X. Punishment)",
+   "part": 2
+  },
+  {
+   "q": "Why does verse 133 forbid harsh speech — 'Do not speak harshly to anybody'?",
+   "choices": [
+    "Because harsh speech is punished by fines",
+    "Because those who are spoken to will answer in the same way; angry speech is painful, and blows for blows will touch you — speech starts the cycle the chapter exists to break",
+    "Because silence is required of all disciples",
+    "Because words are recorded in heaven"
+   ],
+   "answer": 1,
+   "explain": "Verse 133 extends Chapter X from the rod to the tongue: retaliation is a mechanism, and harsh speech is its trigger. It is verse 5 of the Twin-Verses — hatred ceasing by love, not hatred — applied to conversation.",
+   "quote": "Do not speak harshly to anybody; those who are spoken to will answer thee in the same way.",
+   "anchor": "Verse 133 (Ch. X. Punishment)",
+   "part": 2
+  },
+  {
+   "q": "Verse 150 describes the body as a stronghold of bones covered with flesh and blood. Who dwells in it?",
+   "choices": [
+    "The soul and its guardians",
+    "Old age and death, pride and deceit",
+    "The four elements at peace",
+    "The ancestors of the family"
+   ],
+   "answer": 1,
+   "explain": "Chapter XI (Old Age) strips the body's defences: the fortress that seems so solid is garrisoned by decay. The image answers Chapter III's jar — the body was always fragile; old age merely publishes the fact.",
+   "quote": "there dwell in it old age and death, pride and deceit",
+   "anchor": "Verse 150 (Ch. XI. Old Age)",
+   "part": 2
+  },
+  {
+   "q": "'Self is the lord of self, who else could be the lord?' What does verse 160 say a man finds when his self is well subdued?",
+   "choices": [
+    "A kingdom in this world",
+    "Exemption from all law",
+    "A lord such as few can find — mastery rarer and higher than any external ruler",
+    "The praise of the multitude"
+   ],
+   "answer": 2,
+   "explain": "Chapter XII (Self) makes self-government the only real government: no god or king can be lord for you, and the subdued self is a prize 'such as few can find.' It is verse 103's self-conquest restated as sovereignty.",
+   "quote": "Self is the lord of self, who else could be the lord?",
+   "anchor": "Verse 160 (Ch. XII. Self)",
+   "part": 2
+  },
+  {
+   "q": "Why should one 'look upon the world as a bubble, look upon it as a mirage' (verse 170)?",
+   "choices": [
+    "Because the world is literally an illusion with no effects",
+    "Because he who thus looks down upon the world is not seen by the king of death — seeing things as transient breaks their power to bind",
+    "Because bubbles are the emblem of the law",
+    "Because the world will burst at the year's end"
+   ],
+   "answer": 1,
+   "explain": "Chapter XIII (The World) gathers the book's impermanence images — froth and mirage in verse 46, bubble and mirage here — into a practice of seeing. The reward is stated in death's terms: what cannot be grasped cannot be held by death either.",
+   "quote": "Look upon the world as a bubble, look upon it as a mirage",
+   "anchor": "Verse 170 (Ch. XIII. The World)",
+   "part": 2
+  },
+  {
+   "q": "Verse 182 lists four difficult things. Which of these is NOT among them?",
+   "choices": [
+    "The conception (birth) of men",
+    "The life of mortals",
+    "The hearing of the True Law",
+    "The accumulation of great wealth"
+   ],
+   "answer": 3,
+   "explain": "Verse 182 opens the Buddha chapter by pricing its subject: human birth, mortal life, hearing the True Law, and the birth of the Awakened are all rare. Rarity is the argument for urgency — the same scarcity Chapter XV will attach to contentment and health.",
+   "quote": "Difficult (to obtain) is the conception of men, difficult is the life of mortals, difficult is the hearing of the True Law",
+   "anchor": "Verse 182 (Ch. XIV. The Buddha)",
+   "part": 2
+  },
+  {
+   "q": "How does verse 183 summarise 'the teaching of (all) the Awakened'?",
+   "choices": [
+    "Sacrifice, prayer, and pilgrimage",
+    "Not to commit any sin, to do good, and to purify one's mind",
+    "Silence, fasting, and solitude",
+    "Study, debate, and memorisation of the law"
+   ],
+   "answer": 1,
+   "explain": "Verse 183 is the Dhammapada's own table of contents in one line: abstinence from evil (Chapters IX–X), doing good (the whole path), and purifying the mind (Chapters I–III). Every Awakened teaches the same three things; the chapters differ only in detail.",
+   "quote": "Not to commit any sin, to do good, and to purify one's mind, that is the teaching of (all) the Awakened.",
+   "anchor": "Verse 183 (Ch. XIV. The Buddha)",
+   "part": 2
+  },
+  {
+   "q": "Why are mountains, forests, groves and sacred trees 'not a safe refuge' (verses 188–189)?",
+   "choices": [
+    "Because wild beasts inhabit them",
+    "Because a man is not delivered from all pains by going to that refuge — fear drives men to places, but places cannot remove the cause of pain",
+    "Because the gods of those places are weak",
+    "Because refugees must pay temple fees"
+   ],
+   "answer": 1,
+   "explain": "Verses 188–192 conduct a controlled comparison: fear-driven refuges fail because they change location, not understanding. The refuge that works — Buddha, the Law, and the Church, with the four holy truths seen clearly — works by knowledge, the book's constant remedy.",
+   "quote": "Men, driven by fear, go to many a refuge, to mountains and forests, to groves and sacred trees.",
+   "anchor": "Verse 188 (Ch. XIV. The Buddha)",
+   "part": 2
+  },
+  {
+   "q": "What makes the true refuge 'the safe refuge, the best refuge' in verse 192?",
+   "choices": [
+    "It is guarded by the church's officers",
+    "It costs nothing to enter",
+    "Having gone to that refuge, a man is delivered from all pain — its test is complete deliverance, which the false refuges of verse 189 could not give",
+    "It is the oldest refuge in the world"
+   ],
+   "answer": 2,
+   "explain": "Verse 192 closes the argument of verses 188–191 with a criterion: a refuge is worth its result. The four holy truths, seen 'with clear understanding,' deliver from all pain; mountains and groves deliver from nothing but the walk.",
+   "quote": "That is the safe refuge, that is the best refuge; having gone to that refuge, a man is delivered from all pain.",
+   "anchor": "Verse 192 (Ch. XIV. The Buddha)",
+   "part": 2
+  },
+  {
+   "q": "Verse 194 calls four things 'happy.' Which of these does it name?",
+   "choices": [
+    "The arising of the awakened, the teaching of the True Law, peace in the church, and the devotion of those who are united",
+    "Long life, many sons, full granaries, and victory in war",
+    "Rain in season, cheap grain, a strong king, and healthy cattle",
+    "Silence, solitude, fasting, and sleep"
+   ],
+   "answer": 0,
+   "explain": "Verse 194 is the Buddha chapter's doxology: the happiness it celebrates is entirely communal and doctrinal — an Awakened arising, the Law taught, the church at peace. Set beside Chapter XV's private happinesses, it shows joy widening from the self to the world.",
+   "quote": "Happy is the arising of the awakened, happy is the teaching of the True Law",
+   "anchor": "Verse 194 (Ch. XIV. The Buddha)",
+   "part": 2
+  },
+  {
+   "q": "Why is homage to 'those who deserve homage' praised at the close of the Buddha chapter (verses 195–196)?",
+   "choices": [
+    "Because homage is taxed at a lower rate than sacrifice",
+    "Because the awakened and their disciples have overcome the host of evils and grief — honouring real attainment directs the mind toward it, as Chapter VIII's homage outweighed a century of sacrifice",
+    "Because the awakened demand homage as their due",
+    "Because homage is the first duty of kings"
+   ],
+   "answer": 1,
+   "explain": "Verses 195–196 end the chapter where verse 106 began the argument: reverence is valuable in proportion to the worth of its object and the transformation of the giver. The chapter thus bookends its doctrine of refuge with a doctrine of honour.",
+   "quote": "He who pays homage to those who deserve homage, whether the awakened (Buddha) or their disciples",
+   "anchor": "Verses 195-196 (Ch. XIV. The Buddha)",
+   "part": 2
+  },
+  {
+   "q": "Chapter XV opens with a triple resolution: 'Let us live happily then, not hating those who hate us!' What is the pattern of verses 197–199?",
+   "choices": [
+    "Happiness is promised as a reward after death",
+    "Happiness is a present practice of non-imitation — free from hatred among the hating, free from ailments among the ailing, free from greed among the greedy",
+    "Happiness requires leaving the world for the forest",
+    "Happiness belongs to those who defeat their enemies"
+   ],
+   "answer": 1,
+   "explain": "Verses 197–200 define happiness negatively and presently: it is the refusal to catch the surrounding infection — hatred, ailment, greed — capped by owning nothing and feeding on happiness 'like the bright gods.' The chapter's joy needs no change of circumstances.",
+   "quote": "Let us live happily then, not hating those who hate us!",
+   "anchor": "Verse 197 (Ch. XV. Happiness)",
+   "part": 3
+  },
+  {
+   "q": "Why can those who 'call nothing our own' be 'like the bright gods, feeding on happiness' (verse 200)?",
+   "choices": [
+    "Because the gods feed the homeless from heaven",
+    "Because ownership is the channel of care — what a man calls his own can be lost, envied, and fought over; calling nothing his own, his happiness has no hostages",
+    "Because the gods envy the poor",
+    "Because hunger is abolished by meditation"
+   ],
+   "answer": 1,
+   "explain": "Verse 200 completes verses 197–199: hatred, sickness, and greed are all forms of grasping, and their common cure is non-possession. It prepares Chapter XVI's chain — from pleasure, affection, lust, love, and greed come grief and fear.",
+   "quote": "Let us live happily then, though we call nothing our own!",
+   "anchor": "Verse 200 (Ch. XV. Happiness)",
+   "part": 3
+  },
+  {
+   "q": "'Victory breeds hatred, for the conquered is unhappy.' What state does verse 201 set above both victory and defeat?",
+   "choices": [
+    "Revenge taken quietly",
+    "A second victory, more complete than the first",
+    "The contentment of him who has given up both victory and defeat",
+    "Exile from the kingdom"
+   ],
+   "answer": 2,
+   "explain": "Verse 201 applies verse 5's law — hatred never ceases by hatred — to triumph itself: the victor inherits the conquered man's hatred as his permanent tax. The only exit from the ledger is to leave the game of winning and losing altogether.",
+   "quote": "Victory breeds hatred, for the conquered is unhappy.",
+   "anchor": "Verse 201 (Ch. XV. Happiness)",
+   "part": 3
+  },
+  {
+   "q": "Verse 204 ranks four superlatives. Which pairing does it give for gifts and riches?",
+   "choices": [
+    "Health is the greatest of gifts; contentedness is the best riches",
+    "Sons are the greatest of gifts; land is the best riches",
+    "Learning is the greatest of gifts; gold is the best riches",
+    "Victory is the greatest of gifts; fame is the best riches"
+   ],
+   "answer": 0,
+   "explain": "Verse 204 is Chapter XV's balance sheet: health the greatest gift, contentedness the best riches, trust the best relationship, Nirvana the highest happiness. Each 'best' quietly replaces a worldly candidate — the chapter's whole argument in one verse.",
+   "quote": "Health is the greatest of gifts, contentedness the best riches; trust is the best of relationships, Nirvana the highest happiness.",
+   "anchor": "Verse 204 (Ch. XV. Happiness)",
+   "part": 3
+  },
+  {
+   "q": "Chapter XVI repeats one formula for pleasure, affection, lust, love, and greed: 'From pleasure comes grief, from pleasure comes fear.' Why the repetition?",
+   "choices": [
+    "Because the scribe copied one verse five times by error",
+    "Because every form of attachment carries the same two taxes — grief at loss and fear of loss — and freedom from the attachment is freedom from both",
+    "Because pleasure is forbidden by the monastic rule alone",
+    "Because grief and fear are sent by Mara as punishments"
+   ],
+   "answer": 1,
+   "explain": "Verses 212–216 are a litany with one variable changed at a time, like an experiment: whatever the attachment, the yield is grief and fear. Verse 211 draws the rule — 'let no man love anything; loss of the beloved is evil.'",
+   "quote": "From pleasure comes grief, from pleasure comes fear; he who is free from pleasure knows neither grief nor fear.",
+   "anchor": "Verse 212 (Ch. XVI. Pleasure)",
+   "part": 3
+  },
+  {
+   "q": "How do a man's good works 'receive him' when he goes from this world to the other (verse 220)?",
+   "choices": [
+    "They are written in a book shown to the judge of the dead",
+    "They wait like treasure buried at the border",
+    "As kinsmen receive a friend on his return from afar — his deeds are the only company and welcome that survive the journey",
+    "They purchase him a better birth from the gods"
+   ],
+   "answer": 2,
+   "explain": "Verses 219–220 pair the homecoming everyone knows — kinsmen saluting the long-absent traveller — with the one journey no kinsman can attend. The simile makes karma intimate: what receives you is what you have done.",
+   "quote": "In like manner his good works receive him who has done good, and has gone from this world to the other",
+   "anchor": "Verse 220 (Ch. XV. Happiness)",
+   "part": 3
+  },
+  {
+   "q": "'Let a man leave anger, let him forsake pride, let him overcome all bondage!' What condition does verse 221 attach to freedom from suffering?",
+   "choices": [
+    "That a man be born in a priestly family",
+    "That he is not attached to name and form, and calls nothing his own",
+    "That he never speaks to the angry",
+    "That he completes a hundred days of fasting"
+   ],
+   "answer": 1,
+   "explain": "Verse 221 opens the Anger chapter by naming anger's root rather than its symptoms: attachment to name and form, and the claim 'mine.' Chapter XV's non-possession returns as the precondition — no sufferings befall the man who calls nothing his own.",
+   "quote": "Let a man leave anger, let him forsake pride, let him overcome all bondage!",
+   "anchor": "Verse 221 (Ch. XVII. Anger)",
+   "part": 3
+  },
+  {
+   "q": "Why is the man who 'holds back rising anger like a rolling chariot' called 'a real driver' (verse 222)?",
+   "choices": [
+    "Because chariot-driving is the noblest profession",
+    "Because other people are but holding the reins — they grip the equipment of control without controlling the thing that is actually running away",
+    "Because anger must be driven to the battlefield",
+    "Because a driver is praised by kings"
+   ],
+   "answer": 1,
+   "explain": "Verse 222's joke is precise: holding reins is the posture of driving; stopping the chariot is the act. The image measures all merely formal self-control — the tonsure of verse 264, the yellow gown of verse 307 — against the real arrest of anger mid-course.",
+   "quote": "He who holds back rising anger like a rolling chariot, him I call a real driver; other people are but holding the reins.",
+   "anchor": "Verse 222 (Ch. XVII. Anger)",
+   "part": 3
+  },
+  {
+   "q": "Verse 223 gives a fourfold prescription: 'overcome anger by love, evil by good, the greedy by liberality, the liar by truth.' Why must each vice be met by its opposite rather than its match?",
+   "choices": [
+    "Because opposites are cheaper than matches",
+    "Because matching a vice continues it — hatred by hatred never ceases, as verse 5 established; only the contrary quality starves the vice of its fuel",
+    "Because the law prescribes these four pairings",
+    "Because love, good, liberality, and truth are the four castes of virtue"
+   ],
+   "answer": 1,
+   "explain": "Verse 223 is the Twin-Verses' 'old rule' expanded into a complete table of antidotes. Each pairing is a refusal of retaliation's logic, which Chapter X already showed in speech: answering in kind keeps the wheel turning.",
+   "quote": "Let a man overcome anger by love, let him overcome evil by good; let him overcome the greedy by liberality, the liar by truth!",
+   "anchor": "Verse 223 (Ch. XVII. Anger)",
+   "part": 3
+  },
+  {
+   "q": "'They blame him who sits silent, they blame him who speaks much, they also blame him who says little.' What conclusion does verse 227 draw?",
+   "choices": [
+    "That a man should leave society altogether",
+    "That there is no one on earth who is not blamed — blame is a constant of the world, not a signal about one's conduct, so it cannot be steered by",
+    "That silence is blamed least and is therefore best",
+    "That the blamer should be punished by the king"
+   ],
+   "answer": 1,
+   "explain": "Verse 227 (spoken to Atula) completes verse 81's rock: since every posture — silence, much speech, little speech — draws blame, blame carries no information. Verse 228 adds that no one was, is, or will be always blamed or always praised.",
+   "quote": "They blame him who sits silent, they blame him who speaks much, they also blame him who says little",
+   "anchor": "Verse 227 (Ch. XVII. Anger)",
+   "part": 3
+  },
+  {
+   "q": "Why does verse 254 deny that a man is 'a Samana by outward acts'?",
+   "choices": [
+    "Because outward acts are forbidden to monks",
+    "Because the title follows the inner state — the world delights in vanity, but the Tathagatas are free from vanity; no path runs 'through the air' of appearances",
+    "Because Samana is a title conferred by the king",
+    "Because outward acts belong to householders"
+   ],
+   "answer": 1,
+   "explain": "Verse 254, at the end of the Impurity chapter, states the principle Chapter XIX will apply title by title: just, learned, elder, Samana, Bhikshu, Muni, Ariya — every honour is redefined by substance against outward marks.",
+   "quote": "There is no path through the air, a man is not a Samana by outward acts.",
+   "anchor": "Verse 254 (Ch. XVIII. Impurity)",
+   "part": 3
+  },
+  {
+   "q": "What makes a man 'just,' according to verses 256–257?",
+   "choices": [
+    "Carrying a matter swiftly and by violence, so that order is restored",
+    "Being appointed judge by the king",
+    "Distinguishing both right and wrong, being learned, and leading others not by violence but by law and equity",
+    "Never having been accused of anything"
+   ],
+   "answer": 2,
+   "explain": "Chapter XIX (The Just) opens its redefinitions with the judge: violence in deciding is injustice even when the verdict is right. The just man is 'guarded by the law and intelligent' — the title is earned by method, not office.",
+   "quote": "A man is not just if he carries a matter by violence",
+   "anchor": "Verses 256-257 (Ch. XIX. The Just)",
+   "part": 3
+  },
+  {
+   "q": "'A man is not an elder because his head is grey.' What does verse 260 call the grey head without the substance?",
+   "choices": [
+    "A venerable sign of the ancestors",
+    "Old-in-vain — age may be ripe while the man is empty; the elder is the one in whom there is truth, virtue, love, restraint, and moderation",
+    "A punishment for former sins",
+    "The mark of the highest caste"
+   ],
+   "answer": 1,
+   "explain": "Verses 260–261 continue Chapter XIX's audit of titles: grey hair is chronology, not attainment. Verse 261's elder is defined by five possessions, none of which time alone can give — the same form as verse 258's 'learned' and verse 264's 'Samana.'",
+   "quote": "A man is not an elder because his head is grey",
+   "anchor": "Verse 260 (Ch. XIX. The Just)",
+   "part": 3
+  },
+  {
+   "q": "Why does 'tonsure' fail to make an undisciplined man a Samana (verse 264)?",
+   "choices": [
+    "Because the tonsure must be performed by a senior monk",
+    "Because a man still held captive by desire and greediness cannot be made a quiet man by a haircut — the Samana is the one who has quieted all evil, small or large",
+    "Because falsehood is punished by expulsion",
+    "Because the razor must be of a special metal"
+   ],
+   "answer": 1,
+   "explain": "Verse 264 gives Chapter XIX's method its sharpest example: the most visible mark of the religious life is worthless without the invisible fact. Verse 265 supplies the positive definition — he who always quiets evil is called a Samana, 'because he has quieted all evil.'",
+   "quote": "Not by tonsure does an undisciplined man who speaks falsehood become a Samana",
+   "anchor": "Verse 264 (Ch. XIX. The Just)",
+   "part": 3
+  },
+  {
+   "q": "A man is called Ariya (elect) not for injuring no one by accident of weakness, but why (verse 270)?",
+   "choices": [
+    "Because he is born in the Ariya caste",
+    "Because he has pity on all living creatures — the title rests on the positive disposition toward beings, the same ground Chapter X built non-killing on",
+    "Because he has memorised the law",
+    "Because he injures only when commanded"
+   ],
+   "answer": 1,
+   "explain": "Verse 270 closes the part's redefinitions by giving even 'elect' a moral rather than hereditary sense: pity on all creatures. It reaches back to verse 129 — all men tremble at punishment — and forward to the Brahmana chapter, where every title is re-founded the same way.",
+   "quote": "because he has pity on all living creatures, therefore is a man called Ariya",
+   "anchor": "Verse 270 (Ch. XIX. The Just)",
+   "part": 3
+  },
+  {
+   "q": "Verse 273 ranks four 'bests.' What is the best of ways, and the best of truths?",
+   "choices": [
+    "The best of ways is the road to the capital; the best of truths, the king's word",
+    "The best of ways is the eightfold; the best of truths, the four words",
+    "The best of ways is solitude; the best of truths, silence",
+    "The best of ways is the middle road of trade; the best of truths, experience"
+   ],
+   "answer": 1,
+   "explain": "Chapter XX (The Way) opens with the path's credentials: the eightfold way among ways, the four truths among truths (the 'four holy truths' of verse 190), passionlessness among virtues. The chapter then insists this way, and no other, purifies intelligence.",
+   "quote": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness",
+   "anchor": "Verse 273 (Ch. XX. The Way)",
+   "part": 4
+  },
+  {
+   "q": "Why does verse 274 say of the way, 'there is no other that leads to the purifying of intelligence'?",
+   "choices": [
+    "Because all other roads are closed by the king",
+    "Because everything else is the deceit of Mara — the tempter's alternatives all promise the same purification and deliver bondage instead",
+    "Because the way is too narrow for rivals",
+    "Because the Buddhas forbade other paths"
+   ],
+   "answer": 1,
+   "explain": "Verse 274's exclusiveness is diagnostic, not sectarian: Mara's deceits are precisely the paths that look like this one. Verse 275 gives the positive warrant — the way was preached by one who had himself understood 'the removal of the thorns.'",
+   "quote": "This is the way, there is no other that leads to the purifying of intelligence.",
+   "anchor": "Verse 274 (Ch. XX. The Way)",
+   "part": 4
+  },
+  {
+   "q": "'You yourself must make an effort. The Tathagatas (Buddhas) are only preachers.' What limit on teachers does verse 276 state?",
+   "choices": [
+    "Teachers may preach only on feast days",
+    "Teachers are forbidden to accept gifts",
+    "No teacher can walk the way for you — the Buddhas show the road; freedom from Mara's bondage comes only to the thoughtful who enter it themselves",
+    "Teachers must themselves be kings"
+   ],
+   "answer": 2,
+   "explain": "Verse 276 is the Dhammapada's doctrine of responsibility in one line, and it governs the whole book's use: verses can point, reprove, and encourage (verse 76's wise man), but the effort — Chapter II's earnestness — cannot be delegated.",
+   "quote": "You yourself must make an effort. The Tathagatas (Buddhas) are only preachers.",
+   "anchor": "Verse 276 (Ch. XX. The Way)",
+   "part": 4
+  },
+  {
+   "q": "'All created things perish' — why does knowing and seeing this make a man 'passive in pain' (verse 277)?",
+   "choices": [
+    "Because pain is an illusion that vanishes when named",
+    "Because he who sees impermanence stops demanding permanence from perishing things — the demand, not the pain, is what he gives up; this is the way to purity",
+    "Because the wise feel no sensations at all",
+    "Because death ends all things equally"
+   ],
+   "answer": 1,
+   "explain": "Verses 277–279 run the three marks as three paths to purity: things perish, things are pain, things are not-self. Verse 277's 'passive in pain' is not numbness but the withdrawal of protest — Chapter XIII's bubble seen steadily.",
+   "quote": "All created things perish,' he who knows and sees this becomes passive in pain; this is the way to purity.",
+   "anchor": "Verse 277 (Ch. XX. The Way)",
+   "part": 4
+  },
+  {
+   "q": "Verse 281 guards three 'roads of action.' Which three?",
+   "choices": [
+    "Speech watched, mind well restrained, and no wrong committed with the body",
+    "Road, river, and mountain path",
+    "Giving, morality, and meditation as separate careers",
+    "The road of the householder, the road of the monk, and the road of the king"
+   ],
+   "answer": 0,
+   "explain": "Verse 281 opens the Miscellaneous chapter by reuniting the book's trainings: body, speech, and mind are the three channels through which every deed in the Dhammapada flows — Chapter X policed the first two, Chapter III the third. Keep the three roads clear, and 'he will achieve the way which is taught by the wise.'",
+   "quote": "Watching his speech, well restrained in mind, let a man never commit any wrong with his body!",
+   "anchor": "Verse 281 (Ch. XXI. Miscellaneous)",
+   "part": 4
+  },
+  {
+   "q": "'Cut down the whole forest (of lust), not a tree only!' Why the whole forest (verse 283)?",
+   "choices": [
+    "Because single trees regrow from the stump",
+    "Because danger comes out of the forest — lust is an ecology, not a single growth; until forest and undergrowth are cut, the mind stays in bondage",
+    "Because timber is needed for the monastery",
+    "Because the king ordered the forest cleared"
+   ],
+   "answer": 1,
+   "explain": "Verse 283's parenthesis does the work: the forest is lust itself, and piecemeal reform leaves the system standing. Verse 284's calf bound to its mother by even 'the smallest' love of man toward women is the same point at the scale of a single thread.",
+   "quote": "Cut down the whole forest (of lust), not a tree only!",
+   "anchor": "Verse 283 (Ch. XXI. Miscellaneous)",
+   "part": 4
+  },
+  {
+   "q": "Why should a wise man leave a small pleasure when he sees a great one (verse 290)?",
+   "choices": [
+    "Because all pleasure is forbidden without exception",
+    "Because pleasures are ranked by the law in a fixed table",
+    "Because the exchange is the same prudence as any trade — the small pleasure is the price of the great, and only folly refuses the bargain",
+    "Because the great pleasure is reserved for kings"
+   ],
+   "answer": 2,
+   "explain": "Verse 290 states the Miscellaneous chapter's economics of renunciation: giving up is not loss but purchase. It answers Chapter XVI from the positive side — grief comes from pleasure clung to, not from pleasure wisely traded upward.",
+   "quote": "If by leaving a small pleasure one sees a great pleasure, let a wise man leave the small pleasure, and look to the great.",
+   "anchor": "Verse 290 (Ch. XXI. Miscellaneous)",
+   "part": 4
+  },
+  {
+   "q": "'He who says what is not, goes to hell.' Whom else does verse 306 send to the same place?",
+   "choices": [
+    "Him who speaks too much at assemblies",
+    "Him who, having done a thing, says 'I have not done it' — after death both are equal, men with evil deeds",
+    "Him who forgets a verse of the law",
+    "Him who doubts the existence of hell"
+   ],
+   "answer": 1,
+   "explain": "Chapter XXII (Hell) begins with the two forms of falsehood — the lie about the world and the lie about oneself — and equalises them. Denial is not a lesser sin than invention; both are the same refusal of fact.",
+   "quote": "He who says what is not, goes to hell",
+   "anchor": "Verse 306 (Ch. XXII. Hell)",
+   "part": 4
+  },
+  {
+   "q": "Why do men 'whose shoulders are covered with the yellow gown' nevertheless go to hell (verse 307)?",
+   "choices": [
+    "Because the gown was given by an unworthy donor",
+    "Because they are ill-conditioned and unrestrained — the robe marks the office, but the deeds decide the destination, as with the tonsure of verse 264",
+    "Because the gown must be worn only in the rains",
+    "Because hell receives all who wear yellow"
+   ],
+   "answer": 1,
+   "explain": "Verse 307 is Chapter XIX's doctrine photographed in hell: outward religion without inward restraint is not a lesser attainment but an aggravation — 'such evil-doers by their evil deeds go to hell.' The next verses add the grass-blade and the red-hot iron ball to the same lesson.",
+   "quote": "Many men whose shoulders are covered with the yellow gown are ill-conditioned and unrestrained",
+   "anchor": "Verse 307 (Ch. XXII. Hell)",
+   "part": 4
+  },
+  {
+   "q": "'As a grass-blade, if badly grasped, cuts the arm, badly-practised asceticism leads to hell.' What is verse 311's point?",
+   "choices": [
+    "That grass should not be touched by monks",
+    "That asceticism is a tool with an edge: the same practice saves or wounds according to how it is grasped — form without understanding cuts the practitioner",
+    "That hell is reached by a grassy road",
+    "That arms must be bandaged before ceremonies"
+   ],
+   "answer": 1,
+   "explain": "Verse 311 gives the Hell chapter its most portable image: instruments are not good in themselves. It is the exact counterpart of verse 124 — poison does not affect the unwounded hand; everything depends on the state of the one who handles it.",
+   "quote": "As a grass-blade, if badly grasped, cuts the arm, badly-practised asceticism leads to hell.",
+   "anchor": "Verse 311 (Ch. XXII. Hell)",
+   "part": 4
+  },
+  {
+   "q": "Why is the elephant in battle the model of verse 320 — 'Silently shall I endure abuse'?",
+   "choices": [
+    "Because elephants cannot hear abuse",
+    "Because the elephant endures the arrow sent from the bow without breaking ranks — abuse is to be borne the same way, in silence, because the world is ill-natured",
+    "Because kings ride elephants into assemblies",
+    "Because abuse is a form of warfare declared by law"
+   ],
+   "answer": 1,
+   "explain": "Chapter XXIII (The Elephant) turns the book's largest animal into its ethics of endurance: the trained elephant under arrows is what verse 81's rock was under blame and praise. Verse 321 adds that the tamed is best among men too — 'he who silently endures abuse.'",
+   "quote": "Silently shall I endure abuse as the elephant in battle endures the arrow sent from the bow",
+   "anchor": "Verse 320 (Ch. XXIII. The Elephant)",
+   "part": 4
+  },
+  {
+   "q": "Mules, Sindhu horses, and great elephants are all good 'if tamed.' What does verse 322 set above them all?",
+   "choices": [
+    "The war-elephant of the king",
+    "The elephant that remembers its grove",
+    "He who tames himself is better still — self-taming outranks every tamed animal, as self-conquest outranked the thousand battles of verse 103",
+    "The horse that wins the race"
+   ],
+   "answer": 2,
+   "explain": "Verse 322 returns the Elephant chapter to the book's centre: every external taming is a picture of the one that matters. The rider with the hook in verse 326 is the same man, now holding his own mind.",
+   "quote": "but he who tames himself is better still",
+   "anchor": "Verse 322 (Ch. XXIII. The Elephant)",
+   "part": 4
+  },
+  {
+   "q": "'This mind of mine went formerly wandering about as it liked... but I shall now hold it in thoroughly.' To what is the holding compared in verse 326?",
+   "choices": [
+    "To a shepherd penning sheep",
+    "To a rider who holds the furious elephant in with the hook",
+    "To a gaoler locking a gate",
+    "To a fletcher straightening an arrow"
+   ],
+   "answer": 1,
+   "explain": "Verse 326 completes the chapter's figure: the mind is the elephant, and its keeper is also itself — Chapter XII's 'self is the lord of self' in a single image. Verse 327 draws the moral: draw yourself out of the evil way, like an elephant sunk in mud.",
+   "quote": "This mind of mine went formerly wandering about as it liked, as it listed, as it pleased",
+   "anchor": "Verse 326 (Ch. XXIII. The Elephant)",
+   "part": 4
+  },
+  {
+   "q": "If a man finds 'a prudent companion who walks with him, is wise, and lives soberly,' what should he do (verse 328)?",
+   "choices": [
+    "Test him for a year before speaking",
+    "Walk with him, overcoming all dangers, happy, but considerate",
+    "Appoint him his teacher and retire",
+    "Leave him, lest attachment form"
+   ],
+   "answer": 1,
+   "explain": "Verses 328–330 close the part by answering verse 61 across the whole book: companionship with the wise is to be kept gladly; companionship with a fool is worse than the elephant's forest solitude. The Fool chapter's warning and the Wise Man chapter's promise meet here.",
+   "quote": "If a man find a prudent companion who walks with him, is wise, and lives soberly, he may walk with him",
+   "anchor": "Verse 328 (Ch. XXIII. The Elephant)",
+   "part": 4
+  },
+  {
+   "q": "Why does the thirst of a thoughtless man grow 'like a creeper' (verse 334)?",
+   "choices": [
+    "Because creepers are planted by Mara",
+    "Because thirst spreads by contact and climbing — he runs from life to life, like a monkey seeking fruit in the forest, and the seeking itself is the growth",
+    "Because thoughtless men drink too much water",
+    "Because creepers grow only in the rains"
+   ],
+   "answer": 1,
+   "explain": "Chapter XXIV (Thirst) opens with the book's final diagnosis: craving is not a state but a growth habit, and its fruit-seeking carries the man from life to life. Verse 335's Birana grass and verse 336's lotus leaf give the two outcomes of the same plant imagery.",
+   "quote": "The thirst of a thoughtless man grows like a creeper; he runs from life to life, like a monkey seeking fruit in the forest.",
+   "anchor": "Verse 334 (Ch. XXIV. Thirst)",
+   "part": 5
+  },
+  {
+   "q": "What happens to the man who overcomes 'this fierce thirst, difficult to be conquered' (verse 336)?",
+   "choices": [
+    "He is reborn as a god",
+    "His sufferings fall off from him, like water-drops from a lotus leaf",
+    "He forgets all his former lives",
+    "He is honoured by the king"
+   ],
+   "answer": 1,
+   "explain": "Verse 336's lotus leaf is the book's cleanest image of non-attachment: water touches the leaf and does not wet it. Set against verse 334's creeper, the chapter's whole teaching is the difference between what clings and what cannot be clung to.",
+   "quote": "He who overcomes this fierce thirst, difficult to be conquered in this world, sufferings fall off from him, like water-drops from a lotus leaf.",
+   "anchor": "Verse 336 (Ch. XXIV. Thirst)",
+   "part": 5
+  },
+  {
+   "q": "Why must the hearers 'dig up the root of thirst' rather than trim its growth (verse 337)?",
+   "choices": [
+    "Because roots are where the sweetness is, like the Usira root men dig for",
+    "Because trimming is forbidden during the rains",
+    "Because thirst cut at the surface regrows from its feeders — the digging must reach the root, as the Usira-digger digs for the sweet-scented root itself",
+    "Because Mara hides beneath the roots"
+   ],
+   "answer": 2,
+   "explain": "Verse 337's command is urgent and agricultural: the assembly is told to dig as a man digs who wants the Usira root — for the thing itself, not the foliage. Verse 338's tree, which grows again while its root is safe, proves the necessity from the other side.",
+   "quote": "dig up the root of thirst, as he who wants the sweet-scented Usira root",
+   "anchor": "Verse 337 (Ch. XXIV. Thirst)",
+   "part": 5
+  },
+  {
+   "q": "'As a tree, even though it has been cut down, is firm so long as its root is safe, and grows again.' What follows for suffering (verse 338)?",
+   "choices": [
+    "That trees should never be cut",
+    "That suffering returns while the feeders of thirst are undestroyed — pain, like the tree, is perennial from its root",
+    "That gardeners are the wisest of men",
+    "That a cut tree is a warning to kings"
+   ],
+   "answer": 1,
+   "explain": "Verse 338 completes verse 337's command with its reason: surface victories over craving are seasonal. The chapter's botany is consistent from creeper to tree — what is rooted, regrows; therefore the work is at the root, which verse 283's whole forest already demanded.",
+   "quote": "As a tree, even though it has been cut down, is firm so long as its root is safe, and grows again",
+   "anchor": "Verse 338 (Ch. XXIV. Thirst)",
+   "part": 5
+  },
+  {
+   "q": "Chapter XXV (The Bhikshu) begins its restraints sense by sense. Which does verse 360 name first, and what is the pattern?",
+   "choices": [
+    "Restraint in the tongue, as the most dangerous sense",
+    "Restraint in the eye — then ear, nose, and tongue: restraint in each gate of sense is 'good,' because each gate is an entrance for thirst",
+    "Restraint in the hand, as the instrument of deeds",
+    "Restraint in walking, as the monk's public sign"
+   ],
+   "answer": 1,
+   "explain": "Verses 360–361 build the Bhikshu's definition outward from the senses to body, speech, and thought, concluding: 'A Bhikshu, restrained in all things, is freed from all pain.' It is verse 281's three roads with the sense-gates added as their suburbs.",
+   "quote": "Restraint in the eye is good, good is restraint in the ear, in the nose restraint is good, good is restraint in the tongue.",
+   "anchor": "Verse 360 (Ch. XXV. The Bhikshu)",
+   "part": 5
+  },
+  {
+   "q": "What does verse 361 promise the Bhikshu who is 'restrained in all things'?",
+   "choices": [
+    "A large following of lay disciples",
+    "Freedom from all pain",
+    "A long life in the monastery",
+    "The title of elder"
+   ],
+   "answer": 1,
+   "explain": "Verse 361's promise is total because its condition is total: body, speech, and thought restrained leaves pain no channel. The chapter's later verses (375's watchfulness, contentedness, restraint under the law) are the same condition itemised as a rule of life.",
+   "quote": "A Bhikshu, restrained in all things, is freed from all pain.",
+   "anchor": "Verse 361 (Ch. XXV. The Bhikshu)",
+   "part": 5
+  },
+  {
+   "q": "'And this is the beginning here for a wise Bhikshu.' What does verse 375 put first?",
+   "choices": [
+    "Memorising the whole law before all else",
+    "Building a cell in the forest",
+    "Watchfulness over the senses, contentedness, restraint under the law — and keeping noble friends whose life is pure and who are not slothful",
+    "Begging through the village in silence"
+   ],
+   "answer": 2,
+   "explain": "Verse 375 calls itself a beginning and starts where Chapter II started — watchfulness — adding contentedness (Chapter XV's best riches), restraint under the law, and company (verse 61's rule, verse 328's companion). The whole Dhammapada is folded into the Bhikshu's first step.",
+   "quote": "And this is the beginning here for a wise Bhikshu: watchfulness over the senses, contentedness, restraint under the law",
+   "anchor": "Verse 375 (Ch. XXV. The Bhikshu)",
+   "part": 5
+  },
+  {
+   "q": "The young Bhikshu who applies himself to the doctrine 'brightens up this world.' Like what (verse 382)?",
+   "choices": [
+    "Like the sun at dawn over the eastern gate",
+    "Like a lamp lit in a window",
+    "Like the moon when free from clouds",
+    "Like a fire kindled on a hill"
+   ],
+   "answer": 2,
+   "explain": "Verse 382's moon clears the clouds as the applied mind clears its obscurations — the image assumes effort, not age, is the variable: even a young Bhikshu brightens the world. It answers verse 260's grey head from the side of youth.",
+   "quote": "He who, even as a young Bhikshu, applies himself to the doctrine of Buddha, brightens up this world, like the moon when free from clouds.",
+   "anchor": "Verse 382 (Ch. XXV. The Bhikshu)",
+   "part": 5
+  },
+  {
+   "q": "Chapter XXVI defines the true Brahmana by a repeated formula. What is the formula's shape?",
+   "choices": [
+    "'Him I call indeed a Brahmana who...' followed by a quality of conduct or attainment, verse after verse",
+    "A list of the Brahmana's ancestors and gotras",
+    "The names of the sacrifices he has performed",
+    "A description of his dress and sacred thread"
+   ],
+   "answer": 0,
+   "explain": "Chapter XXVI (The Brahmana) is the book's longest act of redefinition — some forty verses of 'Him I call indeed a Brahmana who...' — completing what Chapter XIX began with 'just,' 'learned,' and 'elder': the highest title in the society is reassigned, verse by verse, to conduct and knowledge.",
+   "quote": "Him I call indeed a Brahmana who does not offend by body, word, or thought, and is controlled on these three points.",
+   "anchor": "Verse 391 (Ch. XXVI. The Brahmana)",
+   "part": 5
+  },
+  {
+   "q": "Once a man has understood the law as taught by the Well-awakened, how should he worship it (verse 392)?",
+   "choices": [
+    "With daily offerings of flowers and incense",
+    "Carefully, as the Brahmana worships the sacrificial fire",
+    "In secret, telling no one",
+    "Only on the days of the full moon"
+   ],
+   "answer": 1,
+   "explain": "Verse 392 deliberately borrows the Brahmana's own most careful act — tending the sacrificial fire — and transfers its reverence to the understood law. The chapter's strategy throughout is this: keep the old words, replace their objects.",
+   "quote": "let him worship it carefully, as the Brahmana worships the sacrificial fire",
+   "anchor": "Verse 392 (Ch. XXVI. The Brahmana)",
+   "part": 5
+  },
+  {
+   "q": "'I do not call a man a Brahmana because of his origin or of his mother.' Whom does verse 396 call a Brahmana instead?",
+   "choices": [
+    "The rich man who endows temples",
+    "The man who can recite the Vedas by heart",
+    "The poor, who is free from all attachments — the arrogant wealthy man of good birth is expressly refused the name",
+    "The eldest son of a Brahmana mother"
+   ],
+   "answer": 2,
+   "explain": "Verse 396 states the chapter's thesis as a direct refusal: birth confers nothing, wealth with arrogance less than nothing. The name goes to poverty of possessions joined to freedom from attachment — verse 200's 'calling nothing our own' wearing the highest title in India.",
+   "quote": "I do not call a man a Brahmana because of his origin or of his mother.",
+   "anchor": "Verse 396 (Ch. XXVI. The Brahmana)",
+   "part": 5
+  },
+  {
+   "q": "What kind of speech marks the Brahmana of verse 408?",
+   "choices": [
+    "Speech in the sacred language only",
+    "True speech, instructive and free from harshness, so that he offend no one",
+    "Speech only when questioned by a king",
+    "Complete silence throughout the rains"
+   ],
+   "answer": 1,
+   "explain": "Verse 408 applies Chapter X's speech ethic — verse 133's ban on harshness — as a title deed: the Brahmana's tongue is true, teaching, and inoffensive. In the chapter's catalogue, speech is treated as strictly as birth is dismissed.",
+   "quote": "Him I call indeed a Brahmana who utters true speech, instructive and free from harshness, so that he offend no one.",
+   "anchor": "Verse 408 (Ch. XXVI. The Brahmana)",
+   "part": 5
+  },
+  {
+   "q": "Verse 413 calls the Brahmana 'bright like the moon, pure, serene, undisturbed.' What has been extinguished in him?",
+   "choices": [
+    "His memory of former births",
+    "All gaiety — the restless lightness of mind that Chapter XXIV's thirst kept alight",
+    "His need for food and sleep",
+    "His compassion for the world"
+   ],
+   "answer": 1,
+   "explain": "Verse 413's moon is verse 382's moon matured: brightness without disturbance. 'In whom all gaiety is extinct' names the end of craving's flicker — the serene opposite of the monkey of verse 334, running from life to life after fruit.",
+   "quote": "Him I call indeed a Brahmana who is bright like the moon, pure, serene, undisturbed, and in whom all gaiety is extinct.",
+   "anchor": "Verse 413 (Ch. XXVI. The Brahmana)",
+   "part": 5
+  },
+  {
+   "q": "The book's final verse (423) crowns the Brahmana with what knowledge?",
+   "choices": [
+    "Knowledge of the Vedas and the sacrifices",
+    "Knowledge of his former abodes, sight of heaven and hell, the end of births reached, and perfection in knowledge — a sage, a Muni, who has obtained the perfection of all things",
+    "Knowledge of the king's counsels",
+    "Knowledge of every road in the kingdom"
+   ],
+   "answer": 1,
+   "explain": "Verse 423 closes the Dhammapada where verse 1 began: the mind. The last Brahmana is defined by complete knowledge — former abodes, heaven and hell, births ended — the full reversal of the fool of verse 60, for whom life was long because he did not know the true law.",
+   "quote": "Him I call indeed a Brahmana who knows his former abodes, who sees heaven and hell, has reached the end of births",
+   "anchor": "Verse 423 (Ch. XXVI. The Brahmana)",
+   "part": 5
+  }
+ ]
+}

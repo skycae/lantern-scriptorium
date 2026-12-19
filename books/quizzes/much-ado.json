@@ -1,0 +1,1532 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Soldiers home from the wars, and a merry war of words about to resume.",
+  "1": "A servant overhears the Prince in an orchard — and a household starts planning from a fragment.",
+  "2": "Don John the bastard explains himself: he would rather be a canker in a hedge than a rose.",
+  "3": "Masks, dances, and mistaken partners: the ball where every tongue says more than it should.",
+  "4": "Borachio designs the window trick; Don John buys it for a thousand ducats.",
+  "5": "Benedick hides in the arbour and hears, by design, that Beatrice loves him to distraction.",
+  "6": "Now Beatrice's turn in the arbour: Hero and Ursula let her overhear that she is scorned for pride.",
+  "7": "Benedick appears lovesick and trimmed; the Prince mocks; Don John delivers his slander.",
+  "8": "A wedding becomes a trial; a bride falls; a friar proposes a fiction to cure a fiction.",
+  "9": "A father challenges a count; a constable arrives with the truth in bad prose.",
+  "10": "Benedick fails at poetry, succeeds at honesty, and hears that Hero lives in more senses than one.",
+  "11": "A tomb, an epitaph, and a night of mourning for a woman who is not dead.",
+  "12": "Masks again — but this time the lady under the veil is the one who was buried."
+ },
+ "questions": [
+  {
+   "q": "What news does the Messenger bring that opens the play?",
+   "choices": [
+    "Don Pedro of Aragon comes to Messina that night, having lost very few men of any sort in a successful action",
+    "Don Pedro has been defeated and is fleeing",
+    "Leonato's son has been killed in battle",
+    "The King of France has declared war"
+   ],
+   "answer": 0,
+   "explain": "'I learn in this letter that Don Pedro of Arragon comes this night to Messina' — victory and visit together set the comedy's holiday in motion.",
+   "quote": "I learn in this letter that Don Pedro of Arragon comes this night to Messina",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "Why does Beatrice ask after 'Signior Mountanto' — Benedick?",
+   "choices": [
+    "She hopes to marry him and seeks news anxiously",
+    "Their 'merry war' of wit is already famous; her mocking questions about whether he has returned, and how many he has killed, are her way of opening fire",
+    "She is his sister and worries for him",
+    "She has bet money on his death"
+   ],
+   "answer": 1,
+   "explain": "'There is a kind of merry war betwixt Signior Benedick and her' — Leonato explains what the audience is watching.",
+   "quote": "There is a kind of merry war betwixt Signior Benedick and her",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "Why does Leonato warn the Messenger 'You must not, sir, mistake my niece'?",
+   "choices": [
+    "Beatrice is engaged to the Messenger's brother",
+    "Beatrice has insulted Don Pedro",
+    "Beatrice's wit sounds like contempt to a stranger; her uncle wants it understood that the skirmish is sport, not malice",
+    "The Messenger has confused Beatrice with Hero"
+   ],
+   "answer": 2,
+   "explain": "The warning is the play's instruction to its audience too: read the insults as a form of intimacy.",
+   "quote": "You must not, sir, mistake my niece",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "What does Beatrice's 'stuffed man' jibe at Benedick mean?",
+   "choices": [
+    "That Benedick has grown fat in the wars",
+    "That Benedick wears padded armour",
+    "That Benedick is a tailor's dummy come to life",
+    "That Benedick is a dummy stuffed with diseases and boasting — a soldier whose reputation, she claims, is all padding"
+   ],
+   "answer": 3,
+   "explain": "'He is no less than a stuffed man' — her wit reduces the returned hero to a mannequin, and he will repay her in kind.",
+   "quote": "he is no less than a stuffed man; but for the",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "Why does Benedick's 'What! my dear Lady Disdain' greeting matter?",
+   "choices": [
+    "It names their relationship in a breath: her disdain is a title he has given her, and the duel of insults that follows is a ritual both plainly enjoy",
+    "He mistakes Beatrice for another lady",
+    "He is announcing his engagement to her",
+    "He believes she has been ill"
+   ],
+   "answer": 0,
+   "explain": "'What! my dear Lady Disdain, are you yet living?' The endearment inside the insult is the whole affair in embryo.",
+   "quote": "What! my dear Lady Disdain, are you yet living?",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "Why does Claudio confide his love for Hero to Don Pedro rather than wooing her himself at once?",
+   "choices": [
+    "Athenian law forbids direct courtship",
+    "He is tongue-tied and reverent before her; the Prince offers to woo in his name at the masked ball, in disguise",
+    "Hero has refused Claudio twice already",
+    "Claudio is leaving Messina at dawn"
+   ],
+   "answer": 1,
+   "explain": "The proxy wooing is the play's first act of delegation — and delegation, in Messina, is how misunderstandings are manufactured.",
+   "quote": "I learn in this letter that Don Pedro of Arragon comes this night to Messina",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "What does Benedick swear about marriage in this scene?",
+   "choices": [
+    "That he will marry within the month",
+    "That he loves Beatrice secretly",
+    "That he will die a bachelor — he thanks God and his cold blood for it, and would rather be turned into a dog for such a barking",
+    "That marriage should be abolished in Messina"
+   ],
+   "answer": 2,
+   "explain": "His oath is the stake the plot will collect: the play's business is to make this man eat his words with joy.",
+   "quote": "There is a kind of merry war betwixt Signior Benedick and her",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "Why is Don Pedro's company 'no less than a stuffed man' exchange followed by war talk important?",
+   "choices": [
+    "It shows the wars are not really over",
+    "It explains Messina's tax policy",
+    "It introduces Don John's treason",
+    "It establishes that these soldiers have come home to a different campaign — love and wit in Messina replacing arms abroad"
+   ],
+   "answer": 3,
+   "explain": "The play's wars are merry from here on: skirmishes of wit, sieges of hearts, and one real casualty — Hero's reputation.",
+   "quote": "he is no less than a stuffed man; but for the",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "What does Beatrice's 'Scratching could not make it worse' retort tell us about her weapon?",
+   "choices": [
+    "She turns Benedick's compliment inside out instantly — if her face pleased him, scratching could not worsen it — showing her wit works by seizing his own words",
+    "She is genuinely offended and near tears",
+    "She has prepared the speech in advance",
+    "She misunderstands his meaning entirely"
+   ],
+   "answer": 0,
+   "explain": "'Scratching could not make it worse, and ’twere such a face' — her method is reversal at speed, which is why Benedick calls her his dear Lady Disdain.",
+   "quote": "Scratching could not make it worse, and ’twere such a face",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "Why does Don Pedro tease Beatrice about having lost Benedick's heart?",
+   "choices": [
+    "He wants Beatrice to marry Claudio",
+    "To provoke the exchange that reveals how much the two think of each other — the Prince is already matchmaking in jest",
+    "He believes they were once engaged",
+    "He is punishing Beatrice for rudeness"
+   ],
+   "answer": 1,
+   "explain": "His parting prophecy — that she would make a good wife for Benedick — is thrown as a joke and lands as the plot.",
+   "quote": "You must not, sir, mistake my niece",
+   "anchor": "Act I, Scene I · Before Leonato’s House",
+   "part": 0
+  },
+  {
+   "q": "What has Antonio's servant overheard in the orchard?",
+   "choices": [
+    "A plot by Don John against the Prince",
+    "Benedick proposing to Beatrice",
+    "Don Pedro and Claudio talking — the Prince, it seemed, confessing love for Hero and meaning to woo her that night and then give her to Claudio",
+    "A plan to arrest Claudio"
+   ],
+   "answer": 2,
+   "explain": "'The Prince and Count Claudio, walking in a thick-pleached alley in mine orchard, were thus overheard by a man of mine' — overhearing, accurate in part, drives the evening.",
+   "quote": "The Prince and Count Claudio, walking in a thick-pleached",
+   "anchor": "Act I, Scene II · A room in Leonato’s house",
+   "part": 1
+  },
+  {
+   "q": "Why does the overheard report risk misleading Leonato?",
+   "choices": [
+    "The servant invented the whole story",
+    "The Prince was speaking of another Hero",
+    "The orchard walls distorted every word",
+    "It is a fragment: Leonato hears that the Prince loves Hero, without the design that the wooing is by proxy for Claudio"
+   ],
+   "answer": 3,
+   "explain": "Messina runs on partial reports; this one happens to be benign, but the same machinery will nearly kill Hero later.",
+   "quote": "The Prince and Count Claudio, walking in a thick-pleached",
+   "anchor": "Act I, Scene II · A room in Leonato’s house",
+   "part": 1
+  },
+  {
+   "q": "How does Leonato respond to the news?",
+   "choices": [
+    "He will tell Hero, so she may be better prepared for an answer — a father's practical kindness that also shows how marriage is managed in this house",
+    "He forbids the match at once",
+    "He orders Hero locked in her room",
+    "He challenges Don Pedro to explain himself"
+   ],
+   "answer": 0,
+   "explain": "Preparation, not consultation: Hero is to be ready with an answer to a proposal she has not heard.",
+   "quote": "The Prince and Count Claudio, walking in a thick-pleached",
+   "anchor": "Act I, Scene II · A room in Leonato’s house",
+   "part": 1
+  },
+  {
+   "q": "Why does Antonio counsel caution — 'let her be aware, as the matter falls out'?",
+   "choices": [
+    "He dislikes Don Pedro personally",
+    "The report may prove otherwise than it seems; Antonio's prudence is the one voice in the scene that distrusts overheard news",
+    "He hopes Hero will marry his own son",
+    "He believes the servant is a spy"
+   ],
+   "answer": 1,
+   "explain": "His caution is prophetic for the whole play: in Messina, seeming is the most dangerous evidence there is.",
+   "quote": "The Prince and Count Claudio, walking in a thick-pleached",
+   "anchor": "Act I, Scene II · A room in Leonato’s house",
+   "part": 1
+  },
+  {
+   "q": "What does this tiny scene establish about information in Messina?",
+   "choices": [
+    "That Leonato keeps no secrets at all",
+    "That letters are the only trusted medium",
+    "News travels by servants' ears and garden walls, arriving true in outline and false in implication — the comedy and the near-tragedy both grow from it",
+    "That the Prince cannot keep a plan"
+   ],
+   "answer": 2,
+   "explain": "Overhearing is the play's engine: staged overhearings will make Benedick and Beatrice love, and a staged window scene will unmake Hero.",
+   "quote": "The Prince and Count Claudio, walking in a thick-pleached",
+   "anchor": "Act I, Scene II · A room in Leonato’s house",
+   "part": 1
+  },
+  {
+   "q": "Why is the masque the right occasion for the Prince's proxy wooing?",
+   "choices": [
+    "The law requires proposals at masques",
+    "Hero refuses to speak to unmasked men",
+    "Don Pedro is shy of Leonato",
+    "Masks license speech that faces cannot own; the Prince can court Hero as Claudio under cover of the dance, and she cannot be sure who speaks"
+   ],
+   "answer": 3,
+   "explain": "The masked ball multiplies identities for an evening — the perfect laboratory for a play about mistaking.",
+   "quote": "The Prince and Count Claudio, walking in a thick-pleached",
+   "anchor": "Act I, Scene II · A room in Leonato’s house",
+   "part": 1
+  },
+  {
+   "q": "Why does Don John say he is 'not of many words' but must show his spite plainly?",
+   "choices": [
+    "He defines himself by honesty in villainy: he is a plain-dealing villain who hates his brother and Claudio and will not pretend otherwise",
+    "He is under a vow of near-silence",
+    "He fears his brother's spies",
+    "He is ill and speaking hurts him"
+   ],
+   "answer": 0,
+   "explain": "'I am trusted with a muzzle and enfranchised with a clog' — the bastard's image of his place at court explains the malice that follows.",
+   "quote": "I am trusted with a muzzle and enfranchised with a clog",
+   "anchor": "Act I, Scene III · Another room in Leonato’s house",
+   "part": 2
+  },
+  {
+   "q": "Why does Don John resent Claudio in particular?",
+   "choices": [
+    "Claudio arrested him after the wars",
+    "Claudio, a young Florentine of no great age, has won the glory in the wars that Don John lately lost by rebellion — honour has passed to the upstart",
+    "Claudio is engaged to Don John's sister",
+    "Claudio mocked his birth at supper"
+   ],
+   "answer": 1,
+   "explain": "His envy has a target shaped exactly like the coming plot: to spoil Claudio's joy on its happiest night.",
+   "quote": "I am trusted with a muzzle and enfranchised with a clog",
+   "anchor": "Act I, Scene III · Another room in Leonato’s house",
+   "part": 2
+  },
+  {
+   "q": "Why does Borachio's news about the wooing delight Don John?",
+   "choices": [
+    "He hopes to marry Hero himself",
+    "He plans to blackmail the Prince",
+    "It gives him the instrument he wanted: if he can make Claudio believe Don Pedro woos Hero for himself, the match — and Claudio's happiness — can be wrecked",
+    "He wants to expose Borachio as a spy"
+   ],
+   "answer": 2,
+   "explain": "'This may prove food to my displeasure' — the bastard feeds on other men's joy spoiled, and Borachio serves the dish.",
+   "quote": "I am trusted with a muzzle and enfranchised with a clog",
+   "anchor": "Act I, Scene III · Another room in Leonato’s house",
+   "part": 2
+  },
+  {
+   "q": "What does Don John mean by preferring to be a canker in a hedge rather than a rose in his brother's grace?",
+   "choices": [
+    "He is planning to become a gardener",
+    "He hates flowers because of an allergy",
+    "He wants to leave Messina for the country",
+    "A wild dog-rose, free and useless, over a cultivated rose dependent on the Prince's favour — he chooses resentful liberty over obliged belonging"
+   ],
+   "answer": 3,
+   "explain": "The image is his creed: better a weed in freedom than a flower in another man's garden.",
+   "quote": "I am trusted with a muzzle and enfranchised with a clog",
+   "anchor": "Act I, Scene III · Another room in Leonato’s house",
+   "part": 2
+  },
+  {
+   "q": "Why does Conrade's advice — to use his discontent to do himself good — fail with Don John?",
+   "choices": [
+    "Don John will not dissemble for advantage; his villainy is temperamental, not strategic — he was born under Saturn and cannot be other than he is",
+    "Conrade is secretly loyal to Don Pedro",
+    "Don John cannot understand the advice",
+    "Don John plans to leave Italy"
+   ],
+   "answer": 0,
+   "explain": "'I cannot hide what I am' — the play's villain is almost proud of his consistency, which makes him simple to use and hard to stop.",
+   "quote": "I am trusted with a muzzle and enfranchised with a clog",
+   "anchor": "Act I, Scene III · Another room in Leonato’s house",
+   "part": 2
+  },
+  {
+   "q": "Why is Don John's villainy set in this private, quiet register?",
+   "choices": [
+    "Because he is afraid of Benedick",
+    "To contrast with the merry war elsewhere: Messina's real danger does not fence with wit but sulks in corners and waits for news",
+    "Because his scenes were added later",
+    "Because he speaks only in prose by law"
+   ],
+   "answer": 1,
+   "explain": "While the wits perform, the bastard listens — the play's structure keeps reminding us that malice prefers an audience of none.",
+   "quote": "I am trusted with a muzzle and enfranchised with a clog",
+   "anchor": "Act I, Scene III · Another room in Leonato’s house",
+   "part": 2
+  },
+  {
+   "q": "Why does Beatrice tell Benedick, masked, that Benedick is 'the Prince's jester, a very dull fool'?",
+   "choices": [
+    "She truly mistakes him for another guest",
+    "She is quoting Hero's opinion",
+    "She knows or guesses who is behind the mask, and seizes the chance to insult him to his face under cover of not knowing him",
+    "She wants to end their acquaintance forever"
+   ],
+   "answer": 2,
+   "explain": "Whether she knows is the scene's delicious uncertainty; Benedick's later fury suggests the wound was aimed, not accidental.",
+   "quote": "Why, he is the Prince’s jester: a very dull fool; only his",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why is Benedick so wounded by the jester insult?",
+   "choices": [
+    "He had hoped to be made a duke",
+    "He believes she has told the Prince",
+    "He is afraid of losing his post",
+    "It demotes him from wit to fool — his whole identity is being the man whose gift is only 'to devise impossible slanders' in her account"
+   ],
+   "answer": 3,
+   "explain": "'O! she misused me past the endurance of a block' — the merry warrior discovers that one particular opinion of him can hurt.",
+   "quote": "O! she misused me past the endurance of a block: an oak but with",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "What does Beatrice's advice 'Speak low, if you speak love' tell us about the ball's atmosphere?",
+   "choices": [
+    "Intimacy is being conducted in public, at dance tempo — courtship in Messina is a performance others are meant to half-hear",
+    "She is warning Claudio about Don John",
+    "She dislikes music at balls",
+    "She is instructing the musicians"
+   ],
+   "answer": 0,
+   "explain": "The line is the masque's rule: everything tonight is said at the volume of conspiracy.",
+   "quote": "Speak low, if you speak love",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why does Don Pedro's wooing of Hero go wrong in Claudio's eyes?",
+   "choices": [
+    "Hero refuses the Prince publicly",
+    "Claudio, watching the Prince dance and talk with Hero, believes Don John: that the Prince woos for himself — and Claudio's jealousy does the rest without evidence",
+    "Leonato announces a different match",
+    "Benedick tells Claudio the match is off"
+   ],
+   "answer": 1,
+   "explain": "The first Don John plot works because Claudio is primed to believe the worst of his friend — a rehearsal for believing the worst of Hero.",
+   "quote": "Speak low, if you speak love",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why does Benedick's report to Don Pedro — that Claudio is 'the Prince's jester' business aside — matter?",
+   "choices": [
+    "He is asking for a military command",
+    "He wants to carry letters to Aragon",
+    "Benedick, stung, begs to be sent on any errand to the world's end rather than endure another conversation with Beatrice — protesting so much that the Prince laughs at his 'sick' heart",
+    "He fears Claudio will challenge him"
+   ],
+   "answer": 2,
+   "explain": "'Will your grace command me any service to the world's end?' The vehemence is the tell: no indifferent man begs for exile.",
+   "quote": "O! she misused me past the endurance of a block: an oak but with",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why does Beatrice's dancing with Benedick end with her saying she may sit in a corner and cry 'Heigh-ho, for a husband'?",
+   "choices": [
+    "She has been refused by three partners",
+    "She is quoting a song Hero taught her",
+    "She plans to enter a convent",
+    "Her wit performs the spinster's lament as a joke — but the joke, like all hers, advertises the very desire it mocks"
+   ],
+   "answer": 3,
+   "explain": "The dance floor is where Beatrice's defences are thinnest: she jokes about wanting a husband to the man she will marry.",
+   "quote": "Speak low, if you speak love",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "What does Don Pedro's proposal to Beatrice — 'Will you have me, lady?' — accomplish?",
+   "choices": [
+    "It tests and displays her wit: she declines the Prince gracefully ('No, my lord, unless I might have another for working-days'), and he concludes she has a merry heart",
+    "It begins a serious courtship",
+    "It insults Benedick into leaving Messina",
+    "It fulfils Leonato's secret plan"
+   ],
+   "answer": 0,
+   "explain": "Her answer — a prince is too costly to wear every day — is the scene's finest compliment disguised as a refusal.",
+   "quote": "Why, he is the Prince’s jester: a very dull fool; only his",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why does Claudio's despair — 'Friendship is constant in all other things save in the office and affairs of love' — matter for later?",
+   "choices": [
+    "He is quoting a letter from Hero",
+    "It shows his love curdles into suspicion at the first shadow; the man who distrusts his prince tonight will distrust his bride on no better evidence",
+    "He plans to become a monk",
+    "He has decided to kill Don Pedro"
+   ],
+   "answer": 1,
+   "explain": "The speech is character evidence the audience files away: Claudio's jealousy is a standing condition, not Don John's creation.",
+   "quote": "Speak low, if you speak love",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why is the misunderstanding resolved so quickly at the scene's end?",
+   "choices": [
+    "Claudio duels the Prince and wins Hero",
+    "Leonato produces a written contract",
+    "Don Pedro simply declares he wooed for Claudio and presents Hero's consent — the ease of the cure shows how unnecessary the suffering was, this time",
+    "Beatrice confesses she invented the rumour"
+   ],
+   "answer": 2,
+   "explain": "The pattern is set: a slander, a despair, a clearing — the second time, the clearing will come an hour too late for a wedding.",
+   "quote": "Why, he is the Prince’s jester: a very dull fool; only his",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "Why does Don Pedro propose the project of bringing Benedick and Beatrice together?",
+   "choices": [
+    "He wants to punish Beatrice for refusing him",
+    "Leonato has begged him to arrange it",
+    "He hopes to distract Claudio from Hero",
+    "The evening has shown him their mutual obsession; making the two sworn enemies 'fall in love' is the sport he sets the company for the week until the wedding"
+   ],
+   "answer": 3,
+   "explain": "'I will in the interim undertake one of Hercules' labours' — the gulling plot is born as a prince's entertainment, with love as its accidental truth.",
+   "quote": "Speak low, if you speak love",
+   "anchor": "Act II, Scene I · A hall in Leonato’s house",
+   "part": 3
+  },
+  {
+   "q": "What is Borachio's plan to ruin Hero?",
+   "choices": [
+    "He will court Margaret, Hero's waiting-gentlewoman, at Hero's chamber window by night, calling her Hero — so Claudio and Don Pedro, watching, will believe Hero unfaithful",
+    "To forge letters in Hero's hand",
+    "To drug Hero's wine at the wedding",
+    "To bribe Margaret to accuse Hero publicly"
+   ],
+   "answer": 0,
+   "explain": "The plan weaponises seeming itself: a name spoken at a window in the dark will outweigh a lifetime's modesty.",
+   "quote": "The poison of that lies in you to temper",
+   "anchor": "Act II, Scene II · Another room in Leonato’s house",
+   "part": 4
+  },
+  {
+   "q": "Why does Borachio say 'the poison of that lies in you to temper'?",
+   "choices": [
+    "He is describing an actual poison for Hero",
+    "He hands Don John the raw design and leaves the dosing to him — the servant invents, the master decides how much malice to mix",
+    "He fears the plan is too weak",
+    "He wants Don John to write the letters himself"
+   ],
+   "answer": 1,
+   "explain": "The metaphor makes villainy a craft with materials and measures — Borachio the apothecary of slander.",
+   "quote": "The poison of that lies in you to temper",
+   "anchor": "Act II, Scene II · Another room in Leonato’s house",
+   "part": 4
+  },
+  {
+   "q": "Why does Don John pay Borachio a thousand ducats for the device?",
+   "choices": [
+    "Borachio demanded payment in advance by law",
+    "The money is for Margaret's dowry",
+    "The price measures his hatred: ruining Claudio's wedding and his brother's protégé is worth a fortune to a man who gains nothing else by it",
+    "Don John is buying Borachio's silence about another crime"
+   ],
+   "answer": 2,
+   "explain": "A thousand ducats for a conversation at a window — the play prices pure malice.",
+   "quote": "The poison of that lies in you to temper",
+   "anchor": "Act II, Scene II · Another room in Leonato’s house",
+   "part": 4
+  },
+  {
+   "q": "Why must the trick be played the night before the wedding?",
+   "choices": [
+    "The window is only accessible that night",
+    "Margaret leaves Messina the next day",
+    "Don Pedro sails at dawn after the wedding",
+    "Maximum cruelty and maximum effect: Claudio will denounce Hero at the altar itself, where the shame cannot be softened or postponed"
+   ],
+   "answer": 3,
+   "explain": "Timing is the poison's tempering: the same slander a week earlier could have been investigated; at the altar it can only explode.",
+   "quote": "The poison of that lies in you to temper",
+   "anchor": "Act II, Scene II · Another room in Leonato’s house",
+   "part": 4
+  },
+  {
+   "q": "Why is Margaret's part in the plan left ambiguous?",
+   "choices": [
+    "Borachio courts her 'in the name of Hero' as sport; whether she understands she is impersonating her mistress for slander is never made clear — her ignorance will matter at the exposure",
+    "Margaret has demanded not to be told",
+    "Borachio plans to marry her that night",
+    "Margaret is Don John's agent from the start"
+   ],
+   "answer": 0,
+   "explain": "The play keeps her culpability cloudy — she is a servant used as a prop in a gentleman's plot, and her later distress is genuine.",
+   "quote": "The poison of that lies in you to temper",
+   "anchor": "Act II, Scene II · Another room in Leonato’s house",
+   "part": 4
+  },
+  {
+   "q": "Why does Don John need Claudio and Don Pedro to witness the window scene themselves?",
+   "choices": [
+    "Witnesses are required to annul a marriage",
+    "Second-hand slander could be doubted; eyewitness 'proof' — even false — will make the Prince himself a guarantor of Hero's guilt at the wedding",
+    "Claudio refuses to believe Borachio's word",
+    "Don Pedro demanded entertainment"
+   ],
+   "answer": 1,
+   "explain": "Don John's craft is evidentiary: he does not argue Hero is false, he arranges for her judges to 'see' it.",
+   "quote": "The poison of that lies in you to temper",
+   "anchor": "Act II, Scene II · Another room in Leonato’s house",
+   "part": 4
+  },
+  {
+   "q": "Why is Benedick hiding in the arbour when the Prince's party enters?",
+   "choices": [
+    "He is spying for Don John",
+    "He fears Claudio's anger",
+    "He has withdrawn to read and reflect — and stays, fascinated and then trapped, as the men begin discussing Beatrice's supposed love for him within his hearing",
+    "He is sleeping off the ball"
+   ],
+   "answer": 2,
+   "explain": "The gulling requires a listener who believes he is unobserved; the garden's pleached alleys are built for the purpose.",
+   "quote": "I do spy some marks of love in her",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "Why do the conspirators praise Beatrice's love in such specific terms?",
+   "choices": [
+    "They are reading from Beatrice's real diary",
+    "Hero has instructed them in every detail",
+    "They hope to frighten Benedick away",
+    "They are painting a picture Benedick cannot resist: she loves him 'with an enraged affection,' writes and tears up letters, and struggles between pride and passion"
+   ],
+   "answer": 3,
+   "explain": "'I do spy some marks of love in her' — Don Pedro's invention is detailed because detail is what makes a lie walk.",
+   "quote": "I do spy some marks of love in her",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "Why does the trick work on Benedick when Beatrice's insults never could?",
+   "choices": [
+    "It offers him love without the risk of offering first: he can requite a love already declared, and call his surrender compassion — 'the world must be peopled'",
+    "He is drunk on garden wine",
+    "He believes Beatrice is dying",
+    "He wants to beat Claudio to a wedding"
+   ],
+   "answer": 0,
+   "explain": "'When I said I would die a bachelor, I did not think I should live till I were married' — the convert's logic is instantaneous and total.",
+   "quote": "When I said I would die a bachelor, I did not think I should live till I were married",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "What does Benedick's soliloquy reveal about his real feelings?",
+   "choices": [
+    "That he loves Hero instead",
+    "That the love was there before the trick: his defence of Beatrice — she is virtuous, wise, beautiful — is a lover's brief, needing only permission to exist",
+    "That he plans to expose the trick at supper",
+    "That he is indifferent but ambitious"
+   ],
+   "answer": 1,
+   "explain": "He examines the report for fraud and acquits it because he wants it true; the gulling unlocks rather than creates.",
+   "quote": "When I said I would die a bachelor, I did not think I should live till I were married",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "Why is the song 'Sigh no more, ladies' placed just before the gulling?",
+   "choices": [
+    "It is Hero's favourite song",
+    "It warns Benedick of the plot",
+    "Its counsel — men were deceivers ever, so let women sigh no more and be blithe — ironically precedes a deception practised on a man, by men, for a woman's sake",
+    "It is sung to summon Beatrice"
+   ],
+   "answer": 2,
+   "explain": "'Sigh no more, ladies, sigh no more' — Balthasar's song is the play's philosophy set to music: convert grief to laughter while you can.",
+   "quote": "Sigh no more, ladies, sigh no more",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "Why do the plotters add that Beatrice will die if her love is scorned?",
+   "choices": [
+    "Because Beatrice is genuinely ill",
+    "Because Hero demanded the detail",
+    "Because Claudio misunderstood the plan",
+    "To arm Benedick's compassion against his pride: pity is the bridge over which his bachelor philosophy can march to its surrender"
+   ],
+   "answer": 3,
+   "explain": "The threat of her death-by-love gives Benedick a chivalric excuse — he is not falling, he is rescuing.",
+   "quote": "I do spy some marks of love in her",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "Why does Benedick resolve to be 'horribly in love' with Beatrice in return?",
+   "choices": [
+    "Having decided her love is real, requiting it becomes, in his reasoning, simple justice and mercy — 'I will be horribly in love with her'",
+    "To win a wager with Claudio",
+    "To spite Don Pedro",
+    "To secure Leonato's fortune"
+   ],
+   "answer": 0,
+   "explain": "The phrase is the comedy in one line: love as a resolution, taken like a vow of vengeance, by a man negotiating his own defeat.",
+   "quote": "When I said I would die a bachelor, I did not think I should live till I were married",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "What does Beatrice's entrance at the scene's end — sent against her will to bid him to dinner — do to Benedick?",
+   "choices": [
+    "It convinces him the report was false",
+    "He reads her every reluctant word as coded passion: 'Against my will I am sent to bid you come in to dinner' becomes, to him, a double meaning full of love",
+    "It makes him angry at her rudeness",
+    "It persuades him to leave Messina"
+   ],
+   "answer": 1,
+   "explain": "The gulling's success is proved by interpretation: the same Beatrice who insulted him at the ball now cannot say 'dinner' without confessing love.",
+   "quote": "Against my will I am sent to bid you come in to dinner.",
+   "anchor": "Act II, Scene III · Leonato’s Garden",
+   "part": 5
+  },
+  {
+   "q": "Why do Hero and Ursula speak of Beatrice's pride and scorn, rather than simply of Benedick's love?",
+   "choices": [
+    "They are angry with Beatrice in earnest",
+    "They have misunderstood Don Pedro's instructions",
+    "Because Beatrice's defence is disdain: to reach her, the fiction must accuse her — Benedick loves her, they say, but she is too contemptuous ever to return it kindly",
+    "They want Beatrice to hate Benedick"
+   ],
+   "answer": 2,
+   "explain": "The bait is shaped to the fish: praise would bounce off Beatrice, but a charge of pride goes straight in.",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "Why does Hero say Beatrice's eye is a hawk's for finding faults?",
+   "choices": [
+    "Beatrice keeps hawks as pets",
+    "Beatrice has unusually sharp eyesight",
+    "Hero is describing Beatrice's embroidery",
+    "In the fiction, Beatrice can 'spy some marks' of imperfection in any man — her wit is a raptor that lives on other people's flaws"
+   ],
+   "answer": 3,
+   "explain": "The image turns Beatrice's gift against her: the fault-finder is told her finding has become a fault.",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "What does Beatrice's closing soliloquy confess?",
+   "choices": [
+    "That the accusation has pierced her: 'Stand I condemn'd for pride and scorn so much? Contempt, farewell! and maiden pride, adieu!' — she will requite Benedick with a tamed heart",
+    "That she plans to expose Hero's trick",
+    "That she has loved Claudio all along",
+    "That she will enter a convent after all"
+   ],
+   "answer": 0,
+   "explain": "Her surrender is phrased as a farewell to her own defences — the only terms on which Beatrice could ever yield.",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "Why does Beatrice conclude 'loving goes by haps'?",
+   "choices": [
+    "She believes love should be decided by lottery",
+    "Some men win love by chance report — Benedick has 'got' hers by overhearing, as she has got his: fortune, not merit or courtship, has done the work",
+    "She is quoting her uncle's proverb",
+    "She doubts Benedick's love is real"
+   ],
+   "answer": 1,
+   "explain": "'If it prove so, then loving goes by haps' — she accepts the accident with open eyes, which is her form of honesty.",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "Why must Ursula and Hero pretend not to know Beatrice is hiding?",
+   "choices": [
+    "Beatrice has threatened them if they speak to her",
+    "They genuinely do not see her",
+    "The fiction only works if Beatrice believes she overhears truth meant for no one — the garden's privacy is the stage machinery of both gullings",
+    "Leonato has forbidden the conversation"
+   ],
+   "answer": 2,
+   "explain": "Symmetry is the scene's design: the same arbour, the same device, the other lover — the play's diptych of pride undone.",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "What does Hero's willingness to run this plot say about her?",
+   "choices": [
+    "She hopes to sabotage the match",
+    "She is obeying Don Pedro under protest",
+    "She wants revenge for Beatrice's insults",
+    "The quiet bride is a capable stage-manager: she scripts, casts Ursula, and plays her part with relish — Hero is no mere victim-in-waiting"
+   ],
+   "answer": 3,
+   "explain": "Her competence here deepens the outrage later: the woman who can manage a fiction is destroyed by one she did not write.",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "Why does Beatrice ask Benedick's love to 'come, bid me do anything for thee' in advance?",
+   "choices": [
+    "She is rehearsing devotion before she has met the lover — her imagination is already negotiating the terms of her surrender",
+    "She is writing a letter to Benedick",
+    "She plans to test him with tasks",
+    "She is quoting a romance she admires"
+   ],
+   "answer": 0,
+   "explain": "The line will return terribly in the church: the first task she sets him is 'Kill Claudio.'",
+   "quote": "If it prove so, then loving goes by haps:",
+   "anchor": "Act III, Scene I · Leonato’s Garden",
+   "part": 6
+  },
+  {
+   "q": "Why do the men mock Benedick's changed appearance?",
+   "choices": [
+    "He has been wounded in a duel",
+    "He has shaved, washed, and taken to sighing — the visible symptoms of love on the famous bachelor are the company's sport, and their laughter confirms the gulling's success",
+    "He is in mourning for a relative",
+    "He has joined a religious order"
+   ],
+   "answer": 1,
+   "explain": "'The body of your discourse is sometime guarded with fragments' — his speech itself has gone courtly and broken, they say, like a lover's.",
+   "quote": "Conclude, conclude he is in love.",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Benedick draw Leonato aside for a private word?",
+   "choices": [
+    "He wants to challenge Claudio to a duel",
+    "He hopes to borrow money for new clothes",
+    "To break with him about Beatrice — to begin declaring his love to her father — though the audience only learns the subject from Don Pedro's guess after he leaves",
+    "He is warning Leonato about Don John"
+   ],
+   "answer": 2,
+   "explain": "'For my life, to break with him about Beatrice' — the confession is begun offstage, and Don John's entrance ensures the men's fellowship is never warned.",
+   "quote": "Yet is this no charm for the tooth-ache.",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "What does Don John offer to show Claudio and Don Pedro?",
+   "choices": [
+    "A letter from Hero to a lover",
+    "A portrait Hero gave away",
+    "A priest who heard her confession",
+    "Proof, that very night, that Hero is disloyal — he invites them to watch at her chamber window, framing slander as a favour to the bridegroom"
+   ],
+   "answer": 3,
+   "explain": "'If you dare not trust that you see, confess not that you know' — he makes the invitation sound like scruple.",
+   "quote": "the lady is disloyal",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Claudio say that if he sees cause, he will shame Hero at the wedding itself?",
+   "choices": [
+    "His honour code prefers public vindication to private withdrawal: the altar denunciation is chosen here, in advance, as the fitting theatre for his wrong",
+    "Leonato has demanded a public trial",
+    "The law requires denunciation at the altar",
+    "He wants to frighten Don John"
+   ],
+   "answer": 0,
+   "explain": "The decision is the tragedy's hinge: Claudio pre-commits to the cruellest possible remedy before he has seen anything at all.",
+   "quote": "in the congregation, where I should wed, there will I shame her.",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Don Pedro join the vow to disgrace Hero?",
+   "choices": [
+    "He secretly loves Hero himself",
+    "He wooed her in Claudio's name and feels his own honour engaged — 'I will join with thee to disgrace her' — the Prince's credit becomes the slander's second weapon",
+    "He believes Don John in all things",
+    "He wants to cancel the wedding for state reasons"
+   ],
+   "answer": 1,
+   "explain": "With the Prince as co-accuser, Hero will face not a disappointed lover but the state itself at the altar.",
+   "quote": "I will join with thee",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Don John call Hero 'every man's Hero'?",
+   "choices": [
+    "He is praising her popularity in Messina",
+    "He has confused her with another lady",
+    "To poison the name itself: 'Leonato's Hero, your Hero, every man's Hero' implies she is common property — the slander is complete in the phrasing before any proof is offered",
+    "He believes she has many brothers"
+   ],
+   "answer": 2,
+   "explain": "Claudio repeats 'Disloyal?' in disbelief, but the phrase has done its work: Hero is redefined by a cadence.",
+   "quote": "Even she: Leonato’s Hero, your Hero, every man’s Hero.",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why is Benedick absent from the window expedition?",
+   "choices": [
+    "He has been arrested by the watch",
+    "He refuses to spy on Hero",
+    "Don John has forbidden him",
+    "He is left behind with his new love — the play keeps its one clear-sighted lover away from the slander's staging, so his doubt can survive for the church scene"
+   ],
+   "answer": 3,
+   "explain": "Benedick's absence is structural mercy: someone who loves must be able to say, in Act IV, 'I do believe your fair cousin is wronged.'",
+   "quote": "For my life, to break with him about Beatrice.",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why do the men agree to keep the accusation secret until the wedding?",
+   "choices": [
+    "Don John's design requires it: surprise at the altar prevents inquiry, defence, or Leonato's intervention — secrecy is what makes slander lethal",
+    "Claudio hopes Hero will confess first",
+    "The Prince wants to consult a lawyer",
+    "They fear Hero will flee Messina"
+   ],
+   "answer": 0,
+   "explain": "Every safeguard — time, questions, witnesses — is removed by the promise of silence; the conspirators against Hero conspire in procedure as much as in fact.",
+   "quote": "and let the issue show itself",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "What is the dramatic irony of the toothache that plagues Benedick in this scene?",
+   "choices": [
+    "He has been poisoned by Don John",
+    "The famous wit complains he cannot be merry because of a tooth — love has literally taken the edge off the man whose weapon was his tongue",
+    "The toothache is a code for a duel",
+    "He is pretending illness to avoid the watch"
+   ],
+   "answer": 1,
+   "explain": "Love has literally taken the edge off the man whose weapon was his tongue; the toothache is lovesickness wearing a comic disguise.",
+   "quote": "I have the tooth-ache.",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does the scene end with the watch — Dogberry — being charged to keep the peace?",
+   "choices": [
+    "Dogberry is secretly Don Pedro's agent",
+    "The watch will arrest Don John that night by design",
+    "Shakespeare cuts from princes plotting disgrace to constables misunderstanding orders: Messina's real rescue will come from its lowest officers, not its highest",
+    "Leonato trusts Dogberry above his own family"
+   ],
+   "answer": 2,
+   "explain": "The juxtaposition is the play's argument: honour at the top, competence — of a scrambled kind — at the bottom.",
+   "quote": "Are you good men and true?",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does the Watch's overhearing of Borachio matter so much?",
+   "choices": [
+    "Borachio confesses to a priest who reports him",
+    "Margaret repents and tells the watch herself",
+    "Conrade turns king's evidence for a pardon",
+    "Drunk in the street, Borachio boasts the whole plot to Conrade — the thousand ducats, Margaret at the window, Claudio deceived — within earshot of the very watchmen Dogberry has charged"
+   ],
+   "answer": 3,
+   "explain": "The truth is spoken aloud in Messina at last — but into the keeping of men who will mangle its delivery.",
+   "quote": "I have earned of Don John a thousand ducats",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Borachio call fashion 'a deformed thief' in his drunken speech?",
+   "choices": [
+    "Boasting of how he stole Margaret's trust as fashions steal men's wits, he philosophises that seeming — clothes, names, appearances — is the real thief in Messina",
+    "He has literally stolen Hero's clothes",
+    "He is complaining about Messina's tailors",
+    "He wants Conrade to steal a cloak"
+   ],
+   "answer": 0,
+   "explain": "The drunkard's metaphor is the play's thesis: deformation by appearance is how Hero will be undone an hour later.",
+   "quote": "I have earned of Don John a thousand ducats",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Dogberry's charge to the Watch — to 'comprehend all vagrom men' — prove accidentally perfect?",
+   "choices": [
+    "The watch arrests Don John himself that night",
+    "His mangled orders produce exactly the right result: the watchmen stand still, listen, and comprehend the one conversation that can save Hero",
+    "The watch frightens Borachio into confessing to Leonato directly",
+    "The watch writes everything down correctly"
+   ],
+   "answer": 1,
+   "explain": "Dogberry's nonsense is providence in motley: 'senseless and fit' men, told to take note of knaves, take the most important note in the play.",
+   "quote": "Are you good men and true?",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Leonato fail to hear the Watch's news on the wedding morning?",
+   "choices": [
+    "Leonato is in league with Don John",
+    "The watch arrives after the wedding has ended",
+    "Dogberry's tangled report tries his patience at the busiest hour of his life; Leonato tells them to examine the men themselves and bring the examination to him — after the ceremony",
+    "Leonato cannot understand a word and faints"
+   ],
+   "answer": 2,
+   "explain": "The delay is the tragedy's mechanism: truth waits in an antechamber, in bad prose, while slander speaks verse at the altar.",
+   "quote": "Are you good men and true?",
+   "anchor": "Act III, Scene II · A Room in Leonato’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Claudio choose the Friar's own charge — 'if either of you know any inward impediment' — to begin his attack?",
+   "choices": [
+    "The liturgy hands him his opening: asked formally for impediments, he answers with the denunciation he rehearsed, turning the ceremony's safeguard into its destruction",
+    "He is obeying the Friar's direct order to accuse",
+    "He wants the Friar to annul the marriage quietly",
+    "He hopes Hero will confess in response"
+   ],
+   "answer": 0,
+   "explain": "'Know you any, Hero?' — the ritual questions become an interrogation, and Hero's innocent 'None, my lord' is answered by his outburst.",
+   "quote": "what men daily do, not knowing what they do!",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "What does Claudio's 'You seem to me as Dian in her orb' speech accuse Hero of?",
+   "choices": [
+    "Of stealing the church's offerings",
+    "Of being two women: outwardly the chaste moon-goddess, inwardly 'more intemperate in your blood than Venus' — seeming itself is his charge",
+    "Of loving Don Pedro in earnest",
+    "Of planning to flee Messina"
+   ],
+   "answer": 1,
+   "explain": "The speech's structure is the slander's: her modesty is re-read as the mask of its opposite, so innocence itself becomes evidence.",
+   "quote": "You seem to me as Dian in her orb,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Leonato believe the accusation at first?",
+   "choices": [
+    "Hero confesses under pressure",
+    "Margaret testifies against her",
+    "Because it comes from a prince and a count on their honour — 'would you not swear, all you that see her, that she were a maid?' — authority outweighs a father's knowledge",
+    "He has suspected Hero for months"
+   ],
+   "answer": 2,
+   "explain": "His instant turn — 'Take her back again to him that brought her' in spirit — is the scene's second cruelty: even her father is recruited by rank.",
+   "quote": "You seem to me as Dian in her orb,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Hero faint rather than defend herself at length?",
+   "choices": [
+    "She is guilty and cannot speak",
+    "The Friar signals her to feign a swoon",
+    "She has been ill all morning",
+    "There is nothing to answer: the charge is a spectacle she cannot cross-examine, and her swoon — taken by her enemies for guilt or death — is her body's verdict on the proceeding"
+   ],
+   "answer": 3,
+   "explain": "Beatrice's cry — 'O, God defend the lie!' in spirit — and the faint end the ceremony; what argument could not do, collapse does.",
+   "quote": "You seem to me as Dian in her orb,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Benedick alone among the wedding guests say 'I do believe your fair cousin is wronged'?",
+   "choices": [
+    "He was not at the window, he loves Beatrice who vouches for Hero, and he notices what the accusers missed — he asks whether Don John is the author of the practice",
+    "He saw Margaret at the window himself",
+    "He dislikes Claudio personally",
+    "He wants to marry Hero himself"
+   ],
+   "answer": 0,
+   "explain": "His question — 'How long have you been in this pickle?' aimed at Don John's intimacy with Claudio — is the first detective work anyone does.",
+   "quote": "You seem to me as Dian in her orb,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "What is the Friar's evidence that Hero is innocent?",
+   "choices": [
+    "A letter from Margaret confessing",
+    "Her blushes: he has marked 'a thousand blushing apparitions' start into her face and a thousand innocent shames — he reads her body as a text the accusers have misread",
+    "The testimony of the watch, already arrived",
+    "A vision he received in prayer"
+   ],
+   "answer": 1,
+   "explain": "Francis is the scene's true judge: where Claudio read seeming as guilt, the Friar reads it as innocence assailed by 'fire eyes' of slander.",
+   "quote": "You seem to me as Dian in her orb,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does the Friar propose pretending Hero is dead?",
+   "choices": [
+    "To punish Claudio with a false funeral",
+    "To allow Hero to marry another man",
+    "To convert slander into pity: when Claudio hears she died upon his words, remembrance of her will 'creep into his imagination' and her worth will return — and if not, she can be hidden in a convent",
+    "To satisfy Leonato's wish for revenge"
+   ],
+   "answer": 2,
+   "explain": "The remedy is a fiction to cure a fiction — the play's method turned to healing: a staged death to resurrect a reputation.",
+   "quote": "You seem to me as Dian in her orb,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Beatrice's 'Kill Claudio' detonate the love plot?",
+   "choices": [
+    "She wants Claudio dead so she can inherit",
+    "She is testing whether Benedick can fence",
+    "She hopes the challenge will frighten Claudio into confessing",
+    "It is the test she set in advance — 'bid me do anything for thee' — and Benedick's love is priced at his friendship: to serve her, he must challenge the man he came home with"
+   ],
+   "answer": 3,
+   "explain": "'Kill Claudio.' The two words are the shortest in the play and the heaviest: love's first task is a duel.",
+   "quote": "Kill Claudio",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Benedick's declaration — 'I do love nothing in the world so well as you: is not that strange?' — come in this scene of horror?",
+   "choices": [
+    "Because only here is the love real to him: the gulling made him willing, but Beatrice's grief gives his love its object and its proof — he will act on it",
+    "He chooses the moment to lighten the mood",
+    "He has confused Beatrice with Hero",
+    "He wants the Friar to marry them at once"
+   ],
+   "answer": 0,
+   "explain": "The confession is timed by catastrophe: 'is not that strange?' — the convert is astonished at himself in the middle of a catastrophe not his own.",
+   "quote": "I do love nothing in the world so well as you: is not that strange?",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Beatrice cry 'O! that I were a man'?",
+   "choices": [
+    "She wants to join Don Pedro's army",
+    "Because the honour code gives the remedy — the duel — only to men; she can name Claudio a villain but cannot call him out, and must spend her rage through Benedick's arm",
+    "She believes men are immune to slander",
+    "She is quoting Hero's words"
+   ],
+   "answer": 1,
+   "explain": "'I would eat his heart in the market-place' — her fury is the scene's moral verdict, and its helplessness is her indictment of Messina's rules.",
+   "quote": "Is he not approved in the height a villain, that hath slandered,",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "What does the examination scene (Dogberry and the Sexton) accomplish while the principals grieve?",
+   "choices": [
+    "It acquits Borachio through Dogberry's errors",
+    "It reveals Margaret as the plot's author",
+    "The truth is formally extracted and written down — Borachio's thousand ducats, the window, the intended disgrace — by the least competent court in Messina, in the plainest prose",
+    "It sentences Don John in his absence"
+   ],
+   "answer": 2,
+   "explain": "'Pray write down Borachio' — the record is made at last; what the watch heard in the street becomes evidence that can travel to Leonato.",
+   "quote": "Pray write down Borachio",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why is Dogberry's outrage — 'Write down Prince John a villain... this is flat perjury' — accidentally correct?",
+   "choices": [
+    "He secretly knows the whole plot",
+    "He is bribed to protect Borachio",
+    "He mishears every answer",
+    "He treats calling the Prince's brother a villain as the crime, when it is in fact the truth the whole examination will prove; his wrong priorities still produce the right document"
+   ],
+   "answer": 3,
+   "explain": "Dogberry inverts the examination — accusing the accusers — yet the Sexton's method extracts the facts anyway. Messina is saved by procedure despite personnel.",
+   "quote": "for God defend but God should go before such villains! Masters, it is",
+   "anchor": "Act IV, Scene I · The Inside of a Church",
+   "part": 8
+  },
+  {
+   "q": "Why does Leonato challenge Claudio, though he is an old man?",
+   "choices": [
+    "Because honour leaves him no other grammar: the young man who shamed his daughter must answer for it, and Antonio joins him — age against youth, grief against scorn",
+    "He hopes to be killed and join Hero",
+    "Claudio has insulted Antonio's wife",
+    "The Friar has ordered a duel"
+   ],
+   "answer": 0,
+   "explain": "'Thou think'st I am so shallow' is Claudio's answer in spirit — the young men mock the challenge, which deepens the offence before Benedick arrives to make it real.",
+   "quote": "Charm ache with air and agony with words",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Leonato scorn the young men's comfort — 'Men can counsel and speak comfort to that grief'?",
+   "choices": [
+    "He has gone deaf with grief",
+    "Because advice from those who have not felt the loss is an insult: he will be 'flesh and blood' and suffer, not be preached into patience by the very men who caused it",
+    "He believes Claudio is offering money",
+    "He wants Antonio to speak instead"
+   ],
+   "answer": 1,
+   "explain": "'Can counsel and speak comfort to that grief which they themselves not feel' — the speech is every mourner's answer to consolation.",
+   "quote": "Can counsel and speak comfort to that grief",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Benedick's challenge to Claudio carry more weight than Leonato's?",
+   "choices": [
+    "Benedick is the better swordsman and Claudio fears him",
+    "Benedick challenges on the Prince's orders",
+    "Benedick is Claudio's peer and former intimate, and he delivers it coldly and briefly — 'you are a villain; I jest not with you' — the merry war's opposite",
+    "Benedick has witnesses and a written charge"
+   ],
+   "answer": 2,
+   "explain": "Claudio and Don Pedro try to laugh it off as a lover's quarrel over Beatrice; Benedick's flat refusal to jest tells them the friendship is over.",
+   "quote": "Charm ache with air and agony with words",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Benedick resign from Don Pedro's company in this scene?",
+   "choices": [
+    "He has been offered a post by Leonato",
+    "He fears Don John's return",
+    "He wants to leave Messina with Beatrice",
+    "Loyalty has become impossible: the Prince disgraced Hero and will not hear it; Benedick tells him his brother has fled and that Claudio must answer — he chooses Beatrice's cause over his patron's"
+   ],
+   "answer": 3,
+   "explain": "The resignation is the gulling's final fruit: the Prince's creature has become his judge.",
+   "quote": "Charm ache with air and agony with words",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Dogberry's entrance interrupt the confrontation at exactly the right moment?",
+   "choices": [
+    "He brings the examined prisoners — the written proof of Hero's innocence — so the duel Benedick has just demanded becomes unnecessary in the same breath",
+    "He arrests Claudio on the spot",
+    "He announces Hero's resurrection",
+    "He challenges Claudio himself"
+   ],
+   "answer": 0,
+   "explain": "Providence in Messina wears a constable's coat: the examination arrives between the challenge and the fight.",
+   "quote": "Charm ache with air and agony with words",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "What does Dogberry mean by 'what your wisdoms could not discover, these shallow fools have brought to light'?",
+   "choices": [
+    "He is apologising for the watch's lateness",
+    "That the Prince's wise courtiers, with all their honour, missed the truth that foolish watchmen caught by standing still and listening — the play's verdict on rank and wit",
+    "He believes the Sexton wrote the plot",
+    "He is demanding a reward for himself"
+   ],
+   "answer": 1,
+   "explain": "The line is spoken to Leonato and the Prince together: wisdom failed where folly, accidentally obedient, succeeded.",
+   "quote": "your wisdoms could not discover, these shallow fools have brought to",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Borachio, brought in, confess fully and take the blame from Margaret?",
+   "choices": [
+    "He hopes confession will free Conrade",
+    "Dogberry has tortured him",
+    "Faced with the consequences — Hero dead, as he believes — his boasting turns to remorse: he declares Margaret innocent of knowledge and himself 'a liberal villain' who sold the slander",
+    "He wants to marry Margaret honourably"
+   ],
+   "answer": 2,
+   "explain": "The instrument repents more completely than the principals yet have: Borachio's clarity about his own villainy shames the gentlemen's evasions.",
+   "quote": "your wisdoms could not discover, these shallow fools have brought to",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Claudio say 'I have drunk poison whiles he utter'd it'?",
+   "choices": [
+    "Borachio has literally poisoned the wine",
+    "He is describing his hangover from the wedding eve",
+    "He means Don John's flattery",
+    "Borachio's confession poisons him retroactively: every word proves he murdered an innocent woman's name and, he thinks, her life — knowledge itself becomes the toxin"
+   ],
+   "answer": 3,
+   "explain": "The image reverses his church performance: there he poured out poison; here he drinks it.",
+   "quote": "your wisdoms could not discover, these shallow fools have brought to",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Leonato offer Claudio his niece — 'my brother's daughter' — as penance?",
+   "choices": [
+    "The remedy is drawn from the honour code's own logic: Claudio killed one of Leonato's house, so he must marry into it again, sight unseen, and do public penance at Hero's tomb",
+    "The niece is Hero's identical twin",
+    "Leonato wants Claudio's fortune in the family",
+    "The Friar has commanded the match"
+   ],
+   "answer": 0,
+   "explain": "The offer sets the final scene's trap of grace: Claudio must consent to marry a stranger as an act of faith — the trust he refused Hero.",
+   "quote": "Can counsel and speak comfort to that grief",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why must Claudio's penance include the epitaph and night-long mourning at the tomb?",
+   "choices": [
+    "Leonato wants to exhaust him before the wedding",
+    "His sin was public and verbal — a name killed by tongues — so his cure must be public and verbal too: his own voice praising Hero through the night",
+    "The church requires a vigil for annulment",
+    "Claudio suggested the penance himself"
+   ],
+   "answer": 1,
+   "explain": "'Done to death by slanderous tongues' is the charge his mourning must answer, word for word, in the monument scene.",
+   "quote": "Can counsel and speak comfort to that grief",
+   "anchor": "Act V, Scene I · Before Leonato’s House",
+   "part": 9
+  },
+  {
+   "q": "Why does Benedick tell Beatrice 'Thou and I are too wise to woo peaceably'?",
+   "choices": [
+    "They have agreed to a purely formal marriage",
+    "Beatrice has forbidden all poetry by law",
+    "Their courtship cannot use the usual scripts — sonnets, sighs, serenades; two professional mockers must fall in love in their own idiom of insult and evasion",
+    "Benedick is apologising for the challenge"
+   ],
+   "answer": 2,
+   "explain": "The line is their love's charter: even their tenderness will be conducted as a skirmish, and both prefer it so.",
+   "quote": "Thou and I are too wise to woo peaceably",
+   "anchor": "Act V, Scene II · Leonato’s Garden",
+   "part": 10
+  },
+  {
+   "q": "Why does Benedick's attempt at a sonnet fail so completely?",
+   "choices": [
+    "Beatrice has confiscated his paper",
+    "He is distracted by the coming duel",
+    "He writes only in Latin",
+    "The rhymes defeat him — 'lady' will not rhyme, 'scorn' only with 'horn' — the man of improvised wit cannot write by rule, and must love in prose or not at all"
+   ],
+   "answer": 3,
+   "explain": "His failure is the point: the gulling made him a lover, but not a poet; his honesty must do the work verse does for others.",
+   "quote": "Thou and I are too wise to woo peaceably",
+   "anchor": "Act V, Scene II · Leonato’s Garden",
+   "part": 10
+  },
+  {
+   "q": "Why does Beatrice demand to know whether Benedick has challenged Claudio 'upon my saying'?",
+   "choices": [
+    "She must be sure her 'Kill Claudio' was obeyed before she can trust the love that performed it — the challenge is her evidence, as the window was Claudio's",
+    "She hopes the challenge was never delivered",
+    "She wants to warn Claudio to flee",
+    "She plans to fight as his second"
+   ],
+   "answer": 0,
+   "explain": "Her question keeps the play honest: in Messina, love too demands proof, and Beatrice's proof is an act, not a report.",
+   "quote": "Thou and I are too wise to woo peaceably",
+   "anchor": "Act V, Scene II · Leonato’s Garden",
+   "part": 10
+  },
+  {
+   "q": "What does Benedick mean by 'Foul words is but foul wind'?",
+   "choices": [
+    "He is commenting on the weather in the garden",
+    "He refuses to let Claudio's and the Prince's mockery of his challenge stand as argument: abuse is only breath, and breath that abuses is merely foul — deeds will answer it",
+    "He believes oaths have no force",
+    "He is quoting Dogberry's charge"
+   ],
+   "answer": 1,
+   "explain": "'Foul words is but foul wind, and foul wind is but foul breath' — Benedick dismisses rhetoric itself, the play's own element, at the moment of decision.",
+   "quote": "Foul words is but foul wind",
+   "anchor": "Act V, Scene II · Leonato’s Garden",
+   "part": 10
+  },
+  {
+   "q": "Why does the news that Don John is captured matter to this scene's joy?",
+   "choices": [
+    "Don John's capture cancels the wedding",
+    "Benedick must leave to guard him",
+    "The plot's author is taken 'in flight' and brought back under guard — Messina's justice is completing itself offstage while the lovers reconcile onstage",
+    "Don John has confessed to Beatrice personally"
+   ],
+   "answer": 2,
+   "explain": "Benedick's response — think not on him till tomorrow, 'I will devise thee brave punishments for him' — postpones punishment for dancing: the comedy's priorities restored.",
+   "quote": "Foul words is but foul wind",
+   "anchor": "Act V, Scene II · Leonato’s Garden",
+   "part": 10
+  },
+  {
+   "q": "Why do Benedick and Beatrice each deny, in this scene, that they love 'more than reason'?",
+   "choices": [
+    "They are bound by a wager to deny it",
+    "Ursula has instructed them to deny it",
+    "They truly feel only friendship",
+    "Both retreat to the formula 'no more than reason' even while confessing — pride survives conversion, and their honesty about the retreat is what makes the love believable"
+   ],
+   "answer": 3,
+   "explain": "'I do love her too' is not Benedick's line here — his measure is reason's edge, and Beatrice matches it exactly; the symmetry is their compatibility proved.",
+   "quote": "Thou and I are too wise to woo peaceably",
+   "anchor": "Act V, Scene II · Leonato’s Garden",
+   "part": 10
+  },
+  {
+   "q": "What does Claudio's epitaph admit, in verse, that he could not say in the church?",
+   "choices": [
+    "'Done to death by slanderous tongues was the Hero that here lies' — the official record now names slander, not Hero, as the criminal",
+    "That Don John wrote the slander alone",
+    "That Hero died of a fever",
+    "That Claudio never loved her"
+   ],
+   "answer": 0,
+   "explain": "Hung on the tomb and praised when he is dumb, the scroll is his public retraction — the penance's verbal half.",
+   "quote": "Done to death by slanderous tongues",
+   "anchor": "Act V, Scene III · The Inside of a Church",
+   "part": 11
+  },
+  {
+   "q": "Why must the mourning be done at midnight, with music, round the tomb?",
+   "choices": [
+    "The monument is only open at night",
+    "The rite mirrors the crime's theatre: as Hero was shamed before a congregation by day, she is honoured by a procession in darkness — shame answered by ceremony, point for point",
+    "Claudio fears being seen by day",
+    "The Friar's plan requires secrecy until dawn"
+   ],
+   "answer": 1,
+   "explain": "'Pardon, goddess of the night, those that slew thy virgin knight' — the hymn asks Diana herself to forgive the slayers.",
+   "quote": "Done to death by slanderous tongues",
+   "anchor": "Act V, Scene III · The Inside of a Church",
+   "part": 11
+  },
+  {
+   "q": "Why does Don Pedro say 'I will not trust it' in spirit — why is he subdued through the rite?",
+   "choices": [
+    "He still believes Hero guilty",
+    "He is planning Don John's defence",
+    "The Prince's guilt is the heavier: he lent the slander his authority, and his few lines in the scene are those of a man following another's penance as his own",
+    "He wants to leave Messina at dawn"
+   ],
+   "answer": 2,
+   "explain": "Pedro has no epitaph to hang; his mourning is silent attendance on the consequences of his credulity.",
+   "quote": "Done to death by slanderous tongues",
+   "anchor": "Act V, Scene III · The Inside of a Church",
+   "part": 11
+  },
+  {
+   "q": "What does the scene's brevity accomplish?",
+   "choices": [
+    "The actors playing Claudio were tired",
+    "The scene was cut for the wedding performance",
+    "Shakespeare lost the rest of the manuscript",
+    "It is a held breath between revelation and resurrection: the rite must be performed in earnest, but the play will not let grief settle before morning undoes it"
+   ],
+   "answer": 3,
+   "explain": "Sixteen lines of verse and a hymn — the shortest scene in the play does the heaviest emotional work per line.",
+   "quote": "Done to death by slanderous tongues",
+   "anchor": "Act V, Scene III · The Inside of a Church",
+   "part": 11
+  },
+  {
+   "q": "Why does Claudio hang the epitaph 'praising her when I am dumb'?",
+   "choices": [
+    "The written praise will speak permanently where his voice failed temporarily — the slanderer conscripts his own words into eternal contradiction of his slander",
+    "He expects to die in the duel with Benedick",
+    "He is losing his voice from weeping",
+    "The Friar has imposed silence on him"
+   ],
+   "answer": 0,
+   "explain": "It is the honour code's best idea in the play: let the record, not the moment, carry the truth.",
+   "quote": "Done to death by slanderous tongues",
+   "anchor": "Act V, Scene III · The Inside of a Church",
+   "part": 11
+  },
+  {
+   "q": "Why does the hymn call Hero 'thy virgin knight' of the goddess of night?",
+   "choices": [
+    "Claudio believes Hero was a soldier in disguise",
+    "Hero is figured as Diana's slain champion — a warrior of chastity killed by tongues — which recasts the bride as a martyr whose fame 'never dies'",
+    "The hymn was written for another lady",
+    "Diana is Messina's patron saint"
+   ],
+   "answer": 1,
+   "explain": "'So the life that died with shame lives in death with glorious fame' — the epitaph's logic is resurrection by reputation, preparing the literal one.",
+   "quote": "Done to death by slanderous tongues",
+   "anchor": "Act V, Scene III · The Inside of a Church",
+   "part": 11
+  },
+  {
+   "q": "Why does Claudio agree to marry the unknown 'niece' before he sees her face?",
+   "choices": [
+    "He hopes the niece is rich",
+    "He believes the niece is Beatrice",
+    "It is his penance and his act of faith: having destroyed a woman by believing his eyes, he must now trust Leonato's word against his eyes — the exact discipline he failed at the window",
+    "The Prince commands the match"
+   ],
+   "answer": 2,
+   "explain": "'I will have thee; but, by this light, I take thee for pity' — even his consent is ungracious, which makes the unveiling's grace the greater.",
+   "quote": "I will have thee; but, by this light, I take thee for pity.",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  },
+  {
+   "q": "Why is Hero's unveiling staged with the same ritual language as the wedding that failed?",
+   "choices": [
+    "The Friar has forgotten new words",
+    "Leonato wants to save the cost of a second feast",
+    "Claudio demanded the identical service",
+    "The ceremony is deliberately replayed — hands given, 'I am your wife, if you will marry me' — so that this time the words complete what slander interrupted"
+   ],
+   "answer": 3,
+   "explain": "Repetition is the cure: the altar gets a second performance with the truth in the cast.",
+   "quote": "I will have thee; but, by this light, I take thee for pity.",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  },
+  {
+   "q": "What does Hero's 'One woman is fair, yet I am well' exchange with Benedick show?",
+   "choices": [
+    "Even at her own resurrection, the wit-war resumes instantly — Benedick, presented with the miracle, complains in form that one woman is fair and another wise and he is well — and yet will marry Beatrice",
+    "That Benedick has changed his mind about Beatrice",
+    "That Hero dislikes Benedick's humour",
+    "That the Friar objects to jesting in church"
+   ],
+   "answer": 0,
+   "explain": "'One woman is fair, yet I am well; another is wise, yet I am well' — the bachelor creed recited one last time, as a wedding toast.",
+   "quote": "They swore that you were well-nigh dead for me.",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  },
+  {
+   "q": "Why does Benedick ask Leonato for Beatrice's hand with the Friar's help confessed?",
+   "choices": [
+    "He fears Beatrice will refuse a witty proposal",
+    "He drops the performance: 'I have railed so long against marriage' that his surrender must be witnessed honestly — he asks plainly, with his conversion owned",
+    "Leonato requires a formal petition",
+    "He wants the Friar to bless his sword"
+   ],
+   "answer": 1,
+   "explain": "The plainness is the character's growth: the man who lived by indirection proposes in a straight line.",
+   "quote": "Well, I am glad that all things sort so well.",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  },
+  {
+   "q": "Why do the lovers' own sonnets — produced by Claudio and Hero — finally silence Benedick and Beatrice?",
+   "choices": [
+    "The sonnets were forged by Don Pedro",
+    "The sonnets are actually Hero's diary",
+    "Their stolen verses are documentary proof against their denials: each is 'brought to light' by their own handwriting, and both surrender to the evidence laughing",
+    "The sonnets threaten them with scandal"
+   ],
+   "answer": 2,
+   "explain": "'A miracle! here's our own hands against our hearts' — in a play ruined and saved by evidence, love is settled by exhibits.",
+   "quote": "A miracle! here’s our own hands against our hearts.",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  },
+  {
+   "q": "Why does Benedick end the play advising the Prince to 'get thee a wife'?",
+   "choices": [
+    "He wants Don Pedro to marry Hero",
+    "He is mocking the Prince's bachelor state cruelly",
+    "He hopes to leave Messina in the Prince's place",
+    "The converted bachelor becomes an evangelist: marriage, which he called a yoke, is now his counsel to the one man left unattached — the merry war ends in recruitment"
+   ],
+   "answer": 3,
+   "explain": "'There is no staff more reverend than one tipped with horn' — the joke is bawdy, the sentiment sincere: the play closes by marrying its audience to its conclusion.",
+   "quote": "get thee a wife, get thee a wife: there is no staff more reverent than one",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  },
+  {
+   "q": "Why is it fitting that the play ends with a dance before the punishments?",
+   "choices": [
+    "Messina's order is festivity: Benedick postpones Don John's punishments till tomorrow so the weddings can dance today — joy first, justice in its season",
+    "The musicians refuse to wait",
+    "Don John has escaped again",
+    "Leonato has pardoned everyone already"
+   ],
+   "answer": 0,
+   "explain": "'Strike up, pipers' — the dance that opened the wooing closes the play, with the couples rightly sorted inside it.",
+   "quote": "I will have thee; but, by this light, I take thee for pity.",
+   "anchor": "Act V, Scene IV · A Room in Leonato’s House",
+   "part": 12
+  }
+ ]
+}

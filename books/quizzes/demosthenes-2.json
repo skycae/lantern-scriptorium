@@ -1,0 +1,1133 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Diopeithes is under fire at home while Philip moves in Thrace — come, sort the general from the real enemy.",
+  "1": "Now the appeal widens to all Hellas — come, hear why this war is every Greek's war.",
+  "2": "Six years on, the crown itself is on trial — come, hear why Demosthenes asks to be judged by his whole career.",
+  "3": "Now the career itself, act by act — Euboea, Byzantium, the navy law. Come and audit it with him.",
+  "4": "Elateia has fallen and the herald's question hangs unanswered. Watch who steps forward — and what it buys.",
+  "5": "Last, the reckoning: fortunes compared, the dead honoured, and the prayer that closes it all. Judge with him."
+ },
+ "questions": [
+  {
+   "q": "Why is the demand that advisers say 'plainly war or peace' a false choice?",
+   "choices": [
+    "Because if Philip is proved to have seized Athens' possessions from the outset, before Diopeithes even sailed, and to be uniting all resources against her, no choice remains but the most righteous and necessary act — retaliation against the aggressor",
+    "Because the Assembly cannot vote on both",
+    "Because peace has already been formally denounced",
+    "Because Diopeithes has declared war himself"
+   ],
+   "answer": 0,
+   "explain": "Unless 'peace' is defined as Philip doing anything he likes short of touching Attica and the Peiraeus — a definition iniquitous and inconsistent with Athens' security — the war already exists.",
+   "quote": "If Philip is remaining inactive, if he is keeping nothing that is ours, in violation of the Peace",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why does Philip hold every position he attacks, while Athens' expenditure is wasted?",
+   "choices": [
+    "Because his troops are better paid",
+    "Because nothing has contributed so much to his successes as his being always first on the scene of action, with a standing force and his plans known beforehand — while Athens waits for news and only then prepares in a turmoil",
+    "Because Athens' generals are cowards",
+    "Because the winds favour Macedonia"
+   ],
+   "answer": 1,
+   "explain": "Athens displays her hostility and her desire to check him, but is too late for action, and so adds disgrace to failure.",
+   "quote": "nothing in the world has contributed so much to Philip's successes, as his being always first on the scene of action",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "What is the real aim of the clamour against Diopeithes?",
+   "choices": [
+    "To improve discipline in the army",
+    "To replace him with Chares",
+    "To secure that Athens remains at home and has no force outside the city, so that Philip may give effect to all his desires without let or hindrance",
+    "To recover the money he collected"
+   ],
+   "answer": 2,
+   "explain": "All else that is heard consists of mere words and pretexts; breaking up the one force on the spot is the object.",
+   "quote": "that Athens may have no force outside the city, and that thus Philip may give effect to all his desires without let or hindrance",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why must even the infatuated Byzantines be preserved when Philip besieges them?",
+   "choices": [
+    "Because they have asked Athens formally",
+    "Because they are Athens' oldest allies",
+    "Because Philip fears their fleet",
+    "Because the interests of Athens require it — and if Athens cannot sail and has no force on the spot to help them, nothing can prevent their destruction"
+   ],
+   "answer": 3,
+   "explain": "They would open their gates to men they distrust even more than Athens rather than surrender to Philip — if he does not capture them first; and he may equally march on the Chersonese, as his letter threatens.",
+   "quote": "yet they must be preserved; for the interests of Athens require it",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why does Demosthenes answer the Assembly's usual question 'What are we to do?' with a question of his own?",
+   "choices": [
+    "Because Athens will neither contribute, nor serve in person, nor leave the public funds alone, nor grant Diopeithes the allies' contributions, nor let him raise supplies himself, nor yet mind her own affairs — 'What are we to say?'",
+    "To gain time",
+    "Because the generals have not reported",
+    "Because the law requires a counter-question"
+   ],
+   "answer": 0,
+   "explain": "The city looks malignantly at the general, asking whence he gets his funds and what he intends, while denying him every legitimate source of them.",
+   "quote": "I wish to put to you the question, 'What are we to say?'",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why do all Athenian commanders abroad take money from Chians, Erythraeans, and other Asiatic peoples?",
+   "choices": [
+    "Simple greed, in every case",
+    "Because Athens sends them nothing: a general with no resources must subsist on what he can collect or beg or borrow — money does not drop from the sky — and the givers buy immunity for their merchants, freedom from piracy, and convoy for their vessels, calling the sums 'benevolences'",
+    "Because Philip pays them to",
+    "Because the allies owe tribute in this form"
+   ],
+   "answer": 1,
+   "explain": "Accusations in Athens simply warn everyone to refuse Diopeithes anything, since he is to be punished for his very intentions.",
+   "quote": "They call the gifts 'benevolences', and that is the name given to the sums thus obtained",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "What instruments, he argues, fit an offending Athenian general — and what fits Philip?",
+   "choices": [
+    "A fine for both",
+    "Assassination for both",
+    "Against one of our own, a decree, an impeachment, a dispatch-boat — one little wax-tablet ends it; against the enemy whom we cannot arrest or render amenable to the laws, it is right and necessary to maintain a force, send warships, and contribute war-funds",
+    "A herald's protest for both"
+   ],
+   "answer": 2,
+   "explain": "Keeping a watch on our own forces with fleets and expense, while the real enemy goes unchecked, is the policy of men whose spitefulness is ruining Athens.",
+   "quote": "Against the enemy whom we cannot arrest and render amenable to the laws, it is both right and necessary to maintain a force",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "How have Athens' politicians trained the people exactly backwards?",
+   "choices": [
+    "To be generous at home and stingy abroad",
+    "To debate at night instead of by day",
+    "To honour generals and ignore orators",
+    "They have contrived that Athens should be terrifying and severe in her assemblies, but easy-going and contemptible in her preparations for war — when her terrors belong in war, against enemies, and her kindness in the Assembly, among her own body and allies"
+   ],
+   "answer": 3,
+   "explain": "Hence the people agree at once when a culprit within reach is named, but are vexed when told the culprit is Philip, whom they must first master by force of arms.",
+   "quote": "some of your politicians have contrived that you should be terrifying and severe in your assemblies, but easy-going and contemptible in your preparations for war",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why is Philip, above all, the irreconcilable foe of Athens' constitution?",
+   "choices": [
+    "Because even if he becomes master of all the rest of the world, he can retain nothing securely so long as Athens is a democracy — if he stumbles, all the elements now forced into union with him will take refuge with her",
+    "Because democracies refuse him harbour dues",
+    "Because Athens once insulted his father",
+    "Because tyrants must hate all constitutions alike"
+   ],
+   "answer": 0,
+   "explain": "Athens cannot usurp empire herself, but she has the art of preventing another from seizing it and of leading all men forth into liberty — Freedom, from her home in Athens, watches for his every slip.",
+   "quote": "even if he becomes master of all the rest of the world, he can retain nothing securely, so long as you are a democracy",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why are Philip's Thracian campaigns — Drongilum, Cabyle, Masteira — really aimed at Athens?",
+   "choices": [
+    "Because Thracian kings insulted him",
+    "No one endures heavy labours, hard winters, and the extremity of danger for the millet and spelt in Thracian silos while leaving Athens her harbours, dockyards, ships, silver-mines, and huge revenue unregarded — those are the prize all his designs pursue",
+    "Because he needs Thracian grain for his army",
+    "Because the Getae invited him"
+   ],
+   "answer": 1,
+   "explain": "Wherever anyone resists him, he resists him on Athens' behalf; all his busy contrivances are preparations against this country.",
+   "quote": "for the sake of the millet and the spelt in the silos of Thrace",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "When the Assembly answers 'we shall act when we are compelled,' what is wrong with the answer?",
+   "choices": [
+    "Compulsion is a Spartan idea",
+    "Philip has not yet attacked Attica",
+    "The hour of compulsion for free men is not only here but long past — for a free man the greatest compelling force is his shame at the course events are taking; the slave's compulsion, blows and bodily torture, is the one to pray never comes",
+    "The treasury needs one more year"
+   ],
+   "answer": 2,
+   "explain": "Delay only ensures that the wider the mastery Athens allows Philip, the more difficult and powerful a foe she will have to deal with.",
+   "quote": "for a free man the greatest compelling force is his shame at the course which events are taking",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why is Athens' struggle with Philip a struggle for existence, unlike other states' wars with him?",
+   "choices": [
+    "Because Athens is poorest",
+    "Because he has sworn it at Delphi",
+    "Because the allies demand it",
+    "Because what Philip desires is not her subjection but her utter annihilation — she will never consent to be his slave, would not know how if she would, and could trouble him more than all the rest of the world"
+   ],
+   "answer": 3,
+   "explain": "Hence the corollary: it is impossible to master the enemies outside the city before punishing the enemies within it.",
+   "quote": "What Philip desires is not your subjection, but your utter annihilation",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "What is his summary of policy at the close?",
+   "choices": [
+    "Contribute funds; keep together the force now in existence, correcting anything amiss in it rather than disbanding it for criticisms; send envoys everywhere to instruct and warn; and above all punish those who take bribes in public affairs",
+    "Recall Diopeithes and apologise to Philip",
+    "Build walls and wait",
+    "Ask Thebes to mediate"
+   ],
+   "answer": 0,
+   "explain": "Treated thus, the situation may even now improve; applause without action, he warns, no oratory can save.",
+   "quote": "must keep together the force now in existence, correcting anything that may seem amiss in it",
+   "anchor": "On the Chersonese",
+   "part": 0
+  },
+  {
+   "q": "Why is the worst feature of the past again Athens' best hope for the future?",
+   "choices": [
+    "Because Philip is growing old",
+    "Because she is in this plight through doing no part of her duty, small or great — Philip has conquered her indolence and indifference, but he has not conquered Athens: she has not been vanquished, she has never even stirred",
+    "Because the allies have forgiven her debts",
+    "Because Sparta is recovering"
+   ],
+   "answer": 1,
+   "explain": "Had Athens done all she should and still been in this case, there could be no hope of improvement; as it is, duty done can still set all right.",
+   "quote": "Philip has conquered your indolence and your indifference; but he has not conquered Athens",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "Why will Philip never formally declare war on Athens, even at the Peiraeus?",
+   "choices": [
+    "Because his herald was expelled",
+    "Because he fears the Amphictyons' curse",
+    "Because deception is his method to the end: the Olynthians heard only at five miles' distance that either they must cease to live in Olynthus or he in Macedonia; he marched into Phocis escorted by Phocian envoys as an ally; and at Oreus he said he had sent his soldiers to visit the citizens and make kind inquiries",
+    "Because the Peace has no expiry"
+   ],
+   "answer": 2,
+   "explain": "So long as the injured party complains only of its own members, he would be fatuous to interrupt their strife and turn them upon himself.",
+   "quote": "he had sent his soldiers to visit them and to make kind inquiries",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "By what test must Athens judge whether she is at peace or war?",
+   "choices": [
+    "By Philip's letters",
+    "By words, not facts, as his envoys urge",
+    "By the oracle's answer",
+    "By facts, not words — from the very first, with the Peace only just made, he was taking Serrhium and Doriscus and expelling Athens' soldiers from the Sacred Mountain"
+   ],
+   "answer": 3,
+   "explain": "Whether such acts are trifles is another matter; the principles of religion and justice have the same force in small things as in great.",
+   "quote": "who would judge by words, and not by facts, whether another was at peace or at war with him",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "Why is a man at war with Athens before a single missile is thrown?",
+   "choices": [
+    "Because the man who is taking the steps and contriving the means which will lead to her capture is at war with her — grasping at Megara, setting up tyrants in Euboea, sending mercenaries into the Chersonese, and pursuing his whole policy with his army",
+    "Because war is a state of mind",
+    "Because his ambassadors admit it",
+    "Because he holds Cardia"
+   ],
+   "answer": 0,
+   "explain": "From the very day he annihilated the Phocians, Demosthenes dates the beginning of his hostilities against Athens.",
+   "quote": "the man who is taking the steps and contriving the means which will lead to my capture is at war with me",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "What right have all the Hellenes conceded to Philip that was never conceded to Athens, Sparta, or Thebes in their supremacies?",
+   "choices": [
+    "The right to preside at the Pythian games",
+    "The right to act as he pleases — to mutilate and strip the Hellenic peoples one by one, to attack and enslave their cities",
+    "The right to coin money",
+    "The right to arbitrate disputes"
+   ],
+   "answer": 1,
+   "explain": "In seventy-three years of Athenian, twenty-nine of Spartan, and Thebes' years of power, all — even the uninjured — combined against whichever leader went beyond bounds.",
+   "quote": "to mutilate and to strip the Hellenic peoples, one by one, to attack and to enslave their cities",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "How do Philip's thirteen years compare with the old supremacies' offences?",
+   "choices": [
+    "They are roughly equal",
+    "Philip has offended only barbarians",
+    "All the offences of the Spartans in thirty years and of Athens' ancestors in seventy were less — not a fraction — of the wrongs inflicted on the Greeks by Philip in thirteen years not yet completed",
+    "The comparison cannot be made"
+   ],
+   "answer": 2,
+   "explain": "Olynthus, Methone, Apollonia, and thirty-two Thracian cities annihilated so savagely a visitor could hardly tell they had been inhabited — and he says nothing of the extirpation of the Phocian race.",
+   "quote": "were less, men of Athens, than the wrongs inflicted upon the Greeks by Philip, in the thirteen years, not yet completed",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "Why do the Hellenes watch Philip grow, city by city, without combining?",
+   "choices": [
+    "Because they await a congress at Corinth",
+    "Because their armies are all abroad",
+    "Because Philip has bought every herald",
+    "Because each has made up its mind to profit by the time during which its neighbour is being ruined — Philip descends like the recurrence of a fever on those who fancy themselves well out of his reach"
+   ],
+   "answer": 3,
+   "explain": "Lines dug deep sever city from city; they gaze as at a hailstorm, each praying it may not come their way, none trying to prevent it.",
+   "quote": "we all know that Philip is like the recurrence or the attack of a fever or other illness",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "Why is Philip's despoiling of Hellas more scandalous than Athens' or Sparta's old offences?",
+   "choices": [
+    "Because those wrongs were done by true-born sons of Hellas, lawful heirs managing their own estate badly — but Philip is no Hellene and no kin to Hellenes, not even a barbarian of creditable country, but a pestilent Macedonian, from whose country one could not once buy even a slave of any value",
+    "Because he is richer",
+    "Because he uses Greek troops",
+    "Because he attacks in winter"
+   ],
+   "answer": 0,
+   "explain": "A slave or supposititious son ruining an inheritance to which he has no title would have drawn universal execration — yet Philip meets with none.",
+   "quote": "he is a pestilent Macedonian, from whose country it used not to be possible to buy even a slave of any value",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "What spirit, whose extinction has ruined Hellas, did the old days possess?",
+   "choices": [
+    "A love of colonies",
+    "That men who took money from those aiming at dominion or the ruin of Hellas were execrated by all; conviction of bribery was the gravest of matters, punished with the heaviest penalty, with no plea for mercy or hope of pardon — and no orator or general sold the critical opportunity",
+    "A contempt for wealth",
+    "A habit of annual campaigns"
+   ],
+   "answer": 1,
+   "explain": "Those sentiments have been sold in the market and replaced by envy of the hireling and amusement at his avowal — while ships, men, and funds, now more abundant than ever, are rendered unserviceable by those who traffic in them.",
+   "quote": "men who took money from those who aimed at dominion or at the ruin of Hellas were execrated by all",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "Why must Athens not fight Philip on the old Spartan model — waiting for invasion and grappling at close quarters?",
+   "choices": [
+    "Because her walls are unfinished",
+    "Because the Spartans may join him",
+    "Because warfare has changed: most losses now come by treachery, not open battle; Philip marches anywhere with light infantry, cavalry, archers, and mercenaries, and summer and winter are alike to him — Athens must guard against him at the greatest distance, harry his country, and prevent his stirring from home, since for a pitched battle he is in better training than she",
+    "Because her fleet is at the Chersonese"
+   ],
+   "answer": 2,
+   "explain": "Old enemies invaded for four or five summer months with citizen infantry and went home; no one then purchased anything from another for money, and war was legitimate and open.",
+   "quote": "most of our losses are the result of treachery, and no issue is decided by open conflict or battle",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "What pattern in Olynthus, Eretria, and Oreus does he lay before Athens as her own danger?",
+   "choices": [
+    "All three were betrayed by their generals in battle",
+    "All three fell to siege engines",
+    "All three had refused Athenian help",
+    "In each, Philip's party slandered the best advisers until the people themselves banished or destroyed them — Apollonides exiled at Olynthus, Eretria's friends of Athens driven out, Euphraeus haled to prison at Oreus as a disturber of the peace and finally driven to kill himself — after which the conspirators worked unhindered"
+   ],
+   "answer": 3,
+   "explain": "Athens has made political life safer for Philip's hirelings than for those who uphold her own cause — and the willingness to listen to such men is what lays up these calamities.",
+   "quote": "the good Euphraeus killed himself, thus testifying to the righteousness and purity of his motives in opposing Philip on behalf of his countrymen",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "Why do Philip's advocates always out-please the speakers for a city's true good?",
+   "choices": [
+    "Because those who speak for the true good can never speak to win popularity — they are constrained to ask how the state may be saved, saying 'pay taxes,' 'go to war,' 'do not trust him' — while their opponents, in the very act of seeking popularity, co-operate with Philip, saying 'no need,' 'remain at peace,' until the people are in the toils",
+    "Because they are better trained",
+    "Because the people love novelty",
+    "Because the good speakers arrive late"
+   ],
+   "answer": 0,
+   "explain": "At last the people accept the hard proposals as a concession to circumstances, thinking their cause wholly lost — the fate he dreads Athens will reach when she makes her reckoning too late.",
+   "quote": "those who speak for your true good can never, even if they would, speak to win popularity with you",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "What order does his formal proposal lay down — Athens first, or the allies first?",
+   "choices": [
+    "Allies first, to share the cost",
+    "Athens herself must first conduct the resistance — with ships, money, and soldiers — contending for freedom though all but herself give way and become slaves; only when her preparations are made and seen should she summon the other Hellenes, Rhodes, Chios, even the king, sending meanwhile all the Chersonese forces ask",
+    "Wait for the king's answer before spending",
+    "Send envoys but no money anywhere"
+   ],
+   "answer": 1,
+   "explain": "It is folly to sacrifice what is our own and then pretend anxiety for others; and since the war is with a single man, not a united state, even the delay won by protest embassies is not without value.",
+   "quote": "though all but ourselves give way and become slaves, we at least must contend for freedom",
+   "anchor": "The Third Philippic",
+   "part": 1
+  },
+  {
+   "q": "What does the jurors' oath require beyond merely forming no prejudice?",
+   "choices": [
+    "That they vote on the first day",
+    "That they disregard the laws in favour of equity",
+    "That they listen to both sides with a like mind — according equal goodwill and allowing each speaker to adopt the order and defence he has himself chosen",
+    "That they question the witnesses themselves"
+   ],
+   "answer": 2,
+   "explain": "Solon sanctioned the laws not with enactment only but with the judges' oath, precisely because the prosecutor, speaking first, has the advantage of slander.",
+   "quote": "you shall listen to both sides with a like mind",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "What two disadvantages does Demosthenes plead at the outset?",
+   "choices": [
+    "His youth and his poverty",
+    "The jury is Theban and the court is crowded",
+    "His voice is weak and his notes are lost",
+    "The stakes are unequal — Aeschines risks little in failing, Demosthenes his whole standing — and mankind naturally hears invective and denunciation with pleasure, but is offended with those who praise themselves, a course the defence cannot avoid"
+   ],
+   "answer": 3,
+   "explain": "If he says nothing of his own acts he seems unable to clear himself; if he speaks of them he must speak of himself — and the blame for that belongs to the prosecutor who framed such a trial.",
+   "quote": "the natural and universal tendency of mankind to hear invective and denunciation with pleasure, and to be offended with those who praise themselves",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "Why is Aeschines' route — prosecuting Ctesiphon years later — itself an injustice?",
+   "choices": [
+    "Because if Aeschines had seen crimes of the magnitude he now theatrically describes, the laws gave him impeachment and indictment at the time of the crimes themselves; instead he shrank from every attempt to convict Demosthenes then, and now tries to harm a third party while never facing his real opponent",
+    "Because Ctesiphon is too young to be tried",
+    "Because the decree was the Council's, not Ctesiphon's",
+    "Because six years is beyond the legal limit"
+   ],
+   "answer": 0,
+   "explain": "The quarrel should have been brought to the test between the two men themselves, not avoided and vented on another.",
+   "quote": "If he saw me so acting as to deserve impeachment, he should have impeached me",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "Who actually originated the Peace of Philocrates, on Demosthenes' account?",
+   "choices": [
+    "Demosthenes himself, in the Council",
+    "Aristodemus the actor first suggested and mentioned it; Philocrates of Hagnus took it up, moved the motion, and sold his services for the purpose, with Aeschines as his partner and Eubulus and Cephisophon as supporters — Demosthenes had no part in the matter anywhere",
+    "The Theban exiles",
+    "Philip's envoy Antipater"
+   ],
+   "answer": 1,
+   "explain": "Aeschines never protested at the time against the crimes he now invents — there was not even an embassy then touring the Hellenes whom Demosthenes is accused of keeping out of a coalition.",
+   "quote": "The first man to suggest or mention the Peace was Aristodemus the actor",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "Why did Athens listen so readily to Philip's offers of peace?",
+   "choices": [
+    "Because her treasury was empty",
+    "Because Philip threatened immediate invasion",
+    "Because of her just indignation with the rest of the Hellenes, who, while she waged a long and continuous war on behalf of the interests of all, never assisted her with money or men or in any other way whatsoever",
+    "Because the Phocians had betrayed her"
+   ],
+   "answer": 2,
+   "explain": "Philip saw the Hellenes' disunion and bought the traitors in each state to set them at one another; the Peace's criminal features belong to the negotiators, not to its supposed author.",
+   "quote": "never assisted you either with money or with men, or in any other way whatsoever",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "Why did Philip want the interval before he took the oath to be as long as possible — and Athens need it short?",
+   "choices": [
+    "Because his army was still mobilising",
+    "Because the seasons were against sailing",
+    "Because the allies had not yet sworn",
+    "Because Athens broke off all her war preparations from the day she first hoped for peace, and whatever places he could snatch from her before he took the oath would remain securely his, since no one would break the Peace for their sake"
+   ],
+   "answer": 3,
+   "explain": "Hence Demosthenes' decree that the ambassadors sail at once to wherever Philip was and take his oath while Serrhium, Myrtenum, and Ergiske were still in allied hands.",
+   "quote": "whatever places he could snatch from Athens before he took the oath, would remain securely his",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "What did the ambassadors do with that decree instead?",
+   "choices": [
+    "They paid little heed to it and sat idle in Macedonia for three whole months, until Philip arrived from Thrace after subduing the whole country — when in ten days, or three or four, they might have reached the Hellespont and saved the strongholds",
+    "They obeyed it but were storm-driven back",
+    "They resigned the embassy",
+    "They sailed to the wrong coast"
+   ],
+   "answer": 0,
+   "explain": "Philip would not have touched the places with the ambassadors present; or, if he had, they could have refused him the oath — he would not have had both the Peace and the strongholds.",
+   "quote": "these worthy ambassadors paid little heed to it, but sat idle in Macedonia for three whole months",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "What second, greater villainy was purchased after Philip had sworn to the Peace?",
+   "choices": [
+    "The decree was burned",
+    "The ambassadors' departure from Macedonia was postponed until all was ready for his campaign against the Phocians, so Athens would hear the report only when he was already on this side of Thermopylae and could do nothing",
+    "The prisoners were sold",
+    "The fleet was beached"
+   ],
+   "answer": 1,
+   "explain": "Philip's fear was that, warned in time, Athens would sail round to Thermopylae with her warships as she had done before — so he hired Aeschines alone to make the report that lost everything.",
+   "quote": "you might only hear our report of the facts when he was already on this side of Thermopylae, and you could do nothing",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "With what sententious phrase did Aeschines dress up his fatal report?",
+   "choices": [
+    "'Fortune favours the bold'",
+    "'Thebes is our eternal foe'",
+    "'It is not phrases that confirm friendships, but identity of interest' — Philip, the Phocians, and Athens all alike, he claimed, had an interest in being rid of the overbearing Thebans",
+    "'Philip fears the sea'"
+   ],
+   "answer": 2,
+   "explain": "Some gave a ready ear because of the tacit ill-feeling towards Thebes at the time; immediately afterwards the Phocians were overthrown and their cities razed.",
+   "quote": "it is not phrases that confirm friendships",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "What did Athens reap from believing that report?",
+   "choices": [
+    "Euboea and Oropus, as promised",
+    "A closer alliance with Thebes",
+    "Philip's withdrawal from Phocis",
+    "She brought in her effects from the country in alarm, Aeschines received his gold, and the city reaped the ill-will of the Thebans and Thessalians while their gratitude for what had been done went to Philip"
+   ],
+   "answer": 3,
+   "explain": "Philip's own letter told his allies he had done these things against Athens' will and to her annoyance — carrying Thebes and Thessaly away so completely that they foresaw nothing.",
+   "quote": "the city reaped the ill-will of the Thebans and Thessalians, while their gratitude for what had been done went to Philip",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "What is the universal fate of the traitor once his purchaser has gained his object?",
+   "choices": [
+    "No one spends money out of a desire to benefit the traitor: the aspirant to dominion becomes master of those who sold it to him, and then hates and mistrusts them and covers them with insults — the leaders who fancied they were selling everything except themselves discover they sold themselves first of all",
+    "He is pensioned and honoured",
+    "He is made a general",
+    "He retires to his estate in peace"
+   ],
+   "answer": 0,
+   "explain": "Lasthenes was Philip's 'friend' only until he betrayed Olynthus; Timolaus only until he destroyed Thebes; Eudicus and Simus only until they delivered Thessaly — now such men fill the world, persecuted and insulted.",
+   "quote": "no one, men of Athens, spends his money out of a desire to benefit the traitor",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "Why is Demosthenes' whole political career legitimately before this court?",
+   "choices": [
+    "Because he wishes to advertise it",
+    "Because the prosecutor has indicted as false Ctesiphon's statement that Demosthenes consistently does and says what is best for the people — a decision that depends upon an investigation of his past career, above all in the international affairs he chose as his department",
+    "Because the crown is worth a talent",
+    "Because Aeschines challenged him to a debate"
+   ],
+   "answer": 1,
+   "explain": "The crown and its proclamation in the theatre likewise stand or fall with whether he deserves them before his fellow countrymen.",
+   "quote": "depends, I consider, upon my past political career",
+   "anchor": "On the Crown · part 1",
+   "part": 2
+  },
+  {
+   "q": "What great advantage did Philip enjoy that Athens' adviser had to reckon with?",
+   "choices": [
+    "A larger fleet than Athens",
+    "The oracle's favour",
+    "A crop of traitors, corrupt and god-forsaken, more numerous than ever within memory, in every Hellenic state — whom he used to render the Hellenes' mutual ill-will worse, deceiving some, making presents to others, corrupting others in every way, and dividing men who had in reality but one interest: preventing his becoming powerful",
+    "Thebes' permanent alliance"
+   ],
+   "answer": 2,
+   "explain": "Against this, the fitting policy was neither joining the Thessalians and Dolopes to help him win the empire of Hellas, nor looking on in hope of private advantage.",
+   "quote": "he rendered them even worse, by deceiving some, making presents to others, and corrupting others in every way",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What single alternative, he argues, remained to Athens — the one she was bound to take?",
+   "choices": [
+    "Buying Philip off with Halonnesus",
+    "Joining his league against Persia",
+    "Fortifying Attica and ignoring Hellas",
+    "A righteous resistance to the whole course of action by which Philip was doing her injury"
+   ],
+   "answer": 3,
+   "explain": "A country that had always contended for pre-eminence, honour, and glory, sacrificing more for the common cause than others spent on private ends, could not yield up her liberty by deliberate offer and deed.",
+   "quote": "that of a righteous resistance to the whole course of action by which he was doing you injury",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What contrast between Philip's spirit and the spirit demanded of Athenians shames any counsel of surrender?",
+   "choices": [
+    "Philip, for empire's sake, had his eye knocked out, his collar-bone broken, his hand and leg maimed, ready to resign any part of his body Fortune chose so long as with the rest he might live in honour — while in men bred at Pella's opposite, amid daily memorials of their forefathers' gallantry, baseness enough to surrender liberty should never be found",
+    "Philip is young, Athens is old",
+    "Philip fights in person, Athens' generals do not",
+    "Philip is rich, Athens is poor"
+   ],
+   "answer": 0,
+   "explain": "No one would dare say lofty ambition was fitting in the upstart of an inglorious town but not in Athenians.",
+   "quote": "had had his eye knocked out, his collar-bone broken, his hand and his leg maimed",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What catalogue of acts does he challenge Aeschines to call innocent?",
+   "choices": [
+    "Philip's letters and embassies",
+    "Appropriating Euboea as a stronghold against Attica, attempting Megara, seizing Oreus, razing Porthmus' walls, setting up Philistides at Oreus and Cleitarchus at Eretria, bringing the Hellespont into his power, besieging Byzantium — was he guilty of wrong, violating the truce and breaking the Peace, or not?",
+    "The seizure of a single corn-ship",
+    "Philip's attendance at the Pythian games"
+   ],
+   "answer": 1,
+   "explain": "If Hellas was to become the proverbial Mysian booty before Athenians' eyes, then Demosthenes' labour was lost and the city's obedience a crime; if someone had to arise to prevent it, the task fitted Athens above all.",
+   "quote": "whether he, I say, in acting thus, was guilty of wrong, violating the truce and breaking the Peace, or not?",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "Who, on the documentary evidence, broke the Peace — and who made the war?",
+   "choices": [
+    "Athens, by Demosthenes' decrees",
+    "The Byzantines, by refusing alliance",
+    "Philip broke the Peace when he seized the corn-ships; and as for the war, Demosthenes proposed no decree on the subject — the decrees were Eubulus', Aristophon's, Hegesippus', Philocrates', Cephisophon's — and even Philip's own letter of complaint nowhere mentions Demosthenes' name or charges him",
+    "Chares, by his piracy"
+   ],
+   "answer": 2,
+   "explain": "Philip could not write of Demosthenes without mentioning his own acts of wrong, for it was those acts Demosthenes kept his grip on and opposed.",
+   "quote": "In this letter he has nowhere mentioned the name of Demosthenes, nor made any charge against me",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "Who saved Byzantium and kept the Hellespont out of Philip's hands?",
+   "choices": [
+    "The Persian king's satraps alone",
+    "Phocion, against Demosthenes' advice",
+    "The Byzantines unaided",
+    "Athens — the city herself; and the man who spoke and moved resolutions and acted for the city, giving himself unsparingly to the state's business, was Demosthenes"
+   ],
+   "answer": 3,
+   "explain": "Philip had first asked the Byzantines, his own allies, to join the war, and besieged them when they refused; the ensuing war kept Athens supplied with life's necessaries in greater plenty and at lower prices than the present Peace.",
+   "quote": "Who was it that prevented the Hellespont from falling into other hands at that time? It was you, men of Athens",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "Why was saving Byzantium glorious precisely because Athens had grievances against her?",
+   "choices": [
+    "Because Athens, following her ancestors — who marched to Haliartus and Corinth for suppliants, and saved Sparta herself after Leuctra — not only refused to remember her grudge and abandon the victims of aggression, but actually delivered them",
+    "Because it proved Athens' navy supreme",
+    "Because Byzantium paid for the expedition",
+    "Because Philip apologised afterwards"
+   ],
+   "answer": 0,
+   "explain": "So too with Euboea: when the islanders' lives and cities were absolutely in Athens' power, she gave them back to the very men who had offended against her, making no reckoning of the wrongs suffered.",
+   "quote": "not only refused to remember your grudge and to abandon the victims of aggression, but actually delivered them",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What abuse made the old trierarchic law so easy for the rich to escape?",
+   "choices": [
+    "The rich could bribe the Admiralty Board",
+    "Under the former laws the leaders could divide their obligation between sixteen persons, paying little or nothing themselves and grinding down their poorer fellow citizens — a man who had been one of sixteen subscribers to a single ship was, under the new law, charged with two warships by himself",
+    "Ships could be hired from Corinth",
+    "The poor refused to serve"
+   ],
+   "answer": 1,
+   "explain": "Hence the enormous sums the boards' leaders offered Demosthenes to drop the law or let it lie under sworn notice of prosecution.",
+   "quote": "it was possible for them to divide their obligation between sixteen persons, paying little or nothing themselves, and grinding down their poorer fellow citizens",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What did his naval law achieve in practice throughout the war?",
+   "choices": [
+    "It doubled the fleet on paper only",
+    "It exempted everyone over fifty",
+    "He transferred the duties of the trierarchy from the poor to the rich, and therefore every duty was properly fulfilled — no trierarch laid a suppliant's branch before the people, none took sanctuary at Munychia or was imprisoned, no warship was abandoned at sea or left behind unseaworthy",
+    "It was repealed within a year"
+   ],
+   "answer": 2,
+   "explain": "He was indicted for the law and acquitted, the prosecutor failing to win the necessary fraction of votes; at home as abroad, he set the rights of the many above the favour of the rich — and Philip's gifts below the common interest of Hellas.",
+   "quote": "I transferred the duties of the trierarchy from the poor to the rich; and therefore every duty was properly fulfilled",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "On the audit charge, what does he admit and what does he deny?",
+   "choices": [
+    "He denies all liability of every kind",
+    "He admits liability only for the Festival Fund",
+    "He denies that he held any office",
+    "He admits a life-long liability to account for every part of his administration and policy — but not for one single day to account for what he gave the people as a free-will offering out of his private estate; a gift deserves gratitude, not an audit, as Nausicles, Diotimus, Charidemus, and Neoptolemus were all crowned for private munificence while holding office"
+   ],
+   "answer": 3,
+   "explain": "No law, he challenges Aeschines to produce it, deprives a man of gratitude for his own generosity and hales him before disingenuous critics to audit sums he himself gave.",
+   "quote": "to account for what I have given to the People as a free-will offering out of my private estate",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "Why is proclamation of the crown in the theatre for the conferrers' benefit, and lawful?",
+   "choices": [
+    "The recipient feels the same pride wherever the crown is proclaimed; the proclamation is made in the theatre so that those who hear are stimulated to do good service to the state — and the law itself permits it for such as the People or the Council resolve so to proclaim",
+    "Because the theatre holds more people",
+    "Because the Council ordered it in this case only",
+    "Because crowns must be announced before witnesses"
+   ],
+   "answer": 0,
+   "explain": "His own name had often been so proclaimed before, as ten thousand men on ten thousand occasions — the charge rests on laws altered and truncated, read in halves to men sworn to vote by the laws entire.",
+   "quote": "Except such as the People or the Council shall resolve so to proclaim",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What is the difference between abuse and accusation, as he defines it for the court?",
+   "choices": [
+    "Abuse is spoken, accusation written",
+    "An accusation is founded upon crimes for which the penalties are assigned by law; abuse, upon such slanders as their own character leads enemies to utter about one another — and the courts were built to convict crimes against the state, not to stage reviling matches",
+    "Accusation requires witnesses, abuse does not",
+    "There is no difference in law"
+   ],
+   "answer": 1,
+   "explain": "Aeschines, knowing this, chose a ribald attack instead of an accusation — and had never once, at examinations or by indictment, exacted any penalty from Demosthenes when he might have.",
+   "quote": "an accusation is founded upon crimes, for which the penalties are assigned by law",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "What did Aeschines do in the affair of Antiphon, Philip's promised dockyard-burner?",
+   "choices": [
+    "He arrested Antiphon himself",
+    "He informed the Areopagus",
+    "He shouted that it was atrocious to insult an unfortunate citizen and enter houses without a decree, and obtained the spy's release — until the Council of Areopagus searched out the man, arrested him again, and Athens tortured and executed him",
+    "He defended Demosthenes' arrest of him"
+   ],
+   "answer": 2,
+   "explain": "The same Areopagus, entrusted by the people with the Delos temple case, rejected Aeschines as advocate — the members taking their votes from the altar, not one vote was given for him — and committed the case to Hypereides.",
+   "quote": "had made a further search for the man, and arrested him, and brought him before you again",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "Why did Philip need the Amphissa affair to be started by an Athenian delegate — Aeschines himself?",
+   "choices": [
+    "Because only Athenians could speak at Delphi",
+    "Because Aeschines owed him money from the Embassy",
+    "Because Cottyphus demanded it",
+    "Because if one of his own or his allies' representatives raised the Cirrhaean question, Thebans and Thessalians would suspect the proceeding and be on their guard — but if it was an Athenian, sent by his adversaries, he would easily escape detection"
+   ],
+   "answer": 3,
+   "explain": "Philip could neither end the war nor reach Attica unless Thebes and Thessaly became Athens' enemies; the staged sacrilege charge led to an Amphictyonic war, his own election as commander, and the seizure of Elateia instead of any march on Cirrha.",
+   "quote": "if it was an Athenian, sent by you, his adversaries, that did so, he would easily escape detection",
+   "anchor": "On the Crown · part 2",
+   "part": 3
+  },
+  {
+   "q": "Why does he insist Hellas' disasters were not the work of one man?",
+   "choices": [
+    "Because they came at the hands of many villains in each state — Aeschines among them — and he who supplied the seed is responsible for the crop",
+    "Because Philip acted through allies",
+    "Because the Amphictyons voted for war",
+    "Because fortune governs all"
+   ],
+   "answer": 0,
+   "explain": "Aeschines provided Philip with the occasions and pretexts — the Amphissa affair — that Philip's own letter then hid behind, pretending to represent the common cause and the Amphictyons' will.",
+   "quote": "he who supplied the seed is responsible for the crop",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What did Demosthenes keep unceasing watch to prevent, as the real danger to both Athens and Thebes?",
+   "choices": [
+    "A Theban attack on Attica",
+    "The two cities being led by Philip's corrupt partisans in either state to overlook the thing really dangerous to both peoples — the unhindered growth of Philip's power — while remaining quite ready to quarrel with one another",
+    "A Spartan revival",
+    "The loss of the corn route"
+   ],
+   "answer": 1,
+   "explain": "Aristophon and afterwards Eubulus had always wished for this friendly union and agreed in it though opposed in everything else — so censuring the Theban policy denounces them more than him.",
+   "quote": "the thing which was really dangerous to both peoples",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What did the crisis of the Elateia night demand beyond loyalty and wealth?",
+   "choices": [
+    "A general of noble birth",
+    "A rich man to fund the war alone",
+    "A man who had also followed the course of events closely from the first and reached a true conclusion about Philip's motive and aim — for the herald's question, asked in vain again and again though generals and orators were all present, was the common voice of the country calling for someone to speak for her deliverance",
+    "An envoy already known at Thebes"
+   ],
+   "answer": 2,
+   "explain": "The Three Hundred, or the later great donors, had loyalty and wealth; without knowledge of Philip's design neither could know what should be done.",
+   "quote": "the voice of the herald, uttered in accordance with the laws, is rightly to be regarded as the common voice of our country",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "How did he read Philip's seizure of Elateia — as proof Thebes was already his?",
+   "choices": [
+    "Yes — Thebes had surrendered",
+    "As a feint toward Delphi",
+    "As a move against Sparta",
+    "No — Philip already held every Theban he could bribe or deceive, and those resisting he could not win; Elateia was a display of force in their neighbourhood, to encourage and embolden his friends and strike terror into his enemies, so they might concede from terror what they now refused, or be compelled"
+   ],
+   "answer": 3,
+   "explain": "If Athens now remembered old grudges and distrusted Thebes, she would do just what Philip prayed for — his present opponents might welcome him, all philippize with one consent, and march on Attica together.",
+   "quote": "to encourage and embolden his own friends, and to strike terror into his enemies",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What terms did he propose Athens offer Thebes?",
+   "choices": [
+    "Require nothing of the Thebans — to do so at such a moment would be shameful — but undertake to go to their aid if they bid Athens do so, since they stood in extreme peril; the army of military age meanwhile marching to Eleusis, so Thebes' friends of freedom could speak with armed Athenian help visibly at hand",
+    "An ultimatum: join us or face Philip alone",
+    "A subsidy in exchange for troops",
+    "Neutrality until Thebes decided"
+   ],
+   "answer": 0,
+   "explain": "Ten envoys were to be elected with full authority, with the generals, to fix their journey's time and order the troops' march.",
+   "quote": "They must require nothing of the Thebans",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What does he claim about his own follow-through on that night's policy?",
+   "choices": [
+    "He spoke, and left the rest to the generals",
+    "He did not speak and then fail to move a motion, nor move a motion and then fail to serve as envoy, nor serve as envoy and then fail to persuade the Thebans — he carried the matter through in person from beginning to end, giving himself unreservedly to the dangers encompassing the city",
+    "He persuaded Thebes by letter",
+    "He yielded the embassy to Eubulus"
+   ],
+   "answer": 1,
+   "explain": "No orator before him — Callistratus, Aristophon, Cephalus, Thrasybulus — had given himself entirely to the state for any purpose; each kept some respite, and somewhere to lay blame.",
+   "quote": "I did not speak thus, and then fail to move a motion",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What was the immediate effect of his decree on Athens' relations with Thebes?",
+   "choices": [
+    "It committed Athens to a subsidy",
+    "It provoked Thebes to declare war",
+    "It was the first step and beginning of a settlement between cities inveigled into mutual hostility, hatred, and mistrust — and it caused the peril that encompassed the city to pass away like a cloud",
+    "It was annulled by the Council"
+   ],
+   "answer": 2,
+   "explain": "An honest citizen with a better plan should have made it public at the time, instead of attacking the policy now.",
+   "quote": "this decree caused the peril that encompassed the city to pass away like a cloud",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What most distinguishes the true counsellor from the dishonest accuser?",
+   "choices": [
+    "The counsellor is eloquent, the accuser is not",
+    "The counsellor serves abroad, the accuser stays home",
+    "The accuser waits for the audit",
+    "The counsellor declares his opinion before the event and freely surrenders himself as responsible — to those who follow his advice, to Fortune, to circumstances, to anyone; the accuser is silent when he ought to speak, and then carps at anything untoward that may happen"
+   ],
+   "answer": 3,
+   "explain": "The herald asked 'Who wishes to speak?' — not 'Who wishes to bring accusations about the past?' nor 'Who wishes to guarantee the future?' Aeschines sat speechless then; let him name now the alliance or course Demosthenes ought to have preferred.",
+   "quote": "The other is silent when he ought to speak, and then carps at anything untoward that may happen",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "Why must Philip's victory in the battle not be counted Demosthenes' crime?",
+   "choices": [
+    "Because the issue of that event lay with God, not with him — let Aeschines first show he failed to adopt every expedient human reason could calculate, or carried out his plan dishonestly or idly, or that the policy was not honourable, worthy of Athens, and necessary",
+    "Because he was absent that day",
+    "Because the generals disobeyed orders",
+    "Because the Thebans arrived late"
+   ],
+   "answer": 0,
+   "explain": "A ship-owner who did all he could for safety and equipped his ship well is not responsible for the wreck when a tempest breaks her tackling — he was not steering the ship, just as Demosthenes was not the general.",
+   "quote": "The issue of that event lay with God, not with me",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What did the Theban alliance buy Athens even in defeat, on his reckoning?",
+   "choices": [
+    "Nothing — Chaeronea erased it",
+    "Time and distance: the battle three days' march from Attica meant a single day, and a second, and a third gave the city power to rally, collect her forces, and take breath — where the same disaster inside Attica's borders would have left nothing to rally with",
+    "A negotiated surrender",
+    "Philip's withdrawal from Greece"
+   ],
+   "answer": 1,
+   "explain": "Had Thebes joined Philip instead — the object of all his efforts — the disaster Athens actually suffered would have been the least of her expectations.",
+   "quote": "a single day, and a second, and a third gave us the power to rally, to collect our forces, to take breath",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "Even if the outcome had been foreknown by everyone, what does he say Athens still could not rightly have done?",
+   "choices": [
+    "Refuse to pay the troops",
+    "Dismiss the Assembly",
+    "Abandon her course — if she had any regard for her fame, her forefathers, or the ages to come; surrendering without a struggle the claims her forefathers defended at every peril would have betrayed all Hellas, and Athens had never yet preferred an inglorious security to the hazardous vindication of a noble cause",
+    "Crown her generals"
+   ],
+   "answer": 2,
+   "explain": "The Athenians of the Persian Wars embarked on their ships rather than do another's bidding and stoned Cyrsilus for counselling submission — every man felt he was born not for his parents alone, but also for his country.",
+   "quote": "it was not right for the city to abandon her course",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What threefold verdict did the Thebans themselves pronounce on Athens that day?",
+   "choices": [
+    "Gratitude, alliance, and tribute",
+    "Victory, spoils, and honour",
+    "Faith, hope, and charity",
+    "Three eulogies of the most honourable kind — the first upon Athens' courage, the second upon her righteousness, the third upon her self-control: choosing her side judged her cause more righteous, and entrusting her troops within their walls, among their children and wives, confessed confidence in her discipline"
+   ],
+   "answer": 3,
+   "explain": "The force entered the city and no one made a single complaint, not even an unfounded one; twice Athens fought beside Thebes — by the river and in the winter-battle — irreproachable and even admirable.",
+   "quote": "the first upon your courage, the second upon your righteousness, the third upon your self-control",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "Against Aeschines' 'counters' method of reckoning, what concrete results does he set down for his policy?",
+   "choices": [
+    "That the Thebans, instead of joining Philip in invading Attica as all expected, ranged themselves by Athens' side; that the war took place not in Attica but on the confines of Boeotia, eighty miles from the city; that Attica had peace from the sea instead of Euboean freebooters; and that the Byzantines joined Athens in the war instead of Philip taking Byzantium and the Hellespont",
+    "A list of crowns and decrees",
+    "The recovery of Amphipolis",
+    "Philip's death in Illyria"
+   ],
+   "answer": 0,
+   "explain": "Such achievements cannot be reckoned up like counters and cancelled out — they should be remembered for all time.",
+   "quote": "It caused the war to take place not in Attica, but on the confines of Boeotia, eighty miles from the city",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "By what standard should an orator's career fairly be reviewed — and what does that review show here?",
+   "choices": [
+    "By his victories in court",
+    "By the resources and forces the city had when he entered politics, what he subsequently collected for her, and the adversary's condition: Athens began with only the weakest islanders, 45 talents collected in advance, no foreign infantry or cavalry, and neighbours estranged — against Philip's absolute sway, standing army, money, and secrecy — yet Demosthenes won her the alliance of Euboeans, Achaeans, Corinthians, Thebans, Megareans, Leucadians, and Corcyreans, yielding 15,000 mercenaries and 2,000 cavalry besides citizen troops",
+    "By the number of his decrees",
+    "By his freedom from indictments"
+   ],
+   "answer": 1,
+   "explain": "His only instrument was the right to address the Assembly — a right Athens extended to Philip's hirelings in the same measure as to him.",
+   "quote": "I won for you the alliance of the Euboeans, Achaeans, Corinthians, Thebans, Megareans, Leucadians, and Corcyreans",
+   "anchor": "On the Crown · part 3",
+   "part": 4
+  },
+  {
+   "q": "What was Demosthenes' record wherever Athens sent him as ambassador, and what followed Philip's defeats in argument?",
+   "choices": [
+    "He was usually outvoted by Philip's envoys",
+    "He won only at Thebes",
+    "In no place — Thessaly, Ambracia, the Illyrians, the Thracian princes, Byzantium, or lastly Thebes — did he ever come away defeated by Philip's ambassadors; but every place where Philip's ambassadors were defeated in argument, he proceeded to attack and subdue by force of arms",
+    "His embassies were never reported"
+   ],
+   "answer": 2,
+   "explain": "To demand those places at his hands is to require an orator, armed only with words, to prove superior by his unaided efforts to Philip's army.",
+   "quote": "But every place in which his ambassadors were defeated in argument, he proceeded to attack and subdue by force of arms",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What are the duties for which an orator, on his own definition, should be held responsible?",
+   "choices": [
+    "Victory in battle and the soldiers' spirit",
+    "Raising funds and commanding fleets",
+    "Winning indictments against opponents",
+    "To discern events in their beginnings, to foresee what is coming, and to forewarn others — and to reduce to the smallest compass the slowness, hesitation, ignorance, and contentiousness inseparable from city-states, while stimulating men to unity, friendship, and eagerness for duty"
+   ],
+   "answer": 3,
+   "explain": "These things, he says, he has done, and no one can discover any dereliction of duty on his part at any time; the spirit of each soldier, the fortune of the combatants, and the generalship were never at his disposal.",
+   "quote": "To discern events in their beginnings, to foresee what is coming, and to forewarn others",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "Why does Philip's success not convict Demosthenes, even in the sphere of bribery?",
+   "choices": [
+    "Because everyone agrees Philip accomplished most of his successes by means of his army and by giving presents and corrupting those in charge of affairs — Demosthenes had no command of the forces, and in the matter of corruption he defeated Philip: as the bidder conquers one who accepts his money, so one who refuses it has conquered the bidder",
+    "Because Philip never offered bribes at Athens",
+    "Because the bribes were too small",
+    "Because Aeschines took them instead"
+   ],
+   "answer": 0,
+   "explain": "In all, therefore, in which Demosthenes is concerned, the city has suffered no defeat.",
+   "quote": "by means of his army, and by giving presents and corrupting those in charge of affairs",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What verdict did the People themselves deliver on him immediately after the battle?",
+   "choices": [
+    "They exiled him for a year",
+    "Standing in the very midst of peril and terror, they carried his proposals for the city's safety — garrisons, entrenchments, funds for fortifications all by his decrees — and when they chose a corn-commissioner, out of all Athens they elected him",
+    "They fined him and confiscated his property",
+    "They forbade him the platform"
+   ],
+   "answer": 1,
+   "explain": "Afterwards his enemies assailed him daily with indictments, audits, and impeachments through screened proxies — Sosicles, Philocrates, Diondas, Melantus — and in all these trials he was acquitted.",
+   "quote": "when the People chose a corn-commissioner, out of all Athens they elected me",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What did those repeated acquittals amount to, taken together?",
+   "choices": [
+    "Mere escapes on technicalities",
+    "Proof the prosecutors were bribed",
+    "Verdicts on the merits: when juries absolved him on impeachment, they were voting that his policy was the best; acquittal on indictment proved his motions lawful; sealing his accounts at audit confessed he had acted throughout with uprightness and integrity — so the epithet Ctesiphon applied was the one the People, the juries on oath, and Truth itself had ratified",
+    "Nothing — audits are routine"
+   ],
+   "answer": 2,
+   "explain": "One who has often been tried but never convicted deserves no more criticism than Cephalus, whose boast was never to have been indicted at all.",
+   "quote": "you were voting that my policy was the best",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "How does he turn Cephalus' famous boast against Aeschines personally?",
+   "choices": [
+    "Cephalus was indicted after all",
+    "Cephalus supported the crown decree",
+    "Aeschines was Cephalus' prosecutor",
+    "So far as Aeschines is concerned, Demosthenes can make the same boast: Aeschines has never yet preferred or prosecuted any indictment against him — so by Aeschines at least he is admitted to be no worse a citizen than Cephalus"
+   ],
+   "answer": 3,
+   "explain": "Aeschines discarded every form of lawsuit against Demosthenes himself and came instead with a trumped-up charge against Ctesiphon over a crown and a vote of thanks — a display of rhetoric, not vengeance for any crime.",
+   "quote": "he has never yet preferred or prosecuted any indictment against me",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What is his doctrine of fortune, against Aeschines' taunts?",
+   "choices": [
+    "That the city's fortune is good — Dodona's oracle declares it — while the prevailing fortune of mankind as a whole today is grievous and terrible; that Athens chose the noblest course and is actually better off than those Hellenes who expected prosperity if they sacrificed her, he ascribes to the city's good fortune; her failures are her share of mankind's common lot — and a man's personal fortune should be judged by his personal circumstances, not set above the city's",
+    "That fortune is everything and effort nothing",
+    "That his own fortune cursed Athens",
+    "That oracles settle policy"
+   ],
+   "answer": 0,
+   "explain": "To reproach another man with his fortune is folly: who knows whether his own will remain the same until evening?",
+   "quote": "we chose the noblest course, and that we are actually better off than those Hellenes who expected to live in prosperity if they sacrificed us",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "In the side-by-side review of the two lives, what is the political summary?",
+   "choices": [
+    "Both men served Athens in different ways",
+    "You taught letters, I attended school; you conducted initiations, I was initiated; you were a clerk, I a member of the Assembly; you a third-rate actor, I a spectator — and your political life has all been lived for the good of our enemies, mine for the good of my country",
+    "Aeschines rose higher from humbler beginnings",
+    "Their careers never crossed"
+   ],
+   "answer": 1,
+   "explain": "On this very day Demosthenes is examined for a crown, already admitted clear of all crimes, while for Aeschines the issue is whether he continues an informer's practices or is stopped by failing to win a fifth of the votes.",
+   "quote": "Your political life has all been lived for the good of our enemies, mine for the good of my country",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What universal principles govern blame for failure, in nature's unwritten law as in statute?",
+   "choices": [
+    "Failure is always punished",
+    "Intentions never matter",
+    "For a deliberate crime, indignation and punishment; for an involuntary mistake, instead of punishment, pardon; and for one who, without crime or mistake, gave himself wholly to what seemed the advantage of all and failed in company with all — not reproach or reviling, but sympathy",
+    "Only results are judged"
+   ],
+   "answer": 2,
+   "explain": "Aeschines has so surpassed mankind in brutality and misrepresentation that he denounces Demosthenes for the very things he himself mentioned under the name of misfortunes.",
+   "quote": "If he commits an involuntary mistake, instead of punishment, he is to receive pardon",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "Why did the People elect Demosthenes, over Aeschines and Demades, to pronounce the oration over the Chaeronea dead?",
+   "choices": [
+    "For his fine voice",
+    "Because the generals demanded it",
+    "Because Aeschines declined",
+    "Because they knew his loyalty and zeal and the others' iniquity — and because one who was to adorn the dead men's valour should not have come beneath the same roof, nor shared the same libation, as those arrayed against them, nor joined the triumph-song over Hellas' calamities and then play the mourner with his voice while not grieving in his heart"
+   ],
+   "answer": 3,
+   "explain": "The fathers and brothers of the slain held the funeral feast at his house, judging none stood nearer to them all in common — he who had their life and success most at heart had also the greatest share of sorrow for them all.",
+   "quote": "should not have come beneath the same roof, nor shared the same libation, as those who were arrayed against them",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What does the public epitaph over the fallen teach Aeschines about failure?",
+   "choices": [
+    "That success was never the statesman's to guarantee: ''Tis God's alone from failure free to live; escape from Fate to no man doth He give' — the lines ascribe failure's exemption to God, not to any counsellor",
+    "That the generals alone were blameless",
+    "That Athens should never fight again",
+    "That the dead blamed Demosthenes"
+   ],
+   "answer": 0,
+   "explain": "Why then revile him for the failure, in words he prays the gods to turn upon the heads of Aeschines and his party?",
+   "quote": "'Tis God's alone from failure free to live",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "Who, truthfully inquired, are the men on whose heads the blame for what befell Hellas naturally falls?",
+   "choices": [
+    "The generals at Chaeronea",
+    "Those in each city who resemble Aeschines: when Philip's power was weak and insignificant and Athens repeatedly warned and showed what was best, they, to satisfy their own avarice, sacrificed the interests of the community — Thessalians by Daochus, Cineas, Thrasydaeus, Arcadians by Cercidas and his fellows, and so through Argives, Eleans, Messenians, Corinthians, Megareans, Thebans, Euboeans, a list daylight would fail before completing",
+    "The Persian king's agents",
+    "Demosthenes' fellow envoys"
+   ],
+   "answer": 1,
+   "explain": "These men hacked the limbs each of his own fatherland and pledged away their freedom first to Philip and now to Alexander, measuring happiness by the belly while flinging freedom — the old Hellenic rule of good — to the ground; of that treason Athens, through Demosthenes' statesmanship, stands guiltless.",
+   "quote": "they, to satisfy their own avarice, sacrificed the interests of the community",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What does he name as his true fortifications of Athens?",
+   "choices": [
+    "The walls of the Peiraeus and the city circuit",
+    "The fleet alone",
+    "Not stones nor bricks: munitions of war, cities, countries, harbours, ships, horses, and men ready to defend his fellow countrymen — the defences he set to protect the whole of Attica, so far as human calculation could",
+    "The Theban alliance alone"
+   ],
+   "answer": 2,
+   "explain": "At a time when every politician in Hellas had been corrupted, no opportunity, generous language, grand promises, hopes, or fears tempted him to betray one jot of what he believed to be the city's rights and interests.",
+   "quote": "Not with stones, nor with bricks, did I fortify this city",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  },
+  {
+   "q": "What two marks must a respectable citizen-statesman be able to show, and how does the speech close?",
+   "choices": [
+    "Wealth and a fine voice",
+    "Obedience to the Assembly in all things",
+    "Silence in defeat",
+    "When he enjoys authority, he must maintain to the end the policy whose aims are noble action and his country's pre-eminence; and at all times and in every phase of fortune he must remain loyal — loyalty depending on his own nature, power and influence on external causes; the speech ends in prayer that the gods implant a better mind in his opponents or destroy the incurable alone, granting those who remain release from fear and unshakable safety"
+   ],
+   "answer": 3,
+   "explain": "Not when his surrender was demanded, not before the Amphictyons, not under threats or promises or accusers hounded on like wild beasts, was he ever false to that loyalty.",
+   "quote": "at all times and in every phase of fortune he must remain loyal",
+   "anchor": "On the Crown · part 4",
+   "part": 5
+  }
+ ]
+}

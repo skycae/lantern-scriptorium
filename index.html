@@ -1492,6 +1492,7 @@ function openBackup(){const box=el("div",{class:"small",style:"margin-top:10px"}
       el("button",{class:"btn",text:"Copy save code",onclick:async()=>{const c=await packSave();ta.value=c;try{await navigator.clipboard.writeText(c);toast("Save code copied. Paste it somewhere safe, like a note to yourself.")}catch(e){ta.select();toast("Here's your code: copy it from the box.")}S.lastBackup=Date.now();save()}})),
     el("h4",{text:"Load a save",style:"margin:16px 0 6px"}),
     el("div",{class:"qfoot",style:"gap:8px;flex-wrap:wrap"},el("button",{class:"btn",text:"Open a save file",onclick:()=>file.click()}),el("button",{class:"btn",text:"Use pasted code",onclick:async()=>{try{restoreSave(await unpackSave(ta.value),box)}catch(e){box.textContent="That code didn't work. Check it was copied whole."}}})),ta,file,box);
+  body.append(el("p",{class:"small",style:"margin-top:14px;text-align:center"},el("a",{href:"privacy.html",target:"_blank",rel:"noopener",text:"Privacy: what the game keeps, and where"})));
   modal("Back up my progress",body)}
 $("#pBackup").addEventListener("click",openBackup);
 /* the ranks page: the whole ladder, what each role really was, and what it unlocks */
