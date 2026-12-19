@@ -1,0 +1,1119 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A new pamphlet, a plain doctrine — let us see why Paine thinks custom is not the same as right.",
+  "1": "Society from our wants, government from our wickedness — Paine's sharpest distinction starts here.",
+  "2": "Kings and subjects are no distinction of nature — Paine now takes on crowns and birthright.",
+  "3": "Now to America itself — why Paine says reconciliation is a fallacious dream and the time to part has come.",
+  "4": "Can America actually do it? Paine counts ships, timber and men — and answers that the time has found us.",
+  "5": "The King's Speech, the back lands, and the Quakers — Paine's appendix presses the case one last time."
+ },
+ "questions": [
+  {
+   "q": "Why, according to Paine, do unfashionable sentiments meet a 'formidable outcry' at first?",
+   "choices": [
+    "Because a long habit of not thinking a thing wrong gives it a superficial appearance of being right",
+    "Because readers prefer compliments to censure",
+    "Because the King has forbidden debate about them",
+    "Because no answer to them has yet appeared"
+   ],
+   "answer": 0,
+   "explain": "Paine opens by blaming custom: long habit makes a wrong look right, until the tumult subsides.",
+   "quote": "a long habit of not thinking a thing WRONG, gives it a superficial appearance of being RIGHT",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "What does Paine say makes more converts than reason?",
+   "choices": [
+    "Custom",
+    "Time",
+    "Parliament",
+    "Fashion"
+   ],
+   "answer": 1,
+   "explain": "His famous opening claim is that time, not argument alone, converts people.",
+   "quote": "Time makes more converts than reason.",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "Why do the people have a right to inquire into the pretensions of both King and Parliament?",
+   "choices": [
+    "Because both have asked them to judge",
+    "Because Parliament alone invited the inquiry",
+    "Because they are grievously oppressed by the combination of the two",
+    "Because the author is unconnected with any party"
+   ],
+   "answer": 2,
+   "explain": "The King acting in his own right to support Parliament in theirs leaves the people oppressed by the combination, giving them an undoubted privilege to inquire and reject usurpation.",
+   "quote": "the good people of this country are grievously oppressed by the combination",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "What has the author studiously avoided in the following sheets?",
+   "choices": [
+    "Arguments from scripture",
+    "Any mention of the King of England",
+    "Praise of any European country",
+    "Everything personal among ourselves"
+   ],
+   "answer": 3,
+   "explain": "Compliments and censure to individuals, he says, make no part of the pamphlet.",
+   "quote": "the author hath studiously avoided every thing which is personal among ourselves.",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "In what sense is the cause of America also a universal cause?",
+   "choices": [
+    "It is in a great measure the cause of all mankind",
+    "It concerns only the thirteen colonies",
+    "It is chiefly a dispute about trade duties",
+    "It will be settled by European courts"
+   ],
+   "answer": 0,
+   "explain": "Paine frames the struggle as affecting the principles of all lovers of mankind, not a local quarrel.",
+   "quote": "The cause of America is in a great measure the cause of all mankind.",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "What, for Paine, should be the object of the reader's attention?",
+   "choices": [
+    "The author's party connections",
+    "The doctrine itself, not the man",
+    "The fashionableness of the sentiments",
+    "The compliments paid to worthy individuals"
+   ],
+   "answer": 1,
+   "explain": "Who wrote it is wholly unnecessary, he says; the doctrine is the object.",
+   "quote": "the Object for Attention is the DOCTRINE ITSELF, not the MAN.",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "Why was publication of the new edition delayed, according to the postscript?",
+   "choices": [
+    "To add a reply to the King's Speech",
+    "To correct errors in the first edition",
+    "To take notice of any attempt to refute the doctrine of independence, had one appeared",
+    "To await a fashionable season"
+   ],
+   "answer": 2,
+   "explain": "The delay was to answer a refutation — but none appeared, so none was presumed to be coming.",
+   "quote": "As no Answer hath yet appeared, it is now presumed that none will",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "Paine says the wise and the worthy need not what?",
+   "choices": [
+    "The protection of Parliament",
+    "A seat in government",
+    "A king to rule over them",
+    "The triumph of a pamphlet"
+   ],
+   "answer": 3,
+   "explain": "Those whose sentiments are sound do not need a pamphlet's triumph; the injudicious will cease of themselves.",
+   "quote": "The wise, and the worthy, need not the triumph of a pamphlet",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "What does Paine say the people may equally do to the usurpation of either King or Parliament?",
+   "choices": [
+    "Reject it",
+    "Petition against it forever",
+    "Pay for it",
+    "Ignore it"
+   ],
+   "answer": 0,
+   "explain": "Having inquired into both pretensions, they may equally reject the usurpation of either.",
+   "quote": "they have an undoubted privilege to inquire into the pretensions of both",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "Which evil does Paine call the concern of every man who can feel?",
+   "choices": [
+    "Paying quit-rents to the crown",
+    "Laying a country desolate with fire and sword and declaring war against the natural rights of mankind",
+    "Losing a market for corn in Europe",
+    "Being denied a fashionable hearing"
+   ],
+   "answer": 1,
+   "explain": "Extirpating the defenders of natural rights, he argues, concerns everyone nature has given the power of feeling.",
+   "quote": "The laying a Country desolate with Fire and Sword, declaring War against the natural rights of all Mankind",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "How does Paine describe his own political position?",
+   "choices": [
+    "Connected to the King's party",
+    "Under the influence of a private patron",
+    "Unconnected with any party, under only the influence of reason and principle",
+    "Secretly commissioned by Congress"
+   ],
+   "answer": 2,
+   "explain": "He stresses independence from party and from public or private influence.",
+   "quote": "he is unconnected with any Party",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "What happens, Paine predicts, after the first outcry in defence of custom?",
+   "choices": [
+    "Reason immediately triumphs",
+    "Parliament repeals its acts",
+    "The King answers the pamphlet",
+    "The tumult soon subsides"
+   ],
+   "answer": 3,
+   "explain": "The outcry is formidable at first but temporary.",
+   "quote": "But the tumult soon subsides.",
+   "anchor": "Introduction",
+   "part": 0
+  },
+  {
+   "q": "What is the fundamental difference Paine draws between society and government?",
+   "choices": [
+    "Society is produced by our wants, and government by our wickedness",
+    "Society restrains vices, government unites affections",
+    "Society is a punisher, government a patron",
+    "Society and government are the same thing under two names"
+   ],
+   "answer": 0,
+   "explain": "Some writers confound them, but Paine insists they differ in origin: wants produce society, wickedness produces government.",
+   "quote": "Society is produced by our wants, and government by our wickedness",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "How does Paine characterise government even in its best state?",
+   "choices": [
+    "A positive blessing in every state",
+    "But a necessary evil",
+    "A patron that encourages intercourse",
+    "The badge of recovered innocence"
+   ],
+   "answer": 1,
+   "explain": "Society in every state is a blessing; government at best is a necessary evil, and at worst intolerable.",
+   "quote": "government even in its best state is but a necessary evil",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "Why, on Paine's account, does man surrender part of his property to government?",
+   "choices": [
+    "To build palaces for kings",
+    "To display national pride",
+    "To furnish means for the protection of the rest",
+    "Because conscience is irresistibly obeyed"
+   ],
+   "answer": 2,
+   "explain": "Were conscience clear and obeyed, no lawgiver would be needed; as it is not, prudence chooses the least evil and pays for protection.",
+   "quote": "he finds it necessary to surrender up a part of his property to furnish means for the protection of the rest",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "What is the true design and end of government?",
+   "choices": [
+    "Pomp and hereditary honour",
+    "The giving of places and pensions",
+    "Punishing every vice directly",
+    "Security"
+   ],
+   "answer": 3,
+   "explain": "Security being the end, the form most likely to ensure it at least expense and greatest benefit is preferable.",
+   "quote": "security being the true design and end of government",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "In Paine's imagined first settlement, what serves as the State-House?",
+   "choices": [
+    "A convenient tree",
+    "A palace built on ruins",
+    "A church",
+    "A ship of war"
+   ],
+   "answer": 0,
+   "explain": "Under a convenient tree the whole colony assembles to deliberate, every man having a seat by natural right.",
+   "quote": "Some convenient tree will afford them a State-House",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "Why does Paine favour frequent elections?",
+   "choices": [
+    "They let the elected form a separate interest",
+    "They return the elected to mix again with the electors, securing their fidelity",
+    "They reduce the number of representatives needed",
+    "They make the king's check unnecessary"
+   ],
+   "answer": 1,
+   "explain": "Frequent interchange establishes a common interest and stops representatives forming an interest separate from electors.",
+   "quote": "prudence will point out the propriety of having elections often",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "What danger are frequent elections meant to prevent?",
+   "choices": [
+    "Electors meeting too often under a tree",
+    "Representatives becoming too numerous",
+    "The elected forming an interest separate from the electors",
+    "Colonies dividing into districts"
+   ],
+   "answer": 2,
+   "explain": "Representatives chosen from the whole body must not become a separate interest; rotation keeps them faithful.",
+   "quote": "the ELECTED might never form to themselves an interest separate from the ELECTORS",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "Why does Paine prefer simple forms of government?",
+   "choices": [
+    "Simple governments are always absolute",
+    "Complexity pleases national pride",
+    "Simplicity impresses foreign courts",
+    "The more simple a thing is, the less liable it is to be disordered and the easier repaired"
+   ],
+   "answer": 3,
+   "explain": "He draws the idea from a principle in nature that no art can overturn.",
+   "quote": "that the more simple any thing is, the less liable it is to be disordered",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "How does Paine describe the component parts of the English constitution?",
+   "choices": [
+    "The base remains of two ancient tyrannies, compounded with some new republican materials",
+    "Three equal powers perfectly checking each other",
+    "A purely republican invention of the commons",
+    "A gift of a wise people to their king"
+   ],
+   "answer": 0,
+   "explain": "King and peers are remains of monarchial and aristocratical tyranny; only the commons bring republican materials.",
+   "quote": "the base remains of two ancient tyrannies, compounded with some new republican materials",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "Why does Paine call the idea of three powers reciprocally checking each other farcical?",
+   "choices": [
+    "Because the commons never withhold supplies",
+    "Because the words either have no meaning or are flat contradictions",
+    "Because absolute governments are simpler",
+    "Because the peers are hereditary"
+   ],
+   "answer": 1,
+   "explain": "If the commons are wiser than the king to check him, the king cannot also be wiser than them to check them — a mere absurdity.",
+   "quote": "To say that the constitution of England is a UNION of three powers reciprocally CHECKING each other, is farcical",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "What contradiction does Paine find in the state of a king?",
+   "choices": [
+    "He is elected yet hereditary",
+    "He gives places yet receives pensions",
+    "He is shut from the world, yet his business requires him to know it thoroughly",
+    "He makes war yet keeps peace"
+   ],
+   "answer": 2,
+   "explain": "Monarchy excludes a man from information and then empowers him where the highest judgment is required.",
+   "quote": "The state of a king shuts him from the world",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "From what, Paine argues, does the crown derive its whole consequence in England?",
+   "choices": [
+    "From being wiser than the commons",
+    "From divine right declared in scripture",
+    "From the virtue of the house of commons",
+    "From being the giver of places and pensions"
+   ],
+   "answer": 3,
+   "explain": "That overbearing weight, not a real check-and-balance, is what governs the constitution.",
+   "quote": "it derives its whole consequence merely from being the giver of places and pensions",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "Why is the crown not as oppressive in England as in Turkey, on Paine's account?",
+   "choices": [
+    "It is wholly owing to the constitution of the people, not to the constitution of the government",
+    "Because the English constitution perfectly checks the king",
+    "Because kings in England are chosen by lot",
+    "Because the commons are hereditary too"
+   ],
+   "answer": 0,
+   "explain": "English liberty comes from the people's character, not from the form they boast of.",
+   "quote": "IT IS WHOLLY OWING TO THE CONSTITUTION OF THE PEOPLE, AND NOT TO THE CONSTITUTION OF THE GOVERNMENT",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "What, in summary, is both the design and end of government in this chapter?",
+   "choices": [
+    "Freedom and security",
+    "Distinction and punishment",
+    "Places and pensions",
+    "Custom and fashion"
+   ],
+   "answer": 1,
+   "explain": "Government arises because moral virtue cannot govern the world; its end is freedom and security.",
+   "quote": "here too is the design and end of government, viz. freedom and security.",
+   "anchor": "Of the Origin and Design of Government in General",
+   "part": 1
+  },
+  {
+   "q": "Which distinction, Paine argues, can no natural or religious reason justify?",
+   "choices": [
+    "Rich and poor",
+    "Male and female",
+    "The distinction of men into kings and subjects",
+    "Good and bad"
+   ],
+   "answer": 2,
+   "explain": "Rich and poor can largely be accounted for; exalting one race of men above the rest cannot.",
+   "quote": "that is, the distinction of men into KINGS and SUBJECTS",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "What followed, in the early ages, from there being no kings?",
+   "choices": [
+    "There was no trade",
+    "There was no society",
+    "There were no judges",
+    "There were no wars"
+   ],
+   "answer": 3,
+   "explain": "According to scripture chronology, no kings meant no wars; it is the pride of kings that throws mankind into confusion.",
+   "quote": "there were no kings; the consequence of which was, there were no wars",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "What evidence from Europe does Paine cite against monarchy?",
+   "choices": [
+    "Holland without a king has enjoyed more peace than monarchial governments",
+    "Spain lives in perpetual war",
+    "France has abolished its crown",
+    "England has known only good monarchs"
+   ],
+   "answer": 0,
+   "explain": "Holland's century of peace without a king favours the anti-monarchical remark.",
+   "quote": "Holland without a king hath enjoyed more peace for this last century",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "Why is Gideon's reply important to Paine's argument?",
+   "choices": [
+    "Gideon accepts a hereditary kingdom gratefully",
+    "Gideon denies the people's right to give him rule, saying the Lord shall rule over them",
+    "Gideon asks Samuel to anoint him",
+    "Gideon declines only the honour, not the right"
+   ],
+   "answer": 1,
+   "explain": "Gideon does not merely decline; he denies their right to give it and charges them with disaffection to their proper Sovereign.",
+   "quote": "I WILL NOT RULE OVER YOU, NEITHER SHALL MY SON RULE OVER YOU",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "According to Samuel's warning quoted by Paine, what will a king do?",
+   "choices": [
+    "Protect fields and vineyards from his servants",
+    "Return the tenth of the seed to the people",
+    "Take your sons and appoint them for himself, for his chariots",
+    "Abolish captains and instruments of war"
+   ],
+   "answer": 2,
+   "explain": "Samuel's 'manner of the king' lists conscription, seizure of fields, daughters, and tenths — bribery, corruption and favouritism as standing vices.",
+   "quote": "HE WILL TAKE YOUR SONS AND APPOINT THEM FOR HIMSELF, FOR HIS CHARIOTS",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "How does Paine rank monarchy in scripture?",
+   "choices": [
+    "As the form God commanded at creation",
+    "As a support drawn from 'render unto Caesar'",
+    "As neutral, neither approved nor condemned",
+    "As one of the sins of the Jews, for which a curse in reserve is denounced"
+   ],
+   "answer": 3,
+   "explain": "The Jews had no king when that saying was spoken, so it is no support of monarchical government.",
+   "quote": "Monarchy is ranked in scripture as one of the sins of the Jews",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "Why is hereditary succession, claimed as a right, an insult to posterity?",
+   "choices": [
+    "No one by birth could set up his family in perpetual preference, and descendants might be unworthy",
+    "The first electors could give away posterity's rights freely",
+    "Descendants always deserve the honours of their fathers",
+    "Nature always supplies a lion for a king"
+   ],
+   "answer": 0,
+   "explain": "Contemporaries might honour a man, but they cannot justly bind their children to his possibly foolish or wicked descendants.",
+   "quote": "the second, claimed as a matter of right, is an insult and an imposition on posterity",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "What does nature's frequent ridicule prove, for Paine, about hereditary right?",
+   "choices": [
+    "That elections among ruffians are orderly",
+    "Nature disapproves it, otherwise she would not turn it into ridicule by giving mankind an ass for a lion",
+    "That the first kings were honestly elected",
+    "That minors make the best regents"
+   ],
+   "answer": 1,
+   "explain": "Nature herself mocks hereditary right when birth produces an ass instead of a lion.",
+   "quote": "giving mankind an ASS FOR A LION",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "What are the only three ways Paine allows a first king could have come to power?",
+   "choices": [
+    "Inheritance, purchase, or marriage",
+    "Lot, election, or usurpation",
+    "Scripture, custom, or fashion",
+    "War, trade, or treaty"
+   ],
+   "answer": 2,
+   "explain": "Lot and election each set a precedent for the next choice, not heredity; usurpation no man will defend.",
+   "quote": "either by lot, by election, or by usurpation",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "Why is a minority on the throne an evil of hereditary succession?",
+   "choices": [
+    "A minor always chooses wise regents",
+    "Civil wars cease during a regency",
+    "Minors cannot give away places",
+    "The throne is subject to be possessed by a minor at any age, and the regency can betray its trust under cover of a king"
+   ],
+   "answer": 3,
+   "explain": "Age and infancy alike leave the public prey to those who can tamper with their follies.",
+   "quote": "the throne is subject to be possessed by a minor at any age",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "Paine calls the plea that hereditary succession preserves a nation from civil wars what?",
+   "choices": [
+    "The most barefaced falsity ever imposed upon mankind",
+    "The most plausible and probably true defence",
+    "A truth confirmed by English history",
+    "Weighty, if only it were better proved"
+   ],
+   "answer": 0,
+   "explain": "England since the Conquest shows eight civil wars and nineteen rebellions — succession makes against peace, not for it.",
+   "quote": "it is the most barefaced falsity ever imposed upon mankind",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "What, in plain terms, is a king's business in England, according to Paine?",
+   "choices": [
+    "To judge causes and lead armies personally",
+    "To make war and give away places",
+    "To protect trade in the West Indies",
+    "To check the commons by wisdom"
+   ],
+   "answer": 1,
+   "explain": "A man is allowed eight hundred thousand sterling a year for impoverishing the nation and setting it together by the ears.",
+   "quote": "In England a king hath little more to do than to make war and give away places",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "Paine's closing comparison in this chapter values what above crowned rulers?",
+   "choices": [
+    "A hereditary regency",
+    "A king who saunters without business",
+    "One honest man, worth more to society and in God's sight than all the crowned ruffians that ever lived",
+    "A parliament that follows the strongest side"
+   ],
+   "answer": 2,
+   "explain": "The chapter ends by weighing one honest man against all crowned ruffians.",
+   "quote": "Of more worth is one honest man to society and in the sight of God",
+   "anchor": "Of Monarchy and Hereditary Succession",
+   "part": 2
+  },
+  {
+   "q": "Why does Paine compare a small fracture now to a name cut in a young oak?",
+   "choices": [
+    "Posterity are not involved in the contest",
+    "Oak trees symbolise the English constitution",
+    "The contest concerns only the present year",
+    "Now is the seed-time of continental union, and the wound will enlarge as posterity grows"
+   ],
+   "answer": 3,
+   "explain": "Posterity are virtually involved to the end of time; a least fracture now grows with the tree.",
+   "quote": "Now is the seed-time of continental union, faith and honour.",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Why is the argument 'America flourished under Britain, so the connection is necessary' fallacious?",
+   "choices": [
+    "Because a child that thrived on milk is not therefore never to have meat — and America would have flourished as much or more with no European power involved",
+    "Because flourishing proves Britain attached, not interested",
+    "Because corn fetches no price in Europe",
+    "Because Britain protected Turkey as well"
+   ],
+   "answer": 0,
+   "explain": "The milk-and-meat analogy exposes the fallacy; her commerce is the necessaries of life, which will always find a market.",
+   "quote": "We may as well assert that because a child has thrived upon milk that it is never to have meat",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "What, Paine argues, was Britain's real motive in 'protecting' America?",
+   "choices": [
+    "Attachment to her children",
+    "Interest, not attachment — she defended the continent from her enemies on her own account",
+    "Obedience to scripture",
+    "Fear of France and Spain as American enemies"
+   ],
+   "answer": 1,
+   "explain": "France and Spain were never enemies to Americans as Americans, only as British subjects.",
+   "quote": "her motive was INTEREST not ATTACHMENT",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Who is the true parent country of America, on Paine's reasoning?",
+   "choices": [
+    "England alone",
+    "France, because William the Conqueror was French",
+    "Europe, the asylum for persecuted lovers of liberty from every part of it",
+    "No country at all"
+   ],
+   "answer": 2,
+   "explain": "Not one third even of this province is of English descent; the phrase 'mother country' applied to England only is false, selfish, narrow and ungenerous.",
+   "quote": "Europe, and not England, is the parent country of America.",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Why does Paine challenge reconciliation's advocates to name one advantage of the connection?",
+   "choices": [
+    "Because imported goods can only be bought in Britain",
+    "Because neutrality is safer than a man of war",
+    "Because Britain can bid defiance to the world",
+    "Because our corn will fetch its price in any market in Europe, so not a single advantage is derived"
+   ],
+   "answer": 3,
+   "explain": "He repeats the challenge: no single advantage, while the injuries are without number.",
+   "quote": "Our corn will fetch its price in any market in Europe",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "What is the first great injury of dependence Paine lists?",
+   "choices": [
+    "It tends directly to involve this continent in European wars and quarrels",
+    "It makes American trade too profitable",
+    "It prevents partial connections with Europe",
+    "It makes England a free port"
+   ],
+   "answer": 0,
+   "explain": "As Europe is America's market, she ought to form no partial connection with any part of it.",
+   "quote": "any submission to, or dependence on Great Britain, tends directly to involve this continent in European wars and quarrels",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "What do nature and right plead for, in Paine's phrase about the slain?",
+   "choices": [
+    "Another petition to the king",
+    "Separation — 'tis time to part",
+    "Waiting for the next war",
+    "Submission for present convenience"
+   ],
+   "answer": 1,
+   "explain": "The blood of the slain and the weeping voice of nature cry that it is time to part.",
+   "quote": "Every thing that is right or natural pleads for separation.",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Why, quoting Milton, can reconciliation not work?",
+   "choices": [
+    "Because petitions flatter kings' vanity",
+    "Because Britain is three thousand miles away",
+    "Because true reconcilement can never grow where wounds of deadly hate have pierced so deep",
+    "Because the king has a negative on legislation"
+   ],
+   "answer": 2,
+   "explain": "Nature has deserted the connection and art cannot supply her place.",
+   "quote": "never can true reconcilement grow, where wounds of deadly hate have pierced so deep",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "What natural proof does Paine draw from England and America's relative size?",
+   "choices": [
+    "Nature made satellites larger than their planets",
+    "Distance proves Heaven designed British authority",
+    "Islands are the proper objects for kingdoms",
+    "In no instance has nature made the satellite larger than its primary planet, so a continent cannot be perpetually governed by an island"
+   ],
+   "answer": 3,
+   "explain": "England belongs to Europe and America to itself — different systems.",
+   "quote": "In no instance hath nature made the satellite larger than its primary planet",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Why would even repealing the acts now be dangerous, in Paine's warning?",
+   "choices": [
+    "The king could accomplish by craft and subtlety in the long run what he cannot do by force in the short one",
+    "Repeal would end all trade",
+    "America is not yet greater than the king wishes",
+    "Petitioning has already succeeded"
+   ],
+   "answer": 0,
+   "explain": "Reinstating the king lets him suppress American growth afterwards; reconciliation and ruin are nearly related.",
+   "quote": "Reconciliation and ruin are nearly related.",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "What is the most powerful argument for independence in this chapter?",
+   "choices": [
+    "It will please France and Spain",
+    "Nothing but independence, a continental form of government, can keep the peace of the continent and preserve it from civil wars",
+    "It will bring emigrants of property at once",
+    "It will remove a detestable ministry"
+   ],
+   "answer": 1,
+   "explain": "A patched-up connection, he dreads, will be followed by revolt somewhere, far more fatal than British malice.",
+   "quote": "nothing but independence, i.e. a continental form of government, can keep the peace of the continent",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "In Paine's proposed charter ceremony, who or what is king in America?",
+   "choices": [
+    "A president chosen by lot",
+    "The Continental Congress",
+    "The law",
+    "A crown demolished before the people"
+   ],
+   "answer": 2,
+   "explain": "The crown is placed on the divine law and then demolished and scattered among the people whose right it is.",
+   "quote": "that in America THE LAW IS KING",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Why must Americans form their own constitution now, deliberately?",
+   "choices": [
+    "Religion requires a king",
+    "Britain has offered a compromise worth taking",
+    "Congress has already dissolved",
+    "A government of our own is our natural right, and trusting the event to time and chance risks a future adventurer seizing power"
+   ],
+   "answer": 3,
+   "explain": "If the seat of government stays vacant, some Massanello may sweep away the continent's liberties like a deluge.",
+   "quote": "A government of our own is our natural right",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "How does Paine close this chapter's appeal to lovers of mankind?",
+   "choices": [
+    "Calling them to receive the fugitive Freedom and prepare an asylum for mankind",
+    "Urging another address to England",
+    "Warning that Europe regards freedom fondly",
+    "Promising harmony and reconciliation"
+   ],
+   "answer": 0,
+   "explain": "Freedom has been hunted round the globe and warned to depart from England; America should receive her.",
+   "quote": "O! receive the fugitive, and prepare in time an asylum for mankind",
+   "anchor": "Thoughts on the Present State of American Affairs",
+   "part": 3
+  },
+  {
+   "q": "Why does Paine say the inquiry into the right time for independence 'ceases at once'?",
+   "choices": [
+    "Because numbers alone decide the matter",
+    "Because the time hath found us — the general concurrence of all things proves it",
+    "Because Britain will never suffer an American man of war later",
+    "Because debts must first be contracted"
+   ],
+   "answer": 1,
+   "explain": "All men allow the measure and differ only on the time; the union of circumstances settles it.",
+   "quote": "the TIME HATH FOUND US",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Where, Paine argues, does America's great strength lie?",
+   "choices": [
+    "In numbers alone",
+    "In the size of her navy today",
+    "In unity — yet present numbers are sufficient to repel the force of all the world",
+    "In lavishing unoccupied land"
+   ],
+   "answer": 2,
+   "explain": "Unity is the strength; no single colony can support itself, but the whole united can accomplish the matter.",
+   "quote": "It is not in numbers, but in unity, that our great strength lies",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "How does Paine answer the fear of contracting a national debt?",
+   "choices": [
+    "America should borrow the full English amount",
+    "Debts should be left unpaid by posterity",
+    "Britain's debt proves debts are grievances",
+    "No nation ought ever to be without a debt — a national debt is a national bond"
+   ],
+   "answer": 3,
+   "explain": "For the twentieth part of England's debt America could have a navy as large again.",
+   "quote": "A national debt is a national bond",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Why is no country better placed to raise a fleet than America?",
+   "choices": [
+    "Tar, timber, iron and cordage are her natural produce — she need go abroad for nothing",
+    "She must import tar and iron like the Dutch",
+    "Her coast is the smallest in the world",
+    "Russia rivals her in sea access"
+   ],
+   "answer": 0,
+   "explain": "Building a fleet is her natural manufactory, uniting commerce and protection.",
+   "quote": "Tar, timber, iron, and cordage are her natural produce.",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "What should America do with a finished navy she does not need?",
+   "choices": [
+    "Let it rot in the docks like England's",
+    "Build it; if we want them not, we can sell, and replace paper currency with gold and silver",
+    "Give it to Britain for protection",
+    "Mount merchant ships instead in all cases"
+   ],
+   "answer": 1,
+   "explain": "A navy when finished is worth more than it cost.",
+   "quote": "Let us build; if we want them not, we can sell",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Why is manning a fleet easier than people suppose?",
+   "choices": [
+    "Privateers need no crews",
+    "Every fourth man is already a sailor",
+    "A few able and social sailors will soon instruct a sufficient number of active landmen in the common work of a ship",
+    "Shipwrights are all in employ"
+   ],
+   "answer": 2,
+   "explain": "Captain Death's Terrible fought the hottest engagement with not twenty sailors among over two hundred men.",
+   "quote": "A few able and social sailors will soon instruct a sufficient number of active landmen",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Why is the proposal that Britain will protect America after reconciliation absurd?",
+   "choices": [
+    "A navy three or four thousand miles off can protect instantly",
+    "Her ships should be admitted to every harbour",
+    "Conquest cannot be effected under pretence of friendship",
+    "The power which hath endeavoured to subdue us is of all others the most improper to defend us"
+   ],
+   "answer": 3,
+   "explain": "If we must hereafter protect ourselves, Paine asks, why not do it for ourselves?",
+   "quote": "the power which hath endeavoured to subdue us, is of all others the most improper to defend us",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Why is youth an argument for, not against, independence?",
+   "choices": [
+    "Youth is the seed time of good habits in nations as in individuals, and union formed now will last",
+    "Older nations have smaller armies only by accident",
+    "Commerce strengthens patriotism",
+    "Friendship formed in prosperity is most lasting"
+   ],
+   "answer": 0,
+   "explain": "Half a century hence, variety of interests would make one government difficult or impossible to form.",
+   "quote": "Youth is the seed time of good habits, as well in nations as in individuals",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "What order does Paine insist other nations got wrong?",
+   "choices": [
+    "They built fleets before armies",
+    "They formed charters after choosing kings — whereas the charter should be formed first, and men delegated to execute it afterwards",
+    "They made laws before conquering",
+    "They chose presidents by lot"
+   ],
+   "answer": 1,
+   "explain": "America can learn wisdom from their errors and begin government at the right end.",
+   "quote": "the articles or charter of government, should be formed first",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Why does Paine welcome diversity of religious opinions?",
+   "choices": [
+    "Suspicion is the bane of good society only among one denomination",
+    "Government should direct all religious profession",
+    "It is the will of the Almighty, and it affords a larger field for Christian kindness",
+    "Uniform thinking strengthens religious dispositions"
+   ],
+   "answer": 2,
+   "explain": "Government's only religious business, he holds, is protecting all conscientious professors.",
+   "quote": "it is the will of the Almighty, that there should be diversity of religious opinions among us",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "What makes representation dangerous, beyond merely being small?",
+   "choices": [
+    "Electors choosing by lot",
+    "Three fifths being called a majority",
+    "Congress sitting annually",
+    "A small number of representatives that is also unequal increases the danger"
+   ],
+   "answer": 3,
+   "explain": "His Pennsylvania example shows two counties could have governed the whole province.",
+   "quote": "A small number of electors, or a small number of representatives, are equally dangerous.",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "Why, as Paine's first concluding reason, must independence be declared before foreign mediation is possible?",
+   "choices": [
+    "While America calls herself a British subject, no power, however well disposed, can offer her mediation",
+    "France and Spain demand a manifesto first",
+    "Foreign courts will receive British subjects warmly",
+    "Petitions to Britain have not yet been tried"
+   ],
+   "answer": 0,
+   "explain": "Under the present denomination America can neither be received nor heard abroad.",
+   "quote": "no power, however well disposed she may be, can offer her mediation",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "What warning about posterity closes Paine's discussion of representation?",
+   "choices": [
+    "That representation and election is too small a power for one body",
+    "That virtue is not hereditary",
+    "That instructions dishonour schoolboys",
+    "That Cornwall thanked Congress for its honesty"
+   ],
+   "answer": 1,
+   "explain": "Planning for posterity must remember virtue is not hereditary — a point that also answers hereditary succession.",
+   "quote": "we ought to remember, that virtue is not hereditary.",
+   "anchor": "Of the Present Ability of America, with Some",
+   "part": 4
+  },
+  {
+   "q": "What effect did the King's Speech have, on Paine's telling?",
+   "choices": [
+    "It terrified America into silence",
+    "It deceived even careful readers",
+    "The bloody mindedness of the one showed the necessity of pursuing the doctrine of the other — men read by way of revenge",
+    "It offered terms worthy of acceptance"
+   ],
+   "answer": 2,
+   "explain": "Instead of terrifying, the Speech prepared the way for the manly principles of independence.",
+   "quote": "The bloody mindedness of the one, shew the necessity of pursuing the doctrine of the other.",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "Why can a nation in foreign dependence never arrive at material eminence?",
+   "choices": [
+    "Its commerce is unlimited and its legislature free",
+    "England covets only its conquest, not its commerce",
+    "Its progress already exceeds all other nations",
+    "No nation limited in its commerce and cramped and fettered in its legislative powers can do so"
+   ],
+   "answer": 3,
+   "explain": "America does not yet know what opulence is; her progress so far is but childhood beside what self-legislation would allow.",
+   "quote": "no nation in a state of foreign dependance, limited in its commerce",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "Why is the present time militarily preferable to forty or fifty years hence?",
+   "choices": [
+    "Our military ability now arises from experience gained in the last war, which by then would be totally extinct",
+    "Numbers will then be extinct",
+    "Generals multiply with age",
+    "The ancient Indians were expert in martial matters"
+   ],
+   "answer": 0,
+   "explain": "At the last war's end America had experience but wanted numbers; later she would have numbers without experience — the proper point is now.",
+   "quote": "our military ability, AT THIS TIME, arises from the experience gained in the last war",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "How, Paine proposes, can the debt be sunk without burden to anyone?",
+   "choices": [
+    "By quit-rents alone",
+    "By the sale of the back lands, applied to discharge the debt",
+    "By taxing imported goods more heavily",
+    "By withholding trade until Britain pays"
+   ],
+   "answer": 1,
+   "explain": "The back lands, valued modestly, exceed twenty-five millions; their quit-rents could in time support government itself.",
+   "quote": "It is by the sale of those lands that the debt may be sunk, without burthen to any",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "Why is independence the easiest and most practicable plan?",
+   "choices": [
+    "Reconciliation is a single simple line",
+    "Both plans are equally simple",
+    "Independence is a single simple line contained within ourselves, while reconciliation is perplexed and complicated, with a treacherous capricious court to interfere",
+    "Independence requires no government at all"
+   ],
+   "answer": 2,
+   "explain": "He who takes nature for his guide, Paine says, gets the answer without a doubt.",
+   "quote": "INDEPENDANCE BEING A SINGLE SIMPLE LINE, CONTAINED WITHIN OURSELVES",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "How does Paine describe America's present unbraced condition?",
+   "choices": [
+    "A constitution with a name and laws with a plan",
+    "Perfect dependence contending for independence",
+    "A belt too tightly buckled",
+    "Legislation without law; wisdom without a plan; a constitution without a name"
+   ],
+   "answer": 3,
+   "explain": "Property is secure for no man while sentiment alone holds the continent together.",
+   "quote": "Legislation without law; wisdom without a plan; a constitution without a name",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "Why can the request to be put on the footing of 1763 no longer be granted meaningfully?",
+   "choices": [
+    "Burnt towns, private losses and public debts cannot be restored by laws alone — the Rubicon is passed",
+    "Another parliament could keep the engagement forever",
+    "Britain would gladly restore burnt towns and losses",
+    "Cannon are poor barristers for crowns"
+   ],
+   "answer": 0,
+   "explain": "Circumstances, not only laws, would have to be restored; a year ago it would have won the continent, now it is too late.",
+   "quote": "The Rubicon is passed.",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "What are the three ways Paine says independence may hereafter be effected?",
+   "choices": [
+    "By petition, by treaty, or by trade",
+    "By the legal voice of the people in Congress; by a military power; or by a mob",
+    "By Congress, by the king, or by foreign courts",
+    "By committees, by assemblies, or by conferences"
+   ],
+   "answer": 1,
+   "explain": "Only the first offers the chance to form the noblest, purest constitution on the face of the earth.",
+   "quote": "By the legal voice of the people in Congress; by a military power; or by a mob",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "What opportunity does the present moment uniquely offer mankind?",
+   "choices": [
+    "To restore the footing of sixty-three",
+    "To divide the continent quietly",
+    "We have it in our power to begin the world over again",
+    "To make Whig and Tory eternal names"
+   ],
+   "answer": 2,
+   "explain": "A situation like this has not happened since the days of Noah; the birthday of a new world is at hand.",
+   "quote": "We have it in our power to begin the world over again.",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "Why should even Tories wish for independence, on Paine's argument?",
+   "choices": [
+    "Committees will protect them forever without government",
+    "Delay encourages Britain to offer peace",
+    "Britain prefers treating with rebellious subjects",
+    "Independence is the only bond that can tie and keep us together, and a well-established government is the only certain means of protecting them"
+   ],
+   "answer": 3,
+   "explain": "As committees first protected Tories from popular rage, only settled government can continue that protection securely.",
+   "quote": "Independance is the only BOND that can tye and keep us together.",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "What does Paine say the American plan is, in the address to the Quakers?",
+   "choices": [
+    "Peace for ever — bearing present evils to introduce endless and uninterrupted peace",
+    "Pride and passion",
+    "Revenge and conquest",
+    "Insulting the world with fleets and armies"
+   ],
+   "answer": 0,
+   "explain": "Americans fight neither for revenge nor conquest; they are attacked beneath their own vines, in their own houses.",
+   "quote": "OUR PLAN IS PEACE FOR EVER.",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "On what ground does Paine answer the Quakers' religious testimony?",
+   "choices": [
+    "All men are accountable on the score of religion to man, not God",
+    "To God, and not to man, are all men accountable on the score of religion — so he addresses them as a political, not religious, body",
+    "Quakers may dabble in politics freely",
+    "Their testimony is wholly religious and unanswerable"
+   ],
+   "answer": 1,
+   "explain": "He never dishonours any denomination, but the testimony is a political act by a body whose principles profess quietude.",
+   "quote": "To God, and not to man, are all men accountable on the score of religion.",
+   "anchor": "Appendix",
+   "part": 5
+  },
+  {
+   "q": "What does Paine sincerely wish be disavowed by every inhabitant of America?",
+   "choices": [
+    "The Quakers' civil and religious rights",
+    "The testimony's call to pray for the king",
+    "The example of mingling religion with politics",
+    "Continental harmony and friendship"
+   ],
+   "answer": 2,
+   "explain": "He bids them farewell wishing them every right — but hopes their example of mixing religion with politics is reprobated.",
+   "quote": "the example which ye have unwisely set, of mingling religion with politics",
+   "anchor": "Appendix",
+   "part": 5
+  }
+ ]
+}

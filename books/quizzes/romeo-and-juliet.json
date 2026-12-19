@@ -1,0 +1,2525 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "The Chorus tells you the ending before the story starts — listen for why.",
+  "1": "Servants bite thumbs; a prince threatens death for brawling; a lover sighs for Rosaline.",
+  "2": "Paris sues for a girl not yet fourteen; a servant who cannot read delivers the invitations.",
+  "3": "A mother, a nurse, and a marriage proposal delivered like a valentine in a book.",
+  "4": "Masks and a torch; Mercutio dreams aloud of Queen Mab while Romeo dreads the night.",
+  "5": "A feast, a first sight, a shared sonnet, and a name learned too late.",
+  "6": "The Chorus returns to explain that the old desire is dead and the new one breathes.",
+  "7": "Romeo leaps the wall; his friends call for him in the dark, in vain.",
+  "8": "The balcony: a name renounced, a vow exchanged, a parting that is such sweet sorrow.",
+  "9": "A friar gathering herbs agrees, for politics and heaven, to marry the children of the feud.",
+  "10": "Mercutio fences with words; the Nurse arrives on an errand and is mocked, then trusted.",
+  "11": "Juliet waits three hours for a three-word message and tortures the messenger with love.",
+  "12": "The wedding itself: thirty-five lines, a blessing, and a warning about violent delights.",
+  "13": "The hottest day: Mercutio will not leave the street, and Romeo will not fight — until he does.",
+  "14": "Juliet calls for night; the Nurse brings news in the wrong order and a rope ladder becomes a winding sheet.",
+  "15": "The Friar brings Romeo the sentence; Romeo prefers death; the Nurse knocks.",
+  "16": "Over Tybalt's corpse, in effect, Capulet promises his daughter to Paris for Thursday.",
+  "17": "The lark and the nightingale argue; a mother brings news; a father brings a storm.",
+  "18": "Juliet, with a knife in her hand, demands a remedy; the Friar offers a borrowed death.",
+  "19": "Juliet kneels and 'repents'; her father, delighted, moves the wedding a day nearer.",
+  "20": "Alone with the vial: a thirteen-year-old argues herself past every fear but one.",
+  "21": "Three in the morning: spices, keys, and a household cooking for a corpse.",
+  "22": "The discovery: a wedding feast becomes a funeral before the guests arrive.",
+  "23": "A joyful dream, a servant's news, and an apothecary who is poor enough to sell death.",
+  "24": "Friar John returns with the letter undelivered: a plague house has sealed the doors.",
+  "25": "Paris strews flowers; Romeo opens the tomb; three bodies are found where one was laid."
+ },
+ "questions": [
+  {
+   "q": "Why does the Prologue reveal the lovers' deaths before the play begins?",
+   "choices": [
+    "To make the audience watch causes, not outcomes: every joy that follows is shadowed by a known end, and the feud, not suspense, becomes the subject",
+    "To shorten the play for a restless audience",
+    "Because the actors demanded it",
+    "To warn parents in the audience"
+   ],
+   "answer": 0,
+   "explain": "'A pair of star-cross’d lovers take their life' — the spoiler is the design: we are told the destination so we can judge the road.",
+   "quote": "A pair of star-cross’d lovers take their life;",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "What does 'star-cross'd' blame for the lovers' fate?",
+   "choices": [
+    "Their parents' horoscopes, read aloud in Act I",
+    "The stars — fortune written in the heavens — though the play will keep showing human choices doing the crossing",
+    "A comet seen over Verona",
+    "The Prince's astrologer"
+   ],
+   "answer": 1,
+   "explain": "The word assigns the tragedy to destiny in advance; the action will argue, scene by scene, with that assignment.",
+   "quote": "A pair of star-cross’d lovers take their life;",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "Why are the households 'both alike in dignity' important?",
+   "choices": [
+    "They are both newly rich",
+    "They are related by marriage already",
+    "Because neither family is the villain: the grudge is symmetrical and ancient, which makes its renewal by servants and hotheads a civic disease, not a private quarrel",
+    "They both serve the Prince"
+   ],
+   "answer": 2,
+   "explain": "'Two households, both alike in dignity' — equality is the problem: neither can yield without losing the dignity both possess alike.",
+   "quote": "Two households, both alike in dignity",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "What does 'from ancient grudge break to new mutiny' promise?",
+   "choices": [
+    "That a new family will join the feud",
+    "That the Prince will banish both houses",
+    "That the grudge will be settled by a duel in Act I",
+    "That the feud is not history but a cycle: the old grudge keeps breaking out in new violence, and the lovers' story is one of its outbreaks"
+   ],
+   "answer": 3,
+   "explain": "The grammar matters — the grudge is the subject, breaking out afresh; Verona's peace is only ever an interval.",
+   "quote": "From ancient grudge break to new mutiny",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "Why does the Chorus ask the audience's 'patient ears' for two hours?",
+   "choices": [
+    "Because the play will ask for patience with a story whose end is known: attention itself — 'what here shall miss, our toil shall strive to mend' — is the contract",
+    "The performance was expected to be interrupted",
+    "The Chorus apologises for the actors",
+    "Two hours was unusually long for a tragedy"
+   ],
+   "answer": 0,
+   "explain": "The sonnet-prologue is a formal promise: the labour of the telling will supply what the summary omitted.",
+   "quote": "In fair Verona, where we lay our scene",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "What is buried with the lovers, according to the Prologue?",
+   "choices": [
+    "The family swords of both houses",
+    "Their parents' strife: the children's deaths are the price at which the feud finally ends — 'the continuance of their parents' rage' dies with them",
+    "A treasure in the Capulet vault",
+    "The Prince's authority"
+   ],
+   "answer": 1,
+   "explain": "The arithmetic is the tragedy's thesis: only 'their children's end' could remove the rage — nothing cheaper was accepted.",
+   "quote": "In fair Verona, where we lay our scene",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "Why does the thumb-biting escalate so fast?",
+   "choices": [
+    "The servants are drunk",
+    "The Prince has ordered a tournament",
+    "Because honour among servants is hair-trigger: an insult's meaning depends on whether it can be afforded, and both sides would rather fight than be the first to interpret peaceably",
+    "A reward is offered for fighting"
+   ],
+   "answer": 2,
+   "explain": "'Do you bite your thumb at us, sir?' The scene is a seminar on how feuds actually restart — not by policy but by gestures no one will climb down from.",
+   "quote": "Do you bite your thumb at us, sir?",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Benvolio's 'I do but keep the peace' fail to stop the brawl?",
+   "choices": [
+    "Benvolio is secretly a Capulet agent",
+    "Benvolio strikes Tybalt first",
+    "The servants do not hear him",
+    "Because Tybalt reads peacekeeping as Capulet partisanship: to a man who hates peace as he hates hell, a sword drawn for any reason is a Montague sword"
+   ],
+   "answer": 3,
+   "explain": "'I do but keep the peace. Put up thy sword' — Tybalt's answer defines him: peace itself is his enemy's name.",
+   "quote": "I do but keep the peace",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does the Prince threaten both houses with death for further brawling?",
+   "choices": [
+    "Because three civil brawls have already broken from 'an airy word' — his decree prices the next disturbance at the disturbers' lives, and it will be executed on Romeo",
+    "He hopes to frighten the servants only",
+    "He has been bribed by Paris",
+    "He plans to leave Verona"
+   ],
+   "answer": 0,
+   "explain": "'If ever you disturb our streets again, your lives shall pay the forfeit of the peace' — the sentence hangs over Act III like a drawn sword.",
+   "quote": "If ever you disturb our streets again, Your lives shall pay the forfeit of the peace",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "Why do old Capulet and old Montague have to be held back by their wives?",
+   "choices": [
+    "They are both too ill to walk",
+    "To show the grudge lives in the patriarchs, not just the young: both old men call for their long swords, and their wives' mockery ('a crutch, a crutch!') is the scene's sanity",
+    "They are afraid of the Prince",
+    "They have forgotten their swords at home"
+   ],
+   "answer": 1,
+   "explain": "Lady Capulet's crutch joke is the feud's truest portrait: aged men playing at a war their bodies have retired from.",
+   "quote": "If ever you disturb our streets again, Your lives shall pay the forfeit of the peace",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "What does Romeo's account of his dawn walks and tears tell Benvolio?",
+   "choices": [
+    "That Romeo is planning to leave Verona",
+    "That Romeo has quarrelled with his father",
+    "That Romeo is in love — with Rosaline, who has sworn chastity — and is performing the full Petrarchan routine of sighs, sleeplessness and shunned daylight",
+    "That Romeo is ill with a fever"
+   ],
+   "answer": 2,
+   "explain": "'Part, fools! put up your swords' opens the street's story; Romeo's sighs open his — the play's two plots are both diseases of fixation.",
+   "quote": "Part, fools! put up your swords, you know not what you do.",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Romeo speak in oxymorons — 'O brawling love, O loving hate'?",
+   "choices": [
+    "He has been driven mad by the feud",
+    "He is quoting a letter from Rosaline",
+    "He is mocking Benvolio deliberately",
+    "Because his feeling for Rosaline is a literary exercise: the contradictions are the fashion of unrequited love, recited by a young man in love with the role"
+   ],
+   "answer": 3,
+   "explain": "The oxymorons matter for contrast: when Romeo meets Juliet, the poetry changes — conceits give way to shared sonnets and plain speech.",
+   "quote": "Part, fools! put up your swords, you know not what you do.",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Benvolio promise to cure Romeo by finding him a new love?",
+   "choices": [
+    "His medicine is substitution: 'Take thou some new infection to thy eye, and the rank poison of the old will die' — the eye that caught Rosaline can catch another",
+    "He wants Romeo to marry his sister",
+    "He believes Rosaline is a witch",
+    "He hopes Romeo will leave Verona"
+   ],
+   "answer": 0,
+   "explain": "The cure works beyond its prescription: Romeo goes to the feast to see Rosaline and finds the infection that kills him.",
+   "quote": "I do but keep the peace",
+   "anchor": "Act I, Scene I · A public place",
+   "part": 1
+  },
+  {
+   "q": "Why does Capulet at first resist Paris's suit for Juliet?",
+   "choices": [
+    "Juliet is already promised to Tybalt",
+    "She is not yet fourteen, 'a stranger in the world,' and his only surviving child; he wants two more summers before she is ripe to be a bride",
+    "Capulet dislikes Paris's family",
+    "The law forbids marriage before fifteen"
+   ],
+   "answer": 1,
+   "explain": "'My child is yet a stranger in the world' — the father's tenderness here will make his later tyranny the uglier by contrast.",
+   "quote": "But woo her, gentle Paris, get her heart",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "What condition does Capulet set Paris — 'my will to her consent is but a part'?",
+   "choices": [
+    "That the Prince must approve the match",
+    "That Juliet must bring a dowry of land",
+    "That Juliet's consent is necessary: his will is only part of the matter, and Paris must win her heart, not merely her father's leave",
+    "That the wedding wait until Easter"
+   ],
+   "answer": 2,
+   "explain": "'But woo her, gentle Paris, get her heart; my will to her consent is but a part' — the sentence Act III will violate in every word.",
+   "quote": "My will to her consent is but a part",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "Why does the illiterate servant's errand matter to the plot?",
+   "choices": [
+    "He delivers the list to the wrong house",
+    "He loses the list in the street",
+    "He invites the Prince by mistake",
+    "Sent to invite the feast's guests by a list he cannot read, he begs Romeo — a scholar — to read it, and so delivers the invitation that brings Romeo to Juliet"
+   ],
+   "answer": 3,
+   "explain": "Chance in this play wears a servant's face: the tragedy requires a man who cannot read and a lover who can.",
+   "quote": "But woo her, gentle Paris, get her heart",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "Why does Benvolio urge Romeo to crash the Capulet feast specifically?",
+   "choices": [
+    "Because Rosaline will be there, among all the admired beauties of Verona — the comparison cure needs its laboratory, and Capulet's feast is it",
+    "He hopes Romeo will be arrested",
+    "He wants to meet the Nurse",
+    "He is Capulet's secret friend"
+   ],
+   "answer": 0,
+   "explain": "The plan is therapeutic espionage: enter the enemy's house to be cured of loving one of its guests.",
+   "quote": "My will to her consent is but a part",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "What does Capulet's feast invitation list tell us about his house's standing?",
+   "choices": [
+    "That Capulet is the richest man in Verona",
+    "That the old man is Verona's host: the county's best company is summoned to his 'old accustomed feast' — the feud's other face is hospitality",
+    "That the feast is a political summit",
+    "That Paris commands the guest list"
+   ],
+   "answer": 1,
+   "explain": "The feast's splendour matters because Romeo's intrusion into it — a Montague at the table — is what Tybalt will never forgive.",
+   "quote": "But woo her, gentle Paris, get her heart",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "Why does Romeo agree to go when he reads Rosaline's name on the list?",
+   "choices": [
+    "He wants to warn Rosaline of Paris",
+    "He hopes to challenge Paris there",
+    "To see her — 'the devout religion of mine eye' maintains her above all crystals — Benvolio's cure is accepted as a pilgrimage to the disease",
+    "He is collecting evidence for the Prince"
+   ],
+   "answer": 2,
+   "explain": "He goes, in his own phrase, to rejoice in splendour of his own — the feast will reassign the splendour within the hour.",
+   "quote": "My will to her consent is but a part",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "What does Romeo's 'One fairer than my love? The all-seeing sun' boast set up?",
+   "choices": [
+    "A wager with Benvolio for a hundred crowns",
+    "His plan to become a monk",
+    "A compliment to the Prince's daughter",
+    "His absolute confidence that no woman can surpass Rosaline — spoken hours before Juliet makes him forswear his sight for saying so"
+   ],
+   "answer": 3,
+   "explain": "'One fairer than my love? The all-seeing sun ne'er saw her match' — the hyperbole is timed to be refuted by sunset.",
+   "quote": "One fairer than my love? The all-seeing sun",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "Why does the scene end with Romeo agreeing to attend the Capulet feast?",
+   "choices": [
+    "Benvolio's dare: go, compare Rosaline with the beauties he will show him, and the swan will prove a crow — Romeo goes to vindicate Rosaline and meets Juliet instead",
+    "Romeo hopes to fight Tybalt there",
+    "Romeo is invited by Capulet personally",
+    "Romeo wants to spy for his father"
+   ],
+   "answer": 0,
+   "explain": "The feast is entered as an experiment in loyalty; it exits as the tragedy's first cause.",
+   "quote": "One fairer than my love? The all-seeing sun",
+   "anchor": "Act I, Scene II · A Street",
+   "part": 2
+  },
+  {
+   "q": "Why does Lady Capulet describe Paris as a book Juliet should read?",
+   "choices": [
+    "Juliet loves reading romances",
+    "Because her courtship is literary and mercenary at once: Paris is a volume of delight whose 'golden clasp locks in the golden story' — his worth is to be read off his cover and his wealth",
+    "Paris has written a book of poems",
+    "The Nurse suggested the metaphor"
+   ],
+   "answer": 1,
+   "explain": "'Read o'er the volume of young Paris' face' — the mother sells the bridegroom as merchandise with marginalia.",
+   "quote": "Tell me, daughter Juliet, How stands your disposition to be married?",
+   "anchor": "Act I, Scene III · Room in Capulet’s House",
+   "part": 3
+  },
+  {
+   "q": "What does Juliet's answer — 'I'll look to like, if looking liking move' — actually promise?",
+   "choices": [
+    "That she will marry Paris whatever happens",
+    "That she refuses to look at Paris at all",
+    "Obedience within limits: she will look at Paris with an open mind at the feast, but go no further in liking than her parents' consent gives strength",
+    "That she has already chosen a husband"
+   ],
+   "answer": 2,
+   "explain": "'I’ll look to like, if looking liking move' — the most dutiful sentence in the play, spoken by the girl who will marry a Montague by Friday.",
+   "quote": "I’ll look to like, if looking liking move:",
+   "anchor": "Act I, Scene III · Room in Capulet’s House",
+   "part": 3
+  },
+  {
+   "q": "Why is the Nurse's memory of Juliet's childhood so long and so physical?",
+   "choices": [
+    "The Nurse is delaying the marriage discussion",
+    "The Nurse hopes to be paid for stories",
+    "Juliet has asked for the tale",
+    "Because her love is bodily and particular — she nursed Juliet, remembers the weaning, the fallen forehead, the earthquake — against the mother's formal, distant negotiation"
+   ],
+   "answer": 3,
+   "explain": "'Marry, that marry is the very theme I came to talk of' is Lady Capulet's errand; the Nurse's theme is Juliet herself, remembered in the flesh.",
+   "quote": "Marry, that marry is the very theme",
+   "anchor": "Act I, Scene III · Room in Capulet’s House",
+   "part": 3
+  },
+  {
+   "q": "What does the Nurse's wish — to see Juliet married once — reveal about the household?",
+   "choices": [
+    "That below the parents' policy there is a servant's affection that wants Juliet's happiness in the form the world offers: a husband, soon, and preferably handsome",
+    "The Nurse is Paris's agent",
+    "The Nurse dislikes Juliet secretly",
+    "The Nurse wants to leave the house"
+   ],
+   "answer": 0,
+   "explain": "Her blessing will make her Romeo's accomplice later: the Nurse serves Juliet's desires, not the Capulets' plans, when the two divide.",
+   "quote": "Marry, that marry is the very theme",
+   "anchor": "Act I, Scene III · Room in Capulet’s House",
+   "part": 3
+  },
+  {
+   "q": "Why does Lady Capulet check the Nurse's story-telling with 'Enough of this; I pray thee, hold thy peace'?",
+   "choices": [
+    "The Nurse has insulted Paris",
+    "Because the negotiation has a timetable and the Nurse's memories do not: rank reasserts itself over affection whenever business waits",
+    "Juliet has fallen asleep",
+    "A guest has arrived downstairs"
+   ],
+   "answer": 1,
+   "explain": "The interruption is the household in miniature: love talks, policy interrupts, and Juliet watches both her mothers perform.",
+   "quote": "Tell me, daughter Juliet, How stands your disposition to be married?",
+   "anchor": "Act I, Scene III · Room in Capulet’s House",
+   "part": 3
+  },
+  {
+   "q": "Why is Juliet's age — not yet fourteen — repeated so insistently?",
+   "choices": [
+    "Because her birthday is the feast's occasion",
+    "Because Paris is also thirteen",
+    "To mark the violence of the timetable: the play keeps reminding us that its heroine is a child by any reckoning, married and dead within the week she turns fourteen",
+    "Because the Nurse keeps forgetting it"
+   ],
+   "answer": 2,
+   "explain": "Lammastide is a fortnight away; the whole tragedy fits inside the margin of her fourteenth year.",
+   "quote": "Tell me, daughter Juliet, How stands your disposition to be married?",
+   "anchor": "Act I, Scene III · Room in Capulet’s House",
+   "part": 3
+  },
+  {
+   "q": "Why does Romeo resist dancing at the feast — 'I am no cunning in dance' in spirit?",
+   "choices": [
+    "He has injured his foot",
+    "He fears his mask will slip",
+    "He cannot afford the entrance",
+    "He is love-laden and torch-bearer by his own assignment: 'I'll be a candle-holder and look on' — the melancholy lover casts himself as furniture at the feast that will cure him"
+   ],
+   "answer": 3,
+   "explain": "His heaviness is Rosaline's last weather: within the hour he will be the lightest man in Verona.",
+   "quote": "Queen Mab hath been with you",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "What is Mercutio's Queen Mab speech actually doing?",
+   "choices": [
+    "It starts as a tease of Romeo's dream and grows into a virtuoso anatomy of dreams themselves — Mab delivers each sleeper the dream his desire has ordered, from lovers' lips to soldiers' throats",
+    "It is a genuine prophecy of the ending",
+    "It is a song Mercutio is teaching the company",
+    "It describes a real fairy Mercutio has seen"
+   ],
+   "answer": 0,
+   "explain": "'Queen Mab hath been with you' — the speech's energy outruns its errand, which is Mercutio's character: brilliance that cannot stop at the point.",
+   "quote": "Queen Mab hath been with you",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "Why does Romeo stop Mercutio with 'Thou talk'st of nothing'?",
+   "choices": [
+    "Mercutio has insulted Rosaline",
+    "Because the speech has emptied dreams into nothing — and Romeo has a dream of his own, of consequence, that he needs to be something",
+    "The feast is beginning without them",
+    "Romeo fears they are overheard"
+   ],
+   "answer": 1,
+   "explain": "'Thou talk’st of nothing' is both dismissal and diagnosis: Mercutio's nothing is dazzling, and Romeo's dread requires dreams to mean.",
+   "quote": "Thou talk’st of nothing.",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "What does Romeo's premonition — 'some consequence yet hanging in the stars' — foresee?",
+   "choices": [
+    "That he will be arrested at the feast",
+    "That Rosaline will refuse him publicly",
+    "That this night's revels will begin the term of his life's expiration: an untimely death, priced exactly, though he cannot name its mechanism",
+    "That Mercutio will be killed that night"
+   ],
+   "answer": 2,
+   "explain": "'I dream’d a dream to-night' is Mercutio's cue; Romeo's own dream is the dread he speaks in the scene's last lines — the stars are already being defied in advance.",
+   "quote": "Queen Mab hath been with you",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "Why does Romeo nevertheless go in — 'But he that hath the steerage of my course direct my sail'?",
+   "choices": [
+    "Benvolio drags him by force",
+    "He has received a sign from Rosaline",
+    "He wants to please Mercutio",
+    "Because his fatalism is a surrender, not a refusal: he hands his course to heaven's steerage and walks into the feast that will kill him, calling it trust"
+   ],
+   "answer": 3,
+   "explain": "The line is the lovers' theology in miniature: the stars steer, men sail — the play will spend five acts auditing that division of labour.",
+   "quote": "Queen Mab hath been with you",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "Why does Mercutio mock Romeo's love with 'Is love a tender thing? It is too rough' answered by advice to prick love for pricking?",
+   "choices": [
+    "Because Mercutio's philosophy is deflationary: love is a physical appetite to be beaten down ('if love be rough with you, be rough with love'), not a religion to be suffered",
+    "Mercutio is secretly in love with Rosaline",
+    "Mercutio wants Romeo to marry Juliet",
+    "Mercutio is quoting Benvolio"
+   ],
+   "answer": 0,
+   "explain": "'Is love a tender thing? It is too rough, too rude, too boisterous, and it pricks like thorn' is Romeo's complaint; Mercutio's cure is contempt — the two philosophies that will fight over Romeo's corpse.",
+   "quote": "Is love a tender thing? It is too rough,",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "What does the maskers' entry into Capulet's house risk, in the scene's own terms?",
+   "choices": [
+    "The masks are illegal in Verona",
+    "Discovery: they are Montagues at a Capulet feast, in visors, at a moment when the Prince's decree has priced brawling at death — the sport is mortally dangerous and everyone knows it",
+    "Capulet has set guards at the door",
+    "Paris will challenge them at the gate"
+   ],
+   "answer": 1,
+   "explain": "Benvolio's 'strike, drum, and march' bravado cannot hide it: the scene's gaiety is armed.",
+   "quote": "Is love a tender thing? It is too rough,",
+   "anchor": "Act I, Scene IV · A Street",
+   "part": 4
+  },
+  {
+   "q": "Why does Romeo's first speech about Juliet — 'O, she doth teach the torches to burn bright!' — differ from his Rosaline poetry?",
+   "choices": [
+    "It is shorter and in prose",
+    "It was written by Mercutio",
+    "Because it is about her, not about his feeling: the images (jewel, dove, snow) look outward at a person, where the Rosaline verse looked inward at a condition",
+    "It quotes the Queen Mab speech"
+   ],
+   "answer": 2,
+   "explain": "'O, she doth teach the torches to burn bright!' — the feast's lights are demoted by her presence; the poetry has found its object.",
+   "quote": "O, she doth teach the torches to burn bright!",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "What does 'Did my heart love till now? Forswear it, sight!' confess?",
+   "choices": [
+    "That Romeo is drunk",
+    "That Romeo mistakes Juliet for Rosaline",
+    "That Romeo plans to become a priest",
+    "That Rosaline is annulled in an instant: Romeo's eye is ordered to forswear its testimony of years because it 'ne'er saw true beauty till this night'"
+   ],
+   "answer": 3,
+   "explain": "The speed is the scandal and the sincerity at once — Friar Lawrence will quote this scene back at him within a day.",
+   "quote": "Did my heart love till now? Forswear it, sight!",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does Tybalt's recognition of Romeo's voice ignite him?",
+   "choices": [
+    "Because a Montague at the feast is, to Tybalt, a slave come 'to fleer and scorn at our solemnity' — the insult is existential, and only Capulet's restraint keeps it from blood",
+    "Romeo has spoken to Juliet already",
+    "Tybalt owes Romeo money",
+    "Romeo's mask has fallen off"
+   ],
+   "answer": 0,
+   "explain": "Capulet's rebuke — Romeo is 'a virtuous and well-govern'd youth' — saves the feast and stores the rage: Tybalt's 'I will withdraw, but this intrusion shall... convert to bitterest gall.'",
+   "quote": "O, she doth teach the torches to burn bright!",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "Why do Romeo and Juliet's first words form a shared sonnet about pilgrims and saints?",
+   "choices": [
+    "They are rehearsing a play",
+    "Because their love is instantly collaborative: they build the poem together, line answering line, until the metaphor they have jointly made licenses the kiss it describes",
+    "Juliet has written the sonnet in advance",
+    "The Nurse taught Juliet the verses"
+   ],
+   "answer": 1,
+   "explain": "'My lips, two blushing pilgrims, ready stand' — the sonnet is the anti-Rosaline: love as dialogue, not monologue.",
+   "quote": "My lips, two blushing pilgrims, ready stand",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "What does Juliet's 'You kiss by the book' tease accomplish?",
+   "choices": [
+    "She is accusing him of practising on others",
+    "She wants him to leave at once",
+    "It tells Romeo — and us — that she is his match in wit: the kiss was 'by the book' of the sonnet they just wrote together, and she knows exactly what has happened",
+    "She is quoting the Nurse"
+   ],
+   "answer": 2,
+   "explain": "The line lands the scene's balance: Juliet is not a vision on a balcony of his rhetoric but a partner in it.",
+   "quote": "You kiss by the book",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does the Nurse's revelation of names end the scene like a trap closing?",
+   "choices": [
+    "The Nurse invents the names to frighten them",
+    "Juliet already knew Romeo's name",
+    "Romeo refuses to believe the Nurse",
+    "Each lover learns the other's house from the Nurse's errands — 'My only love sprung from my only hate!' — the knowledge arrives after the love, which is the tragedy's whole order of operations"
+   ],
+   "answer": 3,
+   "explain": "'Too early seen unknown, and known too late!' — Juliet's couplet is the play's mechanism stated by its victim.",
+   "quote": "You kiss by the book",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does Capulet's defence of Romeo to Tybalt matter for Act III?",
+   "choices": [
+    "It establishes that Romeo's presence was tolerated by the house's master — Tybalt's later challenge is therefore his own quarrel, nursed in defiance of his uncle's command",
+    "Capulet secretly favours the Montagues",
+    "Capulet fears Romeo's sword",
+    "Capulet wants Juliet to marry Romeo"
+   ],
+   "answer": 0,
+   "explain": "The old man's hospitality is the feast's grace note; Tybalt's obedience, swallowed 'against his heart,' is its stored poison.",
+   "quote": "Did my heart love till now? Forswear it, sight!",
+   "anchor": "Act I, Scene V · A Hall in Capulet’s House",
+   "part": 5
+  },
+  {
+   "q": "What does the Chorus say has happened to Romeo's love for Rosaline?",
+   "choices": [
+    "It has been transferred to the Nurse",
+    "It is dead and buried in a day: 'Now old desire doth in his deathbed lie, and young affection gapes to be his heir'",
+    "It awaits Rosaline's answer",
+    "It has been forbidden by the Prince"
+   ],
+   "answer": 1,
+   "explain": "The Chorus's briskness is the point — a love that filled Act I is interred in a couplet, and the play dares us to call the new one truer.",
+   "quote": "Now old desire doth in his deathbed lie",
+   "anchor": "Act II",
+   "part": 6
+  },
+  {
+   "q": "Why does the Chorus stress that Romeo must woo 'in a fearful passage' — with enemies on both sides?",
+   "choices": [
+    "Because Juliet is guarded by soldiers",
+    "Because the Prince has banned courtship",
+    "Because the new love's difficulty is structural: he is 'bewitched' by a foe's daughter, and she by her family's enemy — access itself requires stealth, ladders and night",
+    "Because Paris has challenged all suitors"
+   ],
+   "answer": 2,
+   "explain": "'And young affection gapes to be his heir' — the heir's inheritance is a feud; the Chorus prices the love before we watch it spent.",
+   "quote": "And young affection gapes to be his heir;",
+   "anchor": "Act II",
+   "part": 6
+  },
+  {
+   "q": "What does the Chorus mean by saying passion gives Romeo and Juliet 'strength to meet, tempering extremities with extreme sweet'?",
+   "choices": [
+    "That they will hire soldiers to meet safely",
+    "That Friar Lawrence will drug their enemies",
+    "That the feud will pause for the wedding",
+    "That the danger itself supplies their means: love's extremity is balanced by its sweetness, and the lovers are equal to their obstacles because the reward is proportionate"
+   ],
+   "answer": 3,
+   "explain": "The Chorus's physics — extremes tempering extremes — is the balcony scene's programme in advance.",
+   "quote": "And young affection gapes to be his heir;",
+   "anchor": "Act II",
+   "part": 6
+  },
+  {
+   "q": "Why does the play need a second Chorus at all?",
+   "choices": [
+    "To mark the hinge: Act I belonged to Rosaline, the feast and the feud's public face; the Chorus re-tunes the audience for a love conducted in gardens, cells and darkness",
+    "The first Chorus was cut in performance",
+    "The audience had demanded a summary",
+    "The Chorus introduces Benvolio's subplot"
+   ],
+   "answer": 0,
+   "explain": "Sonnet to sonnet, the Choruses frame the play's two movements like the covers of the book Lady Capulet described.",
+   "quote": "Now old desire doth in his deathbed lie",
+   "anchor": "Act II",
+   "part": 6
+  },
+  {
+   "q": "What does the Chorus's phrase 'the all-seeing sun' — no; what does its silence about Rosaline's feelings imply?",
+   "choices": [
+    "That Rosaline has entered a convent already",
+    "That Rosaline exits the play unconsulted: the old desire dies in the lover, not the beloved — she is never given a scene, a word, or a refusal onstage",
+    "That Rosaline will return in Act V",
+    "That Rosaline is Juliet's cousin and approves"
+   ],
+   "answer": 1,
+   "explain": "The Chorus's economy is the lovers' economy: the discarded love is a closed account, and only Friar Lawrence will reopen it, as an accusation.",
+   "quote": "Now old desire doth in his deathbed lie",
+   "anchor": "Act II",
+   "part": 6
+  },
+  {
+   "q": "Why does the Chorus call Juliet's love a thing Romeo 'must use' in 'despair' of access?",
+   "choices": [
+    "Because Juliet despises Romeo at first",
+    "Because the Capulet orchard is guarded by lions",
+    "Because from here the lovers' meetings are engineering problems — walls, watchdogs, parents, a priest's cell — and despair of access is the medium their love swims in",
+    "Because Romeo has been banished already"
+   ],
+   "answer": 2,
+   "explain": "The Chorus prepares us for a love story told in logistics: ropes, letters, potions and timings, all of which will fail by minutes.",
+   "quote": "And young affection gapes to be his heir;",
+   "anchor": "Act II",
+   "part": 6
+  },
+  {
+   "q": "Why does Romeo climb the orchard wall rather than go home with his friends?",
+   "choices": [
+    "He is hiding from Tybalt",
+    "He has lost his way in the dark",
+    "He hopes to steal fruit from the orchard",
+    "Because the feast has re-centred his world: 'Can I go forward when my heart is here? Turn back, dull earth, and find thy centre out'"
+   ],
+   "answer": 3,
+   "explain": "The wall-leap is the play's geography changing: Romeo's home is now wherever Juliet is, and his friends are on the other side of it.",
+   "quote": "Turn back, dull earth, and find thy centre out.",
+   "anchor": "Act II, Scene I · An open place adjoining Capulet’s Garden",
+   "part": 7
+  },
+  {
+   "q": "Why do Mercutio's jokes about Rosaline fall flat for the audience in this scene?",
+   "choices": [
+    "Because we know what Mercutio does not: Rosaline is already history, and his conjuring of Romeo 'by Rosaline's bright eyes' addresses a love that no longer exists",
+    "Mercutio is drunk and incoherent",
+    "Benvolio has forbidden the jokes",
+    "Romeo has already left Verona"
+   ],
+   "answer": 0,
+   "explain": "The scene's comedy is dramatic irony in its purest form — the wittiest man in Verona is a whole act behind the facts.",
+   "quote": "I conjure thee by Rosaline’s bright eyes,",
+   "anchor": "Act II, Scene I · An open place adjoining Capulet’s Garden",
+   "part": 7
+  },
+  {
+   "q": "What does Benvolio's 'Blind is his love and best befits the dark' get right and wrong?",
+   "choices": [
+    "Benvolio knows about Juliet already",
+    "Right that Romeo loves darkness and concealment; wrong about the object — Benvolio thinks the dark hides Rosaline, when it is about to reveal Juliet at a window",
+    "Benvolio is describing himself",
+    "Benvolio fears Romeo is blind"
+   ],
+   "answer": 1,
+   "explain": "The friends exit on a correct epigram about the wrong woman — the play keeps handing its truths to people who misaddress them.",
+   "quote": "Blind is his love, and best befits the dark.",
+   "anchor": "Act II, Scene I · An open place adjoining Capulet’s Garden",
+   "part": 7
+  },
+  {
+   "q": "Why does Mercutio call Romeo 'humorous' — mad — for hiding in the trees?",
+   "choices": [
+    "Mercutio believes Romeo is ill",
+    "Mercutio wants the orchard for himself",
+    "Because to the uninformed, a lover skulking in an enemy's orchard at night is lunacy; Mercutio's diagnosis is the world's, and the play will keep asking whether it is also heaven's",
+    "Mercutio is afraid of the watch"
+   ],
+   "answer": 2,
+   "explain": "The charge of madness follows both lovers from here on — Friar, Nurse and parents will all file it — and the play's question is what sanity would have done better.",
+   "quote": "To be consorted with the humorous night.",
+   "anchor": "Act II, Scene I · An open place adjoining Capulet’s Garden",
+   "part": 7
+  },
+  {
+   "q": "Why is this little scene necessary before the balcony?",
+   "choices": [
+    "To show the orchard's dimensions",
+    "To introduce the Capulet watchdogs",
+    "To delay Juliet's entrance for costume",
+    "To clear the stage of the old world: Romeo must be separated from Mercutio and Benvolio — his past — before he can overhear Juliet and begin his future"
+   ],
+   "answer": 3,
+   "explain": "The leap over the wall is a border crossing between the play's two casts: the friends call from one side, the beloved speaks from the other.",
+   "quote": "Turn back, dull earth, and find thy centre out.",
+   "anchor": "Act II, Scene I · An open place adjoining Capulet’s Garden",
+   "part": 7
+  },
+  {
+   "q": "What does Romeo's silence during his friends' mockery tell us?",
+   "choices": [
+    "That he is already beyond their reach: he hears himself conjured by a dead love's name and does not answer — the new Romeo's first act is not answering",
+    "He has fallen asleep in the tree",
+    "He fears Tybalt is listening",
+    "He cannot hear them from the orchard"
+   ],
+   "answer": 0,
+   "explain": "His silence is the sound of a life changing allegiance; Mercutio's voice, unanswered, is the old world talking to itself.",
+   "quote": "Blind is his love, and best befits the dark.",
+   "anchor": "Act II, Scene I · An open place adjoining Capulet’s Garden",
+   "part": 7
+  },
+  {
+   "q": "Why does Romeo compare Juliet to the sun — 'It is the east, and Juliet is the sun'?",
+   "choices": [
+    "Because she has replaced his world's centre: the moon he swore by (Rosaline's planet) is to be killed by her rising, and his astronomy of love is reorganised around her",
+    "He is describing the actual dawn",
+    "He believes Juliet is a goddess",
+    "He is quoting a song Mercutio taught him"
+   ],
+   "answer": 0,
+   "explain": "'It is the east, and Juliet is the sun' — the image is cosmology, not compliment: a new centre of light has risen in the Capulet garden.",
+   "quote": "It is the east, and Juliet is the sun",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "What is Juliet asking in 'O Romeo, Romeo, wherefore art thou Romeo?'",
+   "choices": [
+    "She is calling him to come nearer",
+    "Not where he is, but why he must be Romeo — a Montague: if he would refuse his name, or if she could refuse hers, the feud's only obstacle would dissolve",
+    "She wonders why he came to the orchard",
+    "She asks why he loves her"
+   ],
+   "answer": 1,
+   "explain": "'O Romeo, Romeo, wherefore art thou Romeo?' The most misread line in the play is a question about names, not places.",
+   "quote": "O Romeo, Romeo, wherefore art thou Romeo?",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "What does the rose speech — 'What's in a name?' — argue?",
+   "choices": [
+    "That Juliet dislikes her own name",
+    "That flowers should be renamed",
+    "That names are conventions, not essences: a rose by any other word would smell as sweet, so Romeo without 'Montague' would retain his perfection entire",
+    "That Romeo should change his name legally"
+   ],
+   "answer": 2,
+   "explain": "'What’s in a name? That which we call a rose by any other word would smell as sweet' — Juliet, at thirteen, refutes the feud's whole metaphysics in a garden.",
+   "quote": "What’s in a name? That which we call a rose",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "Why does Juliet, discovering Romeo below, feel shame before joy?",
+   "choices": [
+    "She fears her father heard her",
+    "She believes Romeo is a spy",
+    "She regrets her words about Paris",
+    "Because she has spoken her desire aloud, unguarded, to the man himself: 'Thou know'st the mask of night is on my face, else would a maiden blush bepaint my cheek'"
+   ],
+   "answer": 3,
+   "explain": "Her honesty was for solitude; its overhearing makes her, by her own code, 'too quickly won' — and she spends the scene renegotiating the terms of her candour.",
+   "quote": "What’s in a name? That which we call a rose",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "Why does Juliet refuse to let Romeo swear by the moon?",
+   "choices": [
+    "Because the moon is inconstant, changing monthly; she will not have his love 'prove likewise variable' — she demands a constancy the heavens' furniture cannot symbolise",
+    "She is afraid of being overheard",
+    "She dislikes poetry",
+    "She wants him to swear by the sun instead"
+   ],
+   "answer": 0,
+   "explain": "'O, swear not by the moon, the inconstant moon' — Juliet edits Romeo's rhetoric as firmly as Rosalind edits Orlando's: the women in these plays are love's best critics.",
+   "quote": "What’s in a name? That which we call a rose",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "Why does Juliet insist on marriage as the condition of continuing?",
+   "choices": [
+    "Her mother has ordered her to marry quickly",
+    "Because her honour and her safety require it: 'If that thy bent of love be honourable, thy purpose marriage, send me word tomorrow' — she converts a night's rapture into a sacrament or ends it",
+    "She wants to spite Paris",
+    "She fears Romeo will leave Verona"
+   ],
+   "answer": 1,
+   "explain": "The proposal is hers, and it is brisk: Juliet is the play's great decision-maker, and this is her largest decision, taken in an hour.",
+   "quote": "My love as deep; the more I give to thee",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "What does 'My love as deep; the more I give to thee, the more I have' claim about love's economics?",
+   "choices": [
+    "That Juliet is very rich",
+    "That she will give Romeo her dowry",
+    "That love is the one wealth that increases by spending — 'for both are infinite' — against the feud's economics of scarcity and hoarded honour",
+    "That love should be rationed carefully"
+   ],
+   "answer": 2,
+   "explain": "'My love as deep; the more I give to thee, the more I have' — the balcony's arithmetic refutes Verona's: here, giving is having.",
+   "quote": "My love as deep; the more I give to thee",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "Why does the parting — 'Parting is such sweet sorrow' — stretch through so many farewells?",
+   "choices": [
+    "The Nurse keeps interrupting with new messages",
+    "Romeo cannot find the rope ladder",
+    "Juliet is delaying until her parents sleep",
+    "Because neither can end it: sorrow and sweetness are the same sensation at this pitch, and the scene's repeated good-nights enact a love that experiences separation as a physical tearing"
+   ],
+   "answer": 3,
+   "explain": "The farewells are the scene's truth in form: two people rehearsing the separation that the play will shortly make permanent.",
+   "quote": "My love as deep; the more I give to thee",
+   "anchor": "Act II, Scene II · Capulet’s Garden",
+   "part": 8
+  },
+  {
+   "q": "Why does the Friar's opening speech about herbs — poison and medicine in the same plant — matter?",
+   "choices": [
+    "It is the play's pharmacology in advance: the same earth breeds help and harm, as the same love will breed wedding and funeral, and as his own potion will presently do both",
+    "He is preparing a poison for the Prince",
+    "He hopes to sell herbs to Romeo",
+    "He is lecturing his students"
+   ],
+   "answer": 0,
+   "explain": "'Within the infant rind of this weak flower poison hath residence and medicine power' — the speech is a table of contents for Acts IV and V.",
+   "quote": "Wisely and slow; they stumble that run fast",
+   "anchor": "Act II, Scene III · Friar Lawrence’s Cell",
+   "part": 9
+  },
+  {
+   "q": "How does the Friar greet Romeo's news — with what accusation?",
+   "choices": [
+    "That Romeo has broken his vows to the church",
+    "That Romeo's love is in his eyes, not his heart: 'Young men's love then lies not truly in their hearts, but in their eyes' — Rosaline was yesterday's gospel, and the Friar reads the new one sceptically",
+    "That Romeo owes him money",
+    "That Romeo has kept him from his prayers"
+   ],
+   "answer": 1,
+   "explain": "'Not truly in their hearts, but in their eyes' — the accusation is just, and the Friar marries them anyway, which is the scene's real subject.",
+   "quote": "Not truly in their hearts, but in their eyes.",
+   "anchor": "Act II, Scene III · Friar Lawrence’s Cell",
+   "part": 9
+  },
+  {
+   "q": "Why does the Friar agree to marry them despite his scepticism?",
+   "choices": [
+    "Romeo has bribed him with a jewel",
+    "He hopes to become the Prince's confessor",
+    "For one great reason: 'For this alliance may so happy prove, to turn your households' rancour to pure love' — the marriage is a peace treaty he is willing to solemnise on speculation",
+    "He believes Rosaline has released Romeo"
+   ],
+   "answer": 2,
+   "explain": "'To turn your households’ rancour to pure love' — the Friar's motive is statesmanship; the lovers' motive is love; the marriage has two authors with different books.",
+   "quote": "To turn your households’ rancour to pure love.",
+   "anchor": "Act II, Scene III · Friar Lawrence’s Cell",
+   "part": 9
+  },
+  {
+   "q": "What does 'Wisely and slow; they stumble that run fast' warn against?",
+   "choices": [
+    "Running in the orchard at night",
+    "Marrying without a licence",
+    "Speaking too quickly to parents",
+    "The haste that governs every lover and every plotter in the play: the Friar speaks the play's moral as a proverb and then helps the haste anyway"
+   ],
+   "answer": 3,
+   "explain": "The warning is the Friar's conscience, filed for the record — he will repeat its lesson at the wedding itself and be ignored by events.",
+   "quote": "Wisely and slow; they stumble that run fast",
+   "anchor": "Act II, Scene III · Friar Lawrence’s Cell",
+   "part": 9
+  },
+  {
+   "q": "Why does Romeo's plea — 'I pray thee chide not' — succeed with the Friar?",
+   "choices": [
+    "Because Romeo frames the new love as mutual and total ('she whom I love now doth grace for grace and love for love allow') where Rosaline gave nothing back — reciprocity persuades the moralist",
+    "The Friar fears Romeo's despair",
+    "Romeo threatens to marry without him",
+    "The Nurse has interceded"
+   ],
+   "answer": 0,
+   "explain": "The argument is genuinely better than the Rosaline case, and the Friar is honest enough to feel its force — his consent is reasoned, not corrupt.",
+   "quote": "Wisely and slow; they stumble that run fast",
+   "anchor": "Act II, Scene III · Friar Lawrence’s Cell",
+   "part": 9
+  },
+  {
+   "q": "Why does the Friar ask whether Romeo has been with Rosaline 'this night'?",
+   "choices": [
+    "He suspects Romeo of a crime",
+    "Because the timeline is the scandal: Romeo was sighing at dawn for one woman and is begging marriage to another before breakfast — the Friar needs the facts before he can judge the conversion",
+    "He is collecting gossip for the Prince",
+    "He has confused Romeo with Paris"
+   ],
+   "answer": 1,
+   "explain": "'God pardon sin! Wast thou with Rosaline?' The cell scene is an audit, and Romeo's answers are as evasive as a penitent's can be.",
+   "quote": "Not truly in their hearts, but in their eyes.",
+   "anchor": "Act II, Scene III · Friar Lawrence’s Cell",
+   "part": 9
+  },
+  {
+   "q": "Why does Mercutio declare Romeo 'stabbed with a white wench's black eye' — dead already?",
+   "choices": [
+    "He believes Romeo fought Tybalt at dawn",
+    "He has heard of the orchard wall",
+    "Because Romeo has vanished into love, and Mercutio's wit requires a corpse to joke over: the Romeo of Rosaline is pronounced dead by his best friend, hours after Romeo buried him himself",
+    "He wants Benvolio to find a new friend"
+   ],
+   "answer": 2,
+   "explain": "'Where the devil should this Romeo be?' is the scene's opening question — the street is looking for a man the garden has remade.",
+   "quote": "Where the devil should this Romeo be?",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "What does the word-duel between Romeo and Mercutio prove to Mercutio?",
+   "choices": [
+    "That Romeo has forgotten Juliet",
+    "That Romeo wants to fight Tybalt",
+    "That Romeo has been drinking",
+    "That Romeo is himself again: 'Now art thou Romeo, now art thou what thou art, by art as well as by nature' — wit returned is, to Mercutio, resurrection"
+   ],
+   "answer": 3,
+   "explain": "The punning match is Mercutio's diagnostic: a Romeo who can fence with words is alive; he does not ask what the cure cost or what it portends.",
+   "quote": "Where the devil should this Romeo be?",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "Why do the friends mock the Nurse so elaborately when she arrives?",
+   "choices": [
+    "Because she is a servant in finery on a mysterious errand, and Mercutio's sport is cruelty to pretension — 'a fan, a fan' and worse — the street's manners at their ugliest",
+    "They mistake her for Rosaline's mother",
+    "She has insulted Mercutio's family",
+    "They are practising for the feast"
+   ],
+   "answer": 0,
+   "explain": "The mockery matters because Romeo stops it: the lover protects Juliet's messenger, and the Nurse's dignity, once defended, becomes his channel to the wedding.",
+   "quote": "Where the devil should this Romeo be?",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "What does the Nurse's description of Paris — 'a man of wax' — versus Romeo tell us?",
+   "choices": [
+    "That Paris is literally a sculptor's model",
+    "That her errand has already chosen its side: Paris is a statue, Romeo is 'one, gentlewoman, that God hath made for himself to mar' — flawed, living, and hers to promote",
+    "That the Nurse hates all suitors",
+    "That Romeo has paid her in advance"
+   ],
+   "answer": 1,
+   "explain": "'One, gentlewoman, that God hath made for himself to mar' — the Nurse's theology of Romeo is the lovers' best character reference.",
+   "quote": "One, gentlewoman, that God hath made for himself to mar.",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "Why does Romeo trust the Nurse with the marriage plan?",
+   "choices": [
+    "The Friar has recommended her",
+    "She has carried letters for Rosaline before",
+    "Because there is no other channel: Juliet's household can only be reached through its servant, and the Nurse's love for Juliet is the one reliable post in Verona",
+    "She offers to forge the banns"
+   ],
+   "answer": 2,
+   "explain": "The trust is the plot's necessity and its vulnerability — everything the lovers arrange must pass through a woman who talks too much and loves entirely.",
+   "quote": "One, gentlewoman, that God hath made for himself to mar.",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "Why does Romeo warn the Nurse against revealing the plan — 'it is not a secret' in reverse?",
+   "choices": [
+    "He fears the Nurse will tell Paris for money",
+    "He wants to surprise Mercutio",
+    "He is ashamed of the marriage",
+    "Because the marriage's safety depends on hours of secrecy: if the houses learn before the sacrament, the alliance the Friar hopes for becomes a scandal they can still prevent"
+   ],
+   "answer": 3,
+   "explain": "His instructions — Juliet to confession, a ladder for the night — are a general's dispositions delivered to a nurse: the play's logistics are always slightly absurd and entirely serious.",
+   "quote": "One, gentlewoman, that God hath made for himself to mar.",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "What does Peter's part in the scene — ordered to wait at the gate — set up?",
+   "choices": [
+    "The Nurse's household dignity: she travels with an attendant, commands him like a general, and will use the same authority to bully her way through the tragedy's worst hours",
+    "Peter will betray the plan to Capulet",
+    "Peter is Juliet's secret brother",
+    "Peter is the Prince's spy"
+   ],
+   "answer": 0,
+   "explain": "The comedy of the Nurse's entourage is her character reference: a woman who can command Peter can manage a wedding, a ladder, and a funeral.",
+   "quote": "Where the devil should this Romeo be?",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "Why does Mercutio's song about the Nurse's age ('an old hare hoar') sting the scene's comedy?",
+   "choices": [
+    "Mercutio is jealous of the Nurse's errand",
+    "Because it reminds us the street's wit is not kind: the same brilliance that delights us in Mercutio is spent here on an old woman's dignity, and Romeo's rebuke is the lover's first act of protection",
+    "The song is actually about Rosaline",
+    "Peter has asked for the song"
+   ],
+   "answer": 1,
+   "explain": "The scene keeps both Mercutios in view — the dazzling friend and the casual cruel one — because Act III will need us to mourn him without amnesia.",
+   "quote": "Where the devil should this Romeo be?",
+   "anchor": "Act II, Scene IV · A Street",
+   "part": 10
+  },
+  {
+   "q": "Why does Juliet's impatience — 'The clock struck nine when I did send the Nurse' — open the scene?",
+   "choices": [
+    "The Nurse has been arrested",
+    "Juliet fears the marriage is off",
+    "Because she has discovered time's other pace: three hours for a message that decides her life, while old folk, she says, move like the dead",
+    "The clock is broken"
+   ],
+   "answer": 2,
+   "explain": "'The clock struck nine when I did send the Nurse' — the scene is a duet between a girl who lives in minutes and a nurse who lives in anecdotes.",
+   "quote": "The clock struck nine when I did send the Nurse,",
+   "anchor": "Act II, Scene V · Capulet’s Garden",
+   "part": 11
+  },
+  {
+   "q": "What does 'Love's heralds should be thoughts' claim?",
+   "choices": [
+    "That lovers should not use messengers",
+    "That Juliet can read minds",
+    "That the Nurse should ride a horse",
+    "That true messages between lovers should travel at the speed of thought — ten times faster than sunbeams — and the Nurse's body, with its aches and delays, is love's slowest possible herald"
+   ],
+   "answer": 3,
+   "explain": "'Love’s heralds should be thoughts, which ten times faster glide than the sun’s beams' — Juliet's impatience invents the telegraph in a couplet.",
+   "quote": "Love’s heralds should be thoughts,",
+   "anchor": "Act II, Scene V · Capulet’s Garden",
+   "part": 11
+  },
+  {
+   "q": "Why does the Nurse delay the news with complaints about her bones?",
+   "choices": [
+    "Partly genuine exhaustion, partly the messenger's power: she savours being the oracle, and her teasing ('I am aweary, give me leave awhile') is the only authority she will ever hold over Juliet",
+    "She has forgotten the message",
+    "She is angry at Juliet's secrecy",
+    "She hopes Juliet will pay her"
+   ],
+   "answer": 0,
+   "explain": "'I am aweary, give me leave awhile' — the delay is the scene's engine: news this good must be tortured out of its bearer.",
+   "quote": "I am aweary, give me leave awhile",
+   "anchor": "Act II, Scene V · Capulet’s Garden",
+   "part": 11
+  },
+  {
+   "q": "Why does Juliet call the Nurse 'honey nurse' and offer 'any excuse' for her delay?",
+   "choices": [
+    "Juliet is afraid of the Nurse",
+    "Because flattery is the tax on information: Juliet cycles through anger, pleading and bribery in a dozen lines, and the Nurse's price is being loved for her news",
+    "The Nurse has demanded an apology in writing",
+    "Juliet wants the Nurse to leave quickly"
+   ],
+   "answer": 1,
+   "explain": "The negotiation is the household's real constitution exposed: the servant owns the one commodity the mistress cannot command — knowledge of her own future.",
+   "quote": "The clock struck nine when I did send the Nurse,",
+   "anchor": "Act II, Scene V · Capulet’s Garden",
+   "part": 11
+  },
+  {
+   "q": "What is the message, when it finally comes, and why is it so brief?",
+   "choices": [
+    "That Romeo has left Verona",
+    "That Paris has withdrawn his suit",
+    "That Juliet should go to Friar Lawrence's cell, where a husband waits to make her his wife — the Nurse's three hours of delay deliver a sentence Juliet could have run to in minutes",
+    "That the Friar refuses to marry them"
+   ],
+   "answer": 2,
+   "explain": "The disproportion is the comedy: the longest wait in the play purchases the shortest errand, and Juliet's joy pays for both.",
+   "quote": "Love’s heralds should be thoughts,",
+   "anchor": "Act II, Scene V · Capulet’s Garden",
+   "part": 11
+  },
+  {
+   "q": "Why does Juliet's exit line — she will 'follow' the Nurse's counsels ever — matter for Act IV?",
+   "choices": [
+    "The Nurse will betray her to Capulet",
+    "Juliet plans to dismiss the Nurse",
+    "The Nurse is leaving Verona",
+    "Because the Nurse's counsel will change: the woman who arranges this marriage will later advise bigamy with Paris, and Juliet's obedience will end in this scene's debt being repudiated"
+   ],
+   "answer": 3,
+   "explain": "The loyalty sworn here is what makes the later desertion a bereavement: Juliet loses her second mother before she loses her life.",
+   "quote": "I am aweary, give me leave awhile",
+   "anchor": "Act II, Scene V · Capulet’s Garden",
+   "part": 11
+  },
+  {
+   "q": "Why does the Friar warn 'These violent delights have violent ends' at the wedding itself?",
+   "choices": [
+    "Because he sees the velocity in both lovers and names its physics: delights that burn like fire and powder 'in their triumph die' — the blessing contains the prophecy",
+    "He has had a vision of the tomb",
+    "He disapproves of the marriage after all",
+    "He is quoting a proverb about fireworks"
+   ],
+   "answer": 0,
+   "explain": "'These violent delights have violent ends' is spoken over the bridegroom minutes before the marriage: the play's thesis, delivered as a wedding sermon.",
+   "quote": "These violent delights have violent ends",
+   "anchor": "Act II, Scene VI · Friar Lawrence’s Cell",
+   "part": 12
+  },
+  {
+   "q": "What does 'Love moderately; long love doth so' prescribe?",
+   "choices": [
+    "That the lovers should delay the wedding",
+    "A tempo: the surest way to make love last is to refuse its maximum speed — 'too swift arrives as tardy as too slow' — counsel the day itself will refute",
+    "That they should love others moderately",
+    "That the ceremony be shortened"
+   ],
+   "answer": 1,
+   "explain": "The Friar's wisdom is correct and useless, which is his function throughout: he is the play's best adviser and its most catastrophic engineer.",
+   "quote": "These violent delights have violent ends",
+   "anchor": "Act II, Scene VI · Friar Lawrence’s Cell",
+   "part": 12
+  },
+  {
+   "q": "Why is the wedding ceremony itself not shown?",
+   "choices": [
+    "The actors lacked a priest's costume",
+    "The scene was censored for religion",
+    "Because Shakespeare keeps the sacrament offstage: we see the contract's before and after, but the rite is private — the play's interest is in consequences, not ceremonies",
+    "Juliet arrives too late for the rite"
+   ],
+   "answer": 2,
+   "explain": "The ellipsis is daring: the most important event of the lovers' lives happens between scenes, in the time it takes to read thirty-five lines.",
+   "quote": "These violent delights have violent ends",
+   "anchor": "Act II, Scene VI · Friar Lawrence’s Cell",
+   "part": 12
+  },
+  {
+   "q": "Why does Romeo answer the Friar's warnings with defiance — 'Then love-devouring death do what he dare'?",
+   "choices": [
+    "He believes himself immortal",
+    "He is mocking the Friar's fears",
+    "He wants to frighten Juliet",
+    "Because at this pitch of joy, death is an acceptable price in advance: Romeo's bravado accepts the bargain the Chorus announced, without believing it will be collected"
+   ],
+   "answer": 3,
+   "explain": "'But come what sorrow can, it cannot countervail the exchange of joy' — the speech is a cheque the tomb will cash.",
+   "quote": "These violent delights have violent ends",
+   "anchor": "Act II, Scene VI · Friar Lawrence’s Cell",
+   "part": 12
+  },
+  {
+   "q": "What does Juliet's entrance — arriving 'as light in foot' as the Friar marvels — contribute?",
+   "choices": [
+    "Her speed is the scene's evidence: she outruns the Nurse, arrives breathless, and her greeting to Romeo ('Good even to my ghostly confessor') shows the wit the marriage is made of",
+    "She is fleeing her father's guards",
+    "She has run from Paris's house",
+    "She fears the cell will be locked"
+   ],
+   "answer": 0,
+   "explain": "The Friar's aside — so light a foot will not wear out the everlasting flint — is his blessing in the form of a measurement.",
+   "quote": "These violent delights have violent ends",
+   "anchor": "Act II, Scene VI · Friar Lawrence’s Cell",
+   "part": 12
+  },
+  {
+   "q": "Why does the scene end with the Friar hurrying them — 'Come, come with me, and we will make short work'?",
+   "choices": [
+    "The cell is needed for another penitent",
+    "Because secrecy has a schedule: the rite must be completed before the houses stir, and the Friar's haste, ironically, obeys the very velocity he has been warning against",
+    "Romeo must leave Verona by noon",
+    "Juliet's parents are expected at confession"
+   ],
+   "answer": 1,
+   "explain": "Everyone in the play hurries for excellent reasons; the accumulation of excellent reasons is the catastrophe.",
+   "quote": "These violent delights have violent ends",
+   "anchor": "Act II, Scene VI · Friar Lawrence’s Cell",
+   "part": 12
+  },
+  {
+   "q": "Why does Benvolio beg Mercutio to retire from the public place?",
+   "choices": [
+    "Because the day is hot, the Capulets are abroad, and 'the mad blood stirring' — Benvolio reads the weather of Verona like a physician and is ignored like one",
+    "He fears the Prince's watch",
+    "He has a headache from the sun",
+    "He wants to find Romeo alone"
+   ],
+   "answer": 0,
+   "explain": "'I pray thee, good Mercutio, let’s retire' — the scene's first speech is the exit that would have saved three lives.",
+   "quote": "A plague o’ both your houses. I am sped.",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Mercutio refuse to leave when the Capulets arrive?",
+   "choices": [
+    "He is waiting for Romeo by appointment",
+    "Because his honour is a performance that requires an audience: to withdraw before Tybalt would be to lose the scene, and Mercutio would rather lose anything else",
+    "He believes Tybalt is his friend",
+    "He is too drunk to walk"
+   ],
+   "answer": 1,
+   "explain": "His quarrel-picking with Tybalt — over a word, over nothing — is wit with its safety off: the same brilliance, now with swords available.",
+   "quote": "A plague o’ both your houses. I am sped.",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Romeo refuse Tybalt's challenge — 'I do protest I never injured thee'?",
+   "choices": [
+    "Romeo fears Tybalt's sword",
+    "Romeo has promised the Friar to avoid fighting",
+    "Because Tybalt is now his wife's cousin: 'the reason that I have to love thee doth much excuse the appertaining rage' — a kinship Tybalt cannot know makes Romeo's peace incomprehensible",
+    "Romeo is unarmed"
+   ],
+   "answer": 2,
+   "explain": "'I do protest I never injured thee' — the refusal is the marriage's first fruit, and it reads to Mercutio as dishonour.",
+   "quote": "A plague o’ both your houses. I am sped.",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Mercutio draw on Tybalt in Romeo's place?",
+   "choices": [
+    "Tybalt has insulted Mercutio's family",
+    "Mercutio hopes to win a wager",
+    "Romeo signals him to fight",
+    "Because Romeo's submission, unexplained, is a stain Mercutio cannot watch: 'O calm, dishonourable, vile submission!' — he takes up the quarrel as Romeo's second in honour"
+   ],
+   "answer": 3,
+   "explain": "The intervention is love in Mercutio's dialect — he dies for a friend whose secret he was never told, which is the scene's deepest cut.",
+   "quote": "A plague o’ both your houses. I am sped.",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "How is Mercutio wounded?",
+   "choices": [
+    "Under Romeo's arm: Romeo steps between the duellists to part them, and Tybalt's point passes beneath it — the peacemaker's body is the wound's doorway",
+    "By Benvolio's sword in the confusion",
+    "By his own fall onto his blade",
+    "By a Capulet servant from behind"
+   ],
+   "answer": 0,
+   "explain": "'I was hurt under your arm' is Mercutio's own account — Romeo's intervention is the tragedy's hinge in a single stage direction.",
+   "quote": "A plague o’ both your houses. I am sped.",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Mercutio curse 'both your houses' rather than Tybalt alone?",
+   "choices": [
+    "He believes Romeo is a Capulet spy",
+    "Because he sees, dying, that the feud itself is the murderer: neither house is innocent of the machinery that put two swords in a street over a word",
+    "He is delirious and mistakes the families",
+    "He wants the Prince to arrest everyone"
+   ],
+   "answer": 1,
+   "explain": "'A plague o’ both your houses! I am sped' — the curse is the play's most quoted because it is its most accurate: the plague duly arrives.",
+   "quote": "A plague o’ both your houses. I am sped.",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Mercutio joke about being a 'grave man' tomorrow as he dies?",
+   "choices": [
+    "He believes he will recover",
+    "He is mocking the surgeon",
+    "Because wit is his element and he will not leave it: 'Ask for me tomorrow, and you shall find me a grave man' — the pun is his epitaph, self-written",
+    "He wants Romeo to laugh and forgive Tybalt"
+   ],
+   "answer": 2,
+   "explain": "The joke's courage is the character's completion: Mercutio dies as he lived, converting pain into wordplay — and the play is darker for every scene after his voice stops.",
+   "quote": "grave man. I am peppered, I warrant, for this world. A plague o’ both",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Romeo kill Tybalt after all his refusal?",
+   "choices": [
+    "The Prince orders him to fight",
+    "Tybalt attacks him from behind",
+    "Benvolio lends him a sword and urges him",
+    "Because Mercutio's death converts his new kinship back into the old economy: 'fire-eyed fury be my conduct now' — grief and guilt repeal the marriage's peace in a breath"
+   ],
+   "answer": 3,
+   "explain": "'O, I am fortune’s fool!' is his verdict on himself afterward: the man who would not fight has killed his wife's cousin within the hour of the wedding.",
+   "quote": "O, I am fortune’s fool!",
+   "anchor": "Act III, Scene I · A public Place",
+   "part": 13
+  },
+  {
+   "q": "Why does Juliet's opening speech call on night to come quickly — 'Gallop apace, you fiery-footed steeds'?",
+   "choices": [
+    "Because night is her wedding night: she invokes Phoebus's horses and night's curtain with a bride's impatience, not knowing the day has already made her a widow in effect",
+    "She fears her parents will discover the marriage",
+    "She wants to escape to Mantua",
+    "She is performing a ritual for Diana"
+   ],
+   "answer": 0,
+   "explain": "'Gallop apace, you fiery-footed steeds' — the speech is the play's most beautiful impatience, spoken over an abyss she cannot see.",
+   "quote": "Gallop apace, you fiery-footed steeds",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does the Nurse's garbled news — 'He's dead, he's dead!' — torture Juliet?",
+   "choices": [
+    "The Nurse is deliberately lying",
+    "Because the pronouns arrive before the names: Juliet hears Romeo dead, then Tybalt, then Romeo banished, in the order of her terrors rather than the Nurse's facts",
+    "Juliet mishears through the door",
+    "The Nurse has been drinking"
+   ],
+   "answer": 1,
+   "explain": "The confusion is a miniature of the play's communications: true news, fatally sequenced, does a lie's work for ten minutes.",
+   "quote": "Gallop apace, you fiery-footed steeds",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Juliet turn on Romeo with 'O serpent heart, hid with a flowering face!'?",
+   "choices": [
+    "She has always doubted Romeo",
+    "She is repeating her mother's words",
+    "For one moment she believes the Nurse's implication — that Romeo is a villain in an angel's shape — and the oxymorons of Act I return as accusations",
+    "She believes Romeo killed Paris"
+   ],
+   "answer": 2,
+   "explain": "'Beautiful tyrant, fiend angelical' — the speech is love arguing with evidence, and love wins within twenty lines.",
+   "quote": "Beautiful tyrant, fiend angelical,",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Juliet rebuke herself for that moment — 'O, what a beast was I to chide at him!'?",
+   "choices": [
+    "The Nurse corrects her with new facts",
+    "She fears Romeo will hear of it",
+    "She remembers the Friar's blessing",
+    "Because her loyalty reasserts itself as a principle: Romeo is her husband, and 'was ever book containing such vile matter so fairly bound?' gives way to the wife's verdict — he was not born to shame"
+   ],
+   "answer": 3,
+   "explain": "The self-rebuke is Juliet's honour code forming: she will defend Romeo against the world, including, shortly, against her parents.",
+   "quote": "O serpent heart, hid with a flowering face!",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Juliet send the Nurse to Romeo with her ring?",
+   "choices": [
+    "As a token that her love survives the news: the ring is a message that cannot be garbled — 'Give this ring to my true knight and bid him come to take his last farewell'",
+    "As payment for the rope ladder",
+    "To sell for Romeo's journey money",
+    "To return his wedding gift"
+   ],
+   "answer": 0,
+   "explain": "Objects speak clearly in this play when people cannot: the ring says what the Nurse's tongue mangled.",
+   "quote": "O serpent heart, hid with a flowering face!",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "What does the Nurse's curse — 'Shame come to Romeo!' — and Juliet's answer establish?",
+   "choices": [
+    "That the Nurse will betray Juliet to Capulet",
+    "The first crack in the Nurse's allegiance: she curses the husband, Juliet forbids it ('Blister'd be thy tongue'), and the household's loyalties begin their re-sorting toward the catastrophe",
+    "That Juliet no longer trusts the Nurse at all",
+    "That the Nurse is Tybalt's mother"
+   ],
+   "answer": 1,
+   "explain": "The rebuke is gentle and absolute — Juliet defends Romeo's honour as her own, because it now is.",
+   "quote": "Beautiful tyrant, fiend angelical,",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Juliet call Romeo's banishment worse than Tybalt's death — 'that one word banished hath slain ten thousand Tybalts'?",
+   "choices": [
+    "She hated Tybalt secretly",
+    "She believes banishment can be appealed",
+    "Because banishment is a living death she must survive daily: Tybalt's death grieves her once, Romeo's exile removes the person her life is now organised around",
+    "She is performing grief for the Nurse"
+   ],
+   "answer": 2,
+   "explain": "The arithmetic is a wife's, not a cousin's — the speech measures the feud's costs in the currency the marriage created.",
+   "quote": "Gallop apace, you fiery-footed steeds",
+   "anchor": "Act III, Scene II · A Room in Capulet’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Romeo call banishment a torture worse than death — 'There is no world without Verona walls'?",
+   "choices": [
+    "He fears Mantua's plague",
+    "He has never travelled before",
+    "He owes money in Mantua",
+    "Because his world has shrunk to one city and one person: exile from Verona is exile from Juliet, and purgatory, torture and hell are his synonyms for anywhere else"
+   ],
+   "answer": 3,
+   "explain": "'There is no world without Verona walls, but purgatory, torture, hell itself' — the geography of a lover who married yesterday.",
+   "quote": "But purgatory, torture, hell itself",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "Why does the Friar rebuke Romeo's tears as 'womanish' and his form as man's?",
+   "choices": [
+    "'Art thou a man? Thy form cries out thou art; thy tears are womanish' — the Friar's rough medicine is shame: Romeo's grief is 'a pack of sorrows' he is wallowing in instead of using his reason",
+    "The Friar believes men should never weep",
+    "Romeo has put on women's clothes",
+    "The Friar is angry at being disturbed"
+   ],
+   "answer": 0,
+   "explain": "The rebuke is period doctrine and bad psychology at once — and it works, which is the Friar's method throughout: he manages Romeo like weather.",
+   "quote": "Thy tears are womanish",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "What is the Friar's argument that Romeo should be grateful?",
+   "choices": [
+    "That Romeo is rich and young",
+    "A catalogue of mercies: Tybalt who would have killed him is dead by his hand, the Prince's death sentence is commuted to exile, Juliet lives and loves him — 'there art thou happy' repeated like a litany",
+    "That Rosaline still loves him",
+    "That the Prince has pardoned him fully"
+   ],
+   "answer": 1,
+   "explain": "The litany is a rhetorical siege: happiness itemised until despair looks like ingratitude — the Friar argues Romeo back to his feet.",
+   "quote": "Art thou a man? Thy form cries out thou art",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "Why does Romeo offer to stab himself when the Nurse knocks?",
+   "choices": [
+    "He hears the Prince's officers outside",
+    "He mistakes the knock for Capulet's",
+    "Because he believes Juliet must hate him — the hand that killed Tybalt has, he thinks, cut his name out of her love — and the Friar must physically stop the knife",
+    "He wants to frighten the Friar"
+   ],
+   "answer": 2,
+   "explain": "'Hold thy desperate hand' — the Friar's intervention here previews the tomb: Romeo's instinct in despair is always the shortest route, and only other people's vigilance delays it.",
+   "quote": "Art thou a man? Thy form cries out thou art",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "What plan does the Friar lay for Romeo at the scene's end?",
+   "choices": [
+    "Escape to France disguised as a friar",
+    "Hide in the Capulet vault until the feud cools",
+    "Challenge the Prince's sentence in court",
+    "Visit Juliet tonight, leave before the watch sets, live in Mantua until the marriage can be proclaimed and the Prince pardoned into blessing — a plan whose every step depends on time and letters"
+   ],
+   "answer": 3,
+   "explain": "The plan is reasonable, humane, and doomed by a quarantined friar and a servant's gossip — its reasonableness is what makes the ending unbearable.",
+   "quote": "But purgatory, torture, hell itself",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "Why does the Nurse's report — Juliet weeping, calling on Romeo and Tybalt by turns — move Romeo more than the Friar's arguments?",
+   "choices": [
+    "Because it gives his despair an object: Juliet suffers as he does, and her suffering, unlike his philosophy, requires him to live and go to her",
+    "The Nurse offers him money",
+    "The Nurse reveals Juliet is pregnant",
+    "The Nurse says Juliet has forgiven Tybalt's killer entirely"
+   ],
+   "answer": 0,
+   "explain": "The Friar argues Romeo into standing; the Nurse's news gives him somewhere to stand toward — the scene's two medicines in sequence.",
+   "quote": "Thy tears are womanish",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "Why does Romeo ask whether Juliet thinks him 'an old murderer'?",
+   "choices": [
+    "He is confessing to other murders",
+    "Because his self-image has collapsed into the act: he is, to himself, now only the man whose hand is 'bedaubed' with her cousin's blood — identity reduced to the worst thing he has done",
+    "The Friar has called him a murderer",
+    "He hopes to be tried and acquitted"
+   ],
+   "answer": 1,
+   "explain": "The question is the tragedy's psychology in one line: Romeo cannot imagine being seen whole by the person he loves, so he prepares to die of the part.",
+   "quote": "There is no world without Verona walls",
+   "anchor": "Act III, Scene III · Friar Lawrence’s cell",
+   "part": 15
+  },
+  {
+   "q": "Why does Capulet set Juliet's wedding to Paris for Thursday, days after Tybalt's death?",
+   "choices": [
+    "The Prince has ordered the match",
+    "Paris threatens to leave Verona",
+    "Because grief management, in his philosophy, is scheduling: a wedding will cure the household's sorrow, and Paris's suit, long delayed, can now be closed like an account",
+    "Lady Capulet demands it for her health"
+   ],
+   "answer": 2,
+   "explain": "'My lord, I would that Thursday were tomorrow' is Paris's eagerness; Capulet's haste — 'we will make a desperate tender of my child's love' — is a father's grief converted into arrangements.",
+   "quote": "My lord, I would that Thursday were tomorrow",
+   "anchor": "Act III, Scene IV · A Room in Capulet’s House",
+   "part": 16
+  },
+  {
+   "q": "What does 'Things have fall'n out, sir, so unluckily' acknowledge?",
+   "choices": [
+    "That the feast was poorly attended",
+    "That Romeo has escaped Verona",
+    "That the Prince has fined the house",
+    "Capulet's apology for the indecent timing: Tybalt's death makes festivity a scandal, and he knows it — the apology is made to Paris, not to his daughter or his dead nephew's memory"
+   ],
+   "answer": 3,
+   "explain": "The phrase is the scene's conscience in a subordinate clause: unluckily is doing the work of a whole moral vocabulary.",
+   "quote": "My lord, I would that Thursday were tomorrow",
+   "anchor": "Act III, Scene IV · A Room in Capulet’s House",
+   "part": 16
+  },
+  {
+   "q": "Why does Capulet say 'I think she will be ruled in all respects by me'?",
+   "choices": [
+    "Because he has never asked her: the consent he promised Paris in Act I ('my will to her consent is but a part') has been silently promoted to total government",
+    "Juliet has written him a letter of obedience",
+    "Lady Capulet has reported Juliet's consent",
+    "The Friar has instructed her to obey"
+   ],
+   "answer": 0,
+   "explain": "The sentence is the tragedy's domestic hinge: a father announces a daughter's consent he has not sought, for a wedding she cannot survive accepting.",
+   "quote": "My lord, I would that Thursday were tomorrow",
+   "anchor": "Act III, Scene IV · A Room in Capulet’s House",
+   "part": 16
+  },
+  {
+   "q": "Why is the scene set at night, with the household retiring?",
+   "choices": [
+    "Capulet cannot sleep for grief",
+    "Because the decision is made in the feud's new small hours: Tybalt is not yet buried, Juliet is weeping upstairs with her husband, and downstairs her marriage is sold — the simultaneity is the horror",
+    "Paris has arrived unexpectedly from Mantua",
+    "The servants are preparing a journey"
+   ],
+   "answer": 1,
+   "explain": "While the bride spends her wedding night, her father schedules her next wedding: the play's two plots share a roof and a clock.",
+   "quote": "My lord, I would that Thursday were tomorrow",
+   "anchor": "Act III, Scene IV · A Room in Capulet’s House",
+   "part": 16
+  },
+  {
+   "q": "Why does Lady Capulet promise to tell Juliet 'early next morning'?",
+   "choices": [
+    "She hopes to soften the news over breakfast",
+    "She wants to warn Juliet to flee",
+    "Because the news is her office: the mother who marketed Paris in Act III, Scene I must now deliver him as a command, and her briskness shows she expects no difficulty",
+    "She disagrees with the match and delays it"
+   ],
+   "answer": 2,
+   "explain": "'And bid her, mark you me, on Wednesday next' — the wedding is even moved in the telling; dates in this house are whatever authority says they are.",
+   "quote": "My lord, I would that Thursday were tomorrow",
+   "anchor": "Act III, Scene IV · A Room in Capulet’s House",
+   "part": 16
+  },
+  {
+   "q": "What does Paris's courtesy — he will not press his suit in a time of grief — accomplish?",
+   "choices": [
+    "It reveals his secret love for another",
+    "It is a coded refusal of the match",
+    "It hides his knowledge of Romeo",
+    "It keeps him blameless in the scene: the Count is a gentleman doing what the father urges, which makes the coming catastrophe a tragedy of systems, not of Paris's villainy"
+   ],
+   "answer": 3,
+   "explain": "Paris will die at the tomb still courteous and still uninformed — the play's most innocent casualty is created in this scene's politeness.",
+   "quote": "My lord, I would that Thursday were tomorrow",
+   "anchor": "Act III, Scene IV · A Room in Capulet’s House",
+   "part": 16
+  },
+  {
+   "q": "Why do the lovers argue about whether the bird is the nightingale or the lark?",
+   "choices": [
+    "Because the lark means morning, parting and death ('the lark, the herald of the morn'), while the nightingale would let Romeo stay — they are negotiating with reality through ornithology",
+    "They are both keen naturalists",
+    "The birds are omens in a family ritual",
+    "Juliet is testing Romeo's hearing"
+   ],
+   "answer": 0,
+   "explain": "'It was the nightingale, and not the lark' is Juliet's wish; Romeo's surrender to the lark is his acceptance that staying is dying.",
+   "quote": "It was the nightingale, and not the lark",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "What does Romeo's 'More light and light; more dark and dark our woes' summarise?",
+   "choices": [
+    "The torches in the gallery are failing",
+    "The scene's physics: every increment of dawn increases their danger and their grief in equal measure — light itself has become the enemy the feud appointed",
+    "Romeo's eyesight is weakening",
+    "A storm is gathering over Verona"
+   ],
+   "answer": 1,
+   "explain": "'More light and light, more dark and dark our woes' — the chiasmus is the whole tragedy in nine words.",
+   "quote": "More light and light, more dark and dark our woes.",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why does Juliet, who argued for the nightingale, suddenly urge Romeo to go?",
+   "choices": [
+    "She hears her father approaching",
+    "She has tired of his company",
+    "Because love reverses her: when he offers to stay and die ('I have more care to stay than will to go'), her fear for him outvotes her desire — she sees the lark because she must",
+    "The Nurse signals from below"
+   ],
+   "answer": 2,
+   "explain": "The reversal is her maturity arriving in real time: the girl who summoned night now dismisses her husband into exile to keep him alive.",
+   "quote": "Wilt thou be gone? It is not yet near day",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why does Lady Capulet's announcement of the Paris wedding land as it does?",
+   "choices": [
+    "Lady Capulet suspects the truth and is testing her",
+    "Juliet hopes her mother will relent",
+    "Juliet is planning to elope that day",
+    "Because Juliet must receive it as a dutiful daughter while her husband's rope ladder still hangs outside: 'I will not marry yet, and when I do, I swear it shall be Romeo' — a truth phrased as a refusal"
+   ],
+   "answer": 3,
+   "explain": "Her double-edged answers — 'he shall not make me there a joyful bride' — are the disguise plot's domestic version: honesty in a syntax her mother cannot parse.",
+   "quote": "Wilt thou be gone? It is not yet near day",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why does Capulet's rage at Juliet's refusal exceed all his previous feeling?",
+   "choices": [
+    "Because refusal, from a daughter he counts as his property's gratitude, reads as treason: 'I tell thee what: get thee to church o' Thursday, or never after look me in the face'",
+    "He has bet money on the wedding",
+    "He fears Paris's family will declare war",
+    "He believes Juliet loves Tybalt's killer"
+   ],
+   "answer": 0,
+   "explain": "The speech's violence — she is a 'baggage,' a 'tallow-face,' a curse he would give to a beggar — is the feud's domestic form: what the houses do in streets, the father does in a bedroom.",
+   "quote": "Wilt thou be gone? It is not yet near day",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why does the Nurse advise Juliet to marry Paris?",
+   "choices": [
+    "Capulet has bribed her with a pension",
+    "Because her calculus is survival: Romeo is banished and, she argues, as good as dead; Paris is present, handsome and legal — 'I think it best you married with the County'",
+    "She has always preferred Paris",
+    "She believes Romeo has died in Mantua"
+   ],
+   "answer": 1,
+   "explain": "The advice is worldly, kind in intent, and the end of Juliet's childhood: 'Ancient damnation!' is the pupil's verdict on her second mother.",
+   "quote": "It was the nightingale, and not the lark",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "What does Juliet's decision — to go to the Friar and, failing remedy, die — set in motion?",
+   "choices": [
+    "Her plan to flee to Mantua alone",
+    "Her confession to her father",
+    "The potion plot: her resolve ('If all else fail, myself have power to die') converts the Friar's cell from a refuge into an armoury",
+    "Her appeal to the Prince"
+   ],
+   "answer": 2,
+   "explain": "She exits the scene an orphan by her own declaration — mother, father and nurse all resigned in an hour — and walks to the Friar as her last relation.",
+   "quote": "More light and light, more dark and dark our woes.",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why does Capulet compare Juliet to a ship in a storm — 'my bark' — as he rages?",
+   "choices": [
+    "He was once a sailor",
+    "He is quoting Paris's letter",
+    "He believes Juliet plans to sail away",
+    "Because she is his vessel and cargo in his own metaphor: the father's property-language betrays the economics under his love, which is why her refusal reads to him as mutiny"
+   ],
+   "answer": 3,
+   "explain": "The metaphor is the scene's confession: a daughter who is a ship cannot be a person who refuses, and the storm he describes is himself.",
+   "quote": "It was the nightingale, and not the lark",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why is Romeo's descent by the ladder staged as a farewell of foreboding — 'O God, I have an ill-divining soul'?",
+   "choices": [
+    "Because Juliet sees him, below, 'as one dead in the bottom of a tomb': the lovers' parting is lit by the ending, and both of them feel the draught of it",
+    "Juliet is ill with fever",
+    "Romeo has told her of his dream",
+    "The Friar has warned them by letter"
+   ],
+   "answer": 0,
+   "explain": "'Methinks I see thee, now thou art so low, as one dead in the bottom of a tomb' — the image is exact, and she will next see him precisely there.",
+   "quote": "Wilt thou be gone? It is not yet near day",
+   "anchor": "Act III, Scene V · An open Gallery to Juliet’s Chamber, overlooking the Garden",
+   "part": 17
+  },
+  {
+   "q": "Why does Juliet threaten to kill herself in the Friar's cell?",
+   "choices": [
+    "She hopes to frighten Paris into withdrawing",
+    "Because the alternative — marriage to Paris while Romeo lives her husband — is, to her, a sin worse than death: 'Rather than marry County Paris, thou canst bid me lurk where serpents are'",
+    "She is testing the Friar's loyalty",
+    "She has been ordered by Romeo"
+   ],
+   "answer": 1,
+   "explain": "The knife is her credential: the Friar's desperate remedy is offered to a girl whose desperation is not rhetorical.",
+   "quote": "Take thou this vial, being then in bed",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "What does 'Hold, daughter: I do spy a kind of hope' tell us about the Friar's plan?",
+   "choices": [
+    "He has used the potion many times",
+    "He is confident it cannot fail",
+    "That even he calls it a kind of hope — a desperate, wily enterprise requiring 'strength of resolution' — the plan is born admitted to be a gamble",
+    "He plans to blame the Nurse if it miscarries"
+   ],
+   "answer": 2,
+   "explain": "'Hold, daughter. I do spy a kind of hope' — the qualification is the Friar's honesty: he offers odds, not certainty, to a girl who accepts them instantly.",
+   "quote": "Hold, daughter. I do spy a kind of hope,",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "How does the potion work, as the Friar describes it?",
+   "choices": [
+    "It kills her truly and the Friar will revive her by prayer",
+    "It makes her invisible for two days",
+    "It sends her soul to Mantua in a dream",
+    "A distilled liquor that stops pulse and breath for two and forty hours, laying her in 'borrow'd likeness of shrunk death,' after which she wakes as from a pleasant sleep in the family vault"
+   ],
+   "answer": 3,
+   "explain": "'Take thou this vial, being then in bed' — the pharmacology is precise because the timing is everything: forty-two hours is the tragedy's fuse.",
+   "quote": "Take thou this vial, being then in bed",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "Why must Romeo be told by letter, and what does the Friar promise to send?",
+   "choices": [
+    "Because Romeo, in Mantua, will hear of Juliet's 'death' from Verona's gossip before any messenger if the letter fails — the letter is the plan's single thread, entrusted to Friar John",
+    "Letters are faster than messengers in Italy",
+    "Romeo cannot return to Verona openly",
+    "The Nurse has refused to carry messages"
+   ],
+   "answer": 0,
+   "explain": "The audience is told the mechanism plainly so that we can watch it break: a plague quarantine in Act V will stop this letter, and nothing else stands between the plan and the tomb.",
+   "quote": "Hold, daughter. I do spy a kind of hope,",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "Why does Juliet accept the plan without a single question about its risks?",
+   "choices": [
+    "She does not understand the plan",
+    "Because her alternative is a bigamous altar on Thursday: a girl who has already chosen death over that marriage hears 'two and forty hours' of counterfeit death as a reprieve, not a risk",
+    "She trusts the Friar as God's voice absolutely",
+    "She hopes the potion will really kill her"
+   ],
+   "answer": 1,
+   "explain": "'Give me, give me! O, tell not me of fear!' — her courage is the plan's true active ingredient.",
+   "quote": "Take thou this vial, being then in bed",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "What does Paris's presence in the cell, courting Juliet before the Friar, add?",
+   "choices": [
+    "Paris suspects the Friar's secret",
+    "Paris is confessing his own sins",
+    "The obscenity of the timetable made visible: the bridegroom rehearses his love to a girl who is already a wife, while the priest who married her must bless the rehearsal",
+    "Juliet hopes Paris will relent"
+   ],
+   "answer": 2,
+   "explain": "Juliet's fencing with Paris — 'I will confess to you I love him' (meaning Romeo) — is her double-syntax perfected: every answer true, every answer misheard.",
+   "quote": "Hold, daughter. I do spy a kind of hope,",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "Why does Juliet list the horrors she would rather endure — leaping from battlements, walking in thievish ways, lurk where serpents are?",
+   "choices": [
+    "She is reciting a penance the Friar assigned",
+    "She hopes to be locked up for madness",
+    "She is describing Mantua's roads",
+    "To prove her resolution's depth to the Friar and to herself: the catalogue is a vow, itemising fears so that the potion's terrors can be measured against them and found smaller"
+   ],
+   "answer": 3,
+   "explain": "The list returns in her chamber soliloquy as the potion's side-effects of the imagination — she has pre-paid her fear in this scene.",
+   "quote": "Take thou this vial, being then in bed",
+   "anchor": "Act IV, Scene I · Friar Lawrence’s Cell",
+   "part": 18
+  },
+  {
+   "q": "Why does Juliet's false repentance work so completely on Capulet?",
+   "choices": [
+    "Because it tells him his world is restored: the disobedient daughter kneels, begs pardon, and promises to be 'ruled by him' — he hears submission because it is the only language he values",
+    "The Friar has drugged Capulet's wine",
+    "Lady Capulet has rehearsed her in secret",
+    "Capulet suspects nothing because Paris vouches for her"
+   ],
+   "answer": 0,
+   "explain": "'My heart is wondrous light since this same wayward girl is so reclaimed' belongs to the next breath of his joy — the father's relief is the plan's camouflage.",
+   "quote": "Against tomorrow. My heart is wondrous light",
+   "anchor": "Act IV, Scene II · Hall in Capulet’s House",
+   "part": 19
+  },
+  {
+   "q": "Why does Capulet move the wedding from Thursday to Wednesday?",
+   "choices": [
+    "Paris has demanded the change",
+    "Joy makes him reckless: with Juliet 'reclaimed,' a day's delay seems a waste, and he will 'hazard' the haste — compressing the Friar's forty-two hours against the tomb's schedule by his own hand",
+    "The Friar has advised speed",
+    "The Thursday feast supplies have spoiled"
+   ],
+   "answer": 1,
+   "explain": "The change is the tragedy's quietest disaster: no villain orders it, only a happy father, and it steals a day from the potion's margin.",
+   "quote": "Against tomorrow. My heart is wondrous light",
+   "anchor": "Act IV, Scene II · Hall in Capulet’s House",
+   "part": 19
+  },
+  {
+   "q": "What does Juliet ask the Nurse in this scene — help choosing clothes — and why?",
+   "choices": [
+    "She wants to look her best for Paris in earnest",
+    "She hopes the Nurse will find the vial and stop her",
+    "To dismiss her for the night under cover of the ordinary: the wedding preparations give Juliet the excuse to be alone with the vial, and the Nurse's obedience completes her unwitting service",
+    "She is repaying the Nurse's kindness"
+   ],
+   "answer": 2,
+   "explain": "The request is the last use she makes of her childhood's machinery: finery for a bride, privacy for a suicide's rehearsal.",
+   "quote": "Against tomorrow. My heart is wondrous light",
+   "anchor": "Act IV, Scene II · Hall in Capulet’s House",
+   "part": 19
+  },
+  {
+   "q": "Why does Capulet call himself 'a desperate tender' — no; why does he take over the wedding preparations personally?",
+   "choices": [
+    "The servants have all resigned",
+    "He distrusts the Nurse's taste",
+    "He is saving money on the feast",
+    "Because his joy is managerial: he will not sleep, he will fetch the things himself, 'my heart is wondrous light' — the household's master becomes its errand boy in his delight"
+   ],
+   "answer": 3,
+   "explain": "The bustling is dramatic irony at full pressure: the father prepares a feast whose centrepiece will be his daughter's corpse, as he thinks.",
+   "quote": "Against tomorrow. My heart is wondrous light",
+   "anchor": "Act IV, Scene II · Hall in Capulet’s House",
+   "part": 19
+  },
+  {
+   "q": "Why does Juliet kneel — what does the gesture cost her?",
+   "choices": [
+    "Everything she has: the posture of obedience from a girl who is deceiving him utterly is her tragedy's loneliest moment — she wins her freedom to die by performing the submission she refused to live",
+    "She hopes he will relent about Paris",
+    "She is genuinely reconciled to the marriage",
+    "She fears he will strike her"
+   ],
+   "answer": 0,
+   "explain": "The kneeling is a lie told with the body, and the play makes us feel its price: she will never speak to her father honestly again.",
+   "quote": "Against tomorrow. My heart is wondrous light",
+   "anchor": "Act IV, Scene II · Hall in Capulet’s House",
+   "part": 19
+  },
+  {
+   "q": "What does this scene do to the audience's feeling about Capulet?",
+   "choices": [
+    "It proves he knew of Romeo all along",
+    "It humanises him at the worst moment: his joy is real, his love is real in its dialect, and we are made to watch a father celebrate the eve of his daughter's funeral believing it is her wedding",
+    "It shows him planning a second feast for the Prince",
+    "It reveals his plan to disinherit Juliet"
+   ],
+   "answer": 1,
+   "explain": "The comedy of the bustle is the tragedy's method: Capulet is never more likeable than when he is unknowingly preparing the catastrophe.",
+   "quote": "Against tomorrow. My heart is wondrous light",
+   "anchor": "Act IV, Scene II · Hall in Capulet’s House",
+   "part": 19
+  },
+  {
+   "q": "Why does Juliet imagine the Friar might have given her real poison — 'What if it be a poison?'",
+   "choices": [
+    "The Nurse has warned her about the Friar",
+    "She has tasted poison in the vial",
+    "Because her trust has been educated by betrayal: the Friar might fear dishonour for marrying her to Romeo and choose her death as his alibi — she audits even her last friend before she drinks",
+    "She hopes it is poison after all"
+   ],
+   "answer": 2,
+   "explain": "'What if it be a poison, which the Friar subtly hath minister’d to have me dead?' The suspicion is dismissed — his holiness acquits him — but it has been thought.",
+   "quote": "What if it be a poison, which the Friar",
+   "anchor": "Act IV, Scene III · Juliet’s Chamber",
+   "part": 20
+  },
+  {
+   "q": "What fears does Juliet enumerate before drinking?",
+   "choices": [
+    "That the potion will taste bitter",
+    "That Paris will find her gone",
+    "That Romeo will not love her afterwards",
+    "That she will wake too early in the vault, among Tybalt's fresh corpse and her ancestors' bones, and go mad with terror — smelling, hearing, and finally dashing out her brains with a kinsman's bone"
+   ],
+   "answer": 3,
+   "explain": "'O look, methinks I see my cousin’s ghost seeking out Romeo' — her imagination performs the vault scene in advance, in more detail than the play will dare to stage.",
+   "quote": "O look, methinks I see my cousin’s ghost",
+   "anchor": "Act IV, Scene III · Juliet’s Chamber",
+   "part": 20
+  },
+  {
+   "q": "Why is Tybalt's ghost the climax of her fears?",
+   "choices": [
+    "Because her guilt has a face: Tybalt died for her marriage, and in the vault his 'ghost seeking out Romeo' would make her the war's prize fought over by the dead",
+    "She loved Tybalt more than Romeo",
+    "Tybalt's ghost has appeared before",
+    "She believes Tybalt will forgive her"
+   ],
+   "answer": 0,
+   "explain": "The vision fuses the feud and the potion: even her counterfeit death cannot escape the feud's accounting.",
+   "quote": "O look, methinks I see my cousin’s ghost",
+   "anchor": "Act IV, Scene III · Juliet’s Chamber",
+   "part": 20
+  },
+  {
+   "q": "Why does she drink to Romeo — 'Romeo, Romeo, Romeo! Here's drink. I drink to thee'?",
+   "choices": [
+    "She believes Romeo can hear her",
+    "Because the act needs a dedication: the potion is her wedding cup inverted, and she drinks it as a toast to the husband it is meant to restore",
+    "The Friar instructed her to toast",
+    "She is practising for the wedding feast"
+   ],
+   "answer": 1,
+   "explain": "The toast is the scene's signature: a bride drinking alone, to an absent bridegroom, a cup that will lay her in a tomb dressed as a bride.",
+   "quote": "O look, methinks I see my cousin’s ghost",
+   "anchor": "Act IV, Scene III · Juliet’s Chamber",
+   "part": 20
+  },
+  {
+   "q": "Why does Juliet lay her dagger beside her before drinking?",
+   "choices": [
+    "To frighten the Nurse away",
+    "As part of the Friar's instructions",
+    "As her insurance: if the potion fails, the dagger will keep her from Paris — 'this shall forbid it' — she goes to sleep armed against waking a bride",
+    "To signal Romeo where she lies"
+   ],
+   "answer": 2,
+   "explain": "The dagger on the bed is the tomb scene's furniture arriving early: the same weapon, kept in reserve, will be her last resort in fact.",
+   "quote": "What if it be a poison, which the Friar",
+   "anchor": "Act IV, Scene III · Juliet’s Chamber",
+   "part": 20
+  },
+  {
+   "q": "What does the soliloquy's structure — a series of 'what ifs' answered one by one — reveal?",
+   "choices": [
+    "That she has rehearsed the speech with the Friar",
+    "That she expects the Nurse to overhear",
+    "That she is delaying until dawn",
+    "That Juliet's courage is not the absence of fear but its itemised defeat: she is the play's most rigorous thinker under pressure, at thirteen, alone, at midnight"
+   ],
+   "answer": 3,
+   "explain": "Each 'what if' is a door she closes; the drinking, when it comes, is the most considered act in the play.",
+   "quote": "What if it be a poison, which the Friar",
+   "anchor": "Act IV, Scene III · Juliet’s Chamber",
+   "part": 20
+  },
+  {
+   "q": "Why does Capulet bustle among the servants with keys and spices at 3 a.m.?",
+   "choices": [
+    "Because the wedding morning has swallowed the night: 'Hold, take these keys and fetch more spices, Nurse' — the father's joy is expressed as logistics, and he will not sleep on his daughter's day",
+    "He cannot sleep for grief over Tybalt",
+    "He is preparing to flee Verona",
+    "The servants have threatened to strike"
+   ],
+   "answer": 0,
+   "explain": "'Hold, take these keys and fetch more spices, Nurse' — the keys of the house pass hand to hand while its daughter lies drugged upstairs.",
+   "quote": "Hold, take these keys and fetch more spices, Nurse.",
+   "anchor": "Act IV, Scene IV · Hall in Capulet’s House",
+   "part": 21
+  },
+  {
+   "q": "What does the Nurse's errand — 'Go, wake Juliet, and get her to church' in substance — set ticking?",
+   "choices": [
+    "Juliet's escape through the kitchens",
+    "The discovery: every bustle in the scene is a fuse burning toward the chamber door, and the audience, who know what the waking will find, watch the preparations as a countdown",
+    "Paris's arrival at the gate",
+    "The Friar's confession"
+   ],
+   "answer": 1,
+   "explain": "The scene is pure dramatic irony, timed like a farce and weighted like a funeral.",
+   "quote": "Hold, take these keys and fetch more spices, Nurse.",
+   "anchor": "Act IV, Scene IV · Hall in Capulet’s House",
+   "part": 21
+  },
+  {
+   "q": "Why does Capulet call the morning 'the second cock' and hurry the baker and the musicians?",
+   "choices": [
+    "He hopes to finish before the Prince wakes",
+    "He fears Paris will change his mind",
+    "Because festivity in his house is a military operation with a timetable: Paris is already coming with music, and the bridegroom must find a bride ready and a feast smoking",
+    "He is racing another family's wedding"
+   ],
+   "answer": 2,
+   "explain": "The haste that moved the wedding to Wednesday now fills its dawn: Capulet's energy is the tragedy's metronome.",
+   "quote": "Hold, take these keys and fetch more spices, Nurse.",
+   "anchor": "Act IV, Scene IV · Hall in Capulet’s House",
+   "part": 21
+  },
+  {
+   "q": "Why is this scene's comedy — currants, dates, quibbles about logs — not a relief?",
+   "choices": [
+    "The servants know about the potion",
+    "The comedy was added by another playwright",
+    "Capulet is secretly weeping throughout",
+    "Because it is the same household machine that produced the tragedy, running at full speed toward the discovery: the laughter is the sound of the trap being set by its victims"
+   ],
+   "answer": 3,
+   "explain": "Shakespeare's cruellest timing: the play's most ordinary scene is placed where it will hurt most, between the vial and the finding.",
+   "quote": "Hold, take these keys and fetch more spices, Nurse.",
+   "anchor": "Act IV, Scene IV · Hall in Capulet’s House",
+   "part": 21
+  },
+  {
+   "q": "What does Paris's approach with music, heard at the scene's end, complete?",
+   "choices": [
+    "The wedding procession arriving to collect a bride who lies in counterfeit death: music, bridegroom and feast all present, the bride alone absent into the vault's rehearsal",
+    "The musicians' guild's inspection",
+    "The Prince's morning patrol",
+    "Mercutio's promised serenade"
+   ],
+   "answer": 0,
+   "explain": "'My lord, I would that Thursday were tomorrow' has become Wednesday's dawn — Paris's punctuality is the last gear in the machine.",
+   "quote": "Hold, take these keys and fetch more spices, Nurse.",
+   "anchor": "Act IV, Scene IV · Hall in Capulet’s House",
+   "part": 21
+  },
+  {
+   "q": "Why does Capulet send the Nurse twice — first for spices, then to wake Juliet?",
+   "choices": [
+    "The Nurse loses the key on the first errand",
+    "Because the scene needs the discovery delayed by exactly one errand: the mother's deputy goes up smiling with wedding clothes and comes down screaming — the interval is the audience's held breath",
+    "Juliet's door is locked from outside",
+    "Capulet forgets his first order"
+   ],
+   "answer": 1,
+   "explain": "Two errands, one staircase: the play's timing, elsewhere measured in days and hours, is here measured in a servant's footsteps.",
+   "quote": "Hold, take these keys and fetch more spices, Nurse.",
+   "anchor": "Act IV, Scene IV · Hall in Capulet’s House",
+   "part": 21
+  },
+  {
+   "q": "Why does the Nurse's discovery speech — 'O lamentable day!' — open with the day itself cursed?",
+   "choices": [
+    "She believes Juliet has eloped",
+    "She is performing grief for wages",
+    "Because her grief has no grammar yet: she curses the day, the hour, and herself for living to see it, before she can form the fact — Juliet is dead — into a sentence anyone can use",
+    "She has found the empty vial and understands"
+   ],
+   "answer": 2,
+   "explain": "'O lamentable day!' is the sound of the household's heart breaking in its servant's voice first — the Nurse found her, as she has found everything about Juliet first.",
+   "quote": "O lamentable day!",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "What does Capulet's 'Death lies on her like an untimely frost' confess?",
+   "choices": [
+    "That he suspects poison in the frost",
+    "That Juliet died of cold in the night",
+    "That he blames the Friar's herbs",
+    "That he reads his daughter's death as weather striking his finest crop: 'the sweetest flower of all the field' — his love, even in grief, speaks in the language of property and husbandry"
+   ],
+   "answer": 3,
+   "explain": "'Death lies on her like an untimely frost upon the sweetest flower of all the field' — the father's metaphor is beautiful and possessive at once, which is his whole character in a line.",
+   "quote": "Death lies on her like an untimely frost Upon the sweetest flower of all the field",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "Why does Lady Capulet cry 'my soul, and not my child'?",
+   "choices": [
+    "Because the grief has broken her formality at last: Juliet is not her offspring but her soul — the mother who marketed a marriage in Act I now prices her daughter above her own life",
+    "She is quoting the Nurse's phrase",
+    "She believes Juliet's soul has left a changeling",
+    "She is bargaining with Death"
+   ],
+   "answer": 0,
+   "explain": "'O child! O child! My soul, and not my child,' The cry is the scene's evidence that the Capulets' love was real — which is what makes their tyranny unforgivable and their punishment complete.",
+   "quote": "O child! O child! My soul, and not my child,",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "Why does the Friar rebuke the mourners — 'Peace, ho, for shame!' — though he knows she lives?",
+   "choices": [
+    "He believes she has really died",
+    "Because his plan requires the funeral to proceed convincingly, and because his doctrine is ready-made: she is in heaven, their tears are for joy misread — he must perform certainty he does not feel about a timetable he cannot control",
+    "He wants to punish the parents",
+    "He is following the Prince's orders"
+   ],
+   "answer": 1,
+   "explain": "The Friar's composure is the scene's coldest element: the one man who could end the grief must prolong it, and his sermon is his penance in advance.",
+   "quote": "O lamentable day!",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "What does Paris's grief — 'beguil'd, divorced, wrong'd, spited, slain' — establish?",
+   "choices": [
+    "That Paris knows about Romeo",
+    "That Paris suspects the Friar",
+    "That the Count's loss is genuine in its kind: he came for a bride and found a corpse, and his catalogue of injuries is a bridegroom's honour speaking its only dialect",
+    "That Paris will challenge Capulet"
+   ],
+   "answer": 2,
+   "explain": "Paris will carry flowers to the tomb in Act V and die defending them: this scene's formal grief is the seed of that sincere, fatal devotion.",
+   "quote": "Death lies on her like an untimely frost Upon the sweetest flower of all the field",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "Why do the musicians' comedy with Peter close the scene?",
+   "choices": [
+    "Peter hopes to be paid double",
+    "The musicians are Capulet spies",
+    "The scene was added for the groundlings only",
+    "Because life in the household goes on at its lowest level: the hired music, dismissed from a funeral, haggles over silver sounds — the play's grief is framed by the world's indifference, which is its realism"
+   ],
+   "answer": 3,
+   "explain": "The musicians' exit — 'then I will dry-beat you with an iron wit' — is the tragedy's shrug: Verona will eat, joke and play music over both graves.",
+   "quote": "O lamentable day!",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "Why does Capulet order the wedding feast converted to funeral meats — 'all things that we ordained festival turn from their office to black funeral'?",
+   "choices": [
+    "Because the household's machine cannot stop, only reverse: the same tables, bells and flowers are re-purposed in a sentence, as the feast's master becomes the funeral's",
+    "He cannot afford a second preparation",
+    "The church requires the same menu",
+    "He believes Juliet would have wished it"
+   ],
+   "answer": 0,
+   "explain": "The conversion is the scene's epitaph for the Capulet household: everything they make turns to its opposite in their hands.",
+   "quote": "Death lies on her like an untimely frost Upon the sweetest flower of all the field",
+   "anchor": "Act IV, Scene V · Juliet’s Chamber; Juliet on the bed",
+   "part": 22
+  },
+  {
+   "q": "Why does Romeo open with his dream — 'My dreams presage some joyful news at hand'?",
+   "choices": [
+    "He has received the Friar's letter at last",
+    "Because the play loves its crueltest irony fresh: Romeo dreamed Juliet found him dead and revived him with kisses into an emperor — the tomb scene, inverted, minutes before Balthasar arrives with the real news",
+    "He is recovering from an illness",
+    "He dreams the same dream nightly"
+   ],
+   "answer": 1,
+   "explain": "'If I may trust the flattering truth of sleep' — he trusts it for exactly the length of a speech.",
+   "quote": "Is it even so? Then I defy you, stars!",
+   "anchor": "Act V, Scene I · Mantua. A Street",
+   "part": 23
+  },
+  {
+   "q": "Why does Balthasar's news — he saw Juliet laid in the Capulet vault — carry no suspicion of error?",
+   "choices": [
+    "Balthasar is lying for money",
+    "Balthasar was drugged by the Friar",
+    "Because it is eyewitness and public: the funeral was Verona's spectacle, and Balthasar rode posthaste with what all Verona believes — the plan's publicity is its undoing",
+    "Balthasar mistakes another lady's funeral"
+   ],
+   "answer": 2,
+   "explain": "The Friar's design required Verona to believe Juliet dead; Verona believed, and told her husband — the deception worked on the one man it had to exclude.",
+   "quote": "Is it even so? Then I defy you, stars!",
+   "anchor": "Act V, Scene I · Mantua. A Street",
+   "part": 23
+  },
+  {
+   "q": "What does 'Then I defy you, stars!' actually resolve?",
+   "choices": [
+    "To challenge the Prince's astrologers",
+    "To return and fight Paris",
+    "To expose the Friar's plot",
+    "To stop being fortune's subject: Romeo will go to Verona, to the vault, and to death on his own decision — the defiance is a suicide's declaration of independence from the heavens that scripted him"
+   ],
+   "answer": 3,
+   "explain": "'Is it even so? Then I defy you, stars!' The line is the lovers' theology answered: if the stars wrote this, Romeo will write the ending himself.",
+   "quote": "Is it even so? Then I defy you, stars!",
+   "anchor": "Act V, Scene I · Mantua. A Street",
+   "part": 23
+  },
+  {
+   "q": "Why does Romeo remember the apothecary — and describe his poverty in such detail?",
+   "choices": [
+    "Because despair has a shopping list: the lean, ragged druggist of Mantua, whose shop is a museum of emptiness, is the one man whose need will sell what Mantua's law forbids on pain of death",
+    "He has bought medicine there before",
+    "The apothecary is Balthasar's father",
+    "He hopes the apothecary will refuse"
+   ],
+   "answer": 0,
+   "explain": "'O mischief, thou art swift to enter in the thoughts of desperate men' in spirit — the memory surfaces because the intention was already formed; the shop is found because it was sought.",
+   "quote": "Is it even so? Then I defy you, stars!",
+   "anchor": "Act V, Scene I · Mantua. A Street",
+   "part": 23
+  },
+  {
+   "q": "Why does the apothecary sell the poison though Mantua's law is death for selling it?",
+   "choices": [
+    "He believes Romeo is a physician",
+    "Because Romeo prices his poverty exactly: 'The world is not thy friend, nor the world's law' — forty ducats against a starving man's obedience, and the law loses",
+    "He is a Capulet agent",
+    "He does not know the vial is poison"
+   ],
+   "answer": 1,
+   "explain": "'My poverty, but not my will, consents' — the apothecary's distinction is the scene's moral bookkeeping: Romeo buys the sin and assigns himself the guilt.",
+   "quote": "Is it even so? Then I defy you, stars!",
+   "anchor": "Act V, Scene I · Mantua. A Street",
+   "part": 23
+  },
+  {
+   "q": "What does Romeo's address to the poison — 'Come, cordial and not poison, go with me' — reveal?",
+   "choices": [
+    "He believes the poison will cure his grief by sleep only",
+    "He has confused the poison with the Friar's potion",
+    "That to him death is now a medicine and a guide: the cordial will take him to Juliet's vault, and he drinks to it in advance as to a friend",
+    "He is testing the apothecary's honesty"
+   ],
+   "answer": 2,
+   "explain": "The inversion — poison as cordial — completes Romeo's defiance: the world's worst thing is his best hope, because it points at Juliet.",
+   "quote": "Is it even so? Then I defy you, stars!",
+   "anchor": "Act V, Scene I · Mantua. A Street",
+   "part": 23
+  },
+  {
+   "q": "Why could Friar John not deliver the letter to Romeo?",
+   "choices": [
+    "He lost the letter on the road",
+    "He was arrested by the Prince's men",
+    "He forgot the errand in Mantua",
+    "Because plague suspicion sealed the house where he stopped: the searchers of the town, suspecting infection, locked the doors and would not let him proceed to Mantua or even return the letter sooner"
+   ],
+   "answer": 3,
+   "explain": "'I could not send it,—here it is again' — the catastrophe's mechanism is a locked door and a public-health regulation.",
+   "quote": "I could not send it,—here it is again,—",
+   "anchor": "Act V, Scene II · Friar Lawrence’s Cell",
+   "part": 24
+  },
+  {
+   "q": "What does Friar Lawrence's 'Unhappy fortune!' recognise instantly?",
+   "choices": [
+    "That the failure is total: 'The letter was not nice, but full of charge, of dear import' — Romeo, uninformed, will have heard the false news raw, and the Friar can already see the tomb",
+    "That Friar John has betrayed him",
+    "That the Prince will discover the marriage",
+    "That Juliet will wake too late"
+   ],
+   "answer": 0,
+   "explain": "'Unhappy fortune! By my brotherhood, the letter was not nice, but full of charge' — 'nice' means trivial; the letter was the opposite, and it never moved.",
+   "quote": "Unhappy fortune! By my brotherhood, The letter was not nice, but full of charge",
+   "anchor": "Act V, Scene II · Friar Lawrence’s Cell",
+   "part": 24
+  },
+  {
+   "q": "Why does the Friar hurry to the vault himself?",
+   "choices": [
+    "To hide the evidence of the potion",
+    "Because Juliet wakes within three hours and must find a friend, not a tomb full of terrors: his presence is the plan's last salvageable piece, and he goes with a crowbar and a spade",
+    "To meet Romeo there by appointment",
+    "To confess everything to Capulet"
+   ],
+   "answer": 1,
+   "explain": "His errand is pastoral and desperate at once — he is going to catch a waking girl in a charnel house and persuade her to a nunnery before the world finds out.",
+   "quote": "Unhappy fortune! By my brotherhood, The letter was not nice, but full of charge",
+   "anchor": "Act V, Scene II · Friar Lawrence’s Cell",
+   "part": 24
+  },
+  {
+   "q": "Why does the Friar plan to hide Juliet in his sisterhood of nuns?",
+   "choices": [
+    "Juliet has always wanted to be a nun",
+    "The Prince has ordered her confinement",
+    "Because it is the only future his plan can still offer: Romeo, he assumes, is lost to despair or the law, and a convent is the one address where a twice-buried wife can live unclaimed",
+    "The convent is where the potion was made"
+   ],
+   "answer": 2,
+   "explain": "The plan's poverty is its pathos: the architect of a marriage is reduced to offering its widow a veil.",
+   "quote": "I could not send it,—here it is again,—",
+   "anchor": "Act V, Scene II · Friar Lawrence’s Cell",
+   "part": 24
+  },
+  {
+   "q": "What does this scene do to the audience's judgement of the Friar?",
+   "choices": [
+    "It proves he sent no letter at all",
+    "It shows him forging a second letter",
+    "It reveals his alliance with Paris",
+    "It acquits him of negligence and convicts him of design: the letter failed by plague, not by his carelessness — but the plan that made one letter carry two lives was his, and he knows it"
+   ],
+   "answer": 3,
+   "explain": "His horror is genuine and his responsibility undiminished — the play's most careful man is undone by the one contingency he could not have insured against, which is what makes it fortune and not fault.",
+   "quote": "Unhappy fortune! By my brotherhood, The letter was not nice, but full of charge",
+   "anchor": "Act V, Scene II · Friar Lawrence’s Cell",
+   "part": 24
+  },
+  {
+   "q": "Why is the scene so short — barely a page?",
+   "choices": [
+    "Because it is a single fact arriving: the letter is here, Romeo is uninformed, the clock has three hours — the play spends no more words than the disaster needs",
+    "The rest of the scene was lost",
+    "Friar John has only one speech in the play",
+    "The scene is an interval for scene-shifting"
+   ],
+   "answer": 0,
+   "explain": "Thirty lines carry the tragedy's whole mechanism; brevity here is the sound of a door locking.",
+   "quote": "I could not send it,—here it is again,—",
+   "anchor": "Act V, Scene II · Friar Lawrence’s Cell",
+   "part": 24
+  },
+  {
+   "q": "Why does Paris strew flowers and sweet water on Juliet's grave?",
+   "choices": [
+    "He hopes to win Capulet's gratitude",
+    "Because his devotion, denied the wedding, performs the funeral as its substitute rite: 'The obsequies that I for thee will keep nightly shall be to strew thy grave and weep'",
+    "He believes the ritual will revive her",
+    "He is following the Friar's instructions"
+   ],
+   "answer": 1,
+   "explain": "Paris's fidelity is real and entirely unrequited — he is mourning a bride who died fleeing marriage to him, and he will die at her tomb within the hour.",
+   "quote": "See what a scourge is laid upon your hate",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why does Romeo send Balthasar away with a letter and a threat?",
+   "choices": [
+    "Balthasar has demanded higher wages",
+    "Romeo believes Balthasar is a spy for the Prince",
+    "To be alone with his purpose: the letter to his father will explain, the threat (to tear Balthasar limb from limb if he spies) ensures the vault's privacy for a suicide, not a robbery",
+    "He wants Balthasar to fetch the Friar"
+   ],
+   "answer": 2,
+   "explain": "The cover story — retrieving a precious ring for his father — is the last fiction Romeo tells; the letter in Balthasar's hands is the first true document he has written.",
+   "quote": "See what a scourge is laid upon your hate",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why do Paris and Romeo fight at the tomb?",
+   "choices": [
+    "Paris has challenged Romeo for Juliet in advance",
+    "Romeo mistakes Paris for a watchman",
+    "Paris draws first blood",
+    "Because Paris reads Romeo as a Montague villain come to desecrate the corpse, and Romeo, begging to be let alone ('I beseech thee, youth, put not another sin upon my head'), is forced to kill the one man whose errand resembles his own"
+   ],
+   "answer": 3,
+   "explain": "The fight is the feud's last spasm, fought by two bridegrooms over a bride neither can have — and Romeo's courtesy to the corpse ('in faith, I will call thee brother') is the tragedy's final grace.",
+   "quote": "See what a scourge is laid upon your hate",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why does Romeo address Tybalt's corpse — 'Tybalt, liest thou there in thy bloody sheet?' — with an apology?",
+   "choices": [
+    "Because the vault has become a family gathering of his making: he asks Tybalt's pardon and offers him the only reparation left, the death of the man who killed him, by his own hand",
+    "He believes Tybalt's ghost is listening",
+    "He is performing for Paris's page",
+    "He wants the Friar to hear of it"
+   ],
+   "answer": 0,
+   "explain": "'Forgive me, cousin!' The apology completes Romeo's account with the feud: every debt in the vault is about to be settled in one currency.",
+   "quote": "Thus with a kiss I die",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "What does Romeo's last speech — ending 'Thus with a kiss I die' — make of the poison?",
+   "choices": [
+    "He believes the poison is the Friar's potion",
+    "A wedding rite inverted: he drinks to his love ('Here's to my love!'), marvels that death has left her beauty untouched, and dies kissing her as if the tomb were the bridal bed the feud forbade",
+    "He hopes to wake beside her in an hour",
+    "He is unaware the poison will work"
+   ],
+   "answer": 1,
+   "explain": "'Thus with a kiss I die' — the kiss that began the play in a sonnet ends it in a vault; the form is identical, the venue is the tragedy's whole argument.",
+   "quote": "Thus with a kiss I die",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why does Juliet, waking, refuse the Friar's offer of the nunnery?",
+   "choices": [
+    "She fears the nuns will betray her",
+    "She believes Romeo is only sleeping",
+    "Because her husband is dead beside her: 'What's here? A cup, closed in my true love's hand?' — her reasoning is instantaneous and final: 'I will kiss thy lips; haply some poison yet doth hang on them'",
+    "She wants to find Paris first"
+   ],
+   "answer": 2,
+   "explain": "The Friar flees the watch's noise; Juliet stays — the difference between the plan's author and its subject is measured in that exit.",
+   "quote": "To help me after? I will kiss thy lips.",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why does Juliet choose the dagger — 'O happy dagger! This is thy sheath'?",
+   "choices": [
+    "She finds the dagger in Tybalt's wound",
+    "The Friar has left it for her",
+    "She prefers steel as a Capulet tradition",
+    "Because Romeo's lips hold no poison left and the watch is at the door: the dagger is the fastest fidelity available, and she names it happy because it reunites her"
+   ],
+   "answer": 3,
+   "explain": "'O happy dagger' — in the game text the line runs 'Then I’ll be brief. O happy dagger' — her brevity is her courage: two lines from waking to dying, and both are decisions.",
+   "quote": "Yea, noise? Then I’ll be brief. O happy dagger.",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why does the Prince say 'See what a scourge is laid upon your hate'?",
+   "choices": [
+    "Because the punishment fits the feud with terrible symmetry: heaven found means to kill the houses' joys with love — their own children's love — and the scourge is self-administered",
+    "He is sentencing both fathers to death",
+    "He blames the Friar exclusively",
+    "He believes the plague has struck the houses"
+   ],
+   "answer": 0,
+   "explain": "'See what a scourge is laid upon your hate, that heaven finds means to kill your joys with love' — the Prince's verdict is the play's: the feud was punished by its opposite.",
+   "quote": "See what a scourge is laid upon your hate",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why do Capulet and Montague make peace by promising statues of pure gold?",
+   "choices": [
+    "The Prince fines them in statues",
+    "Because gold is the only language of value the houses share: each will raise the other's child in gold — 'As rich shall Romeo's by his lady's lie' — grief converted, at last, into expenditure on the right objects",
+    "The Friar sets the penance",
+    "The statues are wedding gifts redirected"
+   ],
+   "answer": 1,
+   "explain": "The golden statues are both reconciliation and indictment: the children are worth, to their parents, exactly what they cost — everything, too late.",
+   "quote": "See what a scourge is laid upon your hate",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  },
+  {
+   "q": "Why does the Prince's closing couplet — 'For never was a story of more woe' — assign the last word to woe rather than to the peace?",
+   "choices": [
+    "The Prince expects further fighting",
+    "The couplet was written for another play",
+    "Because the peace is real but purchased too dearly to celebrate: 'some shall be pardon'd, and some punished' — the Prince's summary keeps the account open even as the bodies are carried out",
+    "The peace is a trick by Montague"
+   ],
+   "answer": 2,
+   "explain": "'For never was a story of more woe than this of Juliet and her Romeo' — the Chorus's promised ending arrives, and the audience's two hours of patience are paid in full.",
+   "quote": "For never was a story of more woe Than this of Juliet and her Romeo",
+   "anchor": "Act V, Scene III · A churchyard; in it a Monument belonging to the Capulets",
+   "part": 25
+  }
+ ]
+}

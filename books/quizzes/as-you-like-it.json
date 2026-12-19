@@ -1,0 +1,2214 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A younger brother kept like a farm animal complains to an old servant.",
+  "1": "Two cousins watch a wrestling match; a duke asks dangerous questions.",
+  "2": "A duke's suspicion falls on his niece; two cousins plan an escape into Arden.",
+  "3": "The banished Duke finds sermons in stones and a wounded stag to weep for.",
+  "4": "Frederick discovers the flight, and suspicion hunts for a hostage.",
+  "5": "Adam warns Orlando of a plot to burn his lodgings, and gives him everything he has.",
+  "6": "The cousins arrive footsore; Orlando arrives starving; a shepherd sells his cottage.",
+  "7": "Amiens sings under the greenwood tree; Jaques asks for more, and for the verses' sting.",
+  "8": "Adam can go no further; Orlando leaves him under a tree and goes to find food by force.",
+  "9": "Seven ages of man at a forest feast; a desperate guest is fed; a fool is anatomised.",
+  "10": "Frederick gives Oliver a year to find his brother — or lose everything.",
+  "11": "Verses on trees, a lecture on time, and a 'youth' who offers to cure Orlando of love.",
+  "12": "Touchstone woos Audrey under a tree, with Jaques taking notes.",
+  "13": "Orlando is an hour late; Rosalind weeps for nothing, like Diana in the fountain.",
+  "14": "Silvius pleads; Phoebe scorns; Ganymede intervenes and is loved for it.",
+  "15": "The mock marriage: Celia officiates, Orlando kisses, and Rosalind faints at the mention of death — almost.",
+  "16": "A deer is killed; a song makes horns a badge of honour.",
+  "17": "Oliver arrives with a bloody napkin; Rosalind faints — and is scolded for it.",
+  "18": "Touchstone produces Audrey for inspection; a country parson is assessed and found sufficient.",
+  "19": "Phoebe's letter is read aloud; Ganymede promises everyone satisfaction tomorrow.",
+  "20": "Two pages sing of a lover and his lass, in the spring, between the acres of rye.",
+  "21": "Hymen descends; four couples are sorted; a duke is converted offstage; Jaques departs.",
+  "22": "Rosalind, still half in Ganymede's shoes, charges the audience to like the play as it has liked them."
+ },
+ "questions": [
+  {
+   "q": "Why does Orlando say his brother Oliver keeps him 'rustically at home'?",
+   "choices": [
+    "Oliver denies him the education and maintenance owed to a gentleman's son, keeping him untaught and treated like one of the farm's oxen",
+    "Orlando has been exiled by Duke Frederick",
+    "Orlando prefers farm life and complains in jest",
+    "Oliver is saving money for Orlando's wedding"
+   ],
+   "answer": 0,
+   "explain": "'For my part, he keeps me rustically at home' — the grievance is precise: not poverty, but the withholding of his rank's due.",
+   "quote": "For my part, he keeps me rustically at home, or, to speak more",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "What does Sir Rowland's will actually leave Orlando?",
+   "choices": [
+    "Half the estate, divided equally",
+    "A thousand crowns and a charge on Oliver to educate him well — the small legacy is why Orlando depends on the brother who hates him",
+    "A sword and a horse only",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "explain": "The will's inadequacy is the plot's seed: Orlando's worth must make its own fortune, in the wrestling ring and the forest.",
+   "quote": "For my part, he keeps me rustically at home, or, to speak more",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "Why does Oliver provoke Orlando with 'Know you before whom, sir?'",
+   "choices": [
+    "He does not recognise Orlando after his travels",
+    "He is testing Orlando's memory of etiquette",
+    "To assert the first-born's precedence — 'the courtesy of nations allows you my better' — rank in place of love, from the brother who owes him both",
+    "He believes Orlando has insulted a guest"
+   ],
+   "answer": 2,
+   "explain": "'The courtesy of nations allows you my better in that you are the first-born' — primogeniture as a weapon between brothers.",
+   "quote": "The courtesy of nations allows you my better in that you are the",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "Why does Adam intervene in the brothers' quarrel?",
+   "choices": [
+    "Oliver pays him to take his side",
+    "Adam hopes to inherit the estate",
+    "Adam is Orlando's secret father",
+    "The old servant, who served their father, cannot watch Sir Rowland's sons come to blows; his loyalty is to the dead master's house, not to either heir"
+   ],
+   "answer": 3,
+   "explain": "Adam's intervention establishes him as the household's surviving conscience — the man who will give Orlando his life's savings in Act II.",
+   "quote": "Know you before whom, sir?",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "Why does Oliver resolve to have Orlando beaten by the wrestler Charles?",
+   "choices": [
+    "He hates Orlando's virtue and popularity — 'I hope I shall see an end of him' — and the wrestling match offers a deniable way to be rid of him",
+    "Orlando has challenged Oliver to wrestle",
+    "Charles has demanded the match",
+    "Duke Frederick has ordered the contest"
+   ],
+   "answer": 0,
+   "explain": "Oliver's soliloquy is candid envy: his brother is 'gentle, never schooled and yet learned, full of noble device' — everything Oliver is not.",
+   "quote": "Know you before whom, sir?",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "What does Oliver tell Charles about Orlando to ensure the violence?",
+   "choices": [
+    "That Orlando is a professional wrestler in disguise",
+    "That Orlando is a desperate, ungrateful villain who plots against his brother — a slander designed to remove Charles's scruples about hurting him",
+    "That Orlando insulted the Duke",
+    "That Orlando cannot feel pain"
+   ],
+   "answer": 1,
+   "explain": "The lie is the court's disease in miniature: a reputation poisoned in private, to be acted on in public.",
+   "quote": "Know you before whom, sir?",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "Why is Adam's age and service important to the scene's moral accounting?",
+   "choices": [
+    "Adam is the estate's legal owner",
+    "Adam knows a secret about the will",
+    "He has served since he was seventeen and saved five hundred crowns; his fidelity, set against Oliver's ingratitude, is the old order judging the new",
+    "Adam was Sir Rowland's brother"
+   ],
+   "answer": 2,
+   "explain": "When Adam later offers Orlando his savings and his service 'unto death,' the offer has been earned by this scene's portrait.",
+   "quote": "Know you before whom, sir?",
+   "anchor": "Act I, Scene I · An Orchard near Oliver’s house",
+   "part": 0
+  },
+  {
+   "q": "Why does Rosalind propose 'falling in love' as a sport?",
+   "choices": [
+    "She has already chosen Orlando as a husband",
+    "Celia has dared her to marry within a month",
+    "She wants to spite Duke Frederick",
+    "Banished-fathered and kept at a usurper's court, she is devising distractions — love itself is proposed as a game to be played 'in sport' and come off with a pure blush, which is exactly what will not happen"
+   ],
+   "answer": 3,
+   "explain": "'What think you of falling in love?' — the jest is the plot's prophecy: both cousins will fall in earnest before the forest lets them go.",
+   "quote": "what think you of falling in love?",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why is Rosalind's father, Duke Senior, banished while his daughter remains at court?",
+   "choices": [
+    "Frederick usurped his brother's dukedom but kept Rosalind because Celia loves her inseparably — the usurper's mercy is his daughter's attachment",
+    "Rosalind has sworn loyalty to Frederick",
+    "Duke Senior sent her as a hostage",
+    "The people demanded she stay"
+   ],
+   "answer": 0,
+   "explain": "The arrangement is the court's wound: a daughter kept as a companion is a hostage with better clothes, as Frederick will shortly prove.",
+   "quote": "Unless you could teach me to forget a banished father,",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Le Beau warn Orlando, in effect, about the wrestling's danger?",
+   "choices": [
+    "Charles has bribed Le Beau to frighten Orlando",
+    "Three brothers have already been broken by Charles today; Le Beau's courtly hints — the Duke would rather Orlando desisted — are a kindness the match's stakes require",
+    "The Duke has forbidden the match",
+    "Orlando is not entered in the lists"
+   ],
+   "answer": 1,
+   "explain": "Orlando's refusal to withdraw — he comes 'but in' to try his youth against the professional — is his character in one decision.",
+   "quote": "Wear this for me—one out of suits with Fortune,",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Orlando's victory over Charles matter beyond sport?",
+   "choices": [
+    "It wins Orlando a knighthood at once",
+    "It proves Charles was ill",
+    "A nobody younger brother throws the Duke's champion before the whole court: worth announces itself where birth had hidden it, and Rosalind sees it happen",
+    "It fulfils a prophecy of Touchstone's"
+   ],
+   "answer": 2,
+   "explain": "The throw is the play's thesis in action — nature over fortune — performed before the two audiences who matter: the Duke and Rosalind.",
+   "quote": "Wear this for me—one out of suits with Fortune,",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Rosalind give Orlando her chain?",
+   "choices": [
+    "She is paying him for the entertainment",
+    "The chain is the match's official prize",
+    "She mistakes him for her cousin's friend",
+    "Love at first sight, given a courteous form: 'Wear this for me, one out of suits with Fortune' — the gift is a pledge disguised as consolation for a fellow sufferer"
+   ],
+   "answer": 3,
+   "explain": "'Wear this for me—one out of suits with Fortune' — she names their kinship in misfortune as she falls in love.",
+   "quote": "Wear this for me—one out of suits with Fortune,",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Frederick's mood change when he learns Orlando's father's name?",
+   "choices": [
+    "Sir Rowland was his enemy; the son's glory curdles, in the usurper's eyes, into inherited treason — 'I would thou hadst been son to some man else'",
+    "Sir Rowland owed the Duke money",
+    "Orlando's victory was against the rules",
+    "Frederick had bet on Charles"
+   ],
+   "answer": 0,
+   "explain": "The moment teaches Orlando the court's law: merit is read through lineage, and his lineage is proscribed.",
+   "quote": "Wear this for me—one out of suits with Fortune,",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Celia say she loves Rosalind 'as her own soul' matter here?",
+   "choices": [
+    "Celia is engaged to Orlando's brother",
+    "Because Frederick's coldness to Orlando foreshadows his coldness to Rosalind; Celia's devotion is being positioned as the answer to both",
+    "Celia plans to leave court that night",
+    "Celia dislikes her father's court"
+   ],
+   "answer": 1,
+   "explain": "The cousins' bond is the play's fixed point: when Frederick strikes at Rosalind, Celia will choose exile with her over a throne without her.",
+   "quote": "I will render thee again in affection",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "What does Touchstone's exchange with the ladies about the wrestling establish?",
+   "choices": [
+    "That Touchstone is Charles's trainer",
+    "That fools are banned from matches",
+    "That the fool's commentary will puncture every solemnity the court stages — his 'such is the state of honour' deflates glory before it inflates",
+    "That Celia secretly loves Touchstone"
+   ],
+   "answer": 2,
+   "explain": "Touchstone enters as the court's licensed deflator; in the forest his office will expand to deflating love itself.",
+   "quote": "the dullness of the fool is the whetstone of the wits",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Orlando say his spirits are merry after meeting Rosalind?",
+   "choices": [
+    "He has been promised a title",
+    "He believes Rosalind is his sister",
+    "He has drunk too much wine",
+    "He has won the match and lost his speech in the same hour: 'O Jupiter, how merry are my spirits' is Le Beau's phrase for the court's wonder — Orlando himself can only marvel at his tongue's defeat"
+   ],
+   "answer": 3,
+   "explain": "The wrestler who threw Charles cannot throw a sentence together before Rosalind — the play's favourite disproportion.",
+   "quote": "Wear this for me—one out of suits with Fortune,",
+   "anchor": "Act I, Scene II · A Lawn before the Duke’s Palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Frederick banish Rosalind so suddenly?",
+   "choices": [
+    "His suspicion has ripened overnight: the people pity her, her father's name shines in her, and a usurper reads popularity as treason — 'Thou art thy father's daughter; there's enough'",
+    "Rosalind has been caught plotting with Orlando",
+    "Celia has asked him to send her away",
+    "Rosalind insulted the Duke at the wrestling"
+   ],
+   "answer": 0,
+   "explain": "The sentence is tyranny's logic exactly: no crime is alleged because none is needed — her blood is the offence.",
+   "quote": "So near our public court as twenty miles,",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Celia resolve to go with Rosalind?",
+   "choices": [
+    "Frederick has banished her too",
+    "Because their love is, to her, a single life: 'We still have slept together, rose at an instant' — she will change her father's throne for her cousin's exile without a debate",
+    "She fears Orlando will pursue her",
+    "She wants to find Duke Senior for protection"
+   ],
+   "answer": 1,
+   "explain": "Celia's choice is the play's moral centre: loyalty chosen over inheritance, instantly and completely.",
+   "quote": "We still have slept together,",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "Why do the cousins disguise themselves — Rosalind as a man, Celia as a poor girl?",
+   "choices": [
+    "To spy on Duke Senior's camp",
+    "To enter the wrestling at the next town",
+    "For safety on the road: a tall woman becomes 'Ganymede,' a youth, and Celia, smeared and meanly dressed as 'Aliena,' will attract no robbers' interest",
+    "Because Arden admits no women"
+   ],
+   "answer": 2,
+   "explain": "The disguises are practical before they are playful — the comedy's great device begins as a safety measure.",
+   "quote": "And therefore look you call me Ganymede.",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Rosalind choose the name Ganymede and Celia the name Aliena?",
+   "choices": [
+    "The names are their grandmothers'",
+    "Touchstone assigns the names",
+    "The names are required by forest law",
+    "Ganymede, Jove's page, suits a beautiful youth; Aliena — the estranged one — names Celia's self-exile from her father's house"
+   ],
+   "answer": 3,
+   "explain": "Both names are diagnoses: Rosalind will play at being desired, Celia at being dispossessed — each name tells the truth slantwise.",
+   "quote": "No longer Celia, but Aliena.",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "Why do they take Touchstone with them?",
+   "choices": [
+    "A fool is both shield and passport: his folly may protect them where wit would endanger, and his company keeps the exile comic rather than desperate",
+    "Touchstone knows the way to Arden",
+    "Frederick orders him to escort them",
+    "Touchstone is secretly their bodyguard by profession"
+   ],
+   "answer": 0,
+   "explain": "'I will accompany thee' is Celia's plan for him in effect — the court's fool becomes the forest's chorus, by invitation.",
+   "quote": "And therefore look you call me Ganymede.",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "What does Frederick's threat — death if Rosalind is found within twenty miles — reveal?",
+   "choices": [
+    "That he believes Rosalind commands an army",
+    "That the banishment is not policy but fear: a girl's popularity must be answered with a perimeter and a death sentence",
+    "That the law fixes twenty miles for all exiles",
+    "That he hopes she will return quickly"
+   ],
+   "answer": 1,
+   "explain": "The disproportion is the usurper's confession: thrones taken by force must be defended against schoolgirls.",
+   "quote": "So near our public court as twenty miles,",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Rosalind ask 'Whate'er thou art so well remember'd for' — no; why does Rosalind hesitate about her ability to weep and travel?",
+   "choices": [
+    "She wants to return for her jewels",
+    "She doubts Celia's loyalty",
+    "She is honest about fear: the journey is dangerous and she is a girl in a world of robbers — her courage is not fearlessness but Celia's company",
+    "She hopes Orlando will escort them openly"
+   ],
+   "answer": 2,
+   "explain": "Her hesitation lasts a breath; the plan is made in the same scene that names the danger, which is the cousins' efficiency in love.",
+   "quote": "We still have slept together,",
+   "anchor": "Act I, Scene III · A Room in the Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Duke Senior call his courtiers 'co-mates and brothers in exile'?",
+   "choices": [
+    "They are all literally his brothers",
+    "They have sworn a religious vow",
+    "They are planning a war together",
+    "Banishment has levelled and bonded them: the forest court is a fellowship, not a hierarchy — adversity has made brothers of duke and lords"
+   ],
+   "answer": 3,
+   "explain": "'Now, my co-mates and brothers in exile' — the greeting defines Arden's constitution: rank dissolved into company.",
+   "quote": "Now, my co-mates and brothers in exile",
+   "anchor": "Act II, Scene I · The Forest of Arden",
+   "part": 3
+  },
+  {
+   "q": "What does 'Sweet are the uses of adversity' claim?",
+   "choices": [
+    "That hardship, rightly used, is a teacher: like the toad, ugly and venomous, it wears a precious jewel — philosophy — in its head",
+    "That adversity should be sought for its own sake",
+    "That the Duke has gone mad with exile",
+    "That toads are valuable in medicine"
+   ],
+   "answer": 0,
+   "explain": "The speech is Arden's charter: exempt from public haunt, their life 'finds tongues in trees, books in the running brooks, sermons in stones.'",
+   "quote": "Sweet are the uses of adversity",
+   "anchor": "Act II, Scene I · The Forest of Arden",
+   "part": 3
+  },
+  {
+   "q": "Why does the Duke say old custom has made this life 'more sweet than that of painted pomp'?",
+   "choices": [
+    "He has forgotten court comforts entirely",
+    "Because the forest's hardships are honest — cold winds are counsellors that do not flatter, unlike the court's envious courtiers",
+    "He is trying to recruit more exiles",
+    "He fears his men will desert"
+   ],
+   "answer": 1,
+   "explain": "'Hath not old custom made this life more sweet' — habit has converted punishment into preference, which is either wisdom or adaptation, and the play lets it be both.",
+   "quote": "Hath not old custom made this life more sweet",
+   "anchor": "Act II, Scene I · The Forest of Arden",
+   "part": 3
+  },
+  {
+   "q": "Why does the First Lord's story of Jaques weeping over the wounded stag matter?",
+   "choices": [
+    "Jaques has become a vegetarian prophet",
+    "The stag was the Duke's pet",
+    "It shows the forest philosophy has a critic inside it: Jaques moralises the deer's abandonment into an indictment of the Duke's own usurpation-by-hunting",
+    "The story is a coded warning of invasion"
+   ],
+   "answer": 2,
+   "explain": "Jaques turns the hunted deer into a testator making his will to the waters — Arden's harmony has a melancholy commentator built in.",
+   "quote": "Sweet are the uses of adversity",
+   "anchor": "Act II, Scene I · The Forest of Arden",
+   "part": 3
+  },
+  {
+   "q": "What does Jaques's reported phrase — the deer left 'to the sultry shuddering' of its herd — accuse the courtiers of?",
+   "choices": [
+    "Hunting out of season",
+    "Eating venison on a fast day",
+    "Naming the stag after the Duke",
+    "Deserting their wounded fellow as the world deserts the falling: the herd's behaviour is the court's, translated into animals"
+   ],
+   "answer": 3,
+   "explain": "Through Jaques, the forest keeps cross-examining the forest: even Eden has a satirist.",
+   "quote": "Which, like the toad, ugly and venomous",
+   "anchor": "Act II, Scene I · The Forest of Arden",
+   "part": 3
+  },
+  {
+   "q": "Why does the Duke hurry off to dinner despite the philosophy?",
+   "choices": [
+    "Because Arden's life is real: philosophy in this play always ends in appetite — 'Come, shall we go and kill us venison?' grounds the sermons in supper",
+    "He has heard Frederick's army approach",
+    "Jaques has offended him",
+    "The lords are mutinous with hunger"
+   ],
+   "answer": 0,
+   "explain": "The practical close keeps the speech honest: the Duke's contentment includes dinner, and dinner requires the hunting his guest moralises against.",
+   "quote": "Finds tongues in trees, books in the running brooks",
+   "anchor": "Act II, Scene I · The Forest of Arden",
+   "part": 3
+  },
+  {
+   "q": "Why is Frederick enraged that no one saw the women leave?",
+   "choices": [
+    "He believes the guards were bribed by Orlando",
+    "'Can it be possible that no man saw them?' — a palace that cannot watch two girls cannot be trusted to watch a usurper's throne",
+    "He thinks they left by magic",
+    "He had planned to marry Celia that week"
+   ],
+   "answer": 1,
+   "explain": "The incredulity is a tyrant's: absence of witnesses reads as conspiracy, and conspiracy must be punished somewhere.",
+   "quote": "Can it be possible that no man saw them?",
+   "anchor": "Act II, Scene II · A Room in the Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Frederick seize on Orlando as the presumed accomplice?",
+   "choices": [
+    "Orlando was seen carrying Celia's luggage",
+    "Orlando left a confession behind",
+    "Orlando has also vanished, and his father's name makes him the natural villain of Frederick's story — the flight must be a lovers' plot with the wrestler",
+    "Hymen has reported the plan"
+   ],
+   "answer": 2,
+   "explain": "The guess is wrong in fact and right in feeling: Orlando's flight and Rosalind's are parallel answers to the same tyranny.",
+   "quote": "Can it be possible that no man saw them?",
+   "anchor": "Act II, Scene II · A Room in the Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Frederick order Oliver to find his brother on pain of his lands?",
+   "choices": [
+    "Oliver has asked for the commission",
+    "The law makes brothers responsible",
+    "Oliver knows where Orlando is hiding",
+    "Hostage logic: the elder brother's estate will answer for the younger's capture — tyranny governs by seizing what a man loves to compel what he cannot do"
+   ],
+   "answer": 3,
+   "explain": "'If that you were the good Sir Rowland's son' is Oliver's own later echo — here the charge sends him into the forest that will convert him.",
+   "quote": "Can it be possible that no man saw them?",
+   "anchor": "Act II, Scene II · A Room in the Palace",
+   "part": 4
+  },
+  {
+   "q": "What does this brief scene establish about Frederick's court?",
+   "choices": [
+    "That it runs on suspicion and seizure: a missing girl becomes a state crisis, a missing wrestler a treason, and a subject's property the instrument of both investigations",
+    "That Frederick is a careful and just investigator",
+    "That the palace guards are on strike",
+    "That Celia left a taunting letter"
+   ],
+   "answer": 0,
+   "explain": "Two scenes of Frederick suffice for the play: his court needs no more portrait than its methods.",
+   "quote": "Can it be possible that no man saw them?",
+   "anchor": "Act II, Scene II · A Room in the Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Frederick question Celia's attendants rather than search the roads first?",
+   "choices": [
+    "The roads are flooded",
+    "Because his instinct is interrogation, not pursuit: a usurper believes every event is a plot hatched in rooms like his own",
+    "He fears Duke Senior's archers",
+    "His horses have been stolen"
+   ],
+   "answer": 1,
+   "explain": "The misdirection costs him the trail — while he questions servants, the fugitives buy a cottage in Arden.",
+   "quote": "Can it be possible that no man saw them?",
+   "anchor": "Act II, Scene II · A Room in the Palace",
+   "part": 4
+  },
+  {
+   "q": "Why is Oliver's errand the making of him, though Frederick means it as ruin?",
+   "choices": [
+    "Oliver plans to betray Frederick in Arden",
+    "Oliver will find gold in the forest",
+    "It sends the villain into the forest where his brother will save his life from a lioness — the tyrant's punishment becomes the instrument of Oliver's conversion",
+    "Oliver intends to join Duke Senior's court as a spy"
+   ],
+   "answer": 2,
+   "explain": "Arden converts everyone who enters it in earnest; Oliver enters as a hunter and stays as a bridegroom.",
+   "quote": "Can it be possible that no man saw them?",
+   "anchor": "Act II, Scene II · A Room in the Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Adam warn Orlando not to go to Oliver's house that night?",
+   "choices": [
+    "Oliver is holding a feast Orlando would spoil",
+    "The house is plague-stricken",
+    "Adam wants the lodgings for himself",
+    "Oliver, furious at Orlando's victory and popularity, means to burn the lodgings where Orlando sleeps — or to have Charles's broken men beat him"
+   ],
+   "answer": 3,
+   "explain": "The warning converts Orlando from wrestler to fugitive in a scene: the home he complained of is now a death-trap.",
+   "quote": "I have five hundred crowns,",
+   "anchor": "Act II, Scene III · Before Oliver’s House",
+   "part": 5
+  },
+  {
+   "q": "What does Adam offer Orlando besides the warning?",
+   "choices": [
+    "His life's savings — five hundred crowns — and his own service unto death: 'Let me be your servant'",
+    "A horse and a sword",
+    "A letter to Duke Senior",
+    "His cottage by the gate"
+   ],
+   "answer": 0,
+   "explain": "The offer is the old world's whole ethic in one gesture: fidelity that gives, against Oliver's primogeniture that takes.",
+   "quote": "Master, go on and I will follow thee",
+   "anchor": "Act II, Scene III · Before Oliver’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does Orlando at first refuse to take Adam's money?",
+   "choices": [
+    "He doubts the money is real",
+    "Because it would leave the old man destitute — 'thou art not for the fashion of these times, where none will sweat but for promotion' — Orlando will not be saved by ruining his saviour",
+    "He is too proud to accept charity from anyone",
+    "He plans to earn money wrestling"
+   ],
+   "answer": 1,
+   "explain": "The refusal and its overcoming — Adam insists his savings have no other heir worth having — is the scene's moral centre.",
+   "quote": "I have five hundred crowns,",
+   "anchor": "Act II, Scene III · Before Oliver’s House",
+   "part": 5
+  },
+  {
+   "q": "What does Adam mean by calling himself one who is not 'for the fashion of these times'?",
+   "choices": [
+    "That his clothes are out of date",
+    "That he cannot learn new customs",
+    "That his generation served for love and duty, not promotion: 'the service of the antique world' against the new court's careerism",
+    "That he dislikes wrestling"
+   ],
+   "answer": 2,
+   "explain": "Orlando's praise of him — in the speech this scene is remembered by — sets the play's two ages side by side.",
+   "quote": "The constant service of the antique world,",
+   "anchor": "Act II, Scene III · Before Oliver’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does Orlando choose the forest over the town for his escape?",
+   "choices": [
+    "He hopes to find Rosalind there by chance",
+    "Adam has a cottage in Arden",
+    "The town gates are watched by Frederick's men",
+    "Arden is where the other exiles are, and a desperate man prefers 'the woods and desert places' to a brother's house turned ambush"
+   ],
+   "answer": 3,
+   "explain": "The choice aligns the plots: master and servant walk into the same greenwood that holds the Duke and the cousins.",
+   "quote": "Master, go on and I will follow thee",
+   "anchor": "Act II, Scene III · Before Oliver’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does the scene end with Adam's faith that God will provide?",
+   "choices": [
+    "Because the pair have a plan made only of virtue — money, loyalty, and an old man's legs — and the play will shortly test whether heaven feeds such travellers",
+    "Adam knows where a hermit lives",
+    "Orlando has hidden food in the forest",
+    "Adam expects Oliver to relent"
+   ],
+   "answer": 0,
+   "explain": "'Master, go on, and I will follow thee to the last gasp with truth and loyalty' — the vow is the scene's bequest to Act II's hunger.",
+   "quote": "To the last gasp with truth and loyalty.",
+   "anchor": "Act II, Scene III · Before Oliver’s House",
+   "part": 5
+  },
+  {
+   "q": "Why does Rosalind say 'O Jupiter, how weary are my spirits!'?",
+   "choices": [
+    "She has been wounded by a forester",
+    "The disguised heroine is exhausted and footsore, and Touchstone's wit has worn thinner than her patience — the journey's romance has met its mileage",
+    "She regrets leaving the court",
+    "She fears Ganymede's disguise has failed"
+   ],
+   "answer": 1,
+   "explain": "'O Jupiter, how weary are my spirits!' — even the play's engine needs rest, and Arden's first lesson is tiredness.",
+   "quote": "O Jupiter, how weary are my spirits!",
+   "anchor": "Act II, Scene IV · The Forest of Arden",
+   "part": 6
+  },
+  {
+   "q": "Why does Touchstone say 'We that are true lovers run into strange capers'?",
+   "choices": [
+    "He is describing the shepherds' dancing",
+    "He has fallen for Aliena already",
+    "He is mocking his own errand — a fool in love with a journey — and the company he keeps: everyone in Arden is capering after something disguised as something else",
+    "He is quoting Corin's song"
+   ],
+   "answer": 2,
+   "explain": "The line is the scene's caption: lovers, exiles and fools all caper in Arden, and the capers are the plot.",
+   "quote": "We that are true lovers run into strange capers",
+   "anchor": "Act II, Scene IV · The Forest of Arden",
+   "part": 6
+  },
+  {
+   "q": "Why does Corin's offer of his master's cottage matter so much?",
+   "choices": [
+    "The cottage is Duke Senior's old hunting lodge",
+    "Corin is Rosalind's father's spy",
+    "The cottage hides a treasure",
+    "It gives the exiles a home base — the cottage, flock and pasture they will buy with Celia's gold — converting flight into residence"
+   ],
+   "answer": 3,
+   "explain": "With a house in the forest, the cousins stop being fugitives and become neighbours — the condition for all the forest's encounters.",
+   "quote": "We that are true lovers run into strange capers",
+   "anchor": "Act II, Scene IV · The Forest of Arden",
+   "part": 6
+  },
+  {
+   "q": "What does Silvius's lovesick exit — crying 'Phoebe!' — introduce?",
+   "choices": [
+    "The forest's native love plot: a shepherd pining for a scornful shepherdess, whose pastoral conventions Rosalind will shortly enter and referee",
+    "A hunt for a lost sheep named Phoebe",
+    "Corin's son who is ill",
+    "A messenger from Frederick"
+   ],
+   "answer": 0,
+   "explain": "Silvius and Phoebe are Arden's indigenous lovers, present before the courtiers arrive — love's folly is not imported, it is endemic.",
+   "quote": "We that are true lovers run into strange capers",
+   "anchor": "Act II, Scene IV · The Forest of Arden",
+   "part": 6
+  },
+  {
+   "q": "Why does Celia-as-Aliena conduct the purchase rather than Ganymede?",
+   "choices": [
+    "Rosalind has fainted from hunger",
+    "Because Aliena carries the money and the practical head: the 'younger' sister in disguise is the expedition's quartermaster",
+    "Corin refuses to deal with men",
+    "The gold is sewn into Aliena's dress"
+   ],
+   "answer": 1,
+   "explain": "The division of labour between the cousins — Ganymede performs, Aliena provides — runs through the whole forest plot.",
+   "quote": "O Jupiter, how weary are my spirits!",
+   "anchor": "Act II, Scene IV · The Forest of Arden",
+   "part": 6
+  },
+  {
+   "q": "Why does the scene juxtapose the cousins' arrival with Orlando's hunger?",
+   "choices": [
+    "Orlando has been robbed by Corin",
+    "The forest has no food in winter",
+    "Arden receives all its exiles the same way — with empty stomachs: the Duke's sermons meet their test in Adam's fainting and Orlando's drawn sword at the feast to come",
+    "Both parties are being punished by Jaques"
+   ],
+   "answer": 2,
+   "explain": "Parallel arrivals make the forest a single household assembling itself; the next scenes will seat them at one table.",
+   "quote": "O Jupiter, how weary are my spirits!",
+   "anchor": "Act II, Scene IV · The Forest of Arden",
+   "part": 6
+  },
+  {
+   "q": "What does the song 'Under the greenwood tree' invite its hearer to do?",
+   "choices": [
+    "To return to court before winter",
+    "To hunt the deer at dawn",
+    "To build houses in the forest",
+    "To live with the Duke's company, turning an ear to birdsong and accepting winter weather as the only enemy ambition need fear"
+   ],
+   "answer": 3,
+   "explain": "'Under the greenwood tree who loves to lie with me' — the invitation is Arden's recruiting song, and its terms are contentment.",
+   "quote": "Under the greenwood tree",
+   "anchor": "Act II, Scene V · Another part of the Forest",
+   "part": 7
+  },
+  {
+   "q": "Why does Jaques beg Amiens to sing more, though the song is against his melancholy's interest?",
+   "choices": [
+    "Jaques collects sorrows and songs alike as material: 'I can suck melancholy out of a song, as a weasel sucks eggs' — other men's mirth is his nourishment",
+    "He hopes to learn the song for the Duke",
+    "He is secretly the song's author",
+    "He wants to delay the hunting"
+   ],
+   "answer": 0,
+   "explain": "The confession defines him: Jaques is a parasite of feeling, feeding on emotions he will not own.",
+   "quote": "Under the greenwood tree",
+   "anchor": "Act II, Scene V · Another part of the Forest",
+   "part": 7
+  },
+  {
+   "q": "What does 'Who doth ambition shun' add to the song's conditions?",
+   "choices": [
+    "That hunters must leave their weapons",
+    "The greenwood life is only for those who renounce ambition and are content to live in the sun — the forest's entry requirement is the court's opposite virtue",
+    "That exiles must forget their names",
+    "That singers must be paid in advance"
+   ],
+   "answer": 1,
+   "explain": "The verse is a filter: Arden can only keep those who do not bring the court in their hearts — which is why Oliver and Frederick must be converted, not merely admitted.",
+   "quote": "Who doth ambition shun",
+   "anchor": "Act II, Scene V · Another part of the Forest",
+   "part": 7
+  },
+  {
+   "q": "Why does Jaques want the song's last verse — the one against ingratitude — sung again?",
+   "choices": [
+    "He believes the verse is about him personally",
+    "He wants to memorise it for a speech",
+    "Because it is his theme: man's ingratitude is colder than winter wind, and Jaques prefers his philosophy with music",
+    "Amiens has sung it out of tune"
+   ],
+   "answer": 2,
+   "explain": "The request sets up the next scene's set piece: Jaques's own counter-song of man's folly.",
+   "quote": "Who doth ambition shun",
+   "anchor": "Act II, Scene V · Another part of the Forest",
+   "part": 7
+  },
+  {
+   "q": "Why does Amiens warn that Jaques's melancholy will infect the company?",
+   "choices": [
+    "Jaques has a contagious illness",
+    "The Duke has forbidden melancholy",
+    "Amiens dislikes Jaques personally",
+    "Because feeling in Arden is communal: one man's humour colours the fellowship's weather, and the Duke's court-in-exile runs on managed cheerfulness"
+   ],
+   "answer": 3,
+   "explain": "The warning is the fellowship's immune system speaking — Jaques is tolerated as a spice, feared as a diet.",
+   "quote": "Under the greenwood tree",
+   "anchor": "Act II, Scene V · Another part of the Forest",
+   "part": 7
+  },
+  {
+   "q": "What does this musical interlude do between the arrivals and the feast?",
+   "choices": [
+    "It tunes the audience to Arden's key: the forest thinks in songs, and its philosophy arrives as refrains the exiles can live inside",
+    "It delays Orlando's entrance for costume reasons",
+    "It introduces a new character, Amiens the spy",
+    "It explains the deer hunting laws"
+   ],
+   "answer": 0,
+   "explain": "Amiens is the forest's voice; Jaques is its echo with a difference — the scene is their duet in embryo.",
+   "quote": "Under the greenwood tree",
+   "anchor": "Act II, Scene V · Another part of the Forest",
+   "part": 7
+  },
+  {
+   "q": "Why does Adam say 'Dear master, I can go no further'?",
+   "choices": [
+    "He has been wounded by a wild beast",
+    "Age and hunger have finished him: the old servant who would follow to the last gasp has reached it, and believes he is dying in the wilderness he chose",
+    "He wants Orlando to scout ahead alone",
+    "He is testing Orlando's loyalty"
+   ],
+   "answer": 1,
+   "explain": "'Dear master, I can go no further. O, I die for food!' The vow of Act II meets its limit in an old man's body.",
+   "quote": "Dear master, I can go no further",
+   "anchor": "Act II, Scene VI · Another part of the Forest",
+   "part": 8
+  },
+  {
+   "q": "Why does Orlando refuse to leave Adam to die?",
+   "choices": [
+    "Orlando needs Adam's knowledge of the forest",
+    "Adam still carries the money",
+    "Because Adam's fidelity has redefined mastery: the servant who gave everything will be carried, fed and defended by the master he saved",
+    "Orlando fears being alone"
+   ],
+   "answer": 2,
+   "explain": "'If this uncouth forest yield anything savage, I will either be food for it or bring it food to thee' — the debt is acknowledged in the only currency left.",
+   "quote": "Dear master, I can go no further",
+   "anchor": "Act II, Scene VI · Another part of the Forest",
+   "part": 8
+  },
+  {
+   "q": "What does Orlando's promise — to find a 'shady nook' and return with food — set up?",
+   "choices": [
+    "A fight with Corin over sheep",
+    "A meeting with Rosalind in disguise",
+    "Adam's miraculous recovery",
+    "His irruption, sword drawn, into Duke Senior's feast: hunger will make the courteous wrestler a desperate guest, and the Duke's courtesy will answer him"
+   ],
+   "answer": 3,
+   "explain": "The scene ends mid-crisis by design: Adam under the tree is the stake that makes the feast scene's manners matter.",
+   "quote": "Dear master, I can go no further",
+   "anchor": "Act II, Scene VI · Another part of the Forest",
+   "part": 8
+  },
+  {
+   "q": "Why is Adam's despair — 'why do men call me brother?' in spirit — the forest's hardest test?",
+   "choices": [
+    "Because Arden's philosophy (sermons in stones, sweet adversity) must answer a starving old man, not a banqueting duke; the next scene is the answer",
+    "Adam has lost his faith in God",
+    "Adam regrets his savings gift",
+    "Adam believes Orlando has abandoned him"
+   ],
+   "answer": 0,
+   "explain": "The play does not let its pastoral float free of bodies: hunger is the fact every song must survive.",
+   "quote": "Dear master, I can go no further",
+   "anchor": "Act II, Scene VI · Another part of the Forest",
+   "part": 8
+  },
+  {
+   "q": "Why does Orlando speak to Adam as to a father in this scene?",
+   "choices": [
+    "Adam reveals he is Orlando's godfather",
+    "Because Adam has become one in function: the servant who spent his substance and strength on his master's son has earned the place Oliver vacated",
+    "Orlando is delirious with hunger",
+    "Adam demands the title as payment"
+   ],
+   "answer": 1,
+   "explain": "'O good old man, how well in thee appears the constant service of the antique world' — the praise from the earlier scene is now a relationship, not a compliment.",
+   "quote": "Dear master, I can go no further",
+   "anchor": "Act II, Scene VI · Another part of the Forest",
+   "part": 8
+  },
+  {
+   "q": "What does the scene's brevity do?",
+   "choices": [
+    "The scene was unfinished by the author",
+    "Adam's actor doubled another role",
+    "It is a held breath — six speeches between collapse and rescue — the shortest fall in the play, placed so the feast's generosity lands at full weight",
+    "The scene is a later addition"
+   ],
+   "answer": 2,
+   "explain": "Forty lines carry the play's whole ethic: what the strong owe the weak when both are starving.",
+   "quote": "Dear master, I can go no further",
+   "anchor": "Act II, Scene VI · Another part of the Forest",
+   "part": 8
+  },
+  {
+   "q": "Why does Jaques's 'All the world's a stage' speech divide life into seven ages?",
+   "choices": [
+    "To entertain the Duke during a hunting delay",
+    "To insult Orlando's youth",
+    "To argue for a longer human lifespan",
+    "To reduce every human role — infant, schoolboy, lover, soldier, justice, pantaloon, second childishness — to parts played and exited, ending 'sans teeth, sans eyes, sans taste, sans everything'"
+   ],
+   "answer": 3,
+   "explain": "'And all the men and women merely players' — the speech is Jaques's philosophy at its most quotable and most reductive: a theatre with no author and no point.",
+   "quote": "And all the men and women merely players",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "Why does Orlando burst into the feast with his sword drawn?",
+   "choices": [
+    "To seize food for the dying Adam — he expects savages and finds gentlemen; his threat ('I thought that all things had been savage here') collapses into apology within a dozen lines",
+    "He mistakes the Duke for Frederick",
+    "He has been maddened by hunger himself",
+    "Jaques has challenged him"
+   ],
+   "answer": 0,
+   "explain": "The irruption tests Arden's charter instantly: the Duke answers a drawn sword with 'Sit down and feed, and welcome to our table.'",
+   "quote": "And all the men and women merely players",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "What does Duke Senior's welcome of Orlando prove about Arden?",
+   "choices": [
+    "That the Duke recognises Orlando at once",
+    "That its philosophy is practice: courtesy to a desperate stranger, food before questions — the sermons in stones turn out to be a working hospitality",
+    "That the exiles fear Orlando's sword",
+    "That the Duke wants recruits for a war"
+   ],
+   "answer": 1,
+   "explain": "'What would you have? Your gentleness shall force more than your force move us to gentleness' — the Duke's sentence is Arden's constitution in one line.",
+   "quote": "And all the men and women merely players",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "Why does the Duke ask Orlando's lineage only after feeding him?",
+   "choices": [
+    "He is too hungry to ask earlier",
+    "He hopes Orlando will volunteer it",
+    "Because Arden's order of operations is need before identity — the reverse of Frederick's court, where a name decided a man's welcome before his merit was seen",
+    "Jaques forbids questions at table"
+   ],
+   "answer": 2,
+   "explain": "When the name comes — Sir Rowland's youngest son — the welcome deepens into kinship of misfortune: the Duke loved his father.",
+   "quote": "And all the men and women merely players",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "Why does Jaques ask the Duke's leave 'to speak my mind' and cleanse the world's foul body?",
+   "choices": [
+    "He wants to preach a sermon",
+    "He hopes to be made a knight",
+    "He is resigning from the company",
+    "He wants a satirist's patent — motley as a licence to rail at every rank — and the Duke grants the fool's coat while warning him his railing is itself a sin he has lived"
+   ],
+   "answer": 3,
+   "explain": "'Give me leave to speak my mind' — the exchange is the play's debate about satire: Jaques claims the physician's role; the Duke notes the physician's own disease.",
+   "quote": "Give me leave",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "What does Jaques's song answer to 'Blow, blow, thou winter wind' claim?",
+   "choices": [
+    "That man's ingratitude is colder than winter: 'Most friendship is feigning, most loving mere folly' — nature's harshness is honest, man's is not",
+    "That winter in Arden is mild",
+    "That the Duke's company should return to court",
+    "That singing cures melancholy"
+   ],
+   "answer": 0,
+   "explain": "'Blow, blow, thou winter wind, thou art not so unkind as man's ingratitude' — Amiens sings Jaques's commission, and the forest's music acquires its shadow.",
+   "quote": "Blow, blow, thou winter wind",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "Why does Jaques delight in meeting Touchstone — 'a fool, a fool! I met a fool i' the forest'?",
+   "choices": [
+    "Touchstone has beaten him at chess",
+    "Because Touchstone is his professional mirror: a licensed truth-teller whose profundity ('from hour to hour we ripe and ripe, and then we rot and rot') Jaques envies and quotes",
+    "Touchstone is his long-lost brother",
+    "Jaques hopes to hire Touchstone"
+   ],
+   "answer": 1,
+   "explain": "The meeting of the two anatomists — melancholy and motley — is Arden's intellectual summit, reported with a convert's zeal.",
+   "quote": "Most friendship is feigning, most loving mere folly",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "Why does Orlando carry Adam in, rather than bring food out to him?",
+   "choices": [
+    "Adam refuses to eat alone",
+    "The food cannot be carried",
+    "Because the feast's fellowship is the food's meaning: Adam is not provisioned like a beast but seated like a guest — 'Set down your venerable burden' is the Duke's welcome to both",
+    "Orlando wants witnesses to his charity"
+   ],
+   "answer": 2,
+   "explain": "The entrance closes the hunger's arc: the old servant who gave his savings is fed by a duke's courtesy, in his master's arms.",
+   "quote": "Most friendship is feigning, most loving mere folly",
+   "anchor": "Act II, Scene VII · Another part of the Forest",
+   "part": 9
+  },
+  {
+   "q": "Why does Frederick threaten to seize Oliver's lands if Orlando is not produced?",
+   "choices": [
+    "The usurper governs by hostage: Oliver's estate will answer for his brother's capture, dead or alive, within twelve months",
+    "Oliver has been accused of the flight himself",
+    "The law requires brothers to surrender fugitives",
+    "Oliver volunteered his lands as a bond"
+   ],
+   "answer": 0,
+   "explain": "'If that you were the good Sir Rowland’s son' is Frederick's taunt in substance — Oliver's loyalty is to be proved by betrayal, priced in land.",
+   "quote": "Bring him dead or living",
+   "anchor": "Act III, Scene I · A Room in the Palace",
+   "part": 10
+  },
+  {
+   "q": "Why does Oliver's answer — that he never loved his brother — please Frederick?",
+   "choices": [
+    "Frederick hopes to adopt Oliver",
+    "It assures the Duke that Oliver's errand will be executed without fraternal mercy; hatred is the qualification Frederick is hiring",
+    "Oliver's honesty proves his nobility",
+    "Frederick dislikes family affection on principle"
+   ],
+   "answer": 1,
+   "explain": "The scene is two villains recognising each other: the Duke finds in Oliver a man whose family feeling will not obstruct policy.",
+   "quote": "I never loved my brother in my life.",
+   "anchor": "Act III, Scene I · A Room in the Palace",
+   "part": 10
+  },
+  {
+   "q": "What does Frederick's deadline of a twelvemonth tell us about his rule?",
+   "choices": [
+    "He is giving Oliver a fair chance to emigrate",
+    "The courts require a year's notice",
+    "Even his persecutions are bureaucratic: a year to produce a man, with forfeiture scheduled — tyranny administered like a lease",
+    "He expects Orlando to return voluntarily"
+   ],
+   "answer": 2,
+   "explain": "The calm of the terms is the horror: dispossession by calendar.",
+   "quote": "Within this twelvemonth, or turn thou no more",
+   "anchor": "Act III, Scene I · A Room in the Palace",
+   "part": 10
+  },
+  {
+   "q": "Why is this scene placed between the forest scenes?",
+   "choices": [
+    "To give the forest actors a rest",
+    "To introduce Frederick's army",
+    "To show Oliver's house in daylight",
+    "To remind us what the forest is an escape from: while Arden sings, the palace files its seizures — the two worlds' paperwork differs absolutely"
+   ],
+   "answer": 3,
+   "explain": "Three dozen lines of prose from the palace outweigh pages of forest verse in menace.",
+   "quote": "Bring him dead or living",
+   "anchor": "Act III, Scene I · A Room in the Palace",
+   "part": 10
+  },
+  {
+   "q": "Why does Oliver not defend himself by revealing that he too was hunting Orlando?",
+   "choices": [
+    "Because his own plot against Orlando — the burning, the wrestler — is as criminal as Frederick's suspicion; he can only plead hatred, which he does",
+    "He has lost his voice from fear",
+    "He hopes to trap Frederick in a lie",
+    "He is protecting Adam"
+   ],
+   "answer": 0,
+   "explain": "Oliver's defence is a confession in disguise: 'I never loved my brother' is the truest and worst thing he can say.",
+   "quote": "I never loved my brother in my life.",
+   "anchor": "Act III, Scene I · A Room in the Palace",
+   "part": 10
+  },
+  {
+   "q": "What errand does this scene send Oliver on, and what will it do to him?",
+   "choices": [
+    "To Naples to fetch soldiers",
+    "Into Arden to find Orlando — where Orlando will save his life, and the hunter will return a convert and a bridegroom",
+    "To the coast to watch for ships",
+    "To Duke Senior's camp as a spy"
+   ],
+   "answer": 1,
+   "explain": "Frederick's commission is the plot's providence: the palace's malice delivers its own agent to the forest's cure.",
+   "quote": "Make an extent upon his house and lands.",
+   "anchor": "Act III, Scene I · A Room in the Palace",
+   "part": 10
+  },
+  {
+   "q": "Why does Orlando hang his verses on the trees?",
+   "choices": [
+    "He hopes Rosalind herself will read them and relent",
+    "He is marking a path back to the cottage",
+    "Love, in the pastoral convention he has swallowed whole, must publish itself: 'Hang there, my verse, in witness of my love' — the forest becomes his printing press",
+    "Jaques has commissioned the poems"
+   ],
+   "answer": 2,
+   "explain": "The verses are bad and sincere, which is the scene's point: Arden is papered with a young man's feelings, and everyone reads them.",
+   "quote": "Hang there, my verse, in witness of my love",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "What does Touchstone's parody of the verses — 'winter garments must be lined' — do to them?",
+   "choices": [
+    "It proves Touchstone wrote the originals",
+    "It frightens Orlando away",
+    "It is a secret message from Celia",
+    "It pricks the pastoral bubble: Orlando's Rosalind rhymes are answered with Touchstone's improvised doggerel, and the forest's poetry is judged by its fool"
+   ],
+   "answer": 3,
+   "explain": "The parody is criticism in action — Arden contains its own reviewers, and no sentiment survives unmocked.",
+   "quote": "Hang there, my verse, in witness of my love",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does Rosalind's lecture say 'Time travels in divers paces with divers persons'?",
+   "choices": [
+    "She is performing Ganymede's worldly wisdom for Orlando: time ambles, trots, gallops or stands still depending on whether you are a bride, a thief, or a lover awaiting an answer",
+    "She is quoting a book Celia gave her",
+    "She wants to delay Orlando's departure",
+    "She is describing the forest's clocks"
+   ],
+   "answer": 0,
+   "explain": "The set piece is a courtship in disguise: Rosalind lectures the man she loves on how slowly time moves for lovers, while he fails to recognise her.",
+   "quote": "Time travels in divers paces with divers persons",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does Ganymede offer to cure Orlando of love by playing Rosalind?",
+   "choices": [
+    "She hopes to expose him to Duke Senior",
+    "It is the only licence under which Rosalind can hear herself courted, test Orlando's constancy, and school him out of Petrarchan posturing — therapy as theatre",
+    "She wants to practise her disguise",
+    "Celia has wagered on the outcome"
+   ],
+   "answer": 1,
+   "explain": "'Love is merely a madness' is her diagnosis; the cure she prescribes is herself, administered daily in costume.",
+   "quote": "Love is merely a madness",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "What does Orlando's protest — that he would not be cured — reveal?",
+   "choices": [
+    "He fears Ganymede's medicine",
+    "He has promised Charles's widow",
+    "That his love is not a posture to him: he would rather die of it than be talked out of it, which is precisely the constancy the 'cure' is designed to prove",
+    "He believes love is a religious duty"
+   ],
+   "answer": 2,
+   "explain": "The patient refuses the cure and thereby passes the examination — the scene's logic is Rosalind's design working as intended.",
+   "quote": "Love is merely a madness",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does Rosalind insist love is 'merely a madness' deserving a dark house and a whip?",
+   "choices": [
+    "She has studied medicine at court",
+    "She genuinely despises Orlando",
+    "She is repeating Jaques's doctrine",
+    "She is quoting the world's treatment of lovers to shame Orlando out of his verses-and-sighing routine into the realer love she intends to teach him"
+   ],
+   "answer": 3,
+   "explain": "The severity is a lover's strategy: Ganymede must devalue Orlando's performance so that Orlando will offer the thing itself.",
+   "quote": "Love is merely a madness",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does Celia's reading of the verses — 'they are in the very wrath of love' — matter?",
+   "choices": [
+    "It confirms to Rosalind, from a witness, that Orlando's love is as advertised: Celia becomes the audience inside the play who certifies the hero's sincerity",
+    "Celia wrote the verses herself",
+    "Celia hopes to marry Orlando",
+    "Celia is mocking Rosalind's hopes"
+   ],
+   "answer": 0,
+   "explain": "Rosalind needs the evidence because her disguise forbids her to collect it directly — Celia is her intelligence service.",
+   "quote": "Hang there, my verse, in witness of my love",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does Jaques's exchange with Orlando — each wishing the other gone — delight Jaques?",
+   "choices": [
+    "Orlando offers Jaques money",
+    "Orlando answers his railing with equal brevity ('I do not like your company' in effect) — Jaques has found the one man in Arden who will not perform for him",
+    "Orlando quotes Jaques's own song",
+    "Orlando threatens him with Adam"
+   ],
+   "answer": 1,
+   "explain": "'I thank you for your company; but, good faith, I had as lief have been myself alone' — Orlando's exit line is the scene's driest victory.",
+   "quote": "Hang there, my verse, in witness of my love",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "What does Rosalind mean by saying she will 'wash your liver as clean as a sound sheep's heart'?",
+   "choices": [
+    "She is describing an actual forest remedy",
+    "She plans to drown Orlando's verses",
+    "Ganymede promises to purge Orlando's love-sick humours until nothing foolish remains in him — the cure's violence is a lover's joke about her own intentions",
+    "She is threatening him in earnest"
+   ],
+   "answer": 2,
+   "explain": "The liver, seat of love in the old physiology, is to be washed by the very person who infected it — Rosalind's medicine is herself.",
+   "quote": "Love is merely a madness",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does the scene end with Orlando agreeing to come 'every day' to woo Ganymede?",
+   "choices": [
+    "Orlando hopes to learn poetry from Ganymede",
+    "Ganymede has threatened to expose the verses",
+    "Celia has arranged the lessons as rent",
+    "The contract of the cure becomes the courtship's timetable: daily lessons in which Orlando will practise wooing the woman he loves, addressed to the 'youth' she pretends to be"
+   ],
+   "answer": 3,
+   "explain": "The agreement is the play's central machine switched on: everything after is lessons, reports, and a mock marriage.",
+   "quote": "Time travels in divers paces with divers persons",
+   "anchor": "Act III, Scene II · The Forest of Arden",
+   "part": 11
+  },
+  {
+   "q": "Why does Touchstone tell Audrey 'Truly, I would the gods had made thee poetical'?",
+   "choices": [
+    "Because his wit needs an audience and Audrey's literal mind cannot supply one; his courtship is a performance whose best lines fall into a well of honesty",
+    "He wants Audrey to write verses on trees",
+    "Audrey has asked for poetry lessons",
+    "He is quoting Orlando's verses"
+   ],
+   "answer": 0,
+   "explain": "'Truly, I would the gods had made thee poetical' — the fool's tragedy in miniature: he must marry down in wit to marry at all.",
+   "quote": "Truly, I would the gods had made thee poetical",
+   "anchor": "Act III, Scene III · Another part of the Forest",
+   "part": 12
+  },
+  {
+   "q": "What does Audrey's question — 'I do not know what poetical is' — expose?",
+   "choices": [
+    "That Audrey is deaf",
+    "The gap the whole scene plays on: Audrey's world has goats, not metaphors; Touchstone's desire must translate itself into her language or starve",
+    "That Audrey is secretly learned",
+    "That Touchstone speaks a foreign tongue"
+   ],
+   "answer": 1,
+   "explain": "'Is it honest in deed and word? Is it a true thing?' — Audrey's definition-by-morals is the scene's accidental wisdom.",
+   "quote": "Is it honest in deed and word?",
+   "anchor": "Act III, Scene III · Another part of the Forest",
+   "part": 12
+  },
+  {
+   "q": "Why does Touchstone want Sir Oliver Martext, a poor vicar, to marry them?",
+   "choices": [
+    "Martext is Audrey's uncle",
+    "All other clergy have refused",
+    "Because a doubtful marriage under a tree suits his ambivalence: 'it is no deep text' — a ceremony that might not bind is, for Touchstone, a feature, not a defect",
+    "Jaques has recommended Martext"
+   ],
+   "answer": 2,
+   "explain": "Jaques talks him out of the hedge-priest and toward the church — the satirist, of all people, insisting on a proper wedding.",
+   "quote": "Is it honest in deed and word?",
+   "anchor": "Act III, Scene III · Another part of the Forest",
+   "part": 12
+  },
+  {
+   "q": "Why does Jaques intervene in Touchstone's wedding plans?",
+   "choices": [
+    "He wants to marry Audrey himself",
+    "He hopes to officiate in Martext's place",
+    "He fears Duke Senior's anger",
+    "Partly sport, partly his office as the forest's moralist: a man should be married in a church by a good priest, 'not under a bush like a beggar'"
+   ],
+   "answer": 3,
+   "explain": "The intervention is Jaques at his most constructive — his railing, for once, attached to an improvement.",
+   "quote": "Is it honest in deed and word?",
+   "anchor": "Act III, Scene III · Another part of the Forest",
+   "part": 12
+  },
+  {
+   "q": "What does Touchstone's aside — that horns are unavoidable — tell us about his courtship?",
+   "choices": [
+    "He woos with his eyes open and his philosophy cynical: marriage is a risk all men run, and his wit prices the risk even as he takes it",
+    "He believes Audrey is unfaithful already",
+    "He is describing Audrey's goats",
+    "He plans to leave Arden after the wedding"
+   ],
+   "answer": 0,
+   "explain": "'As horns are odious, they are necessary' in his logic — Touchstone's love is real in the only dialect he speaks: resignation with jokes.",
+   "quote": "Truly, I would the gods had made thee poetical",
+   "anchor": "Act III, Scene III · Another part of the Forest",
+   "part": 12
+  },
+  {
+   "q": "Why is Audrey's honesty — 'I am not a slut, though I thank the gods I am foul' — the scene's counterweight?",
+   "choices": [
+    "She is reciting a catechism",
+    "Her plainness is a kind of purity the court's wit cannot manufacture: Audrey means exactly what she says, which no one else in Arden quite does",
+    "She hopes to frighten Touchstone away",
+    "She misunderstands every question"
+   ],
+   "answer": 1,
+   "explain": "The goatherd's daughter is the forest's control sample: unpoetical, unfeigning, and content — the standard Touchstone's cleverness keeps failing to meet.",
+   "quote": "Is it honest in deed and word?",
+   "anchor": "Act III, Scene III · Another part of the Forest",
+   "part": 12
+  },
+  {
+   "q": "Why is Rosalind furious that Orlando has missed his appointment?",
+   "choices": [
+    "Orlando has sent a message cancelling",
+    "She believes he has found the real Rosalind",
+    "Because the cure's fiction depends on his punctuality: an hour's lateness from the man who swore he loved her is read, instantly, as the whole sex's falseness",
+    "Celia has told her Orlando is married"
+   ],
+   "answer": 2,
+   "explain": "'Make the doors upon a woman’s wit, and it will out at the casement' — Celia's proverb describes Rosalind's own feelings escaping every lock she sets.",
+   "quote": "as concave as a covered goblet or a",
+   "anchor": "Act III, Scene IV · Another part of the Forest. Before a Cottage",
+   "part": 13
+  },
+  {
+   "q": "Why does Celia answer Rosalind's tears with 'tears do not become a man'?",
+   "choices": [
+    "Celia believes men never weep",
+    "Celia is angry at Rosalind's ingratitude",
+    "Celia wants to weep herself",
+    "She is policing the disguise from inside the joke: Ganymede weeping over a late lover endangers the fiction, and Celia's mockery is a stage-manager's correction disguised as cousinly teasing"
+   ],
+   "answer": 3,
+   "explain": "'Never talk to me, I will weep' is Rosalind's entrance line — the scene opens with the heroine's control already leaking, and Celia holding the bucket.",
+   "quote": "Never talk to me, I will weep.",
+   "anchor": "Act III, Scene IV · Another part of the Forest. Before a Cottage",
+   "part": 13
+  },
+  {
+   "q": "Why does Celia tease Rosalind with Orlando's excuses — he was hunting, he slept — so cruelly?",
+   "choices": [
+    "Because Celia is the disguise's stage manager and must keep Rosalind's love from breaking the fiction: mockery is her instrument for lowering the temperature",
+    "Celia is jealous of Orlando",
+    "Celia wants the lessons stopped",
+    "Celia believes Orlando is false"
+   ],
+   "answer": 0,
+   "explain": "The teasing is a sister's governance: Celia rations Rosalind's passion so the plot can survive it.",
+   "quote": "the oath of a lover is no stronger than the word of a tapster",
+   "anchor": "Act III, Scene IV · Another part of the Forest. Before a Cottage",
+   "part": 13
+  },
+  {
+   "q": "Why does Rosalind say she could 'staircase' — no; why does she demand to know whether Orlando's hair is of 'the dissembling colour'?",
+   "choices": [
+    "She is preparing a wanted poster",
+    "She is cross-examining Celia about Orlando's looks like a lover checking evidence: chestnut hair, Judas colour, kisses' sanctity — every detail is devoured as proof",
+    "She suspects Orlando is Ganymede's brother",
+    "She plans to dye her own hair"
+   ],
+   "answer": 1,
+   "explain": "The interrogation is the scene's comedy of appetite: the disguised woman interrogates her cousin about the man she saw that morning.",
+   "quote": "His very hair is of the dissembling colour.",
+   "anchor": "Act III, Scene IV · Another part of the Forest. Before a Cottage",
+   "part": 13
+  },
+  {
+   "q": "What does Corin's news — that Silvius and Phoebe are nearby, performing their love scene — offer Rosalind?",
+   "choices": [
+    "A chance to sell the cottage",
+    "A warning of Frederick's approach",
+    "A spectacle to cure her impatience: the shepherd's abject wooing will give her feelings an object lesson and the plot a new pupil",
+    "An invitation to a sheep-shearing"
+   ],
+   "answer": 2,
+   "explain": "Rosalind goes to watch Silvius as the audience watches her: Arden's loves are all mirrors held up to each other.",
+   "quote": "After the shepherd that complained of love,",
+   "anchor": "Act III, Scene IV · Another part of the Forest. Before a Cottage",
+   "part": 13
+  },
+  {
+   "q": "Why does the scene make Celia, not Rosalind, carry the plot's exposition about Orlando's morning?",
+   "choices": [
+    "Rosalind was asleep all morning",
+    "Celia is the only one who can read",
+    "Orlando will only speak to women",
+    "Because Rosalind cannot be seen to know it: the fiction requires Ganymede to learn Orlando's excuses second-hand, and Celia's report is the disguise's supply line"
+   ],
+   "answer": 3,
+   "explain": "The sisters' information economy is the forest plot's plumbing — Celia ferries facts Rosalind's costume forbids her to gather.",
+   "quote": "the oath of a lover is no stronger than the word of a tapster",
+   "anchor": "Act III, Scene IV · Another part of the Forest. Before a Cottage",
+   "part": 13
+  },
+  {
+   "q": "Why does Phoebe's quotation — 'Dead shepherd, now I find thy saw of might' — matter?",
+   "choices": [
+    "She has just fallen in love at first sight with Ganymede, proving Marlowe's line ('Who ever loved that loved not at first sight?') on herself in the instant of quoting it",
+    "She is mourning a real shepherd's death",
+    "She wrote the line herself",
+    "She is quoting Silvius's poem back at him"
+   ],
+   "answer": 0,
+   "explain": "'Who ever loved that loved not at first sight?' — Phoebe's conversion is instantaneous, total, and addressed to a woman in disguise.",
+   "quote": "Who ever loved that loved not at first sight?",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "Why does Rosalind scold Phoebe so harshly — 'You are a thousand times a properer man than she a woman' in reverse?",
+   "choices": [
+    "Rosalind wants Phoebe for herself",
+    "Ganymede rebukes Phoebe's cruelty to Silvius with a lover's authority: sell while you can, she says, for you are not for all markets — scorn instructing scorn",
+    "Rosalind is Silvius's paid advocate",
+    "Rosalind mistakes Phoebe for someone else"
+   ],
+   "answer": 1,
+   "explain": "The rebuke backfires gloriously: Phoebe takes the scolding as courtship, and Arden gains its most impossible love.",
+   "quote": "You are a thousand times a properer man",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "Why does Silvius beg Phoebe to love him even a little, 'in part'?",
+   "choices": [
+    "He hopes to share her with Ganymede",
+    "He is following a shepherd's custom",
+    "His love is the pastoral absolute: any fraction of her favour is heaven to a man who has priced himself at nothing in her market",
+    "He wants her flock, not her heart"
+   ],
+   "answer": 2,
+   "explain": "Silvius's abjection is the convention Rosalind keeps trying to cure the forest of — and Phoebe's scorn is its matching disease.",
+   "quote": "Dead shepherd, now I find thy saw of might",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "What does Phoebe's decision to write a 'taunting letter' to Ganymede set up?",
+   "choices": [
+    "A challenge to a duel",
+    "A report to Duke Senior",
+    "An invitation to leave Arden",
+    "The letter Silvius will faithfully deliver to the youth his mistress loves — the servant of one love made postman to its rival"
+   ],
+   "answer": 3,
+   "explain": "Silvius carrying Phoebe's love-letter to Ganymede is Arden's emblem of devotion's blindness: the instrument does not read what it carries.",
+   "quote": "Dead shepherd, now I find thy saw of might",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "Why does Rosalind tell Phoebe 'I will marry you, if ever I marry woman' — and mean it as refusal?",
+   "choices": [
+    "The conditional is her escape clause spoken aloud: Ganymede will marry no woman, and the audience hears the truth inside the tease — Phoebe hears a promise",
+    "She is bound by a vow to Celia",
+    "She fears Silvius's jealousy",
+    "She plans to marry Phoebe to Orlando"
+   ],
+   "answer": 0,
+   "explain": "The line is the disguise's riskiest joke: a true sentence that functions as a lie, which is Ganymede's whole existence.",
+   "quote": "You are a thousand times a properer man",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "Why does the scene end with Silvius promising to deliver the letter 'with all faith'?",
+   "choices": [
+    "He hopes to read the letter and forge an answer",
+    "Because his love expresses itself as service without remainder — he will further the suit that destroys his own, and call the errand honour",
+    "Phoebe has threatened his flock",
+    "He is paid a crown for the delivery"
+   ],
+   "answer": 1,
+   "explain": "The promise completes the scene's geometry: Phoebe loves Ganymede, Silvius loves Phoebe, Ganymede loves Orlando — Arden's chain of unrequiteds lengthens by two links.",
+   "quote": "Who ever loved that loved not at first sight?",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "What does Rosalind's intervention in the shepherds' quarrel show about her forest authority?",
+   "choices": [
+    "The Duke has appointed her judge of love",
+    "She has bribed Silvius with the cottage",
+    "Ganymede has become Arden's love-doctor within days: shepherds bring her their cases, and her prescriptions — however self-interested — are obeyed as wisdom",
+    "Phoebe is her cousin in disguise"
+   ],
+   "answer": 2,
+   "explain": "The banished girl in boy's clothes is now the forest's court of appeal in love — the play's happiest usurpation.",
+   "quote": "You are a thousand times a properer man",
+   "anchor": "Act III, Scene V · Another part of the Forest",
+   "part": 14
+  },
+  {
+   "q": "Why does Rosalind make Orlando call her Rosalind and woo her 'in good earnest' during the lessons?",
+   "choices": [
+    "She wants to practise for a real performance",
+    "She hopes to make Celia jealous",
+    "She is testing whether Orlando recognises her voice",
+    "The fiction is her laboratory: only as Ganymede-playing-Rosalind can she hear his vows, correct his Petrarchism, and rehearse the wife she intends to be"
+   ],
+   "answer": 3,
+   "explain": "'Men have died from time to time and worms have eaten them, but not for love' is her doctrine in the same scene — the lessons alternate between rapture and cold water.",
+   "quote": "Men have died from time to time and worms have eaten them, but",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does Rosalind insist 'Men have died... but not for love'?",
+   "choices": [
+    "To puncture Orlando's dying-for-love rhetoric: Troilus, Leander and the rest died of other causes, and Orlando's love must be educated out of legend into life",
+    "She has medical training from the court",
+    "She disbelieves Orlando's love entirely",
+    "She is quoting Jaques's seven ages"
+   ],
+   "answer": 0,
+   "explain": "'Men have died from time to time, and worms have eaten them, but not for love' — the sentence is her whole pedagogy: love me in the present tense.",
+   "quote": "Men have died from time to time and worms have eaten them, but",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does Celia protest during the mock marriage ceremony?",
+   "choices": [
+    "Celia wants to marry Orlando herself",
+    "Because Rosalind, officiating her own betrothal in play, pushes the fiction to the edge of the real: Celia, made priest, blushes at pronouncing words that bind more than they should",
+    "Celia believes the ceremony is illegal in Arden",
+    "Celia has forgotten the words"
+   ],
+   "answer": 1,
+   "explain": "Her reluctance is the scene's conscience: a mock marriage with true vows is a real one wearing a joke's coat, as Act V will prove.",
+   "quote": "Men have died from time to time and worms have eaten them, but",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does Orlando's promise to return at two o'clock — and his lateness by an hour in the earlier scene's pattern — keep mattering?",
+   "choices": [
+    "Orlando is deliberately testing her patience",
+    "The forest has no clocks and he guesses badly",
+    "Because Rosalind is calibrating his love by the clock she herself set: the lessons' artificial schedule has become the measure of his heart, and she suffers by her own instrument",
+    "Celia keeps moving the appointment"
+   ],
+   "answer": 2,
+   "explain": "Her rehearsal of a wife's weeping — 'I will weep for nothing, like Diana in the fountain' — is the same surrender in costume: the teacher performs the impatience she forbids.",
+   "quote": "I will weep for nothing, like Diana in the fountain,",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "What does Rosalind's rehearsal — 'Make the doors upon a woman's wit, and it will out at the casement' — warn Orlando?",
+   "choices": [
+    "She is describing a burglar's methods",
+    "She plans to escape the cottage at night",
+    "She is quoting Celia's proverb book",
+    "That the real Rosalind's wit and feeling cannot be locked: shut the casement and it flies out at the keyhole, stop that and it escapes with the smoke — he is being promised a wife no management will contain"
+   ],
+   "answer": 3,
+   "explain": "The speech is the disguise describing itself: Ganymede's wit has been escaping through every crack of the fiction all along.",
+   "quote": "Make the doors upon a woman’s wit, and it will out at the casement.",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does Jaques's visit — wanting to know Ganymede better — get dismissed so briskly?",
+   "choices": [
+    "Rosalind will not be anatomised by the forest's other professional observer; two critics cannot share a patient, and she sends him off with a diagnosis of his own humour",
+    "Jaques has offended Celia",
+    "She fears Jaques will recognise her",
+    "Jaques is late for the hunting"
+   ],
+   "answer": 0,
+   "explain": "'I had rather have a fool to make me merry than experience to make me sad' is her creed against his — the scene is a duel of philosophies disguised as small talk.",
+   "quote": "I had rather have a fool to make me merry than experience to make me sad",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does Rosalind say she would rather have a fool than experience to make her sad?",
+   "choices": [
+    "She is flattering Touchstone, who is present",
+    "Because her gaiety is chosen, not naive: she has weighed Jaques's experienced melancholy and prefers Touchstone's folly — the play's own preference, stated by its heroine",
+    "She has never experienced sorrow",
+    "She wants Jaques to leave quickly"
+   ],
+   "answer": 1,
+   "explain": "The preference is Arden's verdict in advance: the ending will reward the fool's party, not the melancholic's.",
+   "quote": "I had rather have a fool to make me merry than experience to make me sad",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does the mock wooing include Rosalind rehearsing a wife's jealousy and caprice?",
+   "choices": [
+    "She hopes to frighten him out of the marriage",
+    "She is copying Phoebe's behaviour",
+    "She is warning Orlando, in play, of the real woman's weather — 'I will be more jealous of thee than a Barbary cock-pigeon' — so that his vow is made to a person, not a pastoral idea",
+    "Celia has scripted the speech"
+   ],
+   "answer": 2,
+   "explain": "The rehearsal is the most honest courtship in the play: every fault is confessed in advance, in costume, and loved anyway.",
+   "quote": "I had rather have a fool to make me merry than experience to make me sad",
+   "anchor": "Act IV, Scene I · The Forest of Arden",
+   "part": 15
+  },
+  {
+   "q": "Why does Jaques ask what the man who killed the deer shall have?",
+   "choices": [
+    "He wants the venison for Adam",
+    "He disapproves of the hunt",
+    "He is composing a law for Arden",
+    "To stage the forest's ritual answer: 'His leather skin and horns to wear' — the hunter is crowned with his kill, and the song turns the cuckold's horns into a trophy"
+   ],
+   "answer": 3,
+   "explain": "'What shall he have that kill’d the deer?' The question is a cue: Jaques stage-manages even the company's spontaneity.",
+   "quote": "His leather skin and horns to wear",
+   "anchor": "Act IV, Scene II · Another part of the Forest",
+   "part": 16
+  },
+  {
+   "q": "What does the horns song — 'Take thou no scorn to wear the horn' — do for the play?",
+   "choices": [
+    "It launders the forest's great anxiety: horns, the badge of betrayed husbands, are declared an honour older than Caesar — 'the horn, the horn, the lusty horn is not a thing to laugh to scorn'",
+    "It is a coded message to Frederick",
+    "It mocks Orlando personally",
+    "It announces Touchstone's wedding"
+   ],
+   "answer": 0,
+   "explain": "In a play where every man is being fooled by a disguise, the song makes foolery itself a heraldic honour.",
+   "quote": "His leather skin and horns to wear",
+   "anchor": "Act IV, Scene II · Another part of the Forest",
+   "part": 16
+  },
+  {
+   "q": "Why is the song presented to Duke Senior like a Roman triumph?",
+   "choices": [
+    "The Duke has ordered a triumph by law",
+    "Jaques directs it so: the deer-slayer is processed in like a conqueror with his spoil — Arden's parody of the court's ceremonies, performed for an exiled duke",
+    "The hunters mistake the deer for an enemy scout",
+    "Amiens has written a pageant"
+   ],
+   "answer": 1,
+   "explain": "The mock-triumph is the forest's satire on glory: a dead deer gets the honours Rome gave its Caesars.",
+   "quote": "His leather skin and horns to wear",
+   "anchor": "Act IV, Scene II · Another part of the Forest",
+   "part": 16
+  },
+  {
+   "q": "Why does this tiny scene sit between the mock marriage and Oliver's arrival?",
+   "choices": [
+    "To delay the wedding scene for costume changes",
+    "To introduce a new deer character",
+    "As a breath of the forest's ordinary life — hunting, singing, Jaques directing — before the plot's last conversions arrive; Arden's peace is shown working so we know what Oliver is joining",
+    "To explain venison prices"
+   ],
+   "answer": 2,
+   "explain": "The interlude is the pastoral's proof of concept: a community with rituals of its own, not merely a refuge.",
+   "quote": "His leather skin and horns to wear",
+   "anchor": "Act IV, Scene II · Another part of the Forest",
+   "part": 16
+  },
+  {
+   "q": "Why does Jaques take charge of the presentation rather than sing himself?",
+   "choices": [
+    "His voice is too weak from weeping",
+    "The Duke has forbidden him to sing",
+    "He wrote the song for another occasion",
+    "Because his role is impresario of other men's feelings: he arranges the song, assigns the parts, and savours the effect — the melancholic as master of ceremonies"
+   ],
+   "answer": 3,
+   "explain": "Even in celebration Jaques stands one step aside, directing — the posture his final exit will make permanent.",
+   "quote": "His leather skin and horns to wear",
+   "anchor": "Act IV, Scene II · Another part of the Forest",
+   "part": 16
+  },
+  {
+   "q": "What does 'the horn was a crest ere thou wast born' add to the joke?",
+   "choices": [
+    "Antiquity as absolution: if horns are older than any living husband, no living husband need be ashamed — the song forgives the future in advance",
+    "A claim about deer breeding seasons",
+    "A reference to Sir Rowland's arms",
+    "A prophecy about Orlando"
+   ],
+   "answer": 0,
+   "explain": "The verse is Touchstone's philosophy set to music: what all men share, no man need blush for.",
+   "quote": "His leather skin and horns to wear",
+   "anchor": "Act IV, Scene II · Another part of the Forest",
+   "part": 16
+  },
+  {
+   "q": "Why does Oliver bring Orlando's bloody napkin to Ganymede?",
+   "choices": [
+    "It is a challenge from Orlando",
+    "As his credentials: the blood is Orlando's, shed saving Oliver from a snake and a lioness — the napkin proves the story and the sender in one object",
+    "It is a bandage Oliver needs returned",
+    "It is a token for Phoebe"
+   ],
+   "answer": 1,
+   "explain": "Objects testify in Arden as letters did in Messina: the napkin is evidence that cannot be cross-examined, and Rosalind faints on it.",
+   "quote": "He sends this bloody napkin. Are you he?",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "Why did Orlando save the brother who came to kill him?",
+   "choices": [
+    "He mistook Oliver for Adam",
+    "He hoped to win Oliver's estate by gratitude",
+    "Because nature and blood reasserted themselves at the sight of Oliver sleeping and defenceless: 'kindness, nobler ever than revenge' moved him to fight the lioness for his enemy",
+    "The lioness forced his hand"
+   ],
+   "answer": 2,
+   "explain": "The rescue is the play's moral miracle, worked without magic: the younger brother's instinct answers the elder's intention.",
+   "quote": "A lioness, with udders all drawn dry,",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "What has the rescue done to Oliver?",
+   "choices": [
+    "Made him decide to enter a monastery",
+    "Persuaded him to serve Frederick again",
+    "Convinced him to challenge Orlando fairly",
+    "Converted him utterly: he comes as Orlando's messenger and Celia's suitor, 'I do not shame to tell you what I was, since my conversion so sweetly is in taste'"
+   ],
+   "answer": 3,
+   "explain": "Oliver's conversion is the forest's fastest work — a night, a snake, a lioness, and a brother's blood reprice a whole life.",
+   "quote": "since my conversion",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "Why does Rosalind faint at the napkin, and then deny fainting?",
+   "choices": [
+    "The blood makes Orlando's danger real to her body before her mind can perform Ganymede; her recovery — insisting it was counterfeited — is the disguise reasserting itself too late",
+    "She is overcome by the heat",
+    "She wants Oliver's sympathy",
+    "Celia signals her to faint"
+   ],
+   "answer": 0,
+   "explain": "Oliver's dry verdict — 'you a man, lack a man's heart' in effect — is the scene's sting: the performance has cracked where everyone can see.",
+   "quote": "But, for the bloody napkin?",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "Why does Celia's falling in love with Oliver happen 'on so little acquaintance'?",
+   "choices": [
+    "Oliver has bribed her with the estate",
+    "Arden's law: conversion and love are both instantaneous there — 'Is’t possible that on so little acquaintance you should like her?' is Orlando's question to Oliver, and the forest's answer is yes",
+    "Celia mistakes Oliver for Orlando",
+    "The Duke has arranged the match"
+   ],
+   "answer": 1,
+   "explain": "The speed is the point: in Arden, a changed heart recognises its match at sight, as Rosalind's did at a wrestling match.",
+   "quote": "since my conversion",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "Why does Rosalind promise to 'set the couple in order' — to untie the knot tomorrow?",
+   "choices": [
+    "She has received a letter from her father",
+    "She plans to flee Arden that night",
+    "Because the disguises have reached their limit: with Oliver converted and Orlando wounded, Ganymede announces the resolution — 'I can do strange things' — and takes charge of the ending",
+    "Oliver has threatened to expose her"
+   ],
+   "answer": 2,
+   "explain": "The promise is the heroine stepping into the author's place: tomorrow, she says, all shall be satisfied — and the play obeys her.",
+   "quote": "since my conversion",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "What does Oliver's phrase for his past self — that he was 'a wretched, worthless man' in substance — complete?",
+   "choices": [
+    "His plan to betray Orlando at the feast",
+    "His claim to the whole estate",
+    "His service to Frederick",
+    "The brothers' arc: the elder who kept Orlando 'rustically at home' now carries his bloody napkin like a servant and begs his pardon by proxy"
+   ],
+   "answer": 3,
+   "explain": "The conversion is total because it is confessed: Oliver narrates his own villainy to strangers as his introduction.",
+   "quote": "since my conversion",
+   "anchor": "Act IV, Scene III · Another part of the Forest",
+   "part": 17
+  },
+  {
+   "q": "Why does Touchstone say 'It is meat and drink to me to see a clown' about William?",
+   "choices": [
+    "Because William — Audrey's rustic suitor — is a clown by nature where Touchstone is one by art: the professional savours the amateur as a delicacy",
+    "William has brought him food and wine",
+    "William is Touchstone's brother",
+    "Touchstone hopes William will pay him"
+   ],
+   "answer": 0,
+   "explain": "'It is meat and drink to me to see a clown' — the line is the fool's self-knowledge: he feeds on folly, including his own kind's.",
+   "quote": "It is meat and drink to me to see a clown",
+   "anchor": "Act V, Scene I · The Forest of Arden",
+   "part": 18
+  },
+  {
+   "q": "How does Touchstone defeat William without striking him?",
+   "choices": [
+    "He shows William a forged letter",
+    "With rhetoric as a weapon: a cascade of Latin-flavoured threats ('I will kill thee a hundred and fifty ways') that William cannot parse and wisely retreats from",
+    "He promises William money to leave",
+    "He threatens to tell Audrey's father"
+   ],
+   "answer": 1,
+   "explain": "The duel of wits is Arden's bloodless combat: the court fool's education is his sword, and the country wit yields the field.",
+   "quote": "It is meat and drink to me to see a clown",
+   "anchor": "Act V, Scene I · The Forest of Arden",
+   "part": 18
+  },
+  {
+   "q": "Why does Touchstone assess Sir Oliver Martext as 'a good priest' for his purposes after all?",
+   "choices": [
+    "Martext has impressed him with a sermon",
+    "Jaques has vouched for Martext",
+    "Because the wedding must happen and Martext, whatever his learning, is the available instrument — Touchstone's earlier fastidiousness yields to the plot's timetable",
+    "Audrey demands Martext by name"
+   ],
+   "answer": 2,
+   "explain": "'We that have good wits have much to answer for' is Touchstone's creed in the scene — wit is a liability at a wedding, and he proceeds anyway.",
+   "quote": "By my troth, we that have good wits have much to answer for",
+   "anchor": "Act V, Scene I · The Forest of Arden",
+   "part": 18
+  },
+  {
+   "q": "What does 'we that have good wits have much to answer for' confess?",
+   "choices": [
+    "That wits are taxed in Arden",
+    "That Touchstone fears Jaques's judgement",
+    "That Audrey cannot follow his jokes",
+    "That cleverness is a moral debt: those who see through everything must answer for what they do with the sight — Touchstone's apology for his whole career, offered in passing"
+   ],
+   "answer": 3,
+   "explain": "The line is the fool's conscience surfacing: he knows his marriage, his mockery and his flight will all be audited somewhere.",
+   "quote": "By my troth, we that have good wits have much to answer for",
+   "anchor": "Act V, Scene I · The Forest of Arden",
+   "part": 18
+  },
+  {
+   "q": "Why does Audrey's wish — that she were godly, since the priest is doubtful — matter?",
+   "choices": [
+    "Her simple piety keeps embarrassing the arrangements: Audrey wants the marriage real, and her plain wish shames the men's calculations about its validity",
+    "Audrey hopes to become a nun instead",
+    "Audrey misunderstands the ceremony",
+    "Audrey is testing Touchstone's faith"
+   ],
+   "answer": 0,
+   "explain": "Once again the goatherd's honesty is the scene's standard: everyone else is negotiating with the sacrament; Audrey simply wants it.",
+   "quote": "By my troth, we that have good wits have much to answer for",
+   "anchor": "Act V, Scene I · The Forest of Arden",
+   "part": 18
+  },
+  {
+   "q": "Why is William's retreat — 'God rest you merry, sir' — the scene's grace note?",
+   "choices": [
+    "William is secretly relieved to lose Audrey",
+    "The defeated suitor withdraws with a blessing instead of a threat: Arden's contests, unlike the court's, can end in courtesy from the loser",
+    "William fears Touchstone's master",
+    "William has another sweetheart waiting"
+   ],
+   "answer": 1,
+   "explain": "Even rivalry in the forest resolves without blood — the pastoral's manners improving on the palace's, where a lost suit meant exile.",
+   "quote": "It is meat and drink to me to see a clown",
+   "anchor": "Act V, Scene I · The Forest of Arden",
+   "part": 18
+  },
+  {
+   "q": "Why does Silvius deliver Phoebe's letter faithfully though it wounds him?",
+   "choices": [
+    "He cannot read and does not know its contents",
+    "He hopes Ganymede will refuse her",
+    "Because his love is service without conditions: he carries his mistress's passion for another man as carefully as he would his own suit",
+    "Phoebe has threatened his life"
+   ],
+   "answer": 2,
+   "explain": "'It is to be all made of fantasy, all made of passion' is Rosalind's verdict on such love — Silvius's errand is that fantasy's purest act.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "What does Rosalind's reading of the letter — 'She Phoebes me' — accuse Phoebe of?",
+   "choices": [
+    "Of stealing Orlando's verses",
+    "Of writing in code to Frederick",
+    "Of forging Ganymede's signature",
+    "Of turning her scorn into a style: the shepherdess who froze Silvius now writes burning verses to Ganymede, and marks her letters like a tyrant"
+   ],
+   "answer": 3,
+   "explain": "'She Phoebes me' coins a verb for the treatment: to be Phoebe'd is to be alternately scorched and frozen by a shepherdess's pen.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "Why does Rosalind tell Silvius his love is 'all made of fantasy, all made of passion, and all made of wishes'?",
+   "choices": [
+    "To diagnose the pastoral disease in its perfected case: Silvius's devotion is a composition, not a relationship — it would not survive Phoebe actually yielding",
+    "She is quoting Phoebe's letter",
+    "She wants Silvius to love her instead",
+    "She is rehearsing a speech for Orlando"
+   ],
+   "answer": 0,
+   "explain": "The triad is Ganymede's final lecture: love as literature, administered to the forest's most literary lover.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "Why does Orlando's entrance — arm in a sling — change the scene's register?",
+   "choices": [
+    "Orlando is pretending to be wounded",
+    "Because real injury enters the love-games: the lioness's wound is the one unfeigned thing in Arden, and Rosalind's faint at its napkin has already told us what it costs her",
+    "The sling is a fashion of Duke Senior's court",
+    "Orlando was hurt wrestling Charles again"
+   ],
+   "answer": 1,
+   "explain": "The sling is the plot's receipt: somebody bled for the conversions the comedy is enjoying.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "Why does Ganymede promise that tomorrow Orlando shall marry Rosalind — 'if ever I marry woman, it shall be she' in Phoebe's case?",
+   "choices": [
+    "She has found a priest willing to marry a spirit",
+    "She expects Frederick's pardon to arrive",
+    "Rosalind is scheduling the unmasking: she binds every lover to appear at the Duke's tomorrow, where Hymen and her woman's clothes will settle all four suits at once",
+    "She plans to leave Arden secretly"
+   ],
+   "answer": 2,
+   "explain": "The promises are drafted like contracts — Orlando's marriage, Phoebe's, Silvius's — all redeemable only in her true person.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "Why does Phoebe accept Ganymede's harsh terms — that if 'he' refuses her, she must take Silvius?",
+   "choices": [
+    "Silvius has bribed her with sheep",
+    "She believes Ganymede is joking",
+    "She fears Duke Senior's anger",
+    "Because the terms are spoken by the beloved: even a conditional sentence from Ganymede is a treasure to Phoebe, and she binds herself by it gladly"
+   ],
+   "answer": 3,
+   "explain": "The bargain is the resolution's keystone: Phoebe's own vow will marry her to Silvius when the 'youth' turns out to be a woman.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "What does Rosalind's aside — that she will 'prove a busy actor' in tomorrow's business — announce?",
+   "choices": [
+    "That the heroine is taking the author's chair: she has written the ending's conditions and will now stage-manage gods, dukes and lovers into it",
+    "She plans to join the Duke's players",
+    "She will impersonate Hymen",
+    "She expects to faint again"
+   ],
+   "answer": 0,
+   "explain": "The promise converts Act V's last scene from discovery to performance — Rosalind's production, with Hymen as her special effect.",
+   "quote": "It is to be all made of fantasy,",
+   "anchor": "Act V, Scene II · Another part of the Forest",
+   "part": 19
+  },
+  {
+   "q": "What does the song 'It was a lover and his lass' celebrate?",
+   "choices": [
+    "A harvest festival in Arden",
+    "Love in season: spring, the primrose banks, and country people taking the present time — 'this carol they began that hour'",
+    "The Duke's return to court",
+    "Touchstone's wedding feast"
+   ],
+   "answer": 1,
+   "explain": "'It was a lover and his lass, with a hey, and a ho, and a hey nonino' — the song is the pastoral's simplest statement, offered without irony.",
+   "quote": "It was a lover and his lass",
+   "anchor": "Act V, Scene III · Another part of the Forest",
+   "part": 20
+  },
+  {
+   "q": "Why does Touchstone call the song 'untunable' matter yet listen to it all?",
+   "choices": [
+    "He is being paid to attend",
+    "He hopes to learn the song for Audrey",
+    "His criticism is professional and his pleasure is real: 'the note was very untuneable' but the pages sing the wedding party toward tomorrow's resolutions",
+    "He mistakes the pages for forest spirits"
+   ],
+   "answer": 2,
+   "explain": "Touchstone's review — nonsense in the refrain, truth in the singing — is the audience's instruction for the whole pastoral.",
+   "quote": "With a hey, and a ho, and a hey nonino",
+   "anchor": "Act V, Scene III · Another part of the Forest",
+   "part": 20
+  },
+  {
+   "q": "Why is the song placed immediately before the final scene?",
+   "choices": [
+    "To give Rosalind time to change costume",
+    "To announce Frederick's conversion",
+    "To introduce the pages as new suitors",
+    "As a palate cleanser and a thesis: after letters, lions and conversions, two pages reduce the play to its element — lovers, spring, and time taken while it is offered"
+   ],
+   "answer": 3,
+   "explain": "'And therefore take the present time' is the song's moral and the play's: every resolution tomorrow is a present time finally taken.",
+   "quote": "It was a lover and his lass",
+   "anchor": "Act V, Scene III · Another part of the Forest",
+   "part": 20
+  },
+  {
+   "q": "What does 'Spring, the sweet spring, is the year's pleasant king' add?",
+   "choices": [
+    "A coronation to set against the dukes': nature's kingship, renewed annually and shared with birds and lovers, outranks Frederick's and even Senior's",
+    "A claim that spring lasts all year in Arden",
+    "A coded praise of Duke Senior",
+    "The pages' invention on the spot"
+   ],
+   "answer": 0,
+   "explain": "The verse quietly settles the play's politics: the true sovereign of Arden is a season.",
+   "quote": "With a hey, and a ho, and a hey nonino",
+   "anchor": "Act V, Scene III · Another part of the Forest",
+   "part": 20
+  },
+  {
+   "q": "Why do the pages insist their song was composed for country folk 'that made it'?",
+   "choices": [
+    "They are modest about their authorship",
+    "Because Arden's culture is presented as native, not imported: the exiles have been living inside a pastoral that was singing before they arrived",
+    "They fear Touchstone's criticism",
+    "The song is a state secret"
+   ],
+   "answer": 1,
+   "explain": "The detail honours the forest's prior inhabitants — Silvius, Corin, the pages — whose world the courtiers borrowed.",
+   "quote": "It was a lover and his lass",
+   "anchor": "Act V, Scene III · Another part of the Forest",
+   "part": 20
+  },
+  {
+   "q": "What does Touchstone's parting — that he and Audrey will 'dance' tomorrow in the general joy — promise?",
+   "choices": [
+    "That Touchstone will perform at the feast",
+    "That Audrey has learned to dance",
+    "That the fool's marriage will be folded into the finale's order: even the cynical match is to be regularised by Hymen's ceremony",
+    "That the wedding is postponed"
+   ],
+   "answer": 2,
+   "explain": "His exit with Audrey, hand in hand toward the masque, is the subplot's quiet happy ending in advance.",
+   "quote": "With a hey, and a ho, and a hey nonino",
+   "anchor": "Act V, Scene III · Another part of the Forest",
+   "part": 20
+  },
+  {
+   "q": "Why does Rosalind enter in women's clothes with Hymen beside her?",
+   "choices": [
+    "She has been ordered by her father to unmask",
+    "Hymen is her uncle in disguise",
+    "The Duke demands proof of her sex",
+    "Because the resolution must be sacramental, not merely explanatory: Hymen, god of marriage, presides while Ganymede dissolves into Rosalind and the vows made in play are ratified in earnest"
+   ],
+   "answer": 3,
+   "explain": "'Proceed, proceed; we’ll regulate you after' is not her line but the scene's spirit — Hymen's masque first, explanations after.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "Why does Hymen's song insist 'Wedlock is Juno's crown'?",
+   "choices": [
+    "To give the four marriages a theology: marriage is not the plot's convenience but heaven's own institution, blessing Arden's improvised unions into order",
+    "Juno is Duke Senior's patron",
+    "Hymen is advertising his services",
+    "The song was written for Frederick's court"
+   ],
+   "answer": 0,
+   "explain": "'O blessed bond of board and bed' — the masque converts a forest clearing into a temple for the length of a song.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "How are Phoebe's claims settled?",
+   "choices": [
+    "Phoebe is ordered by the Duke to marry Silvius",
+    "By her own vow: Ganymede revealed as a woman, Phoebe's condition triggers — 'if she refuse not Silvius' — and she accepts the shepherd with a convert's speed: 'I will not eat my word'",
+    "Silvius wins her by a wrestling throw",
+    "Phoebe discovers Ganymede is married"
+   ],
+   "answer": 1,
+   "explain": "The settlement honours the letter of her bargain, and Phoebe's grace in keeping it is her redemption from scorn.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "Why does the news of Frederick's conversion arrive by messenger (Jaques de Boys) instead of onstage?",
+   "choices": [
+    "Frederick's actor had left the company",
+    "The conversion is a rumour the Duke doubts",
+    "Because the play's interest is in Arden, not the palace: Frederick, meeting a hermit at the forest's edge, has resigned the crown — reported, like all the palace's acts, at a distance",
+    "Shakespeare forgot to stage it"
+   ],
+   "answer": 2,
+   "explain": "'I am the second son of old Sir Rowland' is the messenger's credential — the middle brother arrives with the news that restores everyone's estates.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "What does Frederick's conversion — 'he hath resign'd his crown' in substance — restore?",
+   "choices": [
+    "Only Rosalind's dowry",
+    "The wrestling championship",
+    "Oliver's lands but not Orlando's prospects",
+    "Everything the usurpation took: Duke Senior's dukedom (which he offers to resign in turn to the forest), the exiles' lands, and Rosalind's inheritance"
+   ],
+   "answer": 3,
+   "explain": "The restoration is total and unearned by any army — Arden's hermit has done what the Duke's courtiers could not.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "Why does Jaques refuse to join the dance and follow Frederick to the monastery instead?",
+   "choices": [
+    "Because his element is observation, not participation: 'Out of these convertites there is much matter to be heard and learn'd' — the satirist chooses the newest subject over the feast",
+    "He is offended by the marriages",
+    "He fears Frederick's soldiers",
+    "He has vowed never to dance"
+   ],
+   "answer": 0,
+   "explain": "Jaques's exit is his consistency rewarded: the play lets its melancholic leave the comedy without converting him, which is its tolerance in action.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "Why does Duke Senior close the scene by beginning the rites 'in this order' — measures, then revels?",
+   "choices": [
+    "The musicians demand a set order",
+    "Because the restored duke's first act is ceremony rightly ordered: the forest's improvised joy is to be formalised, not ended, by the return of rank",
+    "Frederick's conversion requires a ritual",
+    "The couples are tired from the masque"
+   ],
+   "answer": 1,
+   "explain": "'Fear not, make fall’n my name a place at court' belongs to another play's idiom — here the Duke's close is simpler: dance first, and let the stories be told in the dancing.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "What does Touchstone's presentation of Audrey to the Duke accomplish?",
+   "choices": [
+    "It exposes Audrey as a runaway heiress",
+    "It earns Touchstone a knighthood",
+    "It claims the fool's marriage a place in the general order: 'a poor virgin, sir, an ill-favoured thing, sir, but mine own' — the humblest couple is blessed with the rest",
+    "It delays the dance until midnight"
+   ],
+   "answer": 2,
+   "explain": "The introduction is Touchstone's sincerity in his own dialect: possession confessed as love, before the whole court.",
+   "quote": "I am the second son of old Sir Rowland",
+   "anchor": "Act V, Scene IV · Another part of the Forest",
+   "part": 21
+  },
+  {
+   "q": "Why is it remarkable that Rosalind speaks the epilogue?",
+   "choices": [
+    "The actor playing Orlando refused",
+    "Epilogues were illegal for women characters",
+    "Celia was meant to speak it",
+    "Epilogues belonged to clowns and heroes; giving it to the heroine — who has directed the play's ending — crowns her authorship: 'It is not the fashion to see the lady the epilogue'"
+   ],
+   "answer": 3,
+   "explain": "'My way is to conjure you' — she conjures the audience as she conjured the forest: by charm, conditions, and applause.",
+   "quote": "My way is to conjure you",
+   "anchor": "Epilogue",
+   "part": 22
+  },
+  {
+   "q": "What does Rosalind ask the women in the audience to do?",
+   "choices": [
+    "To like as much of the play as pleases them, for the men's sakes — and the men, for the women's: a conjuration by mutual affection, in the play's own currency",
+    "To applaud louder than the men",
+    "To forgive Touchstone's jokes",
+    "To marry within the year"
+   ],
+   "answer": 0,
+   "explain": "The charge distributes the play's judgement between the sexes as the play distributed its wit — evenly, and by appeal to love.",
+   "quote": "My way is to conjure you",
+   "anchor": "Epilogue",
+   "part": 22
+  },
+  {
+   "q": "Why does she say 'If I were a woman I would kiss as many of you as had beards that pleas'd me'?",
+   "choices": [
+    "She is quoting Orlando's vow",
+    "The boy actor's joke, folded into the character's: Ganymede's whole existence flickers in the conditional — the play's disguise winks at the audience one last time",
+    "She fears the men's disapproval",
+    "She is promising a second performance"
+   ],
+   "answer": 1,
+   "explain": "The line (with its period spellings) is the epilogue's signature: fiction and fact embrace and part in a single sentence.",
+   "quote": "My way is to conjure you",
+   "anchor": "Epilogue",
+   "part": 22
+  },
+  {
+   "q": "What does 'conjure' mean as Rosalind uses it?",
+   "choices": [
+    "She threatens a curse on critics",
+    "She is performing a real charm",
+    "Not magic but adjuration: she binds the audience by their own pleasures — 'I charge you, O women... I charge you, O men' — applause as a spell the audience casts on itself",
+    "She wants the audience to sing"
+   ],
+   "answer": 2,
+   "explain": "The magician of Arden ends as Prospero will begin: the play's power was always the audience's willingness, formally requested.",
+   "quote": "My way is to conjure you",
+   "anchor": "Epilogue",
+   "part": 22
+  },
+  {
+   "q": "Why does the epilogue mention the play's shortcomings — 'if it be true that good wine needs no bush'?",
+   "choices": [
+    "The company expects a hostile audience",
+    "The play has been performed without rehearsal",
+    "Rosalind is apologising for the disguise plot",
+    "To disarm criticism by owning it: a good play, like good wine, needs no advertisement — and a bad epilogue, she jokes, needs no good play"
+   ],
+   "answer": 3,
+   "explain": "The modesty is the final performance of the quality the play has praised throughout: wit that knows its own measure.",
+   "quote": "My way is to conjure you",
+   "anchor": "Epilogue",
+   "part": 22
+  },
+  {
+   "q": "Why does she curtsy at the end rather than bow?",
+   "choices": [
+    "Because the character, not the actor, takes the farewell: Rosalind restored to women's clothes performs the woman's courtesy — the disguise's last gesture is its removal",
+    "The actor forgot the staging",
+    "Curtsies were required by law",
+    "Celia was meant to bow for her"
+   ],
+   "answer": 0,
+   "explain": "'And thus I take my leave' in spirit — the curtsy is the play's final proof of identity, offered to the only witnesses left: us.",
+   "quote": "My way is to conjure you",
+   "anchor": "Epilogue",
+   "part": 22
+  }
+ ]
+}

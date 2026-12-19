@@ -1,0 +1,2372 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Before any march, we count. Sit with me in the temple a while, and let us do the sums.",
+  "1": "War is a hungry guest. Come, let us count what a hundred thousand men truly cost.",
+  "2": "The finest victory leaves the enemy's country whole. Let us learn to win before the fighting starts.",
+  "3": "First make yourself unbeatable; then wait. The enemy himself will bring you your opening.",
+  "4": "Two methods only, direct and indirect, yet their combinations never end. Watch the circle turn.",
+  "5": "Be water, not stone. We shall flow where the enemy is not, and strike where he is thin.",
+  "6": "The long road can be the short one, if it leads where the enemy is not. Mind the baggage, though.",
+  "7": "No road is always right. Even the sovereign's order may be the one thing not to obey.",
+  "8": "The country speaks, and so does the enemy's camp. Dust, birds, and cooking-pots all have something to tell us.",
+  "9": "Six grounds, six calamities, and all of them the general's own doing. Let us walk the country carefully.",
+  "10": "Nine grounds, nine tempers of an army. Deep country binds men together; shallow country scatters them.",
+  "11": "Fire is a servant with conditions: dry weather, rising wind, and a general who knows when not to strike.",
+  "12": "Armies move on knowledge, not on spirits. Let us meet the five kinds of spy, and prize the converted one most."
+ },
+ "questions": [
+  {
+   "q": "Why does Sun Tzu insist the art of war can on no account be neglected?",
+   "choices": [
+    "Because it is a matter of life and death, a road either to safety or to ruin",
+    "Because a state's glory depends on displaying its armies abroad",
+    "Because neighboring states will despise a ruler who studies nothing",
+    "Because war is the natural condition of states and cannot be avoided"
+   ],
+   "answer": 0,
+   "explain": "War decides whether the state survives at all, so studying it is not optional learning but a matter of survival.",
+   "quote": "It is a matter of life and death, a road either to safety or to ruin.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Which five constant factors govern the art of war?",
+   "choices": [
+    "Numbers, weapons, supplies, terrain, and the season of the year",
+    "The Moral Law, Heaven, Earth, the Commander, and Method and discipline",
+    "Deception, speed, concentration, surprise, and knowledge of the enemy",
+    "The ruler, the general, the officers, the soldiers, and the people"
+   ],
+   "answer": 1,
+   "explain": "These five heads frame every deliberation; a general who knows them will be victorious, and one who does not will fail.",
+   "quote": "These are: (1) The Moral Law; (2) Heaven; (3) Earth; (4) The Commander; (5) Method and discipline.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "What does the Moral Law actually do for a ruler?",
+   "choices": [
+    "It teaches the people the rituals proper to wartime sacrifice",
+    "It guarantees that Heaven sends favorable weather for campaigns",
+    "It causes the people to be in complete accord with their ruler, following him regardless of danger",
+    "It restrains the ruler from taxing the people during a war"
+   ],
+   "answer": 2,
+   "explain": "The Moral Law is about unity between ruler and people: they will follow him regardless of their lives, undismayed by any danger.",
+   "quote": "The MORAL LAW causes the people to be in complete accord with their ruler",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "In Sun Tzu's system, what does 'Heaven' signify?",
+   "choices": [
+    "The favor of the gods toward a righteous cause",
+    "The moral character of the sovereign",
+    "The stars by which the days for battle are chosen",
+    "Night and day, cold and heat, times and seasons"
+   ],
+   "answer": 3,
+   "explain": "Heaven is a practical factor, not a religious one: weather, light, and the seasons that shape what an army can do.",
+   "quote": "HEAVEN signifies night and day, cold and heat, times and seasons.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Which set of virtues must the Commander embody?",
+   "choices": [
+    "Wisdom, sincerity, benevolence, courage, and strictness",
+    "Speed, secrecy, severity, frugality, and ambition",
+    "Patience, silence, humility, endurance, and luck",
+    "Loyalty, obedience, piety, thrift, and caution"
+   ],
+   "answer": 0,
+   "explain": "The Commander is one of the five factors, and his character is specified: wisdom and sincerity first, then benevolence, courage, and strictness.",
+   "quote": "The COMMANDER stands for the virtues of wisdom, sincerity, benevolence, courage and strictness.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Why does Sun Tzu have the general compare the two sides under seven considerations before fighting?",
+   "choices": [
+    "So the sovereign can be persuaded to fund the campaign",
+    "Because by means of them he can forecast victory or defeat",
+    "So that blame for a defeat can be assigned in advance",
+    "Because ritual requires seven questions to be asked in the temple"
+   ],
+   "answer": 1,
+   "explain": "The comparison of sovereigns, generals, discipline, strength, training, and rewards is a forecasting tool, not a ceremony.",
+   "quote": "By means of these seven considerations I can forecast victory or defeat.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "What should happen to a general who will not hearken to Sun Tzu's counsel?",
+   "choices": [
+    "He should be given a smaller command until he learns",
+    "He should be sent to study the five factors for a year",
+    "He should be dismissed, since he will suffer defeat",
+    "He should be retained, because obedience to the sovereign matters more"
+   ],
+   "answer": 2,
+   "explain": "Counsel ignored leads to defeat, so the remedy is blunt: let such a one be dismissed.",
+   "quote": "The general that hearkens not to my counsel nor acts upon it, will suffer defeat: --let such a one be dismissed!",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Why should a general modify his plans even after careful deliberation?",
+   "choices": [
+    "Because the enemy's spies will learn any plan that stays fixed",
+    "Because the sovereign may change his mind at any moment",
+    "Because the soldiers grow restless if a plan is followed too long",
+    "Because circumstances change, and plans must be modified as they prove favorable or not"
+   ],
+   "answer": 3,
+   "explain": "The five factors frame the plan, but Sun Tzu adds that helpful circumstances beyond the ordinary rules should also be used, and plans adjusted accordingly.",
+   "quote": "According as circumstances are favorable, one should modify one's plans.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "On what is all warfare based?",
+   "choices": [
+    "Deception",
+    "Superior numbers",
+    "The moral law",
+    "Speed of movement"
+   ],
+   "answer": 0,
+   "explain": "After the calculations comes the famous turn: all warfare is based on deception, so appearances must be managed as carefully as forces.",
+   "quote": "All warfare is based on deception.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Your army is near the enemy. According to the doctrine of deception, what should the enemy be made to believe?",
+   "choices": [
+    "That you are near, so that he grows afraid and retreats",
+    "That you are far away",
+    "That you are preparing a siege and need three months",
+    "That your forces are divided and quarrelling"
+   ],
+   "answer": 1,
+   "explain": "Deception inverts every true state: near must seem far, far must seem near, able must seem unable.",
+   "quote": "when we are near, we must make the enemy believe we are far away",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Why pretend to be weak before an opponent of choleric temper?",
+   "choices": [
+    "So that he will offer you a truce out of pity",
+    "So that your own men will fight harder out of shame",
+    "So that he may grow arrogant and overreach",
+    "So that his allies will abandon him as a bully"
+   ],
+   "answer": 2,
+   "explain": "Against a choleric opponent you irritate him and feed his arrogance with a show of weakness, so his temper does your work for you.",
+   "quote": "Pretend to be weak, that he may grow arrogant.",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "Why do many calculations in the temple lead to victory?",
+   "choices": [
+    "Because the gods favor generals who deliberate longest",
+    "Because a long council frightens the enemy's spies",
+    "Because the sovereign trusts a general who is slow to act",
+    "Because calculation reveals the balance of the five factors before lives are staked on it"
+   ],
+   "answer": 3,
+   "explain": "The general who wins makes many calculations before the battle is fought; the one who loses makes few, and no calculation at all is worst of all.",
+   "quote": "Thus do many calculations lead to victory, and few calculations to defeat",
+   "anchor": "I. Laying Plans",
+   "part": 0
+  },
+  {
+   "q": "What does it cost per day to keep an army of 100,000 men in the field?",
+   "choices": [
+    "A thousand ounces of silver",
+    "A hundred ounces of silver",
+    "Ten thousand bushels of grain",
+    "Four-tenths of the state's total revenue"
+   ],
+   "answer": 0,
+   "explain": "Chariots, armor, guests, glue and paint included, the expenditure at home and at the front reaches a thousand ounces of silver per day.",
+   "quote": "will reach the total of a thousand ounces of silver per day",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "Why is a victory that is long in coming so damaging, even if it eventually arrives?",
+   "choices": [
+    "Because the enemy uses the delay to hire allies",
+    "Because men's weapons grow dull and their ardor is damped, and strength and treasure are spent",
+    "Because the sovereign will replace the general out of impatience",
+    "Because long campaigns violate the Moral Law"
+   ],
+   "answer": 1,
+   "explain": "Delay blunts weapons, ardor, strength, and treasure all at once, and then other chieftains spring up to take advantage of your extremity.",
+   "quote": "if victory is long in coming, then men's weapons will grow dull and their ardor will be damped",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "What happens when a state's weapons are dulled, its strength exhausted, and its treasure spent?",
+   "choices": [
+    "The people rise in revolt against the ruler",
+    "The army mutinies and elects a new general",
+    "Other chieftains spring up to take advantage of its extremity",
+    "Heaven sends a season of plenty to restore it"
+   ],
+   "answer": 2,
+   "explain": "Exhaustion is an invitation: rivals exploit the extremity, and then no man, however wise, can avert the consequences.",
+   "quote": "other chieftains will spring up to take advantage of your extremity",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "What has cleverness never been seen associated with in war?",
+   "choices": [
+    "Deception",
+    "Foraging on the enemy",
+    "Sieges",
+    "Long delays"
+   ],
+   "answer": 3,
+   "explain": "Stupid haste exists, Sun Tzu concedes, but cleverness has never been seen associated with long delays.",
+   "quote": "cleverness has never been seen associated with long delays",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "What does Sun Tzu say of countries and prolonged warfare?",
+   "choices": [
+    "There is no instance of a country having benefited from prolonged warfare",
+    "Most countries profit from it in the end",
+    "Only large countries can benefit from it",
+    "A country benefits if it forages on the enemy throughout"
+   ],
+   "answer": 0,
+   "explain": "The verdict is absolute: no country has ever benefited from prolonged warfare, which is why the chapter presses for speed.",
+   "quote": "There is no instance of a country having benefited from prolonged warfare.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "Why can only someone thoroughly acquainted with the evils of war understand the profitable way of carrying it on?",
+   "choices": [
+    "Because profit in war is measured in captured chariots",
+    "Because knowing war's costs is what teaches a general to keep it short and live off the enemy",
+    "Because the evils of war frighten soldiers into obedience",
+    "Because only a veteran can be trusted with the treasury"
+   ],
+   "answer": 1,
+   "explain": "The profitable way (speed, no second levy, foraging on the enemy) only makes sense to someone who has fully reckoned war's evils.",
+   "quote": "It is only one who is thoroughly acquainted with the evils of war that can thoroughly understand the profitable way of carrying it on.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "How does the skillful soldier handle levies and supply-wagons?",
+   "choices": [
+    "He raises a second levy before the first is exhausted",
+    "He loads his supply-wagons three times to be safe",
+    "He does not raise a second levy, and his supply-wagons are not loaded more than twice",
+    "He leaves supply entirely to the local population"
+   ],
+   "answer": 2,
+   "explain": "Economy is the mark of skill: one levy, wagons loaded at most twice, and the rest taken from the enemy.",
+   "quote": "The skillful soldier does not raise a second levy, neither are his supply-wagons loaded more than twice.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "Why should an army forage on the enemy rather than haul all its food from home?",
+   "choices": [
+    "Because enemy provisions are of better quality",
+    "Because soldiers fight harder when they must hunt for food",
+    "Because home provisions spoil on long marches",
+    "Because transporting supplies from home impoverishes the state and drains the people"
+   ],
+   "answer": 3,
+   "explain": "Bring war material from home, but forage on the enemy: maintaining an army by contributions from a distance impoverishes the people.",
+   "quote": "Bring war material with you from home, but forage on the enemy.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "What does the mere proximity of an army do to the country around it?",
+   "choices": [
+    "It makes prices go up, and high prices drain away the people's substance",
+    "It protects the peasantry from bandits and tax collectors",
+    "It lowers prices because soldiers bring silver with them",
+    "It causes the peasantry to enlist in great numbers"
+   ],
+   "answer": 0,
+   "explain": "An army nearby raises prices; drained substance leads to heavy exactions, stripped homes, and three-tenths of income dissipated.",
+   "quote": "the proximity of an army causes prices to go up; and high prices cause the people's substance to be drained away.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "Why is one cartload of the enemy's provisions worth twenty of your own?",
+   "choices": [
+    "Because enemy provisions are fresher",
+    "Because your own cartload must survive a long, costly journey of transport",
+    "Because every cartload captured also denies it to the enemy",
+    "Because captured provisions need no guards"
+   ],
+   "answer": 1,
+   "explain": "The twenty-to-one ratio counts the cost of hauling your own supplies a thousand li; a single picul of the enemy's provender equals twenty from your own store.",
+   "quote": "One cartload of the enemy's provisions is equivalent to twenty of one's own",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "Why should captured soldiers be kindly treated and kept?",
+   "choices": [
+    "Because the Moral Law forbids all cruelty in war",
+    "Because prisoners can be exchanged for captured chariots",
+    "Because this is using the conquered foe to augment one's own strength",
+    "Because kindness shames the enemy's ruler into surrender"
+   ],
+   "answer": 2,
+   "explain": "Captured chariots are reflagged and mingled with your own, and captured soldiers kept and kindly treated: the conquered foe augments your strength.",
+   "quote": "The captured soldiers should be kindly treated and kept.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "What should a general's great object in war be?",
+   "choices": [
+    "A lengthy campaign that exhausts the enemy's treasury",
+    "The capture of the enemy's capital city",
+    "The complete destruction of the enemy's army",
+    "Victory, not lengthy campaigns"
+   ],
+   "answer": 3,
+   "explain": "Everything in the chapter (cost, dull ardor, drained people) converges on this: let your great object be victory, not lengthy campaigns.",
+   "quote": "In war, then, let your great object be victory, not lengthy campaigns.",
+   "anchor": "II. Waging War",
+   "part": 1
+  },
+  {
+   "q": "In the practical art of war, what is the best thing of all?",
+   "choices": [
+    "To take the enemy's country whole and intact",
+    "To destroy the enemy's army in a single decisive battle",
+    "To besiege the enemy's capital until it starves",
+    "To capture the enemy's general alive"
+   ],
+   "answer": 0,
+   "explain": "To shatter and destroy is not so good; the same holds down the scale, from a country to a company: capture entire rather than destroy.",
+   "quote": "the best thing of all is to take the enemy's country whole and intact",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "In what does supreme excellence consist?",
+   "choices": [
+    "In fighting and conquering in all your battles",
+    "In breaking the enemy's resistance without fighting",
+    "In never losing a single soldier",
+    "In surrounding an enemy ten times weaker than you"
+   ],
+   "answer": 1,
+   "explain": "To fight and conquer in all your battles is not supreme excellence; breaking resistance without fighting is.",
+   "quote": "supreme excellence consists in breaking the enemy's resistance without fighting",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "What is the highest form of generalship?",
+   "choices": [
+    "To attack the enemy's army in the field",
+    "To prevent the junction of the enemy's forces",
+    "To balk the enemy's plans",
+    "To besiege walled cities with patience"
+   ],
+   "answer": 2,
+   "explain": "The ranking descends: balk his plans first, then prevent his forces joining, then attack his army in the field, and worst of all, besiege walled cities.",
+   "quote": "the highest form of generalship is to balk the enemy's plans",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "What is the worst policy of all in this chapter's ranking?",
+   "choices": [
+    "Attacking the enemy's army in the field",
+    "Preventing the junction of the enemy's forces",
+    "Balking the enemy's plans",
+    "Besieging walled cities"
+   ],
+   "answer": 3,
+   "explain": "Sieges sit at the bottom of the ranking, and the rule is not to besiege walled cities if it can possibly be avoided.",
+   "quote": "and the worst policy of all is to besiege walled cities",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "Why does a siege so often end disastrously for the attacker?",
+   "choices": [
+    "Because the impatient general launches his men like swarming ants and loses a third of them while the town remains untaken",
+    "Because walled cities always have secret supplies",
+    "Because besieging armies are always betrayed by spies",
+    "Because the preparation of mantlets angers the gods"
+   ],
+   "answer": 0,
+   "explain": "Three months for mantlets, three more for mounds, and then irritation drives the general to an assault that slays one-third of his men to no effect.",
+   "quote": "with the result that one-third of his men are slain, while the town still remains untaken",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "How does the skillful leader subdue the enemy's troops?",
+   "choices": [
+    "By besieging their cities until they starve",
+    "Without any fighting at all",
+    "By defeating them in a pitched battle",
+    "By hiring them away with double pay"
+   ],
+   "answer": 1,
+   "explain": "He captures cities without laying siege to them and overthrows kingdoms without lengthy operations, keeping his own forces intact.",
+   "quote": "the skillful leader subdues the enemy's troops without any fighting",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "Your forces are five to the enemy's one. What does the rule prescribe?",
+   "choices": [
+    "Surround him",
+    "Divide your army into two",
+    "Attack him",
+    "Avoid him"
+   ],
+   "answer": 2,
+   "explain": "The scale runs: ten to one, surround; five to one, attack; twice as numerous, divide your army into two.",
+   "quote": "if our forces are ten to the enemy's one, to surround him; if five to one, to attack him",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "Your forces are slightly inferior in numbers. What should you do?",
+   "choices": [
+    "Offer battle at once, before the gap widens",
+    "Flee from him",
+    "Besiege the nearest walled city",
+    "Avoid the enemy"
+   ],
+   "answer": 3,
+   "explain": "Equally matched, you can offer battle; slightly inferior, avoid the enemy; quite unequal in every way, flee from him.",
+   "quote": "if slightly inferior in numbers, we can avoid the enemy",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "What is meant by 'hobbling the army'?",
+   "choices": [
+    "A ruler commanding the army to advance or retreat while ignorant that it cannot obey",
+    "Tethering the horses so the army cannot march at night",
+    "Marching the army fifty li until half of it falls behind",
+    "A general dividing his army against a stronger foe"
+   ],
+   "answer": 0,
+   "explain": "It is the first of three ways a ruler brings misfortune on his army: orders given in ignorance of whether the army can obey them.",
+   "quote": "By commanding the army to advance or to retreat, being ignorant of the fact that it cannot obey.",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "Why is it an essential for victory that the general not be interfered with by the sovereign?",
+   "choices": [
+    "Because sovereigns always favor lengthy campaigns",
+    "Because military capacity must be free to act on conditions in the field, which the distant ruler cannot see",
+    "Because the sovereign's orders travel too slowly to matter",
+    "Because the soldiers obey the general more willingly"
+   ],
+   "answer": 1,
+   "explain": "The fifth essential joins capacity with freedom from interference; a ruler who governs an army like a kingdom makes it restless and flings victory away.",
+   "quote": "He will win who has military capacity and is not interfered with by the sovereign.",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "What follows if you know the enemy and know yourself?",
+   "choices": [
+    "You will win every battle without loss",
+    "You will win half your battles and lose half",
+    "You need not fear the result of a hundred battles",
+    "You will succumb only if the ground is against you"
+   ],
+   "answer": 2,
+   "explain": "Knowing both sides removes fear across a hundred battles; knowing only yourself trades victory for defeat, and knowing neither means succumbing in every battle.",
+   "quote": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "Which is listed first among the five essentials for victory?",
+   "choices": [
+    "Knowing how to handle both superior and inferior forces",
+    "Having an army animated by the same spirit throughout all its ranks",
+    "Waiting, prepared, to take the enemy unprepared",
+    "Knowing when to fight and when not to fight"
+   ],
+   "answer": 3,
+   "explain": "Knowing when to fight and when not to fight heads the list, before handling forces, unity of spirit, preparation, and freedom from the sovereign's interference.",
+   "quote": "He will win who knows when to fight and when not to fight.",
+   "anchor": "III. Attack By Stratagem",
+   "part": 2
+  },
+  {
+   "q": "What did the good fighters of old do first?",
+   "choices": [
+    "They put themselves beyond the possibility of defeat, then waited for an opportunity of defeating the enemy",
+    "They sought out the enemy's weakest detachment",
+    "They attacked before the enemy could concentrate",
+    "They made many calculations in the temple"
+   ],
+   "answer": 0,
+   "explain": "Order matters: security against defeat first, because that lies in our own hands; the chance to defeat the enemy comes later, from him.",
+   "quote": "The good fighters of old first put themselves beyond the possibility of defeat",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "Why can a good fighter secure himself against defeat but not make certain of defeating the enemy?",
+   "choices": [
+    "Because the enemy always has more spies",
+    "Because the opportunity of defeating the enemy is provided by the enemy himself",
+    "Because Heaven decides all victories in the end",
+    "Because defensive positions cannot be held indefinitely"
+   ],
+   "answer": 1,
+   "explain": "Defense is in our own hands; the opening for victory is not. Hence one may know how to conquer without being able to do it.",
+   "quote": "the opportunity of defeating the enemy is provided by the enemy himself",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "What does standing on the defensive indicate?",
+   "choices": [
+    "A superabundance of strength",
+    "Cowardice in the commander",
+    "Insufficient strength",
+    "That the enemy has been deceived"
+   ],
+   "answer": 2,
+   "explain": "Defensive tactics imply insufficient strength; attacking implies a superabundance of it. The posture honestly reflects the balance.",
+   "quote": "Standing on the defensive indicates insufficient strength; attacking, a superabundance of strength.",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "How does the general skilled in defense make himself safe?",
+   "choices": [
+    "He flashes forth from the topmost heights of heaven",
+    "He surrounds his camp with a deep ditch and high rampart",
+    "He divides his army so no blow can destroy it whole",
+    "He hides in the most secret recesses of the earth"
+   ],
+   "answer": 3,
+   "explain": "Defense hides like something buried in the earth; attack, by contrast, flashes forth from the topmost heights of heaven.",
+   "quote": "The general who is skilled in defense hides in the most secret recesses of the earth",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "Why do the clever fighter's victories bring him neither reputation for wisdom nor credit for courage?",
+   "choices": [
+    "Because he wins by making no mistakes, against an enemy already defeated, so the victory looks easy",
+    "Because he refuses all honors offered by the Empire",
+    "Because his victories are won in secret and never reported",
+    "Because the common herd cannot recognize a real victory"
+   ],
+   "answer": 0,
+   "explain": "He excels in winning with ease: no dramatic struggle, no mistakes, and so no applause. Lifting an autumn hair is no sign of great strength either.",
+   "quote": "Hence his victories bring him neither reputation for wisdom nor credit for courage.",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "What establishes the certainty of victory, according to this chapter?",
+   "choices": [
+    "Overwhelming numbers",
+    "Making no mistakes",
+    "Attacking at dawn",
+    "Knowing the enemy's plans through spies"
+   ],
+   "answer": 1,
+   "explain": "Making no mistakes means conquering an enemy that is already defeated: the outcome was settled before the fighting began.",
+   "quote": "Making no mistakes is what establishes the certainty of victory, for it means conquering an enemy that is already defeated.",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "How does the victorious strategist differ from the one destined to defeat?",
+   "choices": [
+    "He fights first and looks for victory afterwards",
+    "He seeks battle whenever the sovereign commands it",
+    "He only seeks battle after the victory has been won",
+    "He avoids battle until his army is twice the enemy's"
+   ],
+   "answer": 2,
+   "explain": "The doomed man fights first and afterwards looks for victory; the victorious strategist reverses the order entirely.",
+   "quote": "the victorious strategist only seeks battle after the victory has been won",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "By what means does the consummate leader control success?",
+   "choices": [
+    "By rewarding his men beyond all rule and measure",
+    "By keeping his officers in total ignorance of his plans",
+    "By modifying his tactics in relation to his opponent",
+    "By cultivating the moral law and strictly adhering to method and discipline"
+   ],
+   "answer": 3,
+   "explain": "Success is controllable because it rests on things in the leader's own keeping: the moral law, method, and discipline.",
+   "quote": "The consummate leader cultivates the moral law, and strictly adheres to method and discipline",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "In the chain of military method, what does Measurement owe its existence to?",
+   "choices": [
+    "Earth",
+    "Calculation",
+    "Victory",
+    "Estimation of quantity"
+   ],
+   "answer": 0,
+   "explain": "The chain runs upward from the ground itself: Measurement from Earth, Estimation from Measurement, Calculation from Estimation, Balancing of chances from Calculation, Victory from Balancing.",
+   "quote": "Measurement owes its existence to Earth; Estimation of quantity to Measurement; Calculation to Estimation of quantity",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "A victorious army facing a routed one is compared to what?",
+   "choices": [
+    "A grindstone dashed against an egg",
+    "A pound's weight placed in the scale against a single grain",
+    "Pent-up waters bursting into a chasm",
+    "A round stone rolled down a mountain"
+   ],
+   "answer": 1,
+   "explain": "The scale image closes the chain of method: proper calculation makes the contest as unequal as a pound against a single grain.",
+   "quote": "A victorious army opposed to a routed one, is as a pound's weight placed in the scale against a single grain.",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "Why is seeing victory only when it is obvious not the acme of excellence?",
+   "choices": [
+    "Because obvious victories are usually traps set by the enemy",
+    "Because the Empire's praise corrupts the general who receives it",
+    "Because anyone in the common herd can see such a victory; excellence lies in foreseeing what is not yet plain",
+    "Because a victory seen too early tempts a general to haste"
+   ],
+   "answer": 2,
+   "explain": "Seeing the sun and moon is no sign of sharp sight. Excellence is perceiving victory before it is within the ken of the common herd.",
+   "quote": "To see victory only when it is within the ken of the common herd is not the acme of excellence.",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "What does Sun Tzu say about lifting an autumn hair?",
+   "choices": [
+    "It is the first exercise in a soldier's training",
+    "It shows the delicacy of touch a general needs",
+    "It is a feat only the ancients could perform",
+    "It is no sign of great strength"
+   ],
+   "answer": 3,
+   "explain": "Autumn hair, sun and moon, thunder: feats everyone can manage prove nothing. The clever fighter's ease works the same way in reverse.",
+   "quote": "To lift an autumn hair is no sign of great strength",
+   "anchor": "IV. Tactical Dispositions",
+   "part": 3
+  },
+  {
+   "q": "Controlling a large force rests on the same principle as controlling a few men. What is that principle?",
+   "choices": [
+    "Dividing up their numbers",
+    "Instituting signs and signals for every unit",
+    "Keeping the men in ignorance of the plan",
+    "Rewarding the first to reach the enemy"
+   ],
+   "answer": 0,
+   "explain": "Scale changes nothing in principle: a large force is controlled by dividing it into its numbers, just as a small one is.",
+   "quote": "it is merely a question of dividing up their numbers",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "What makes fighting with a large army no different from fighting with a small one?",
+   "choices": [
+    "The use of local guides",
+    "The institution of signs and signals",
+    "The division of spoil among the men",
+    "The concealment of tactical dispositions"
+   ],
+   "answer": 1,
+   "explain": "Once numbers are subdivided, signs and signals let the whole host be handled as readily as a handful of men.",
+   "quote": "it is merely a question of instituting signs and signals",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "In all fighting, what is the direct method used for, and what are indirect methods needed for?",
+   "choices": [
+    "The direct secures victory; the indirect joins battle",
+    "The direct deceives the enemy; the indirect destroys him",
+    "The direct joins battle; indirect methods secure victory",
+    "The direct defends; the indirect attacks"
+   ],
+   "answer": 2,
+   "explain": "Direct methods may join the battle, but it is the indirect that wins it; the impact like a grindstone on an egg comes from weak points and strong.",
+   "quote": "the direct method may be used for joining battle, but indirect methods will be needed in order to secure victory",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "Why are indirect tactics compared to Heaven and Earth and the flow of rivers?",
+   "choices": [
+    "Because they are too vast for any enemy to understand",
+    "Because they follow the seasons like a farmer's calendar",
+    "Because they are granted only to righteous generals",
+    "Because, efficiently applied, they are inexhaustible and end only to begin anew"
+   ],
+   "answer": 3,
+   "explain": "Like the sun and moon and the four seasons, indirect tactics pass away to return once more; their combinations cannot be used up.",
+   "quote": "Indirect tactics, efficiently applied, are inexhausible as Heaven and Earth",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "What point is Sun Tzu making with the five musical notes, five colors, and five tastes?",
+   "choices": [
+    "That a few simple elements, combined, yield more variety than can ever be exhausted",
+    "That a general must master the arts as well as war",
+    "That armies should be organized in five divisions",
+    "That the enemy can be confused by music and banners"
+   ],
+   "answer": 0,
+   "explain": "Five notes give more melodies than can ever be heard; so too two methods of attack, combined, give an endless series of maneuvers.",
+   "quote": "There are not more than five musical notes, yet the combinations of these five give rise to more melodies",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "How do the direct and the indirect relate to each other?",
+   "choices": [
+    "The indirect must always come first, then the direct",
+    "They lead on to each other in turn, like moving in a circle with no end",
+    "They cancel each other out when used together",
+    "The direct is for day fighting and the indirect for night"
+   ],
+   "answer": 1,
+   "explain": "Neither method is a one-way street: each generates the other, and who can exhaust the possibilities of their combination?",
+   "quote": "The direct and the indirect lead on to each other in turn.",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "The onset of troops is compared to what?",
+   "choices": [
+    "The bending of a crossbow",
+    "The swoop of a falcon",
+    "The rush of a torrent that rolls stones along in its course",
+    "A thunderbolt falling in the night"
+   ],
+   "answer": 2,
+   "explain": "Onset is mass in motion, like a torrent; decision, the separate quality, is the falcon's well-timed swoop.",
+   "quote": "The onset of troops is like the rush of a torrent which will even roll stones along in its course.",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "What is the quality of decision compared to?",
+   "choices": [
+    "The releasing of a trigger",
+    "A round stone beginning to roll downhill",
+    "The wind moving through a forest",
+    "The well-timed swoop of a falcon that strikes and destroys its victim"
+   ],
+   "answer": 3,
+   "explain": "Decision is timing: the falcon destroys its victim because the swoop is well-timed, and the good fighter is prompt in his decision.",
+   "quote": "The quality of decision is like the well-timed swoop of a falcon",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "In the crossbow image, what do energy and decision each correspond to?",
+   "choices": [
+    "Energy is the bending of the crossbow; decision is the releasing of the trigger",
+    "Energy is the aim; decision is the arrow's flight",
+    "Energy is the trigger; decision is the bending of the bow",
+    "Energy is the bowstring; decision is the target"
+   ],
+   "answer": 0,
+   "explain": "Energy is stored, like a bent crossbow; decision is the instant of release. The good fighter is terrible in onset and prompt in decision.",
+   "quote": "Energy may be likened to the bending of a crossbow; decision, to the releasing of a trigger.",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "Why can an army simulate disorder without actually falling into disorder?",
+   "choices": [
+    "Because the enemy cannot see the army's interior arrangements",
+    "Because simulated disorder postulates perfect discipline, just as simulated fear postulates courage",
+    "Because the soldiers are trained to ignore all signals in battle",
+    "Because disorder among the enemy matters more than order at home"
+   ],
+   "answer": 1,
+   "explain": "The feints of this chapter are built on their opposites: hiding order beneath disorder is subdivision, courage beneath timidity is latent energy.",
+   "quote": "Simulated disorder postulates perfect discipline, simulated fear postulates courage; simulated weakness postulates strength.",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "Why does the skillful fighter hold out baits for the enemy?",
+   "choices": [
+    "To test whether the enemy's spies are watching",
+    "To exhaust the enemy's provisions before the battle",
+    "To keep the enemy on the march, while picked men lie in wait for him",
+    "To draw the enemy's chariots away from his infantry"
+   ],
+   "answer": 2,
+   "explain": "The bait is a leash: it keeps the enemy moving along a path you chose, toward the picked men waiting for him.",
+   "quote": "By holding out baits, he keeps him on the march; then with a body of picked men he lies in wait for him.",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "Why does the clever combatant not require too much from individuals?",
+   "choices": [
+    "Because individuals tire quickly in forced marches",
+    "Because rewards corrupt individual soldiers",
+    "Because discipline forbids singling any man out",
+    "Because he looks to the effect of combined energy and picks the right men to use it"
+   ],
+   "answer": 3,
+   "explain": "Men rightly placed become like rolling logs or stones; the momentum of a round stone down a mountain is the chapter's closing image of combined energy.",
+   "quote": "The clever combatant looks to the effect of combined energy, and does not require too much from individuals.",
+   "anchor": "V. Energy",
+   "part": 4
+  },
+  {
+   "q": "Why does the army that is first in the field hold an advantage?",
+   "choices": [
+    "Because it will be fresh for the fight, while the latecomer arrives exhausted after hastening to battle",
+    "Because it can choose the season of the battle",
+    "Because the first arrival may plunder the countryside",
+    "Because the enemy must attack uphill against it"
+   ],
+   "answer": 0,
+   "explain": "Arriving first means awaiting the enemy at rest; arriving second means a hurried march straight into battle. Hence the clever combatant imposes his will.",
+   "quote": "Whoever is first in the field and awaits the coming of the enemy, will be fresh for the fight",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "What defines the clever combatant in this chapter's opening?",
+   "choices": [
+    "He never fights except at ten to one odds",
+    "He imposes his will on the enemy and does not allow the enemy's will to be imposed on him",
+    "He conceals his dispositions from the subtlest spies",
+    "He repeats the tactics that won his last victory"
+   ],
+   "answer": 1,
+   "explain": "Every device in the chapter (baits, damage, harassment) serves this one end: making the enemy move to your design, never you to his.",
+   "quote": "the clever combatant imposes his will on the enemy, but does not allow the enemy's will to be imposed on him",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "An enemy is well supplied with food and quietly encamped. How can he be made to move against his interest?",
+   "choices": [
+    "Besiege him until his stores run out",
+    "Send envoys with humble words and gifts",
+    "Starve him out if fed, and force him to move if encamped, by threatening what he must defend",
+    "Wait for his spirit to flag by evening"
+   ],
+   "answer": 2,
+   "explain": "If he takes his ease, harass him; if well supplied, starve him out; if quietly encamped, force him to move. Appear where he must hasten to defend.",
+   "quote": "if well supplied with food, he can starve him out; if quietly encamped, he can force him to move",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "What should your army appear at, and march swiftly toward?",
+   "choices": [
+    "The enemy's capital and his ancestral temples",
+    "High ground facing the sun",
+    "The enemy's strongest fortifications, to test them",
+    "Points the enemy must hasten to defend, and places where you are not expected"
+   ],
+   "answer": 3,
+   "explain": "Threaten what he must save and arrive where you are not looked for; an army marching where the enemy is not can go great distances without distress.",
+   "quote": "Appear at points which the enemy must hasten to defend; march swiftly to places where you are not expected.",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "When can you be sure of succeeding in your attacks?",
+   "choices": [
+    "When you attack only places which are undefended",
+    "When your numbers are double the enemy's",
+    "When the enemy's spirit is sluggish in the evening",
+    "When your dispositions have been concealed from spies"
+   ],
+   "answer": 0,
+   "explain": "Attack the undefended and hold what cannot be attacked; the skillful attacker leaves his opponent not knowing what to defend.",
+   "quote": "You can be sure of succeeding in your attacks if you only attack places which are undefended.",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "What makes a general skillful in attack?",
+   "choices": [
+    "His army marches a hundred li in a day",
+    "His opponent does not know what to defend",
+    "He has more chariots than the enemy",
+    "He always attacks the enemy's van first"
+   ],
+   "answer": 1,
+   "explain": "Skill in attack and defense is measured by the enemy's ignorance: he does not know what to defend, or what you will attack. Subtlety makes the enemy's fate yours to hold.",
+   "quote": "that general is skillful in attack whose opponent does not know what to defend",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "The enemy refuses battle from behind a high rampart and deep ditch. How can he be forced to an engagement?",
+   "choices": [
+    "By besieging the rampart with mantlets and mounds",
+    "By offering him a bait of abandoned baggage",
+    "By attacking some other place that he will be obliged to relieve",
+    "By waiting until his supplies are exhausted"
+   ],
+   "answer": 2,
+   "explain": "You need not storm the strong point: strike somewhere he cannot afford to lose, and he must come out and fight to relieve it.",
+   "quote": "attack some other place that he will be obliged to relieve",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "Why does remaining invisible while discovering the enemy's dispositions create numerical superiority?",
+   "choices": [
+    "Because invisible armies cannot be counted by spies",
+    "Because the enemy will surrender rather than fight an unseen foe",
+    "Because concentration shortens your supply lines",
+    "Because your forces can stay concentrated while the enemy's must be divided, pitting a whole against fractions"
+   ],
+   "answer": 3,
+   "explain": "A single united body against split fractions means many against few at the point of contact, whatever the totals on paper.",
+   "quote": "By discovering the enemy's dispositions and remaining invisible ourselves, we can keep our forces concentrated, while the enemy's must be divided.",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "Why must the spot where you intend to fight not be made known?",
+   "choices": [
+    "Because the enemy would then have to prepare at several points, and be few at any given one, only if the spot stays hidden",
+    "Because the soldiers would lose heart if they knew it",
+    "Because spies report everything to the sovereign",
+    "Because the plan must be revealed in the temple first"
+   ],
+   "answer": 0,
+   "explain": "Secrecy multiplies the enemy's preparations and divides his force; known, the spot lets him concentrate. Concealment is what forces him to spread thin.",
+   "quote": "The spot where we intend to fight must not be made known",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "What happens if the enemy strengthens his van?",
+   "choices": [
+    "He strengthens his whole army by example",
+    "He will weaken his rear",
+    "He must then abandon his baggage train",
+    "He can no longer retreat"
+   ],
+   "answer": 1,
+   "explain": "Strength is a fixed sum spread over van, rear, left, and right: reinforcing everywhere means being weak everywhere.",
+   "quote": "should the enemy strengthen his van, he will weaken his rear; should he strengthen his rear, he will weaken his van",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "Where does numerical weakness come from, and where does numerical strength come from?",
+   "choices": [
+    "Weakness from small armies; strength from large ones",
+    "Weakness from difficult ground; strength from accessible ground",
+    "Weakness from having to prepare against possible attacks; strength from compelling the adversary to make those preparations",
+    "Weakness from divided forces; strength from rapid marches"
+   ],
+   "answer": 2,
+   "explain": "The numbers that matter are local: whoever must prepare everywhere is weak everywhere, and whoever compels those preparations is strong.",
+   "quote": "Numerical weakness comes from having to prepare against possible attacks",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "Why are military tactics compared to water?",
+   "choices": [
+    "Because an army, like water, cannot be stopped once moving",
+    "Because water always finds the shortest path to the sea",
+    "Because a flood destroys armies and cities alike",
+    "Because water runs away from high places and hastens downwards, as war avoids what is strong and strikes what is weak"
+   ],
+   "answer": 3,
+   "explain": "Water shapes its course by the ground it flows over; the soldier works out his victory in relation to the foe he faces. Neither keeps a constant shape.",
+   "quote": "So in war, the way is to avoid what is strong and to strike at what is weak.",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "Why should a general not repeat the tactics that gained him one victory?",
+   "choices": [
+    "Because methods must be regulated by the infinite variety of circumstances",
+    "Because the enemy's spies will have reported them",
+    "Because the soldiers grow careless when tactics repeat",
+    "Because the sovereign expects novelty in every campaign"
+   ],
+   "answer": 0,
+   "explain": "All can see the tactics of a victory; none can see the strategy it evolved from. Circumstances vary infinitely, so methods must vary with them.",
+   "quote": "Do not repeat the tactics which have gained you one victory, but let your methods be regulated by the infinite variety of circumstances.",
+   "anchor": "VI. Weak Points And Strong",
+   "part": 5
+  },
+  {
+   "q": "In what does the difficulty of tactical maneuvering consist?",
+   "choices": [
+    "In keeping a large army supplied on the march",
+    "In turning the devious into the direct, and misfortune into gain",
+    "In blending the different elements of the army before pitching camp",
+    "In reading the enemy's banners and flags at a distance"
+   ],
+   "answer": 1,
+   "explain": "After the army is collected and harmonized, maneuvering is the hardest part: making a circuitous route serve as the direct one.",
+   "quote": "The difficulty of tactical maneuvering consists in turning the devious into the direct, and misfortune into gain.",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "A general starts after the enemy, takes a long circuitous route, yet reaches the goal first. What has he shown?",
+   "choices": [
+    "That his soldiers march faster than the enemy's",
+    "That forced marches always beat direct routes",
+    "Knowledge of the artifice of deviation",
+    "Knowledge of the five dangerous faults"
+   ],
+   "answer": 2,
+   "explain": "Enticing the enemy out of the way and arriving first despite starting later is the artifice of deviation in action.",
+   "quote": "to contrive to reach the goal before him, shows knowledge of the artifice of DEVIATION",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "What happens if an army makes forced marches of a hundred li, day and night, to wrest an advantage?",
+   "choices": [
+    "It arrives fresh, having left the enemy far behind",
+    "It loses its baggage but keeps all its leaders",
+    "Half the army arrives, which is enough to win",
+    "The stronger men stay in front, the jaded fall behind, and only one-tenth of the army reaches its destination"
+   ],
+   "answer": 3,
+   "explain": "The arithmetic of exhaustion is exact: at a hundred li the leaders fall to the enemy and a tenth arrives; at fifty, half; at thirty, two-thirds.",
+   "quote": "on this plan only one-tenth of your army will reach its destination",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "What three losses make an army lost, in this chapter's reckoning?",
+   "choices": [
+    "Its baggage-train, its provisions, and its bases of supply",
+    "Its general, its banners, and its drums",
+    "Its allies, its guides, and its maps",
+    "Its chariots, its horses, and its crossbowmen"
+   ],
+   "answer": 0,
+   "explain": "Speed bought by abandoning baggage, provisions, or supply bases is not speed but ruin: without any one of the three, the army is lost.",
+   "quote": "an army without its baggage- train is lost; without provisions it is lost; without bases of supply it is lost",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "Why are local guides indispensable on the march?",
+   "choices": [
+    "Because only they know where the enemy's spies are hiding",
+    "Because natural advantage cannot be turned to account without them",
+    "Because the sovereign forbids marching in unknown country",
+    "Because guides can forage more cheaply than soldiers"
+   ],
+   "answer": 1,
+   "explain": "Mountains, forests, pitfalls, marshes: an army unfit to read the country's face cannot lead itself, and guides supply that knowledge.",
+   "quote": "We shall be unable to turn natural advantage to account unless we make use of local guides.",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "How should the army's rapidity and compactness be?",
+   "choices": [
+    "Rapidity like fire, compactness like a mountain",
+    "Rapidity like a river, compactness like a wall",
+    "Rapidity like the wind, compactness like the forest",
+    "Rapidity like a hare, compactness like a snake"
+   ],
+   "answer": 2,
+   "explain": "The paired images run through the passage: wind and forest, fire for raiding, a mountain for immovability, a thunderbolt for the moment of movement.",
+   "quote": "Let your rapidity be that of the wind,",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "How should your plans and your movement be?",
+   "choices": [
+    "Plans open as daylight; movement slow and deliberate",
+    "Plans announced to the whole army; movement by night only",
+    "Plans changed daily; movement only when the enemy moves",
+    "Plans dark and impenetrable as night; movement like a thunderbolt"
+   ],
+   "answer": 3,
+   "explain": "Secrecy and suddenness are paired: darkness in planning, a thunderbolt in execution. Ponder and deliberate before you make a move.",
+   "quote": "Let your plans be dark and impenetrable as night, and when you move, fall like a thunderbolt.",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "Why were gongs and drums instituted on the field of battle?",
+   "choices": [
+    "Because the spoken word does not carry far enough for the host to hear",
+    "To frighten the enemy's horses",
+    "To signal the hour for meals and rest",
+    "To drown out the enemy's music and lower his spirit"
+   ],
+   "answer": 0,
+   "explain": "Banners and flags serve the eyes as gongs and drums serve the ears, focusing the whole host on one point so brave and cowardly move as one body.",
+   "quote": "the spoken word does not carry far enough: hence the institution of gongs and drums",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "How does a soldier's spirit change through the day?",
+   "choices": [
+    "It rises steadily until evening, when it is at its height",
+    "It is keenest in the morning, begins to flag by noonday, and by evening his mind is bent only on returning to camp",
+    "It is weakest at dawn and strongest at noon",
+    "It does not change; only hunger affects it"
+   ],
+   "answer": 1,
+   "explain": "This rhythm of spirit is why a clever general avoids an army when its spirit is keen and attacks when it is sluggish and inclined to return.",
+   "quote": "Now a soldier's spirit is keenest in the morning;",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "Why should you avoid an army whose spirit is keen?",
+   "choices": [
+    "Because keen troops cannot be deceived by baits",
+    "Because attacking a keen army violates the Moral Law",
+    "Because its spirit is a weapon at full strength; attack instead when it is sluggish and inclined to return",
+    "Because keen armies always hold the high ground"
+   ],
+   "answer": 2,
+   "explain": "Studying moods is an art of timing: the same army is a different opponent in the morning and in the evening.",
+   "quote": "A clever general, therefore, avoids an army when its spirit is keen",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "What is the military axiom about hills?",
+   "choices": [
+    "Always seize the heights before the enemy",
+    "Camp on heights but fight in the valleys",
+    "Heights matter only in mountain warfare",
+    "Not to advance uphill against the enemy, nor to oppose him when he comes downhill"
+   ],
+   "answer": 3,
+   "explain": "The axiom sits among the arts of studying circumstances: do not attack an ordered, confident array, and do not fight gravity as well as the enemy.",
+   "quote": "It is a military axiom not to advance uphill against the enemy, nor to oppose him when he comes downhill.",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "Why, when you surround an army, should you leave an outlet free?",
+   "choices": [
+    "Because a desperate foe with no escape will fight too hard; do not press him too hard",
+    "So your own army has a route to retreat by",
+    "So messengers can pass between the armies",
+    "Because the outlet lets the enemy's baggage escape, lightening your spoil"
+   ],
+   "answer": 0,
+   "explain": "The same logic runs through the book: men with no escape fight to the death, so the wise general leaves a door and does not press a desperate foe.",
+   "quote": "When you surround an army, leave an outlet free.",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "What should you never do with bait offered by the enemy?",
+   "choices": [
+    "Examine it for poison",
+    "Swallow it",
+    "Return it with interest",
+    "Divide it among your men"
+   ],
+   "answer": 1,
+   "explain": "The cautions cluster together: do not swallow bait, do not pursue a simulated flight, do not attack soldiers whose temper is keen.",
+   "quote": "Do not swallow bait offered by the enemy.",
+   "anchor": "VII. Maneuvering",
+   "part": 6
+  },
+  {
+   "q": "What should a general do in difficult country, and in country where high roads intersect?",
+   "choices": [
+    "Encamp in difficult country; avoid allies at crossroads",
+    "Fight at once in difficult country; linger at crossroads to gather supplies",
+    "Not encamp in difficult country; at intersecting high roads, join hands with your allies",
+    "Retreat from both kinds of country"
+   ],
+   "answer": 2,
+   "explain": "The variations match ground to conduct: no encamping in difficult country, alliances at the crossroads, no lingering in isolated positions.",
+   "quote": "When in difficult country, do not encamp. In country where high roads intersect, join hands with your allies.",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "In hemmed-in situations and in desperate positions, what must you do?",
+   "choices": [
+    "In hemmed-in situations, fight; in desperate positions, resort to stratagem",
+    "In both, wait for the enemy to make the first move",
+    "In both, surrender the baggage and march at night",
+    "In hemmed-in situations, resort to stratagem; in desperate positions, fight"
+   ],
+   "answer": 3,
+   "explain": "Stratagem fits the hemmed-in ground where a path may still be contrived; on desperate ground there is nothing left but to fight.",
+   "quote": "In hemmed-in situations, you must resort to stratagem. In desperate position, you must fight.",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "Which of these does Sun Tzu say must sometimes NOT be done?",
+   "choices": [
+    "Roads must not always be followed, and commands of the sovereign must not always be obeyed",
+    "Armies must never be attacked when they are returning home",
+    "Allies must never be joined at intersecting highways",
+    "Towns must never be spared when they can be taken"
+   ],
+   "answer": 0,
+   "explain": "The list of exceptions is sweeping: roads, armies, towns, positions, and even the sovereign's commands all have cases where the rule is refusal.",
+   "quote": "There are roads which must not be followed,",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "Why may a general who knows the country well still fail?",
+   "choices": [
+    "Because his soldiers will not trust a learned general",
+    "Because without understanding variation of tactics he cannot turn his knowledge to practical account",
+    "Because knowledge of country matters less than numbers",
+    "Because the enemy will change the country with fire and water"
+   ],
+   "answer": 1,
+   "explain": "Configuration alone is inert; the general who understands the advantages of varying tactics is the one who knows how to handle troops.",
+   "quote": "may be well acquainted with the configuration of the country, yet he will not be able to turn his knowledge to practical account",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "How will considerations of advantage and disadvantage stand in the wise leader's plans?",
+   "choices": [
+    "Advantage will be considered first and disadvantage ignored",
+    "Disadvantage will always outweigh advantage",
+    "They will be blended together",
+    "They will be kept in separate councils so they never mix"
+   ],
+   "answer": 2,
+   "explain": "Blending tempers expectation: advantage weighed against disadvantage lets the essential part of a scheme succeed, and readiness for advantage amid difficulty escapes misfortune.",
+   "quote": "in the wise leader's plans, considerations of advantage and of disadvantage will be blended together",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "Why, in the midst of difficulties, should a leader always be ready to seize an advantage?",
+   "choices": [
+    "Because difficulties never last longer than a day",
+    "Because the enemy expects him to retreat",
+    "Because the sovereign rewards boldness above success",
+    "Because doing so may extricate him from misfortune"
+   ],
+   "answer": 3,
+   "explain": "The blended calculation works both ways: tempered advantage succeeds, and an advantage seized amid difficulties is the way out of misfortune.",
+   "quote": "in the midst of difficulties we are always ready to seize an advantage, we may extricate ourselves from misfortune",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "How are hostile chiefs to be reduced?",
+   "choices": [
+    "By inflicting damage on them, making trouble for them, and keeping them constantly engaged",
+    "By offering them allotments of captured territory",
+    "By sending them envoys with compliments",
+    "By besieging their capitals one at a time"
+   ],
+   "answer": 0,
+   "explain": "Damage, trouble, and constant engagement, with specious allurements to make them rush to any given point: the enemy is worn down, not merely met.",
+   "quote": "Reduce the hostile chiefs by inflicting damage on them;",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "On what does the art of war teach us to rely, regarding the enemy's attack?",
+   "choices": [
+    "On the likelihood of the enemy's not coming",
+    "On our own readiness to receive him and on having made our position unassailable",
+    "On the chance of his not attacking",
+    "On spies warning us in time"
+   ],
+   "answer": 1,
+   "explain": "Neither the enemy's not coming nor his not attacking can be relied on; readiness and an unassailable position can.",
+   "quote": "The art of war teaches us to rely not on the likelihood of the enemy's not coming, but on our own readiness to receive him",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "What does recklessness in a general lead to, and what does cowardice lead to?",
+   "choices": [
+    "Recklessness leads to capture; cowardice leads to destruction",
+    "Both lead to the loss of the army's spirit",
+    "Recklessness leads to destruction; cowardice leads to capture",
+    "Recklessness leads to shame; cowardice leads to insult"
+   ],
+   "answer": 2,
+   "explain": "Each of the five dangerous faults has its own ruin: recklessness destroys, cowardice is captured, and the others are provoked, shamed, or worried into defeat.",
+   "quote": "(1) Recklessness, which leads to destruction;",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "Why is a hasty temper a dangerous fault in a general?",
+   "choices": [
+    "Because it makes him launch sieges like swarming ants",
+    "Because his officers will imitate it",
+    "Because it prevents him from reading omens",
+    "Because it can be provoked by insults, so the enemy can play on it"
+   ],
+   "answer": 3,
+   "explain": "A temper is a handle the enemy can grip: insults provoke the hasty general into the moves his opponent wants.",
+   "quote": "a hasty temper, which can be provoked by insults",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "What is the danger of a delicacy of honor in a general?",
+   "choices": [
+    "It is sensitive to shame, so he can be maneuvered by disgrace",
+    "It makes him refuse all rewards for his men",
+    "It makes him too proud to use spies",
+    "It leads him to disobey the sovereign on principle"
+   ],
+   "answer": 0,
+   "explain": "Honor that cannot bear shame is a lever, like temper: the enemy who understands the fault can move the general with it.",
+   "quote": "a delicacy of honor which is sensitive to shame",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "Why is over-solicitude for his men a dangerous fault?",
+   "choices": [
+    "Because the men will exploit his kindness and desert",
+    "Because it exposes him to worry and trouble, bending his judgment",
+    "Because caring for men is the sovereign's business, not the general's",
+    "Because it makes him keep his men too long in camp"
+   ],
+   "answer": 1,
+   "explain": "The fifth fault is a virtue unbalanced: love of the men becomes worry and trouble that an enemy can use against the general's decisions.",
+   "quote": "over-solicitude for his men, which exposes him to worry and trouble",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "When an army is overthrown and its leader slain, where will the cause surely be found?",
+   "choices": [
+    "In the treachery of the enemy's spies",
+    "In bad weather and unfavorable seasons",
+    "Among the five dangerous faults of a general",
+    "In the sovereign's interference with the campaign"
+   ],
+   "answer": 2,
+   "explain": "The chapter ends by assigning responsibility: the ruin of armies traces back to recklessness, cowardice, temper, delicate honor, or over-solicitude. Let them be a subject of meditation.",
+   "quote": "When an army is overthrown and its leader slain, the cause will surely be found among these five dangerous faults.",
+   "anchor": "VIII. Variation In Tactics",
+   "part": 7
+  },
+  {
+   "q": "What is the rule for mountains and for camping?",
+   "choices": [
+    "Move slowly over mountains and camp in the valleys",
+    "Avoid mountains entirely and camp on low ground near water",
+    "Climb heights in order to fight whenever possible",
+    "Pass quickly over mountains, keep near valleys, and camp in high places facing the sun"
+   ],
+   "answer": 3,
+   "explain": "Mountain warfare in brief: speed across, valleys nearby, camps high and facing the sun, and no climbing heights in order to fight.",
+   "quote": "Pass quickly over mountains, and keep in the neighborhood of valleys.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "Why should you get far away from a river after crossing it?",
+   "choices": [
+    "So your army is not caught against the river; distance from it restores freedom to maneuver",
+    "Because the enemy will poison the water behind you",
+    "Because riverbanks are unhealthy for camping",
+    "So the enemy believes you have retreated home"
+   ],
+   "answer": 0,
+   "explain": "The river rules all aim at not being pinned to the water: cross and move away, and when the enemy crosses, let half his army get across before attacking.",
+   "quote": "After crossing a river, you should get far away from it.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "An invading force is crossing a river toward you. When is the best moment to attack?",
+   "choices": [
+    "Before any of it reaches the far bank",
+    "After letting half the army get across, then delivering your attack",
+    "When it is drawn up in calm and confident array",
+    "Only after it has fully crossed and encamped"
+   ],
+   "answer": 1,
+   "explain": "Do not meet the invader in mid-stream and do not wait for him whole: half across divides him into two weaker parts.",
+   "quote": "It will be best to let half the army get across, and then deliver your attack.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "A river you wish to ford is swollen and flecked with foam from rains up-country. What must you do?",
+   "choices": [
+    "Cross at once before it rises further",
+    "Send the chariots across first to test the current",
+    "Wait until it subsides",
+    "March upstream to find its source"
+   ],
+   "answer": 2,
+   "explain": "Patience is the order: heavy rain up-country swells the ford, and the army waits for the water to fall.",
+   "quote": "a river which you wish to ford is swollen and flecked with foam, you must wait until it subsides",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "Why must hilly country, reed-filled basins, and woods with thick undergrowth near your camp be carefully searched?",
+   "choices": [
+    "Because the enemy hides his provisions in such places",
+    "Because wild beasts there may startle the horses",
+    "Because such ground is where armies prefer to encamp",
+    "Because men in ambush or insidious spies are likely to be lurking there"
+   ],
+   "answer": 3,
+   "explain": "Broken, covered ground near camp is a hiding place; routing it out is part of observing signs of the enemy, this chapter's subject.",
+   "quote": "they must be carefully routed out and searched; for these are places where men in ambush or insidious spies are likely to be lurking",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "The enemy is close at hand yet remains quiet. What does that tell you?",
+   "choices": [
+    "He is relying on the natural strength of his position",
+    "He is exhausted and cannot fight",
+    "He is tendering a bait",
+    "He wishes for a truce"
+   ],
+   "answer": 0,
+   "explain": "Quiet at close quarters means confidence in position; contrast the enemy who keeps aloof and provokes battle, who wants you to advance.",
+   "quote": "When the enemy is close at hand and remains quiet, he is relying on the natural strength of his position.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "The enemy's place of encampment is easy of access. What is he doing?",
+   "choices": [
+    "Showing that his general's authority is weak",
+    "Tendering a bait",
+    "Preparing to retreat by night",
+    "Inviting a truce under covenant"
+   ],
+   "answer": 1,
+   "explain": "An inviting camp is a lure, like troops seen advancing and retreating. Ease of access is the hook, not an oversight.",
+   "quote": "If his place of encampment is easy of access, he is tendering a bait.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "What does the rising of birds in their flight signify?",
+   "choices": [
+    "That the enemy is encamping",
+    "That firewood parties have been sent out",
+    "An ambuscade",
+    "That the spot is unoccupied"
+   ],
+   "answer": 2,
+   "explain": "Birds rising betray hidden men; startled beasts mean a sudden attack coming, while birds gathering on a spot means it is unoccupied.",
+   "quote": "The rising of birds in their flight is the sign of an ambuscade.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "Dust rises in a high column. What is advancing?",
+   "choices": [
+    "Infantry",
+    "Firewood parties",
+    "The whole army encamping",
+    "Chariots"
+   ],
+   "answer": 3,
+   "explain": "Dust is a script: high column, chariots; low and wide, infantry; branching, firewood parties; small clouds moving to and fro, an army encamping.",
+   "quote": "When there is dust rising in a high column, it is the sign of chariots advancing",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "The enemy speaks humble words but increases his preparations. What is he about to do?",
+   "choices": [
+    "Advance",
+    "Retreat",
+    "Propose peace",
+    "Mutiny against his general"
+   ],
+   "answer": 0,
+   "explain": "Words and deeds must be read together: humble words with growing preparations mean an advance, while violent language and a show of attack mean retreat.",
+   "quote": "Humble words and increased preparations are signs that the enemy is about to advance.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "What do peace proposals unaccompanied by a sworn covenant indicate?",
+   "choices": [
+    "A sincere wish for a truce",
+    "A plot",
+    "That the enemy is at the end of his resources",
+    "That his general's authority is weak"
+   ],
+   "answer": 1,
+   "explain": "Unsworn peace is a weapon, not an ending. Envoys with compliments, by contrast, are a sign the enemy wishes for a truce.",
+   "quote": "Peace proposals unaccompanied by a sworn covenant indicate a plot.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "Soldiers are seen standing leaning on their spears. What does that mean?",
+   "choices": [
+    "They are ready to fight to the death",
+    "They are waiting for the signal to advance",
+    "They are faint from want of food",
+    "They are dissatisfied with their general"
+   ],
+   "answer": 2,
+   "explain": "The body's signs are as legible as dust: leaning on spears means hunger, and water-carriers drinking first means the army suffers thirst.",
+   "quote": "When the soldiers stand leaning on their spears, they are faint from want of food.",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "An army feeds its horses with grain, kills its cattle for food, and does not hang its cooking-pots over the fires. What do you know?",
+   "choices": [
+    "That the army is at the end of its resources",
+    "That sedition is afoot in the camp",
+    "That the general has lost control of his men",
+    "That the men are determined to fight to the death"
+   ],
+   "answer": 3,
+   "explain": "An army burning its bridges at the cooking-fire will not return to its tents: it is resolved to fight to the death.",
+   "quote": "you may know that they are determined to fight to the death",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "How must soldiers be treated and controlled, to reach the certain road to victory?",
+   "choices": [
+    "With humanity first, but kept under control by iron discipline",
+    "With iron discipline first, and humanity only after victory",
+    "With rewards frequent enough to keep them content",
+    "With confidence shown, but orders rarely enforced"
+   ],
+   "answer": 0,
+   "explain": "Punish before attachment and they will not submit; fail to punish after attachment and they are still useless. Humanity and iron discipline together are the road.",
+   "quote": "soldiers must be treated in the first instance with humanity, but kept under control by means of iron discipline",
+   "anchor": "IX. The Army On The March",
+   "part": 8
+  },
+  {
+   "q": "Which six kinds of terrain does Sun Tzu distinguish?",
+   "choices": [
+    "Dispersive, facile, contentious, open, serious, and desperate ground",
+    "Accessible, entangling, temporizing ground, narrow passes, precipitous heights, and positions at a great distance from the enemy",
+    "Mountain, river, salt-marsh, and flat country, high ground and low",
+    "Difficult, hemmed-in, intersecting, open, facile, and critical ground"
+   ],
+   "answer": 1,
+   "explain": "Chapter X has its own sixfold list, distinct from the nine situations of the next chapter; these six are the principles connected with Earth.",
+   "quote": "We may distinguish six kinds of terrain, to wit: (1) Accessible ground;",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "On accessible ground, what should you do to fight with advantage?",
+   "choices": [
+    "Wait for the enemy to occupy the raised spots first",
+    "Divide your army and traverse the ground from both sides",
+    "Be before the enemy in occupying the raised and sunny spots, and carefully guard your line of supplies",
+    "Offer the enemy an attractive bait and refuse to stir"
+   ],
+   "answer": 2,
+   "explain": "Both sides can traverse accessible ground freely, so the race is for the raised, sunny spots, with supplies guarded behind you.",
+   "quote": "be before the enemy in occupying the raised and sunny spots, and carefully guard your line of supplies",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "Why is entangling ground so dangerous?",
+   "choices": [
+    "Because the enemy can easily surround you on it",
+    "Because supplies cannot reach an army on entangling ground",
+    "Because neither side will gain by making the first move there",
+    "Because if you sally forth and fail to defeat a prepared enemy, return is impossible and disaster ensues"
+   ],
+   "answer": 3,
+   "explain": "Ground that can be abandoned but is hard to re-occupy punishes a failed sally absolutely: there is no way back.",
+   "quote": "if the enemy is prepared for your coming, and you fail to defeat him, then, return being impossible, disaster will ensue",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "On temporizing ground, the enemy offers an attractive bait. What is advisable?",
+   "choices": [
+    "Not to stir forth, but to retreat and entice the enemy in his turn, then attack when part of his army has come out",
+    "To stir forth at once and take it before he withdraws it",
+    "To offer battle on equal terms",
+    "To garrison the ground strongly and await his advent"
+   ],
+   "answer": 0,
+   "explain": "Where neither side gains by moving first, patience reverses the trap: your retreat draws him out, and his partial emergence is your opening.",
+   "quote": "it will be advisable not to stir forth, but rather to retreat, thus enticing the enemy in his turn",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "How should narrow passes be handled if you can occupy them first?",
+   "choices": [
+    "Leave them empty so the enemy walks into the country beyond",
+    "Let them be strongly garrisoned and await the advent of the enemy",
+    "Block them with felled trees and march away",
+    "Garrison them weakly so the enemy is tempted in"
+   ],
+   "answer": 1,
+   "explain": "A pass held first is a wall; the same logic governs precipitous heights, where you occupy the raised and sunny spots and wait.",
+   "quote": "if you can occupy them first, let them be strongly garrisoned and await the advent of the enemy",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "The enemy has forestalled you in occupying a pass. When may you go after him?",
+   "choices": [
+    "Always; a pass must never be left in enemy hands",
+    "Only at night, when the garrison sleeps",
+    "Only if the pass is weakly garrisoned, not if it is fully garrisoned",
+    "Never; you must retreat and entice him away"
+   ],
+   "answer": 2,
+   "explain": "The rule is calibrated to the garrison's strength, unlike precipitous heights held by the enemy, where the answer is to retreat and entice him away.",
+   "quote": "do not go after him if the pass is fully garrisoned, but only if it is weakly garrisoned",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "The enemy has occupied precipitous heights before you. What should you do?",
+   "choices": [
+    "Follow him up and contest the heights",
+    "Occupy the lower sunny spots and wait",
+    "Divide your army and climb from two sides",
+    "Not follow him, but retreat and try to entice him away"
+   ],
+   "answer": 3,
+   "explain": "Heights once lost are not to be stormed; retreat becomes the weapon that draws him down from his advantage.",
+   "quote": "If the enemy has occupied them before you, do not follow him, but retreat and try to entice him away.",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "What is distinctive about the six calamities that befall armies?",
+   "choices": [
+    "They arise not from natural causes but from faults for which the general is responsible",
+    "They arise from natural causes beyond anyone's control",
+    "They are caused by the sovereign's interference",
+    "They strike only armies that ignore the five factors"
+   ],
+   "answer": 0,
+   "explain": "Flight, insubordination, collapse, ruin, disorganization, and rout are a catalogue of command failures, not of bad luck.",
+   "quote": "an army is exposed to six several calamities, not arising from natural causes, but from faults for which the general is responsible",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "Other conditions being equal, what is the result when one force is hurled against another ten times its size?",
+   "choices": [
+    "Rout",
+    "The flight of the smaller force",
+    "Collapse",
+    "Disorganization"
+   ],
+   "answer": 1,
+   "explain": "Each calamity has its specific cause: a tenfold mismatch produces flight, just as the next verses pair other imbalances with their results.",
+   "quote": "if one force is hurled against another ten times its size, the result will be the FLIGHT of the former",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "When the common soldiers are too strong and their officers too weak, what results?",
+   "choices": [
+    "Collapse",
+    "Rout",
+    "Insubordination",
+    "Ruin"
+   ],
+   "answer": 2,
+   "explain": "The pairings are mirror images: strong soldiers with weak officers give insubordination; strong officers with weak soldiers give collapse.",
+   "quote": "When the common soldiers are too strong and their officers too weak, the result is INSUBORDINATION.",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "Slovenly, haphazard ranks with no fixed duties assigned produce which calamity?",
+   "choices": [
+    "Flight",
+    "Collapse",
+    "Ruin",
+    "Utter disorganization"
+   ],
+   "answer": 3,
+   "explain": "A weak general without authority, unclear orders, and no fixed duties dissolves the army's structure itself: utter disorganization.",
+   "quote": "the ranks are formed in a slovenly haphazard manner, the result is utter DISORGANIZATION",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "When may a general fight even though the ruler forbids it?",
+   "choices": [
+    "When fighting is sure to result in victory",
+    "When his soldiers demand battle",
+    "When the enemy has insulted the state",
+    "Never; the ruler's command is absolute"
+   ],
+   "answer": 0,
+   "explain": "The rule cuts both ways: fight against orders if victory is certain, and refuse to fight at the ruler's bidding if it is not. Such a general is the jewel of the kingdom.",
+   "quote": "If fighting is sure to result in victory, then you must fight, even though the ruler forbid it",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "How should a general regard his soldiers, and what follows?",
+   "choices": [
+    "As hired hands, and they will serve exactly as long as they are paid",
+    "As his children, and they will follow him into the deepest valleys",
+    "As strangers, so that discipline is never softened",
+    "As instruments, to be spent where the need is greatest"
+   ],
+   "answer": 1,
+   "explain": "Regarded as beloved sons, soldiers stand by the general even unto death; but indulgence without authority makes them spoilt children, useless for any practical purpose.",
+   "quote": "Regard your soldiers as your children, and they will follow you into the deepest valleys",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "A general is indulgent and kind-hearted but cannot make his authority felt or enforce his commands. What are his soldiers like?",
+   "choices": [
+    "A family that will defend him to the death",
+    "A disciplined force lacking only weapons",
+    "Spoilt children, useless for any practical purpose",
+    "Men who will fight well on accessible ground only"
+   ],
+   "answer": 2,
+   "explain": "Kindness must be paired with enforceable authority; without it, love curdles into uselessness, the mirror image of the children who follow into deep valleys.",
+   "quote": "then your soldiers must be likened to spoilt children; they are useless for any practical purpose",
+   "anchor": "X. Terrain",
+   "part": 9
+  },
+  {
+   "q": "Which list gives the nine varieties of ground?",
+   "choices": [
+    "Accessible, entangling, temporizing, narrow, precipitous, distant, open, serious, desperate",
+    "Mountain, river, marsh, plain, forest, desert, coast, pass, and city",
+    "Home, hostile, neutral, allied, contested, barren, fertile, narrow, and wide ground",
+    "Dispersive, facile, contentious, open, ground of intersecting highways, serious, difficult, hemmed-in, desperate"
+   ],
+   "answer": 3,
+   "explain": "The nine situations are this chapter's own scheme, and each ground carries its own prescribed conduct.",
+   "quote": "The art of war recognizes nine varieties of ground: (1) Dispersive ground; (2) facile ground; (3) contentious ground",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "When is ground dispersive?",
+   "choices": [
+    "When a chieftain is fighting in his own territory",
+    "When an army has penetrated deep into hostile country",
+    "When each side has liberty of movement on it",
+    "When it can only be saved by fighting without delay"
+   ],
+   "answer": 0,
+   "explain": "Home ground disperses: men's thoughts run to their homes, which is why on dispersive ground you fight not, but inspire unity of purpose.",
+   "quote": "When a chieftain is fighting in his own territory, it is dispersive ground.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What makes ground serious ground?",
+   "choices": [
+    "It is the key to three contiguous states",
+    "An army has penetrated into the heart of a hostile country, leaving fortified cities in its rear",
+    "It is reached only through narrow gorges",
+    "It is hard to traverse, like mountain forests and marshes"
+   ],
+   "answer": 1,
+   "explain": "Deep penetration defines serious ground; on it the invader gathers plunder and must ensure a continuous stream of supplies.",
+   "quote": "When an army has penetrated into the heart of a hostile country, leaving a number of fortified cities in its rear, it is serious ground.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What is desperate ground?",
+   "choices": [
+    "Ground from which we can only retire by tortuous paths",
+    "Ground the possession of which imports great advantage to either side",
+    "Ground on which we can only be saved from destruction by fighting without delay",
+    "Ground on which each side has liberty of movement"
+   ],
+   "answer": 2,
+   "explain": "Desperate ground leaves one option, taken at once: fight. There the general proclaims to his soldiers the hopelessness of saving their lives.",
+   "quote": "Ground on which we can only be saved from destruction by fighting without delay, is desperate ground.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What are the prescriptions for dispersive, facile, and contentious ground?",
+   "choices": [
+    "On dispersive ground gather plunder; on facile ground fight; on contentious ground halt",
+    "On dispersive ground join allies; on facile ground resort to stratagem; on contentious ground block the enemy's way",
+    "On all three, keep steadily on the march",
+    "On dispersive ground fight not; on facile ground halt not; on contentious ground attack not"
+   ],
+   "answer": 3,
+   "explain": "The first triad is all restraint: home ground tempts scattering, shallow penetration tempts lingering, and contentious ground tempts a premature attack.",
+   "quote": "On dispersive ground, therefore, fight not. On facile ground, halt not. On contentious ground, attack not.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "How should a general cope with a great host of the enemy in orderly array, about to attack?",
+   "choices": [
+    "Begin by seizing something the opponent holds dear; then he will be amenable to your will",
+    "Meet it head-on before its array is complete",
+    "Retreat onto desperate ground and proclaim hopelessness",
+    "Divide it by driving a wedge between its large and small divisions"
+   ],
+   "answer": 0,
+   "explain": "Leverage beats mass: what he holds dear is the handle by which a stronger, ordered host can be made to bend to your will.",
+   "quote": "Begin by seizing something which your opponent holds dear; then he will be amenable to your will.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What does Sun Tzu call the essence of war in this chapter?",
+   "choices": [
+    "Deception",
+    "Rapidity",
+    "Concentration",
+    "Discipline"
+   ],
+   "answer": 1,
+   "explain": "Rapidity exploits unreadiness: unexpected routes and unguarded spots are only available to the army that arrives before the enemy is ready.",
+   "quote": "Rapidity is the essence of war:",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "Why throw soldiers into positions whence there is no escape?",
+   "choices": [
+    "Because escape routes are always watched by enemy spies",
+    "Because desperate men need no supplies",
+    "Because they will prefer death to flight, and officers and men alike will put forth their uttermost strength",
+    "Because the enemy will refuse to attack a trapped army"
+   ],
+   "answer": 2,
+   "explain": "Desperation is a resource: with no refuge, soldiers stand firm, lose the sense of fear, and can be trusted without orders. Place an army in deadly peril and it will survive.",
+   "quote": "Throw your soldiers into positions whence there is no escape, and they will prefer death to flight.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What is the shuai-jan, and what does it teach?",
+   "choices": [
+    "A bird whose swoop teaches timing in decision",
+    "A river creature that teaches armies to flow around strength",
+    "A legendary general who never lost a battle",
+    "A snake that answers a blow at its head with its tail, and at its tail with its head, teaching an army to respond as one body"
+   ],
+   "answer": 3,
+   "explain": "Strike the shuai-jan anywhere and the whole animal answers; an army imitating it rescues itself at every point, as head and tail do.",
+   "quote": "Strike at its head, and you will be attacked by its tail; strike at its tail, and you will be attacked by its head",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "Why do the men of Wu and the men of Yueh, enemies, help each other in the parable?",
+   "choices": [
+    "Because crossing a river in the same boat in a storm, they must cooperate, as the left hand helps the right",
+    "Because they share a common sovereign",
+    "Because their generals have exchanged hostages",
+    "Because enemies may not fight on water"
+   ],
+   "answer": 0,
+   "explain": "Shared peril manufactures the shuai-jan's unity even between enemies; the general's task is to build that unity before the storm, by one standard of courage.",
+   "quote": "if they are crossing a river in the same boat and are caught by a storm, they will come to each other's assistance",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What principle governs the management of an army's courage?",
+   "choices": [
+    "Each soldier should be allowed his natural level of bravery",
+    "Set up one standard of courage which all must reach",
+    "The strong should be shamed and the weak excused",
+    "Courage is fixed by Heaven and cannot be trained"
+   ],
+   "answer": 1,
+   "explain": "One standard for all, with strong and weak alike brought to it; making the best of both is a question of the proper use of ground.",
+   "quote": "The principle on which to manage an army is to set up one standard of courage which all must reach.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "Why does the general mystify his own officers and men with false reports and appearances?",
+   "choices": [
+    "Because soldiers fight better when angry at false news",
+    "Because the sovereign requires secrecy from all ranks",
+    "To keep them in total ignorance, so the enemy gains no definite knowledge of his purpose",
+    "To test which officers can be trusted with real plans"
+   ],
+   "answer": 2,
+   "explain": "Altered arrangements and circuitous routes keep the enemy without definite knowledge; the army is led as a single man, by the hand.",
+   "quote": "He must be able to mystify his officers and men by false reports and appearances,",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "At the critical moment, the leader of an army is compared to what?",
+   "choices": [
+    "A shepherd driving a flock of sheep",
+    "A maiden who suddenly runs like a hare",
+    "A snake coiled in the Chang mountains",
+    "One who has climbed up a height and then kicks away the ladder behind him"
+   ],
+   "answer": 3,
+   "explain": "The kicked-away ladder commits everyone: he carries his men deep into hostile territory before he shows his hand, and there is no way back down.",
+   "quote": "the leader of an army acts like one who has climbed up a height and then kicks away the ladder behind him",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What should the general do on desperate ground, regarding his soldiers' hopes?",
+   "choices": [
+    "Proclaim to them the hopelessness of saving their lives",
+    "Promise them rich rewards if they hold",
+    "Conceal the situation so they fight in ignorance",
+    "Offer the enemy a truce to buy them time"
+   ],
+   "answer": 0,
+   "explain": "Honesty about hopelessness is the tool: soldiers who know there is no refuge fight hard, and a force plunged into desperate straits comes off in safety.",
+   "quote": "On desperate ground, I would proclaim to my soldiers the hopelessness of saving their lives.",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "How should a general conduct himself at first, and then when the enemy gives an opening?",
+   "choices": [
+    "At first like a thunderbolt, afterwards like the wind",
+    "At first with the coyness of a maiden; afterwards with the rapidity of a running hare",
+    "At first like a mountain, afterwards like fire",
+    "At first with humble words, afterwards with violent language"
+   ],
+   "answer": 1,
+   "explain": "The closing image pairs patience with speed: coy stillness until the opening appears, then a hare's rapidity, too late for the enemy to oppose.",
+   "quote": "exhibit the coyness of a maiden, until the enemy gives you an opening; afterwards emulate the rapidity of a running hare",
+   "anchor": "XI. The Nine Situations",
+   "part": 10
+  },
+  {
+   "q": "What are the first two of the five ways of attacking with fire?",
+   "choices": [
+    "To burn baggage trains, and to burn arsenals",
+    "To hurl dropping fire amongst the enemy, and to burn his bridges",
+    "To burn soldiers in their camp, and to burn stores",
+    "To burn his fields, and to burn his ships"
+   ],
+   "answer": 2,
+   "explain": "The five targets run: soldiers in camp, stores, baggage trains, arsenals and magazines, and dropping fire hurled amongst the enemy.",
+   "quote": "There are five ways of attacking with fire. The first is to burn soldiers in their camp;",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "What must always be kept in readiness for a fire attack?",
+   "choices": [
+    "A reserve of water, in case the fire turns",
+    "Five hundred picked men with torches",
+    "A sworn covenant with the wind's direction",
+    "The material for raising fire"
+   ],
+   "answer": 3,
+   "explain": "Means must exist before the moment comes: the material for raising fire should always be kept in readiness, and the proper days watched for.",
+   "quote": "the material for raising fire should always be kept in readiness",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "When is the proper season for making attacks with fire?",
+   "choices": [
+    "When the weather is very dry",
+    "When the moon is full",
+    "In the first month of spring",
+    "When the enemy is encamped in a valley"
+   ],
+   "answer": 0,
+   "explain": "Dry weather is the season, and the special days are those of rising wind, when the moon stands in the Sieve, the Wall, the Wing, or the Cross-bar.",
+   "quote": "The proper season is when the weather is very dry",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "Fire breaks out inside the enemy's camp. What should you do?",
+   "choices": [
+    "Bide your time and do not attack",
+    "Respond at once with an attack from without",
+    "Wait until the flames reach their height",
+    "Start a second fire to windward"
+   ],
+   "answer": 1,
+   "explain": "The first of the five developments pairs inside fire with immediate outside attack; the second development, a quiet enemy, is the one that calls for waiting.",
+   "quote": "When fire breaks out inside to enemy's camp, respond at once with an attack from without.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "There is an outbreak of fire, but the enemy's soldiers remain quiet. What then?",
+   "choices": [
+    "Attack at once before the fire spreads",
+    "Attack from the leeward so the smoke covers you",
+    "Bide your time and do not attack",
+    "Send in spies to learn why they are quiet"
+   ],
+   "answer": 2,
+   "explain": "A calm enemy amid flames is a warning, not an invitation; the developments teach matching the response to the enemy's reaction, not to the fire alone.",
+   "quote": "If there is an outbreak of fire, but the enemy's soldiers remain quiet, bide your time and do not attack.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "When you start a fire, from which side should you attack?",
+   "choices": [
+    "From the leeward, so the flames drive toward you last",
+    "From the flank opposite the wind",
+    "Only at night, when the breeze has fallen",
+    "From windward of the fire; do not attack from the leeward"
+   ],
+   "answer": 3,
+   "explain": "Wind governs the attack's geometry: be to windward of your fire, and remember a daytime wind lasts long while a night breeze soon falls.",
+   "quote": "When you start a fire, be to windward of it. Do not attack from the leeward.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "What is said of winds that rise in the daytime and at night?",
+   "choices": [
+    "A wind that rises in the daytime lasts long, but a night breeze soon falls",
+    "Night winds are stronger and better for fire attacks",
+    "Both last until dawn by the movement of the stars",
+    "Day winds favor the defender; night winds the attacker"
+   ],
+   "answer": 0,
+   "explain": "Timing a conflagration means calculating the stars and watching for the proper days, including how long the wind itself will serve.",
+   "quote": "A wind that rises in the daytime lasts long, but a night breeze soon falls.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "How do fire and water differ as aids to an attack?",
+   "choices": [
+    "Fire is for summer; water is for winter",
+    "Fire shows intelligence; water gains an accession of strength",
+    "Water shows intelligence; fire merely adds strength",
+    "Fire destroys the enemy; water only delays him"
+   ],
+   "answer": 1,
+   "explain": "The pairing is precise: fire is the intelligent aid, water the strengthening one, and the next verse limits what water can do.",
+   "quote": "those who use water as an aid to the attack gain an accession of strength",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "What can water do to an enemy, and what can it not do?",
+   "choices": [
+    "It can rob him of all his belongings but not delay him",
+    "It can destroy his camp but not his stores",
+    "It can intercept him, but not rob him of all his belongings",
+    "It can do neither; only fire is useful in attack"
+   ],
+   "answer": 2,
+   "explain": "Water cuts an enemy off; it does not strip him. Knowing each element's limit is part of using either intelligently.",
+   "quote": "By means of water, an enemy may be intercepted, but not robbed of all his belongings.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "When should a ruler or general move, use troops, or fight?",
+   "choices": [
+    "Whenever the enemy provokes him",
+    "Whenever the season and the stars are favorable",
+    "Whenever anger at the enemy is justified",
+    "Move not unless you see an advantage; use not troops unless there is something to be gained; fight not unless the position is critical"
+   ],
+   "answer": 3,
+   "explain": "The chapter turns from fire to restraint: no movement without advantage, no battle out of pique, no troops committed merely to gratify a ruler's spleen.",
+   "quote": "Move not unless you see an advantage; use not your troops unless there is something to be gained; fight not unless the position is critical.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "Why must no general fight a battle simply out of pique?",
+   "choices": [
+    "Because anger may change to gladness, but a kingdom once destroyed can never come again into being, nor the dead be brought back to life",
+    "Because anger always blinds a general to the ground",
+    "Because the sovereign forbids battles fought in anger",
+    "Because pique leads to recklessness, the first dangerous fault"
+   ],
+   "answer": 0,
+   "explain": "Emotions pass; consequences do not. The asymmetry between a mood and a destroyed kingdom is why the enlightened ruler is heedful and the good general full of caution.",
+   "quote": "But a kingdom that has once been destroyed can never come again into being;",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "What does the enlightened ruler do, in the saying quoted in this chapter?",
+   "choices": [
+    "He never puts troops into the field",
+    "He lays his plans well ahead, and the good general cultivates his resources",
+    "He consults the stars before every campaign",
+    "He rewards enterprise above caution"
+   ],
+   "answer": 1,
+   "explain": "Enterprise without cultivation ends in waste of time and general stagnation; plans laid ahead and resources cultivated are the chapter's positive rule.",
+   "quote": "The enlightened ruler lays his plans well ahead; the good general cultivates his resources.",
+   "anchor": "XII. The Attack By Fire",
+   "part": 11
+  },
+  {
+   "q": "What does raising a host of a hundred thousand men and marching it great distances entail for the people?",
+   "choices": [
+    "A tax of four-tenths of all revenue",
+    "The loss of three-tenths of every family's income",
+    "As many as seven hundred thousand families will be impeded in their labor",
+    "A second levy in every district"
+   ],
+   "answer": 2,
+   "explain": "The chapter opens with war's burden (a thousand ounces of silver a day, men dropping exhausted on the highways) to frame what ignorance costs by contrast.",
+   "quote": "As many as seven hundred thousand families will be impeded in their labor.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "Why is grudging a hundred ounces of silver for honors and emoluments to spies called the height of inhumanity?",
+   "choices": [
+    "Because spies risk their lives and deserve better pay than soldiers",
+    "Because the sovereign's honor is bound up with generosity",
+    "Because unpaid spies always defect to the enemy",
+    "Because armies may face each other for years over a victory decided in a single day, and ignorance of the enemy's condition wastes all of it"
+   ],
+   "answer": 3,
+   "explain": "The small outlay buys the knowledge on which years of expenditure and a single day's decision turn; refusing it is inhuman because of the lives the ignorance costs.",
+   "quote": "simply because one grudges the outlay of a hundred ounces of silver in honors and emoluments,",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "What enables the wise sovereign and the good general to strike and conquer beyond the reach of ordinary men?",
+   "choices": [
+    "Foreknowledge",
+    "Deception",
+    "Rapidity",
+    "The moral law"
+   ],
+   "answer": 0,
+   "explain": "Foreknowledge is the chapter's key term: knowing the enemy's condition before the armies commit themselves.",
+   "quote": "what enables the wise sovereign and the good general to strike and conquer, and achieve things beyond the reach of ordinary men, is FOREKNOWLEDGE",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "From what sources can foreknowledge NOT be obtained?",
+   "choices": [
+    "From local inhabitants of a district",
+    "From spirits, from experience inductively, or by any deductive calculation",
+    "From the enemy's own spies, converted",
+    "From officers of the enemy in our service"
+   ],
+   "answer": 1,
+   "explain": "Foreknowledge is not supernatural and not abstract: it cannot be elicited from spirits or derived by calculation, which is why it must come from men.",
+   "quote": "Now this foreknowledge cannot be elicited from spirits; it cannot be obtained inductively from experience,",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "From what source alone can knowledge of the enemy's dispositions be obtained?",
+   "choices": [
+    "From careful study of the ground",
+    "From the movements of the stars",
+    "From other men",
+    "From captured documents"
+   ],
+   "answer": 2,
+   "explain": "Hence the use of spies: since knowledge comes only from men, the five classes of spy are the instruments of foreknowledge.",
+   "quote": "Knowledge of the enemy's dispositions can only be obtained from other men.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "What are the five classes of spies?",
+   "choices": [
+    "Secret, open, double, expendable, and returning spies",
+    "Resident, travelling, military, court, and camp spies",
+    "Paid, volunteer, captured, planted, and hereditary spies",
+    "Local, inward, converted, doomed, and surviving spies"
+   ],
+   "answer": 3,
+   "explain": "When all five are at work together, none can discover the secret system: the divine manipulation of the threads.",
+   "quote": "there are five classes: (1) Local spies; (2) inward spies; (3) converted spies; (4) doomed spies; (5) surviving spies",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "What is the system of all five kinds of spy at work called?",
+   "choices": [
+    "The divine manipulation of the threads, the sovereign's most precious faculty",
+    "The artifice of deviation",
+    "The method of attacking by stratagem",
+    "The science of weak points and strong"
+   ],
+   "answer": 0,
+   "explain": "Five threads, one hand: when all five classes work together the system itself stays invisible, and it is the sovereign's most precious faculty.",
+   "quote": "This is called \"divine manipulation of the threads.\" It is the sovereign's most precious faculty.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "What are local spies?",
+   "choices": [
+    "Officials of the enemy in our employ",
+    "The inhabitants of a district, employed in our service",
+    "Our own spies who are allowed to report falsehoods to the enemy",
+    "Spies who bring back news from the enemy's camp"
+   ],
+   "answer": 1,
+   "explain": "Each class is defined by its source: local spies are the district's inhabitants; inward spies are the enemy's officials; surviving spies bring back the news.",
+   "quote": "Having LOCAL SPIES means employing the services of the inhabitants of a district.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "What are converted spies?",
+   "choices": [
+    "Spies converted to the enemy's cause by bribes",
+    "Officials of the enemy serving us unknowingly",
+    "The enemy's spies, got hold of and used for our own purposes",
+    "Spies who carry false tidings openly"
+   ],
+   "answer": 2,
+   "explain": "The converted spy is turned, not born: the enemy's own agent, sought out, tempted with bribes, and comfortably housed until he serves you.",
+   "quote": "Having CONVERTED SPIES, getting hold of the enemy's spies and using them for our own purposes.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "What are doomed spies?",
+   "choices": [
+    "Spies sent into the enemy's capital to assassinate his general",
+    "Spies who are executed if their reports prove false",
+    "Spies who cannot return because the passes are blocked",
+    "Spies through whom certain things are done openly for deception, and who report them to the enemy"
+   ],
+   "answer": 3,
+   "explain": "The doomed spy is fed real-seeming doings meant to deceive, and carries them to the enemy; his doom is built into the design.",
+   "quote": "Having DOOMED SPIES, doing certain things openly for purposes of deception",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "How should spies be treated within the army?",
+   "choices": [
+    "None in the whole army should have more intimate relations maintained, none more liberally rewarded, and no business kept more secret",
+    "At arm's length, since none can be fully trusted",
+    "They should be paid only after their reports are verified",
+    "They should be kept ignorant of each other's existence entirely"
+   ],
+   "answer": 0,
+   "explain": "Intimacy, liberality, and secrecy together: spies also require sagacity, benevolence, and subtle ingenuity in whoever manages them.",
+   "quote": "None should be more liberally rewarded. In no other business should greater secrecy be preserved.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "A spy divulges a secret piece of news before the time is ripe. What must happen?",
+   "choices": [
+    "He must be sent to the enemy as a doomed spy",
+    "He must be put to death, together with the man to whom the secret was told",
+    "He must be dismissed from the service",
+    "The plan must be changed and the campaign delayed"
+   ],
+   "answer": 1,
+   "explain": "Secrecy is the system's life; a premature leak is punished with the utmost severity, on both the teller and the hearer.",
+   "quote": "If a secret piece of news is divulged by a spy before the time is ripe, he must be put to death",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "Why is the converted spy the key to the whole system?",
+   "choices": [
+    "Because he alone can assassinate the enemy's general",
+    "Because he costs nothing, being paid by the enemy",
+    "Because knowledge of the enemy is derived, in the first instance, from him, and through him local, inward, and doomed spies are acquired and used",
+    "Because he is the only spy the enemy cannot detect"
+   ],
+   "answer": 2,
+   "explain": "The converted spy is the first thread: his information recruits the local and inward spies, arms the doomed spy's false tidings, and directs the surviving spy.",
+   "quote": "this knowledge can only be derived, in the first instance, from the converted spy",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  },
+  {
+   "q": "Why does the chapter end by calling spies a most important element in war?",
+   "choices": [
+    "Because they are cheaper than a second levy",
+    "Because the Yin and Chou dynasties rose through them",
+    "Because they alone can balk the enemy's plans",
+    "Because on them depends an army's ability to move"
+   ],
+   "answer": 3,
+   "explain": "The dynastic examples show spies raising empires; the closing reason is operational: an army's ability to move rests on what its spies know.",
+   "quote": "Spies are a most important element in war, because on them depends an army's ability to move.",
+   "anchor": "XIII. The Use Of Spies",
+   "part": 12
+  }
+ ]
+}

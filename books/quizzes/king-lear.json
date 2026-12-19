@@ -1,0 +1,2805 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A king retires by auction: three daughters bid for a kingdom in speeches about love.",
+  "1": "Edmund, alone, explains his philosophy to Nature; then, with a forged letter, begins its practice.",
+  "2": "Goneril instructs her steward: diminish the old man's trains, and let negligence do the work of refusal.",
+  "3": "A disguised earl serves drinks; a fool tells the truth in riddles; a daughter states her terms.",
+  "4": "Lear sends Kent ahead to Regan; the Fool, alone with his master, itemises the folly.",
+  "5": "Night: Edmund stages a duel with himself, wounds his own arm, and his father disinherits a son on the evidence of blood.",
+  "6": "Two messengers meet at dawn: one with Lear's letter, one with Goneril's — and the steward's insolence puts the earl in the stocks.",
+  "7": "Edgar, alone, invents Poor Tom — the Bedlam beggar he will live inside for three acts.",
+  "8": "Lear arrives to find his messenger stocked, his daughter 'ill,' and his son-in-law's hospitality itemised as an insult.",
+  "9": "On the heath, a gentleman describes a king fighting the sky; Kent entrusts him with a ring and a destination: Dover.",
+  "10": "Lear addresses the storm as a fellow servant of justice, and files his famous self-assessment.",
+  "11": "Gloucester confides his rescue plan to the one person who will sell it, in the room where he keeps the letter.",
+  "12": "Before a hovel, Lear discovers the poor naked wretches, meets unaccommodated man, and begins to take off his clothes.",
+  "13": "Cornwall, holding Gloucester's letter, makes Edmund an earl; Edmund files his loyalty and his blood in separate drawers.",
+  "14": "In a farmhouse, a mad king arraigns his daughters before a court of a fool, a beggar, and a disguised earl.",
+  "15": "Gloucester, bound to a chair in his own house, loses his eyes; a servant, intervening, gives Cornwall his death wound.",
+  "16": "Gloucester, blind, asks to be led to Dover cliff; the guide he hires is the son he wronged, still in disguise.",
+  "17": "Albany, at last, reads his wife a verdict; Goneril answers with a taxonomy of his manhood.",
+  "18": "Kent, still disguised, hears how Cordelia received the news of her father: sunshine and rain at once.",
+  "19": "Cordelia orders the search for her father and states, for the record, why France has come.",
+  "20": "Regan, widowed for a day, tries to unseal her sister's letter to Edmund and to recruit its courier.",
+  "21": "A blind man falls off a cliff that is not there; a mad king, crowned with weeds, delivers the play's philosophy; a gentleman is killed for courtesy.",
+  "22": "A king wakes in music, in clean clothes, in his daughter's camp — and asks her forgiveness with a child's directness.",
+  "23": "Edmund, sworn to two sisters, receives a penitent Albany and a disguised challenger with a letter.",
+  "24": "Between the armies, a son settles his father under a tree and goes to the wars with a sentence about ripeness.",
+  "25": "A trumpet, a champion, two sisters dead by each other's pharmacy, a captain too slow, and a king with a feather."
+ },
+ "questions": [
+  {
+   "q": "Why does Lear stage the love test at all — 'Which of you shall we say doth love us most?'",
+   "choices": [
+    "Because the division is already made ('Know that we have divided in three our kingdom') and the speeches are the ceremony that must ratify it: Lear wants his abdication wrapped in declarations, and the map is a prop for a ritual of being loved in public",
+    "The shares are genuinely undecided",
+    "It is a legal requirement of succession",
+    "He is testing them for a prophecy"
+   ],
+   "answer": 0,
+   "explain": "'Which of you shall we say doth love us most? That we our largest bounty may extend where nature doth with merit challenge.' The auction's lots are pre-assigned; only the applause is competitive.",
+   "quote": "Which of you shall we say doth love us most?",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What does Lear mean by 'Meantime we shall express our darker purpose'?",
+   "choices": [
+    "He plans to disinherit all three",
+    "That the division has been decided in private and is 'darker' — hidden — until this performance reveals it: the whole scene is the unveiling of a settled plan dressed as a spontaneous contest",
+    "He means the kingdom's secret debts",
+    "He is quoting a ritual formula"
+   ],
+   "answer": 1,
+   "explain": "'Meantime we shall express our darker purpose.' The adjective is the scene's tell: purposes that need this much theatre are rarely innocent.",
+   "quote": "Meantime we shall express our darker purpose.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why is Goneril's speech — 'Sir, I love you more than word can wield the matter' — worthless as evidence?",
+   "choices": [
+    "Goneril is lying about a specific fact",
+    "The court cannot hear her",
+    "Because it is priced in infinities: dearer than eyesight, space and liberty, beyond all manner of so much — a currency with no denomination cannot be spent or checked, and Lear, who demanded the auction, accepts the counterfeit at face value",
+    "She speaks in a foreign tongue"
+   ],
+   "answer": 2,
+   "explain": "'Sir, I love you more than word can wield the matter; dearer than eyesight, space, and liberty.' The speech's superlatives are its confession: love that exceeds all measure is measuring something else.",
+   "quote": "Sir, I love you more than word can wield the matter;",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Regan's speech merely second Goneril's — 'I am made of the self mettle as my sister'?",
+   "choices": [
+    "Regan cannot think of anything else",
+    "Regan is genuinely identical in feeling",
+    "The sisters rehearsed together",
+    "Because the auction's rules reward escalation, not information: Regan's only available move is to declare Goneril's bid accurate but insufficient ('only she comes too short') — the sisters are not describing love but bidding against each other in their father's hearing"
+   ],
+   "answer": 3,
+   "explain": "'I am made of the self mettle as my sister, and prize me at her worth.' Even her originality is derivative — which is the tragedy's portrait of the court's language.",
+   "quote": "I am made of the self mettle as my sister,",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What does Cordelia's aside — 'my love’s more ponderous than my tongue' — establish before she speaks?",
+   "choices": [
+    "That her silence is weight, not emptiness: her love is too heavy for the auction's currency, and the aside lets the audience weigh her 'Nothing' correctly before her father misweighs it catastrophically",
+    "Cordelia is planning to lie",
+    "Cordelia despises her father",
+    "Cordelia cannot speak in public"
+   ],
+   "answer": 0,
+   "explain": "'Then poor Cordelia! And yet not so; since, I am sure, my love’s more ponderous than my tongue.' The aside is the scene's only honest valuation.",
+   "quote": "my love’s More ponderous than my tongue.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Cordelia answer 'Nothing, my lord'?",
+   "choices": [
+    "She is sulking at being last",
+    "Because the auction itself is the offence: to bid would be to price her love in the sisters' counterfeit, so she refuses the currency — 'Nothing' is the only bid that is not a lie, and it is the most expensive word in the play",
+    "She has been bribed by France",
+    "She misunderstands the question"
+   ],
+   "answer": 1,
+   "explain": "'Nothing, my lord.' The whole tragedy is folded into the refusal: a truthful answer to a corrupt question.",
+   "quote": "Nothing, my lord.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What is Cordelia's actual argument — 'I love your majesty according to my bond; no more nor less'?",
+   "choices": [
+    "That she loves him only from duty",
+    "That she loves Burgundy more",
+    "A legal and moral precision: her love is exactly what the bond of daughterhood specifies — total within its kind, but not the whole of her heart, half of which a husband will lawfully carry. She is describing love as a constitution; her father hears it as a discount",
+    "That she is renouncing her share"
+   ],
+   "answer": 2,
+   "explain": "'I love your majesty according to my bond; no more nor less.' The sentence is the play's standard of measure — everything else in it will be weighed against 'no more nor less.'",
+   "quote": "According to my bond; no more nor less.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Lear answer 'Nothing will come of nothing: speak again'?",
+   "choices": [
+    "He is hard of hearing",
+    "He is quoting scripture to bless her",
+    "He wants her to speak louder",
+    "Because he hears the bid, not the daughter: in the auction's logic, nothing said means nothing given, and his proverb converts her honesty into a zero on the ledger — the king who divided a kingdom by speeches cannot process a speech that refuses division"
+   ],
+   "answer": 3,
+   "explain": "'Nothing will come of nothing: speak again.' The proverb is false in both directions: everything in this play comes of that nothing.",
+   "quote": "Nothing will come of nothing: speak again.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Lear retain 'the name, and all the addition to a king' while surrendering 'the sway, revenue, execution of the rest'?",
+   "choices": [
+    "Because he wants kingship as an experience without kingship as a function: the title, the hundred knights, the monthly residence — the abdication is designed to keep the pleasures of the office and shed its burdens, a design the play will dismantle item by item",
+    "The law requires a retired king's title",
+    "He distrusts his sons-in-law's armies",
+    "He plans to resume power in a year"
+   ],
+   "answer": 0,
+   "explain": "'Only we shall retain the name, and all the addition to a king; the sway, revenue, execution of the rest, beloved sons, be yours.' The retained name is the tragedy's first casualty in waiting.",
+   "quote": "The name, and all the addition to a king; the sway,",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Kent intervene — 'See better, Lear' — knowing it will destroy him?",
+   "choices": [
+    "Kent hopes to gain Cordelia's share",
+    "Because duty, in Kent's constitution, is bound to plainness 'when majesty falls to folly': he spends his life ('my life I never held but as a pawn') on one sentence of correction, and the sentence's failure defines the court Lear has made — one where truth is banishable",
+    "Kent is Gloucester's agent",
+    "Kent misunderstands the ceremony"
+   ],
+   "answer": 1,
+   "explain": "'See better, Lear; and let me still remain the true blank of thine eye.' Kent offers himself as the target Lear's eye should aim by — and is banished for the offer.",
+   "quote": "See better, Lear; and let me still remain",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What does Lear's curse — 'Come not between the dragon and his wrath' — reveal about his self-image in this scene?",
+   "choices": [
+    "He is quoting the royal arms",
+    "He believes Kent is a dragon",
+    "That he experiences opposition as a natural force experiences obstruction: he is the dragon, wrath is his weather, and a subject's counsel is an intrusion between an element and its object — the metaphor is the tyranny the abdication was supposed to retire",
+    "He is joking to ease the court"
+   ],
+   "answer": 2,
+   "explain": "'Peace, Kent! Come not between the dragon and his wrath.' The line is Lear's self-portrait at the moment of his greatest power: magnificent, absolute, and already a fairy tale.",
+   "quote": "Come not between the dragon and his wrath.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does France take Cordelia dowerless — 'Fairest Cordelia, that art most rich, being poor' in substance?",
+   "choices": [
+    "France needs an English alliance at any price",
+    "France is bankrupt himself",
+    "Burgundy has insulted France",
+    "Because he prices her by the standard her father abandoned: her worth is herself ('she is herself a dowry'), and France's courtship inverts the auction — the bidder who values the person over the portion wins the person the portion-hunters discarded"
+   ],
+   "answer": 3,
+   "explain": "Burgundy withdraws when the dowry does; France's speech accepts her as the prize itself — the scene's two suitors are its two theories of value, and the play will spend five acts grading them.",
+   "quote": "Nothing, my lord.",
+   "anchor": "Act I, Scene I · A Room of State in King Lear’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Edmund open with 'Thou, Nature, art my goddess'?",
+   "choices": [
+    "Because he is declaring independence from the law that bastardises him: if Nature is his goddess, then the 'plague of custom' that ranks Edgar above him is a human fiction, and his abilities — equal in Nature's court — entitle him to Edgar's place",
+    "Edmund is a pagan priest",
+    "He is quoting Edgar's letter",
+    "He worships in the castle chapel"
+   ],
+   "answer": 0,
+   "explain": "'Thou, Nature, art my goddess; to thy law my services are bound.' The soliloquy is a declaration of war on the social order, filed as a prayer.",
+   "quote": "Thou, Nature, art my goddess; to thy law",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "What is Edmund's argument from age — why should Edgar, 'some year elder,' inherit?",
+   "choices": [
+    "Edgar has wasted his inheritance",
+    "That the hierarchy is an accident of birth order dressed as justice: 'Wherefore should I stand in the plague of custom, and permit the curiosity of nations to deprive me?' — a younger, abler son is disinherited by a calendar, and Edmund's grievance, like Iago's, is real enough to power a crime",
+    "Gloucester has promised Edmund the land",
+    "Edmund is actually the elder"
+   ],
+   "answer": 1,
+   "explain": "The speech's force is its partial justice: the audience must feel the grievance's weight to understand the villainy it will be asked to excuse — and refuse.",
+   "quote": "Thou, Nature, art my goddess; to thy law",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Edmund's cry 'Legitimate Edgar, I must have your land' reduce his brother to an adjective?",
+   "choices": [
+    "Edmund cannot remember Edgar's name",
+    "It is a legal citation",
+    "Because the adjective is the whole man in the world's ledger: Edgar is his legitimacy, Edmund is his bastardy, and the soliloquy ends by accepting the ledger's terms in order to rob it — 'Edmund the base shall top th’ legitimate' is the account settled in advance",
+    "Edgar has changed his name"
+   ],
+   "answer": 2,
+   "explain": "'Fine word, legitimate!' The word is fondled like a coin he intends to steal.",
+   "quote": "Thou, Nature, art my goddess; to thy law",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does the forged letter work on Gloucester instantly?",
+   "choices": [
+    "Gloucester cannot read well",
+    "The letter is sealed with Edgar's seal",
+    "Edmund threatens Gloucester",
+    "Because it tells him what the age believes about itself: that the young conspire against the old ('the oppression of aged tyranny') — Gloucester reads a philosophy of generational resentment and finds his son's handwriting around it, and the philosophy's plausibility does the forgery's work"
+   ],
+   "answer": 3,
+   "explain": "Gloucester's credulity is the main plot in miniature: a father misreads a child because a text flatters his theory of the times.",
+   "quote": "Thou, Nature, art my goddess; to thy law",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Edmund pretend to hide the letter — 'I hope, for my brother’s justification, he wrote this but as an essay or taste of my virtue'?",
+   "choices": [
+    "Because reluctance is the forgery's authentication: a son who conceals, excuses and begs for his brother's letter is believed absolutely, and every defence Edmund offers Edgar ('essay or taste of my virtue') is another coat of varnish on the lie",
+    "Edmund fears Gloucester's temper",
+    "Edmund is genuinely torn",
+    "The letter might be real"
+   ],
+   "answer": 0,
+   "explain": "The performance is Iago's method in another key: the evidence is supplied by the victim's own insistence on seeing it.",
+   "quote": "Thou, Nature, art my goddess; to thy law",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "What does Gloucester's speech on the eclipses — 'These late eclipses in the sun and moon portend no good to us' — reveal?",
+   "choices": [
+    "Gloucester is the court's astronomer",
+    "That he explains by heaven what he cannot explain by evidence: the eclipses become the cause of 'love cools, friendship falls off, brothers divide' — a cosmology that lets a forged letter feel like a symptom of the stars rather than a fact to be checked",
+    "The eclipses were that morning",
+    "Edgar wrote about eclipses"
+   ],
+   "answer": 1,
+   "explain": "'These late eclipses in the sun and moon portend no good to us.' Gloucester's astrology is the respectable version of credulity — the play sets it beside Edmund's contempt for it.",
+   "quote": "These late eclipses in the sun and moon portend no good to us",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Edmund's aside mock the eclipses speech — 'This is the excellent foppery of the world'?",
+   "choices": [
+    "Edmund fears eclipses himself",
+    "He is jealous of the court astrologer",
+    "Because his philosophy requires human agency: men blame 'the sun, the moon, and the stars' for disasters that are 'the excellent foppery' of their own making — Edmund's materialism is truer than his father's astrology and entirely at the service of worse ends",
+    "He wants Gloucester to consult him"
+   ],
+   "answer": 2,
+   "explain": "'This is the excellent foppery of the world.' The villain is the scene's best philosopher, which is the play's recurring discomfort.",
+   "quote": "This is the excellent foppery of the world",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Edmund tell Edgar that their father is angry — and advise him to flee armed?",
+   "choices": [
+    "Edgar really is plotting",
+    "Edmund wants Edgar safely away",
+    "Gloucester has ordered Edgar's arrest openly",
+    "To manufacture the evidence Gloucester still lacks: an Edgar who flees, armed, at his brother's warning will look exactly like the letter's author caught mid-plot — Edmund scripts Edgar's behaviour so that innocence, following fraternal advice, performs guilt"
+   ],
+   "answer": 3,
+   "explain": "The advice is a stage direction: Edmund is directing his brother in the role of traitor, for an audience of one father.",
+   "quote": "This is the excellent foppery of the world",
+   "anchor": "Act I, Scene II · A Hall in the Earl of Gloucester’s Castle",
+   "part": 1
+  },
+  {
+   "q": "Why does Goneril call Lear 'Idle old man, that still would manage those authorities that he hath given away'?",
+   "choices": [
+    "Because it licenses her programme: a king who has surrendered power but kept its habits is, in her filing, a trespasser in his own family — the description converts her coming ingratitude into the enforcement of his own abdication",
+    "She is quoting the court physician",
+    "Lear has forgotten her name",
+    "She wants Albany to rule instead"
+   ],
+   "answer": 0,
+   "explain": "The sentence is a daughter rewriting a father's retirement as an offence — the past tense of ingratitude being prepared in the present.",
+   "quote": "Idle old man,",
+   "anchor": "Act I, Scene III · A Room in the Duke of Albany’s Palace",
+   "part": 2
+  },
+  {
+   "q": "What is Goneril's instruction to Oswald — 'Put on what weary negligence you please'?",
+   "choices": [
+    "Oswald has been too formal",
+    "A policy of calibrated disrespect: the servants are to be cold to Lear and his knights, so that the old king will feel his welcome expiring without any single act he can name as an offence — ingratitude administered as atmosphere",
+    "She wants to save on candles",
+    "She is testing Oswald's loyalty to Lear"
+   ],
+   "answer": 1,
+   "explain": "'Put on what weary negligence you please.' The instruction is the tragedy's domestic method: what the sisters will do to Lear is mostly done by servants, at one remove, in the grammar of housekeeping.",
+   "quote": "Put on what weary negligence you please",
+   "anchor": "Act I, Scene III · A Room in the Duke of Albany’s Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Goneril want the knights' behaviour complained of — 'I would breed from hence occasions, and I shall'?",
+   "choices": [
+    "The knights have already rioted",
+    "Albany has demanded their dismissal",
+    "Because she needs a casus belli: Lear's hundred knights, 'disordered' and 'men so disordered,' will supply the pretext for reducing his train — she announces, in advance, that occasions will be bred, which is to say manufactured",
+    "She fears the knights will mutiny"
+   ],
+   "answer": 2,
+   "explain": "'I would breed from hence occasions, and I shall.' The future tense is a confession: the provocations are a policy, not a response.",
+   "quote": "Put on what weary negligence you please",
+   "anchor": "Act I, Scene III · A Room in the Duke of Albany’s Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Goneril say 'Old fools are babes again; and must be us’d with checks as flatteries'?",
+   "choices": [
+    "Lear's physician has so reported",
+    "She is preparing a legal case",
+    "She speaks in genuine pity",
+    "Because the metaphor reverses the generations to license discipline: if her father is a baby, then checking him is childcare, not ingratitude — the speech reclassifies a king as an infant so that his household can be run as a nursery with punishments"
+   ],
+   "answer": 3,
+   "explain": "The sentence is a whole ethics in one clause: whatever the old man wants is his second childhood talking.",
+   "quote": "Old fools are babes again; and must be us’d",
+   "anchor": "Act I, Scene III · A Room in the Duke of Albany’s Palace",
+   "part": 2
+  },
+  {
+   "q": "What does her plan to write to Regan — 'I will do so; and, with immediate effect, write to my sister' — establish?",
+   "choices": [
+    "That the sisters' campaign is coordinated from the start: Goneril is not reacting to Lear's behaviour but opening a front, and Regan's house is to be pre-instructed so that Lear's rotation between them becomes a corridor with both doors closing",
+    "Regan has asked for advice",
+    "The sisters write weekly by custom",
+    "She wants Regan to take Lear permanently"
+   ],
+   "answer": 0,
+   "explain": "The letter is the tragedy's logistics: Lear will be shuttled between two houses whose policies were synchronised in this scene.",
+   "quote": "Put on what weary negligence you please",
+   "anchor": "Act I, Scene III · A Room in the Duke of Albany’s Palace",
+   "part": 2
+  },
+  {
+   "q": "Why is this short scene placed immediately after the division scene's consequences begin?",
+   "choices": [
+    "To introduce Oswald's character",
+    "Because it dates the ingratitude: before Lear has done anything in her house but exist, Goneril is already breeding occasions — the play acquits Lear of provoking what was planned as policy from the first week",
+    "To fill the interval of Lear's journey",
+    "It is a later addition"
+   ],
+   "answer": 1,
+   "explain": "The scene's timing is its argument: the ingratitude precedes its excuses.",
+   "quote": "By day and night, he wrongs me; every hour",
+   "anchor": "Act I, Scene III · A Room in the Duke of Albany’s Palace",
+   "part": 2
+  },
+  {
+   "q": "Why does Kent return in disguise to serve the master who banished him?",
+   "choices": [
+    "He hopes for a pardon",
+    "He is spying for Cordelia",
+    "Because service is his constitution: banished for truth-telling, he re-enters as a serving-man whose plainness ('I do profess to be no less than I seem') is the same character in livery — the disguise changes his station, not his function",
+    "He needs wages"
+   ],
+   "answer": 2,
+   "explain": "'If I do find him, I will serve him again' in substance — Kent's loyalty is the play's control experiment against the sisters': identical stimulus (Lear's folly), opposite response.",
+   "quote": "Have more than thou showest,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "What do Kent's maxims — 'Have more than thou showest, speak less than thou knowest, lend less than thou owest' — amount to?",
+   "choices": [
+    "A begging routine",
+    "A fortune-teller's patter",
+    "Kent's family motto",
+    "A survival manual for serving power honestly: understate, under-speak, under-lend — the anti-Goneril rhetoric, in which worth is inversely advertised. Lear hires the voice because it is the one register he has never been able to buy: candour at a servant's price"
+   ],
+   "answer": 3,
+   "explain": "'Have more than thou showest, speak less than thou knowest.' The maxims are the love test inverted: here, saying less than you have is the proof of having it.",
+   "quote": "Have more than thou showest,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Kent trip Oswald — and beat him — for his insolence to Lear?",
+   "choices": [
+    "Because the disguised earl enforces the old order's etiquette with his body: Oswald's 'weary negligence' (Goneril's policy, worn by a steward) meets the one man at court who still answers disrespect to the king as a physical fact",
+    "Oswald insulted Kent personally",
+    "Kent mistakes Oswald for Edmund",
+    "It is a wager with the Fool"
+   ],
+   "answer": 0,
+   "explain": "The tripping is policy meeting policy in a corridor: Goneril's atmosphere of disrespect condenses into a steward, and Kent knocks him down.",
+   "quote": "Have more than thou showest,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does the Fool say 'the hedge-sparrow fed the cuckoo so long that it had its head bit off by its young'?",
+   "choices": [
+    "The Fool is changing the subject",
+    "Because the fable is the plot: a parent nourishes a young thing that destroys it — the Fool's menagerie (cuckoos, hedges, sparrows) is the tragedy's bestiary, and Lear is invited to identify the sparrow without being named",
+    "It is a song the court loves",
+    "The Fool fears Goneril's cuckoo specifically"
+   ],
+   "answer": 1,
+   "explain": "The Fool's method is deniability with perfect aim: every fable lands, and none can be charged.",
+   "quote": "Have more than thou showest,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "What does the Fool's 'Thou shouldst not have been old till thou hadst been wise' accuse Lear of?",
+   "choices": [
+    "That Lear lied about his age",
+    "That Lear should have consulted the Fool earlier",
+    "Of reversing the life cycle's proper order: age arrived without wisdom — the sentence is the play's thesis about its hero stated as a joke, and Lear's response (he laughs, mostly) shows the Fool's licence functioning as the court's last honest institution",
+    "That wisdom is impossible in kings"
+   ],
+   "answer": 2,
+   "explain": "'Thou shouldst not have been old till thou hadst been wise.' The Fool is the only character who can say the play's first-act verdict to its hero's face.",
+   "quote": "Have more than thou showest,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Lear ask 'Who is it that can tell me who I am?' — and the Fool answer 'Lear’s shadow'?",
+   "choices": [
+    "Lear has forgotten his name",
+    "The Fool is being literal about the light",
+    "It is a riddle game they play",
+    "Because the retained 'name and addition' of a king are dissolving on schedule: stripped of function, Lear's identity has become a question, and the Fool's answer — a shadow, the shape of a king with the substance gone — is the abdication's audit delivered as banter"
+   ],
+   "answer": 3,
+   "explain": "'Who is it that can tell me who I am?' 'Lear’s shadow.' The exchange is the tragedy's identity crisis in two lines.",
+   "quote": "Lear’s shadow",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Goneril's formal complaint — the knights are 'riotous,' her house is 'epicurish' in their hands — fail to be the whole truth?",
+   "choices": [
+    "Because the disorder she cites was bred by her own instruction (I.III's policy): the complaint is the manufactured occasion arriving on schedule, and Lear hears in it, correctly, the sound of a door being closed by an accountant",
+    "The knights are entirely innocent",
+    "Goneril has confused them with Cornwall's men",
+    "Albany has written the speech"
+   ],
+   "answer": 0,
+   "explain": "The scene's structure exposes the mechanism: the audience watched the occasions being bred, and now watches them being harvested as grievances.",
+   "quote": "Lear’s shadow",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "What does Lear's curse of Goneril — 'Ingratitude, thou marble-hearted fiend' — attempt?",
+   "choices": [
+    "A formal legal disinheritance",
+    "To make nature itself prosecute: he calls on the gods to sterilise her ('into her womb convey sterility') so that no child of hers can do to her what she does to him — the curse is a father's last weapon, and its form (a prayer for her barrenness) measures his helplessness exactly",
+    "A spell he learned from Kent",
+    "A quotation from the coronation oath"
+   ],
+   "answer": 1,
+   "explain": "'Ingratitude, thou marble-hearted fiend!' The marble heart is the image: a heart of the material monuments are made of — commemorative, cold, and built to outlast him.",
+   "quote": "Ingratitude, thou marble-hearted fiend,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Lear say 'How sharper than a serpent’s tooth it is to have a thankless child' as he exits to Regan?",
+   "choices": [
+    "He believes Regan is already dead",
+    "He is quoting Cordelia's letter",
+    "Because the proverb is his consolation and his error: he files Goneril under nature's treacheries and rides to Regan expecting the other daughter to be the exception — the sentence's generality lets him avoid the specific conclusion (that the auction produced this) for one more scene",
+    "He has forgiven Goneril"
+   ],
+   "answer": 2,
+   "explain": "'How sharper than a serpent’s tooth it is to have a thankless child!' The exit line is a man generalising his wound to avoid examining it.",
+   "quote": "How sharper than a serpent’s tooth it is",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "What does Albany's mild protest — 'Now, by my gods, I cannot tell' in substance; his 'Well, you may fear too far' — establish?",
+   "choices": [
+    "Albany is secretly Lear's agent",
+    "Albany fears Lear's knights",
+    "Albany is ill",
+    "The marriage's fault line: Albany will not co-sign his wife's account of the knights, and his tepidity ('I fear too far' answered by her contempt) marks the first crack in the sisters' alliance — the play's slowest conscience beginning to move"
+   ],
+   "answer": 3,
+   "explain": "Albany's hesitations are easy to miss and impossible to overvalue: the counter-plot of the tragedy is a husband's conscience waking up.",
+   "quote": "Ingratitude, thou marble-hearted fiend,",
+   "anchor": "Act I, Scene IV · A Hall in Albany’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Lear fear — 'O, let me not be mad, not mad, sweet heaven!'?",
+   "choices": [
+    "Because he can feel the account turning: his curse of Goneril was a king's last grammar, and beneath it he hears his own mind as the next territory to be divided — the prayer is the tragedy's first weather report from inside",
+    "He has a fever from the ride",
+    "Kent has warned him of poison",
+    "He is performing for the Fool"
+   ],
+   "answer": 0,
+   "explain": "'O, let me not be mad, not mad, sweet heaven! Keep me in temper; I would not be mad!' The prayer will be answered with the play's most terrible irony: madness is where he will find his mind.",
+   "quote": "O, let me not be mad, not mad, sweet heaven!",
+   "anchor": "Act I, Scene V · Court before the Duke of Albany’s Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does the Fool say Lear has made his daughters his mothers — 'thou madest thy daughters thy mothers; for when thou gav’st them the rod, and put’st down thine own breeches'?",
+   "choices": [
+    "The Fool is being random",
+    "Because the abdication inverted the generations: the daughters now discipline the father (rod in their hands, his breeches down like a schoolboy) — the Fool's obscenity is a constitutional analysis: power given away does not retire, it reassigns the parent's role",
+    "Lear has literally been beaten",
+    "It refers to Cordelia's marriage"
+   ],
+   "answer": 1,
+   "explain": "The joke's precision is its cruelty: Lear is now the child in both houses, and children get stocked, scolded and sent to bed.",
+   "quote": "O, let me not be mad, not mad, sweet heaven!",
+   "anchor": "Act I, Scene V · Court before the Duke of Albany’s Palace",
+   "part": 4
+  },
+  {
+   "q": "What does the Fool's prophecy-parody at the scene's end do?",
+   "choices": [
+    "The Fool claims real prophecy",
+    "Kent has asked for a prophecy",
+    "It files the age's corruption under Merlin's name ('This prophecy Merlin shall make; for I live before his time') — a joke that dates the folly as older than Arthur: priests, nobles, and brewers were corrupt in every century, and the Fool's licence extends to chronology",
+    "It predicts Cordelia's return literally"
+   ],
+   "answer": 2,
+   "explain": "The mock prophecy is the Fool's exit music for Act I: the world's folly is not new, only Lear's exposure to it is.",
+   "quote": "O, let me not be mad, not mad, sweet heaven!",
+   "anchor": "Act I, Scene V · Court before the Duke of Albany’s Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Lear send Kent ahead with letters to Regan?",
+   "choices": [
+    "Kent needs the exercise",
+    "Lear distrusts his own memory",
+    "Regan demands written notice",
+    "Because the rotation system is already failing and must be renegotiated by post: the letter (which Oswald will out-deliver, and misdeliver) is the tragedy's recurring instrument — Gloucester's forged letter, Lear's letter, Edmund's letters — paper is this play's most dangerous technology"
+   ],
+   "answer": 3,
+   "explain": "Kent rides with the letter; Oswald will ride faster with the counter-letter; the stocks await the slower messenger's master by proxy.",
+   "quote": "O, let me not be mad, not mad, sweet heaven!",
+   "anchor": "Act I, Scene V · Court before the Duke of Albany’s Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does the Fool keep asking about the nose in the middle of the face, eggs, and codpieces — nonsense that Lear half-answers?",
+   "choices": [
+    "Because the nonsense is a diagnostic instrument: Lear's answers show a mind still playing, still quick — the Fool is taking his master's mental pulse with riddles, and the audience is being taught to read the readings for the scenes where the pulse changes",
+    "The Fool is drunk",
+    "These are court rituals",
+    "Lear has demanded entertainment"
+   ],
+   "answer": 0,
+   "explain": "The Fool's riddles in this scene are baseline measurements: remember this Lear, the play says, for comparison with the heath.",
+   "quote": "O, let me not be mad, not mad, sweet heaven!",
+   "anchor": "Act I, Scene V · Court before the Duke of Albany’s Palace",
+   "part": 4
+  },
+  {
+   "q": "What does Lear's 'I did her wrong' — his aside about Cordelia — admit, alone in this act?",
+   "choices": [
+    "He means Goneril",
+    "The first crack in the royal version: sending Kent ahead, Lear remembers the other daughter ('To speak of her... I did her wrong') and cannot finish the sentence — the admission, unheard by any courtier, is the tragedy's conscience clearing its throat",
+    "He is apologising to the Fool",
+    "He refers to his late wife"
+   ],
+   "answer": 1,
+   "explain": "The aside lasts a line and changes nothing yet — but the play plants it where Act IV's reunion will harvest it.",
+   "quote": "O, let me not be mad, not mad, sweet heaven!",
+   "anchor": "Act I, Scene V · Court before the Duke of Albany’s Palace",
+   "part": 4
+  },
+  {
+   "q": "Why does Edmund stage the fight — crying 'Some blood drawn on me would beget opinion of my more fierce endeavour'?",
+   "choices": [
+    "Edgar really attacked him",
+    "Edmund hopes to die heroically",
+    "Because his plot has an evidence problem (Edgar's guilt exists only in a letter), and theatre solves it: a wounded Edmund, a fled Edgar, a drawn sword's flash — Gloucester will convict on staging, as fathers in this play do",
+    "It is a family ritual"
+   ],
+   "answer": 2,
+   "explain": "'Some blood drawn on me would beget opinion.' The sentence is the plot's ars poetica: blood as a special effect, opinion as the product.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "Why does Edmund wound his own arm — 'I have seen drunkards do more than this in sport'?",
+   "choices": [
+    "He misses Edgar in the dark",
+    "The wound is an accident",
+    "Gloucester demands proof of loyalty",
+    "Because the staging requires a real wound and his philosophy prices it cheap: the self-inflicted cut is Edmund's credentials written in his own blood — the bastard's body, devalued by law, is spent as production capital"
+   ],
+   "answer": 3,
+   "explain": "The aside's coolness is the character: pain is a line item, and he approves the expense without blinking.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "What does Gloucester's response — proclaiming Edgar a villain and promising Edmund the inheritance — complete?",
+   "choices": [
+    "The forgery's conversion into law: the father who read a letter now issues a proclamation, and Edmund's 'the younger rises when the old doth fall' (in his closing aside) files the night's work under natural philosophy",
+    "Gloucester knows the truth and plays along",
+    "Edgar has confessed by letter",
+    "Cornwall orders the proclamation"
+   ],
+   "answer": 0,
+   "explain": "Within one night, a forged letter has become a wanted poster: the play's paper technology at full speed.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "Why do Regan and Cornwall arrive at Gloucester's castle this night — 'our father’s injuries' business aside, what does their presence do?",
+   "choices": [
+    "They are fleeing Lear",
+    "It gives Edmund's staging an audience of state: the Duke himself hears the tale, adopts Edmund ('thou shalt find a dearer father in my foot' in Cornwall's promise of service), and the bastard is sworn into the regime his plot is building",
+    "They come to arrest Gloucester",
+    "It is a coincidence of travel"
+   ],
+   "answer": 1,
+   "explain": "Cornwall's adoption of Edmund is the tragedy's personnel decision: the regime staffs itself with the play's most dangerous competence.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "Why does Regan say of Edgar's supposed plot — 'Was he not companion with the riotous knights that tend upon my father?'?",
+   "choices": [
+    "Edgar really served Lear's knights",
+    "Regan has met Edgar at court",
+    "Because the sisters' campaign and Edmund's forgery are synchronising without consultation: Regan files Edgar under Lear's knights, Gloucester accepts the filing, and two separate fictions corroborate each other into a fact",
+    "She is quoting Edmund's letter"
+   ],
+   "answer": 2,
+   "explain": "The scene shows conspiracy's ecology: independent lies, meeting in a credulous room, breed certainty.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "What does Edmund's closing resolution — 'Let me, if not by birth, have lands by wit' — summarise?",
+   "choices": [
+    "Edmund plans to study law",
+    "He will marry for land",
+    "He is joking to the audience",
+    "His whole philosophy as an estate plan: birth denied him the lands, so wit will convey them — the sentence is the bastard's counter-law, and the play will test it to destruction at the cost of nearly everyone on stage"
+   ],
+   "answer": 3,
+   "explain": "'Let me, if not by birth, have lands by wit.' The aside is a mission statement, and Act II is its first quarterly report.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "Why does Gloucester say 'I shall find where he is hid' — no; why does he send portraits of Edgar 'to every place' in the kingdom?",
+   "choices": [
+    "Because the proclamation must be visual: a described traitor can hide, a pictured one cannot — Gloucester's thoroughness (portraits posted in every port) shows a father prosecuting his son with the full apparatus of the state he serves, on evidence he never examined",
+    "Edgar is a famous beauty",
+    "The portraits are Edmund's idea entirely",
+    "It is standard for lost persons"
+   ],
+   "answer": 0,
+   "explain": "The portraits are the letter's second edition: paper again, doing the work of proof.",
+   "quote": "Some blood drawn on me would beget opinion",
+   "anchor": "Act II, Scene I · A court within the Castle of the Earl of Gloucester",
+   "part": 5
+  },
+  {
+   "q": "Why does Oswald not know Kent — 'What dost thou know me for?' — and why does Kent beat him anyway?",
+   "choices": [
+    "Kent mistakes Oswald for Edmund",
+    "Because recognition is the scene's theme in negative: the disguised Kent is unrecognisable by design, and Oswald's insolence ('a rascal, an eater of broken meats') is answered in the old currency — Kent's beating of the steward is the last enforcement action of the old order's manners",
+    "Oswald stole Kent's horse",
+    "Kent is drunk from the road"
+   ],
+   "answer": 1,
+   "explain": "The beating is Kent's whole politics in one act: disrespect to the king's man is a physical offence, answered physically, whatever the new regime's house rules say.",
+   "quote": "an eater of broken meats",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "What does Kent's catalogue of insults — 'a knave, a rascal, an eater of broken meats; a base, proud, shallow, beggarly, three-suited, hundred-pound, filthy, worsted-stocking knave' — accomplish?",
+   "choices": [
+    "It is a formal legal charge",
+    "Kent is reciting a ballad",
+    "It is a heraldic blazon inverted: Kent reads Oswald's arms as a list of vices, at a length that makes the beating a ceremony — the speech's abundance is the old world's rhetoric spending itself on the new world's typical product",
+    "Oswald demanded an introduction"
+   ],
+   "answer": 2,
+   "explain": "'A knave; a rascal; an eater of broken meats.' The catalogue is funny, and it is also a death notice for the world that produced its vocabulary.",
+   "quote": "an eater of broken meats",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Cornwall put Kent in the stocks — a punishment for 'the lowest' — for beating a steward?",
+   "choices": [
+    "Kent has no letter of credence",
+    "Beating stewards is a capital crime",
+    "Gloucester requests it personally",
+    "Because the new regime's justice is semiotics: Kent's offence is not violence but lese-majeste against the sisters' household, and the stocks — a felon's, a servant's punishment — are chosen to reclassify the king's messenger as a criminal before his message is even read"
+   ],
+   "answer": 3,
+   "explain": "The stocks are the tragedy's first public instrument: the king's man displayed like a vagrant at his host's gate, for the crime of the old manners.",
+   "quote": "an eater of broken meats",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Regan support the stocking — 'I am sorry that you are not more welcome' in effect; she proposes he sit till noon, then all night?",
+   "choices": [
+    "Because the punishment's refinement is hers: Cornwall proposes till noon, Regan extends it — the sisters' cruelty is characteristically administrative, an adjustment of hours, and the extension tells Lear (when he arrives) exactly what his welcome is worth",
+    "Regan fears Kent will escape",
+    "The stocks are needed for another prisoner",
+    "She is joking"
+   ],
+   "answer": 0,
+   "explain": "Regan's contribution to the scene is a schedule change. The play's evil prefers paperwork to passion whenever possible.",
+   "quote": "an eater of broken meats",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "What does Gloucester's weak protest — 'I am sorry for thee, friend; ’tis the Duke’s pleasure' — reveal about his position?",
+   "choices": [
+    "Gloucester secretly approves",
+    "That he is already a tenant in his own castle: the host apologises to the prisoner his guests have made, citing the Duke's pleasure as a force of nature — Gloucester's authority, like Lear's, has become a name retained without the sway",
+    "Gloucester fears Kent",
+    "Gloucester is ill"
+   ],
+   "answer": 1,
+   "explain": "The apology is the subplot's thesis in one line: Gloucester and Lear are the same man at different addresses, both discovering what retained names are worth.",
+   "quote": "an eater of broken meats",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Kent read Cordelia's letter in the stocks — and sleep?",
+   "choices": [
+    "The letter is from Lear",
+    "Kent is illiterate and pretends",
+    "Because the stocks cannot hold the plot's real traffic: even displayed as a felon, Kent is corresponding with the exiled queen — the letter from Cordelia ('she will take care of the rest' in substance) is the counter-plot's first dispatch, read in the regime's own pillory",
+    "He sleeps from exhaustion only"
+   ],
+   "answer": 2,
+   "explain": "Kent in the stocks, reading rescue's first letter and then sleeping peacefully, is the scene's emblem: the regime can display him but cannot interrupt him.",
+   "quote": "an eater of broken meats",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "What does Kent's 'Fortune, good night; smile once more, turn thy wheel!' accept?",
+   "choices": [
+    "Kent is giving up",
+    "He expects to die in the stocks",
+    "He is quoting Oswald",
+    "The wheel's whole doctrine: Fortune turned Kent from earl to stock-felon in a month, and his goodnight to her is a veteran's courtesy — he expects the wheel to turn again, and sleeps like a man who has read the play's cosmology and made his peace with it"
+   ],
+   "answer": 3,
+   "explain": "'Fortune, good night; smile once more; turn thy wheel!' The line is the tragedy's wheel-of-fortune philosophy in its most graceful form.",
+   "quote": "Fortune, good night: smile once more, turn thy wheel!",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does the scene begin with Oswald and Kent comparing errands — each carrying a sister's or a king's letters?",
+   "choices": [
+    "Because the tragedy's communications war is the scene's real subject: two couriers, two versions of events, one destination — and the faster, falser letter (Goneril's, by Oswald) has already arrived, which is why the true one (Lear's, by Kent) is received in the stocks",
+    "The letters concern a horse race",
+    "Both serve the same master",
+    "It is a postal regulation"
+   ],
+   "answer": 0,
+   "explain": "Paper again: the scene is a sorting office where the kingdom's future is decided by delivery times.",
+   "quote": "Fortune, good night: smile once more, turn thy wheel!",
+   "anchor": "Act II, Scene II · Before Gloucester’s Castle",
+   "part": 6
+  },
+  {
+   "q": "Why does Edgar choose the Bedlam beggar disguise — 'My face I’ll grime with filth, blanket my loins'?",
+   "choices": [
+    "Edgar has actually gone mad",
+    "Because it is the one identity below suspicion: a mad, naked, self-wounding beggar is invisible to a proclamation — Edgar survives by descending below the social floor his brother's forgery built for him",
+    "A friar advised him",
+    "He hopes to beg his way to France"
+   ],
+   "answer": 1,
+   "explain": "'The country gives me proof and precedent of Bedlam beggars.' Edgar's research is anthropological: he has watched the real Toms and copies their presentation exactly.",
+   "quote": "The country gives me proof and precedent",
+   "anchor": "Act II, Scene III · The open Country",
+   "part": 7
+  },
+  {
+   "q": "What does 'Edgar I nothing am' — the soliloquy's last line — declare?",
+   "choices": [
+    "Edgar has forgotten his name",
+    "He is renouncing his inheritance legally",
+    "That the name itself must be surrendered: Edgar the legitimate son is a wanted man, so the person survives by vacating the identity — the line is the subplot's version of Lear's 'Who is it that can tell me who I am?', answered in advance",
+    "He means he is poor now"
+   ],
+   "answer": 2,
+   "explain": "'Edgar I nothing am.' Cordelia's word returns: nothing, in this play, is what the truthful are reduced to — and what they survive as.",
+   "quote": "Edgar I nothing am",
+   "anchor": "Act II, Scene III · The open Country",
+   "part": 7
+  },
+  {
+   "q": "Why does Edgar specify the costume in such detail — pins, wooden pricks, nails, sprigs of rosemary?",
+   "choices": [
+    "He is writing a play about beggars",
+    "The items are magical protections",
+    "He found them in a ditch",
+    "Because the disguise is a technology with specifications: the Bedlam beggar's self-wounding is a recognised uniform ('with presented nakedness outface the winds'), and Edgar's inventory shows the legitimate son applying his education to the manufacture of a madman"
+   ],
+   "answer": 3,
+   "explain": "The inventory matters because the performance will have to be maintained for acts, in weather, before his own father — the soliloquy is a craftsman checking his tools.",
+   "quote": "The country gives me proof and precedent",
+   "anchor": "Act II, Scene III · The open Country",
+   "part": 7
+  },
+  {
+   "q": "What does Edgar's report — 'a proclamation issued about it' — tell us about the plot's speed?",
+   "choices": [
+    "That Gloucester's machinery (II.I's portraits and proclamations) has already closed the ports: Edgar's options are the heath or the rope, and his choice of the heath puts him on the road to the hovel, the storm, and his father's rescue",
+    "The proclamation is Edmund's forgery only",
+    "Edgar exaggerates the danger",
+    "The ports are closed for plague"
+   ],
+   "answer": 0,
+   "explain": "The proclamation is why Poor Tom exists: state paper created the madman.",
+   "quote": "Edgar I nothing am",
+   "anchor": "Act II, Scene III · The open Country",
+   "part": 7
+  },
+  {
+   "q": "Why does the play give Edgar a soliloquy of pure exposition — no temptation, no audience but us?",
+   "choices": [
+    "Edgar is the play's narrator",
+    "Because the subplot's hero must be established as an intelligence, not a victim: Edgar narrates his own erasure with a survivor's clarity, so that his later endurance (guiding his father, fighting Edmund) reads as the same mind at work under worsening conditions",
+    "The scene covers a costume change",
+    "Shakespeare ran out of plot"
+   ],
+   "answer": 1,
+   "explain": "Edgar's competence is the point: the legitimate son is as resourceful as the bastard — the difference is what the resourcefulness serves.",
+   "quote": "The country gives me proof and precedent",
+   "anchor": "Act II, Scene III · The open Country",
+   "part": 7
+  },
+  {
+   "q": "What does 'Poor Tom' — the name Edgar takes — carry from the culture of the time?",
+   "choices": [
+    "It was Edgar's childhood nickname",
+    "Tom was a famous saint",
+    "The Bedlam beggar's generic name: Abram-men and Toms o' Bedlam were a recognised class of licensed, terrifying beggars — Edgar takes not a name but a category, which is why everyone he meets addresses the category and never asks the man",
+    "It is Gloucester's steward's name"
+   ],
+   "answer": 2,
+   "explain": "The generic name is the disguise's genius: 'Poor Tom' is answered by everyone as a type, and types are not investigated.",
+   "quote": "Edgar I nothing am",
+   "anchor": "Act II, Scene III · The open Country",
+   "part": 7
+  },
+  {
+   "q": "Why does Lear refuse to believe the stocks — 'They could not, would not do ’t; ’tis worse than murder to do upon respect such violent outrage'?",
+   "choices": [
+    "He thinks Kent is another man",
+    "The stocks are a local joke",
+    "He believes Kent consented",
+    "Because the stocks are a message addressed to him, and he cannot afford to read it: if his messenger can be felonised, his own retained 'name and addition' are already void — Lear's incredulity is a king protecting his last asset, his theory of himself"
+   ],
+   "answer": 3,
+   "explain": "'’Tis worse than murder.' The hyperbole is exact in his economy: murder kills a man; the stocks kill the meaning of kingship, publicly, at a gate.",
+   "quote": "They could not, would not do’t;",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "What does the Fool's commentary in the stocks scene — 'Winter’s not gone yet, if the wild geese fly that way' — keep doing?",
+   "choices": [
+    "Weather reports from the moral climate: fathers who fall out with daughters make the season unnatural — the Fool's proverbs in this scene are a running translation of events into the only register Lear still half-hears, the fable register",
+    "The Fool is lost",
+    "He is reporting actual geese",
+    "He wants to leave for France"
+   ],
+   "answer": 0,
+   "explain": "The Fool translates the stocks into ornithology because Lear has stopped understanding prose.",
+   "quote": "They could not, would not do’t;",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "Why do Regan and Cornwall keep Lear waiting — Regan is 'sick,' they have 'travelled hard' — before emerging to receive him?",
+   "choices": [
+    "They are genuinely both ill",
+    "Because delay is the message's second envelope: the king who must wait in a courtyard learns his rank from the waiting, and the eventual reception (hand in hand, in state) is choreographed to receive him as a petitioner at his daughter's court",
+    "Gloucester has misinformed them",
+    "Lear arrived unannounced at dawn"
+   ],
+   "answer": 1,
+   "explain": "The waiting is Goneril's 'weary negligence' promoted to protocol: the sisters' campaign has reached the stage of ceremony.",
+   "quote": "They could not, would not do’t;",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "Why does Regan advise Lear to return to Goneril and apologise — 'I know you are old; nature in you stands on the very verge of her confine'?",
+   "choices": [
+    "Regan genuinely believes Goneril's account",
+    "Regan wants Lear to live with her instead",
+    "Because the sisters' script requires Lear to be the offender in every house: Regan's geriatric lecture ('you should be ruled and led by some discretion that discerns your state better than you yourself') is Goneril's diagnosis with a bedside manner — the coordination of I.III made audible",
+    "She is quoting Albany"
+   ],
+   "answer": 2,
+   "explain": "'You should be ruled and led by some discretion that discerns your state better than you yourself.' The sentence proposes a guardianship: the abdication completing itself as a competence hearing.",
+   "quote": "They could not, would not do’t;",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "What happens to the knights' number in this scene — a hundred, fifty, twenty-five, 'what need one?'",
+   "choices": [
+    "The knights have deserted in fact",
+    "The castle cannot feed them",
+    "It is a tax negotiation",
+    "An auction in reverse: Regan bids Lear down (fifty), Goneril arrives and underbids (twenty-five, then 'what need five-and-twenty, ten, or five?'), and Regan closes at 'what need one?' — the love test's arithmetic inverted, daughters now bidding how little love costs"
+   ],
+   "answer": 3,
+   "explain": "The scene is I.I with the signs reversed: there, daughters bid love up for land; here, they bid attendance down to nothing — and 'nothing' is again the operative word.",
+   "quote": "They could not, would not do’t;",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "Why does Lear's 'O, reason not the need!' speech answer the arithmetic?",
+   "choices": [
+    "Because it is the play's philosophy of superfluity: 'Our basest beggars are in the poorest thing superfluous; allow not nature more than nature needs, man’s life is cheap as beast’s' — the knights are not a need but a meaning, and to reason them away is to reason man down to animal",
+    "Lear is demanding luxuries",
+    "He is quoting the coronation oath",
+    "He misunderstands the offer"
+   ],
+   "answer": 0,
+   "explain": "'O, reason not the need! Our basest beggars are in the poorest thing superfluous.' The speech is the tragedy's answer to every accountant in it.",
+   "quote": "O, reason not the need: our basest beggars",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "What does Lear's exit into the storm — 'O Fool, I shall go mad!' — choose?",
+   "choices": [
+    "He is going to fetch his knights",
+    "The weather over the houses: rather than accept the arithmetic, Lear walks out of the social world entirely — the storm he enters is the one his mind has been forecasting since 'let me not be mad,' and he now prefers its honesty to his daughters' shelter",
+    "He plans to walk to Dover",
+    "He is performing to frighten Regan"
+   ],
+   "answer": 1,
+   "explain": "'O Fool, I shall go mad!' The exit line is a diagnosis and an itinerary at once.",
+   "quote": "O, reason not the need: our basest beggars",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "Why does Regan order Gloucester to shut his doors — 'shut up your doors' against the storm and her father?",
+   "choices": [
+    "The castle is under attack",
+    "She fears Lear's knights will riot",
+    "Because the campaign has reached its logical form: hospitality itself is revoked, and the order is given to the host in his own house — Gloucester's 'mine is the same house' obedience begins here, with a door shut against a king in weather",
+    "Gloucester suggested it"
+   ],
+   "answer": 2,
+   "explain": "The shut door is the tragedy's central prop: Lear will spend the storm outside every door in Britain, knocking on the elements instead.",
+   "quote": "They could not, would not do’t;",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "What does Kent's presence in the stocks throughout Lear's arrival accomplish?",
+   "choices": [
+    "Kent is being punished justly",
+    "The stocks are a throne substitute",
+    "Kent asked to stay",
+    "It gives Lear's humiliation a witness from his own household and the audience a measuring instrument: the stocked servant is freer in speech (the Fool and Kent trade truths over his legs) than the king is in his daughters' hall — the scene's hierarchy is upside down and everyone can see it"
+   ],
+   "answer": 3,
+   "explain": "The king begs audiences; the felon in the stocks receives the truth-tellers. The play's inversions are all visible from this courtyard.",
+   "quote": "O, reason not the need: our basest beggars",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "Why does Lear compare himself — 'I am a man more sinn’d against than sinning' is later; here he says his daughters are 'unnatural hags' — what does the storm do to his rhetoric?",
+   "choices": [
+    "It strips the courtier's registers away: in this scene Lear cycles through king (demanding), father (cursing), and suppliant (kneeling in mockery to Regan — 'On my knees I beg that you’ll vouchsafe me raiment, bed, and food') until none of the voices work, and the voice that remains is the storm's",
+    "Lear is rehearsing a play",
+    "His rhetoric improves with anger",
+    "He is quoting Goneril"
+   ],
+   "answer": 0,
+   "explain": "The mock-kneeling is the scene's nadir: the father performs the supplication his daughters' arithmetic demands, in sarcasm, because the real thing would kill him.",
+   "quote": "O, reason not the need: our basest beggars",
+   "anchor": "Act II, Scene IV · Before Gloucester’s Castle; Kent in the stocks",
+   "part": 8
+  },
+  {
+   "q": "Why does the Gentleman describe Lear as 'contending with the fretful elements'?",
+   "choices": [
+    "Because Lear is not sheltering from the storm but duelling it: he 'bids the wind blow the earth into the sea' — the king who could not command his daughters now issues orders to the weather, and the weather's indifference is the first honest answer he has received",
+    "Lear is lost and calling for help",
+    "Lear is performing a ritual",
+    "The Gentleman exaggerates for Kent"
+   ],
+   "answer": 0,
+   "explain": "'Contending with the fretful elements' — the phrase makes the storm a wrestler and Lear its opponent; the match is the rest of Act III.",
+   "quote": "Contending with the fretful elements;",
+   "anchor": "Act III, Scene I · A Heath",
+   "part": 9
+  },
+  {
+   "q": "What does 'Strives in his little world of man to outscorn the to-and-fro-conflicting wind and rain' identify?",
+   "choices": [
+    "Lear's small stature",
+    "The microcosm: Lear's body and mind are a 'little world' whose civil war mirrors the sky's — the storm outside and the storm inside are one weather system, and the play will keep reporting them in a single forecast",
+    "A map metaphor for Britain",
+    "The Gentleman's poetry degree"
+   ],
+   "answer": 1,
+   "explain": "'Strives in his little world of man to outscorn the to-and-fro-conflicting wind and rain.' The line is the storm scenes' key: read the sky as the man.",
+   "quote": "Strives in his little world of man to outscorn",
+   "anchor": "Act III, Scene I · A Heath",
+   "part": 9
+  },
+  {
+   "q": "Why is the Fool the only one with Lear — 'None but the fool, who labours to out-jest his heart-struck injuries'?",
+   "choices": [
+    "The knights were all dismissed that day",
+    "Kent has not yet arrived by chance",
+    "Because the kingdom has been re-sorted by honesty: the courtiers are indoors with the winners, and the one professional truth-teller remains, working his trade (jesting) against injuries that are 'heart-struck' — the Fool's labour is the court's last functioning office",
+    "The Fool was ordered to follow"
+   ],
+   "answer": 2,
+   "explain": "'None but the fool, who labours to out-jest his heart-struck injuries.' The verb 'labours' is the tragedy's tribute: jesting, at this pitch of grief, is work.",
+   "quote": "None but the fool, who labours to out-jest",
+   "anchor": "Act III, Scene I · A Heath",
+   "part": 9
+  },
+  {
+   "q": "Why does Kent entrust the Gentleman with the mission to Dover — 'there is division... ’twixt Albany and Cornwall'?",
+   "choices": [
+    "The Gentleman is Cordelia's husband",
+    "Kent cannot travel himself because of the stocks",
+    "It is a test of the Gentleman's French",
+    "Because the counter-plot needs a courier Kent can credential: the news (the dukes are dividing, France is landing, Cordelia must hear 'how unnatural and bemadding sorrow the King hath cause to plain') is too dangerous for any channel but a gentleman of 'blood and breeding' vouched by a ring"
+   ],
+   "answer": 3,
+   "explain": "Kent's briefing is the tragedy's war bulletin: the personal catastrophe is becoming a civil war and an invasion, and Dover is where all three will meet.",
+   "quote": "Contending with the fretful elements;",
+   "anchor": "Act III, Scene I · A Heath",
+   "part": 9
+  },
+  {
+   "q": "What does Kent's ring — 'show her this ring; and she will tell you who your fellow is' — accomplish?",
+   "choices": [
+    "It is a credential in a world where faces lie and names are disguised: Cordelia will read the ring and know the disguised Kent by it — the play's paper-and-token technology again, this time in the service of the truth",
+    "The ring is payment for the journey",
+    "It is Lear's wedding ring",
+    "It is a magic token from France"
+   ],
+   "answer": 0,
+   "explain": "'If you shall see Cordelia, as fear not but you shall, show her this ring.' The ring will identify Kent in IV — the disguise plot's paperwork.",
+   "quote": "show her this ring;",
+   "anchor": "Act III, Scene I · A Heath",
+   "part": 9
+  },
+  {
+   "q": "Why does Kent end — 'he that first lights on him holla the other'?",
+   "choices": [
+    "It is a hunting custom",
+    "Because the search for Lear is now a organised operation with signals: two men quartering a heath in a storm, shouting when they find a king — the monarchy has been reduced to a lost-person search, and Kent's briskness is his love in its working clothes",
+    "Kent expects Lear to be hiding",
+    "The Gentleman is deaf"
+   ],
+   "answer": 1,
+   "explain": "'He that first lights on him holla the other.' The line's practicality is its pathos: this is what loyalty looks like at 2 a.m. in weather.",
+   "quote": "Contending with the fretful elements;",
+   "anchor": "Act III, Scene I · A Heath",
+   "part": 9
+  },
+  {
+   "q": "Why does Lear command the storm — 'Blow, winds, and crack your cheeks! Rage! blow!'?",
+   "choices": [
+    "He believes the storm is his daughters' magic",
+    "He is trying to frighten the Fool",
+    "Because commanding is his native grammar and the elements are the only subjects left who cannot refuse him to his face: he orders the weather to do its worst ('drench’d our steeples, drown’d the cocks') as if excess, demanded, becomes a kind of obedience",
+    "He thinks the storm can hear his titles"
+   ],
+   "answer": 2,
+   "explain": "'Blow, winds, and crack your cheeks! Rage! blow!' The imperatives are a king's, addressed to the one court that will not flatter him.",
+   "quote": "Blow, winds, and crack your cheeks! Rage! blow!",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "Why does Lear absolve the elements — 'I tax not you, you elements, with unkindness'?",
+   "choices": [
+    "He fears the storm will worsen",
+    "He is saving his voice",
+    "He believes the elements are gods",
+    "Because his indictment has a precise address: the elements owe him nothing ('I never gave you kingdom, call’d you children'), unlike the daughters who owe him everything — the storm's cruelty is innocent because no bond was broken to produce it"
+   ],
+   "answer": 3,
+   "explain": "'I tax not you, you elements, with unkindness. I never gave you kingdom, call’d you children.' The legal precision inside the raving is the point: the madness has a perfect memory for the bond.",
+   "quote": "I tax not you, you elements, with unkindness.",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "What does Lear call the elements instead — 'servile ministers, that will with two pernicious daughters join'?",
+   "choices": [
+    "Conscripts in his daughters' army: the storm is forgiven as a principal and indicted as an accomplice — heaven's artillery has been hired by Goneril and Regan, and Lear's cosmology now organises everything as their conspiracy",
+    "Priests of a new religion",
+    "His own former servants",
+    "The French fleet's weather"
+   ],
+   "answer": 0,
+   "explain": "'But yet I call you servile ministers, that will with two pernicious daughters join your high-engender’d battles ’gainst a head so old and white as this.' The metaphor makes the universe a household that has also turned on him.",
+   "quote": "servile ministers,",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "Why does Lear pray for the hidden criminals — 'close pent-up guilts, rive your concealing continents, and cry'?",
+   "choices": [
+    "He is confessing his own crimes",
+    "Because if the storm is heaven's instrument, its proper work is exposure: Lear commissions the thunder as a detective, to 'strike flat the thick rotundity o’ the world' and find the unpunished — the king who could not get justice in his daughters' houses petitions the sky's court",
+    "He wants the storm to kill him quickly",
+    "He is cursing Edmund"
+   ],
+   "answer": 1,
+   "explain": "The prayer universalises his case: Lear's grievance becomes a theory of all hidden guilt, and the storm is asked to be the audit the world never performs.",
+   "quote": "close pent-up guilts,",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "What does 'I am a man more sinn’d against than sinning' claim — and why does the play both honour and qualify it?",
+   "choices": [
+    "That Lear has committed no sins",
+    "That Kent is guiltier than Lear",
+    "It claims the ledger is in his favour: his offences (the auction, the banishments) are outweighed by his daughters'. The play honours the arithmetic of this night — he is, here, more sinned against — and qualifies it by memory: the audience watched I.I, where the sinning was his, and the sentence's confidence is part of what the storm is washing away",
+    "That the gods keep no ledger"
+   ],
+   "answer": 2,
+   "explain": "'I am a man more sinn’d against than sinning.' The most quoted self-assessment in the play is true tonight and incomplete forever — both facts matter.",
+   "quote": "More sinn’d against than sinning.",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "Why does Kent's arrival — 'Alack, bareheaded!' — turn Lear's concern instantly to the Fool and shelter?",
+   "choices": [
+    "Lear mistakes Kent for a servant",
+    "The Fool is ill",
+    "Lear is avoiding Kent's news",
+    "Because Lear's care is being redistributed by suffering: the king who never noticed the Fool's cold now notices ('How dost my boy? Art cold?') — the storm is teaching him the inventory of other people's discomforts, beginning with the smallest person in his retinue"
+   ],
+   "answer": 3,
+   "explain": "The solicitude is new and it is real: the education that will flower in 'Poor naked wretches' begins as a question about a fool's temperature.",
+   "quote": "More sinn’d against than sinning.",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "Why does Lear refuse the hovel at first — 'The art of our necessities is strange, that can make vile things precious' is Kent's; Lear says 'my wits begin to turn' — what is happening to him?",
+   "choices": [
+    "He is feeling his mind go and saying so: 'my wits begin to turn' is a lucid report from inside the dissolution — Lear's madness, uniquely, will keep filing these weather reports on itself, which is why it reads as insight rather than mere collapse",
+    "Lear is drunk",
+    "He is quoting the Fool",
+    "He fears the hovel is trapped"
+   ],
+   "answer": 0,
+   "explain": "'My wits begin to turn' — the king narrates his own unmaking with a clerk's accuracy.",
+   "quote": "Blow, winds, and crack your cheeks! Rage! blow!",
+   "anchor": "Act III, Scene II · Another part of the heath",
+   "part": 10
+  },
+  {
+   "q": "Why does Gloucester tell Edmund — of all people — that he has locked a letter in his closet and means to relieve the King?",
+   "choices": [
+    "Edmund has demanded the information",
+    "Because he trusts the son in front of him: Gloucester's tragedy is a failure of reading — of letters, of sons — and his confidence in Edmund is the same credulity that believed the forgery, now applied to the forger",
+    "Gloucester is testing Edmund",
+    "There is no one else in the castle"
+   ],
+   "answer": 1,
+   "explain": "The confidence is complete and fatal: 'I have locked the letter in my closet' — Gloucester gives Edmund the evidence, the intention, and the itinerary in one speech.",
+   "quote": "I have locked the letter in my closet",
+   "anchor": "Act III, Scene III · A Room in Gloucester’s Castle",
+   "part": 11
+  },
+  {
+   "q": "What does Gloucester's defiance — 'If I die for it... the King my old master must be relieved' — establish about him?",
+   "choices": [
+    "Gloucester plans to flee to France",
+    "He expects Edmund to join the rescue",
+    "That his loyalty, unlike his judgement, is first-rate: he knows the price ('perpetual displeasure,' death threatened) and pays it in advance — the subplot's father is braver than he is wise, and the play will honour the bravery with the tragedy's worst punishment",
+    "He is drunk and boasting"
+   ],
+   "answer": 2,
+   "explain": "'If I die for it, as no less is threatened me, the King my old master must be relieved.' The sentence is Gloucester's finest — and it is spoken to his executioner.",
+   "quote": "the King my old master must be relieved.",
+   "anchor": "Act III, Scene III · A Room in Gloucester’s Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Edmund's echo — 'Most savage and unnatural!' — matter?",
+   "choices": [
+    "Edmund is genuinely shocked",
+    "He is warning his father in code",
+    "He hopes Gloucester will reconsider",
+    "Because it is the informer's camouflage in its purest form: Edmund agrees with his father's moral vocabulary at maximum volume while preparing to sell the speech — the echo is the sound of the betrayal being loaded"
+   ],
+   "answer": 3,
+   "explain": "'Most savage and unnatural!' Edmund's agreement is worth exactly what Goneril's love speech was worth: the play's liars all speak in superlatives.",
+   "quote": "I have locked the letter in my closet",
+   "anchor": "Act III, Scene III · A Room in Gloucester’s Castle",
+   "part": 11
+  },
+  {
+   "q": "What does Edmund's closing couplet — 'The younger rises when the old doth fall' — file the betrayal under?",
+   "choices": [
+    "Natural law: the son's treason is reclassified as a succession of generations, a sunrise — Edmund's philosophy (Nature as goddess) supplies him with a proverb that makes a father's destruction sound like weather",
+    "A prophecy he has received",
+    "A legal maxim about inheritance",
+    "His mother's teaching"
+   ],
+   "answer": 0,
+   "explain": "'The younger rises when the old doth fall.' The couplet is Edmund's whole ethics in eight words: process, not crime.",
+   "quote": "The younger rises when the old doth fall.",
+   "anchor": "Act III, Scene III · A Room in Gloucester’s Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Gloucester ask Edmund to 'maintain talk with the Duke, that my charity be not of him perceived'?",
+   "choices": [
+    "Edmund is a famous conversationalist",
+    "Because the rescue requires a decoy, and Gloucester assigns the decoy role to the betrayer: Edmund is to chat with Cornwall while his father slips out to the heath — the plan's security is entrusted, item by item, to the man selling it",
+    "Cornwall has summoned Edmund",
+    "Gloucester suspects Edmund and is trapping him"
+   ],
+   "answer": 1,
+   "explain": "The request completes the scene's irony: the conspiracy's cover story is to be performed by its informer.",
+   "quote": "the King my old master must be relieved.",
+   "anchor": "Act III, Scene III · A Room in Gloucester’s Castle",
+   "part": 11
+  },
+  {
+   "q": "Why is the letter locked in the closet — '’tis dangerous to be spoken' — the scene's most important prop?",
+   "choices": [
+    "The letter is Gloucester's will",
+    "The closet is the castle's safe for jewels",
+    "Because paper is evidence and evidence is death: the letter from France, locked away, is the physical charge on which Gloucester will be tried and blinded — the play's letters keep graduating from forgery to felony",
+    "Edmund wrote the letter"
+   ],
+   "answer": 2,
+   "explain": "'I have received a letter this night;—’tis dangerous to be spoken;—I have locked the letter in my closet.' The dashes are a man lowering his voice in his own room, to the wrong son.",
+   "quote": "I have locked the letter in my closet",
+   "anchor": "Act III, Scene III · A Room in Gloucester’s Castle",
+   "part": 11
+  },
+  {
+   "q": "Why does Lear pray for 'Poor naked wretches, wheresoe’er you are' before entering the hovel?",
+   "choices": [
+    "He mistakes beggars for his knights",
+    "He is performing charity for Kent",
+    "He fears the hovel's occupants",
+    "Because the storm has finally shown him his kingdom: the houseless heads and unfed sides were always there, and his prayer is the first state paper of his reign addressed to them — 'O, I have ta’en too little care of this!' is a king auditing his life's work in a gale"
+   ],
+   "answer": 3,
+   "explain": "'Poor naked wretches, wheresoe’er you are, that bide the pelting of this pitiless storm.' The prayer is the tragedy's political centre: pity, arriving with the weather, forty years late.",
+   "quote": "Poor naked wretches, wheresoe’er you are,",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "What is the prescription — 'Take physic, pomp; expose thyself to feel what wretches feel'?",
+   "choices": [
+    "A medicine for rulers: pomp (the powerful) should take suffering as a drug, in doses, to cure the delusion that the world is comfortable — 'that thou mayst shake the superflux to them and show the heavens more just' makes redistribution a therapy for the rich man's soul",
+    "A doctor's order for Lear",
+    "A recipe for the storm",
+    "Advice to the Fool"
+   ],
+   "answer": 0,
+   "explain": "'Take physic, pomp; expose thyself to feel what wretches feel.' The speech is the play's social philosophy, discovered by its hero at the moment he has nothing left to redistribute but his clothes.",
+   "quote": "Take physic, pomp;",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "Why does the superflux image — 'shake the superflux to them' — matter?",
+   "choices": [
+    "It refers to shaking rain from clothes",
+    "Because it prices justice as surplus: the rich man's excess (superflux) shaken down to the wretches would 'show the heavens more just' — Lear's economics are a king's confession that the kingdom's distribution was his to fix and he never looked",
+    "It is a medical term for fever",
+    "It means applause"
+   ],
+   "answer": 1,
+   "explain": "The word is the abdication's audit in one noun: there was a superflux, it was his, and it stayed unshaken.",
+   "quote": "That thou mayst shake the superflux to them",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "Why does Poor Tom's entrance — 'Fathom and half, fathom and half! Poor Tom!' — strike Lear as a revelation?",
+   "choices": [
+    "Tom resembles Cordelia",
+    "Lear has met Tom before",
+    "Because Tom is the first human being Lear has seen who is below him in fortune's order: 'Didst thou give all to thy two daughters? And art thou come to this?' — Lear instantly writes Tom's biography as his own, assuming the beggar must also be a ruined father",
+    "Tom carries a letter"
+   ],
+   "answer": 2,
+   "explain": "The assumption is madness and insight at once: Lear reads all ruin as his ruin, because his is the only ruin he has studied.",
+   "quote": "Tom’s a-cold.",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "What does 'Is man no more than this?' ask, over Tom's nakedness?",
+   "choices": [
+    "Whether Tom is really human",
+    "Whether Tom may enter the hovel",
+    "Whether the storm will end",
+    "The play's anthropological question: strip the silk, the hide, the wool and the perfumes — the 'lendings' — and the remainder is 'a poor, bare, forked animal.' Lear's philosophy here is a subtraction performed on a shivering stranger"
+   ],
+   "answer": 3,
+   "explain": "'Is man no more than this? Consider him well.' The question will be answered by the whole second half of the play: man is also what he does for other men in storms.",
+   "quote": "Is man no more than this? Consider him well.",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "Why does Lear tear at his own clothes — 'Off, off, you lendings! Come, unbutton here'?",
+   "choices": [
+    "Because he is performing the subtraction on himself: the king's garments are 'lendings' (borrowings from worm, beast and sheep), and Lear would meet Tom's truth in his own body — the court has to restrain a king from stripping in a storm to complete a syllogism",
+    "He is too hot from fever",
+    "His clothes are soaked and heavy",
+    "He is imitating a dance"
+   ],
+   "answer": 0,
+   "explain": "'Off, off, you lendings! Come, unbutton here.' The gesture is the abdication done honestly at last: the first division gave away a kingdom; this one gives away a coat.",
+   "quote": "Off, off, you lendings! Come, unbutton here.",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "What does Tom's patter — 'Child Rowland to the dark tower came' — contribute to the scene's texture?",
+   "choices": [
+    "Tom is quoting Edgar's favourite songs",
+    "A collage of ballad, nursery and demonology that makes Edgar's performance indistinguishable from real madness to everyone on stage: the fragments are the period's mad-speech exactly, and Lear treats them as a philosopher's texts, glossing Tom as 'the thing itself'",
+    "The lines are spells against the storm",
+    "The Fool taught him the songs"
+   ],
+   "answer": 1,
+   "explain": "'Child Rowland to the dark tower came, his word was still—Fie, foh, and fum, I smell the blood of a British man.' Edgar's collage is a masterpiece of the genre he researched in II.III.",
+   "quote": "Child Rowland to the dark tower came,",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "Why does Lear call Tom a 'philosopher' and ask him 'the cause of thunder'?",
+   "choices": [
+    "Lear mistakes Tom for a university man",
+    "Tom has answered correctly before",
+    "Because madness recognises its faculty colleague: Lear, whose wits are turning, appoints the naked beggar his professor ('Let me talk with this philosopher') — the university of the heath has one chair, and it is occupied by a disguised earl's son performing a madman",
+    "It is a joke at Kent's expense"
+   ],
+   "answer": 2,
+   "explain": "The appointment is the scene's inversion complete: the king takes instruction from the beggar, and the instruction — though counterfeit — teaches him more than his court ever did.",
+   "quote": "Tom’s a-cold.",
+   "anchor": "Act III, Scene IV · A part of the Heath with a Hovel",
+   "part": 12
+  },
+  {
+   "q": "Why does Cornwall say 'I will have my revenge ere I depart his house'?",
+   "choices": [
+    "Gloucester has insulted Cornwall's wife",
+    "Cornwall is leaving for war",
+    "It refers to Lear's knights",
+    "Because Gloucester's hospitality has become, in the regime's accounting, a crime scene: the host who relieved the king is a traitor, and Cornwall's revenge is scheduled as a housekeeping matter — the blinding is being planned in the victim's own hall, as an errand"
+   ],
+   "answer": 3,
+   "explain": "'I will have my revenge ere I depart his house.' The sentence's domestic scale is its horror: atrocity, timetabled between arrival and departure.",
+   "quote": "I will have my revenge ere I depart his house.",
+   "anchor": "Act III, Scene V · A Room in Gloucester’s Castle",
+   "part": 13
+  },
+  {
+   "q": "What does Edmund's scruple — 'How, my lord, I may be censured, that nature thus gives way to loyalty' — perform?",
+   "choices": [
+    "The dutiful son's reluctance, one last time: Edmund worries aloud that his loyalty to Cornwall will be censured as unnatural — performing the conflict ('the conflict be sore between that and my blood,' in his aside) for the patron who is about to pay him for resolving it",
+    "Edmund is genuinely torn",
+    "He fears Edgar's revenge",
+    "He wants a written pardon"
+   ],
+   "answer": 0,
+   "explain": "The performance is Edmund's masterpiece of the scene: he sells his father while auditioning as a man who finds selling his father painful.",
+   "quote": "I will have my revenge ere I depart his house.",
+   "anchor": "Act III, Scene V · A Room in Gloucester’s Castle",
+   "part": 13
+  },
+  {
+   "q": "Why does Cornwall rewrite Edgar — 'it was not altogether your brother’s evil disposition made him seek his death; but a provoking merit... in himself' (of Gloucester)?",
+   "choices": [
+    "Cornwall has new evidence about Edgar",
+    "Because the regime's history is being harmonised: Gloucester's 'reproveable badness' must have provoked Edgar, Edgar's plot must prove Gloucester's treason — the two fictions are soldered together so that the family can be destroyed as a unit, consistently",
+    "He is quoting the letter",
+    "He is testing Edmund's loyalty"
+   ],
+   "answer": 1,
+   "explain": "Cornwall's revisionism is the sound of a case being built backwards from its verdict.",
+   "quote": "I will have my revenge ere I depart his house.",
+   "anchor": "Act III, Scene V · A Room in Gloucester’s Castle",
+   "part": 13
+  },
+  {
+   "q": "What does 'True or false, it hath made thee Earl of Gloucester' confess about the letter?",
+   "choices": [
+    "Cornwall cannot read the letter",
+    "The letter is in French code",
+    "That its truth is irrelevant to its use: the letter's function is to transfer a title, and Cornwall pays Edmund with the earldom before any trial — the document is not evidence but a conveyance, paper doing what paper does in this play",
+    "Edmund has forged this one too"
+   ],
+   "answer": 2,
+   "explain": "'True or false, it hath made thee Earl of Gloucester.' The sentence is the tragedy's jurisprudence in nine words.",
+   "quote": "True or false, it hath made thee Earl of Gloucester.",
+   "anchor": "Act III, Scene V · A Room in Gloucester’s Castle",
+   "part": 13
+  },
+  {
+   "q": "Why does Edmund's aside — 'If I find him comforting the King, it will stuff his suspicion more fully' — chill more than his open speeches?",
+   "choices": [
+    "Edmund hopes to warn his father secretly",
+    "He is afraid of being overheard",
+    "He plans to join the rescue after all",
+    "Because it shows the betrayal still optimising: Edmund hopes his father is, at that moment, committing the act that will convict him — the son is not merely reporting the rescue but willing it to proceed so the charge will be fatter"
+   ],
+   "answer": 3,
+   "explain": "The aside is the informer's interior: loyalty and blood filed separately, and the filing still improving itself.",
+   "quote": "True or false, it hath made thee Earl of Gloucester.",
+   "anchor": "Act III, Scene V · A Room in Gloucester’s Castle",
+   "part": 13
+  },
+  {
+   "q": "What does Cornwall's promise — 'thou shalt find a dearer father in my love' — complete?",
+   "choices": [
+    "The substitution the whole subplot is performing: fathers are being replaced (Gloucester by Cornwall, Lear by his sons-in-law) and sons re-fathered by patronage — the 'dearer father' is a purchase, and Edmund accepts the adoption as a line of credit",
+    "Cornwall is Edmund's godfather",
+    "A legal adoption ceremony",
+    "Edmund's real father is dead"
+   ],
+   "answer": 0,
+   "explain": "'Thou shalt find a dearer father in my love.' The tragedy's families are all being refinanced; this is the contract signing.",
+   "quote": "True or false, it hath made thee Earl of Gloucester.",
+   "anchor": "Act III, Scene V · A Room in Gloucester’s Castle",
+   "part": 13
+  },
+  {
+   "q": "Why does Lear stage a trial — 'Arraign her first; ’tis Goneril' — with Edgar and the Fool as judges?",
+   "choices": [
+    "He mistakes the farmhouse for a palace",
+    "Because the real courts are his daughters', so justice must be improvised from the available madmen: the trial is Lear's mind building the institution that failed him, staffed by the only honest men left in Britain — a fool, a counterfeit beggar, and a banished earl in disguise",
+    "It is a game the Fool proposed",
+    "He is rehearsing for Dover"
+   ],
+   "answer": 1,
+   "explain": "'Arraign her first; ’tis Goneril. I here take my oath before this honourable assembly.' The court's personnel are the tragedy's verdict on the real one's.",
+   "quote": "Arraign her first; ’tis Goneril.",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "What does Lear's charge against Goneril — 'she kick’d the poor king her father' — reduce the case to?",
+   "choices": [
+    "A literal incident at Goneril's house",
+    "A metaphor for the stocks",
+    "A single physical image of the inverted world: the daughter's foot, the father's body — the indictment strips three acts of policy down to one gesture of contempt, which is how the offence lives in Lear's mind",
+    "A charge Kent suggested"
+   ],
+   "answer": 2,
+   "explain": "The charge's simplicity is the madness's clarity: all the arithmetic of knights and allowances was, at bottom, a kick.",
+   "quote": "Arraign her first; ’tis Goneril.",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Edgar's aside — 'My tears begin to take his part so much, they’ll mar my counterfeiting' — matter?",
+   "choices": [
+    "Edgar fears Lear will know his voice",
+    "The tears are part of the act",
+    "He is allergic to the straw",
+    "Because the disguise is failing from inside: Edgar's performance of madness is threatened by a son's and subject's real tears for his king — the counterfeit madman weeping at true madness is the scene's emotional audit, and it nearly costs him his cover"
+   ],
+   "answer": 3,
+   "explain": "'My tears begin to take his part so much, they’ll mar my counterfeiting.' The line measures the scene's pressure: even the actor playing a madman cannot hold his part.",
+   "quote": "mar my counterfeiting",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "What does Kent's management of the scene — getting Lear to rest, 'Oppress’d nature sleeps' in effect — show?",
+   "choices": [
+    "The disguised earl as nurse: Kent's service has descended from counsel to care, and his tenderness ('How fares your Grace?' in substance) is the old order's last function — keeping the king alive and asleep until rescue can be organised",
+    "Kent is preparing to move Lear to Dover secretly",
+    "Kent wants to question Edgar",
+    "Kent fears Cornwall's men are near"
+   ],
+   "answer": 0,
+   "explain": "Kent in this scene is the monarchy's entire remaining civil service: bodyguard, nurse, and courier in one disguised person.",
+   "quote": "Arraign her first; ’tis Goneril.",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Lear insist the daughters be anatomised — 'regard her eyes' and the fantasy of dissecting Regan to 'see what breeds about her heart'?",
+   "choices": [
+    "He believes a witch cursed them",
+    "Because his enquiry has become literal: if ingratitude has a physical seat, it can be cut out and shown — 'Is there any cause in nature that makes these hard hearts?' is a scientist's question asked by a madman with a knife made of words",
+    "He is quoting a medical book",
+    "He wants Regan frightened"
+   ],
+   "answer": 1,
+   "explain": "'Is there any cause in nature that makes these hard hearts?' The question is the play's own, asked at the wrong bench: the anatomy theatre cannot hold it.",
+   "quote": "Arraign her first; ’tis Goneril.",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "Why does the scene end with Kent and the Gentleman carrying the sleeping Lear toward Dover?",
+   "choices": [
+    "Lear has been drugged by Kent",
+    "The farmhouse is discovered",
+    "Because the rescue plot and the madness plot intersect: Lear's sleep is the first mercy the weather has shown, and the litter to Dover is the counter-plot's logistics — the king is now cargo in his own kingdom, carried by loyalty toward his exiled daughter's army",
+    "Edgar leads them to a ship"
+   ],
+   "answer": 2,
+   "explain": "The carrying is the scene's final image: the burden of monarchy, literal at last, on the shoulders of the banished.",
+   "quote": "mar my counterfeiting",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "What does Edgar's closing soliloquy — 'When we our betters see bearing our woes, we scarcely think our miseries our foes' — conclude?",
+   "choices": [
+    "Edgar is glad Lear suffers more",
+    "He is renouncing his disguise",
+    "He plans to reveal himself to Kent",
+    "That suffering is relativised by company: Edgar, watching a king endure worse, finds his own burden lightened — the soliloquy is the subplot's philosophy of consolation, and it arms him for the worse service (his father's eyes) still to come"
+   ],
+   "answer": 3,
+   "explain": "'When we our betters see bearing our woes, we scarcely think our miseries our foes.' The couplet is Edgar's field medicine, self-administered.",
+   "quote": "mar my counterfeiting",
+   "anchor": "Act III, Scene VI · A Chamber in a Farmhouse adjoining the Castle",
+   "part": 14
+  },
+  {
+   "q": "Why does Cornwall bind Gloucester — 'To this chair bind him' — in Gloucester's own hall?",
+   "choices": [
+    "Because the setting is the sentence: the host is tortured in his own chair, by his guests, for the crime of hospitality to his king — the regime's justice is a home invasion conducted with the furniture",
+    "Gloucester attacked Cornwall first",
+    "The chair is a legal instrument",
+    "It is Edmund's suggestion"
+   ],
+   "answer": 0,
+   "explain": "'To this chair bind him.' The chair — a seat of household authority — becomes the rack: the tragedy's domestication of atrocity in one stage direction.",
+   "quote": "To this chair bind him.",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "What does Regan's plucking of Gloucester's beard contribute?",
+   "choices": [
+    "She is searching for a letter",
+    "Intimacy as contempt: the beard is an old man's honour, and her plucking it ('By the kind gods, ’tis most ignobly done to pluck me by the beard') is the personal, feminine refinement of the violence — Regan's cruelty prefers the small humiliation before the large wound",
+    "It is an accident in the struggle",
+    "Gloucester bit her hand"
+   ],
+   "answer": 1,
+   "explain": "The beard-plucking is the scene's signature of the sisters' style: policy administered as personal insult.",
+   "quote": "To this chair bind him.",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Cornwall answer Gloucester's 'I am your host' with the blinding — 'Out, vile jelly! Where is thy lustre now?'?",
+   "choices": [
+    "Cornwall believes Gloucester's eyes are diseased",
+    "It is a punishment prescribed by law",
+    "Because the blinding is a refutation performed on the body: Gloucester's eyes, which read the wrong letters and misread his sons, are put out as the regime's editorial comment — 'See’t shalt thou never' is Cornwall's review of Gloucester's whole career of seeing",
+    "Regan ordered this specific penalty"
+   ],
+   "answer": 2,
+   "explain": "'Out, vile jelly! Where is thy lustre now?' The question is the scene's thesis: lustre — light, honour, sight — is what the new order extinguishes first.",
+   "quote": "Out, vile jelly! Where is thy lustre now?",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "What does Gloucester's cry — 'All dark and comfortless' — and his call for Edmund complete?",
+   "choices": [
+    "Gloucester has gone mad instantly",
+    "He means Edgar",
+    "He is testing Regan",
+    "The subplot's cruelest irony: blinded, he calls for the son who sold him to avenge him — 'Edmund, enkindle all the sparks of nature to quit this horrid act' — and Regan's answer ('Thou call’st on him that hates thee') is the revelation timed to land in his new darkness"
+   ],
+   "answer": 3,
+   "explain": "'All dark and comfortless. Where’s my son Edmund?' The question is asked into a darkness that is now total in every sense.",
+   "quote": "All dark and comfortless.",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Regan tell him the truth — 'it was he that made the overture of thy treasons to us'?",
+   "choices": [
+    "Because the truth, here, is a weapon of torture superior to the knife: Regan saves the information for the moment of maximum damage, when the blinded man calls for his betrayer — the revelation is the second blinding, of the inner eye",
+    "She is repenting and confessing",
+    "She hopes Gloucester will curse Edmund usefully",
+    "Edmund has ordered her to tell"
+   ],
+   "answer": 0,
+   "explain": "Regan's timing is the regime's artistry: information as an instrument, administered at the bedside of the wound.",
+   "quote": "All dark and comfortless.",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does the First Servant intervene — 'A peasant stand up thus?' is Regan's scandalised question — and what does his intervention cost and buy?",
+   "choices": [
+    "The servant is Edgar in disguise",
+    "Because there is a floor: a servant who has served Gloucester 'ever since I was a child' draws on his duke, wounds him mortally, and is killed by Regan from behind — the intervention buys the play's thesis that decency survives at the bottom of the household, and costs the servant his life and Cornwall his",
+    "The servant is paid by Albany",
+    "The servant mistakes Cornwall for a thief"
+   ],
+   "answer": 1,
+   "explain": "'A peasant stand up thus?' Regan's outrage is taxonomic: the horror, for her, is the servant's rank, not the blinding. His answer is the tragedy's democracy of courage.",
+   "quote": "A peasant stand up thus?",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "What does Cornwall's order — 'Turn out that eyeless villain; throw this slave upon the dunghill' — and Regan's 'How now, my lord?' reveal as he staggers?",
+   "choices": [
+    "Cornwall is pretending to be wounded",
+    "Regan has poisoned him",
+    "That the regime's violence is already consuming its instruments: Cornwall, bleeding from the servant's wound, must be led off by the wife whose cruelty he was executing — the blinding scene ends with the blinders damaged, the first instalment of the account the play will settle in full",
+    "The servant's sword was cursed"
+   ],
+   "answer": 2,
+   "explain": "The exit is the tragedy's bookkeeping made visible: atrocity is not free, even for dukes.",
+   "quote": "Out, vile jelly! Where is thy lustre now?",
+   "anchor": "Act III, Scene VII · A Room in Gloucester’s Castle",
+   "part": 15
+  },
+  {
+   "q": "Why does Gloucester say '’Tis the time’s plague when madmen lead the blind'?",
+   "choices": [
+    "He is quoting Tom's song",
+    "He fears Tom will rob him",
+    "He is refusing Tom's help",
+    "Because he has just hired Poor Tom as his guide: the blind earl led by a mad beggar is the age's emblem, and Gloucester — who now sees his own history clearly for the first time — recognises the proverb as a diagnosis of the whole kingdom, himself included"
+   ],
+   "answer": 3,
+   "explain": "'’Tis the time’s plague when madmen lead the blind.' The line is the subplot's coat of arms: every guide in this play is mad, disguised, or both.",
+   "quote": "madmen lead the blind",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "What does Edgar's aside — 'And worse I may be yet: the worst is not so long as we can still say the worst has come' — conclude about his situation?",
+   "choices": [
+    "That language is the measure of endurance: as long as the worst can be named, it has not arrived — Edgar's aside is a prisoner's philosophy, spoken over his blinded father, and it will be tested by every scene that follows",
+    "Edgar expects rescue immediately",
+    "He is quoting his father's proverb",
+    "He plans to reveal himself now"
+   ],
+   "answer": 0,
+   "explain": "'The worst is not so long as we can say this is the worst.' The sentence is the play's bleakest consolation, and Edgar lives by it.",
+   "quote": "madmen lead the blind",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "Why does Gloucester give Tom his purse — 'there I’ll repair the misery thou dost bear with something rich about me' in substance?",
+   "choices": [
+    "Tom has demanded payment",
+    "Because blindness has taught him Lear's lesson: the superflux, again — a ruined earl with a purse, meeting a beggar, performs the redistribution his sighted self never thought of. The gift is Gloucester's 'take physic' moment, administered to himself",
+    "Gloucester hopes Tom will pray for him",
+    "The purse is empty"
+   ],
+   "answer": 1,
+   "explain": "The purse changes hands on the heath as Lear's clothes nearly did: the play's economics of pity, transacted between a blind man and a mad one.",
+   "quote": "madmen lead the blind",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "Why does Gloucester want Dover — 'there is a cliff whose high and bending head looks fearfully in the confined deep'?",
+   "choices": [
+    "He hopes to see the French fleet",
+    "He plans to hide in Dover",
+    "For suicide with a view he cannot see: he wants to be led to the edge and left — 'from that place I shall no leading need' — the request converts his guide into an unwitting accomplice, and Edgar's acceptance of the commission is the tragedy's most painful obedience",
+    "A priest awaits him there"
+   ],
+   "answer": 2,
+   "explain": "The Dover request sets the tragedy's strangest scene in motion: a son must stage-manage his father's attempted suicide to cure it.",
+   "quote": "madmen lead the blind",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "What does Gloucester's 'I have no way, and therefore want no eyes; I stumbled when I saw' confess?",
+   "choices": [
+    "Gloucester is being modest",
+    "He blames his spectacles",
+    "He means the blinding was just",
+    "The subplot's whole epistemology: sight was his error's instrument (he saw the forged letter, saw Edgar's guilt), and blindness is his first accurate condition — 'I stumbled when I saw' is the epitaph of every confident reader in the play"
+   ],
+   "answer": 3,
+   "explain": "'I stumbled when I saw.' Four words that acquit no one: the play's seers — Lear, Gloucester, Othello's cousins in folly — all stumbled the same way.",
+   "quote": "madmen lead the blind",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "Why does Edgar stay in character — 'Poor Tom’s a-cold' — even alone with his father?",
+   "choices": [
+    "Because the disguise is now a discipline he dare not break: revelation, he judges, would kill the old man ('his heart, too old to be soothed' in his later reasoning) — so the son nurses his father through a persona, and the audience watches love working in a costume it cannot remove",
+    "Edgar fears his father will curse him",
+    "Tom has taken over Edgar's mind",
+    "Gloucester would not believe him"
+   ],
+   "answer": 0,
+   "explain": "'Poor Tom’s a-cold.' The refrain, repeated to his own father, is the tragedy's most expensive sentence per word.",
+   "quote": "Poor Tom’s a-cold.",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "What does the Old Man's reluctance — he will lead Gloucester 'some ways' but Tom should do it — show?",
+   "choices": [
+    "The Old Man is Edmund's spy",
+    "The tenantry's loyalty at its limit: the old tenant leads his blinded lord onto the heath at personal risk, then hands him to the beggar with an apology — the play's decency is distributed downward, among old men and servants, while the great settle accounts with knives",
+    "He fears the cliff road",
+    "He is Tom's father"
+   ],
+   "answer": 1,
+   "explain": "The Old Man's cameo is the subplot's ground bass: eighty years a tenant, and still showing up.",
+   "quote": "madmen lead the blind",
+   "anchor": "Act IV, Scene I · The heath",
+   "part": 16
+  },
+  {
+   "q": "Why does Albany call Goneril 'not worth the dust which the rude wind blows in your face'?",
+   "choices": [
+    "Because his slow conscience has completed its audit: the woman who helped reduce her father to the storm is, to the husband who watched it happen, worth less than the weather's litter — the insult's scale (dust, wind) is a husband measuring his marriage in the elements Lear now lives in",
+    "Albany has found a new wife",
+    "He is quoting Lear's curse",
+    "He fears her army"
+   ],
+   "answer": 0,
+   "explain": "'O Goneril! You are not worth the dust which the rude wind blows in your face!' The line's violence is new in Albany — the play's mildest man has been educated by his wife.",
+   "quote": "You are not worth the dust which the rude wind",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "What does Albany's 'Wisdom and goodness to the vile seem vile; filths savour but themselves' diagnose?",
+   "choices": [
+    "That Albany has become a philosopher",
+    "A closed epistemology: to the corrupt, goodness itself tastes corrupt, because their palate is the standard — the sentence explains why argument with Goneril is impossible (she experiences his decency as filth) and why the sisters' alliance will rot from inside the same mechanism",
+    "That Goneril has lost her sense of taste",
+    "A proverb about cooking"
+   ],
+   "answer": 1,
+   "explain": "'Wisdom and goodness to the vile seem vile; filths savour but themselves.' Albany's proverb is the scene's explanation of its own failure to communicate.",
+   "quote": "Wisdom and goodness to the vile seem vile;",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "Why does Goneril answer with 'Milk-liver’d man!'?",
+   "choices": [
+    "Albany is literally pale from illness",
+    "It is a term of endearment gone wrong",
+    "Because contempt is her counter-argument: Albany's liver (the seat of courage) is milk-white, his cheek made 'for blows,' his head 'for wrongs' — she reclassifies his conscience as cowardice, the sisters' standard translation of any moral objection from a man",
+    "She mistakes him for Oswald"
+   ],
+   "answer": 2,
+   "explain": "'Milk-liver’d man! That bear’st a cheek for blows, a head for wrongs.' The speech is a wife's heraldry of her husband: every organ reassessed as a deficiency.",
+   "quote": "Milk-liver’d man!",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "What does Albany's 'Proper deformity seems not in the fiend so horrid as in woman' reveal about his shock?",
+   "choices": [
+    "Albany believes Goneril is possessed",
+    "He is quoting a sermon",
+    "He means Regan",
+    "That it is taxonomic as much as moral: a fiend in a woman's shape ('A woman’s shape doth shield thee') breaks his categories — the horror is that the form of wife and daughter can house this content, a discovery Lear made about daughters that Albany now makes about a wife"
+   ],
+   "answer": 3,
+   "explain": "'Proper deformity seems not in the fiend so horrid as in woman.' Albany's misogyny of amazement is the sound of a worldview cracking along its weakest seam.",
+   "quote": "Proper deformity seems not in the fiend",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "Why does the news of Cornwall's death — and Gloucester's blinding — arrive in this scene, by messenger, to Albany?",
+   "choices": [
+    "Because it converts Albany's domestic quarrel into a political decision: the blinding ('one side will mock another; th’ other too' in the report's horror) is the regime's act that Albany cannot co-sign, and his response — grief for Gloucester, coldness to the alliance — dates his defection from the messenger's entrance",
+    "The messenger is Edmund's spy",
+    "Albany ordered the blinding himself",
+    "The news is false"
+   ],
+   "answer": 0,
+   "explain": "Albany hears of the blinding in his own courtyard, from a stranger, as a rumour of his own government — the scene makes him a subject of his wife's regime, learning its crimes by post.",
+   "quote": "Wisdom and goodness to the vile seem vile;",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "What does Goneril's aside — 'One way I like this well; but being widow, and my Gloucester with her, may do me hurt' — disclose?",
+   "choices": [
+    "She plans to marry Albany's brother",
+    "Her contingency planning: Cornwall's death pleases her (Regan is widowed and thus a rival for Edmund, but also Edmund is freed for Goneril) — the aside is a widow-market calculation conducted during a war, in which her sister's bereavement is priced as both opportunity and threat",
+    "She fears Regan will invade",
+    "She is glad Cornwall cannot blind more men"
+   ],
+   "answer": 1,
+   "explain": "'One way I like this well.' Four words of a wife appraising another woman's widowhood as a market movement in Edmund shares.",
+   "quote": "One way I like this well;",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "Why does Albany let Goneril go — 'I am not particular' in effect; his exit line is about Gloucester's eyes and heaven's vengeance?",
+   "choices": [
+    "Albany is afraid of her escort",
+    "He is going to join Lear",
+    "Because his opposition has found its object: he stays to become the counterweight ('the gods’ justices' in his hope that heaven's 'visible spirits' will tame these offences) — Albany's arc turns here from husband to avenger-in-waiting, and the play will cash the turn in Act V",
+    "He plans to divorce her that day"
+   ],
+   "answer": 2,
+   "explain": "Albany's parting curse-prayer — that if heaven does not send its spirits down, 'humanity must perforce prey on itself, like monsters of the deep' — is the regime's obituary written by its own duke.",
+   "quote": "Wisdom and goodness to the vile seem vile;",
+   "anchor": "Act IV, Scene II · Before the Duke of Albany’s Palace",
+   "part": 17
+  },
+  {
+   "q": "Why does the Gentleman describe Cordelia's reception of the letter as 'sunshine and rain at once'?",
+   "choices": [
+    "Cordelia was outdoors in changing weather",
+    "She laughed at the letter's style",
+    "She is ill",
+    "Because her grief and her joy at his survival were simultaneous and unmixed: 'her smiles and tears were like a better day' — the report gives the audience Cordelia's weather to set against her father's storm, the same sky in a kinder climate"
+   ],
+   "answer": 3,
+   "explain": "'You have seen sunshine and rain at once: her smiles and tears were like a better day.' The Gentleman's meteorology is the play's tenderest forecast.",
+   "quote": "Sunshine and rain at once: her smiles and tears",
+   "anchor": "Act IV, Scene III · The French camp near Dover",
+   "part": 18
+  },
+  {
+   "q": "What does 'patience and sorrow strove who should express her goodliest' describe?",
+   "choices": [
+    "A contest of virtues in one face: Cordelia's sorrow for her father and her patience under it competed to govern her expression — the description is Kent's evidence that the exiled daughter has become the play's standard of feeling rightly proportioned",
+    "A debate between Cordelia's ladies",
+    "Her acting technique",
+    "A French court custom"
+   ],
+   "answer": 0,
+   "explain": "'Not to a rage: patience and sorrow strove who should express her goodliest.' The anti-Lear: feeling, in her, holds its own love test and passes without speeches.",
+   "quote": "patience and sorrow strove",
+   "anchor": "Act IV, Scene III · The French camp near Dover",
+   "part": 18
+  },
+  {
+   "q": "Why has the King of France gone back — 'something he apologised' in the Gentleman's account; his own affairs recalled him?",
+   "choices": [
+    "France has betrayed Cordelia",
+    "Because the invasion must be Cordelia's, not France's: the husband withdraws on state business, leaving the army as a daughter's instrument — the play clears the stage of the son-in-law so that the rescue is legible as a child's act, not a foreign policy",
+    "The French king is dying",
+    "He fears Edmund's army"
+   ],
+   "answer": 1,
+   "explain": "Kent's question and the Gentleman's answer perform a quiet bit of stage management: France exits the plot so that Cordelia can own it.",
+   "quote": "Sunshine and rain at once: her smiles and tears",
+   "anchor": "Act IV, Scene III · The French camp near Dover",
+   "part": 18
+  },
+  {
+   "q": "Why does Kent refuse to disclose himself yet — 'my state is dangerous' in effect; he will not be known till 'time and I think meet'?",
+   "choices": [
+    "Kent is ashamed of his disguise",
+    "Cordelia has forbidden it",
+    "Because his disguise is still load-bearing: known, he is a banished traitor whose presence could compromise Cordelia's cause and Lear's safety — Kent's self-erasure is so complete that even vindication must wait for a safer hour that, for him, will never quite come",
+    "He enjoys the disguise"
+   ],
+   "answer": 2,
+   "explain": "Kent's postponement is the tragedy's saddest scheduling: he will be known, Cordelia promises herself, when it can be celebrated — the play will hold the revelation until it can only be mourned.",
+   "quote": "patience and sorrow strove",
+   "anchor": "Act IV, Scene III · The French camp near Dover",
+   "part": 18
+  },
+  {
+   "q": "What does Kent's report of Lear — he 'will not see' Cordelia, ashamed — add to the coming reunion?",
+   "choices": [
+    "Lear cannot see at all now",
+    "Lear fears French law",
+    "Lear is hiding from Cornwall",
+    "That the obstacle is now Lear's shame, not his rage: 'he replied that he was ashamed to look upon her' in the Gentleman's earlier account of the camp's intelligence — the father who cursed her cannot face the daughter who forgives him, and IV.VII will have to cure shame, not anger"
+   ],
+   "answer": 3,
+   "explain": "The report re-aims the play: the reunion's difficulty is not whether Cordelia will forgive (settled) but whether Lear can survive being forgiven.",
+   "quote": "Sunshine and rain at once: her smiles and tears",
+   "anchor": "Act IV, Scene III · The French camp near Dover",
+   "part": 18
+  },
+  {
+   "q": "Why does the scene exist at all — a conversation between two gentlemen, reporting emotions offstage?",
+   "choices": [
+    "Because the play's redemptive plot must be believed before it is seen: Cordelia exists in Act IV mostly as reports (like Duncan's Macbeth, like Edward's holiness) — the reports build the standard against which her entrance in IV.VII will be measured",
+    "The actress was unavailable",
+    "It covers Lear's costume change",
+    "It is a later interpolation"
+   ],
+   "answer": 0,
+   "explain": "Shakespeare spends a whole scene on a description of a woman's face reading a letter: the play is investing, heavily, in an entrance it is saving.",
+   "quote": "patience and sorrow strove",
+   "anchor": "Act IV, Scene III · The French camp near Dover",
+   "part": 18
+  },
+  {
+   "q": "Why does Cordelia order a 'century' — a hundred men — to 'search every acre in the high-grown field'?",
+   "choices": [
+    "She expects an ambush in the fields",
+    "Because her father is lost in his own kingdom like a stray: the military unit becomes a search party, and the order's scale (a century, every acre) prices the daughter's urgency — the invasion's first operation is a missing-person search",
+    "The century is a punishment detail",
+    "Lear is hiding deliberately"
+   ],
+   "answer": 1,
+   "explain": "'A century send forth; search every acre in the high-grown field, and bring him to our eye.' The army of France is deployed, first, as a rescue service.",
+   "quote": "Search every acre in the high-grown field,",
+   "anchor": "Act IV, Scene IV · The French camp. A Tent",
+   "part": 19
+  },
+  {
+   "q": "What does the Physician's prescription — 'Our foster nurse of nature is repose' — promise and withhold?",
+   "choices": [
+    "A magical cure from France",
+    "Sleep will erase his memory entirely",
+    "That Lear's cure is sleep and simples, not argument: nature's nurse is repose, and the 'eye of anguish' can be closed by herbs — the play's only honest medicine, offered by its only physician, in a tent, while armies assemble outside",
+    "The Physician is a fraud"
+   ],
+   "answer": 2,
+   "explain": "'Our foster nurse of nature is repose, the which he lacks.' The diagnosis is the tragedy's gentlest sentence: what the king lacks is sleep.",
+   "quote": "Our foster nurse of nature is repose,",
+   "anchor": "Act IV, Scene IV · The French camp. A Tent",
+   "part": 19
+  },
+  {
+   "q": "Why does Cordelia offer 'all my outward worth' to whoever helps him?",
+   "choices": [
+    "She is buying French loyalty",
+    "It is a legal bounty",
+    "She means her jewels only",
+    "Because she is reversing her father's auction in the enemy's camp: Lear priced love in kingdoms; Cordelia prices her father's sanity at everything she has — the daughter's bid is the love test answered correctly at last, in the currency that ruined it"
+   ],
+   "answer": 3,
+   "explain": "'He that helps him take all my outward worth.' The offer is I.I restaged with the values inverted — and no one in the tent finds it strange, which is the tragedy's measure of the two courts.",
+   "quote": "Search every acre in the high-grown field,",
+   "anchor": "Act IV, Scene IV · The French camp. A Tent",
+   "part": 19
+  },
+  {
+   "q": "Why does Cordelia insist — 'No blown ambition doth our arms incite, but love, dear love, and our ag’d father’s right'?",
+   "choices": [
+    "Because the invasion needs its motive on the record: France's army in Britain is, by her declaration, a family errand, not a conquest — the speech is a diplomatic instrument aimed at history, and its sincerity is the play's point about her",
+    "She is deceiving her officers",
+    "The French nobles demanded it",
+    "It is Burgundy's condition"
+   ],
+   "answer": 0,
+   "explain": "'No blown ambition doth our arms incite, but love, dear love, and our ag’d father’s right.' The line is the anti-Edmund: an army raised by a child's love, announced as such.",
+   "quote": "The British powers are marching hitherward.",
+   "anchor": "Act IV, Scene IV · The French camp. A Tent",
+   "part": 19
+  },
+  {
+   "q": "What does 'It is thy business that I go about; therefore great France my mourning and important tears hath pitied' tell the audience about her marriage?",
+   "choices": [
+    "France has sent her to negotiate only",
+    "That France's pity is a husband's gift routed through a wife's tears: the King has armed her grief — the marriage the auction produced (France took her dowerless) is now returning its dividend, an army, to the father who priced her at nothing",
+    "She is borrowing the army against orders",
+    "Her tears are a diplomatic fiction"
+   ],
+   "answer": 1,
+   "explain": "The dowerless bride commands an army her dowry never bought: the scene is the love test's final audit, and France's entry is marked 'paid in full.'",
+   "quote": "The British powers are marching hitherward.",
+   "anchor": "Act IV, Scene IV · The French camp. A Tent",
+   "part": 19
+  },
+  {
+   "q": "Why does the news — 'The British powers are marching hitherward' — not alter Cordelia's orders?",
+   "choices": [
+    "She does not believe the news",
+    "Her army is much larger",
+    "Because her campaign has two objectives and only one is military: 'Our preparation stands in expectation of them' — the battle is expected and prepared for; the search for Lear continues regardless, because the war's purpose is the search",
+    "She plans to surrender"
+   ],
+   "answer": 2,
+   "explain": "'’Tis known before. Our preparation stands in expectation of them.' Cordelia's calm is a general's and a daughter's at once — the play gives her both competences in four lines.",
+   "quote": "The British powers are marching hitherward.",
+   "anchor": "Act IV, Scene IV · The French camp. A Tent",
+   "part": 19
+  },
+  {
+   "q": "Why does Regan want Oswald's letter — 'Let me unseal the letter'?",
+   "choices": [
+    "The letter is addressed to her",
+    "She fears it contains treason against herself",
+    "Oswald has asked her to read it",
+    "Because she suspects its contents are Edmund: Goneril's letter to the man both sisters want is a state paper in the war of the sisters, and Regan's attempt to open it is espionage conducted as a drawing-room request"
+   ],
+   "answer": 3,
+   "explain": "'Let me unseal the letter.' Oswald's refusal — the scene's one act of professional honour — is wasted on both its mistresses.",
+   "quote": "Let me unseal the letter.",
+   "anchor": "Act IV, Scene V · A Room in Gloucester’s Castle",
+   "part": 20
+  },
+  {
+   "q": "What does Regan's intelligence — 'I know your lady does not love her husband; I am sure of that' — reveal about the sisters?",
+   "choices": [
+    "That each has the other's household fully penetrated: Regan knows Goneril's marriage, Goneril's looks at Edmund ('strange oeillades and most speaking looks'), and Oswald's place in her bosom — the alliance of I.III has become a mutual surveillance state",
+    "Regan is guessing wildly",
+    "Oswald has told her everything",
+    "She has read Goneril's diary"
+   ],
+   "answer": 0,
+   "explain": "'She gave strange oeillades and most speaking looks to noble Edmund.' Regan's French is a spy's: even her sister's glances are filed.",
+   "quote": "Let me unseal the letter.",
+   "anchor": "Act IV, Scene V · A Room in Gloucester’s Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does Regan announce 'My lord is dead; Edmund and I have talk’d, and more convenient is he for my hand than for your lady’s'?",
+   "choices": [
+    "She is making polite conversation",
+    "Because Oswald must carry two messages and she is loading the second: the courier to Edmund will also carry Regan's bid — widowhood declared, convenience assessed, the sister outbid in advance — all phrased as information for Goneril's benefit",
+    "She wants Oswald to propose for her formally",
+    "She believes Oswald is Edmund's father"
+   ],
+   "answer": 1,
+   "explain": "'My lord is dead; Edmund and I have talk’d.' The sentence's speed — Cornwall a day dead — is the sisters' courtship style: grief as a market opening.",
+   "quote": "Let me unseal the letter.",
+   "anchor": "Act IV, Scene V · A Room in Gloucester’s Castle",
+   "part": 20
+  },
+  {
+   "q": "What does her bounty — 'Preferment falls on him that cuts him off' (of the blind Gloucester) — add to the portrait?",
+   "choices": [
+    "She fears Gloucester will raise an army",
+    "It is a legal sentence of outlawry",
+    "That Gloucester's life now has a price on it, set by his hostess: the blinded earl, wandering the heath, is worth a promotion to whoever murders him — the regime's bookkeeping again, a head priced in preferment",
+    "She means Edgar"
+   ],
+   "answer": 2,
+   "explain": "'If you do chance to hear of that blind traitor, preferment falls on him that cuts him off.' The sentence is an assassination contract issued as a pleasantry at a farewell.",
+   "quote": "Let me unseal the letter.",
+   "anchor": "Act IV, Scene V · A Room in Gloucester’s Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does Oswald refuse to stay — 'I may not, madam: my lady charg’d my duty in this business'?",
+   "choices": [
+    "Oswald fears Edmund",
+    "He is secretly loyal to Lear",
+    "He wants a larger bribe",
+    "Because the steward's one virtue is errands: Oswald's fidelity is to the delivery, not to any mistress — he will carry Goneril's love letter past Regan's bribe and die with it undelivered in Act V, the plot's most reliable instrument and its most disposable"
+   ],
+   "answer": 3,
+   "explain": "Oswald's refusal is the scene's only clean act, and it serves a love letter between two murderesses — the play distributes its virtues without regard to their employers.",
+   "quote": "Let me unseal the letter.",
+   "anchor": "Act IV, Scene V · A Room in Gloucester’s Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does Regan misread Edmund's absence — 'Edmund, I think, is gone in pity of his misery, to dispatch his nighted life' (of Gloucester)?",
+   "choices": [
+    "Because she projects her own categories onto him: Edmund has gone (she thinks) to mercy-kill his father — a errand she finds legible, even touching. The truth (Edmund is with the army, courting both sisters by post) is outside her model of him, which is the model's fatal flaw",
+    "Edmund told her this himself",
+    "She has intercepted Edmund's letter",
+    "She is testing Oswald's knowledge"
+   ],
+   "answer": 0,
+   "explain": "Regan's error is diagnostic: she believes Edmund capable of a grotesque filial pity, because that is the register in which she herself would perform it.",
+   "quote": "Let me unseal the letter.",
+   "anchor": "Act IV, Scene V · A Room in Gloucester’s Castle",
+   "part": 20
+  },
+  {
+   "q": "Why does Edgar invent the cliff — describing 'the crows and choughs that wing the midway air' over a flat field?",
+   "choices": [
+    "Edgar is lost and believes they are on a cliff",
+    "To give his father's despair a stage it can survive: Gloucester must fall and live, and only a fictional cliff can provide a survivable fall — Edgar's description (shrinking crows, a samphire-gatherer 'a head below the moon') builds the precipice out of poetry because the real one would kill him",
+    "It is a game Gloucester requested",
+    "Edgar wants the purse back"
+   ],
+   "answer": 1,
+   "explain": "'The crows and choughs that wing the midway air show scarce so gross as beetles.' The description is a sonnet deployed as a safety device.",
+   "quote": "The crows and choughs that wing the midway air",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "What does Gloucester's resolution after the 'fall' — 'henceforth I’ll bear affliction till it do cry out itself Enough, enough, and die' — accomplish?",
+   "choices": [
+    "Gloucester has gone mad",
+    "He has forgotten his blinding",
+    "The cure Edgar designed: a man who has survived his own suicide can reclassify his suffering as endurable — the staged miracle ('Thy life’s a miracle,' Edgar insists, in a new voice) gives Gloucester a theology of patience to replace his despair",
+    "He is mocking Edgar"
+   ],
+   "answer": 2,
+   "explain": "'Henceforth I’ll bear affliction till it do cry out itself ‘Enough, enough,’ and die.' The line is the tragedy's doctrine of endurance, learned on an imaginary cliff.",
+   "quote": "henceforth I’ll bear Affliction till it do cry out itself",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Edgar change his voice after the fall — from Tom to a passerby?",
+   "choices": [
+    "Edgar fears recognition by the voice",
+    "His throat is tired",
+    "Gloucester demands a new guide",
+    "Because the fiction requires a witness who was not the guide: the 'fiend' led Gloucester up, a stranger finds him fallen — Edgar multiplies himself into a cast so that his father's world stays populated with people who are not his son, the one person Gloucester must not yet know is alive"
+   ],
+   "answer": 3,
+   "explain": "The voice change is the disguise plot's saddest mechanics: a son must keep inventing strangers to accompany his father, because the son is still contraband.",
+   "quote": "henceforth I’ll bear Affliction till it do cry out itself",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Lear enter crowned with weeds — 'crown’d with rank fumiter and furrow weeds' was the report; here he is 'fantastically dress’d with wild flowers'?",
+   "choices": [
+    "Because nature has crowned what the kingdom uncrowned: the weed-crown is the abdication's final regalia, and Lear's entrance in it — recognising Gloucester by his eyes' absence ('I remember thine eyes well enough') — stages the two ruined men as a court of the dispossessed",
+    "Lear is disguised as a beggar",
+    "The flowers are a French signal",
+    "He has been living with shepherds"
+   ],
+   "answer": 0,
+   "explain": "The weed crown is the play's most eloquent costume: majesty, composted.",
+   "quote": "henceforth I’ll bear Affliction till it do cry out itself",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "What does Lear's doctrine — 'A man may see how this world goes with no eyes. Look with thine ears' — teach Gloucester?",
+   "choices": [
+    "That Gloucester should buy spectacles",
+    "That perception has migrated: the blind man who 'sees it feelingly' is instructed by the madman in the new senses — justice and thief change places when you listen instead of looking ('handy-dandy, which is the justice, which is the thief?'), because sight was the sense that read the forged letters",
+    "That ears are more reliable for music",
+    "That Lear cannot see either"
+   ],
+   "answer": 1,
+   "explain": "'A man may see how this world goes with no eyes. Look with thine ears.' The sentence is the play's epistemology revised by its two most damaged students.",
+   "quote": "A man may see how the world goes with no eyes.",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Lear tell Gloucester 'Get thee glass eyes, and like a scurvy politician, seem to see the things thou dost not'?",
+   "choices": [
+    "Gloucester has asked for spectacles",
+    "Lear is selling glass eyes",
+    "Because seeming is the age's profession: the politician's glass eyes are the court's standard equipment — Lear's advice is a satire of his own former court, where seeming to see (flattery) was the whole of vision, delivered to a man whose real eyes are gone",
+    "It refers to Kent's disguise"
+   ],
+   "answer": 2,
+   "explain": "'Get thee glass eyes, and like a scurvy politician, seem to see the things thou dost not.' The madman's satire is the sanest political science in the play.",
+   "quote": "Get thee glass eyes,",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "What does 'When we are born, we cry that we are come to this great stage of fools' make of the theatre itself?",
+   "choices": [
+    "It is a proverb about infants",
+    "Lear means Dover's fair",
+    "He is quoting Edgar's ballad",
+    "The play's own stage indicted by its hero: life is a theatre of fools, birth is an entrance weeping — Lear, played by an actor, on a stage, tells a blind man that existence is a performance no one auditioned for. The line is the tragedy's metaphysics in its most quotable form"
+   ],
+   "answer": 3,
+   "explain": "'When we are born, we cry that we are come to this great stage of fools.' The sentence survives its speaker's madness intact — which is the scene's argument about where truth now lives.",
+   "quote": "To this great stage of fools.",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Lear's justice speech — 'Robes and furr’d gowns hide all. Plate sin with gold, and the strong lance of justice hurtless breaks' — matter?",
+   "choices": [
+    "Because it is the heath's jurisprudence completed: justice is a function of costume and capital — the same sin, in rags, is whipped; in gold plate, it breaks the lance. The beadle who lashes the whore ('strip thine own back; thou hotly lusts to use her in that kind for which thou whipp’st her') is the law's hypocrisy in uniform",
+    "Lear is planning legal reforms",
+    "He is describing French law",
+    "He wants Gloucester to buy robes"
+   ],
+   "answer": 0,
+   "explain": "'Through tatter’d clothes small vices do appear; robes and furr’d gowns hide all.' The speech is the 'reason not the need' argument grown into a theory of the state.",
+   "quote": "Robes and furr’d gowns hide all. Plate sin with gold,",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "What does Edgar's aside — 'O, matter and impertinency mix’d! Reason in madness!' — file Lear's speeches under?",
+   "choices": [
+    "Edgar is mocking Lear",
+    "The scene's own genre: sense and nonsense inextricably mixed, with the sense predominating — Edgar, the play's most disciplined mind, certifies the mad king's discourse as reason operating inside madness, which is the audience's experience certified from onstage",
+    "He fears Lear's reason is returning dangerously",
+    "He is taking notes for Cordelia"
+   ],
+   "answer": 1,
+   "explain": "'O, matter and impertinency mix’d! Reason in madness!' The aside is the play's review of itself, five stars, from its most reliable critic.",
+   "quote": "O, matter and impertinency mix’d! Reason in madness!",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Lear ask for 'an ounce of civet, good apothecary, to sweeten my imagination'?",
+   "choices": [
+    "He wants medicine for Gloucester",
+    "It is a bribe for the apothecary",
+    "Because his imagination now smells corruption everywhere ('there’s hell, there’s darkness, there is the sulphurous pit' was his reading of his own hand's smell — mortality): the civet is a perfume for the inner nose — Lear's senses have become moral instruments, and they all report decay",
+    "He is planning a feast"
+   ],
+   "answer": 2,
+   "explain": "'Give me an ounce of civet, good apothecary, to sweeten my imagination.' The request prices sanity as a fragrance: an ounce of civet against a world of sulphur.",
+   "quote": "Give me an ounce of civet, good apothecary, to sweeten my imagination.",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Oswald's death — killed by Edgar for his rudeness and his threat to Gloucester — matter beyond the duel?",
+   "choices": [
+    "Oswald is Edmund's brother",
+    "The duel was over the cliff",
+    "Oswald carried Lear's crown",
+    "Because Oswald carries the letters: his corpse delivers Goneril's letter to Edmund into Edgar's hands — the tragedy's paper war changes sides in a ditch, and the letter (ordering Edmund to kill Albany) becomes the evidence that will arm Albany in Act V"
+   ],
+   "answer": 3,
+   "explain": "Edgar kills the courier and inherits the correspondence: the subplot's hero becomes the main plot's postman of proof.",
+   "quote": "henceforth I’ll bear Affliction till it do cry out itself",
+   "anchor": "Act IV, Scene VI · The country near Dover",
+   "part": 21
+  },
+  {
+   "q": "Why does Cordelia refuse to kneel-and-be-refused — 'No cause, no cause' — when Lear kneels to her?",
+   "choices": [
+    "Because the economy of the scene must not be transactional: Lear expects a reckoning ('I know you do not love me; for your sisters have, as I do remember, done me wrong' — he has prepared a case for hatred), and Cordelia's 'No cause' abolishes the ledger the whole play has kept",
+    "She fears the soldiers will see",
+    "She has not understood him",
+    "She is saving the kneeling for the battle"
+   ],
+   "answer": 0,
+   "explain": "'No cause, no cause.' Two words, twice, against the entire arithmetic of the love test: the account is closed by the creditor, unilaterally.",
+   "quote": "If you have poison for me, I will drink it.",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "What does Lear's 'You do me wrong to take me out o’ th’ grave' tell us about his waking state?",
+   "choices": [
+    "Lear believes he is in France's prison",
+    "That he experiences rescue as an interruption of death: he wakes in music and clean garments and files Cordelia as a spirit ('Thou art a soul in bliss; but I am bound upon a wheel of fire') — the reunion begins in eschatology because Lear's mind has been living there",
+    "He mistakes Cordelia for his wife",
+    "He is still dreaming of Tom"
+   ],
+   "answer": 1,
+   "explain": "'Thou art a soul in bliss; but I am bound upon a wheel of fire, that mine own tears do scald like molten lead.' The wheel of fire is Ixion's — Lear casts himself as mythology's punished sinner.",
+   "quote": "Thou art a soul in bliss; but I am bound",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "Why does Lear offer to drink poison — 'If you have poison for me, I will drink it'?",
+   "choices": [
+    "He is thirsty and confused",
+    "He believes the cup is medicine",
+    "Because he has modelled her feelings on her sisters': a wronged child's revenge is the only script he has left, and he offers his throat to it in advance — the offer is his apology's first draft, written in the only grammar (submission to punishment) he can yet speak",
+    "Cordelia has threatened him"
+   ],
+   "answer": 2,
+   "explain": "'If you have poison for me, I will drink it. I know you do not love me.' The sentence breaks the heart precisely because its premise is the tragedy's error, still uncorrected in him.",
+   "quote": "If you have poison for me, I will drink it.",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "What does 'Pray, do not mock me: I am a very foolish fond old man, fourscore and upward' confess?",
+   "choices": [
+    "He is reciting a formula",
+    "He believes Cordelia is Goneril",
+    "He fears she will mock his clothes",
+    "Everything, in the plain style: age (fourscore and upward, 'not an hour more nor less'), folly ('very foolish'), and fondness in both its senses (affectionate, foolish) — the king who spoke in curses now files an accurate self-assessment in the words of a child, and it is the play's most complete apology, containing no excuses"
+   ],
+   "answer": 3,
+   "explain": "'I am a very foolish fond old man, fourscore and upward.' The love test's auctioneer, at last, describes himself at cost price: no more, no less — Cordelia's measure, learned.",
+   "quote": "I am a very foolish fond old man,",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "Why does Lear say 'I fear I am not in my perfect mind'?",
+   "choices": [
+    "Because his lucidity includes its own diagnosis: he knows his perceptions are unreliable ('Methinks I should know you, and know this man; yet I am doubtful') — the madness has become self-aware, which in this play is the beginning of its cure and the measure of its cost",
+    "He is being modest for the French",
+    "The Physician has told him so",
+    "He means Kent is disguised"
+   ],
+   "answer": 0,
+   "explain": "'I fear I am not in my perfect mind.' The sentence is sanity reporting on itself from inside the damage — the tragedy's most hopeful grammar.",
+   "quote": "I fear I am not in my perfect mind.",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "What does Lear's request — 'Let me wipe it first; it smells of mortality' (of Cordelia's hand) — remember?",
+   "choices": [
+    "Her hand is dirty from the camp",
+    "The heath's olfactory philosophy: his own hand smelled of mortality in IV.VI, and now his daughter's offered hand must be wiped before he can kiss it — the gesture is a penitent's: he will not let his corruption touch her uncleaned, even in imagination",
+    "It is a French court ritual",
+    "He mistakes her hand for a cloth"
+   ],
+   "answer": 1,
+   "explain": "The wiped hand is the reunion's sacrament in miniature: the father purifying the contact he once cursed, in the medium (smell) where his madness did its philosophy.",
+   "quote": "If you have poison for me, I will drink it.",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "Why does Cordelia's 'O, look upon me, sir, and hold your hands in benediction o’er me' reverse the play's first scene?",
+   "choices": [
+    "She wants his blessing for the battle only",
+    "It is a coronation ritual",
+    "Because the blessing flows upward now: the dowerless daughter asks the dispossessed father for a benediction — the only property he has left — and he gives it kneeling. I.I's auction is answered by a sacrament in which the goods are forgiveness and blessing, neither of them divisible",
+    "Kent has scripted it"
+   ],
+   "answer": 2,
+   "explain": "The scene is constructed as I.I's antitype: a father, a daughter, a kneeling, and a valuation — with every term redeemed.",
+   "quote": "Thou art a soul in bliss; but I am bound",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "Why does Kent remain disguised even here — 'I chose this disguise' in effect; he will not yet be known?",
+   "choices": [
+    "Cordelia does not recognise him and he is embarrassed",
+    "He fears Albany's men",
+    "He is waiting for a safer hour that the play will grant only at the end",
+    "Because the reunion is not his scene to enter: Kent's service is perfected by absence — he stands in the tent's margin, in livery, watching the reconciliation he couriered into being, and his continued disguise is the tragedy's tax on loyalty: it may not yet cash itself in"
+   ],
+   "answer": 3,
+   "explain": "Kent in the background of IV.VII is the play's quietest image: the banished man, present at the restoration, unthanked because unnamed.",
+   "quote": "I fear I am not in my perfect mind.",
+   "anchor": "Act IV, Scene VII · A Tent in the French Camp",
+   "part": 22
+  },
+  {
+   "q": "Why does Edmund's soliloquy — 'To both these sisters have I sworn my love; each jealous of the other, as the stung are of the adder' — end with 'Which of them shall I take? Both? One? Or neither?'?",
+   "choices": [
+    "Because the sisters have become an equation in his estate planning: 'Neither can be enjoy’d, if both remain alive' — the soliloquy prices two women's lives as a conveyancing problem, and its coolness is Edmund's philosophy (Nature, wit, lands) at its final, airless perfection",
+    "Edmund is genuinely in love with both",
+    "He fears they will kill each other",
+    "He is writing a legal opinion"
+   ],
+   "answer": 0,
+   "explain": "'Which of them shall I take? Both? One? Or neither?' The question is asked as one might ask about properties — because, in Edmund's ledger, that is what they now are.",
+   "quote": "Each jealous of the other, as the stung",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "What does Albany's entrance — he will fight France but not Lear's cause's enemies in the same way — establish before the battle?",
+   "choices": [
+    "Albany has changed sides entirely",
+    "A coalition with a crack in it: Albany comes to oppose the French invasion of Britain, but declares he will not treat Lear's party as enemies ('this business' of the sisters' war is not his) — the alliance that will win the battle is already divided about what the battle is for",
+    "He is ill and delegating",
+    "He plans to arrest Edmund before the battle"
+   ],
+   "answer": 1,
+   "explain": "Albany's distinction — invasion resisted, tyranny not defended — is the tragedy's political maturity arriving, as usual, one scene before it can do much good.",
+   "quote": "Each jealous of the other, as the stung",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "Why does Edgar deliver Goneril's letter to Albany in disguise, asking him to read it before the battle?",
+   "choices": [
+    "Edgar fears Edmund will see him",
+    "The letter is a forgery by Edgar",
+    "Because the letter is a weapon that must be armed before the fighting: Edgar, still in his peasant's disguise, hands Albany the proof of the plot against his life and vanishes with a promise — if Albany wins, a trumpet call will produce a champion. The letter's itinerary (Goneril to Oswald to Edgar to Albany) is the paper war's final delivery",
+    "Albany cannot read in public"
+   ],
+   "answer": 2,
+   "explain": "The disguised peasant with a letter is the subplot delivering the main plot's evidence — the play's two stories exchange their final documents here.",
+   "quote": "Each jealous of the other, as the stung",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "What does Edgar's condition — 'If you return victorious, sound a trumpet and your champion will appear' in substance — set up?",
+   "choices": [
+    "A duel with Albany",
+    "A signal to the French",
+    "Edgar's escape plan",
+    "The trial by combat that will end the Edmund plot: Edgar is scheduling his own revelation as a military ceremony, so that his brother's fall will be a public judgement, not a private revenge — the disguise will be discarded by heraldry, not by confession"
+   ],
+   "answer": 3,
+   "explain": "The trumpet arrangement is Edgar's stagecraft again — the cliff, the voices, now a herald: he has become the tragedy's director of restorations.",
+   "quote": "Each jealous of the other, as the stung",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "Why does Regan ask Edmund whether he has 'found' her sister's purposes — and probe his love — on the eve of battle?",
+   "choices": [
+    "Because the sisters' war has priority over the French one: Regan's interrogation ('I fear you have found her' in substance) is conducted while an invasion waits — the regime's leadership is entirely absorbed in the Edmund question, which is why its battle will be won by Albany's army and lost by its own command",
+    "Regan is planning the wedding",
+    "She suspects Edmund of spying for France",
+    "It is a military password test"
+   ],
+   "answer": 0,
+   "explain": "The scene's comedy of jealousy is played at a war council: two armies are drawn up, and the command's attention is on a love triangle.",
+   "quote": "Each jealous of the other, as the stung",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "What does Goneril's aside — 'I had rather lose the battle than that sister should loosen him from me' — price the battle at?",
+   "choices": [
+    "She is confident of victory anyway",
+    "Less than Edmund: the regime's senior partner would trade the kingdom's defence for her sister's defeat in the Edmund market — the aside is the alliance's true exchange rate, spoken where only the audience can audit it",
+    "She means a different battle",
+    "She is joking to Oswald"
+   ],
+   "answer": 1,
+   "explain": "'I had rather lose the battle than that sister should loosen him from me.' The aside is the sound of a government whose war aims have been fully privatised.",
+   "quote": "I had rather lose the battle than that sister",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "Why does Edmund send the captured Lear and Cordelia away with a written commission — 'some officers take them away' — whose contents he hides from Albany?",
+   "choices": [
+    "The commission is a release order",
+    "Albany has already approved it",
+    "Because the death warrant must travel as paperwork: Edmund's note to the captain (hang Cordelia, blame despair) is the paper war's last document, and its concealment from his own ally is the point — even now, the regime's left hand is not told what its right hand signs",
+    "It is a routine prisoner transfer"
+   ],
+   "answer": 2,
+   "explain": "The written commission is Edmund's forged letter grown up: a text that kills, carried by an officer, deniable by its author — until its author, dying, tries to recall it.",
+   "quote": "Each jealous of the other, as the stung",
+   "anchor": "Act V, Scene I · The Camp of the British Forces near Dover",
+   "part": 23
+  },
+  {
+   "q": "Why does Edgar park Gloucester — 'Here, father, take the shadow of this tree for your good host'?",
+   "choices": [
+    "Gloucester is too weak to walk further",
+    "The tree is a landmark for the French",
+    "Edgar fears his father will wander into the battle by choice",
+    "Because the old man must be sheltered from a battle he cannot see: the tree is the heath's last hovel, and Edgar's tenderness (he will 'bring him safety' or return) is a son's logistics — the blind father is now the child in the arrangement, parked with a blessing while the son goes to work"
+   ],
+   "answer": 3,
+   "explain": "'Here, father, take the shadow of this tree for your good host.' The line's domesticity, between two armies, is the play's tenderness at its most practical.",
+   "quote": "Ripeness is all.",
+   "anchor": "Act V, Scene II · A field between the two Camps",
+   "part": 24
+  },
+  {
+   "q": "What does 'Men must endure their going hence, even as their coming hither; ripeness is all' conclude?",
+   "choices": [
+    "Edgar's whole education in one sentence: death, like birth, is not ours to schedule; the virtue is readiness — ripeness, the fruit's condition of being complete in its season. Spoken to a father who wanted to schedule his death at Dover, it is the counter-doctrine, delivered at the last possible hour",
+    "That Edgar expects to die",
+    "A proverb about harvests",
+    "That Gloucester should not fear the battle's noise"
+   ],
+   "answer": 0,
+   "explain": "'Men must endure their going hence, even as their coming hither; ripeness is all.' The line is the play's philosophy of timing, and Gloucester's answer — 'And that’s true too' — is his graduation.",
+   "quote": "Ripeness is all.",
+   "anchor": "Act V, Scene II · A field between the two Camps",
+   "part": 24
+  },
+  {
+   "q": "Why does Gloucester answer 'And that’s true too' — his last line in the play?",
+   "choices": [
+    "Gloucester is being polite",
+    "Because the pupil has finished the course: the man who read eclipses and forged letters as fate now assents, simply, to a doctrine of endurance spoken by a voice he does not know is his son's — his death (reported later, heart bursting between joy and grief) happens offstage, in this assent's peace",
+    "He has not heard clearly",
+    "He is quoting Edgar"
+   ],
+   "answer": 1,
+   "explain": "'And that’s true too.' The subplot's father exits on an agreement — the first unforced agreement between this father and this son in the play.",
+   "quote": "Ripeness is all.",
+   "anchor": "Act V, Scene II · A field between the two Camps",
+   "part": 24
+  },
+  {
+   "q": "Why is the battle itself — the play's military climax — not shown, only heard ('Alarum and retreat within')?",
+   "choices": [
+    "The stage cannot hold two armies",
+    "The battle's outcome is unimportant",
+    "Because the tragedy's interest is not in the fighting but in its results: Edgar leaves, the noise happens, Edgar returns with the news ('King Lear hath lost, he and his daughter ta’en') — the compression makes the battle feel like weather, another storm that passes over the characters' real business",
+    "Edgar sleeps through it"
+   ],
+   "answer": 2,
+   "explain": "The alarum is a sound effect between two conversations: the play's wars are increasingly offstage noises around the real events, which are all conversations.",
+   "quote": "Ripeness is all.",
+   "anchor": "Act V, Scene II · A field between the two Camps",
+   "part": 24
+  },
+  {
+   "q": "Why does Edgar, returning, refuse to linger — 'Away, old man; give me thy hand; away!' — when Gloucester wants to 'rot' where he sits?",
+   "choices": [
+    "Edgar has seen Edmund's men",
+    "The tree is being shelled",
+    "Gloucester is wounded",
+    "Because despair has one more relapse in the old man ('I will not stir') and the son's doctrine must be reapplied at speed: the scene's second half is the cliff lesson's booster dose, administered under time pressure, before Edgar runs to the trumpet he promised Albany"
+   ],
+   "answer": 3,
+   "explain": "The urgency is the point: endurance, in this play, is not a mood but a practice, renewed per scene.",
+   "quote": "Ripeness is all.",
+   "anchor": "Act V, Scene II · A field between the two Camps",
+   "part": 24
+  },
+  {
+   "q": "What does the scene's brevity — some thirty lines between two camps — do to its philosophy?",
+   "choices": [
+    "It prices it: 'Ripeness is all' is spoken in a corridor between battles, by a man in a hurry, to a man under a tree — the play's deepest sentence gets no ceremony, because in this world philosophy is what you say while parking your father before a war",
+    "The scene was cut in the Folio",
+    "Edgar has few lines left",
+    "It is an interval scene"
+   ],
+   "answer": 0,
+   "explain": "The compression is the meaning: the tragedy's wisdom is all delivered at this tempo now — in doorways, under trees, between alarums.",
+   "quote": "Ripeness is all.",
+   "anchor": "Act V, Scene II · A field between the two Camps",
+   "part": 24
+  },
+  {
+   "q": "Why does Edmund, unmasked by the trumpet's champion, say 'The wheel is come full circle; I am here'?",
+   "choices": [
+    "He is quoting Edgar's challenge",
+    "Because Edgar's revelation completes a rotation Edmund can recognise as design: the bastard who rose by a forged letter falls by a letter delivered; the brother he proclaimed a villain stands armed as his judge — Edmund's line accepts the pattern even as it destroys him, his philosophy's last courtesy",
+    "He means the battle formation",
+    "He is delirious from wounds not yet taken"
+   ],
+   "answer": 1,
+   "explain": "'The wheel is come full circle; I am here.' Fortune's wheel — Kent's goodnight image — completes its turn on the man who thought wit had exempted him from it.",
+   "quote": "The wheel is come full circle; I am here.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "What does Edgar's refusal to name himself at first — 'My name is lost; by treason’s tooth bare-gnawn and canker-bit' — protect?",
+   "choices": [
+    "Edgar fears Albany will arrest him",
+    "He has forgotten his name in earnest",
+    "The trial's form: the champion must be a judgement, not a brother's revenge, so Edgar fights as nobody (Cordelia's word again) and names himself only over the fallen man, where the name becomes a verdict rather than a motive",
+    "It is heraldic law"
+   ],
+   "answer": 2,
+   "explain": "'My name is lost.' The legitimate son wins his name back by first winning as no one — the disguise plot's final refinement.",
+   "quote": "The wheel is come full circle; I am here.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does Edmund confess — 'What you have charg’d me with, that have I done, and more, much more' — and attempt, dying, to do 'some good... despite of mine own nature'?",
+   "choices": [
+    "He hopes for a pardon",
+    "He wants Edgar's inheritance settled",
+    "He is performing for Albany",
+    "Because the wheel's completion educates even him: beaten by the brother he wronged, told of his father's death ('his heart burst smilingly'), Edmund spends his last minutes trying to recall the death warrant on Cordelia — the tragedy's most efficient villain dies attempting an errand of mercy, one commission too late"
+   ],
+   "answer": 3,
+   "explain": "'Some good I mean to do, despite of mine own nature.' The sentence is Edmund's only uncalculated one, and its failure by minutes is the tragedy's final timing.",
+   "quote": "The wheel is come full circle; I am here.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does the warrant arrive too late — 'he’s dead' of the captain; Cordelia already hang’d — by the width of a stage errand?",
+   "choices": [
+    "Because the play's paper war ends as it began, in delivery times: Edmund's countermand travels at the speed of a running officer, and the hanging travels faster. The tragedy's last mechanism is the same as its first — a message, a delay, a death — perfected to a margin of minutes",
+    "The captain disobeyed deliberately",
+    "Albany delayed the messenger",
+    "Edmund sent it to the wrong tent"
+   ],
+   "answer": 0,
+   "explain": "The countermand's failure is not a villain's trick but a courier's pace: the play's most banal force, distance, administers its cruelest outcome.",
+   "quote": "The wheel is come full circle; I am here.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does Lear enter with Cordelia's body — 'Howl, howl, howl, howl! O, you are men of stones'?",
+   "choices": [
+    "Lear believes the court is deaf",
+    "Because language has one register left: the howl is what remains when the king who commanded storms and curses has a grief below rhetoric — 'Had I your tongues and eyes, I’ld use them so that heaven’s vault should crack' reduces the cosmos to an audience that is not crying enough",
+    "He is calling for a surgeon",
+    "The howl is a battle cry"
+   ],
+   "answer": 1,
+   "explain": "'Howl, howl, howl, howl! O, you are men of stones.' The line's accusation — stones, the audience, the gods — includes everyone who can watch this without breaking.",
+   "quote": "O, you are men of stone.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "What does 'I know when one is dead and when one lives; she’s dead as earth' establish about Lear's lucidity at the end?",
+   "choices": [
+    "Lear has become a physician",
+    "He is testing the court",
+    "That it is total and useless: the man who could not read his daughters now reads death itself without error ('dead as earth'), and immediately afterwards bargains with a feather ('This feather stirs; she lives!') — lucidity and delusion alternate by the line, because the truth is known and cannot be afforded",
+    "He means the earth literally"
+   ],
+   "answer": 2,
+   "explain": "'She’s dead as earth. Lend me a looking glass.' The looking-glass request is a scientist's: he will test for breath on evidence, having learned — too late, at maximum cost — the play's whole method of verification.",
+   "quote": "She’s dead as earth.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does Lear fix on the feather — 'This feather stirs; she lives! If it be so, it is a chance which does redeem all sorrows'?",
+   "choices": [
+    "The feather is Cordelia's own",
+    "A doctor has promised revival",
+    "He sees her breathe clearly",
+    "Because hope, in him, is now a reflex that survives its object: the feather's stir (air, chance, his own breath) is promoted to a resurrection that would 'redeem all sorrows' — the theology is exact: one life back would balance the entire ledger, and the ledger is the love test's, still open in his hands"
+   ],
+   "answer": 3,
+   "explain": "'This feather stirs; she lives!' The line is the tragedy's cruelest because its hope is grammatical: a conditional ('if it be so') doing the work of a resurrection.",
+   "quote": "This feather stirs; she lives!",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "What does 'And my poor fool is hang’d!' conflate?",
+   "choices": [
+    "Cordelia and the Fool in one word: the fool who vanished from the play after III.VI and the daughter hanged in prison are filed together in Lear's grief — 'poor fool' was his name for both his truth-tellers, and the sentence buries them in a single grave",
+    "Lear believes the Fool was hanged that day",
+    "It is a proverb about jesters",
+    "He means Edmund"
+   ],
+   "answer": 0,
+   "explain": "'And my poor fool is hang’d! No, no, no life!' The conflation is the play's own: its two honest voices, silenced by the same regime, mourned in one breath.",
+   "quote": "And my poor fool is hang’d!",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does Lear ask 'Why should a dog, a horse, a rat have life, and thou no breath at all?'",
+   "choices": [
+    "Lear is bargaining with death",
+    "Because the injustice is now zoological: the universe's life-budget, which funds rats, has nothing for Cordelia — the question is the problem of evil stated as an inventory, and its unanswerability is the play's final position on the gods it has been petitioning for five acts",
+    "He believes animals are immortal",
+    "He is quoting the Fool"
+   ],
+   "answer": 1,
+   "explain": "'Why should a dog, a horse, a rat have life, and thou no breath at all?' The question is never answered, by anyone, in any register — the play's honesty consists in leaving it open over the body.",
+   "quote": "Why should a dog, a horse, a rat have life,",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "What do the five 'never's — 'Thou’lt come no more, never, never, never, never, never' — do that one would not?",
+   "choices": [
+    "A scribal duplication",
+    "Lear is counting his daughters and sons-in-law",
+    "They make the word fail in public: repetition drains 'never' of its meaning and refills it with duration — five nevers are not five times the negation but the sound of a mind striking the same wall until the word itself becomes the grief's metre",
+    "He is teaching Kent the word"
+   ],
+   "answer": 2,
+   "explain": "'Never, never, never, never, never!' The most famous repetition in Shakespeare is a king discovering that emphasis cannot negotiate.",
+   "quote": "Never, never, never, never, never!",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why is Lear's last request 'Pray you undo this button' — and his last words 'Look on her: look, her lips, look there, look there!'?",
+   "choices": [
+    "The button is Cordelia's dress",
+    "He is asking for air after a stroke only",
+    "He sees France arriving",
+    "Because he dies mid-delusion of mercy: the button (his own, constricting) is undone as a kindness, and the lips he dies watching are, to him, moving — the play grants him, in his final seconds, the false belief that she lives, and the audience must decide whether the error is cruelty or the only grace left in the world of the play"
+   ],
+   "answer": 3,
+   "explain": "'Pray you undo this button. Thank you, sir. Do you see this? Look on her: look, her lips, look there, look there!' He dies pointing at a life that is not there — the love test's last answer, given by the lips of the dead.",
+   "quote": "Pray you undo this button.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does Kent refuse to let Lear be recalled — 'Vex not his ghost: O, let him pass!'?",
+   "choices": [
+    "Because Kent, of all men, knows the cost of the world to Lear: to stretch him 'upon the rack of this rough world' longer would be a cruelty dressed as loyalty — the servant's last service is to let his master go, having spent the play keeping him alive against the same world's rack",
+    "Kent fears Lear will curse him again",
+    "Kent is dying himself and distracted",
+    "He believes Lear is faking"
+   ],
+   "answer": 0,
+   "explain": "'Vex not his ghost: O, let him pass! He hates him that would upon the rack of this rough world stretch him out longer.' Kent's farewell is a discharge papers signed by the only man who never left.",
+   "quote": "Vex not his ghost: O, let him pass!",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "Why does the play close with Edgar's (or Albany's) 'Speak what we feel, not what we ought to say'?",
+   "choices": [
+    "It is a stage direction to the actors",
+    "Because it is the love test's epitaph and the new regime's founding rule: the catastrophe began with speeches made to order ('which of you shall we say doth love us most'), and the survivors' first law is the abolition of the genre — feeling, not formula, is to be the currency of the repaired kingdom",
+    "It refers to Lear's funeral oration",
+    "It is Albany's abdication speech"
+   ],
+   "answer": 1,
+   "explain": "'The weight of this sad time we must obey; speak what we feel, not what we ought to say.' The tragedy's whole curriculum in one couplet, delivered over its two kings' bodies.",
+   "quote": "Speak what we feel, not what we ought to say.",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  },
+  {
+   "q": "What does 'The oldest hath borne most; we that are young shall never see so much, nor live so long' promise the survivors?",
+   "choices": [
+    "That the young will live longer in peace",
+    "That Edgar will reign for decades",
+    "Nothing consoling: the young inherit a diminished world and a shorter allowance of significance — the closing couplet refuses the consolation of renewal, pricing the catastrophe as a permanent reduction in what a human life can contain",
+    "That the story will repeat"
+   ],
+   "answer": 2,
+   "explain": "'We that are young shall never see so much, nor live so long.' The play ends not with spring but with a smaller century.",
+   "quote": "The oldest hath borne most; we that are young",
+   "anchor": "Act V, Scene III · The British Camp near Dover",
+   "part": 25
+  }
+ ]
+}

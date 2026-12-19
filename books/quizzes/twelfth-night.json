@@ -1,0 +1,1817 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A duke drowning pleasurably in music and unrequited love.",
+  "1": "A shipwrecked girl asks what country this is, and decides to disappear into a boy's shape.",
+  "2": "Sir Toby believes care is an enemy to life; Maria warns him his niece does not.",
+  "3": "Three days, and Cesario is already the Duke's closest confidant — a dangerous promotion.",
+  "4": "A veiled lady, a fool who proves her a fool, and a messenger who will not take no.",
+  "5": "Sebastian lives. Antonio, who pulled him from the sea, will follow him anywhere.",
+  "6": "A ring Viola never gave, and a conclusion she draws in terror and hope.",
+  "7": "Cakes and ale at midnight; a steward's rebuke; a letter conceived in revenge.",
+  "8": "A song of death, and a confession smuggled inside a fiction about a sister.",
+  "9": "A steward finds a letter in a garden path, and his daydreams do the rest.",
+  "10": "Feste begs by syllogism; Olivia declares herself to a boy who cannot accept her.",
+  "11": "Sir Andrew is persuaded his honour requires a challenge; Maria reports a steward transformed.",
+  "12": "Antonio, in his enemy's city, empties his purse for Sebastian once more.",
+  "13": "Yellow stockings perform before their mistress; two cowards are armed against each other.",
+  "14": "Sebastian, mistaken for Cesario, accepts a beating, a challenge — and a countess.",
+  "15": "Malvolio, in a dark room, is visited by a 'curate' who is Feste in disguise.",
+  "16": "Sebastian wonders at his fortune, and follows it to a priest.",
+  "17": "All the plots arrive at one door at once; a second Cesario walks out of the house."
+ },
+ "questions": [
+  {
+   "q": "Why does Orsino call for music and then, within lines, for it to stop?",
+   "choices": [
+    "He is in love with the sensation of loving: excess of music should surfeit his appetite and kill it, but his fancy is 'so full of shapes' that nothing settles it",
+    "He dislikes the musicians' playing",
+    "He is expecting Olivia's answer",
+    "He must attend a council meeting"
+   ],
+   "answer": 0,
+   "explain": "'If music be the food of love, play on' — and then 'Enough; no more.' The whiplash is the character: Orsino performs passion rather than feeling it steadily.",
+   "quote": "If music be the food of love, play on",
+   "anchor": "Act I, Scene I · An Apartment in the Duke’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What does Orsino's image of love as the sea — receiving everything, valuing nothing — reveal?",
+   "choices": [
+    "He is planning a sea voyage to Olivia",
+    "His love is capacity without object: like the sea it takes all impressions and reduces them all to a 'low price,' which is why Olivia's refusal cannot cure him",
+    "He fears his love will drown him literally",
+    "He compares Olivia to a mermaid"
+   ],
+   "answer": 1,
+   "explain": "'O spirit of love, how quick and fresh art thou' — the speech diagnoses the fickleness he will display at the end, transferring his love in a moment.",
+   "quote": "O spirit of love, how quick and fresh art thou",
+   "anchor": "Act I, Scene I · An Apartment in the Duke’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Orsino send Valentine to Olivia again when she has refused all suitors?",
+   "choices": [
+    "He has not heard of her vow",
+    "He hopes to frighten her with his power",
+    "Her seven years' vowed mourning for her brother gives him a role he relishes — the patient, suffering suitor — and her unavailability keeps his love safely theatrical",
+    "He wants Valentine to spy on her household"
+   ],
+   "answer": 2,
+   "explain": "A love that cannot be answered cannot be tested; Orsino's devotion feeds on the obstacle.",
+   "quote": "If music be the food of love, play on",
+   "anchor": "Act I, Scene I · An Apartment in the Duke’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What does Curio's attempt to talk of hunting tell us about the court?",
+   "choices": [
+    "The court is preparing a real hunt for wolves",
+    "Curio is Olivia's spy",
+    "Orsino hates hunting",
+    "Orsino converts even the hart into a pun on his heart — the court exists to feed the Duke's single subject"
+   ],
+   "answer": 3,
+   "explain": "Valentine's report — Olivia will water her chamber daily with tears — returns the conversation instantly to the Duke's romance with grief.",
+   "quote": "O spirit of love, how quick and fresh art thou",
+   "anchor": "Act I, Scene I · An Apartment in the Duke’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why is this scene placed before we ever see Olivia?",
+   "choices": [
+    "So we meet her first as Orsino's idea — a wonder of tears and beauty — and can measure the real, witty, impatient woman against the fantasy",
+    "Olivia does not appear in the play",
+    "The scene was written as a prologue",
+    "Orsino is describing his sister"
+   ],
+   "answer": 0,
+   "explain": "The gap between the described Olivia and the actual one is the play's first lesson in how lovers invent their beloveds.",
+   "quote": "If music be the food of love, play on",
+   "anchor": "Act I, Scene I · An Apartment in the Duke’s Palace",
+   "part": 0
+  },
+  {
+   "q": "What is dramatically ironic about Orsino's confidence that Olivia's heart will yield when she sees his worth?",
+   "choices": [
+    "Olivia is already married in secret",
+    "She will indeed fall in love during his embassy — but with his messenger, the disguised Viola, not with the Duke or his worth",
+    "Olivia plans to enter a convent that week",
+    "Olivia has never heard of Orsino"
+   ],
+   "answer": 1,
+   "explain": "The scene sets the machine: a man wooing by proxy will be undone by the proxy's excellence.",
+   "quote": "O spirit of love, how quick and fresh art thou",
+   "anchor": "Act I, Scene I · An Apartment in the Duke’s Palace",
+   "part": 0
+  },
+  {
+   "q": "Why does Viola decide to serve Orsino disguised as a boy?",
+   "choices": [
+    "She wants to spy on Olivia for money",
+    "She hopes to find her brother in the army",
+    "Alone, drowned-brothered and penniless in a strange country, she cannot present herself as an unprotected gentlewoman; a eunuch's or page's disguise buys her safety and a place",
+    "She has always preferred men's clothes"
+   ],
+   "answer": 2,
+   "explain": "'What country, friends, is this?' — 'This is Illyria, lady.' Her improvisation begins from total loss.",
+   "quote": "This is Illyria, lady",
+   "anchor": "Act I, Scene II · The sea-coast",
+   "part": 1
+  },
+  {
+   "q": "Why does Viola first ask to serve Olivia, and accept Orsino instead?",
+   "choices": [
+    "Olivia's house is too far inland",
+    "The Captain refuses to introduce her",
+    "She changes her mind on hearing Orsino is handsome",
+    "Olivia, in mourning, admits no one — the Captain explains her seclusion — so Viola takes the accessible court, little knowing it will make her the go-between of the man she will love"
+   ],
+   "answer": 3,
+   "explain": "The blocked first choice is the plot's hinge: had Olivia received her, there would be no Cesario.",
+   "quote": "This is Illyria, lady",
+   "anchor": "Act I, Scene II · The sea-coast",
+   "part": 1
+  },
+  {
+   "q": "What hope does the Captain give Viola about Sebastian?",
+   "choices": [
+    "That her brother may have survived — he saw him bind himself to a strong mast and ride the waves like Arion on the dolphin's back",
+    "That Sebastian is certainly dead and buried",
+    "That Sebastian has been taken by pirates to Orsino",
+    "That Sebastian is already in Olivia's service"
+   ],
+   "answer": 0,
+   "explain": "'Perchance he is not drown’d. What think you, sailors?' Viola builds her patience on a perchance.",
+   "quote": "Perchance he is not drown’d. What think you, sailors?",
+   "anchor": "Act I, Scene II · The sea-coast",
+   "part": 1
+  },
+  {
+   "q": "Why does Viola pay the Captain well and ask him to keep her secret?",
+   "choices": [
+    "He is her brother's creditor",
+    "Her plan depends on concealment; his local knowledge and silence are the first assets her disguise requires",
+    "She fears he is a pirate",
+    "He must buy her boy's clothing in secret as well"
+   ],
+   "answer": 1,
+   "explain": "The transaction establishes the play's economy of secrets: everyone in Illyria will soon be paying someone to keep or reveal one.",
+   "quote": "Perchance he is not drown’d. What think you, sailors?",
+   "anchor": "Act I, Scene II · The sea-coast",
+   "part": 1
+  },
+  {
+   "q": "What does Viola's 'I am not what I am' — her motto in embryo — already mean here?",
+   "choices": [
+    "She has forgotten her own name",
+    "She believes she is dreaming",
+    "She will present a self that is a performance; the line she later speaks to Olivia is the disguise's philosophy in four words",
+    "She is quoting the Captain"
+   ],
+   "answer": 2,
+   "explain": "Even before the disguise is worn, Viola understands identity as something played — the sanest character in Illyria is its most deliberate actor.",
+   "quote": "What country, friends, is this?",
+   "anchor": "Act I, Scene II · The sea-coast",
+   "part": 1
+  },
+  {
+   "q": "Why does the scene end with Viola hoping 'Time' will untangle her knot?",
+   "choices": [
+    "She expects a letter from Sebastian",
+    "She plans to reveal herself at the Duke's wedding",
+    "She trusts the Captain to arrange everything",
+    "She recognises her situation exceeds her planning: 'O Time, thou must untangle this, not I; it is too hard a knot for me to untie' — patience becomes her strategy"
+   ],
+   "answer": 3,
+   "explain": "The knot metaphor governs the play: disguise ties it, time — and a twin — will loosen it.",
+   "quote": "What country, friends, is this?",
+   "anchor": "Act I, Scene II · The sea-coast",
+   "part": 1
+  },
+  {
+   "q": "Why does Maria warn Sir Toby about his drinking and late hours?",
+   "choices": [
+    "Olivia has complained of his disorder and his company; Maria, who loves him, is trying to save him from expulsion before he ruins himself",
+    "Olivia has already dismissed him",
+    "Maria wants his rooms for herself",
+    "Sir Andrew has complained to Olivia"
+   ],
+   "answer": 0,
+   "explain": "'What a plague means my niece to take the death of her brother thus?' is Toby's answer — he reads mourning itself as the disorder.",
+   "quote": "What a plague means my niece to take the death of her brother thus?",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "What is Sir Toby's philosophy, in his own phrase?",
+   "choices": [
+    "That money should never be spent",
+    "'Care's an enemy to life' — grief and restraint are the diseases; cakes, ale and the small hours are the cure",
+    "That mourning should last seven years",
+    "That Olivia should marry Sir Andrew"
+   ],
+   "answer": 1,
+   "explain": "'I am sure care’s an enemy to life' — the creed of the play's chief reveller, and the direct opposite of Olivia's vow.",
+   "quote": "I am sure care’s an enemy to life",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "Why has Sir Toby brought Sir Andrew Aguecheek to the house?",
+   "choices": [
+    "Andrew is Olivia's cousin and heir",
+    "Andrew is a fencing master Toby admires",
+    "As a suitor for Olivia — and, less nobly, as a milch-cow: Andrew's three thousand ducats a year fund Toby's drinking, and the hopeless suit keeps him in Illyria",
+    "Andrew has come to buy Olivia's estate"
+   ],
+   "answer": 2,
+   "explain": "Toby's matchmaking and Toby's parasitism are the same project; Andrew's delusion pays for both.",
+   "quote": "I am sure care’s an enemy to life",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "Why does Sir Andrew's catalogue of his own accomplishments — dancing, fencing, bear-baiting talk — make him comic?",
+   "choices": [
+    "He is secretly the best dancer in Illyria",
+    "Maria is jealous of his talents",
+    "He is quoting Olivia's compliments",
+    "He lists accomplishments he conspicuously lacks, in language he half understands; his confidence is a performance no one onstage believes but himself"
+   ],
+   "answer": 3,
+   "explain": "Andrew's 'I was adored once too' is the saddest joke in the scene: the gull's golden age is as imaginary as his gifts.",
+   "quote": "I am sure care’s an enemy to life",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "What does Maria's description of Andrew — a fool, a brawler, a coward kept rich — set up?",
+   "choices": [
+    "The gulling plot's raw material: a man this vain and this stupid can be made to challenge a boy to a duel and believe a steward aspires to marry his mistress",
+    "Andrew's later heroism",
+    "Andrew's secret wisdom",
+    "Andrew's claim to the throne"
+   ],
+   "answer": 0,
+   "explain": "Maria's wit is diagnostic — she reads Andrew exactly, which is why her forged letter will read Malvolio exactly too.",
+   "quote": "What a plague means my niece to take the death of her brother thus?",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "Why does Sir Toby refuse to 'confine himself no finer than he is'?",
+   "choices": [
+    "He cannot afford finer clothes",
+    "Maria's word 'confine' (keep within bounds) he twists into dress and deportment: he will not be bounded in either — the pun is a declaration of war on the household's order",
+    "Olivia has ordered him to dress plainly",
+    "He is preparing for a journey"
+   ],
+   "answer": 1,
+   "explain": "'Confine? I’ll confine myself no finer than I am' — Toby answers discipline with wordplay, his lifelong method.",
+   "quote": "Confine? I’ll confine myself no finer than I am. These clothes are good",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "Why does the scene introduce Malvolio first through others' complaints?",
+   "choices": [
+    "Malvolio never appears in person",
+    "The actors playing Toby disliked him",
+    "So we meet the steward as the household experiences him — a killjoy whose 'kind of puritan' restraint offends Toby's creed — before we can judge him for ourselves",
+    "Maria is inventing Malvolio entirely"
+   ],
+   "answer": 2,
+   "explain": "The bias is deliberate: the play first shows us Malvolio through his enemies' eyes, and the letter plot will exploit our having laughed along.",
+   "quote": "What a plague means my niece to take the death of her brother thus?",
+   "anchor": "Act I, Scene III · A Room in Olivia’s House",
+   "part": 2
+  },
+  {
+   "q": "Why is Viola's rapid advancement at court a problem for her?",
+   "choices": [
+    "Orsino suspects her disguise already",
+    "The other courtiers plot against her",
+    "She cannot read the Duke's letters",
+    "Orsino trusts 'Cesario' completely and makes the youth his envoy to Olivia — Viola must woo another woman for the man she herself has fallen for"
+   ],
+   "answer": 3,
+   "explain": "'If the duke continue these favours towards you, Cesario, you are like to be much advanced' — Valentine's observation is the trap closing.",
+   "quote": "If the duke continue these favours towards you, Cesario, you are like",
+   "anchor": "Act I, Scene IV · A Room in the Duke’s Palace",
+   "part": 3
+  },
+  {
+   "q": "What does Orsino praise in Cesario's appearance?",
+   "choices": [
+    "A youth whose voice and features are still womanlike — 'thy small pipe is as the maiden's organ' — the Duke is describing, without knowing it, a woman",
+    "Cesario's skill at fencing",
+    "Cesario's knowledge of music theory",
+    "Cesario's resemblance to Olivia"
+   ],
+   "answer": 0,
+   "explain": "'Is as the maiden’s organ, shrill and sound' — Orsino's attraction to his page is the play's open secret, spoken by the Duke himself.",
+   "quote": "Is as the maiden’s organ, shrill and sound,",
+   "anchor": "Act I, Scene IV · A Room in the Duke’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Orsino insist Cesario will succeed with Olivia where older envoys failed?",
+   "choices": [
+    "Cesario has a letter from the Pope",
+    "A beautiful youth, he thinks, will be admitted where men were barred — 'she will attend it better in thy youth' — youth being, to Orsino, a kind of innocence Olivia cannot refuse",
+    "Cesario is Olivia's distant cousin",
+    "Olivia has asked for a young messenger"
+   ],
+   "answer": 1,
+   "explain": "The reasoning is sound and catastrophic: Olivia will attend to Cesario far better than Orsino hopes, and for the wrong reason.",
+   "quote": "If the duke continue these favours towards you, Cesario, you are like",
+   "anchor": "Act I, Scene IV · A Room in the Duke’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Viola's aside — 'Whoe'er I woo, myself would be his wife' — change the scene's temperature?",
+   "choices": [
+    "She is joking about her disguise",
+    "She plans to marry Orsino's steward",
+    "It is the first confession of her love for Orsino, spoken to no one; from here her embassy is a wound she must inflict on herself",
+    "She has fallen for Valentine"
+   ],
+   "answer": 2,
+   "explain": "The aside converts a comedy of disguise into a study of self-sacrifice: she will woo excellently, against her own interest.",
+   "quote": "Is as the maiden’s organ, shrill and sound,",
+   "anchor": "Act I, Scene IV · A Room in the Duke’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Orsino give Cesario his jewel for Olivia?",
+   "choices": [
+    "As payment for Cesario's service",
+    "As a bribe for Olivia's steward",
+    "As a pledge Cesario must return",
+    "As a token to accompany the message — the Duke's love travels by gifts and intermediaries because it has never travelled in person"
+   ],
+   "answer": 3,
+   "explain": "Objects circulate in this play — jewels, rings — carrying meanings their senders did not intend; the ring Olivia returns will start the next confusion.",
+   "quote": "If the duke continue these favours towards you, Cesario, you are like",
+   "anchor": "Act I, Scene IV · A Room in the Duke’s Palace",
+   "part": 3
+  },
+  {
+   "q": "What does the scene's brevity tell us about Viola's position?",
+   "choices": [
+    "Three days have passed offstage and she is already indispensable; the play wastes no time because her danger — intimacy with a man who must not know her — compounds daily",
+    "The scene was cut in performance",
+    "Viola has bribed the courtiers",
+    "Orsino promotes all pages quickly"
+   ],
+   "answer": 0,
+   "explain": "'Yet you are not here an hour' in service, Valentine marvels in effect — the speed of the favour is the measure of the attraction Orsino will not name.",
+   "quote": "Is as the maiden’s organ, shrill and sound,",
+   "anchor": "Act I, Scene IV · A Room in the Duke’s Palace",
+   "part": 3
+  },
+  {
+   "q": "Why does Feste prove Olivia a fool for mourning her brother?",
+   "choices": [
+    "He believes her brother is alive",
+    "If she believes his soul is in heaven, grieving as for a loss is folly — the fool's logic turns her seven years' sorrow into a syllogism she cannot answer",
+    "He is paid by Sir Toby to mock her",
+    "He wants her to dismiss Malvolio"
+   ],
+   "answer": 1,
+   "explain": "Olivia's delight in the proof — 'there is no slander in an allowed fool' — shows the real woman escaping her performed mourning.",
+   "quote": "no slander in an allowed fool",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why does Olivia keep Feste despite his long absence and impudence?",
+   "choices": [
+    "He is her distant relative",
+    "Malvolio has forbidden his dismissal",
+    "His wit is the household's medicine; she protects the fool who tells her truths no one else may speak",
+    "He is the only musician available"
+   ],
+   "answer": 2,
+   "explain": "The 'allowed fool' licence is Olivia's gift to honesty — the same household that shelters Toby's revels shelters Feste's candour.",
+   "quote": "no slander in an allowed fool",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "What does Malvolio's description of Cesario at the gate reveal about him?",
+   "choices": [
+    "He is secretly in love with Cesario",
+    "He fears Cesario is a spy for Toby",
+    "He cannot see the gate from his post",
+    "Contempt in every phrase — 'not yet old enough for a man, nor young enough for a boy' — the steward's precision is all sneer; he has read the visitor exactly and despises him anyway"
+   ],
+   "answer": 3,
+   "explain": "Malvolio's accuracy is his tragedy: he describes Viola's in-between state perfectly and learns nothing from it.",
+   "quote": "Madam, there is at the gate a young gentleman much desires to speak",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why does Olivia agree to receive Cesario after refusing the message's terms?",
+   "choices": [
+    "Curiosity and the messenger's insistence: Cesario will deliver the speech to her alone or not at all, and Malvolio's description has intrigued her",
+    "Orsino has threatened war",
+    "The Captain has bribed Malvolio",
+    "She hopes Cesario brings news of her brother"
+   ],
+   "answer": 0,
+   "explain": "She veils herself and dismisses the household — the interview is staged as an audience and becomes a courtship in reverse.",
+   "quote": "Madam, there is at the gate a young gentleman much desires to speak",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why does Viola's set speech for Orsino fail, and her improvisation succeed?",
+   "choices": [
+    "Olivia dislikes poetry on principle",
+    "The memorised praise ('most excellent accomplish'd lady') is a text; Olivia, bored by texts, engages only when Viola speaks from herself — 'I am not what I am' — and the real conversation ignites",
+    "Viola forgets the speech entirely",
+    "Malvolio interrupts the speech"
+   ],
+   "answer": 1,
+   "explain": "The scene's lesson is the play's: scripts fail, persons succeed — Olivia falls for the speaker, not the message.",
+   "quote": "Madam, there is at the gate a young gentleman much desires to speak",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "What does Olivia's question 'What is your parentage?' expose?",
+   "choices": [
+    "She suspects Cesario is a thief",
+    "She is testing his memory",
+    "She is already evaluating Cesario as a suitor, not an envoy: birth, fortune and person are a marriage interview's questions, asked of a supposed servant",
+    "She wants to hire him herself"
+   ],
+   "answer": 2,
+   "explain": "'Above my fortunes, yet am I better than my fortunes' is Viola's answer in substance — the riddle of a gentlewoman in service, which Olivia hears as promise.",
+   "quote": "What is your parentage?",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why does Olivia send the ring after Cesario with a fabricated excuse?",
+   "choices": [
+    "The ring is genuinely Orsino's and must go back",
+    "Malvolio advises the errand",
+    "She wants to pay Cesario for the visit",
+    "She needs a reason to summon him back: the pretence that Orsino's ring must be returned gives her pursuit the cover of business"
+   ],
+   "answer": 3,
+   "explain": "Her soliloquy confesses the truth — 'I do not know what I do' in effect — the ring is desire inventing an errand.",
+   "quote": "What is your parentage?",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "What does Olivia's closing soliloquy admit about her mourning vow?",
+   "choices": [
+    "That it is already broken from within: 'Methinks I feel this youth's perfections with an invisible and subtle stealth to creep in at mine eyes' — love has entered by the very organ of her grief",
+    "She never intended to keep the vow",
+    "She believes Cesario is her brother returned",
+    "She plans to blame Malvolio"
+   ],
+   "answer": 0,
+   "explain": "The seven years lasted a scene and a half once the right person knocked; the play is merciless about performed sorrow.",
+   "quote": "What is your parentage?",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why does Malvolio run after Cesario with the ring, in Olivia's design?",
+   "choices": [
+    "Malvolio volunteers out of kindness",
+    "The steward is the perfect courier for a love-token disguised as a rebuke — his officiousness makes the errand look official",
+    "Olivia wants Malvolio humiliated by the errand",
+    "Cesario demanded the ring"
+   ],
+   "answer": 1,
+   "explain": "Olivia's own order — 'Run after that same peevish messenger' — makes her steward the unwilling courier of her desire.",
+   "quote": "Run after that same peevish messenger",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why is Olivia's veil significant in this scene?",
+   "choices": [
+    "The veil is a religious requirement",
+    "She is hiding a facial injury",
+    "She receives the embassy veiled, as a mourner; she unveils at Cesario's request — 'draw the curtain and show you the picture' — and the face she reveals becomes the plot's new centre",
+    "Malvolio ordered her to wear it"
+   ],
+   "answer": 2,
+   "explain": "Unveiling for the messenger while refusing the master is the scene's whole irony in one gesture.",
+   "quote": "are now out of your text: but we will draw the curtain and show you the",
+   "anchor": "Act I, Scene V · A Room in Olivia’s House",
+   "part": 4
+  },
+  {
+   "q": "Why does Antonio insist on following Sebastian despite Sebastian's refusal?",
+   "choices": [
+    "Sebastian owes him money",
+    "Antonio is fleeing a debt in his own country",
+    "Antonio wants to spy on Orsino",
+    "He has saved Sebastian's life and, in three months' friendship compressed into days, loves him too much to be left — his enemies in Orsino's court make the journey dangerous, which Sebastian knows"
+   ],
+   "answer": 3,
+   "explain": "His closing couplet is a vow, not a plan: danger shall seem sport where Sebastian is concerned.",
+   "quote": "But come what may, I do adore thee so,",
+   "anchor": "Act II, Scene I · The sea-coast",
+   "part": 5
+  },
+  {
+   "q": "What has Sebastian resolved to do when he reaches Orsino's court?",
+   "choices": [
+    "Present himself as a servant seeking employment — the same solution, in ignorance, that his twin sister has already taken",
+    "Marry Olivia, whose fame he has heard",
+    "Challenge Orsino for his father's death",
+    "Become a sailor on the Captain's ship"
+   ],
+   "answer": 0,
+   "explain": "The twins converge on the same household by the same device; the play's symmetry is set ticking.",
+   "quote": "I am bound to the Count Orsino’s court",
+   "anchor": "Act II, Scene I · The sea-coast",
+   "part": 5
+  },
+  {
+   "q": "Why does Sebastian call himself 'Roderigo' to Antonio?",
+   "choices": [
+    "Antonio misheard his name at sea",
+    "He has concealed his true name and birth in his grief — even his rescuer knows him by an alias, which will matter when names are sorted out",
+    "Sebastian is wanted for a crime",
+    "Sebastian has forgotten his name"
+   ],
+   "answer": 1,
+   "explain": "The alias is grief's disguise, matching Viola's: both twins enter Illyria renamed.",
+   "quote": "my name is Sebastian, which I called Roderigo",
+   "anchor": "Act II, Scene I · The sea-coast",
+   "part": 5
+  },
+  {
+   "q": "Why does Sebastian believe Viola is dead?",
+   "choices": [
+    "The Captain told him so for money",
+    "Olivia has reported her death",
+    "He saw her, as he thinks, lost in the wreck; his mourning mirrors hers exactly — each twin grieves a living sibling",
+    "He found her clothes on the shore"
+   ],
+   "answer": 2,
+   "explain": "The symmetry of false grief is the play's engine: two mourners, both wrong, walking toward each other.",
+   "quote": "my name is Sebastian, which I called Roderigo",
+   "anchor": "Act II, Scene I · The sea-coast",
+   "part": 5
+  },
+  {
+   "q": "Why does Sebastian refuse Antonio's company, in his own words?",
+   "choices": [
+    "Because he suspects Antonio of piracy",
+    "Because he is ashamed of his poverty",
+    "Because Antonio snores too loudly",
+    "Because 'the malignancy of my fate might perhaps distemper yours' — he will not repay rescue by dragging his rescuer into his ill luck"
+   ],
+   "answer": 3,
+   "explain": "The refusal is love in Sebastian's dialect, as Antonio's insistence is love in his; neither persuades the other, and both are right about the danger.",
+   "quote": "the malignancy of my fate might perhaps distemper yours",
+   "anchor": "Act II, Scene I · The sea-coast",
+   "part": 5
+  },
+  {
+   "q": "Why is this short scene placed between the ring's delivery and the revels?",
+   "choices": [
+    "It assures the audience the resolution exists — Sebastian is alive and approaching — so the coming errors can be enjoyed as errors, not feared as tragedies",
+    "To give the actors a costume change",
+    "To introduce a new villain",
+    "To explain Illyrian law"
+   ],
+   "answer": 0,
+   "explain": "Comedy's contract: we are told the knot has a loose end before it is pulled tight.",
+   "quote": "But come what may, I do adore thee so,",
+   "anchor": "Act II, Scene I · The sea-coast",
+   "part": 5
+  },
+  {
+   "q": "Why does Viola instantly understand the ring's meaning?",
+   "choices": [
+    "Malvolio explains it in a letter",
+    "She gave no ring; Olivia invented the errand — therefore Olivia is in love with 'Cesario,' and Viola, who loves Orsino, sees the whole impossible geometry at once",
+    "She recognises the ring as her brother's",
+    "She had planned the ring trick herself"
+   ],
+   "answer": 1,
+   "explain": "'She sent no ring to me' — wait, the line is Malvolio's errand completed; Viola's soliloquy begins 'I left no ring with her: what means this lady?'",
+   "quote": "My master loves her dearly",
+   "anchor": "Act II, Scene II · A street",
+   "part": 6
+  },
+  {
+   "q": "What does Viola mean by calling disguise 'a wickedness wherein the pregnant enemy does much'?",
+   "choices": [
+    "She believes Olivia is a witch",
+    "She regrets stealing the ring",
+    "Her innocent device has become an instrument of harm — Olivia loves a woman, Orsino loves a fiction, and she loves hopelessly; the devil, she fears, works through such seemings",
+    "She thinks Malvolio cursed her"
+   ],
+   "answer": 2,
+   "explain": "The soliloquy is the disguise plot's conscience: Viola audits her own device and finds it morally expensive.",
+   "quote": "My master loves her dearly",
+   "anchor": "Act II, Scene II · A street",
+   "part": 6
+  },
+  {
+   "q": "Why does Viola pity Olivia as much as herself?",
+   "choices": [
+    "Olivia is poor and ill",
+    "Olivia has lost her ring's value",
+    "Olivia will be punished by Malvolio",
+    "Olivia's love is as hopeless as her own — 'she loves me, sure' in Malvolio's phrase belongs to the scene before; Viola's version is compassion: Olivia has fallen for a 'master' who does not exist"
+   ],
+   "answer": 3,
+   "explain": "'Poor lady, she were better love a dream' — Viola's pity is exact: Olivia's beloved is a dream wearing her own face.",
+   "quote": "She loves me, sure",
+   "anchor": "Act II, Scene II · A street",
+   "part": 6
+  },
+  {
+   "q": "Why can Viola not simply reveal herself and end the confusion?",
+   "choices": [
+    "Revelation would destroy her safety, her service, and Olivia's honour, and would not give Orsino to her anyway; the knot, as she said, is for Time to untie",
+    "She has sworn an oath to the Captain",
+    "Orsino has forbidden it",
+    "She has lost her woman's clothes"
+   ],
+   "answer": 0,
+   "explain": "'O Time, thou must untangle this' returns as the scene's close — patience is not passivity but the only available action.",
+   "quote": "She loves me, sure",
+   "anchor": "Act II, Scene II · A street",
+   "part": 6
+  },
+  {
+   "q": "What does Malvolio's rudeness in delivering the ring add?",
+   "choices": [
+    "He is jealous of Cesario",
+    "He throws the token down as an insult — 'she returns this ring to you' — the steward's contempt unwittingly delivering love's first earnest in the play",
+    "He hopes Cesario will challenge him",
+    "He has been instructed to be rude"
+   ],
+   "answer": 1,
+   "explain": "The ring passes through the play's most unwilling hands; Malvolio will soon be handling a letter he is far too willing to believe.",
+   "quote": "My master loves her dearly",
+   "anchor": "Act II, Scene II · A street",
+   "part": 6
+  },
+  {
+   "q": "Why is Viola's soliloquy structured as a chain of deductions?",
+   "choices": [
+    "She is writing a letter to Olivia",
+    "She is rehearsing a speech for Orsino",
+    "Because Viola is the play's reasoner: ring, therefore love; love, therefore error; error, therefore pity — her mind is the clearest in Illyria and it cannot save her",
+    "She is copying Malvolio's manner"
+   ],
+   "answer": 2,
+   "explain": "The scene is nearly all soliloquy — thought itself, staged, in a play where everyone else acts on impulse.",
+   "quote": "She loves me, sure",
+   "anchor": "Act II, Scene II · A street",
+   "part": 6
+  },
+  {
+   "q": "Why does Sir Toby answer Malvolio with 'cakes and ale'?",
+   "choices": [
+    "Toby is offering Malvolio a bribe",
+    "Toby wants Malvolio to join the singing",
+    "Toby is quoting Olivia's orders",
+    "Malvolio has rebuked the midnight revellers for making an alehouse of Olivia's house; Toby's retort — virtue will not abolish cakes and ale — is his creed defending itself"
+   ],
+   "answer": 3,
+   "explain": "'Dost thou think, because thou art virtuous, there shall be no more cakes and ale?' The play's most quoted defence of revelry is aimed at its most quoted killjoy.",
+   "quote": "Dost thou think, because thou art virtuous, there shall be no more cakes and ale?",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Malvolio's rebuke sting more than a servant's should?",
+   "choices": [
+    "Because he is right about the noise and wrong about everything else — his rebuke includes a sneer at Sir Andrew ('my lady's a Cataian' company) and a threat to report, delivered with a steward's borrowed authority",
+    "He carries a weapon",
+    "He has already locked the wine cellar",
+    "Olivia has authorised the rebuke in writing"
+   ],
+   "answer": 0,
+   "explain": "The revellers' resentment is real even though their cause is bad — the letter plot feeds on a genuine grievance executed cruelly.",
+   "quote": "My lady’s a Cataian, we are politicians, Malvolio’s a Peg-a-Ramsey, and",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "What does Maria promise the revellers as revenge?",
+   "choices": [
+    "To lock Malvolio in the cellar",
+    "A letter in Olivia's hand and style, dropping hints of love, which Malvolio's self-love will decode as addressed to himself — she knows his character is the trap's spring",
+    "To tell Olivia of his rudeness",
+    "To forge Olivia's orders dismissing him"
+   ],
+   "answer": 1,
+   "explain": "'The best persuaded of himself' — Maria's diagnosis is that Malvolio's ambition will do all the work; she merely supplies the text.",
+   "quote": "My lady’s a Cataian, we are politicians, Malvolio’s a Peg-a-Ramsey, and",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Maria say Malvolio is 'the best persuaded of himself' she ever saw?",
+   "choices": [
+    "He is the handsomest man in the house",
+    "He keeps a diary of compliments",
+    "His self-regard is total: he already rehearses being Count Malvolio in daydreams, so a forged hint will meet a mind prepared to believe it",
+    "Olivia genuinely favours him"
+   ],
+   "answer": 2,
+   "explain": "The gullibility is not stupidity but appetite — Malvolio will believe the letter because he has been writing it himself for years.",
+   "quote": "My lady’s a Cataian, we are politicians, Malvolio’s a Peg-a-Ramsey, and",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Sir Andrew agree to stay another month for the plot?",
+   "choices": [
+    "Andrew hopes Olivia will relent",
+    "Andrew fears the roads in winter",
+    "Andrew wants to learn the steward's trade",
+    "The letter promises him entertainment at Malvolio's expense — Andrew's suit is hopeless, but the sport is not; Toby keeps his milch-cow by amusing him"
+   ],
+   "answer": 3,
+   "explain": "'I will stay one month more' — Andrew's decisions are always purchases of amusement with other men's money and his own dignity.",
+   "quote": "Dost thou think, because thou art virtuous, there shall be no more cakes and ale?",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "What does the song 'O mistress mine' contribute between the brawling?",
+   "choices": [
+    "Feste's lyric — youth's a stuff will not endure, take love while it lasts — is the revels' philosophy sung sweetly, the carpe diem beneath the noise",
+    "It is a signal for Maria to enter",
+    "It mocks Olivia's mourning directly",
+    "It was written by Orsino"
+   ],
+   "answer": 0,
+   "explain": "'Present mirth hath present laughter' — the song argues the scene's case better than Toby's shouting does.",
+   "quote": "Dost thou think, because thou art virtuous, there shall be no more cakes and ale?",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Olivia's household contain both Toby's revels and Malvolio's discipline?",
+   "choices": [
+    "Olivia secretly encourages both",
+    "Because the mistress is absent into mourning: with Olivia withdrawn, the house's two principles — pleasure and order — fight unchecked, and the letter is their war's escalation",
+    "The house is two separate establishments",
+    "Malvolio is not really a servant"
+   ],
+   "answer": 1,
+   "explain": "The subplot is a household without a head; Olivia's return to life in Act V will judge both parties.",
+   "quote": "My lady’s a Cataian, we are politicians, Malvolio’s a Peg-a-Ramsey, and",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "Why is Maria's part in the plot essential to its success?",
+   "choices": [
+    "She is Olivia's confidante and knows her secrets",
+    "She has stolen Olivia's seal before",
+    "Only she can imitate Olivia's hand — 'on a forgotten matter we can hardly make distinction of our hands' — forgery requires a woman's literacy the knights lack",
+    "Malvolio trusts Maria personally"
+   ],
+   "answer": 2,
+   "explain": "The plot's author is the waiting-gentlewoman: Illyria's cleverest revenge is written by its least powerful resident.",
+   "quote": "Dost thou think, because thou art virtuous, there shall be no more cakes and ale?",
+   "anchor": "Act II, Scene III · A Room in Olivia’s House",
+   "part": 7
+  },
+  {
+   "q": "Why does Orsino ask for the old song of a lover who died for love?",
+   "choices": [
+    "He wants his passion fed with its own image: 'Come away, come away, death' is lovesickness aestheticised — suffering as a delicacy",
+    "He is mourning a real friend",
+    "He plans to send the song to Olivia",
+    "He wants to test Feste's memory"
+   ],
+   "answer": 0,
+   "explain": "The song's lover dies picturesquely and is laid in cypress; Orsino savours a death he has no intention of risking.",
+   "quote": "Come away, come away, death",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "Why does Viola's story of 'my sister' matter so much?",
+   "choices": [
+    "She is describing Sebastian's wife",
+    "It is her own heart, told in the third person: a sister who never told her love but let concealment feed on her cheek — Viola confesses everything while revealing nothing",
+    "She invented the sister to amuse Orsino",
+    "She is quoting the song's story"
+   ],
+   "answer": 1,
+   "explain": "'She sat like patience on a monument, smiling at grief' — the fiction is the truest speech Viola makes in the play.",
+   "quote": "Come away, come away, death",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "What does Orsino's doctrine — that women's hearts cannot sustain love as men's do — provoke?",
+   "choices": [
+    "Viola agrees completely and changes the subject",
+    "Viola challenges him to a duel",
+    "Viola's quiet demolition: women may lack his 'retention' in show, but 'we men may say more, swear more' while their wills are 'as fix'd' — the disguised woman corrects the philosophy of love to its author's face",
+    "Viola leaves the court in anger"
+   ],
+   "answer": 2,
+   "explain": "'Let still the woman take an elder than herself' is Orsino's rule; Viola's answer is experience disguised as agreement.",
+   "quote": "Let still the woman take",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "Why does Orsino advise that a wife should be younger than her husband?",
+   "choices": [
+    "Because Illyrian law requires it",
+    "Because Olivia is older than he is",
+    "Because Cesario suggested it",
+    "So that her beauty and affection will not outlast or outgrow his dominion — love, in his theory, must 'bend' to the husband's sway and keep its rank"
+   ],
+   "answer": 3,
+   "explain": "'An elder than herself' inverts his rule for wives — the speech exposes how much of Orsino's love is government.",
+   "quote": "An elder than herself",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "Why does Viola say her father had a daughter who loved a man — and stop there?",
+   "choices": [
+    "She is testing whether confession-by-proxy can move him; his response — asking whether that is all her history — tells her he hears a story, not a declaration",
+    "She fears Sebastian will enter",
+    "She forgets the rest of the story",
+    "She is interrupted by Feste's song"
+   ],
+   "answer": 0,
+   "explain": "The near-confession is the scene's ache: everything is said and nothing is heard, because the hearer cannot imagine the speaker.",
+   "quote": "And in sad cypress let me be laid",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "What does Feste's parting observation — that pleasure will be paid with 'a good cloying' in time — add?",
+   "choices": [
+    "He is asking for his fee",
+    "The fool's chorus: every appetite in the scene, the Duke's for grief and Viola's for the Duke, carries its price folded inside it",
+    "He is warning of a plot against Orsino",
+    "He dislikes the song he sang"
+   ],
+   "answer": 1,
+   "explain": "Feste prices the scene's emotions as he leaves — the licensed truth-teller's exit line.",
+   "quote": "And in sad cypress let me be laid",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "Why does Orsino send Cesario to Olivia yet again at the scene's end?",
+   "choices": [
+    "Olivia has finally invited him",
+    "He wants Cesario out of the room",
+    "Because the interview has refreshed his appetite: talking of love with his page is his love's real sustenance, and the embassy is its excuse to continue",
+    "He has promised Olivia an answer by night"
+   ],
+   "answer": 2,
+   "explain": "'Unfold the passion of my love' — the instruction sends Viola back to wound herself, which is the scene's design repeating.",
+   "quote": "Let still the woman take",
+   "anchor": "Act II, Scene IV · A Room in the Duke’s Palace",
+   "part": 8
+  },
+  {
+   "q": "Why do the conspirators hide in the box-tree to watch Malvolio find the letter?",
+   "choices": [
+    "They fear Malvolio will accuse them if seen",
+    "They are waiting to steal the letter back",
+    "Olivia has ordered them to spy",
+    "The entertainment is his reading: they want to see ambition decode the forgery in real time — 'I could marry this wench for this device' is Toby's anticipation of the sport"
+   ],
+   "answer": 3,
+   "explain": "The hiding makes the audience complicit: we watch a man read his own destruction as a love letter, from behind the same hedge.",
+   "quote": "To be Count Malvolio.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "Why does Malvolio's opening soliloquy — rehearsing 'Count Malvolio' — matter more than the letter?",
+   "choices": [
+    "It proves Maria's diagnosis: the fantasy exists before the evidence; the letter merely licences a daydream he has been performing in private for years",
+    "He has received similar letters before",
+    "He is practising a speech for Olivia",
+    "He suspects a trick and plays along"
+   ],
+   "answer": 0,
+   "explain": "'To be Count Malvolio!' — the soliloquy is the trap's true bait, and Malvolio brought it himself.",
+   "quote": "To be Count Malvolio.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "What does 'M.O.A.I. doth sway my life' do to Malvolio's reasoning?",
+   "choices": [
+    "The letters are Olivia's family motto",
+    "The initials fit his name with effort — 'Malvolio' contains them all, though not in order — and the effort itself convinces him: a puzzle solved feels like a destiny confirmed",
+    "The letters spell his mother's name",
+    "He cannot read them and guesses"
+   ],
+   "answer": 1,
+   "explain": "'M.O.A.I. doth sway my life' — he worries the letters until they confess what he wants, a parody of all interpretation in the play.",
+   "quote": "M.O.A.I. doth sway my life.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "Why does the letter instruct him to wear yellow stockings, cross-gartered, and smile constantly?",
+   "choices": [
+    "Those are the fashions of Orsino's court",
+    "Olivia secretly loves yellow",
+    "Because Olivia (as Maria knows) detests yellow, abhors cross-gartering, and is in mourning: every instruction is calibrated to make him ridiculous and offensive at once",
+    "Maria wants him to look his best"
+   ],
+   "answer": 2,
+   "explain": "The cruelty is bespoke: the letter weaponises his obedience against his mistress's known tastes.",
+   "quote": "M.O.A.I. doth sway my life.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "What does Malvolio mean by resolving to be 'proud, and read politic authors, and baffle Sir Toby'?",
+   "choices": [
+    "He plans to study law in earnest",
+    "He wants to impress Olivia with learning",
+    "He hopes to leave Olivia's service",
+    "The fantasy is not love but dominion: marriage to Olivia is imagined as the power to humble his tormentors and be feared in the household"
+   ],
+   "answer": 3,
+   "explain": "The letter's promise that works on him is not a lady's heart but a steward's revenge — ambition wearing love's clothes.",
+   "quote": "To be Count Malvolio.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "Why does Toby cry 'My lady’s a Cataian' — no; why does Toby say he could marry Maria for this device?",
+   "choices": [
+    "Her forgery has exceeded his hopes: the scene in the garden is better sport than the suit for Olivia ever promised him",
+    "Maria has proposed to him that morning",
+    "The letter names Toby as Olivia's heir",
+    "Toby is drunk and confused"
+   ],
+   "answer": 0,
+   "explain": "The compliment is the plot's review: the waiting-woman has written the household's best entertainment.",
+   "quote": "To be Count Malvolio.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "Why is Malvolio's gratitude — 'Jove, I thank thee' — so uncomfortable to watch?",
+   "choices": [
+    "He has never been religious before",
+    "He thanks heaven for a fraud, in the accents of sincere faith; the comedy's mechanism requires a man to be most himself at the moment of his greatest delusion",
+    "Jove is Olivia's family god",
+    "The conspirators feel guilty at once"
+   ],
+   "answer": 1,
+   "explain": "'This pearl she gave me' belongs to another scene's token; here the forged letter is treasured like a relic — belief itself is the spectacle.",
+   "quote": "M.O.A.I. doth sway my life.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "What does the scene reveal about letters as evidence in Illyria?",
+   "choices": [
+    "That Malvolio cannot read properly",
+    "That Maria's hand is identical to Olivia's by birth",
+    "That a text in a familiar hand overrides all other knowledge: Malvolio knows Olivia's character, yet the paper re-authors her — as a ring and a window will do elsewhere in these plays' world",
+    "That letters are legally binding in Illyria"
+   ],
+   "answer": 2,
+   "explain": "Maria counted on it: 'we can hardly make distinction of our hands.' The hand is believed because the wish is ready.",
+   "quote": "M.O.A.I. doth sway my life.",
+   "anchor": "Act II, Scene V · Olivia’s garden",
+   "part": 9
+  },
+  {
+   "q": "Why does Feste's wordplay with Cesario — 'I am not what I am' territory — delight Viola?",
+   "choices": [
+    "Feste knows her secret and blackmails her",
+    "Viola hopes Feste will carry a letter",
+    "Feste is Sebastian in disguise",
+    "The fool and the disguised girl recognise each other as professionals of seeming; their fencing with words is the scene's freest conversation because both are playing roles knowingly"
+   ],
+   "answer": 3,
+   "explain": "'Save thee, friend, and thy music' — Viola tips him like a colleague; two licensed pretenders salute.",
+   "quote": "Save thee, friend, and thy music",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "Why does Olivia dismiss her household before speaking with Cesario?",
+   "choices": [
+    "What she has to say is no longer an embassy's answer but a confession; Olivia, who hid behind a veil in Act I, now clears the room to be honest",
+    "Malvolio has offended her",
+    "She fears Toby will interrupt with jokes",
+    "She wants to show Cesario the garden alone"
+   ],
+   "answer": 0,
+   "explain": "The dismissal measures her fall: the mistress who received embassies in state now begs a private word with the messenger.",
+   "quote": "I am not what I am",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "What does Olivia's 'I am not what I am' exchange with Viola really negotiate?",
+   "choices": [
+    "They are quoting Feste's song",
+    "Viola borrows the phrase to hint at her hidden self while refusing Olivia's love; Olivia hears coyness where there is a locked door — the same words carry opposite truths",
+    "Olivia suspects the disguise completely",
+    "Viola is proposing marriage herself"
+   ],
+   "answer": 1,
+   "explain": "The scene's centre is a sentence both women speak truly and neither understands in the other's sense.",
+   "quote": "I am not what I am",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "Why does Olivia confess her love openly after Cesario's rebuke of her pride?",
+   "choices": [
+    "She hopes to make Orsino jealous",
+    "Malvolio has advised confession",
+    "Viola's charge — that Olivia's scorn is pride, not virtue — shames her into honesty: she would rather be a confessed beggar of love than a proud counterfeit",
+    "She believes Cesario is a prince in disguise"
+   ],
+   "answer": 2,
+   "explain": "'I would I were as fond to woo as Cesario' in effect — her dignity is spent deliberately, which is her dignity's finest hour.",
+   "quote": "I am not what I am",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "Why does Viola answer Olivia's love with pity and a refusal to 'wrong' her?",
+   "choices": [
+    "She fears Orsino's jealousy",
+    "She is bound by a vow to the Captain",
+    "She dislikes Olivia personally",
+    "Because accepting would compound the deception: 'I have one heart, one bosom and one truth, and that no woman has' — she refuses in a riddle that is literally true"
+   ],
+   "answer": 3,
+   "explain": "The refusal is the disguise's moral cost itemised: Viola will not purchase her safety with another woman's delusion.",
+   "quote": "I am not what I am",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "What does Olivia's 'Yet come again to-morrow' reveal?",
+   "choices": [
+    "Hope survives refusal: she converts rejection into an appointment, keeping the embassy alive because it is her only channel to Cesario",
+    "She expects Orsino's suit to succeed tomorrow",
+    "She wants to return the ring formally",
+    "She has a message for the Duke's council"
+   ],
+   "answer": 0,
+   "explain": "The Countess who dismissed dukes now manufactures errands — the ring plot repeating as farce of the heart.",
+   "quote": "Save thee, friend, and thy music",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "Why does the scene pair Feste's begging with Olivia's?",
+   "choices": [
+    "Feste is Olivia's secret brother",
+    "Both are professional suitors of favour — the fool begs coins with logic, the countess begs love with confession — and Illyria grants the fool's suit more readily",
+    "Olivia has asked Feste to teach her begging",
+    "The scene was written for two specific actors"
+   ],
+   "answer": 1,
+   "explain": "The parallel dignifies Feste and humbles Olivia: in this garden, everyone is a petitioner.",
+   "quote": "Save thee, friend, and thy music",
+   "anchor": "Act III, Scene I · Olivia’s garden",
+   "part": 10
+  },
+  {
+   "q": "Why does Sir Andrew want to leave Illyria at this point?",
+   "choices": [
+    "Toby has spent all his money",
+    "Olivia has dismissed him formally",
+    "He has finally seen that Olivia favours Cesario — 'she did show me favour' in the youth's direction — and even Andrew can read a lost cause",
+    "He fears Malvolio's yellow stockings"
+   ],
+   "answer": 2,
+   "explain": "Toby cannot let his income walk away; the challenge is invented to keep Andrew in town and in play.",
+   "quote": "Go, write it in a martial hand",
+   "anchor": "Act III, Scene II · A Room in Olivia’s House",
+   "part": 11
+  },
+  {
+   "q": "Why does Toby convert Andrew's jealousy into a written challenge?",
+   "choices": [
+    "Andrew has demanded satisfaction in earnest",
+    "Olivia has ordered the duel",
+    "Malvolio has insulted Andrew publicly",
+    "A duel with Cesario will entertain the household, keep Andrew spending, and — Toby calculates — terrify both combatants without real danger, since neither can fight"
+   ],
+   "answer": 3,
+   "explain": "'Go, write it in a martial hand; be curst and brief' — the instructions parody duelling etiquette for a man who can manage neither brevity nor curses.",
+   "quote": "Go, write it in a martial hand",
+   "anchor": "Act III, Scene II · A Room in Olivia’s House",
+   "part": 11
+  },
+  {
+   "q": "Why is the challenge's language — dictated insults Andrew does not understand — the joke's core?",
+   "choices": [
+    "Andrew copies ferocity he cannot parse ('taunt him with the licence of ink'), so the letter threatens in a voice its author could not survive using",
+    "Andrew writes in a foreign language",
+    "Toby has written it in code",
+    "Cesario cannot read"
+   ],
+   "answer": 0,
+   "explain": "The challenge is the letter plot in miniature: texts in Illyria keep saying more than their authors mean.",
+   "quote": "Go, write it in a martial hand",
+   "anchor": "Act III, Scene II · A Room in Olivia’s House",
+   "part": 11
+  },
+  {
+   "q": "What does Maria's report — Malvolio smiling, in yellow stockings — promise the conspirators?",
+   "choices": [
+    "That Malvolio has resigned his post",
+    "That the letter has worked beyond hope: he is 'practising behaviour to his own shadow' and will shortly perform his madness before Olivia herself",
+    "That Olivia has accepted Malvolio",
+    "That Malvolio has discovered the forgery"
+   ],
+   "answer": 1,
+   "explain": "'He is sure possessed' in her telling — the household will shortly agree, with consequences Maria did not intend.",
+   "quote": "Go, write it in a martial hand",
+   "anchor": "Act III, Scene II · A Room in Olivia’s House",
+   "part": 11
+  },
+  {
+   "q": "Why does Toby call Maria his 'most excellent devil of wit'?",
+   "choices": [
+    "Maria has frightened him with a costume",
+    "Maria has beaten him at chess",
+    "Her invention has out-run his malice; the steward's transformation is her authorship, and Toby's praise acknowledges the plot has a better writer than himself",
+    "Maria has cured his hangover"
+   ],
+   "answer": 2,
+   "explain": "The title is affectionate and accurate: the devil of the piece is a waiting-gentlewoman with a pen.",
+   "quote": "Go, write it in a martial hand",
+   "anchor": "Act III, Scene II · A Room in Olivia’s House",
+   "part": 11
+  },
+  {
+   "q": "Why does Fabian's presence in this scene matter?",
+   "choices": [
+    "Fabian is Olivia's spy",
+    "Fabian will fight the duel instead",
+    "Fabian wrote the letter himself",
+    "A new conspirator is sworn in and told the whole device — the plot is becoming the household's common property, which is how it will escape its authors' control"
+   ],
+   "answer": 3,
+   "explain": "Each retelling widens the circle; by Act IV the jest will belong to men who enjoy it past the point of mercy.",
+   "quote": "Go, write it in a martial hand",
+   "anchor": "Act III, Scene II · A Room in Olivia’s House",
+   "part": 11
+  },
+  {
+   "q": "Why does Antonio press his purse on Sebastian again?",
+   "choices": [
+    "Sebastian is a stranger without funds in a town where Antonio cannot safely stay visible; the purse is protection Antonio can give when his person cannot remain",
+    "Sebastian has demanded payment for his company",
+    "Antonio is returning a loan",
+    "Antonio wants to buy Sebastian's sword"
+   ],
+   "answer": 0,
+   "explain": "'I must intreat the money of you' will be Sebastian's later embarrassment — here the gift is pure provision.",
+   "quote": "Hold, sir, here’s my purse.",
+   "anchor": "Act III, Scene III · A street",
+   "part": 12
+  },
+  {
+   "q": "Why does Antonio risk staying in Illyria at all?",
+   "choices": [
+    "He has business with a merchant",
+    "For Sebastian: he has many enemies in Orsino's court from an old sea-fight, yet love outruns prudence — 'come what may, I do adore thee so' made flesh",
+    "He believes Orsino has pardoned him",
+    "He is disguised beyond recognition"
+   ],
+   "answer": 1,
+   "explain": "The danger he courts is specific and known; the play wants us to weigh his devotion accurately before the arrest makes it look criminal.",
+   "quote": "my desire, More sharp than filed steel, did spur me forth;",
+   "anchor": "Act III, Scene III · A street",
+   "part": 12
+  },
+  {
+   "q": "Why does Sebastian quote his fear that his fate's malignancy might 'distemper' Antonio's?",
+   "choices": [
+    "He is quoting a proverb about sailors",
+    "He wants Antonio to lend him a ship",
+    "It is the scene's borrowed line from their parting — Sebastian's scruple returns as Antonio acts against it; the phrase marks the debt Sebastian fears to owe",
+    "He is refusing the purse"
+   ],
+   "answer": 2,
+   "explain": "Sebastian's courtesy and Antonio's generosity are on a collision course with Illyria's law; the street scene loads the arrest.",
+   "quote": "And thanks, and ever thanks",
+   "anchor": "Act III, Scene III · A street",
+   "part": 12
+  },
+  {
+   "q": "What does Antonio's account of the old sea-fight establish?",
+   "choices": [
+    "That he is a confessed pirate",
+    "That Orsino owes him money",
+    "That he once served Olivia's father",
+    "That his enmity with Orsino is honourable and public — he fought the Duke's galleys and is a marked man — not the piracy the officers will later allege"
+   ],
+   "answer": 3,
+   "explain": "The audience is given his character reference in advance, so the arrest scene's injustice registers precisely.",
+   "quote": "Once in a sea-fight, ’gainst the Count his galleys",
+   "anchor": "Act III, Scene III · A street",
+   "part": 12
+  },
+  {
+   "q": "Why does the scene end with Antonio going to the Elephant inn?",
+   "choices": [
+    "It fixes the rendezvous — the place Sebastian will name and Viola will hear of — the geography by which the twins' plots will collide and resolve",
+    "The Elephant is Antonio's own property",
+    "Sebastian owns the inn",
+    "Olivia's house is full"
+   ],
+   "answer": 0,
+   "explain": "Comedy plants its landmarks plainly: an inn, a purse, an hour — the machinery of recognition is being assembled in the open.",
+   "quote": "In the south suburbs, at the Elephant,",
+   "anchor": "Act III, Scene III · A street",
+   "part": 12
+  },
+  {
+   "q": "Why is Sebastian's gratitude in this scene important for Act V?",
+   "choices": [
+    "Sebastian plans to repay double",
+    "Because Antonio will believe himself betrayed by the person he enriched — and Sebastian's real gratitude, witnessed here, is what the audience will use to acquit the twin Antonio never met",
+    "Sebastian writes the debt down",
+    "Sebastian swears an oath on it"
+   ],
+   "answer": 1,
+   "explain": "The scene is Antonio's evidence and Sebastian's alibi, filed with the audience before the trial of errors begins.",
+   "quote": "I’ll be your purse-bearer, and leave you for an hour.",
+   "anchor": "Act III, Scene III · A street",
+   "part": 12
+  },
+  {
+   "q": "Why does Olivia conclude Malvolio is mad?",
+   "choices": [
+    "He has attacked Sir Toby with a sword",
+    "He speaks only in Latin",
+    "He appears smiling in yellow stockings, cross-gartered, quoting a private letter she never wrote and leering of greatness — 'Why, this is very midsummer madness'",
+    "He claims to be Orsino"
+   ],
+   "answer": 2,
+   "explain": "Her diagnosis is the forgery's triumph and its cruelty: the letter has made its reader indistinguishable from a lunatic.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "What does 'Some are born great' do when Malvolio quotes it to Olivia?",
+   "choices": [
+    "Olivia recognises her own handwriting",
+    "Olivia wrote the sentence in earnest",
+    "Malvolio is quoting Orsino's speech",
+    "He reads the letter's flattery aloud as his credentials — the forged text, recited to its supposed author, convicts him of madness in her ears and ambition in ours"
+   ],
+   "answer": 3,
+   "explain": "'Some are born great, some achieve greatness, and some have greatness thrust upon them' — the letter's finest sentence is its most damning exhibit.",
+   "quote": "And some have greatness thrust upon them",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why does Malvolio add 'Be not afraid of greatness' as his farewell?",
+   "choices": [
+    "He leaves Olivia with the letter's encouragement as a promise — in his mind, a lover's pledge; in hers, a madman's raving to be managed with care",
+    "He is threatening Olivia",
+    "He is resigning his stewardship",
+    "He is quoting the Duke's motto"
+   ],
+   "answer": 0,
+   "explain": "The exit line completes the scene's inversion: the steward departs like a suitor, and the mistress sends for help like a gaoler.",
+   "quote": "Be not afraid of greatness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why does Olivia hand Malvolio over to Sir Toby's 'care'?",
+   "choices": [
+    "She wants Toby to cure him with wine",
+    "She believes him mad and wants him looked after gently — not knowing she is delivering him to the very authors of his condition, who will 'care' for him with a dark room",
+    "She is punishing Malvolio for insolence",
+    "She hopes Toby will marry him off"
+   ],
+   "answer": 1,
+   "explain": "The commission is the plot's darkest turn: kindness, delegated, becomes torment.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why are Viola and Sir Andrew both terrified of the duel Toby engineers?",
+   "choices": [
+    "Both are expert swordsmen playing modest",
+    "Olivia has wagered on the fight",
+    "Neither can fence and both know it; Toby inflates each to the other as a devil of skill, so two harmless people approach each other like condemned gladiators",
+    "The duel is required by Illyrian law"
+   ],
+   "answer": 2,
+   "explain": "The comedy is of pure report: each duellist's terror is manufactured entirely by Toby's descriptions of the other.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why does Toby plan to deliver Andrew's challenge himself rather than let Andrew give it?",
+   "choices": [
+    "Andrew cannot find Cesario's lodging",
+    "The letter has been lost",
+    "Olivia forbids written challenges",
+    "Because the letter's ferocity would collapse if Andrew had to own it in person; Toby will translate it orally into something even more frightening and less binding"
+   ],
+   "answer": 3,
+   "explain": "Toby's stage-management keeps both cowards in play — his sport requires the duel to be always imminent and never fought.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "What stops the duel at the scene's end?",
+   "choices": [
+    "Antonio, mistaking Viola for Sebastian, draws to defend 'him' — and is arrested by officers who enter at that instant; the rescue and the catastrophe are the same entrance",
+    "Olivia commands them to stop",
+    "Fabian confesses the plot",
+    "Viola reveals herself as a woman"
+   ],
+   "answer": 0,
+   "explain": "Antonio's sword saves Viola and ruins Antonio — the twins' confusion now has a victim with a name and a grievance.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why does Antonio's demand for his purse horrify Viola?",
+   "choices": [
+    "She has spent the purse already",
+    "She has no purse and no knowledge of him; his cry of ingratitude — after, as he thinks, saving this youth's life — tells her a stranger has a claim on someone with her face",
+    "She fears Orsino will hear of debts",
+    "Antonio is known to her as a pirate"
+   ],
+   "answer": 1,
+   "explain": "Her bewilderment is Sebastian's existence announcing itself: someone in Illyria loves her double and calls it betrayal.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why does Viola give Antonio money for himself, though she denies the debt?",
+   "choices": [
+    "She hopes to bribe the officers",
+    "She mistakes him for the Captain",
+    "Compassion without comprehension: she cannot be the person he mourns, but she can relieve the man — 'my brother' hope dawning as she does it",
+    "She wants him to follow her"
+   ],
+   "answer": 2,
+   "explain": "The gift is the scene's grace note — and her aside on his mention of 'Sebastian' turns the farce toward recognition.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "What does Viola's closing hope — that Antonio mistook her for her brother — set in motion?",
+   "choices": [
+    "A plan to arrest Antonio herself",
+    "A decision to leave Illyria at once",
+    "A message to Olivia confessing all",
+    "The first rational hope of reunion: if Antonio's Sebastian lives and is in Illyria, then the sea gave back what it took, and her disguise has an ending"
+   ],
+   "answer": 3,
+   "explain": "'O, if it prove, tempests are kind and salt waves fresh in love!' — the storm that began the play is revalued in a line.",
+   "quote": "Why, this is very midsummer madness",
+   "anchor": "Act III, Scene IV · Olivia’s garden",
+   "part": 13
+  },
+  {
+   "q": "Why does Sebastian not understand Feste, Toby, or Andrew when they accost him?",
+   "choices": [
+    "They address him as Cesario — a person he has never heard of, with debts, duels and a mistress he has never met; his bewilderment is total and, to them, looks like Cesario's cunning",
+    "He has lost his memory in the wreck",
+    "He is pretending ignorance to escape debts",
+    "He speaks no Illyrian"
+   ],
+   "answer": 0,
+   "explain": "Sebastian walks into his sister's plot at its most violent page and reads it as a madhouse.",
+   "quote": "Nothing that is so, is so.",
+   "anchor": "Act IV, Scene I · The Street before Olivia’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Sebastian fight back where Viola would not?",
+   "choices": [
+    "He has trained as a soldier since the wreck",
+    "He is a man, unwounded by disguise's discipline, and Andrew's blows are real: his competent defence astonishes the household that 'Cesario' terrified",
+    "He mistakes Toby for a pirate",
+    "Olivia has armed him"
+   ],
+   "answer": 1,
+   "explain": "The contrast is the twins' difference staged: Viola's Cesario survives by wit; Sebastian's by the sword Viola cannot draw.",
+   "quote": "Are all the people mad?",
+   "anchor": "Act IV, Scene I · The Street before Olivia’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Olivia's intervention — striking Toby and apologising to 'Cesario' — escalate the error?",
+   "choices": [
+    "Olivia knows he is Sebastian",
+    "Olivia is testing Cesario's loyalty",
+    "She pours out tenderness and reproach on a stranger who has done nothing to earn either, and Sebastian, unlike Viola, has no reason to refuse a beautiful countess's favour",
+    "Olivia wants to provoke Orsino"
+   ],
+   "answer": 2,
+   "explain": "Her apology for the household's rudeness is a love scene addressed to the wrong twin — and received, this time, with wonder instead of refusal.",
+   "quote": "Are all the people mad?",
+   "anchor": "Act IV, Scene I · The Street before Olivia’s House",
+   "part": 14
+  },
+  {
+   "q": "Why does Sebastian conclude he must be dreaming or mad — and decide to let the dream continue?",
+   "choices": [
+    "He has been drugged by Feste",
+    "He believes Olivia is a goddess",
+    "He wants to steal her jewels",
+    "A countess who knows his (borrowed) name offers him love and riches; reason offers no explanation, so he chooses the pleasant madness: 'Let fancy still my sense in Lethe steep'"
+   ],
+   "answer": 3,
+   "explain": "His surrender is Viola's plot inverted: where she endured the error, he embraces it — and the embrace is what will marry him.",
+   "quote": "Nothing that is so, is so.",
+   "anchor": "Act IV, Scene I · The Street before Olivia’s House",
+   "part": 14
+  },
+  {
+   "q": "What does Olivia ask Sebastian at the scene's end, and why does he accept?",
+   "choices": [
+    "To go with her to her house — in effect, to be plighted to her; he follows 'the heavens' guidance in her voice, and Act IV will marry them offstage",
+    "To fight Orsino for her hand",
+    "To carry a letter to the Duke",
+    "To explain Antonio's arrest"
+   ],
+   "answer": 0,
+   "explain": "Acceptance is his character: Sebastian acts on fortune's offers as Viola never dares to — the twins divide impulse between them.",
+   "quote": "Are all the people mad?",
+   "anchor": "Act IV, Scene I · The Street before Olivia’s House",
+   "part": 14
+  },
+  {
+   "q": "Why is Feste's confusion — sent for Malvolio, meeting Cesario — the scene's first domino?",
+   "choices": [
+    "Feste deliberately summons Sebastian",
+    "The clown's errand puts Sebastian in the street where Toby's party finds him; Illyria's errors are all postal — messages and men delivered to the wrong addresses",
+    "Feste knows the twins apart",
+    "Feste is following Maria's orders"
+   ],
+   "answer": 1,
+   "explain": "'I say there was never man thus bedevilled' belongs to Malvolio's scene, but Sebastian could say it: the street scene is be-devilment by mistaken delivery.",
+   "quote": "Nothing that is so, is so.",
+   "anchor": "Act IV, Scene I · The Street before Olivia’s House",
+   "part": 14
+  },
+  {
+   "q": "Why is Malvolio kept in darkness?",
+   "choices": [
+    "Olivia has ordered him blindfolded for a game",
+    "The room's windows are broken",
+    "Darkness was the period's treatment for madness — and the conspirators' convenience: unseen, he can be tormented by voices and denied every means of proving himself sane",
+    "He is being punished for theft"
+   ],
+   "answer": 2,
+   "explain": "The 'dark house' converts a jest into an imprisonment; the scene is where the comedy's laughter is meant to catch in the throat.",
+   "quote": "I am not tall enough to become the function well",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "Why does Feste disguise himself as Sir Topas the curate?",
+   "choices": [
+    "Malvolio demanded a priest by name",
+    "Olivia sent for a real curate who refused",
+    "Feste hopes to convert Malvolio in earnest",
+    "To visit the 'madman' in character — a parson who will argue Malvolio out of his sanity with nonsense theology, while Feste's own voice keeps slipping through"
+   ],
+   "answer": 3,
+   "explain": "'I am not tall enough to become the function well' is Feste on his own disguise — the play's smallest actor takes its largest role, a false priest.",
+   "quote": "I am not tall enough to become the function well",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "What does Sir Topas's doctrine — that the room is bright with light when Malvolio says it is dark — do?",
+   "choices": [
+    "It gaslights him with authority: the 'curate' insists ignorance is knowledge and darkness is light, so Malvolio's own senses are indicted as heresy",
+    "It is a genuine theological argument",
+    "It proves Malvolio is really blind",
+    "It is a spell to cure him"
+   ],
+   "answer": 0,
+   "explain": "The scene parodies exorcism and inquisition together: the sane man is catechised into madness by a fool in a gown.",
+   "quote": "I am not tall enough to become the function well",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "Why does Malvolio beg for pen, ink and paper?",
+   "choices": [
+    "He wants to write his will",
+    "A letter is his only route out of the dark — the man destroyed by a forged letter must be saved, if at all, by a true one",
+    "He hopes to forge Olivia's hand in return",
+    "He plans to confess to the letter plot"
+   ],
+   "answer": 1,
+   "explain": "The symmetry is the scene's justice: paper imprisoned him; paper — carried by Feste, for a price of kindness — will free him.",
+   "quote": "I am not tall enough to become the function well",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "Why does Feste agree to fetch the writing materials?",
+   "choices": [
+    "Toby has ordered the letter written",
+    "Malvolio bribes him with gold",
+    "Because beneath the jest he is the household's licensed conscience: Malvolio's 'I am not mad' has become true enough, and long enough, that the fool's mercy engages",
+    "Olivia has commanded it"
+   ],
+   "answer": 2,
+   "explain": "'Now is the woodcock near the gin' was Fabian on the letter plot; here the gin's victim is pitied by the very clown who tormented him.",
+   "quote": "They have laid me here in hideous darkness.",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "What does Malvolio's 'I say to you, this house is not dark' resistance show?",
+   "choices": [
+    "That he has memorised a sermon",
+    "That he can see through walls",
+    "That the room is actually lit",
+    "That his reason is intact and articulate — the scene's horror is that sanity, well expressed, is taken as the symptom of his disease"
+   ],
+   "answer": 3,
+   "explain": "Every proof he offers is reclassified as madness by his keepers; the scene is a small, complete model of how institutions manufacture lunatics.",
+   "quote": "I am not tall enough to become the function well",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "Why does the scene end with Feste singing in both voices?",
+   "choices": [
+    "Alone, he plays priest and fool in alternation — the disguise's seams showing to us alone — a virtuoso exit that reminds us the torment was theatre, and is nearly over",
+    "He has gone mad himself",
+    "Malvolio has fallen asleep",
+    "Toby has joined the scene"
+   ],
+   "answer": 0,
+   "explain": "The double-voiced song is Feste's signature: the play's truths are always spoken by a man in two parts at once.",
+   "quote": "I am not mad, Sir Topas. I say to you this house is dark.",
+   "anchor": "Act IV, Scene II · A Room in Olivia’s House",
+   "part": 15
+  },
+  {
+   "q": "Why does Sebastian inventory his blessings — the pearl, the countess, the love — like a man auditing a dream?",
+   "choices": [
+    "He suspects a trap by Orsino",
+    "Because none of it has been earned or explained: 'This is the air; that is the glorious sun' — he checks reality object by object, and Olivia's love is the least checkable of all",
+    "He is preparing to flee with the pearl",
+    "He believes he has died and gone to heaven"
+   ],
+   "answer": 1,
+   "explain": "'This pearl she gave me, I do feel’t and see’t' belongs to Cesario's ring-scene in another key — Sebastian verifies by touch what Viola verified by reason.",
+   "quote": "This is the air; that is the glorious sun",
+   "anchor": "Act IV, Scene III · Olivia’s Garden",
+   "part": 16
+  },
+  {
+   "q": "Why does Sebastian conclude 'tis not madness, but Olivia's error — and choose to be ruled by it?",
+   "choices": [
+    "He has fallen in love with her portrait only",
+    "He plans to correct her after the wedding",
+    "He reasons that he cannot be mad, since he can reason; therefore the strangeness is Olivia's mistake, and 'if it be thus to dream, still let me sleep' in fortune's arms",
+    "He fears Orsino's anger if he refuses"
+   ],
+   "answer": 2,
+   "explain": "'Blame not this haste of mine' is Olivia's later apology; Sebastian's haste needs none — he accepts the plot's gift at the speed Viola never could.",
+   "quote": "Blame not this haste of mine",
+   "anchor": "Act IV, Scene III · Olivia’s Garden",
+   "part": 16
+  },
+  {
+   "q": "Why does Olivia bring a priest and insist on secrecy for the marriage?",
+   "choices": [
+    "The priest is her confessor who demands secrecy",
+    "Orsino has forbidden the match",
+    "Sebastian is a wanted man",
+    "Her mourning vow and household make a public wedding impossible today; a private contract before heaven secures Sebastian before the 'Cesario' mystery can reclaim him"
+   ],
+   "answer": 3,
+   "explain": "The secrecy is practical and fateful: a hidden marriage is what Act V will need as its final exhibit.",
+   "quote": "Blame not this haste of mine",
+   "anchor": "Act IV, Scene III · Olivia’s Garden",
+   "part": 16
+  },
+  {
+   "q": "What does Olivia's apology — 'Blame not this haste of mine' — confess about her?",
+   "choices": [
+    "That she knows she is breaking her own decorum: the mourning countess is marrying a stranger within days, and her only defence is the honesty of the haste",
+    "That she mistook him for Orsino",
+    "That Malvolio forced the marriage",
+    "That she regrets the match already"
+   ],
+   "answer": 0,
+   "explain": "Her self-knowledge distinguishes her from Orsino: she names her folly while she commits it.",
+   "quote": "Blame not this haste of mine",
+   "anchor": "Act IV, Scene III · Olivia’s Garden",
+   "part": 16
+  },
+  {
+   "q": "Why is Sebastian's consent — 'having sworn truth, ever will be true' — so brief?",
+   "choices": [
+    "He is quoting Feste's song deliberately",
+    "Because he has nothing to deliberate: fortune has offered him love, wealth and welcome in an hour, and his whole character is acceptance where Viola's is endurance",
+    "He hopes to sing at the wedding",
+    "He misunderstands the priest's question"
+   ],
+   "answer": 1,
+   "explain": "'I’ll follow this good man, and go with you, and having sworn truth, ever will be true' — the vow is as swift as the courtship.",
+   "quote": "I’ll follow this good man, and go with you,",
+   "anchor": "Act IV, Scene III · Olivia’s Garden",
+   "part": 16
+  },
+  {
+   "q": "Why must this marriage happen offstage and in haste?",
+   "choices": [
+    "The actors lacked a priest's costume",
+    "Illyrian law forbids staged marriages",
+    "So that Act V can produce it as a fact no one can argue with: the knot is tied where the audience cannot watch, and untied where everyone must",
+    "Olivia's scenes were shortened"
+   ],
+   "answer": 2,
+   "explain": "Comedy's boldest stroke is administrative: a wedding, valid and secret, performed between scenes.",
+   "quote": "Blame not this haste of mine",
+   "anchor": "Act IV, Scene III · Olivia’s Garden",
+   "part": 16
+  },
+  {
+   "q": "Why does Antonio's accusation of 'Cesario' before Orsino matter so much?",
+   "choices": [
+    "Antonio is Olivia's hired accuser",
+    "Antonio mistakes Orsino for Sebastian",
+    "Antonio wants the purse's gold for himself",
+    "It is publicly sworn by a credible witness: the youth Orsino trusts is denounced as an ingrate who took a purse and denied it — the Duke's favourite stands condemned by the play's most devoted man"
+   ],
+   "answer": 3,
+   "explain": "The charge is true of no one and believed by everyone — Illyria's epistemology in a single arrest.",
+   "quote": "One face, one voice, one habit, and two persons",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does Viola offer to die for Orsino when Antonio is led away and Orsino turns on her?",
+   "choices": [
+    "Orsino, hearing Olivia loves Cesario, threatens to kill 'the lamb that I do love' in spite; Viola's answer — she would die a thousand deaths for him — is her love's plainest speech, still in disguise",
+    "She hopes to be arrested with Antonio",
+    "She is confessing to the purse theft",
+    "She wants to frighten Olivia"
+   ],
+   "answer": 0,
+   "explain": "The offer is the disguise's limit reached: she can die as Cesario but cannot live as Viola until the sea gives her brother back.",
+   "quote": "One face, one voice, one habit, and two persons",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does Orsino's rage at Olivia — vowing to tear the 'cub' from her — expose his love's nature?",
+   "choices": [
+    "He has discovered Cesario is a woman",
+    "Possession, not devotion: denied Olivia, he would destroy the thing she loves, even though the thing is his own beloved servant — his passion was always government",
+    "He believes Cesario stole his jewel",
+    "He is acting on the priest's advice"
+   ],
+   "answer": 1,
+   "explain": "The threat is the Duke's education in one speech: he learns, minutes later, to give Cesario away instead of killing him.",
+   "quote": "One face, one voice, one habit, and two persons",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "What does Sebastian's entrance accomplish that no explanation could?",
+   "choices": [
+    "It frightens Antonio into confessing",
+    "It proves Malvolio's letter genuine",
+    "It replaces argument with evidence: 'One face, one voice, one habit, and two persons' — the court sees the knot instead of being told about it",
+    "It allows Olivia to deny the marriage"
+   ],
+   "answer": 2,
+   "explain": "Orsino's phrase — 'a natural perspective, that is, and is not' — is the play's epistemology resolved by optics.",
+   "quote": "A natural perspective, that is, and is not!",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does Sebastian address Antonio first among all the company?",
+   "choices": [
+    "Antonio is the highest-ranking man present",
+    "Sebastian fears arrest",
+    "Olivia directs him to",
+    "Because Antonio's suffering is the error's worst cost: Sebastian clears the debt of gratitude before he claims a wife or a sister — honour before happiness"
+   ],
+   "answer": 3,
+   "explain": "'Most truly I am your wife' is Olivia's claim in the same scene; Sebastian's first words are to his rescuer — the play sorts its debts in order of pain.",
+   "quote": "A natural perspective, that is, and is not!",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why can Viola not embrace Sebastian fully until she has resumed women's clothes?",
+   "choices": [
+    "Her identity is still in escrow with the Captain who holds her 'maiden weeds'; the recognition must wait on costume because Illyria believes what it sees",
+    "She fears Orsino will be jealous",
+    "Sebastian refuses to believe her",
+    "The priest must approve first"
+   ],
+   "answer": 0,
+   "explain": "The delay is the play's last joke about seeming: the truth is present, embraced, and still must change its clothes to be believed.",
+   "quote": "One face, one voice, one habit, and two persons",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does Olivia produce the priest to prove her marriage?",
+   "choices": [
+    "She wants a second ceremony",
+    "Because her contract with 'Cesario' must be established as fact before the twins are sorted, or Sebastian's marriage could dissolve into the general error",
+    "The priest demands payment",
+    "Orsino has accused her of lying"
+   ],
+   "answer": 1,
+   "explain": "The priest's testimony — 'a contract of eternal bond of love' — is the one document in Illyria that says exactly what happened.",
+   "quote": "A natural perspective, that is, and is not!",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does Malvolio's letter, read aloud at last, change the scene's mood?",
+   "choices": [
+    "The letter proves Maria wrote both letters",
+    "The letter accuses Orsino",
+    "His true letter — sane, wronged, 'most notoriously abused' — indicts the laughter we have shared; Olivia's verdict that he has been 'most notoriously abused' is the play judging its own subplot",
+    "The letter is another forgery by Feste"
+   ],
+   "answer": 2,
+   "explain": "The steward's revenge — 'I'll be revenged on the whole pack of you' — is allowed to stand unanswered; comedy's bill comes due in his exit line.",
+   "quote": "One face, one voice, one habit, and two persons",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does Fabian confess the letter plot and beg that it breed no further quarrel?",
+   "choices": [
+    "He fears Olivia's prison",
+    "He hopes to marry Maria himself",
+    "He is following the priest's orders",
+    "Because the sport has outrun its warrant — a man was imprisoned in darkness — and confession, with Maria's marriage to Toby revealed, converts revenge into a wedding"
+   ],
+   "answer": 3,
+   "explain": "'Most truly I am your wife, if you once say so' is Olivia's line to Sebastian in this scene; Fabian's confession is its prose counterpart — truth offered for acceptance.",
+   "quote": "One face, one voice, one habit, and two persons",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  },
+  {
+   "q": "Why does the play end with Feste's song rather than the lovers' joy?",
+   "choices": [
+    "The fool who served every plot gets the last word: 'the rain it raineth every day' — a shrug at folly's weather, in which dukes, stewards and twins are all equally wet",
+    "The lovers have left for Illyria's church",
+    "Orsino has dismissed the company in anger",
+    "Feste demands the stage as his fee"
+   ],
+   "answer": 0,
+   "explain": "The song returns the play to the audience as Viola returned the ring: our applause is asked for a world where error, not malice, did the damage — mostly.",
+   "quote": "A natural perspective, that is, and is not!",
+   "anchor": "Act V, Scene I · The Street before Olivia’s House",
+   "part": 17
+  }
+ ]
+}

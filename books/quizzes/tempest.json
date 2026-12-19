@@ -1,0 +1,1165 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "A ship, a storm, and a boatswain who will not bow to kings in a gale.",
+  "1": "Prospero tells his story at last — and we meet Ariel and Caliban.",
+  "2": "The shipwrecked courtiers wander; two of them sharpen a knife over a sleeping king.",
+  "3": "Caliban finds a new god in a bottle; Trinculo finds a monster to exhibit.",
+  "4": "Ferdinand carries logs, and finds the labour light because Miranda is near.",
+  "5": "The low plot thickens: a murder planned, a spirit invisible, and a song about noises.",
+  "6": "A banquet appears, vanishes, and a harpy delivers the island's judgement.",
+  "7": "A betrothal, a masque of goddesses, and a sudden remembrance that breaks the spell.",
+  "8": "The magician chooses mercy, breaks his staff, and gathers everyone into the circle.",
+  "9": "Prospero, powerless at last, asks the audience to do for him what his spirits once did."
+ },
+ "questions": [
+  {
+   "q": "Why does the Boatswain order the King and councillors below decks?",
+   "choices": [
+    "In a storm their rank is useless and their presence hinders the sailors' work — the sea does not care for the name of king",
+    "He plans to mutiny and seize the ship",
+    "He believes they are carrying plague",
+    "He wants to steal their cabins"
+   ],
+   "answer": 0,
+   "explain": "'What cares these roarers for the name of king?' The scene strips hierarchy bare: seamanship, not majesty, is authority now.",
+   "quote": "What cares these roarers for the name of king?",
+   "anchor": "Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+   "part": 0
+  },
+  {
+   "q": "Why is Gonzalo's humour in the storm significant?",
+   "choices": [
+    "He has been promised rescue by Prospero",
+    "He jokes even while expecting death — taking comfort that the Boatswain's rudeness suggests a man born to be hanged, not drowned, so the ship may yet survive",
+    "He is drunk and unaware of danger",
+    "He knows the storm is an illusion"
+   ],
+   "answer": 1,
+   "explain": "Gonzalo's gallows wit is the play's first note of providence: disaster may be hiding a design.",
+   "quote": "What cares these roarers for the name of king?",
+   "anchor": "Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+   "part": 0
+  },
+  {
+   "q": "What does the mariners' cry 'We split, we split!' lead the audience to believe?",
+   "choices": [
+    "That the crew has divided into two factions",
+    "That the King has ordered the ship abandoned to pirates",
+    "That the ship is wrecked and everyone aboard will drown — a belief the next scene will quietly undo",
+    "That a second ship has been sighted"
+   ],
+   "answer": 2,
+   "explain": "The wreck seems total; only Prospero's account reveals it was a staged tempest with every soul preserved.",
+   "quote": "We split, we split!",
+   "anchor": "Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+   "part": 0
+  },
+  {
+   "q": "Why does Gonzalo say he would 'fain die a dry death'?",
+   "choices": [
+    "He is afraid of getting his clothes wet",
+    "He hopes to be buried in a churchyard he owns",
+    "He believes drowning damns the soul",
+    "Drowning is the death he dreads; surrounded by water, he wishes absurdly for dry land to die on"
+   ],
+   "answer": 3,
+   "explain": "The joke keeps his character consistent — the honest old councillor whose good nature persists even in terror.",
+   "quote": "I would fain die a dry death",
+   "anchor": "Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+   "part": 0
+  },
+  {
+   "q": "What dramatic work does this opening scene do before we meet Prospero?",
+   "choices": [
+    "It shows the tempest as the victims experience it — chaos without explanation — so that Prospero's calm control in the next scene feels like the hand behind the storm",
+    "It introduces Caliban's rebellion",
+    "It explains the history of Milan",
+    "It shows Miranda's childhood"
+   ],
+   "answer": 0,
+   "explain": "We are given effect before cause; the whole play will work backwards from wreck to design in the same way.",
+   "quote": "We split, we split!",
+   "anchor": "Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+   "part": 0
+  },
+  {
+   "q": "Why are Antonio and Sebastian's insults to the Boatswain important later?",
+   "choices": [
+    "They are later punished by being made sailors",
+    "Their contempt for a working man in a crisis previews their contempt for law and kinship when they plot murder on the island",
+    "The Boatswain turns out to be Prospero in disguise",
+    "Their insults cause the wreck"
+   ],
+   "answer": 1,
+   "explain": "Character is established economically: the men who curse competence in a storm will curse conscience on land.",
+   "quote": "I would fain die a dry death",
+   "anchor": "Act I, Scene I · On a ship at sea; a tempestuous noise of thunder and lightning",
+   "part": 0
+  },
+  {
+   "q": "Why did Prospero raise the tempest?",
+   "choices": [
+    "To punish Caliban for laziness",
+    "To test a new spell from his books",
+    "To bring his enemies — Antonio, who usurped his dukedom, and Alonso, who helped — within his power on the island",
+    "To wreck a ship he mistook for pirates"
+   ],
+   "answer": 2,
+   "explain": "The storm is not revenge begun but justice staged: everyone he needs is now ashore and separated.",
+   "quote": "Put the wild waters in this roar, allay them",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Miranda beg her father to calm the sea?",
+   "choices": [
+    "She hopes to marry one of the sailors",
+    "She fears the storm will reach the island",
+    "She wants to prove her own magic",
+    "She has watched the wreck with pity, suffering with the sufferers, and cannot believe her father would cause such pain without cause"
+   ],
+   "answer": 3,
+   "explain": "'O! I have suffered with those that I saw suffer' — her compassion is the moral centre Prospero's plot must answer to.",
+   "quote": "With those that I saw suffer",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why did Prospero lose Milan, by his own account?",
+   "choices": [
+    "He withdrew into his library and secret studies, leaving government to Antonio, who grew ambitious, allied with Naples, and expelled him",
+    "He was defeated in open war by Alonso",
+    "He abdicated to marry a Neapolitan princess",
+    "The people rose against his taxes"
+   ],
+   "answer": 0,
+   "explain": "His confession is self-indicting: the dukedom was lost by neglect before it was stolen by treachery.",
+   "quote": "Thy father was the Duke of Milan",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Prospero keep asking Miranda whether she is listening?",
+   "choices": [
+    "He suspects she is falling asleep from a spell",
+    "The story is long, she was three when it happened, and everything depends on her understanding who she is before she meets Ferdinand",
+    "He is testing her memory for a later quiz",
+    "He fears Caliban is listening"
+   ],
+   "answer": 1,
+   "explain": "'Dost thou attend me?' — the exposition is also a father's careful handing-over of identity.",
+   "quote": "Twelve year since, Miranda, twelve year since",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "What does Ariel's song 'Full fathom five' pretend has happened to Alonso?",
+   "choices": [
+    "That he has been rescued by fishermen",
+    "That he has become king of the island",
+    "That he lies drowned thirty feet down, his bones turned to coral and his eyes to pearls — a sea-change into something rich and strange",
+    "That he has forgotten his name"
+   ],
+   "answer": 2,
+   "explain": "The song is a beautiful lie: Alonso lives, but Ferdinand must believe him dead, and the false death softens real grief to come.",
+   "quote": "Full fathom five thy father lies",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does the song's lie matter to Prospero's design?",
+   "choices": [
+    "It persuades Ferdinand to kill Sebastian",
+    "It frightens Alonso into surrendering Naples",
+    "It convinces Caliban to serve Ferdinand",
+    "Ferdinand's grief makes him receptive — to Miranda, to patience, and to the humility Prospero wants in Milan's future son-in-law"
+   ],
+   "answer": 3,
+   "explain": "Prospero works through staged emotions; the song is his instrument for tuning Ferdinand's heart.",
+   "quote": "Of his bones are coral made",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "What is Ariel's grievance against Prospero in this scene?",
+   "choices": [
+    "Ariel longs for the liberty Prospero keeps promising later; Prospero reminds the spirit of rescue from Sycorax's pine and threatens to re-imprison it if it murmurs",
+    "Ariel wants to be made Duke of Milan",
+    "Ariel demands Miranda's hand",
+    "Ariel asks for a body like Caliban's"
+   ],
+   "answer": 0,
+   "explain": "Their relationship is service with a debt attached — gratitude enforced by threat, which Prospero will only release at the very end.",
+   "quote": "From the still-vex’d Bermoothes; there she’s hid:",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Caliban claim the island is his?",
+   "choices": [
+    "He won it from Prospero at dice",
+    "He inherited it from his mother Sycorax, showed Prospero its springs and fertile places, and was then made a slave in his own home",
+    "Ariel gave it to him as a gift",
+    "He was elected king by the spirits"
+   ],
+   "answer": 1,
+   "explain": "'This island’s mine, by Sycorax my mother, which thou tak'st from me' — the play lets the claim stand unanswered in its own terms.",
+   "quote": "This island’s mine, by Sycorax my mother",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Caliban say learning language only taught him to curse?",
+   "choices": [
+    "He has forgotten most of the language",
+    "He believes words are magical and dangerous",
+    "Prospero and Miranda taught him speech hoping to civilise him; he experiences the gift as the master's tongue, useful chiefly for cursing his masters",
+    "He was punished for speaking to Miranda"
+   ],
+   "answer": 2,
+   "explain": "'You taught me language, and my profit on ’t is, I know how to curse' — education without freedom becomes an instrument of resentment.",
+   "quote": "Is, I know how to curse",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Prospero treat Caliban so harshly, in his own telling?",
+   "choices": [
+    "Because Caliban stole his books",
+    "Because Caliban refused to learn to read",
+    "Because Caliban killed Ariel's mother",
+    "Because Caliban attempted to violate Miranda — after that, kindness ended and confinement and labour began"
+   ],
+   "answer": 3,
+   "explain": "Prospero's account gives his severity a cause; Caliban's account gives his rebellion one. The play holds both.",
+   "quote": "This island’s mine, by Sycorax my mother",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Prospero arrange for Ferdinand and Miranda to fall in love — and then pretend to oppose it?",
+   "choices": [
+    "He wants the match, but makes it difficult so it is not won too lightly; his harshness to Ferdinand is a test and a seasoning",
+    "He truly wants Ferdinand dead",
+    "He hopes Miranda will choose Caliban instead",
+    "He is obeying Ariel's advice"
+   ],
+   "answer": 0,
+   "explain": "'This swift business I must uneasy make, lest too light winning make the prize light' — the obstacle is manufactured, like the storm.",
+   "quote": "A brave vessel",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "What does Miranda's reaction to Ferdinand reveal about her upbringing?",
+   "choices": [
+    "She has been taught to hate all strangers",
+    "Having seen almost no men, she takes him for a spirit or a divine thing — her innocence is total, and Prospero must manage what nature begins",
+    "She mistakes him for Caliban's brother",
+    "She believes he is her father's ghost"
+   ],
+   "answer": 1,
+   "explain": "'What is't? A spirit?' Her sheltered wonder is both her charm and her vulnerability in Prospero's design.",
+   "quote": "A brave vessel",
+   "anchor": "Act I, Scene II · The Island. Before the cell of Prospero",
+   "part": 1
+  },
+  {
+   "q": "Why does Gonzalo keep finding good in the island while Antonio and Sebastian mock him?",
+   "choices": [
+    "He has been bribed by Ariel to stay cheerful",
+    "He is trying to sell the island to the King",
+    "His nature is to see providence and plenty — grass, water, life — where the conspirators see only a place to be rid of witnesses",
+    "He cannot see well in the bright light"
+   ],
+   "answer": 2,
+   "explain": "Gonzalo's optimism is not folly; it is the play's alternative reading of the same island the plotters read as opportunity.",
+   "quote": "My lord Sebastian",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "What commonwealth does Gonzalo imagine for the island?",
+   "choices": [
+    "A military colony ruled by himself",
+    "A republic of merchants and lawyers",
+    "A monastery of silent monks",
+    "A utopia without magistrates, letters, riches, poverty, contracts or labour, where nature provides for idle innocence"
+   ],
+   "answer": 3,
+   "explain": "Sebastian notes the contradiction — Gonzalo would be king of a place with no sovereignty — but the speech voices the play's dream of a world remade.",
+   "quote": "My lord Sebastian",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "Why does Antonio tempt Sebastian to murder Alonso now, while he sleeps?",
+   "choices": [
+    "Sebastian would take Naples's crown, Antonio would be freed from tribute to it, and the sleeping Gonzalo can be killed as a witness — ambition framed as destiny knocking once",
+    "Antonio wants revenge for an old insult at cards",
+    "Sebastian has ordered Antonio to do it",
+    "Antonio believes Alonso murdered Prospero"
+   ],
+   "answer": 0,
+   "explain": "Antonio's logic is his own history repeated: he usurped a sleeping brother once and now teaches the method.",
+   "quote": "While you here do snoring lie",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "Why does Antonio's phrase 'open-eyed conspiracy' matter?",
+   "choices": [
+    "It is the name of their secret society",
+    "The plot is hatched while its victims sleep with eyes shut — Antonio boasts that his and Sebastian's eyes are open, yet Ariel's music has made the whole design visible to Prospero",
+    "It refers to Gonzalo's habit of sleeping with open eyes",
+    "It describes the ship's watch rota"
+   ],
+   "answer": 1,
+   "explain": "'Open-ey’d conspiracy' is spoken aside as the swords are drawn — the conspirators' pride in wakefulness is the scene's irony.",
+   "quote": "Open-ey’d conspiracy",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "Why does Ariel wake Gonzalo at the crucial moment?",
+   "choices": [
+    "Gonzalo wakes naturally at the sound of swords",
+    "Sebastian changes his mind from pity",
+    "Prospero, warned by Ariel, sends the spirit to frustrate the murder — the plot against Alonso is stopped by the very magic the plotters do not believe in",
+    "A wild beast frightens the conspirators"
+   ],
+   "answer": 2,
+   "explain": "Ariel sings in Gonzalo's ear while playing solemn music — providence intervenes in the form of a song.",
+   "quote": "While you here do snoring lie",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "How do Antonio and Sebastian explain their drawn swords when Alonso wakes?",
+   "choices": [
+    "They confess the plot and beg pardon",
+    "They blame Gonzalo for drawing first",
+    "They pretend to be practising fencing",
+    "They claim they heard a noise like bellowing bulls or lions and drew to defend the King"
+   ],
+   "answer": 3,
+   "explain": "The lie is accepted for the moment, but Alonso's unease grows — the island is teaching him suspicion.",
+   "quote": "My lord Sebastian",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "Why does Alonso resist Gonzalo's comfort about Ferdinand?",
+   "choices": [
+    "His grief is doubled: he believes his son drowned, and he blames himself for the voyage — marrying his daughter in Tunis brought them all onto that sea",
+    "He believes Ferdinand has deserted him",
+    "He thinks Gonzalo is hiding Ferdinand",
+    "He has been told Ferdinand joined the pirates"
+   ],
+   "answer": 0,
+   "explain": "The King's sorrow is the soil Prospero intends: a humbled Alonso may restore what a proud one never would.",
+   "quote": "My lord Sebastian",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "What does Sebastian cruelly tell Alonso about Ferdinand's supposed death?",
+   "choices": [
+    "That Ferdinand is certainly alive in Milan",
+    "That Alonso brought it on himself by insisting on the Tunis marriage — a taunt that shows Sebastian's contempt beneath his loyalty",
+    "That the sailors were to blame",
+    "That Claribel will avenge her brother"
+   ],
+   "answer": 1,
+   "explain": "Sebastian kicks a grieving father to keep him off balance — the same cruelty that readied his sword.",
+   "quote": "My lord Sebastian",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "Why does Ariel's music make the courtiers sleepy in the first place?",
+   "choices": [
+    "The island's air is naturally soporific",
+    "Gonzalo has drugged their water",
+    "Prospero is separating and softening his enemies — sleep isolates the two plotters for their temptation and keeps the rest harmless",
+    "The music is a Neapolitan lullaby Alonso requested"
+   ],
+   "answer": 2,
+   "explain": "Even the conspiracy is, in a sense, staged by Prospero: he lets Antonio reveal himself, then stops the blow.",
+   "quote": "While you here do snoring lie",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "What parallel does this scene draw between Milan and Naples?",
+   "choices": [
+    "Both kingdoms are threatened by Caliban",
+    "Both rulers are secretly magicians",
+    "Both have lost their fleets to pirates",
+    "Usurpation is contagious: Antonio, who stole a dukedom from a sleeping trust, now instructs Sebastian to steal a kingdom from a sleeping brother"
+   ],
+   "answer": 3,
+   "explain": "The scene's horror is pedagogical — Antonio is a teacher of treason, and Sebastian an apt pupil.",
+   "quote": "Open-ey’d conspiracy",
+   "anchor": "Act II, Scene I · Another part of the island",
+   "part": 2
+  },
+  {
+   "q": "Why does Caliban curse Prospero at the scene's opening?",
+   "choices": [
+    "Prospero's spirits pinch and cramp him for his slowness at fetching wood — his labour is enforced by constant magical torment",
+    "Prospero has taken his dinner",
+    "Ariel has stolen his cloak",
+    "Miranda has mocked his speech"
+   ],
+   "answer": 0,
+   "explain": "The curses establish the daily reality beneath Prospero's noble narrative: an island run by pinches and cramps.",
+   "quote": "All the infections that the sun sucks up",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "Why does Trinculo hide under Caliban's gaberdine?",
+   "choices": [
+    "He is playing a practical joke on Stephano",
+    "A new storm threatens, and the reeking monster's cloak is the only shelter at hand — 'misery acquaints a man with strange bedfellows'",
+    "He believes Caliban is dead and wants his cloak",
+    "He is hiding from Alonso's guards"
+   ],
+   "answer": 1,
+   "explain": "The famous line is literal here: a jester and a 'monster' share a cloak against the weather.",
+   "quote": "I will kiss thy foot",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "Why does Stephano's wine instantly win Caliban's worship?",
+   "choices": [
+    "Stephano promises to kill Prospero at once",
+    "The wine cures Caliban's cramps permanently",
+    "Caliban has never tasted wine; he takes the bottle for a god and Stephano for a man dropped from heaven, and swears to serve him",
+    "Caliban mistakes Stephano for his father"
+   ],
+   "answer": 2,
+   "explain": "'I will kiss thy foot; I prithee, be my god' — one tyrant is exchanged for another in a mouthful of sack.",
+   "quote": "I will kiss thy foot",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "What does Caliban promise Stephano as his new master?",
+   "choices": [
+    "To teach him magic from Prospero's books",
+    "To introduce him to Miranda as a suitor",
+    "To build him a ship for escape",
+    "To show him every fertile inch of the island — its springs, berries, fish and wood — the same knowledge he once gave Prospero"
+   ],
+   "answer": 3,
+   "explain": "'I’ll show thee every fertile inch o’ the island' — Caliban's only wealth is knowledge of his own home, and he gives it to each new master.",
+   "quote": "I’ll show thee every fertile inch o’ the island; and I will kiss thy",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "Why is Caliban's transfer of loyalty so quick and total?",
+   "choices": [
+    "His experience of mastery is binary — a god or a tyrant — and drink plus kindness, however false, reads to him as liberation",
+    "He has been planning this betrayal for years",
+    "Stephano is actually his long-lost brother",
+    "Ariel has enchanted him to obey Stephano"
+   ],
+   "answer": 0,
+   "explain": "The pathos is that Caliban cannot imagine freedom, only a better owner; the comedy is that he chooses a drunken butler.",
+   "quote": "I will kiss thy foot",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "What does Trinculo's plan to exhibit Caliban in England reveal?",
+   "choices": [
+    "That Trinculo secretly works for Prospero",
+    "That the 'monster' is a commodity to him — a painted fish or a dead Indian draws paying crowds, and Caliban would make him rich",
+    "That Caliban is famous in England already",
+    "That Trinculo wants to free Caliban"
+   ],
+   "answer": 1,
+   "explain": "The colonising instinct appears in its pettiest form: wonder converted to gate money.",
+   "quote": "I will kiss thy foot",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "Why does the scene end with Caliban singing of freedom?",
+   "choices": [
+    "He has actually killed Prospero",
+    "Ariel has released him from service",
+    "Drunk and promised deliverance, he sings ''Ban, 'ban, Ca-Caliban has a new master' — his joy is real even though his liberator is a fraud",
+    "Stephano has signed a deed of emancipation"
+   ],
+   "answer": 2,
+   "explain": "The song is the scene's sting: the feeling of freedom arrives long before the fact of it.",
+   "quote": "I’ll show thee every fertile inch o’ the island; and I will kiss thy",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "What does this subplot parody in the main plot?",
+   "choices": [
+    "Miranda's courtship of Ferdinand",
+    "Gonzalo's commonwealth speech",
+    "Ariel's service to Prospero",
+    "Antonio's conspiracy in comic dress: low servants plot to murder a master and seize an island, just as dukes plotted above them"
+   ],
+   "answer": 3,
+   "explain": "Butler, jester and slave replay the courtiers' treason as farce — the play keeps asking what distinguishes them besides rank.",
+   "quote": "I will kiss thy foot",
+   "anchor": "Act II, Scene II · Another part of the island",
+   "part": 3
+  },
+  {
+   "q": "Why is Ferdinand carrying logs, a slave's task?",
+   "choices": [
+    "Prospero has set him the same labour as Caliban's, as a trial of his worthiness and patience before he can win Miranda",
+    "He lost a wager with Prospero",
+    "He is being punished for trespassing",
+    "He volunteered to help Caliban"
+   ],
+   "answer": 0,
+   "explain": "'I'll bear your logs the while' becomes Miranda's offer — the task is a test disguised as servitude.",
+   "quote": "I’ll bear your logs the while. Pray give me that;",
+   "anchor": "Act III, Scene I · Before Prospero’s cell",
+   "part": 4
+  },
+  {
+   "q": "Why does Miranda offer to carry the logs herself?",
+   "choices": [
+    "She wants to finish the work before Caliban returns",
+    "Love makes her reckless of her father's commands and of propriety; she would rather share his labour than watch him suffer it",
+    "Prospero has ordered her to help",
+    "She believes the logs are enchanted"
+   ],
+   "answer": 1,
+   "explain": "Her offer breaks her father's instruction not to visit Ferdinand — the first disobedience of an obedient girl, and it is for love.",
+   "quote": "I’ll bear your logs the while. Pray give me that;",
+   "anchor": "Act III, Scene I · Before Prospero’s cell",
+   "part": 4
+  },
+  {
+   "q": "Why does Ferdinand call Miranda 'Admired Miranda' and pun on her name?",
+   "choices": [
+    "He has forgotten her real name",
+    "He is quoting a song Ariel taught him",
+    "Miranda means 'wonderful, to be admired' — he plays on it because wonder is exactly what she is to him, the first woman he has courted in earnest",
+    "He believes she is a goddess of the island"
+   ],
+   "answer": 2,
+   "explain": "'Indeed, the top of admiration' — the wordplay is the courtship: her name is her description.",
+   "quote": "Indeed, the top of admiration; worth",
+   "anchor": "Act III, Scene I · Before Prospero’s cell",
+   "part": 4
+  },
+  {
+   "q": "Why do they exchange names and vows so quickly?",
+   "choices": [
+    "They fear Prospero will separate them forever that day",
+    "Ariel has cast a love spell on both",
+    "Ferdinand must sail with the tide",
+    "Each recognises the other as the answer to a lonely life — his among courts, hers among spirits — and Prospero's design depends on the bond forming fast and truly"
+   ],
+   "answer": 3,
+   "explain": "'O heaven, O earth, bear witness to this sound' — Ferdinand's vow is sworn like an oath in court, sealing the scene's contract.",
+   "quote": "O heaven, O earth, bear witness to this sound",
+   "anchor": "Act III, Scene I · Before Prospero’s cell",
+   "part": 4
+  },
+  {
+   "q": "Why does Prospero, watching unseen, bless what he pretended to forbid?",
+   "choices": [
+    "The opposition was a trial, not a refusal; seeing Ferdinand endure labour humbly and Miranda love sincerely, he confirms the match in his heart",
+    "He has been bribed by Ferdinand's promises",
+    "He fears Miranda will elope with Caliban",
+    "He wants to spite Alonso quickly"
+   ],
+   "answer": 0,
+   "explain": "'Fair encounter of two most rare affections!' The stern father is the author of the romance he pretends to obstruct.",
+   "quote": "O heaven, O earth, bear witness to this sound",
+   "anchor": "Act III, Scene I · Before Prospero’s cell",
+   "part": 4
+  },
+  {
+   "q": "What does Ferdinand say makes his labour a pleasure?",
+   "choices": [
+    "The logs are lighter than they look",
+    "Miranda's nearness and the thought of her transform slavery into delight — 'the mistress which I serve makes service labour' in effect",
+    "Ariel secretly helps him carry them",
+    "He expects to be paid in gold"
+   ],
+   "answer": 1,
+   "explain": "Love transvaluing work is the scene's theme — set against Caliban, for whom the same island's labour is torment.",
+   "quote": "I’ll bear your logs the while. Pray give me that;",
+   "anchor": "Act III, Scene I · Before Prospero’s cell",
+   "part": 4
+  },
+  {
+   "q": "Why does Caliban want Stephano to kill Prospero?",
+   "choices": [
+    "Prospero has promised Caliban to Ariel",
+    "Stephano has ordered the murder as a test",
+    "Prospero took his island and torments him; Caliban believes Stephano, as his new god, can brain Prospero in his sleep and seize his books and Miranda",
+    "Caliban wants Prospero's staff for himself"
+   ],
+   "answer": 2,
+   "explain": "Caliban's plot mirrors Antonio's exactly — murder a sleeping ruler, take his place — but told in the language of grievance.",
+   "quote": "Be not afeard",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "Why does Caliban insist Prospero's books must be seized first?",
+   "choices": [
+    "The books contain a map of buried treasure",
+    "Prospero cannot sleep without reading",
+    "The books belong to Sycorax by right",
+    "Without his books Prospero is 'but a sot' like Caliban himself — the books are the source of his command over spirits"
+   ],
+   "answer": 3,
+   "explain": "Caliban understands power better than the courtiers do: burn the books and the magician is a man.",
+   "quote": "Be not afeard",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "Why does Ariel, invisible, keep interrupting with 'Thou liest'?",
+   "choices": [
+    "To sow quarrels among the conspirators — Stephano beats Trinculo for words Ariel spoke — delaying and ridiculing the plot Prospero has already marked down",
+    "Ariel is trying to warn Caliban honestly",
+    "Ariel has joined the conspiracy against Prospero",
+    "Ariel is practising ventriloquism for the masque"
+   ],
+   "answer": 0,
+   "explain": "The spirit's mischief turns the murder plot into slapstick while keeping it harmless.",
+   "quote": "Be not afeard",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "What does Caliban's 'Be not afeard' speech reveal about him?",
+   "choices": [
+    "That he has secretly studied Prospero's books",
+    "That the supposed monster is the island's poet: he knows its sounds and sweet airs intimately and dreams of riches dropping from heaven",
+    "That he is really Ariel in disguise",
+    "That he plans to become a musician"
+   ],
+   "answer": 1,
+   "explain": "'The isle is full of noises' — the speech overturns the audience's idea of Caliban more completely than any defence could.",
+   "quote": "The isle is full of noises",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "Why does Caliban say the island's music 'gives delight and hurts not'?",
+   "choices": [
+    "He is describing Stephano's singing",
+    "He means the music cannot be heard by humans",
+    "Unlike Prospero's pinches and cramps, the island's own sounds are a kindness he loves — nature comforts the native whom art torments",
+    "He is quoting Miranda's lullaby"
+   ],
+   "answer": 2,
+   "explain": "'Sounds, and sweet airs, that give delight, and hurt not' — Caliban distinguishes the island itself from its ruler.",
+   "quote": "Sounds, and sweet airs, that give delight, and hurt not.",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "Why does Stephano keep threatening Trinculo during the plotting?",
+   "choices": [
+    "Trinculo keeps stealing the bottle",
+    "Trinculo is Prospero's spy",
+    "Stephano is jealous of Trinculo's wit",
+    "Drink and sudden grandeur have made the butler tyrannical; kingship, even imaginary, immediately reproduces Prospero's violence in miniature"
+   ],
+   "answer": 3,
+   "explain": "The subplot's lesson repeats at every level: give a man an island and he starts beating his subjects.",
+   "quote": "Be not afeard",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "Why does the scene end with the conspirators following Ariel's tabor and pipe?",
+   "choices": [
+    "Ariel leads them astray through briars and a filthy pond — the plot dissolves into a muddy wild-goose chase instead of a march on Prospero's cell",
+    "They are marching to attack the cell at once",
+    "They believe the music is Stephano's coronation",
+    "They are fleeing Alonso's party"
+   ],
+   "answer": 0,
+   "explain": "Music, which woke Gonzalo to save a king, here leads would-be killers into a horse-pond; Prospero's art governs both.",
+   "quote": "The isle is full of noises",
+   "anchor": "Act III, Scene II · Another part of the island",
+   "part": 5
+  },
+  {
+   "q": "Why does a banquet appear before the hungry courtiers, then vanish?",
+   "choices": [
+    "Caliban has poisoned the food and Ariel removes it",
+    "Prospero stages temptation and frustration: the 'three men of sin' are shown plenty they may not touch, as a first stroke of conscience",
+    "The banquet is a mirage caused by hunger",
+    "Sebastian orders it cleared away"
+   ],
+   "answer": 1,
+   "explain": "Strange shapes bring the feast with gentle actions of salutation — and Ariel, as harpy, snatches it away at the moment of eating.",
+   "quote": "You are three men of sin",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "Why does Ariel address Alonso, Antonio and Sebastian as 'three men of sin'?",
+   "choices": [
+    "They stole the ship's provisions",
+    "They insulted the Boatswain",
+    "They are the three who supplanted Prospero and cast him and his child out to sea; the island's powers have marked them for remembrance and repentance",
+    "They refused Gonzalo's commonwealth"
+   ],
+   "answer": 2,
+   "explain": "The accusation is precise — a bill of indictment delivered by Destiny's minister, naming the crime and its agents.",
+   "quote": "You are three men of sin, whom Destiny,",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "What punishment does Ariel announce for the three?",
+   "choices": [
+    "Immediate death by lightning",
+    "Exile to the Bermudas",
+    "Service to Caliban for twelve years",
+    "Lingering perdition on this desert island — madness and slow undoing — unless they repent with hearts sorrowing and lives clear in future"
+   ],
+   "answer": 3,
+   "explain": "The sentence has a door in it: repentance. Prospero's justice aims at amendment, not annihilation.",
+   "quote": "You are three men of sin",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "Why does Alonso hear, in the winds and thunder after Ariel leaves, the name of Prospero pronounced?",
+   "choices": [
+    "His conscience is waking: the elements themselves seem to billow and sing out his guilt — 'the thunder, that deep and dreadful organ-pipe, pronounced the name of Prosper'",
+    "Ariel is hiding and shouting the name",
+    "Sebastian is mocking him",
+    "He has gone deaf from the storm"
+   ],
+   "answer": 0,
+   "explain": "Alonso is the first of the three to break: he connects the island's wonders to his crime without being told the plot.",
+   "quote": "You are three men of sin",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "Why do Antonio and Sebastian draw swords and run off defiant instead of repenting?",
+   "choices": [
+    "They believe the harpy is Caliban in costume",
+    "Their guilt has hardened into bravado; they will fight sea-devils and fiends rather than confess — the contrast with Alonso measures their corruption",
+    "They are chasing the banquet's servants",
+    "They want to find Ferdinand first"
+   ],
+   "answer": 1,
+   "explain": "Gonzalo must send attendants after them to keep them from harm in their distraction — defiance is its own madness.",
+   "quote": "You are three men of sin",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "What does Prospero's aside — 'My high charms work' — tell us about his feelings?",
+   "choices": [
+    "He is surprised the spell worked at all",
+    "He regrets frightening Alonso",
+    "He is gratified: his enemies are now 'in his power' and his project nears its end — but the satisfaction is in control, not yet in mercy",
+    "He is boasting to Miranda"
+   ],
+   "answer": 2,
+   "explain": "'My high charms work, and these mine enemies are all knit up in their distractions' — the next act of his soul must be forgiveness, which has not yet come.",
+   "quote": "My high charms work",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "Why does Gonzalo interpret the banquet spirits' behaviour as gentle and mannerly?",
+   "choices": [
+    "He has seen such spirits in Naples",
+    "He wants to calm Alonso with flattery",
+    "He mistakes them for the ship's cooks",
+    "Even in wonder he reads charitably — the shapes' 'gentle actions of salutations' strike him as more civil than many humans"
+   ],
+   "answer": 3,
+   "explain": "Gonzalo's wonder is the healthy response the scene sets against guilt and defiance: amazement without terror.",
+   "quote": "My high charms work",
+   "anchor": "Act III, Scene III · Another part of the island",
+   "part": 6
+  },
+  {
+   "q": "Why does Prospero give Miranda to Ferdinand with such solemn warnings?",
+   "choices": [
+    "He bestows his 'rich gift' freely but warns that if Ferdinand breaks her virgin-knot before the rites, discord and barren hatred will follow their union",
+    "He secretly hopes Ferdinand will refuse her",
+    "He is required by law to recite the warnings",
+    "He wants to delay the wedding until Milan"
+   ],
+   "answer": 0,
+   "explain": "The warning is a father's gravity: the match he engineered must still be entered chastely and lawfully to prosper.",
+   "quote": "Let me live here ever",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "What is the masque of Iris, Ceres and Juno meant to celebrate?",
+   "choices": [
+    "Prospero's return to Milan",
+    "A contract of true love blessed by fertility, plenty and marriage — the goddesses sing the couple into a fruitful, faithful future",
+    "Caliban's pardon",
+    "The anniversary of the shipwreck"
+   ],
+   "answer": 1,
+   "explain": "Ceres blesses the earth, Juno the marriage; the masque is Prospero's art at its most benign — blessing, not vengeance.",
+   "quote": "This is a most majestic vision, and",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why does Prospero break off the masque so abruptly?",
+   "choices": [
+    "Ferdinand insults the performance",
+    "Ariel reports that Alonso is dying",
+    "He suddenly remembers Caliban's conspiracy against his life — 'I had forgot that foul conspiracy' — and the revels dissolve with his temper",
+    "The spirits refuse to continue"
+   ],
+   "answer": 2,
+   "explain": "The interruption is the point: even at his most godlike, Prospero is a man whose plots can be plotted against.",
+   "quote": "I had forgot that foul conspiracy",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "What does 'Our revels now are ended' go on to say about the masque's spirits?",
+   "choices": [
+    "That the actors have gone to supper",
+    "That magic is a fraud Prospero regrets",
+    "That the island will sink that night",
+    "They were all spirits, melted into air — and, like them, towers, palaces and the great globe itself shall dissolve, leaving not a rack behind"
+   ],
+   "answer": 3,
+   "explain": "The speech turns a stage effect into a philosophy of impermanence — Prospero meditating on his own art and life.",
+   "quote": "Our revels now are ended",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why does Prospero call human life 'such stuff as dreams are made on'?",
+   "choices": [
+    "In the speech's logic, our existence is as insubstantial as the pageant — rounded, like the vision, with a sleep",
+    "He believes everyone on the island is literally dreaming",
+    "He is quoting Sycorax's spellbook",
+    "He wants Ferdinand to take a nap"
+   ],
+   "answer": 0,
+   "explain": "'We are such stuff as dreams are made on, and our little life is rounded with a sleep' — the magician applies his own vanishing trick to mankind.",
+   "quote": "As dreams are made on",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why does Prospero ask Ferdinand not to be troubled by his agitation?",
+   "choices": [
+    "He is angry at Ferdinand personally",
+    "His passion after remembering the plot has disturbed the young man; Prospero excuses it as the infirmity of age and takes a turn on the turf to still his beating mind",
+    "He wants to test Ferdinand's temper",
+    "He is pretending anger as another trial"
+   ],
+   "answer": 1,
+   "explain": "The apology is a crack in the magician's composure — the audience sees the cost of twelve years of vigilance.",
+   "quote": "Our revels now are ended",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "What trap does Prospero set for Caliban's party in this scene?",
+   "choices": [
+    "A pit dug before the cell door",
+    "A banquet of poisoned wine",
+    "Glistering apparel hung on a line — fine clothes that will distract Stephano and Trinculo from murder to theft, and betray them",
+    "A false Prospero made of straw"
+   ],
+   "answer": 2,
+   "explain": "Ariel reports the conspirators are in the pond; Prospero hangs out finery as bait, knowing vanity will do the rest.",
+   "quote": "Let me live here ever",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why do the clothes matter thematically?",
+   "choices": [
+    "The clothes are Prospero's coronation robes",
+    "Caliban needs clothes for the wedding",
+    "The clothes are enchanted to burn traitors",
+    "The low conspirators will quarrel over garments while their murder evaporates — ambition reduced to dressing up, as Antonio's was to a crown"
+   ],
+   "answer": 3,
+   "explain": "Stephano strutting in a stolen gown is the subplot's whole critique: power imagined as wardrobe.",
+   "quote": "Let me live here ever",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why does Ferdinand say he would live on the island forever?",
+   "choices": [
+    "With Miranda, and Prospero as an oracle for a father, the island of exile has become his paradise — 'let me live here ever'",
+    "He fears returning to a Naples without his father",
+    "He has been enchanted to forget Naples",
+    "He wants to inherit Prospero's magic"
+   ],
+   "answer": 0,
+   "explain": "The line completes the island's transformation: prison to Prospero, it is Eden to his daughter's lover.",
+   "quote": "Let me live here ever",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why does Prospero praise Ariel's performance of Ceres?",
+   "choices": [
+    "Ariel wrote the masque himself",
+    "Ariel has played the goddess 'enchantingly' — the praise marks their working harmony just before Prospero must set the spirit free",
+    "Ceres was Ariel's mother",
+    "Prospero is flattering Ariel into one last task"
+   ],
+   "answer": 1,
+   "explain": "'My dainty Ariel' — affection has grown inside the contract of service, which makes the coming release an act of love as well as debt.",
+   "quote": "This is a most majestic vision, and",
+   "anchor": "Act IV, Scene I · Before Prospero’s cell",
+   "part": 7
+  },
+  {
+   "q": "Why does Prospero decide to forgive his enemies?",
+   "choices": [
+    "He has learned Alonso has already died",
+    "He fears Fortinbras's approach",
+    "Ariel's report — that the prisoners suffer and Gonzalo weeps — moves him: a spirit of air feels tenderness, so he, a man, must feel it more; 'the rarer action is in virtue than in vengeance'",
+    "His magic is failing with age"
+   ],
+   "answer": 2,
+   "explain": "'Do I take part: the rarer action is in virtue than in vengeance' — the whole play turns on this sentence.",
+   "quote": "In virtue than in vengeance",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "What does Prospero renounce along with his revenge?",
+   "choices": [
+    "His claim to Milan",
+    "His daughter's marriage",
+    "His memory of the island",
+    "His magic itself: he will break his staff, bury it, and drown his book deeper than any plummet sounded"
+   ],
+   "answer": 3,
+   "explain": "'I’ll break my staff... and deeper than did ever plummet sound I’ll drown my book' — forgiveness and abjuration are one act.",
+   "quote": "And deeper than did ever plummet sound",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "What does the great invocation — 'Ye elves of hills' — catalogue before the renunciation?",
+   "choices": [
+    "The full range of his art: elves, demi-puppets, tides, winds, earthquakes, graves opened — everything his rough magic has commanded, now to be abjured",
+    "The names of all his ancestors",
+    "The islands he has visited",
+    "The spirits who betrayed him"
+   ],
+   "answer": 0,
+   "explain": "The speech is a farewell inventory: he names his powers precisely because he is giving them up forever.",
+   "quote": "Ye elves of hills, brooks, standing lakes, and groves",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why does Prospero draw the charmed circle and bring his enemies inside it?",
+   "choices": [
+    "To sacrifice them to the island's spirits",
+    "To restore them gently from their charmed madness to reason, so that recognition, repentance and reconciliation can happen face to face",
+    "To transport them all to Milan instantly",
+    "To show Miranda a magic trick"
+   ],
+   "answer": 1,
+   "explain": "The circle is the stage of the ending: within it, identities are handed back — father to son, dukedom to duke, brother to brother.",
+   "quote": "Ye elves of hills, brooks, standing lakes, and groves",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why is Alonso's restoration of the dukedom not enough for Prospero?",
+   "choices": [
+    "Prospero wants Naples as well as Milan",
+    "Prospero requires Antonio's execution first",
+    "Prospero demands the deeper thing: that Alonso repent — and Alonso, who has lost a son as Prospero 'lost' a daughter, resigns the dukedom with true sorrow",
+    "Prospero demands a fleet of ships"
+   ],
+   "answer": 2,
+   "explain": "The reconciliation works because Alonso's grief has made him honest; his resignation is the fruit of Act III's harpy.",
+   "quote": "In virtue than in vengeance",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why does Prospero's forgiveness of Antonio ring hollow on Antonio's side?",
+   "choices": [
+    "Antonio has been struck dumb by the spell permanently",
+    "Antonio has already left the circle",
+    "Antonio repents in a long speech of apology",
+    "Antonio says nothing — no repentance is spoken; Prospero forgives him while calling him a villain, and the silence is left standing"
+   ],
+   "answer": 3,
+   "explain": "Prospero's 'I do forgive thee, unnatural though thou art' is answered by silence — the play refuses to pretend every wound closes.",
+   "quote": "In virtue than in vengeance",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why does the revelation of Ferdinand and Miranda playing chess delight Alonso so much?",
+   "choices": [
+    "He believed Ferdinand drowned; finding him alive and betrothed to Prospero's daughter turns his loss into the union of the two houses that wronged each other",
+    "He wins the chess game against Miranda",
+    "He learns Caliban has been caught",
+    "He discovers treasure in the cell"
+   ],
+   "answer": 0,
+   "explain": "The chess game is a lovers' quarrel in miniature — 'Sweet lord, you play me false' — staged inside the larger reconciliation.",
+   "quote": "How many goodly creatures are there here!",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "What does Miranda's 'O brave new world' express?",
+   "choices": [
+    "Her fear of returning to Milan",
+    "Seeing a company of noble humans for the first time, she is rapturous — while Prospero's dry ''Tis new to thee' reminds us what these 'goodly creatures' have done",
+    "Her wish to stay on the island",
+    "Her belief that the courtiers are spirits"
+   ],
+   "answer": 1,
+   "explain": "'How beauteous mankind is! O brave new world that has such people in’t!' Innocence and experience speak in the same breath.",
+   "quote": "How beauteous mankind is! O brave new world",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why does Prospero acknowledge Caliban — 'this thing of darkness I acknowledge mine'?",
+   "choices": [
+    "He admits Caliban is his son",
+    "He agrees to give Caliban the island back at once",
+    "He accepts his share of responsibility for Caliban — his creature, his pupil, his darkness — even while pardoning him on condition of service",
+    "He confesses Caliban does not exist"
+   ],
+   "answer": 2,
+   "explain": "The line is Prospero's self-knowledge arriving: the monster he cursed is partly his own making and charge.",
+   "quote": "How many goodly creatures are there here!",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why does Ariel's release complete Prospero's own liberation?",
+   "choices": [
+    "Ariel's freedom cancels Prospero's dukedom",
+    "Ariel must carry the ship to Naples alone",
+    "Prospero fears Ariel's revenge",
+    "Freeing the spirit he bound is the last exercise of the power he is renouncing — 'to the elements be free' — and Prospero cannot be free of the island while he holds anything captive"
+   ],
+   "answer": 3,
+   "explain": "'Be free, and fare thou well' — master and servant are discharged together; the next voice we hear is Prospero begging the audience for the same release.",
+   "quote": "Where the bee sucks, there suck I:",
+   "anchor": "Act V, Scene I · Before the cell of Prospero",
+   "part": 8
+  },
+  {
+   "q": "Why does Prospero say his charms are 'all o’erthrown'?",
+   "choices": [
+    "He has broken his staff and drowned his book; the magician stands before the audience as a mere man — and actor — with only his own faint strength",
+    "Caliban has stolen his magic in the night",
+    "Ariel has refused to help him sail home",
+    "The island's spirits have rebelled"
+   ],
+   "answer": 0,
+   "explain": "'Now my charms are all o’erthrown, and what strength I have’s mine own' — the epilogue begins where the magic ends.",
+   "quote": "Now my charms are all o’erthrown,",
+   "anchor": "Epilogue",
+   "part": 9
+  },
+  {
+   "q": "Why must the audience's applause set Prospero free?",
+   "choices": [
+    "The ship cannot sail without noise to frighten gulls",
+    "Within the play's fiction he needs their 'good hands' and gentle breath to fill his sails; as an actor, he needs their pardon to leave the stage",
+    "He is under arrest until the crowd votes",
+    "Custom requires the villain to be applauded"
+   ],
+   "answer": 1,
+   "explain": "'Let your indulgence set me free' — the release he granted Ariel, Caliban and his enemies must now be granted to him.",
+   "quote": "Let your indulgence set me free",
+   "anchor": "Epilogue",
+   "part": 9
+  },
+  {
+   "q": "Why does he ask to be relieved by prayer?",
+   "choices": [
+    "He wants the audience to join a religious service",
+    "He fears excommunication for practising magic",
+    "His project is spent and his ending, he says, is despair unless prayer — mercy assaulting heaven itself — pierces to free him from his faults",
+    "He is confessing to a real crime"
+   ],
+   "answer": 2,
+   "explain": "The epilogue turns the play's theme outward: as you would be pardoned of your crimes, let your indulgence free me.",
+   "quote": "As you from crimes would pardon’d be,",
+   "anchor": "Epilogue",
+   "part": 9
+  },
+  {
+   "q": "What parallel does the epilogue draw between Prospero and the audience?",
+   "choices": [
+    "Both have lived on the island for twelve years",
+    "Both have lost a dukedom",
+    "Both practise magic secretly",
+    "Both need mercy they cannot command: he freed others when he held power; now powerless, he asks the same grace from those who watched"
+   ],
+   "answer": 3,
+   "explain": "Forgiveness, the play's rarest action, is finally requested from the house — the last circle Prospero draws includes us.",
+   "quote": "Let your indulgence set me free",
+   "anchor": "Epilogue",
+   "part": 9
+  },
+  {
+   "q": "Why is it fitting that Prospero, not another character, speaks the epilogue?",
+   "choices": [
+    "The play has been his production from tempest to masque; only its author-figure can dismiss the audience and confess the artifice",
+    "He is the only character still on the island",
+    "Shakespeare always gives epilogues to villains",
+    "Ariel refused to speak it"
+   ],
+   "answer": 0,
+   "explain": "The director steps out of the direction: the man who staged everything asks to be released from his own staging.",
+   "quote": "Now my charms are all o’erthrown,",
+   "anchor": "Epilogue",
+   "part": 9
+  },
+  {
+   "q": "What does Prospero promise if the audience applauds?",
+   "choices": [
+    "A second masque performed by Ariel",
+    "Nothing but gratitude — his spirits are gone; all he can offer is that their applause will fill his sails and please him, or his ending is despair",
+    "Gold from the island's treasure",
+    "To reveal where his book is buried"
+   ],
+   "answer": 1,
+   "explain": "The bargain is naked: applause for freedom, prayer for pardon — the magician's last spell is a request.",
+   "quote": "As you from crimes would pardon’d be,",
+   "anchor": "Epilogue",
+   "part": 9
+  }
+ ]
+}
