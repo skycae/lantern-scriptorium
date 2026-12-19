@@ -249,6 +249,29 @@ def shk_tf():
         return t.title().replace('The ', '').rstrip('.')
     return f
 SHK = dict(author='William Shakespeare', shelf='Epics & Plays', verse=True, speakers=True, head=r'^(ACT [IVX]+\.?\s*$|SCENE [IVX]+\.|EPILOGUE\.?\s*$|THE PROLOGUE\.?\s*$)')
+def toc_marks(f, toc, body):
+    """Chapter titles from a contents list whose chapters are a Roman numeral line, then the title (and a page number);
+    each body line that is only that Roman numeral starts the chapter. Long titles keep their first part and the dates."""
+    import os
+    if not os.path.exists(SRC + f): return {}
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    titles = {}; i = toc
+    while i < body:
+        m = re.fullmatch(r'([IVXL]+)\.?\s*', L[i])
+        if m:
+            j = i + 1; t = []
+            while not L[j].strip(): j += 1
+            while L[j].strip(): t.append(L[j].strip()); j += 1
+            t = re.sub(r'[ .]*\d+$', '', ' '.join(t)); t = re.sub(r'(\s*\.)+\s*$', '', t)
+            date = re.search(r'\(\d{4}[^)]*\)\s*$', t)
+            t = nice(t.split('--')[0].split('(')[0]) + (' ' + date.group(0).strip() if date and '(' not in t.split('--')[0] else '')
+            titles[m.group(1)] = t; i = j
+        else: i += 1
+    out = {}
+    for n in range(body, len(L)):
+        m = re.fullmatch(r'([IVXL]+)\.?\s*', L[n])
+        if m and m.group(1) in titles: out[n + 1] = f"{m.group(1)}. {titles[m.group(1)]}"
+    return out
 def play(id, pg, title, year, blurb):
     return dict(SHK, id=id, pg=pg, file=f's{pg}.txt', title=title, year=year, blurb=blurb, start=shk_start(f's{pg}.txt'), tf=shk_tf(), skip=r'^heard\.$')
 CAES = r'^(CAIUS JULIUS CAESAR|CAIUS JULIUS CASAR|D\. OCTAVIUS CAESAR AUGUSTUS|TIBERIUS NERO CAESAR|CAIUS CAESAR CALIGULA|TIBERIUS CLAUDIUS DRUSUS CAESAR|NERO CLAUDIUS CAESAR|SERGIUS SULPICIUS GALBA|A\.  SALVIUS OTHO|AULUS VITELLIUS|T\. FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS DOMITIANUS)\.'
@@ -337,6 +360,9 @@ dict(id='plutarch-3', pg=14140, file='14140.txt', fixes={'he died.[621] FOOTNOTE
      blurb='Paired lives of famous Greeks and Romans: Crassus, Pompey, Alexander the Great, Julius Caesar and Cato the Younger.', start=94, head=r'^(LIFE OF|COMPARISON OF)', drop=r'^FOOTNOTES:'),
 dict(id='plutarch-4', pg=44315, file='44315.txt', title="Plutarch's Lives, Vol. 4", author='Plutarch', year='c. 100', tr='Aubrey Stewart and George Long', shelf='History',
      blurb='Paired lives of famous Greeks and Romans: the Gracchi, Demosthenes and Cicero, Mark Antony, Brutus and more.', start=125, head=r'^(LIFE OF|COMPARISON OF)', drop=r'^FOOTNOTES:'),
+dict(id='bourinot-canada', pg=22557, file='22557.txt', title='The Story of Canada', author='John George Bourinot', year='1897', shelf='History',
+     blurb='Canada from the first European voyages through New France, the British conquest and Confederation to the 1920s.',
+     start=731, marks=toc_marks('22557.txt', 203, 728), stop=r'^INDEX\.', strip=r'\{\d+\}', skip=r"^\s*$|^[A-Z][A-Z .,:;'’()0-9-]+\.?$"),
 dict(id='suetonius', pg=6400, file='6400.txt', title='The Twelve Caesars', author='Suetonius', year='121', tr='Alexander Thomson, revised by T. Forester', shelf='History',
      blurb='Gossipy, vivid lives of the first Roman emperors, from Julius Caesar to Domitian.', start=159, head=CAES, stop=r'^THE END OF THE TWELVE CAESARS', tf=lambda t: nice(t.replace('CASAR','CAESAR').split('[')[0])),
 dict(id='tacitus-germany', pg=7524, file='7524.txt', title='Germany and Agricola', author='Tacitus', year='98', tr='Oxford translation', shelf='History',
