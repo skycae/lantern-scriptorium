@@ -4481,6 +4481,138 @@
 ]
 },
 {
+"id": "bourinot-canada",
+"title": "The Story of Canada",
+"author": "John George Bourinot",
+"year": "1897",
+"blurb": "Canada from the first European voyages through New France, the British conquest and Confederation to the 1920s.",
+"shelf": "History",
+"chapters": 30,
+"chars": 631692,
+"contents": [
+[
+"I. Introduction",
+0
+],
+[
+"II. The Dawn of Discovery in Canada",
+1
+],
+[
+"III. A Breton Sailor Discovers Canada and Its Great River",
+2
+],
+[
+"IV. From Cartier to De Monts",
+3
+],
+[
+"V. The French Occupation of Acadia and the Foundation of Port Royal",
+4
+],
+[
+"VI. Samuel Champlain in the Valley of the St. Lawrence",
+5
+],
+[
+"VII. Gentlemen-Adventurers in Acadia",
+6
+],
+[
+"VIII. The Canadian Indians and the Iroquois: Their Organisation, Character, and Customs",
+7
+],
+[
+"IX. Convents and Hospitals (1635-1652)",
+8
+],
+[
+"X. Years of Gloom (1652-1667)",
+9
+],
+[
+"XI. Canada As a Royal Province (1663-1759)",
+10
+],
+[
+"XII. The Period of Exploration and Discovery (1634-1687)",
+11
+],
+[
+"XIII. The Period of Exploration and Discovery (1672-1687)",
+12
+],
+[
+"XIV. Canada and Acadia (1672-1713)",
+13
+],
+[
+"XV. Acadia and Ile Royale (1713-1748)",
+14
+],
+[
+"XVI. The Struggle for Dominion in the Great Valleys of North America (1748-1756)",
+15
+],
+[
+"XVII. The Struggle for Dominion in the Great Valleys of North America (1756-1758)",
+16
+],
+[
+"XVIII. The Struggle for Dominion in the Valley of the St. Lawrence (1759-1763)",
+17
+],
+[
+"XIX. A Period of Transition (1760-1774)",
+18
+],
+[
+"XX. The American Revolution (1774-1783)",
+19
+],
+[
+"XXI. Coming of the Loyalists",
+20
+],
+[
+"XXII. Foundation of New Provinces (1792-1812)",
+21
+],
+[
+"XXIII. The War of 1812-1815",
+22
+],
+[
+"XXIV. Political Strife and Rebellion",
+23
+],
+[
+"XXV. Responsible Government and Its Results (1839-1867)",
+24
+],
+[
+"XXVI. End of the Rule of Fur Traders (1670-1885)",
+25
+],
+[
+"XXVII. British Columbia and Prince Edward Island Enter the Union (1867-1891)",
+26
+],
+[
+"XXVIII. Canada As a Nation",
+27
+],
+[
+"XXIX. French Canada",
+28
+],
+[
+"XXX. Recent Development of Canada",
+29
+]
+]
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",
