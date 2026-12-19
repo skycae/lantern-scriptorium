@@ -364,7 +364,7 @@ h3.sec:first-child{margin-top:0}
   .scene{height:118px}
   .crest .who{font-size:17px}
   .hbtn .lbl{display:none}
-  #btnRain .lbl{display:inline;font-size:11px}
+  #btnRain .lbl,#btnMusic .lbl{display:inline;font-size:11px}
   .wardrobe{grid-template-columns:1fr}
   .wardrobe>div:first-child{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin:-16px -18px 0;padding:10px 18px 8px;border-bottom:1px solid var(--vellum-edge);box-shadow:0 6px 10px -8px rgba(0,0,0,.5)}
   .wardrobe .preview{width:120px;max-width:120px;margin:0;padding:6px}
@@ -473,6 +473,7 @@ h3.sec:first-child{margin-top:0}
         <button class="hbtn" id="btnLibrary" title="Open the library"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h3v12H2zM6 3h3v11H6zM10.2 3.4l2.8-.8 2.2 10.6-2.8.8z" fill="currentColor"/></svg><span class="lbl">Library</span></button>
         <button class="hbtn" id="btnWardrobe" title="Change your scholar and familiar"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="currentColor"/><path d="M2 15c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5z" fill="currentColor"/></svg><span class="lbl">Wardrobe</span></button>
         <button class="hbtn" id="btnRain" aria-pressed="false" title="Rain sounds: tap to turn on or off"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 9a3 3 0 0 1 .4-6A4 4 0 0 1 12 4a2.5 2.5 0 0 1 0 5z" fill="currentColor"/><path d="M5 11l-1 3M8 11l-1 3M11 11l-1 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="lbl" id="rainLbl">Rain: off</span></button>
+        <button class="hbtn" id="btnMusic" aria-pressed="false" title="Background music: tap to change"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5l8-1.5v9.2a2.2 2.2 0 1 1-1.4-2V4.2L7.4 5.2v7a2.2 2.2 0 1 1-1.4-2z" fill="currentColor"/></svg><span class="lbl" id="musicLbl">Music: off</span></button>
       </div>
     </div>
   </section>
@@ -1437,6 +1438,34 @@ function rain(on){
     const src=a.createBufferSource();src.buffer=buf;src.loop=true;const lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2400;const hp=a.createBiquadFilter();hp.type="highpass";hp.frequency.value=180;const g=a.createGain();g.gain.value=0;g.gain.linearRampToValueAtTime(.5,a.currentTime+1.5);src.connect(hp).connect(lp).connect(g).connect(a.destination);src.start();rainNode={src,g}}
   else if(!on&&rainNode){const{src,g}=rainNode;g.gain.linearRampToValueAtTime(0,a.currentTime+.8);setTimeout(()=>src.stop(),900);rainNode=null}
 }
+/* ===== background music: a gentle lute-and-drone tune made in code (never repeats exactly) ===== */
+let MUS=null;const MUS_VOL=[0,.22,.45],MUS_NAMES=["off","soft","full"];
+const MUS_CHORDS=[[50,57,62,65],[48,55,60,64],[46,53,58,62],[53,60,65,69],[50,57,62,65],[45,52,57,64],[46,53,58,62],[48,55,60,67]];
+const mf=n=>440*Math.pow(2,(n-69)/12);
+function music(level){
+  const a=ac();if(!a)return;if(a.state==="suspended")a.resume();
+  if(!level){if(MUS){const m=MUS;MUS=null;clearInterval(m.timer);m.out.gain.cancelScheduledValues(a.currentTime);m.out.gain.setTargetAtTime(0,a.currentTime,.4);setTimeout(()=>{try{m.out.disconnect()}catch{}},2500)}return}
+  if(MUS){MUS.out.gain.setTargetAtTime(MUS_VOL[level],a.currentTime,.5);return}
+  const out=a.createGain();out.gain.value=0;out.gain.setTargetAtTime(MUS_VOL[level],a.currentTime,1.2);
+  const lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2600;
+  const dl=a.createDelay(1);dl.delayTime.value=.42;const fb=a.createGain();fb.gain.value=.32;const wet=a.createGain();wet.gain.value=.35;
+  lp.connect(out);lp.connect(dl);dl.connect(fb).connect(dl);dl.connect(wet).connect(out);out.connect(a.destination);
+  const m={out,bus:lp,next:a.currentTime+.3,step:0,chord:0,last:62,drone:null};MUS=m;
+  const pluck=(t,n,v)=>{const o=a.createOscillator(),o2=a.createOscillator(),g=a.createGain(),f=a.createBiquadFilter();o.type="triangle";o2.type="sine";o.frequency.value=mf(n);o2.frequency.value=mf(n+12);f.type="lowpass";f.frequency.setValueAtTime(3200,t);f.frequency.exponentialRampToValueAtTime(700,t+1.2);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+2.4);const g2=a.createGain();g2.gain.value=.25;o.connect(f);o2.connect(g2).connect(f);f.connect(g).connect(m.bus);o.start(t);o2.start(t);o.stop(t+2.5);o2.stop(t+2.5)};
+  const drone=(t,ch)=>{if(m.drone){const d=m.drone;d.g.gain.setTargetAtTime(0,t,1.2);setTimeout(()=>{try{d.o.forEach(x=>x.stop())}catch{}},6000)}
+    const g=a.createGain();g.gain.value=0;g.gain.setTargetAtTime(.05,t,1.5);const o=[ch[0]-12,ch[1]-12].flatMap(n=>[0,4].map(dt=>{const x=a.createOscillator();x.type="sine";x.frequency.value=mf(n);x.detune.value=dt;x.connect(g);x.start(t);return x}));g.connect(m.bus);m.drone={g,o}};
+  const tick=()=>{if(MUS!==m)return;while(m.next<a.currentTime+.6){const t=m.next,beat=.62;
+      if(m.step%16===0){m.chord=(m.chord+(Math.random()<.7?1:2))%MUS_CHORDS.length;drone(t,MUS_CHORDS[m.chord]);pluck(t,MUS_CHORDS[m.chord][0],.16)}
+      const ch=MUS_CHORDS[m.chord],pool=[...ch,ch[1]+12,ch[2]+12];
+      if(Math.random()<.78){let n=pool.reduce((best,x)=>Math.abs(x-m.last)<Math.abs(best-m.last)&&x!==m.last?x:best,pool[(Math.random()*pool.length)|0]);if(Math.random()<.35)n=pool[(Math.random()*pool.length)|0];m.last=n;pluck(t+(Math.random()-.5)*.03,n,.07+Math.random()*.05)}
+      m.step++;m.next+=beat*(Math.random()<.15?2:1)}};
+  tick();m.timer=setInterval(tick,200);
+}
+function musicLabel(l){$("#musicLbl").textContent="Music: "+MUS_NAMES[l];$("#btnMusic").setAttribute("aria-pressed",String(l>0));$("#btnMusic").title=l?"Music is "+MUS_NAMES[l]+". Tap to "+(l<2?"turn it up":"turn it off")+".":"Music is off. Tap for soft lute music."}
+$("#btnMusic").addEventListener("click",()=>{const l=((S.settings.music|0)+1)%3;S.settings.music=l;musicLabel(l);music(l);if(l===1)toast("Soft music on 🎵");save()});
+// browsers only allow sound after a tap, so a saved "on" starts with the first tap
+document.addEventListener("pointerdown",function first(){document.removeEventListener("pointerdown",first);if(S.settings.music&&!MUS)music(S.settings.music)},{once:false});
 function rainLabel(on){$("#rainLbl").textContent="Rain: "+(on?"on":"off");$("#btnRain").title=on?"Rain sounds are on. Tap to turn them off.":"Rain sounds are off. Tap to hear rain on the windows."}
 $("#btnRain").addEventListener("click",()=>{const on=!(S.settings.rain&&rainNode);S.settings.rain=on;$("#btnRain").setAttribute("aria-pressed",String(on));rainLabel(on);if(on)toast("Rain sounds on 🌧");document.querySelectorAll("#wall .rain").forEach(g=>g.style.display=on?"inline":"none");rain(on);save()});
 
@@ -1500,7 +1529,7 @@ $("#familiarBtn").addEventListener("click",pet);$("#petBtn").addEventListener("c
 function renderAll(){
   document.documentElement.style.setProperty("--read-size",(S.settings.readSize||20)+"px");
   renderHud();renderGoal();renderPortrait();renderFamiliar();renderTrinkets();renderQuests();drawCandle(1);
-  $("#btnRain").setAttribute("aria-pressed","false");S.settings.rain=false;rainLabel(false);drawWall();greet();
+  $("#btnRain").setAttribute("aria-pressed","false");S.settings.rain=false;rainLabel(false);musicLabel(S.settings.music|0);drawWall();greet();
 }
 (async function boot(){
   const saved=lsGet("lantern-save");try{if(saved)S=merge(JSON.parse(saved))}catch{}
