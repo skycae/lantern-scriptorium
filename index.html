@@ -441,6 +441,28 @@ h3.sec:first-child{margin-top:0}
   .mobtabs button{min-height:0!important;padding:4px;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px}
   .mobtabs button svg{width:18px;height:18px;margin:0}
 }
+/* phone upright, reading: slim header so the page gets the room */
+@media (max-width:980px) and (orientation:portrait){
+  .app[data-view="read"] .scene{height:calc(58px + env(safe-area-inset-top,0px))!important;border-bottom-width:3px}
+  .app[data-view="read"] .hud{padding:7px max(10px,env(safe-area-inset-left,0px)) 0!important;align-items:center;gap:8px}
+  .app[data-view="read"] .crest{display:flex;align-items:center;gap:8px;padding:4px 10px;max-width:none;flex:0 1 auto}
+  .app[data-view="read"] .crest .who{font-size:15px}
+  .app[data-view="read"] .crest .rank,.app[data-view="read"] .crest .inkline,.app[data-view="read"] .crest .goal{display:none}
+  .app[data-view="read"] .crest .inkbar{width:56px;margin:0;flex:0 0 auto}
+  .app[data-view="read"] .hud-btns{flex-wrap:nowrap;gap:6px}
+  .app[data-view="read"] .hbtn{min-height:38px;min-width:38px;padding:4px 10px;justify-content:center}
+  .app[data-view="read"] #btnRain .lbl,.app[data-view="read"] #btnMusic .lbl{display:none}
+  .app[data-view="read"] .desk{padding-block:6px!important}
+  .app[data-view="read"] .bookbar{padding:6px 10px;gap:6px}
+  .app[data-view="read"] .bookbar .ttl{flex:1 1 calc(100% - 110px);display:flex;align-items:baseline;gap:8px}
+  .app[data-view="read"] .bookbar .ttl b{font-size:17px;min-width:0}
+  .app[data-view="read"] .bookbar .ttl span{flex:0 0 auto;white-space:nowrap}
+  .app[data-view="read"] .bookbar #quizBtn{order:0;min-height:34px;padding:4px 12px}
+  .app[data-view="read"] .bookbar>:not(.ttl):not(#quizBtn){order:2}
+  .app[data-view="read"] .bookbar select{flex:1 1 auto;max-width:none}
+  .app[data-view="read"] .bookbar .btn.small{min-height:36px}
+  .app[data-view="read"] .pages{padding-block:14px 48px}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
@@ -458,7 +480,7 @@ h3.sec:first-child{margin-top:0}
     <span class="hint" id="installHint"></span>
   </div>
 </div>
-<div class="app" id="app">
+<div class="app" id="app" data-view="read">
   <section class="scene" aria-label="The scriptorium">
     <svg class="wall" id="wall" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
     <div class="hud">
@@ -1192,7 +1214,7 @@ function renderLedgerIfOpen(){if(!$("#panelLedger").hidden)renderLedger()}
 /* ================= tabs & views ================= */
 function setTab(t){document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));$("#panelNotes").hidden=t!=="notes";$("#panelQuests").hidden=t!=="quests";$("#panelLedger").hidden=t!=="ledger";if(t==="ledger")renderLedger();if(t==="quests")renderQuests()}
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
-function setView(v,fromHist){if(!fromHist&&$("#desk").dataset.view!==v)try{history.pushState({v},"")}catch{}$("#desk").dataset.view=v;document.querySelectorAll(".mobtabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.view===v)))}
+function setView(v,fromHist){if(!fromHist&&$("#desk").dataset.view!==v)try{history.pushState({v},"")}catch{}$("#desk").dataset.view=v;$("#app").dataset.view=v;document.querySelectorAll(".mobtabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.view===v)))}
 document.querySelectorAll(".mobtabs button").forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
 
 /* ================= modal ================= */
