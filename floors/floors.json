@@ -1,12 +1,8 @@
 [
-  {"id":"observatory","name":"Planetary Observatory","subject":"Astronomy","short":"Real worlds through a great telescope","file":"floors/observatory.json","glow":"#c3a6e0",
-   "win":"radial-gradient(circle at 50% 28%,#f3c9a0 0 7px,transparent 8px),linear-gradient(#123a40 0 22%,#5b8fb9 22% 42%,#c3a6e0 42% 62%,#3f9e7a 62%)"},
-  {"id":"greenhouse","name":"Greenhouse","subject":"Botany","planned":true,"win":"linear-gradient(#2f5a2a,#142a14)"},
-  {"id":"workshop","name":"Workshop","subject":"Engineering","planned":true,"win":"linear-gradient(#5a4a2a,#2a2014)"},
-  {"id":"anatomy","name":"Anatomy Theatre","subject":"The human body","short":"How your body works, system by system","file":"floors/anatomy.json","glow":"#e8a0a8",
-   "win":"radial-gradient(circle at 50% 40%,#b23a48 0 5px,transparent 6px),radial-gradient(circle at 50% 18%,#f3e6c8 0 6px,transparent 7px),linear-gradient(#5a2a32,#2e1e22)"},
-  {"id":"scriptorium","name":"Lantern Scriptorium","subject":"Reading","short":"Great books by candlelight","kind":"scriptorium","glow":"#f2b544",
-   "win":"radial-gradient(circle at 50% 70%,#f2b544 0 6px,#f2b54455 7px 14px,transparent 16px),linear-gradient(#4a2a1a,#1c1310)"},
-  {"id":"laboratory","name":"Gemstone Laboratory","subject":"Geology","short":"Crystals, rocks and the deep earth","file":"floors/laboratory.json","glow":"#f0a840","cellar":true,
-   "win":"linear-gradient(135deg,transparent 45%,#9b5de5 46% 58%,transparent 59%),linear-gradient(45deg,transparent 55%,#5ee6d0 56% 66%,transparent 67%),radial-gradient(circle at 30% 30%,#f0a840 0 5px,#f0a84044 6px 14px,transparent 15px),linear-gradient(#4a3a28,#1d1812)"}
+  {"id": "observatory", "name": "Planetary Observatory", "subject": "Astronomy", "short": "Real worlds through a great telescope", "file": "floors/observatory.json", "glow": "#c3a6e0", "win": "radial-gradient(circle at 50% 28%,#f3c9a0 0 7px,transparent 8px),linear-gradient(#123a40 0 22%,#5b8fb9 22% 42%,#c3a6e0 42% 62%,#3f9e7a 62%)", "label": "Observatory"},
+  {"id": "greenhouse", "name": "Greenhouse", "subject": "Botany", "planned": true, "win": "linear-gradient(#2f5a2a,#142a14)"},
+  {"id": "workshop", "name": "Workshop", "subject": "Engineering", "planned": true, "win": "linear-gradient(#5a4a2a,#2a2014)"},
+  {"id": "anatomy", "name": "Anatomy Theatre", "subject": "The human body", "short": "How your body works, system by system", "file": "floors/anatomy.json", "glow": "#e8a0a8", "win": "radial-gradient(circle at 50% 40%,#b23a48 0 5px,transparent 6px),radial-gradient(circle at 50% 18%,#f3e6c8 0 6px,transparent 7px),linear-gradient(#5a2a32,#2e1e22)", "label": "Anatomy"},
+  {"id": "scriptorium", "name": "Lantern Scriptorium", "subject": "Reading", "short": "Great books by candlelight", "kind": "scriptorium", "glow": "#f2b544", "win": "radial-gradient(circle at 50% 70%,#f2b544 0 6px,#f2b54455 7px 14px,transparent 16px),linear-gradient(#4a2a1a,#1c1310)", "label": "Scriptorium"},
+  {"id": "laboratory", "name": "Gemstone Laboratory", "subject": "Geology", "short": "Crystals, rocks and the deep earth", "file": "floors/laboratory.json", "glow": "#f0a840", "cellar": true, "win": "linear-gradient(135deg,transparent 45%,#9b5de5 46% 58%,transparent 59%),linear-gradient(45deg,transparent 55%,#5ee6d0 56% 66%,transparent 67%),radial-gradient(circle at 30% 30%,#f0a840 0 5px,#f0a84044 6px 14px,transparent 15px),linear-gradient(#4a3a28,#1d1812)", "label": "Gem Lab"}
 ]
