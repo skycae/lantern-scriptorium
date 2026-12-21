@@ -1,0 +1,504 @@
+[
+ {
+  "id": "voyager-1",
+  "name": "Voyager 1",
+  "agency": "NASA",
+  "launched": "5 September 1977",
+  "target": "Jupiter, Saturn, then interstellar space",
+  "status": "active",
+  "statusAsOf": "mid-2026",
+  "where": "In interstellar space, the farthest spacecraft from Earth (over 24 billion km)",
+  "goal": "Explore the outer planets, then the space between the stars",
+  "findings": [
+   {
+    "text": "Found the first active volcanoes beyond Earth, on Jupiter's moon Io (1979).",
+    "confidence": 98,
+    "confWhy": "Measured directly by the spacecraft"
+   },
+   {
+    "text": "Took the Pale Blue Dot photo of Earth from about 6 billion km away (1990).",
+    "confidence": 99,
+    "confWhy": "The photo is public"
+   },
+   {
+    "text": "Crossed into interstellar space in August 2012.",
+    "confidence": 95,
+    "confWhy": "Measured by its plasma instruments; scientists agreed after studying the data"
+   }
+  ],
+  "next": "Its power is slowly running down, so instruments are being switched off one by one; it may keep sending data into the early 2030s.",
+  "sources": [
+   {
+    "title": "NASA: Voyager 1",
+    "url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Voyager 1",
+    "url": "https://en.wikipedia.org/wiki/Voyager_1",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "voyager-2",
+  "name": "Voyager 2",
+  "agency": "NASA",
+  "launched": "20 August 1977",
+  "target": "Jupiter, Saturn, Uranus, Neptune",
+  "status": "active",
+  "statusAsOf": "mid-2026",
+  "where": "In interstellar space, about 20 billion km away",
+  "goal": "Grand tour of the four giant planets",
+  "findings": [
+   {
+    "text": "The only spacecraft ever to visit Uranus (1986) and Neptune (1989).",
+    "confidence": 99,
+    "confWhy": "Mission record"
+   },
+   {
+    "text": "Entered interstellar space in November 2018.",
+    "confidence": 95,
+    "confWhy": "Measured directly by the spacecraft"
+   }
+  ],
+  "next": "Like Voyager 1, it is saving power by turning instruments off.",
+  "sources": [
+   {
+    "title": "NASA: Voyager 2",
+    "url": "https://science.nasa.gov/mission/voyager/voyager-2/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Voyager 2",
+    "url": "https://en.wikipedia.org/wiki/Voyager_2",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "new-horizons",
+  "name": "New Horizons",
+  "agency": "NASA",
+  "launched": "19 January 2006",
+  "target": "Pluto and the Kuiper belt",
+  "status": "extended mission",
+  "statusAsOf": "mid-2026",
+  "where": "In the Kuiper belt, beyond Pluto",
+  "goal": "First close look at Pluto and the icy worlds beyond Neptune",
+  "findings": [
+   {
+    "text": "Flew past Pluto on 14 July 2015 and found a heart-shaped plain of nitrogen ice.",
+    "confidence": 99,
+    "confWhy": "Measured directly by the spacecraft"
+   },
+   {
+    "text": "Flew past Arrokoth on 1 January 2019, the most distant object ever visited: two lobes gently stuck together.",
+    "confidence": 98,
+    "confWhy": "Measured directly by the spacecraft"
+   }
+  ],
+  "next": "Studying the Kuiper belt and the edge of the Sun's bubble from far away.",
+  "sources": [
+   {
+    "title": "NASA: New Horizons",
+    "url": "https://science.nasa.gov/mission/new-horizons/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: New Horizons",
+    "url": "https://en.wikipedia.org/wiki/New_Horizons",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "parker-solar-probe",
+  "name": "Parker Solar Probe",
+  "agency": "NASA",
+  "launched": "12 August 2018",
+  "target": "The Sun",
+  "status": "active",
+  "statusAsOf": "mid-2026",
+  "where": "Looping around the Sun, diving close on each orbit",
+  "goal": "Touch the Sun's outer atmosphere and find out what heats it and drives the solar wind",
+  "findings": [
+   {
+    "text": "On 24 December 2024 it passed about 6.1 million km from the Sun's surface, the closest any spacecraft has come.",
+    "confidence": 97,
+    "confWhy": "Measured directly by the spacecraft"
+   },
+   {
+    "text": "It is the fastest object ever built, at about 690,000 km/h at its closest.",
+    "confidence": 95,
+    "confWhy": "Calculated from its tracked orbit"
+   }
+  ],
+  "next": "More close passes to study the solar wind as the Sun's activity changes.",
+  "sources": [
+   {
+    "title": "NASA: Parker Solar Probe",
+    "url": "https://science.nasa.gov/mission/parker-solar-probe/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Parker Solar Probe",
+    "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "jwst",
+  "name": "James Webb Space Telescope",
+  "agency": "NASA, ESA and CSA",
+  "launched": "25 December 2021",
+  "target": "The early universe, stars, planets",
+  "status": "active",
+  "statusAsOf": "mid-2026",
+  "where": "About 1.5 million km from Earth, at a point called L2",
+  "goal": "See the first galaxies and look at the air of planets around other stars",
+  "findings": [
+   {
+    "text": "Found galaxies that formed only a few hundred million years after the Big Bang.",
+    "confidence": 92,
+    "confWhy": "Distances are measured by spectra; how they formed so fast is still debated"
+   },
+   {
+    "text": "Detected carbon dioxide in the air of a planet around another star, WASP-39b (2022).",
+    "confidence": 95,
+    "confWhy": "Measured directly by the spacecraft"
+   }
+  ],
+  "next": "Many more years of observations; it carries fuel for well over a decade.",
+  "sources": [
+   {
+    "title": "NASA: Webb",
+    "url": "https://science.nasa.gov/mission/webb/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: James Webb Space Telescope",
+    "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "curiosity",
+  "name": "Curiosity rover",
+  "agency": "NASA",
+  "launched": "26 November 2011",
+  "target": "Mars, Gale Crater",
+  "status": "active",
+  "statusAsOf": "mid-2026",
+  "where": "Climbing Mount Sharp in Gale Crater, Mars",
+  "goal": "Find out if Mars could once have supported life",
+  "findings": [
+   {
+    "text": "Showed Gale Crater once held a lake with water that life could have lived in.",
+    "confidence": 95,
+    "confWhy": "Measured directly by the spacecraft"
+   },
+   {
+    "text": "Found carbon-based (organic) molecules in ancient rocks.",
+    "confidence": 95,
+    "confWhy": "Measured by its onboard lab; they need not come from life"
+   }
+  ],
+  "next": "Continuing up Mount Sharp through older and newer rock layers.",
+  "sources": [
+   {
+    "title": "NASA: Curiosity",
+    "url": "https://science.nasa.gov/mission/msl-curiosity/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Curiosity (rover)",
+    "url": "https://en.wikipedia.org/wiki/Curiosity_(rover)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "perseverance",
+  "name": "Perseverance rover",
+  "agency": "NASA",
+  "launched": "30 July 2020",
+  "target": "Mars, Jezero Crater",
+  "status": "active",
+  "statusAsOf": "mid-2026",
+  "where": "Exploring the rim of Jezero Crater, Mars",
+  "goal": "Look for signs of ancient life and collect rock samples",
+  "findings": [
+   {
+    "text": "Its helicopter, Ingenuity, made the first powered flight on another planet (19 April 2021).",
+    "confidence": 99,
+    "confWhy": "Mission record"
+   },
+   {
+    "text": "Found rock with 'leopard spot' patterns that could be a sign of ancient life, or of chemistry without life.",
+    "confidence": 50,
+    "confWhy": "A possible biosignature; scientists can't tell without studying it on Earth"
+   }
+  ],
+  "next": "Its sealed samples wait for a future mission to bring them to Earth; that plan is still being decided.",
+  "sources": [
+   {
+    "title": "NASA: Perseverance",
+    "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Perseverance (rover)",
+    "url": "https://en.wikipedia.org/wiki/Perseverance_(rover)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "europa-clipper",
+  "name": "Europa Clipper",
+  "agency": "NASA",
+  "launched": "14 October 2024",
+  "target": "Jupiter's moon Europa",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Cruising toward Jupiter",
+  "goal": "Find out if Europa's hidden ocean could support life",
+  "findings": [
+   {
+    "text": "Flew past Mars in March 2025 to gain speed.",
+    "confidence": 97,
+    "confWhy": "Mission record"
+   }
+  ],
+  "next": "Arrives at Jupiter in 2030 and will fly past Europa about 49 times.",
+  "sources": [
+   {
+    "title": "NASA: Europa Clipper",
+    "url": "https://science.nasa.gov/mission/europa-clipper/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Europa Clipper",
+    "url": "https://en.wikipedia.org/wiki/Europa_Clipper",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "juice",
+  "name": "JUICE",
+  "agency": "ESA",
+  "launched": "14 April 2023",
+  "target": "Jupiter's icy moons, especially Ganymede",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Cruising toward Jupiter",
+  "goal": "Study Ganymede, Callisto and Europa and their hidden oceans",
+  "findings": [
+   {
+    "text": "Made the first ever Moon-then-Earth double flyby to gain speed (August 2024).",
+    "confidence": 95,
+    "confWhy": "Mission record"
+   }
+  ],
+  "next": "Arrives at Jupiter in 2031, then orbits Ganymede from 2034: the first spacecraft to orbit a moon other than ours.",
+  "sources": [
+   {
+    "title": "ESA: Juice",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Jupiter Icy Moons Explorer",
+    "url": "https://en.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "lucy",
+  "name": "Lucy",
+  "agency": "NASA",
+  "launched": "16 October 2021",
+  "target": "Jupiter's Trojan asteroids",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Between asteroid flybys",
+  "goal": "Visit the Trojan asteroids, leftovers from when the planets formed",
+  "findings": [
+   {
+    "text": "Found that asteroid Dinkinesh has a moon, Selam, which is itself two rocks stuck together (2023).",
+    "confidence": 97,
+    "confWhy": "Measured directly by the spacecraft"
+   }
+  ],
+  "next": "Reaches the first Trojan asteroids in 2027.",
+  "sources": [
+   {
+    "title": "NASA: Lucy",
+    "url": "https://science.nasa.gov/mission/lucy/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Lucy (spacecraft)",
+    "url": "https://en.wikipedia.org/wiki/Lucy_(spacecraft)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "psyche",
+  "name": "Psyche",
+  "agency": "NASA",
+  "launched": "13 October 2023",
+  "target": "Asteroid 16 Psyche",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Cruising toward the asteroid belt",
+  "goal": "Visit an asteroid that may be the metal core of a broken-up baby planet",
+  "findings": [
+   {
+    "text": "Tested laser communication from deep space, sending data from over 300 million km away.",
+    "confidence": 90,
+    "confWhy": "Mission reports"
+   }
+  ],
+  "next": "Arrives in 2029.",
+  "sources": [
+   {
+    "title": "NASA: Psyche",
+    "url": "https://science.nasa.gov/mission/psyche/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Psyche (spacecraft)",
+    "url": "https://en.wikipedia.org/wiki/Psyche_(spacecraft)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "bepicolombo",
+  "name": "BepiColombo",
+  "agency": "ESA and JAXA",
+  "launched": "20 October 2018",
+  "target": "Mercury",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Arriving at Mercury",
+  "goal": "Two orbiters to study Mercury's surface, insides and magnetic field",
+  "findings": [
+   {
+    "text": "Flew past Mercury six times, taking close photos of its craters and poles.",
+    "confidence": 90,
+    "confWhy": "Mission record"
+   }
+  ],
+  "next": "Due to go into orbit around Mercury in late 2026.",
+  "sources": [
+   {
+    "title": "ESA: BepiColombo",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: BepiColombo",
+    "url": "https://en.wikipedia.org/wiki/BepiColombo",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "hera",
+  "name": "Hera",
+  "agency": "ESA",
+  "launched": "7 October 2024",
+  "target": "Asteroid Didymos and its moon Dimorphos",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Arriving at Didymos",
+  "goal": "Study the moon NASA's DART spacecraft crashed into in 2022, to learn how to steer an asteroid away from Earth",
+  "findings": [
+   {
+    "text": "Flew past Mars and photographed its small moon Deimos (March 2025).",
+    "confidence": 95,
+    "confWhy": "Mission record"
+   }
+  ],
+  "next": "Due to arrive at Didymos in late 2026.",
+  "sources": [
+   {
+    "title": "ESA: Hera",
+    "url": "https://www.esa.int/Space_Safety/Hera",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Hera (space mission)",
+    "url": "https://en.wikipedia.org/wiki/Hera_(space_mission)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ },
+ {
+  "id": "osiris-apex",
+  "name": "OSIRIS-APEX",
+  "agency": "NASA",
+  "launched": "8 September 2016 (as OSIRIS-REx)",
+  "target": "Asteroid Apophis",
+  "status": "en route",
+  "statusAsOf": "mid-2026",
+  "where": "Cruising toward Apophis",
+  "goal": "Study Apophis right after it passes close to Earth in April 2029",
+  "findings": [
+   {
+    "text": "As OSIRIS-REx, it brought a sample of asteroid Bennu back to Earth in September 2023, full of carbon and water-bearing minerals.",
+    "confidence": 97,
+    "confWhy": "The sample is in labs on Earth"
+   }
+  ],
+  "next": "Meets Apophis in 2029.",
+  "sources": [
+   {
+    "title": "NASA: OSIRIS-APEX",
+    "url": "https://science.nasa.gov/mission/osiris-apex/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: OSIRIS-REx",
+    "url": "https://en.wikipedia.org/wiki/OSIRIS-REx",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ]
+ }
+]

@@ -1,118 +1,902 @@
 {
-  "id": "anatomy",
-  "name": "Anatomy Theatre",
-  "subject": "The human body",
-  "rankLabel": "Anatomy",
-  "greet": "Welcome to the theatre. No scalpels tonight: just curiosity, sketches and a skeleton named Bones.",
-  "vibe": "A round, candlelit anatomy theatre: oxblood walls, ivory bone, brass and old glass, with chalk-blue diagrams. Study here is system by system: learn how a part works, then find it by its clues.",
-  "theme": {"bg": "#24161a", "panel": "#33232a", "ink": "#f3e6dc", "dim": "#c4a9a4", "ac": "#e8a0a8", "ac2": "#7aa6c9", "glow": "#e8a0a8", "line": "#c9a26a"},
-  "ranks": [
-    {"name": "Curious Visitor", "at": 0, "hours": 0, "equiv": "Where every anatomist begins"},
-    {"name": "Sketcher", "at": 1200, "hours": 20, "equiv": "Like a primary school unit on the human body"},
-    {"name": "Physician's Apprentice", "at": 4800, "hours": 80, "equiv": "Like the body systems part of high school biology"},
-    {"name": "Anatomist", "at": 15000, "hours": 250, "equiv": "Like a two-semester university anatomy and physiology course"},
-    {"name": "Master Anatomist", "at": 48000, "hours": 800, "equiv": "Like the anatomy and physiology years of a medical or nursing degree"}
-  ],
-  "stations": [
-    {"type": "lessons", "title": "Lecture benches", "blurb": "One body system at a time",
-     "intro": "Each lecture is a few cards and one question. Start anywhere.",
-     "units": [
-      {"id": "cells", "title": "Cells: what you're made of", "level": "Beginner", "cards": [
-        {"h": "Trillions of tiny rooms", "p": "Your body is made of roughly 30 trillion cells. Each one is a tiny living unit with a job: carrying oxygen, sending signals, building bone."},
-        {"h": "Inside a cell", "p": "Most cells have a nucleus holding DNA, the instructions for building and running you, and mitochondria, which turn food and oxygen into energy the cell can use."},
-        {"h": "Cells, tissues, organs, systems", "p": "Similar cells work together as tissues, like muscle. Tissues build organs, like the heart. Organs team up as systems, like the circulatory system."}],
-       "check": {"q": "Which part of a cell turns food and oxygen into usable energy?", "a": ["The nucleus", "The mitochondria", "The cell wall"], "ok": 1, "why": "Mitochondria are often called the cell's power stations."}},
-      {"id": "skeleton", "title": "The skeleton", "level": "Beginner", "cards": [
-        {"h": "206 bones", "p": "An adult has 206 bones. A newborn baby has around 270 to 300 bone parts, and many of them fuse together as the child grows."},
-        {"h": "More than a frame", "p": "Bones hold you up and protect soft parts: the skull guards the brain and the ribs guard the heart and lungs. Red marrow inside some bones makes millions of new blood cells every second."},
-        {"h": "Biggest and smallest", "p": "The longest bone is the thigh bone, the femur. The smallest is the stirrup, or stapes, deep in your ear: about the size of a grain of rice."}],
-       "check": {"q": "Where are new blood cells made?", "a": ["In the stomach", "In the red bone marrow", "In the skin"], "ok": 1, "why": "Red marrow inside bones makes blood cells."}},
-      {"id": "muscles", "title": "Muscles and movement", "level": "Beginner", "cards": [
-        {"h": "Pull, never push", "p": "Muscles can only pull. That is why they work in pairs: your biceps bends your arm and your triceps straightens it again."},
-        {"h": "Three kinds", "p": "Skeletal muscle moves your bones when you decide to. Smooth muscle squeezes food through your gut without you thinking. Cardiac muscle, found only in the heart, never gets tired."},
-        {"h": "Over 600", "p": "You have more than 600 skeletal muscles. The biggest is in your bottom: the gluteus maximus. Even a smile uses several."}],
-       "check": {"q": "Why do muscles work in pairs?", "a": ["They can only pull, not push", "One is always asleep", "To share blood"], "ok": 0, "why": "One muscle pulls one way, its partner pulls back."}},
-      {"id": "heart", "title": "Heart and blood", "level": "Beginner", "cards": [
-        {"h": "A pump with four rooms", "p": "Your heart is a muscle about the size of your fist with four chambers. The right side pumps blood to the lungs to pick up oxygen; the left side pumps it out to the whole body."},
-        {"h": "Round and round", "p": "Arteries carry blood away from the heart; veins bring it back. A resting heart beats about 60 to 100 times a minute, roughly 100,000 times a day."},
-        {"h": "What blood carries", "p": "Red blood cells carry oxygen on an iron-containing protein called haemoglobin, which makes blood red. White blood cells fight germs, and platelets help blood clot when you cut yourself."}],
-       "check": {"q": "Which blood vessels carry blood away from the heart?", "a": ["Veins", "Arteries", "Nerves"], "ok": 1, "why": "Arteries go away from the heart; veins return to it."}},
-      {"id": "lungs", "title": "Lungs and breathing", "level": "Beginner", "cards": [
-        {"h": "The diaphragm", "p": "A dome of muscle under your lungs, the diaphragm, pulls down to draw air in and relaxes to let it out. You breathe around 20,000 times a day."},
-        {"h": "Tiny air sacs", "p": "Air travels down branching tubes to about 480 million tiny air sacs called alveoli. There, oxygen passes into the blood and carbon dioxide passes out."},
-        {"h": "Swap, not store", "p": "Breathing out gets rid of carbon dioxide, a waste gas your cells make when they use energy."}],
-       "check": {"q": "Where does oxygen pass into the blood?", "a": ["In the alveoli", "In the stomach", "In the windpipe"], "ok": 0, "why": "The alveoli are thin-walled air sacs wrapped in tiny blood vessels."}},
-      {"id": "digestion", "title": "Digestion", "level": "Beginner", "cards": [
-        {"h": "From mouth to stomach", "p": "Teeth grind food and saliva starts breaking down starch. The stomach churns food with acid strong enough to kill most germs."},
-        {"h": "The long tube", "p": "The small intestine, about 6 to 7 metres long, is where most food is broken down and absorbed. Its walls are covered in tiny finger-like villi that give it a huge surface."},
-        {"h": "Helpers", "p": "The liver makes bile to break up fats, and the pancreas makes enzymes. The large intestine takes back water, and trillions of helpful bacteria live there."}],
-       "check": {"q": "Where is most food absorbed into the body?", "a": ["The stomach", "The small intestine", "The large intestine"], "ok": 1, "why": "The long small intestine, lined with villi."}},
-      {"id": "brain", "title": "Brain and nerves", "level": "Beginner", "cards": [
-        {"h": "86 billion neurons", "p": "Your brain has about 86 billion nerve cells, called neurons, linked by trillions of connections. It is about 2% of your body's weight but uses about 20% of its energy."},
-        {"h": "Signals at speed", "p": "Nerves carry electrical signals between your brain, spinal cord and body. The fastest travel at over 100 metres a second."},
-        {"h": "Reflexes", "p": "Touch something hot and your hand jerks away before you feel the pain. That reflex is handled by your spinal cord, to save time."}],
-       "check": {"q": "Why do you pull your hand off a hot stove before you feel the pain?", "a": ["A reflex handled by the spinal cord", "Your skin is cold", "Your eyes tell your hand"], "ok": 0, "why": "Reflexes skip the trip to the brain to save time."}},
-      {"id": "senses", "title": "The senses", "level": "Explorer", "cards": [
-        {"h": "Eyes", "p": "The lens focuses light onto the retina at the back of the eye, which holds rods (for dim light) and cones (for colour). The image lands upside down; the brain flips it."},
-        {"h": "Ears and balance", "p": "Sound makes the eardrum vibrate, and three tiny bones pass the vibration to the fluid-filled cochlea. Next to it, curved canals full of fluid sense your balance."},
-        {"h": "Smell and taste", "p": "Most of what we call flavour is really smell. That is why food tastes flat when you have a blocked nose."}],
-       "check": {"q": "Which cells in the eye see colour?", "a": ["Rods", "Cones", "Lenses"], "ok": 1, "why": "Cones sense colour; rods work in dim light."}}
-     ]},
-    {"type": "identify", "title": "Which organ?", "blurb": "Read the clues, guess, then examine", "noun": "organ", "testsLabel": "Examine",
-     "tests": [{"key": "where", "label": "Where is it?"}, {"key": "size", "label": "How big?"}, {"key": "job", "label": "What does it do?"}],
-     "items": "@organs",
-     "cases": [
-      {"item": "Heart", "clue": "It never rests, from before you are born until the end"},
-      {"item": "Lungs", "clue": "A spongy pair, filled and emptied about 20,000 times a day"},
-      {"item": "Liver", "clue": "The heaviest organ inside the body, and it can regrow"},
-      {"item": "Stomach", "clue": "A stretchy bag full of acid"},
-      {"item": "Kidneys", "clue": "A bean-shaped pair that clean your blood"},
-      {"item": "Brain", "clue": "Soft, wrinkled and greedy for energy"},
-      {"item": "Small intestine", "clue": "Coiled up, but longer than a car"},
-      {"item": "Skin", "clue": "The largest organ of all, and you can see it right now"}
-     ]},
-    {"type": "cabinet", "title": "Specimen jars", "blurb": "Every organ's facts in one place",
-     "intro": "Tap a jar.", "fields": [{"key": "where", "label": "Where"}, {"key": "size", "label": "Size"}, {"key": "job", "label": "Job"}, {"key": "system", "label": "System"}],
-     "items": "@organs"},
-    {"type": "quiz", "title": "Quiz me", "blurb": "Rounds of five; missed ones come back",
-     "questions": [
-      {"q": "How many bones does an adult have?", "a": ["106", "206", "306", "406"], "ok": 1, "why": "206.", "topic": "Skeleton"},
-      {"q": "What is the longest bone in the body?", "a": ["Femur", "Spine", "Humerus", "Rib"], "ok": 0, "why": "The femur, or thigh bone.", "topic": "Skeleton"},
-      {"q": "Where is the smallest bone?", "a": ["In the ear", "In the little toe", "In the nose", "In the finger"], "ok": 0, "why": "The stapes, or stirrup, in the middle ear.", "topic": "Skeleton"},
-      {"q": "How many chambers does the human heart have?", "a": ["2", "3", "4", "6"], "ok": 2, "why": "Two atria and two ventricles.", "topic": "Heart"},
-      {"q": "What makes blood red?", "a": ["Haemoglobin", "Plasma", "Platelets", "Bile"], "ok": 0, "why": "Iron-containing haemoglobin in red blood cells.", "topic": "Blood"},
-      {"q": "Which blood cells fight germs?", "a": ["Red blood cells", "White blood cells", "Platelets", "Neurons"], "ok": 1, "why": "White blood cells are the immune system's soldiers.", "topic": "Blood"},
-      {"q": "What do platelets do?", "a": ["Carry oxygen", "Help blood clot", "Fight germs", "Carry signals"], "ok": 1, "why": "They plug cuts and start clots.", "topic": "Blood"},
-      {"q": "Which muscle helps you breathe in?", "a": ["Diaphragm", "Biceps", "Heart", "Tongue"], "ok": 0, "why": "The diaphragm pulls down to draw air in.", "topic": "Lungs"},
-      {"q": "Which gas do you breathe out as waste?", "a": ["Oxygen", "Carbon dioxide", "Nitrogen", "Helium"], "ok": 1, "why": "Cells make carbon dioxide when they use energy.", "topic": "Lungs"},
-      {"q": "What is the largest organ of the body?", "a": ["Liver", "Skin", "Brain", "Lungs"], "ok": 1, "why": "The skin.", "topic": "Organs"},
-      {"q": "Which organ makes bile?", "a": ["Liver", "Kidney", "Heart", "Stomach"], "ok": 0, "why": "The liver makes bile; the gallbladder stores it.", "topic": "Digestion"},
-      {"q": "What do the kidneys make?", "a": ["Bile", "Urine", "Saliva", "Blood"], "ok": 1, "why": "They filter blood and make urine from the waste.", "topic": "Organs"},
-      {"q": "About how many neurons are in the brain?", "a": ["86 thousand", "86 million", "86 billion", "86 trillion"], "ok": 2, "why": "About 86 billion.", "topic": "Brain"},
-      {"q": "What carries signals between the brain and the body?", "a": ["Nerves", "Veins", "Tendons", "Bones"], "ok": 0, "why": "Nerves, through the spinal cord.", "topic": "Brain"},
-      {"q": "Which kind of muscle is found only in the heart?", "a": ["Skeletal", "Smooth", "Cardiac", "Facial"], "ok": 2, "why": "Cardiac muscle never tires.", "topic": "Muscles"},
-      {"q": "What connects muscles to bones?", "a": ["Tendons", "Ligaments", "Nerves", "Veins"], "ok": 0, "why": "Tendons. Ligaments join bone to bone.", "topic": "Muscles"},
-      {"q": "Where does most digestion and absorption happen?", "a": ["Mouth", "Stomach", "Small intestine", "Large intestine"], "ok": 2, "why": "The small intestine.", "topic": "Digestion"},
-      {"q": "What are alveoli?", "a": ["Tiny air sacs in the lungs", "Bones in the ear", "Taste buds", "Blood cells"], "ok": 0, "why": "Where oxygen and carbon dioxide swap.", "topic": "Lungs"},
-      {"q": "Which part of the eye focuses light?", "a": ["Lens", "Eyelid", "Eyebrow", "Tear duct"], "ok": 0, "why": "The lens focuses light onto the retina.", "topic": "Senses"},
-      {"q": "Why does food taste flat with a cold?", "a": ["Most flavour is really smell", "Your tongue falls asleep", "Food changes", "Your teeth hurt"], "ok": 0, "why": "A blocked nose stops smell, and most of flavour is smell.", "topic": "Senses"}
-     ]},
-    {"type": "link", "title": "Inside your bloodstream", "blurb": "A whole interactive journey into blood",
-     "text": "Shrink down from a fingertip to a single iron atom, then play with a living blood vessel: change the salt, speed up the heart, heal a cut and watch a white cell chase a germ.",
-     "url": "https://github.com/skycae/inside-your-bloodstream", "button": "Open Inside your bloodstream"}
-  ],
-  "organs": [
-    {"name": "Heart", "color": "#b23a48", "props": {"where": "In the middle of the chest, tilted a little to the left, between the lungs", "size": "About the size of your fist", "job": "Pumps blood around the body, about 100,000 beats a day", "system": "Circulatory"}, "note": "Its cardiac muscle never tires."},
-    {"name": "Lungs", "color": "#e8a0a8", "props": {"where": "In the chest, inside the ribcage, either side of the heart", "size": "Together, about the weight of a bag of sugar (roughly 1.3 kg)", "job": "Take oxygen into the blood and let carbon dioxide out", "system": "Respiratory"}, "note": "The left lung is a bit smaller, to make room for the heart."},
-    {"name": "Liver", "color": "#8a3a2e", "props": {"where": "Upper right of the belly, under the ribs", "size": "About 1.5 kg, the heaviest organ inside the body", "job": "Cleans the blood, stores energy and makes bile to digest fats", "system": "Digestive"}, "note": "It can regrow after part of it is removed."},
-    {"name": "Stomach", "color": "#e0a07a", "props": {"where": "Upper left of the belly, under the ribs", "size": "Holds about 1 to 1.5 litres after a meal", "job": "Churns food with strong acid and starts digesting protein", "system": "Digestive"}, "note": "A layer of mucus stops the acid from digesting the stomach itself."},
-    {"name": "Kidneys", "color": "#9a4a5a", "props": {"where": "Against the back wall of the belly, either side of the spine", "size": "Each about the size of a computer mouse", "job": "Filter the blood and make urine from the waste and extra water", "system": "Urinary"}, "note": "Together they filter all your blood many times a day."},
-    {"name": "Brain", "color": "#e8c0c8", "props": {"where": "Inside the skull", "size": "About 1.4 kg", "job": "Thinks, remembers, feels and controls the body through nerves", "system": "Nervous"}, "note": "About 2% of your weight, about 20% of your energy."},
-    {"name": "Small intestine", "color": "#d9a090", "props": {"where": "Coiled in the middle of the belly", "size": "About 6 to 7 metres long", "job": "Breaks down food and absorbs it into the blood", "system": "Digestive"}, "note": "Its villi give it a huge surface for absorbing food."},
-    {"name": "Skin", "color": "#e8c0a0", "props": {"where": "All over the outside of you", "size": "About 2 square metres in an adult", "job": "Keeps germs out and water in, senses touch and controls temperature with sweat", "system": "Integumentary"}, "note": "You shed and replace its outer layer every few weeks."}
-  ],
-  "links": [
-    {"title": "KidsHealth: How the body works", "url": "https://kidshealth.org/en/kids/htbw/", "note": "Friendly guides to each body system, for families."},
-    {"title": "OpenStax: Anatomy and Physiology", "url": "https://openstax.org/details/books/anatomy-and-physiology-2e", "note": "A free university textbook, for the higher ranks."}
-  ]
+ "id": "anatomy",
+ "name": "Anatomy Theatre",
+ "subject": "The human body",
+ "rankLabel": "Anatomy",
+ "greet": "Welcome to the theatre. No scalpels tonight: just curiosity, sketches and a skeleton named Bones.",
+ "vibe": "A round, candlelit anatomy theatre: oxblood walls, ivory bone, brass and old glass, with chalk-blue diagrams. Study here is system by system: learn how a part works, then find it by its clues.",
+ "theme": {
+  "bg": "#24161a",
+  "panel": "#33232a",
+  "ink": "#f3e6dc",
+  "dim": "#c4a9a4",
+  "ac": "#e8a0a8",
+  "ac2": "#7aa6c9",
+  "glow": "#e8a0a8",
+  "line": "#c9a26a"
+ },
+ "ranks": [
+  {
+   "name": "Curious Visitor",
+   "at": 0,
+   "hours": 0,
+   "equiv": "Where every anatomist begins"
+  },
+  {
+   "name": "Sketcher",
+   "at": 1200,
+   "hours": 20,
+   "equiv": "Like a primary school unit on the human body"
+  },
+  {
+   "name": "Physician's Apprentice",
+   "at": 4800,
+   "hours": 80,
+   "equiv": "Like the body systems part of high school biology"
+  },
+  {
+   "name": "Anatomist",
+   "at": 15000,
+   "hours": 250,
+   "equiv": "Like a two-semester university anatomy and physiology course"
+  },
+  {
+   "name": "Master Anatomist",
+   "at": 48000,
+   "hours": 800,
+   "equiv": "Like the anatomy and physiology years of a medical or nursing degree"
+  }
+ ],
+ "stations": [
+  {
+   "type": "lessons",
+   "title": "Lecture benches",
+   "blurb": "One body system at a time",
+   "intro": "Each lecture is a few cards and one question. Start anywhere.",
+   "units": [
+    {
+     "id": "cells",
+     "title": "Cells: what you're made of",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "Trillions of tiny rooms",
+       "p": "Your body is made of roughly 30 trillion cells. Each one is a tiny living unit with a job: carrying oxygen, sending signals, building bone."
+      },
+      {
+       "h": "Inside a cell",
+       "p": "Most cells have a nucleus holding DNA, the instructions for building and running you, and mitochondria, which turn food and oxygen into energy the cell can use."
+      },
+      {
+       "h": "Cells, tissues, organs, systems",
+       "p": "Similar cells work together as tissues, like muscle. Tissues build organs, like the heart. Organs team up as systems, like the circulatory system."
+      }
+     ],
+     "check": {
+      "q": "Which part of a cell turns food and oxygen into usable energy?",
+      "a": [
+       "The nucleus",
+       "The mitochondria",
+       "The cell wall"
+      ],
+      "ok": 1,
+      "why": "Mitochondria are often called the cell's power stations."
+     },
+     "confidence": 85,
+     "confWhy": "About 30 trillion is a careful estimate (Sender and colleagues, 2016); counts vary by body size",
+     "sources": [
+      "oa",
+      {
+       "title": "Wikipedia: Cell (biology)",
+       "url": "https://en.wikipedia.org/wiki/Cell_(biology)",
+       "kind": "encyclopedia",
+       "licence": "CC BY-SA"
+      }
+     ]
+    },
+    {
+     "id": "skeleton",
+     "title": "The skeleton",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "206 bones",
+       "p": "An adult has 206 bones. A newborn baby has around 270 to 300 bone parts, and many of them fuse together as the child grows."
+      },
+      {
+       "h": "More than a frame",
+       "p": "Bones hold you up and protect soft parts: the skull guards the brain and the ribs guard the heart and lungs. Red marrow inside some bones makes millions of new blood cells every second."
+      },
+      {
+       "h": "Biggest and smallest",
+       "p": "The longest bone is the thigh bone, the femur. The smallest is the stirrup, or stapes, deep in your ear: about the size of a grain of rice."
+      }
+     ],
+     "check": {
+      "q": "Where are new blood cells made?",
+      "a": [
+       "In the stomach",
+       "In the red bone marrow",
+       "In the skin"
+      ],
+      "ok": 1,
+      "why": "Red marrow inside bones makes blood cells."
+     }
+    },
+    {
+     "id": "muscles",
+     "title": "Muscles and movement",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "Pull, never push",
+       "p": "Muscles can only pull. That is why they work in pairs: your biceps bends your arm and your triceps straightens it again."
+      },
+      {
+       "h": "Three kinds",
+       "p": "Skeletal muscle moves your bones when you decide to. Smooth muscle squeezes food through your gut without you thinking. Cardiac muscle, found only in the heart, never gets tired."
+      },
+      {
+       "h": "Over 600",
+       "p": "You have more than 600 skeletal muscles. The biggest is in your bottom: the gluteus maximus. Even a smile uses several."
+      }
+     ],
+     "check": {
+      "q": "Why do muscles work in pairs?",
+      "a": [
+       "They can only pull, not push",
+       "One is always asleep",
+       "To share blood"
+      ],
+      "ok": 0,
+      "why": "One muscle pulls one way, its partner pulls back."
+     },
+     "confidence": 90,
+     "confWhy": "Muscle counts differ depending on how you group them",
+     "sources": [
+      "oa",
+      {
+       "title": "Wikipedia: Skeletal muscle",
+       "url": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+       "kind": "encyclopedia",
+       "licence": "CC BY-SA"
+      }
+     ]
+    },
+    {
+     "id": "heart",
+     "title": "Heart and blood",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "A pump with four rooms",
+       "p": "Your heart is a muscle about the size of your fist with four chambers. The right side pumps blood to the lungs to pick up oxygen; the left side pumps it out to the whole body."
+      },
+      {
+       "h": "Round and round",
+       "p": "Arteries carry blood away from the heart; veins bring it back. A resting heart beats about 60 to 100 times a minute, roughly 100,000 times a day."
+      },
+      {
+       "h": "What blood carries",
+       "p": "Red blood cells carry oxygen on an iron-containing protein called haemoglobin, which makes blood red. White blood cells fight germs, and platelets help blood clot when you cut yourself."
+      }
+     ],
+     "check": {
+      "q": "Which blood vessels carry blood away from the heart?",
+      "a": [
+       "Veins",
+       "Arteries",
+       "Nerves"
+      ],
+      "ok": 1,
+      "why": "Arteries go away from the heart; veins return to it."
+     }
+    },
+    {
+     "id": "lungs",
+     "title": "Lungs and breathing",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "The diaphragm",
+       "p": "A dome of muscle under your lungs, the diaphragm, pulls down to draw air in and relaxes to let it out. You breathe around 20,000 times a day."
+      },
+      {
+       "h": "Tiny air sacs",
+       "p": "Air travels down branching tubes to about 480 million tiny air sacs called alveoli. There, oxygen passes into the blood and carbon dioxide passes out."
+      },
+      {
+       "h": "Swap, not store",
+       "p": "Breathing out gets rid of carbon dioxide, a waste gas your cells make when they use energy."
+      }
+     ],
+     "check": {
+      "q": "Where does oxygen pass into the blood?",
+      "a": [
+       "In the alveoli",
+       "In the stomach",
+       "In the windpipe"
+      ],
+      "ok": 0,
+      "why": "The alveoli are thin-walled air sacs wrapped in tiny blood vessels."
+     },
+     "confidence": 85,
+     "confWhy": "Alveoli counts are estimates, about 480 million in one well-known study (Ochs, 2004)",
+     "sources": [
+      "oa",
+      {
+       "title": "Wikipedia: Pulmonary alveolus",
+       "url": "https://en.wikipedia.org/wiki/Pulmonary_alveolus",
+       "kind": "encyclopedia",
+       "licence": "CC BY-SA"
+      }
+     ]
+    },
+    {
+     "id": "digestion",
+     "title": "Digestion",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "From mouth to stomach",
+       "p": "Teeth grind food and saliva starts breaking down starch. The stomach churns food with acid strong enough to kill most germs."
+      },
+      {
+       "h": "The long tube",
+       "p": "The small intestine, about 6 to 7 metres long, is where most food is broken down and absorbed. Its walls are covered in tiny finger-like villi that give it a huge surface."
+      },
+      {
+       "h": "Helpers",
+       "p": "The liver makes bile to break up fats, and the pancreas makes enzymes. The large intestine takes back water, and trillions of helpful bacteria live there."
+      }
+     ],
+     "check": {
+      "q": "Where is most food absorbed into the body?",
+      "a": [
+       "The stomach",
+       "The small intestine",
+       "The large intestine"
+      ],
+      "ok": 1,
+      "why": "The long small intestine, lined with villi."
+     }
+    },
+    {
+     "id": "brain",
+     "title": "Brain and nerves",
+     "level": "Beginner",
+     "cards": [
+      {
+       "h": "86 billion neurons",
+       "p": "Your brain has about 86 billion nerve cells, called neurons, linked by trillions of connections. It is about 2% of your body's weight but uses about 20% of its energy."
+      },
+      {
+       "h": "Signals at speed",
+       "p": "Nerves carry electrical signals between your brain, spinal cord and body. The fastest travel at over 100 metres a second."
+      },
+      {
+       "h": "Reflexes",
+       "p": "Touch something hot and your hand jerks away before you feel the pain. That reflex is handled by your spinal cord, to save time."
+      }
+     ],
+     "check": {
+      "q": "Why do you pull your hand off a hot stove before you feel the pain?",
+      "a": [
+       "A reflex handled by the spinal cord",
+       "Your skin is cold",
+       "Your eyes tell your hand"
+      ],
+      "ok": 0,
+      "why": "Reflexes skip the trip to the brain to save time."
+     },
+     "confidence": 85,
+     "confWhy": "86 billion is a careful count (Herculano-Houzel, 2009); the energy share is well measured",
+     "sources": [
+      "oa",
+      {
+       "title": "Wikipedia: Neuron",
+       "url": "https://en.wikipedia.org/wiki/Neuron",
+       "kind": "encyclopedia",
+       "licence": "CC BY-SA"
+      }
+     ]
+    },
+    {
+     "id": "senses",
+     "title": "The senses",
+     "level": "Explorer",
+     "cards": [
+      {
+       "h": "Eyes",
+       "p": "The lens focuses light onto the retina at the back of the eye, which holds rods (for dim light) and cones (for colour). The image lands upside down; the brain flips it."
+      },
+      {
+       "h": "Ears and balance",
+       "p": "Sound makes the eardrum vibrate, and three tiny bones pass the vibration to the fluid-filled cochlea. Next to it, curved canals full of fluid sense your balance."
+      },
+      {
+       "h": "Smell and taste",
+       "p": "Most of what we call flavour is really smell. That is why food tastes flat when you have a blocked nose."
+      }
+     ],
+     "check": {
+      "q": "Which cells in the eye see colour?",
+      "a": [
+       "Rods",
+       "Cones",
+       "Lenses"
+      ],
+      "ok": 1,
+      "why": "Cones sense colour; rods work in dim light."
+     }
+    }
+   ],
+   "sources": [
+    "oa",
+    "medline"
+   ],
+   "confidence": 97,
+   "confWhy": "Basic anatomy, settled for a long time"
+  },
+  {
+   "type": "identify",
+   "title": "Which organ?",
+   "blurb": "Read the clues, guess, then examine",
+   "noun": "organ",
+   "testsLabel": "Examine",
+   "tests": [
+    {
+     "key": "where",
+     "label": "Where is it?"
+    },
+    {
+     "key": "size",
+     "label": "How big?"
+    },
+    {
+     "key": "job",
+     "label": "What does it do?"
+    }
+   ],
+   "items": "@organs",
+   "cases": [
+    {
+     "item": "Heart",
+     "clue": "It never rests, from before you are born until the end"
+    },
+    {
+     "item": "Lungs",
+     "clue": "A spongy pair, filled and emptied about 20,000 times a day"
+    },
+    {
+     "item": "Liver",
+     "clue": "The heaviest organ inside the body, and it can regrow"
+    },
+    {
+     "item": "Stomach",
+     "clue": "A stretchy bag full of acid"
+    },
+    {
+     "item": "Kidneys",
+     "clue": "A bean-shaped pair that clean your blood"
+    },
+    {
+     "item": "Brain",
+     "clue": "Soft, wrinkled and greedy for energy"
+    },
+    {
+     "item": "Small intestine",
+     "clue": "Coiled up, but longer than a car"
+    },
+    {
+     "item": "Skin",
+     "clue": "The largest organ of all, and you can see it right now"
+    }
+   ],
+   "sources": [
+    "oa",
+    "medline"
+   ],
+   "confidence": 97,
+   "confWhy": "Basic anatomy, settled for a long time"
+  },
+  {
+   "type": "cabinet",
+   "title": "Specimen jars",
+   "blurb": "Every organ's facts in one place",
+   "intro": "Tap a jar.",
+   "fields": [
+    {
+     "key": "where",
+     "label": "Where"
+    },
+    {
+     "key": "size",
+     "label": "Size"
+    },
+    {
+     "key": "job",
+     "label": "Job"
+    },
+    {
+     "key": "system",
+     "label": "System"
+    }
+   ],
+   "items": "@organs",
+   "sources": [
+    "oa",
+    "medline"
+   ],
+   "confidence": 97,
+   "confWhy": "Basic anatomy, settled for a long time"
+  },
+  {
+   "type": "quiz",
+   "title": "Quiz me",
+   "blurb": "Rounds of five; missed ones come back",
+   "questions": [
+    {
+     "q": "How many bones does an adult have?",
+     "a": [
+      "106",
+      "206",
+      "306",
+      "406"
+     ],
+     "ok": 1,
+     "why": "206.",
+     "topic": "Skeleton"
+    },
+    {
+     "q": "What is the longest bone in the body?",
+     "a": [
+      "Femur",
+      "Spine",
+      "Humerus",
+      "Rib"
+     ],
+     "ok": 0,
+     "why": "The femur, or thigh bone.",
+     "topic": "Skeleton"
+    },
+    {
+     "q": "Where is the smallest bone?",
+     "a": [
+      "In the ear",
+      "In the little toe",
+      "In the nose",
+      "In the finger"
+     ],
+     "ok": 0,
+     "why": "The stapes, or stirrup, in the middle ear.",
+     "topic": "Skeleton"
+    },
+    {
+     "q": "How many chambers does the human heart have?",
+     "a": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "ok": 2,
+     "why": "Two atria and two ventricles.",
+     "topic": "Heart"
+    },
+    {
+     "q": "What makes blood red?",
+     "a": [
+      "Haemoglobin",
+      "Plasma",
+      "Platelets",
+      "Bile"
+     ],
+     "ok": 0,
+     "why": "Iron-containing haemoglobin in red blood cells.",
+     "topic": "Blood"
+    },
+    {
+     "q": "Which blood cells fight germs?",
+     "a": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Neurons"
+     ],
+     "ok": 1,
+     "why": "White blood cells are the immune system's soldiers.",
+     "topic": "Blood"
+    },
+    {
+     "q": "What do platelets do?",
+     "a": [
+      "Carry oxygen",
+      "Help blood clot",
+      "Fight germs",
+      "Carry signals"
+     ],
+     "ok": 1,
+     "why": "They plug cuts and start clots.",
+     "topic": "Blood"
+    },
+    {
+     "q": "Which muscle helps you breathe in?",
+     "a": [
+      "Diaphragm",
+      "Biceps",
+      "Heart",
+      "Tongue"
+     ],
+     "ok": 0,
+     "why": "The diaphragm pulls down to draw air in.",
+     "topic": "Lungs"
+    },
+    {
+     "q": "Which gas do you breathe out as waste?",
+     "a": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Helium"
+     ],
+     "ok": 1,
+     "why": "Cells make carbon dioxide when they use energy.",
+     "topic": "Lungs"
+    },
+    {
+     "q": "What is the largest organ of the body?",
+     "a": [
+      "Liver",
+      "Skin",
+      "Brain",
+      "Lungs"
+     ],
+     "ok": 1,
+     "why": "The skin.",
+     "topic": "Organs"
+    },
+    {
+     "q": "Which organ makes bile?",
+     "a": [
+      "Liver",
+      "Kidney",
+      "Heart",
+      "Stomach"
+     ],
+     "ok": 0,
+     "why": "The liver makes bile; the gallbladder stores it.",
+     "topic": "Digestion"
+    },
+    {
+     "q": "What do the kidneys make?",
+     "a": [
+      "Bile",
+      "Urine",
+      "Saliva",
+      "Blood"
+     ],
+     "ok": 1,
+     "why": "They filter blood and make urine from the waste.",
+     "topic": "Organs"
+    },
+    {
+     "q": "About how many neurons are in the brain?",
+     "a": [
+      "86 thousand",
+      "86 million",
+      "86 billion",
+      "86 trillion"
+     ],
+     "ok": 2,
+     "why": "About 86 billion.",
+     "topic": "Brain"
+    },
+    {
+     "q": "What carries signals between the brain and the body?",
+     "a": [
+      "Nerves",
+      "Veins",
+      "Tendons",
+      "Bones"
+     ],
+     "ok": 0,
+     "why": "Nerves, through the spinal cord.",
+     "topic": "Brain"
+    },
+    {
+     "q": "Which kind of muscle is found only in the heart?",
+     "a": [
+      "Skeletal",
+      "Smooth",
+      "Cardiac",
+      "Facial"
+     ],
+     "ok": 2,
+     "why": "Cardiac muscle never tires.",
+     "topic": "Muscles"
+    },
+    {
+     "q": "What connects muscles to bones?",
+     "a": [
+      "Tendons",
+      "Ligaments",
+      "Nerves",
+      "Veins"
+     ],
+     "ok": 0,
+     "why": "Tendons. Ligaments join bone to bone.",
+     "topic": "Muscles"
+    },
+    {
+     "q": "Where does most digestion and absorption happen?",
+     "a": [
+      "Mouth",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "ok": 2,
+     "why": "The small intestine.",
+     "topic": "Digestion"
+    },
+    {
+     "q": "What are alveoli?",
+     "a": [
+      "Tiny air sacs in the lungs",
+      "Bones in the ear",
+      "Taste buds",
+      "Blood cells"
+     ],
+     "ok": 0,
+     "why": "Where oxygen and carbon dioxide swap.",
+     "topic": "Lungs"
+    },
+    {
+     "q": "Which part of the eye focuses light?",
+     "a": [
+      "Lens",
+      "Eyelid",
+      "Eyebrow",
+      "Tear duct"
+     ],
+     "ok": 0,
+     "why": "The lens focuses light onto the retina.",
+     "topic": "Senses"
+    },
+    {
+     "q": "Why does food taste flat with a cold?",
+     "a": [
+      "Most flavour is really smell",
+      "Your tongue falls asleep",
+      "Food changes",
+      "Your teeth hurt"
+     ],
+     "ok": 0,
+     "why": "A blocked nose stops smell, and most of flavour is smell.",
+     "topic": "Senses"
+    }
+   ],
+   "sources": [
+    "oa",
+    "medline"
+   ],
+   "confidence": 97,
+   "confWhy": "Basic anatomy, settled for a long time"
+  },
+  {
+   "type": "link",
+   "title": "Inside your bloodstream",
+   "blurb": "A whole interactive journey into blood",
+   "text": "Shrink down from a fingertip to a single iron atom, then play with a living blood vessel: change the salt, speed up the heart, heal a cut and watch a white cell chase a germ.",
+   "url": "https://github.com/skycae/inside-your-bloodstream",
+   "button": "Open Inside your bloodstream",
+   "sources": [
+    "oa",
+    "medline"
+   ],
+   "confidence": 97,
+   "confWhy": "Basic anatomy, settled for a long time"
+  }
+ ],
+ "organs": [
+  {
+   "name": "Heart",
+   "color": "#b23a48",
+   "props": {
+    "where": "In the middle of the chest, tilted a little to the left, between the lungs",
+    "size": "About the size of your fist",
+    "job": "Pumps blood around the body, about 100,000 beats a day",
+    "system": "Circulatory"
+   },
+   "note": "Its cardiac muscle never tires.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Heart",
+     "url": "https://en.wikipedia.org/wiki/Heart",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ]
+  },
+  {
+   "name": "Lungs",
+   "color": "#e8a0a8",
+   "props": {
+    "where": "In the chest, inside the ribcage, either side of the heart",
+    "size": "Together, about the weight of a bag of sugar (roughly 1.3 kg)",
+    "job": "Take oxygen into the blood and let carbon dioxide out",
+    "system": "Respiratory"
+   },
+   "note": "The left lung is a bit smaller, to make room for the heart.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Lungs",
+     "url": "https://en.wikipedia.org/wiki/Lungs",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ]
+  },
+  {
+   "name": "Liver",
+   "color": "#8a3a2e",
+   "props": {
+    "where": "Upper right of the belly, under the ribs",
+    "size": "About 1.5 kg, the heaviest organ inside the body",
+    "job": "Cleans the blood, stores energy and makes bile to digest fats",
+    "system": "Digestive"
+   },
+   "note": "It can regrow after part of it is removed.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Liver",
+     "url": "https://en.wikipedia.org/wiki/Liver",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ]
+  },
+  {
+   "name": "Stomach",
+   "color": "#e0a07a",
+   "props": {
+    "where": "Upper left of the belly, under the ribs",
+    "size": "Holds about 1 to 1.5 litres after a meal",
+    "job": "Churns food with strong acid and starts digesting protein",
+    "system": "Digestive"
+   },
+   "note": "A layer of mucus stops the acid from digesting the stomach itself.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Stomach",
+     "url": "https://en.wikipedia.org/wiki/Stomach",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "confidence": 85,
+   "confWhy": "Sizes and rates vary from person to person; these are typical adult values"
+  },
+  {
+   "name": "Kidneys",
+   "color": "#9a4a5a",
+   "props": {
+    "where": "Against the back wall of the belly, either side of the spine",
+    "size": "Each about the size of a computer mouse",
+    "job": "Filter the blood and make urine from the waste and extra water",
+    "system": "Urinary"
+   },
+   "note": "Together they filter all your blood many times a day.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Kidneys",
+     "url": "https://en.wikipedia.org/wiki/Kidneys",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "confidence": 85,
+   "confWhy": "Sizes and rates vary from person to person; these are typical adult values"
+  },
+  {
+   "name": "Brain",
+   "color": "#e8c0c8",
+   "props": {
+    "where": "Inside the skull",
+    "size": "About 1.4 kg",
+    "job": "Thinks, remembers, feels and controls the body through nerves",
+    "system": "Nervous"
+   },
+   "note": "About 2% of your weight, about 20% of your energy.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Brain",
+     "url": "https://en.wikipedia.org/wiki/Brain",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ]
+  },
+  {
+   "name": "Small intestine",
+   "color": "#d9a090",
+   "props": {
+    "where": "Coiled in the middle of the belly",
+    "size": "About 6 to 7 metres long",
+    "job": "Breaks down food and absorbs it into the blood",
+    "system": "Digestive"
+   },
+   "note": "Its villi give it a huge surface for absorbing food.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Small intestine",
+     "url": "https://en.wikipedia.org/wiki/Small_intestine",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ]
+  },
+  {
+   "name": "Skin",
+   "color": "#e8c0a0",
+   "props": {
+    "where": "All over the outside of you",
+    "size": "About 2 square metres in an adult",
+    "job": "Keeps germs out and water in, senses touch and controls temperature with sweat",
+    "system": "Integumentary"
+   },
+   "note": "You shed and replace its outer layer every few weeks.",
+   "sources": [
+    "oa",
+    {
+     "title": "Wikipedia: Skin",
+     "url": "https://en.wikipedia.org/wiki/Skin",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "confidence": 85,
+   "confWhy": "Sizes and rates vary from person to person; these are typical adult values"
+  }
+ ],
+ "links": [
+  {
+   "title": "KidsHealth: How the body works",
+   "url": "https://kidshealth.org/en/kids/htbw/",
+   "note": "Friendly guides to each body system, for families."
+  },
+  {
+   "title": "OpenStax: Anatomy and Physiology",
+   "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+   "note": "A free university textbook, for the higher ranks."
+  }
+ ],
+ "library": {
+  "oa": {
+   "title": "OpenStax, Anatomy and Physiology 2e",
+   "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+   "kind": "textbook",
+   "licence": "CC BY 4.0"
+  },
+  "kh": {
+   "title": "KidsHealth: How the body works",
+   "url": "https://kidshealth.org/en/kids/htbw/",
+   "kind": "health site",
+   "licence": "—"
+  },
+  "medline": {
+   "title": "MedlinePlus (US National Library of Medicine)",
+   "url": "https://medlineplus.gov/",
+   "kind": "agency",
+   "licence": "PD"
+  }
+ }
 }

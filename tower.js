@@ -106,6 +106,15 @@ document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https
 #tower .card .sm{color:var(--t-card-dim,var(--t-dim))}
 #tower .bar{height:8px;background:#0005;border-radius:4px;overflow:hidden;margin-top:4px}#tower .bar i{display:block;height:100%;background:var(--t-ac)}
 .tw-me{display:flex;gap:12px;align-items:center}.tw-me .pic{width:48px;flex:none}
+.tw-land{position:relative;margin:calc(-14px - env(safe-area-inset-top,0px)) -14px 0;overflow:hidden;max-width:560px}
+.tw-land svg{position:absolute;inset:0;width:100%;height:100%}
+.tw-land h1{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:0;right:0;text-align:center;color:#fdf3dc!important;text-shadow:0 2px 8px #000b}
+.tw-win{position:absolute;left:0;right:0;min-height:44px;background:none;border:0;padding:0;display:flex;align-items:center;justify-content:flex-end;padding-right:4%}
+.tw-win span{font:600 15px Cinzel,serif;color:#fdf3dc;background:#16100dd0;border:1px solid #d9a441;border-radius:16px;padding:6px 12px;position:relative;min-width:128px;text-align:center}
+.tw-win span:before{content:"";position:absolute;right:100%;top:50%;width:18px;border-top:1px dashed #d9a441}
+.tw-win.off span{opacity:.6;border-color:#887}
+.tw-win.on span{background:#d9a441;color:#16100d}
+.tw-climb{margin-top:12px;min-height:48px;padding:10px 18px;border:0;border-radius:6px;background:#f9c74f;color:#16100d!important;font:600 16px Cinzel,serif}
 .tw-dome{width:56%;margin:14px auto -1px}
 .tw-floor{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;padding:12px 14px;border:0;border-left:6px solid #3b302b;border-right:6px solid #3b302b;border-top:4px solid #3b302b;text-align:start;background:linear-gradient(90deg,color-mix(in srgb,var(--g,#000) 16%,transparent),transparent 60%),repeating-linear-gradient(0deg,transparent 0 15px,#0003 15px 16px),#2b2420}
 .tw-floor .win{width:60px;height:70px;flex:none;border-radius:30px 30px 2px 2px;border:3px solid #574437}
@@ -150,6 +159,10 @@ document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https
 @keyframes twf{50%{opacity:.7}}.tw-flick{animation:twf 2.4s infinite alternate}
 @media(prefers-reduced-motion:reduce){.tw-flick{animation:none}}
 .hbtn#btnTower svg{width:16px;height:16px}
+.tw-fact{margin-top:8px;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
+.tw-fact summary{cursor:pointer;min-height:32px;padding:4px 0}
+.tw-fact b{color:var(--t-card-ink)}.tw-fact ul{margin:4px 0;padding-left:20px}.tw-fact a{color:var(--t-ac)}.tw-fact p{margin:4px 0}
+.tw-conf{display:inline-block;vertical-align:middle;margin:0 6px 2px 2px;width:42px;height:7px;border-radius:4px;background:#0003;overflow:hidden;flex:none}.tw-conf i{display:block;height:100%;background:var(--t-ac)}
 </style>`);
 
 /* ---------- root ---------- */
@@ -158,20 +171,54 @@ const IN=()=>$("#twIn");
 function theme(th){const s=root.style;const map={bg:"--t-bg",panel:"--t-panel",ink:"--t-ink",dim:"--t-dim",ac:"--t-ac",ac2:"--t-ac2",glow:"--t-glow",line:"--t-line",cardInk:"--t-card-ink",cardDim:"--t-card-dim",head:"--t-head"};
   for(const[k,v]of Object.entries(map))s.removeProperty(v);if(th)for(const[k,v]of Object.entries(th))if(map[k])s.setProperty(map[k],v)}
 
+/* home screen: the tower on its hill at dusk. Each floor of floors.json is a window; tap anywhere on a floor's row. */
+function landscape(fl){
+  let o="";const Rr=(x,y,w,h,f,op)=>{o+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"${op?` opacity="${op}"`:""}/>`};seed=11;
+  const up=fl.filter(f=>!f.cellar),FH=14,tx=154,tw=32,top=150-FH*up.length;
+  [["#123a40",0,30],["#1f4a5e",30,18],["#3b5a86",48,14],["#6b6aa8",62,12],["#a98cc8",74,10],["#d9a0b8",84,9],["#f2b89a",93,8],["#f9d27a",101,9]].forEach(([c,y,h])=>Rr(0,y,320,h,c));
+  for(let i=0;i<70;i++)Rr(Math.floor(rnd()*320),Math.floor(rnd()*60),1,1,rnd()<.15?"#f9c74f":"#e6eaff");
+  o+=`<circle cx="232" cy="24" r="7" fill="#fdf3dc"/><circle cx="235" cy="22" r="6" fill="#123a40"/><circle cx="118" cy="36" r="4" fill="#e3cf9a"/><ellipse cx="118" cy="36" rx="8" ry="1.6" fill="none" stroke="#f9c74f"/>`;
+  const ridge=(b,amp,c,sd)=>{seed=sd;let y=b;for(let x=0;x<320;x+=2){y+=Math.round((rnd()-.5)*amp);y=Math.max(b-14,Math.min(b+6,y));Rr(x,y,2,180-y,c)}};ridge(100,4,"#5b4a7a",3);ridge(112,3,"#3f5a6a",7);
+  Rr(0,124,320,56,"#2c4f63");seed=4;for(let y=126;y<150;y+=3)for(let x=(y%2)*5;x<320;x+=14+Math.floor(rnd()*10))Rr(x,y,4+Math.floor(rnd()*5),1,y<136?"#f2b89a":"#5b8fb9");
+  for(let x=0;x<320;x+=2){const y=Math.round(138+10*Math.sin(x/38)+6*Math.sin(x/13));Rr(x,y,2,180-y,"#2f6b4a")}
+  for(let x=110;x<230;x+=2){const d=Math.abs(x-170)/60,y=Math.round(150+d*d*24);Rr(x,y,2,180-y,"#357a55")}
+  const tree=(x,y,z,c)=>{Rr(x+z,y,2,z*2,"#3a2a1c");for(let k=0;k<z;k++)Rr(x+k,y-z*2+k*2,z*2+2-k*2,2,c)};[[120,148,3],[206,148,3],[128,166,4],[200,166,4]].forEach(([x,y,z],i)=>tree(x,y-z*2,z,i%2?"#1f5a3a":"#2a7a4a"));
+  for(let i=0;i<14;i++){const y=180-i*2;Rr(Math.round(170+8*Math.sin(i/3))-2,y,5,2,"#c9a26a")}
+  for(let k=0;k<12;k++){const d=Math.round(Math.sqrt(144-(12-k)**2)*1.4);Rr(170-d,top-12+k,d*2,1,"#4a3a44")}
+  Rr(167,top-12,6,12,"#0d1f2a");Rr(169,top-9,1,1,"#fff");Rr(170,top-5,1,1,"#f9c74f");Rr(169,top-17,2,5,"#d9a441");o+=`<g transform="rotate(-35 176 ${top-6})"><rect x="172" y="${top-8}" width="14" height="3" fill="#8fd3a0"/></g>`;
+  up.forEach((f,i)=>{const fy=top+i*FH,lit=!f.planned;Rr(tx,fy,tw,FH,i%2?"#4a3c36":"#544640");Rr(tx,fy,tw,1,"#2e2420");
+    for(const wx of[tx+6,tx+20]){Rr(wx,fy+3,6,9,"#2e2420");Rr(wx+1,fy+4,4,8,lit?f.glow:"#1a1614");if(lit)Rr(wx-3,fy,12,15,f.glow,".2")}});
+  for(let v=0;v<FH*2;v+=3)Rr(tx+tw,top+4+v,1,2,"#3f9e7a");
+  const gy=150;Rr(tx-4,gy,tw+8,3,"#3a2a1c");Rr(166,gy-9,8,9,"#2e2420");Rr(167,gy-8,6,8,"#f2b544");Rr(159,gy-5,2,3,"#f9d27a");Rr(179,gy-5,2,3,"#f9d27a");
+  const cel=fl.find(f=>f.cellar);if(cel){Rr(160,gy+6,20,8,"#2a231c");Rr(161,gy+7,8,6,"#f0a840");Rr(171,gy+7,8,6,"#9b5de5");o+=`<ellipse cx="170" cy="${gy+10}" rx="16" ry="7" fill="${cel.glow}" opacity=".18"/>`}
+  return {svg:o,top,FH,gy};
+}
+let pick=null;
 function renderTower(){
   theme(null);
   const p=L.S.profile,pi=polyIdx(),nx=POLY[pi+1];
-  const dome=`<svg class="tw-dome" viewBox="0 0 64 34" aria-hidden="true">${arch(4,4,56,30,"#3b302b")+arch(8,8,48,26,"#1b2260")+R(29,8,6,26,"#0b0f2a")+R(31,12,1,1,"#fff")+R(33,18,1,1,"#f5d76e")+R(30,24,1,1,"#fff")+R(30,0,4,4,"#d9a441")}</svg>`;
-  IN().innerHTML=`<h1>The Study Tower</h1><p class="sm">Tap a lit room to climb to it. Your scholar, familiar and ink go with you to every floor.</p>
+  const {svg,top,FH,gy}=landscape(FLOORS);
+  const vx=112,vw=116,vy=Math.max(0,top-40),vh=Math.min(180-vy,gy+18-vy);
+  const up=FLOORS.filter(f=>!f.cellar);
+  const pos=(y,h)=>`top:${(y-vy)/vh*100}%;height:${h/vh*100}%`;
+  const rows=FLOORS.map(f=>{const i=up.indexOf(f),y=f.cellar?gy+5:top+i*FH,h=f.cellar?11:FH;
+    return `<button class="tw-win${f.planned?" off":""}${pick===f.id?" on":""}" data-k="${f.id}" style="${pos(y,h)}" aria-label="${esc(f.name)}"><span>${esc(f.label||f.name)}</span></button>`}).join("");
+  IN().innerHTML=`<div class="tw-land" style="aspect-ratio:${vw}/${vh}"><svg viewBox="${vx} ${vy} ${vw} ${vh}" preserveAspectRatio="none" aria-hidden="true">${svg}</svg><h1>The Study Tower</h1>${rows}</div>
+  <div class="card" id="twPick"></div>
   <div class="card tw-me"><div class="pic">${L.scholarSVG(p)}</div><div style="flex:1"><h3 style="margin:0">${esc(p.name)} · ${POLY[pi][0]}</h3>
   <div class="sm">${L.S.ink.toLocaleString()} ink · ${nx?"Next, "+nx[0]+": "+nx[1].toLowerCase():"The highest rank in the tower"}</div><div class="bar"><i style="width:${(pi/(POLY.length-1))*100}%"></i></div></div></div>
-  ${dome}<div id="twFloors"></div>
   <div class="card"><h3>The Polymath rank</h3><p class="sm">Every floor has its own rank ladder. The Polymath rank rises as you climb on more than one.</p><div class="tw-lad">${POLY.map((r,i)=>`<div class="${i<=pi?"got":"no"}"><em></em><b>${r[0]}</b><span></span><small>${r[1]}</small></div>`).join("")}</div></div>`;
-  $("#twFloors").innerHTML=FLOORS.map(f=>{
-    if(f.planned||(!f.kind&&!DATA[f.id]))return `<button class="tw-floor" disabled><div class="win" style="background:${f.win}"></div><div><b>${esc(f.name)}</b><span>${esc(f.subject)}, ${f.planned?"planned":"loading"}</span></div></button>`;
-    const rk=f.kind==="scriptorium"?L.RANKS[rankIdx(f.id)][1]:DATA[f.id].ranks[rankIdx(f.id)].name;
-    return `${f.cellar?'<div class="tw-ground"></div>':""}<button class="tw-floor ${f.cellar?"tw-cellar":""}" data-k="${f.id}" style="--g:${f.glow}"><div class="win" style="background:${f.win}"></div><div><b>${esc(f.name)}</b><span>${esc(f.short)}</span></div><div class="rk">${esc(f.subject)}<br>${esc(rk)}</div></button>`}).join("");
-  $("#twFloors").querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>go(b.dataset.k));
+  IN().querySelectorAll(".tw-win").forEach(b=>b.onclick=()=>{pick=b.dataset.k;IN().querySelectorAll(".tw-win").forEach(c=>c.classList.toggle("on",c===b));pickCard()});
+  pickCard();
+}
+function pickCard(){
+  const f=FLOORS.find(x=>x.id===pick)||FLOORS.find(x=>x.id===(T().last||"scriptorium"))||FLOORS[0];pick=f.id;
+  IN().querySelectorAll(".tw-win").forEach(c=>c.classList.toggle("on",c.dataset.k===pick));
+  const box=$("#twPick");if(!box)return;
+  if(f.planned||(!f.kind&&!DATA[f.id])){box.innerHTML=`<h3>${esc(f.name)}</h3><p class="sm">${esc(f.subject)}. This floor is still being built. Its window will light up when it opens.</p>`;return}
+  const scr=f.kind==="scriptorium",k=rankIdx(f.id),rk=scr?L.RANKS[k][1]:DATA[f.id].ranks[k].name,n=scr?L.RANKS.length:DATA[f.id].ranks.length;
+  box.innerHTML=`<h3>${esc(f.name)}</h3><p class="sm">${esc(f.subject)} · ${esc(f.short)} · you are ${esc(rk)}</p><div class="bar"><i style="width:${k/(n-1)*100}%"></i></div><button class="tw-climb" id="twGo">${scr?"Go down to the Scriptorium":"Climb the stairs"}</button>`;
+  $("#twGo").onclick=()=>go(f.id);
 }
 
 function renderChip(){const c=$("#twChip");if(c&&DATA[cur])c.textContent=DATA[cur].ranks[rankIdx(cur)].name}
@@ -198,13 +245,28 @@ function renderFloor(id){
 }
 function openStation(i){stopTimer();const s=DATA[cur].stations[i];station=s;const w=$("#twWork");w.hidden=false;(KINDS[s.type]||(()=>{w.textContent="Coming soon."}))(w,s);w.scrollIntoView({behavior:"smooth",block:"start"})}
 
+/* ---------- sources and "how sure is science?" ----------
+   Any fact-bearing entry may carry sources: [{title,url,kind,licence} or a string id into the floor's
+   "library"], confidence (0-100: the chance the statement is true as worded) and confWhy (one line).
+   An entry without them inherits from its unit, mission or station. The old single "source" string also works. */
+const SURE=[[97,"settled, measured again and again"],[85,"strong consensus"],[70,"good evidence, but the numbers are uncertain"],[40,"a leading idea, still debated"],[0,"speculative"]];
+function srcList(arr){const lib=DATA[cur]?.library||{};return (arr||[]).map(x=>typeof x==="string"?(lib[x]||(/^https?:/.test(x)?{title:x.replace(/^https?:\/\/(www\.)?/,"").split("/")[0],url:x}:{title:x})):x).filter(Boolean)}
+function fact(...chain){
+  chain=chain.filter(x=>x&&typeof x==="object");
+  const conf=chain.find(x=>x.confidence!=null)?.confidence,why=chain.find(x=>x.confWhy)?.confWhy;
+  let src=chain.find(x=>x.sources?.length)?.sources;if(!src){const old=chain.find(x=>x.source)?.source;if(old)src=[old]}
+  const list=srcList(src);if(conf==null&&!list.length)return "";
+  const lab=conf!=null?SURE.find(([t])=>conf>=t)[1]:"";
+  return `<details class="tw-fact"><summary>${conf!=null?`<span class="tw-conf"><i style="width:${conf}%"></i></span>How sure is science? <b>${conf}%</b>, ${lab}`:"Where this comes from"}${list.length?` · ${list.length} source${list.length>1?"s":""}`:""}</summary>${why?`<p>${esc(why)}</p>`:""}${list.length?`<ul>${list.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`:esc(x.title)}${x.kind?` <span class="sm">(${esc(x.kind)}${x.licence?", "+esc(x.licence):""})</span>`:""}</li>`).join("")}</ul>`:""}</details>`;
+}
+
 /* ---------- station kinds (reusable by any floor) ---------- */
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function ask(box,q,opts,ans,why,onDone){
+function ask(box,q,opts,ans,why,onDone,fx){
   box.innerHTML=`<p><b>${esc(q)}</b></p><div class="tw-opts">${opts.map((o,i)=>`<button class="tw-opt" data-i="${i}">${esc(o)}</button>`).join("")}</div><p class="tw-msg"></p>`;
   let tries=0,done=false;
   box.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{if(done)return;const i=+b.dataset.i,m=box.querySelector(".tw-msg");tries++;
-    if(i===ans){done=true;b.classList.add("ok");m.textContent=(tries===1?"Right! ":"Yes, that's it. ")+(why||"");onDone&&onDone(tries===1)}
+    if(i===ans){done=true;b.classList.add("ok");m.textContent=(tries===1?"Right! ":"Yes, that's it. ")+(why||"");if(fx)m.insertAdjacentHTML("afterend",fx);onDone&&onDone(tries===1)}
     else{b.classList.add("no");m.textContent="Not quite. Try another."}});
 }
 const KINDS={
@@ -223,7 +285,7 @@ const KINDS={
       const {q,i}=pool[n];const order=shuffle(q.a.map((t,k)=>({t,k})));
       w.innerHTML=`<p class="tw-lbl">${esc(s.title)} · ${n+1} of ${pool.length}${q.topic?" · "+esc(q.topic):""}</p><div id="twQ"></div>`;
       ask($("#twQ"),q.q,order.map(o=>o.t),order.findIndex(o=>o.k===q.ok),q.why,first=>{box[i]=first?(box[i]>0?box[i]+1:1):0;if(first){right++;award(cur,2,3)}else L.save();
-        $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twNext">${n+1<pool.length?"Next question":"See my score"}</button>`);$("#twNext").onclick=()=>{n++;next()}})};
+        $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twNext">${n+1<pool.length?"Next question":"See my score"}</button>`);$("#twNext").onclick=()=>{n++;next()}},fact(q,s))};
     next();
   },
   /* identify: a mystery item and a clue. Guess first, then run the tests, then see if you were right. */
@@ -238,14 +300,14 @@ const KINDS={
       $("#twTests").querySelectorAll(".tw-opt").forEach(t=>t.onclick=()=>{const k=t.dataset.k;if(ran.has(k))return;ran.add(k);t.classList.add("on");
         $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(s.tests.find(x=>x.key===k).label)}.</b> ${esc(item.props[k]||"No result.")}</div>`);
         if(ran.size===s.tests.length){const ok=guess===item.name;$("#twM").textContent=(ok?`Your guess was right: ${item.name}. `:`It's ${item.name}, not ${guess}. `)+(item.note||"");
-          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;
+          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",fact(item,s));
           $("#twM").insertAdjacentHTML("afterend",`<button class="tw-opt" id="twNext" style="margin-top:8px">Next ${esc(s.noun||"specimen")}</button>`);$("#twNext").onclick=()=>KINDS.identify(w,s)}})});
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
   cabinet(w,s){
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-chips">${s.items.map((x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`).join("")}</div><div id="twCab"></div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{w.querySelectorAll(".tw-opt").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
-      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>`});
+      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
   },
   /* the scientist's loop: hypothesis, readings before the clock runs out, verdict */
   mission(w,s){
@@ -257,16 +319,27 @@ const KINDS={
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-opts">${s.sets.map((c,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["S:"+c.name]?"✦ ":""}${esc(c.name)} <span class="sm">· ${esc(c.when)}</span></button>`).join("")}</div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runSky(w,s,s.sets[+b.dataset.i]));
   },
+  /* space probes and missions, grouped by status; each finding carries its own sources and certainty */
+  probes(w,s){
+    const G=[["active","Working now"],["extended mission","On an extended mission"],["en route","On the way"],["silent but tracked","Silent, but still tracked"]];
+    const items=s.items||[];
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${G.map(([k,l])=>{const g=items.filter(p=>p.status===k);return g.length?`<h3 style="margin-top:12px">${l}</h3><div class="tw-chips">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)}</button>`).join("")}</div>`:""}).join("")}<div id="twPr"></div>`;
+    w.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-id]").forEach(c=>c.classList.toggle("on",c===b));const p=items.find(x=>x.id===b.dataset.id);
+      const row=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:"";
+      $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3><dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",p.status+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}${row("Where now",p.where)}${row("Its goal",p.goal)}</dl>
+        ${(p.findings||[]).length?`<p style="margin-top:10px"><b>What it found</b></p>${p.findings.map(f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`).join("")}`:""}${p.next?`<p style="margin-top:10px"><b>Next:</b> ${esc(p.next)}</p>`:""}${fact({sources:p.sources})}`;
+      const d=doneSet(cur);if(!d["P:"+p.id]){d["P:"+p.id]=1;award(cur,2,2)}});
+  },
   /* a link out to a whole interactive lesson somewhere else */
   link(w,s){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p>${esc(s.text)}</p><p><a class="tw-opt" style="display:inline-block;text-decoration:none" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.button||"Open it")}</a></p>`}
 };
 function unit(w,s,u){
   let k=0;const show=()=>{const c=u.cards[k];
-    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p>${fact(c,u,s)}<div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
     $("#twBk").onclick=()=>KINDS.lessons(w,s);$("#twNx").onclick=()=>{k++;k<u.cards.length?show():check()}};
   const check=()=>{const q=u.check;w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · check</p><div id="twQ"></div>`;
     ask($("#twQ"),q.q,q.a,q.ok,q.why,first=>{const d=doneSet(cur),was=d["L:"+u.id];d["L:"+u.id]=1;award(cur,was?1:5,was?1:8,was?null:"lesson learned");
-      $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)})};
+      $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)},fact(q,u,s))};
   show();
 }
 let tick=null;const stopTimer=()=>{clearInterval(tick);tick=null};
@@ -280,11 +353,11 @@ function runMission(w,s,m){
     $("#twLog").innerHTML=`<div class="tw-log"><b>Observing log.</b> Hypothesis: ${esc(m.hyp[hyp])}.</div>`;
     $("#twR").innerHTML=`<p style="margin-top:12px"><b>Point an instrument:</b></p><div class="tw-chips">${m.readings.map((r,i)=>`<button class="tw-opt" data-i="${i}">${esc(r.tool)}</button>`).join("")}</div>`;
     $("#twR").querySelectorAll(".tw-opt").forEach(c=>c.onclick=()=>{const i=+c.dataset.i;if(got.has(i)||!tick)return;got.add(i);c.classList.add("on");
-      $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(m.readings[i].tool)}.</b> ${esc(m.readings[i].text)}</div>`);
-      if(got.size===m.readings.length){stopTimer();$("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>What scientists think.</b> ${esc(m.verdict)}</div>`);
+      $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(m.readings[i].tool)}.</b> ${esc(m.readings[i].text)}${fact(m.readings[i],m,s)}</div>`);
+      if(got.size===m.readings.length){stopTimer();const V=typeof m.verdict==="string"?{text:m.verdict}:m.verdict;$("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>What scientists think.</b> ${esc(V.text)}${fact(V,m,s)}</div>`);
         $("#twM").textContent=(m.fit?.[hyp]||"Now you have evidence to decide.")+" A wrong guess is never a loss: it's data.";
         const d=doneSet(cur),was=d["M:"+m.id];d["M:"+m.id]=1;award(cur,was?3:10,was?3:15,was?null:"mission logged");
-        if(m.check){$("#twM").insertAdjacentHTML("afterend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)})}}});
+        if(m.check){$("#twM").insertAdjacentHTML("afterend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)},fact(m.check,V,m,s))}}});
     tick=setInterval(()=>{left--;$("#twTm").textContent=fmt(left);$("#twTb").style.width=left/total*100+"%";
       if(left<=0){stopTimer();$("#twM").innerHTML=`${esc(m.short||m.target)} has set. Your readings stay in the log. `;const b=document.createElement("button");b.className="tw-opt";b.textContent="Try again tomorrow night";b.onclick=()=>runMission(w,s,m);$("#twM").append(b)}},1000)});
 }
@@ -300,17 +373,17 @@ function runSky(w,s,c){
       const d=doneSet(cur),was=d["S:"+c.name];d["S:"+c.name]=1;award(cur,was?2:8,was?2:10,was?null:"constellation learned");return}
     $("#twAsk").innerHTML=`<b>Find ${esc(c.tasks[k].find)}.</b> ${esc(c.tasks[k].hint)}`};
   w.querySelectorAll(".tw-star").forEach(e=>e.onclick=()=>{if(k>=c.tasks.length)return;const i=+e.dataset.i,t=c.tasks[k];
-    if(i===t.star){$("#twNm").insertAdjacentHTML("beforeend",name(i));$("#twM").textContent=t.why||"";k++;ask()}
+    if(i===t.star){$("#twNm").insertAdjacentHTML("beforeend",name(i));$("#twM").innerHTML=esc(t.why||"")+fact(t,c,s);k++;ask()}
     else $("#twM").textContent=st[i][2]?`That's ${st[i][2]}. Keep looking.`:"Not that one. Keep looking."});
   ask();
 }
 
 /* ---------- navigation: #tower, #<floor id>, anything else is the scriptorium ---------- */
-function go(id){if(id==="scriptorium"){location.hash="scriptorium";return}location.hash=id}
+function go(id){if(id==="scriptorium"){T().last="scriptorium";location.hash="scriptorium";return}location.hash=id}
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));stopTimer();
   if(h==="tower"){cur="tower";root.hidden=false;renderTower();document.title="The Study Tower";return}
-  if(DATA[h]){cur=h;root.hidden=false;renderFloor(h);document.title=DATA[h].name;return}
+  if(DATA[h]){cur=h;T().last=h;root.hidden=false;renderFloor(h);document.title=DATA[h].name;return}
   cur=null;root.hidden=true;document.title="The Lantern Scriptorium";
 }
 addEventListener("hashchange",route);
@@ -321,7 +394,7 @@ const hb=$(".hud-btns");if(hb){const b=document.createElement("button");b.classN
 
 (async function boot(){
   try{FLOORS=await (await fetch("floors/floors.json")).json()}catch(e){console.warn("tower: no floor list",e);return}
-  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();d.stations.forEach(st=>{if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[]});DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
+  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();for(const st of d.stations){if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[];if(st.itemsFile){try{const x=await (await fetch(st.itemsFile)).json();st.items=Array.isArray(x)?x:(x.probes||x.items||[])}catch(e){st.items=st.items||[]}}}DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
   let first=false;try{first=sessionStorage.getItem("tower-seen")!=="1";sessionStorage.setItem("tower-seen","1")}catch{}
   if(!location.hash&&first)history.replaceState(null,"","#tower");
   route();
