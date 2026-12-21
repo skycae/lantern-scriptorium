@@ -212,6 +212,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tabs{display:flex;gap:2px;padding:8px 10px 0;border-bottom:1px solid var(--vellum-edge)}
 .tab{background:transparent;border:0;border-bottom:3px solid transparent;padding:6px 10px;font-family:var(--font-head);font-size:17px;color:var(--ink-soft)}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--rubric)}
+.guide h3{font-family:var(--font-head);font-weight:400;font-size:18px;margin:14px 0 4px;color:var(--rubric)}.guide p,.guide li{font-family:var(--font-read);font-size:16.5px;line-height:1.45}.guide ul,.guide ol{margin:0;padding-left:20px}.guide dt{font-weight:600;margin-top:6px}.guide dd{margin:0 0 0 12px;font-family:var(--font-read)}
 .duebadge{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:9px;background:var(--rubric);color:#fff;font:600 11.5px/18px var(--font-ui);vertical-align:2px}
 .mem{display:grid;gap:12px}.mem .bar{height:8px;border-radius:4px;background:var(--vellum-edge);overflow:hidden}.mem .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));transition:width .5s}
 .mcard{border:1px solid var(--vellum-edge);border-radius:10px;padding:16px;background:color-mix(in srgb,var(--paper) 70%,transparent);min-height:150px;display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 14px var(--shadow)}
@@ -1059,7 +1060,7 @@ function showChapter(i,top=0){
   if(typeof ttsOn!=="undefined"&&ttsOn&&ttsCh!==i)ttsStop();CH=i;const c=BOOK.chapters[i];const p=prog(BOOK.id);p.ch=i;p.top=top;
   $("#chSel").value=i;$("#prevCh").disabled=i===0;$("#nextCh").disabled=i===BOOK.chapters.length-1;
   const leaf=$("#leaf");leaf.textContent="";
-  leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
+  leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),GUIDES.includes(BOOK.id)?el("div",{style:"text-align:center;margin:8px 0 0"},el("button",{class:"btn small guidebtn",text:"📜 Scholar's notes",onclick:openGuide})):"",el("div",{class:"orn",text:"✦ ✦ ✦"}));
   const frag=document.createDocumentFragment();let first=true;DLG=NARRATED[BOOK.id]?{narr:NARRATED[BOOK.id],last:null,other:null}:null;
   c.paras.forEach((t,k)=>{const cls=[];if(BOOK.poems&&!BOOK.verse&&t.includes("\n")&&!(SPK.test(t)&&t.split("\n").length==2)){frag.append(el("p",{class:"verse poem","data-i":k,text:t}));return}if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
   leaf.append(frag);
@@ -1205,6 +1206,15 @@ $("#noteSave").addEventListener("click",()=>{
   day().notes++;gainInk(3,"note written");renderNotes();renderQuests();
 });
 $("#noteFilter").addEventListener("change",renderNotes);
+/* ===== scholar's notes: short study guides written by the team's scholars (books/guides/<id>.json) ===== */
+const GUIDES=["republic","prince","boethius","meditations","apology","iliad","frankenstein","beowulf"];
+async function openGuide(){if(!BOOK)return;let g;try{g=await (await fetch("books/guides/"+BOOK.id+".json")).json()}catch{toast("The notes are on a shelf we can't reach right now.");return}
+  const d=el("div",{class:"guide"});const H=t=>el("h3",{text:t});
+  d.append(H("Who and when"),el("p",{text:g.who}),H("Background"),el("p",{text:g.background}),H("Key ideas"));
+  const ul=el("ul");g.ideas.forEach(t=>ul.append(el("li",{text:t})));d.append(ul,H("Key terms"));
+  const dl=el("dl");g.terms.forEach(([t,x])=>dl.append(el("dt",{text:t}),el("dd",{text:x})));d.append(dl,H("Questions to think about"));
+  const ol=el("ol");g.questions.forEach(t=>ol.append(el("li",{text:t})));d.append(ol);
+  modal("Scholar's notes · "+BOOK.title,d);S.guidesRead=S.guidesRead||{};if(!S.guidesRead[BOOK.id]){S.guidesRead[BOOK.id]=1;gainInk(5,"read the scholar's notes")}}
 /* ===== memory cards: a gentle daily review (Leitner boxes) made from your notebook quotes and missed quiz questions ===== */
 const MEM_GAPS=[0,1,2,4,8,16,32],MEM_TOP=6,MEM_DAILY=5;
 function addDays(n){const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
