@@ -1996,6 +1996,127 @@
 ]
 },
 {
+"id": "faust-1",
+"title": "Faust, Part One",
+"author": "Johann Wolfgang von Goethe",
+"year": "1808",
+"blurb": "A restless scholar bets his soul with the devil Mephistopheles for one moment of true happiness, and wrecks the life of Margaret.",
+"translator": "Bayard Taylor",
+"shelf": "Epics & Plays",
+"chapters": 28,
+"chars": 191999,
+"contents": [
+[
+"Dedication",
+0
+],
+[
+"Prelude at the Theatre",
+1
+],
+[
+"Scene I · Night",
+3
+],
+[
+"Scene II · Before the City-Gate",
+4
+],
+[
+"Scene III · The Study",
+5
+],
+[
+"Scene IV · The Study",
+6
+],
+[
+"Scene V · Auerbach’s Cellar in Leipzig Carousal of Jolly Companions",
+7
+],
+[
+"Scene VI · Witches’ Kitchen",
+8
+],
+[
+"Scene VII · Street",
+9
+],
+[
+"Scene VIII · Evening a Small, Neatly Kept Chamber",
+10
+],
+[
+"Scene IX · Promenade",
+11
+],
+[
+"Scene X · The Neighbor’s House",
+12
+],
+[
+"Scene XI · A Street",
+13
+],
+[
+"Scene XII · Garden",
+14
+],
+[
+"Scene XIII · A Garden-Arbor",
+15
+],
+[
+"Scene XIV · Forest and Cavern",
+16
+],
+[
+"Scene XV · Margaret’s Room",
+17
+],
+[
+"Scene XVI · Martha’s Garden",
+18
+],
+[
+"Scene XVII · At the Fountain",
+19
+],
+[
+"Scene XVIII · Donjon",
+20
+],
+[
+"Scene XIX · Night",
+21
+],
+[
+"Scene XX · Cathedral",
+22
+],
+[
+"Scene XXI · Walpurgis-Night",
+23
+],
+[
+"Scene XXII · Walpurgis-Night’s Dream",
+24
+],
+[
+"Scene XXIII · Dreary Day",
+25
+],
+[
+"Scene XXIV · Night",
+26
+],
+[
+"Scene XXV · Dungeon",
+27
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -7181,6 +7302,39 @@
 ]
 },
 {
+"id": "communist-manifesto",
+"title": "The Communist Manifesto",
+"author": "Karl Marx and Friedrich Engels",
+"year": "1848",
+"blurb": "The short, fiery 1848 pamphlet that argued all history is class struggle; read it to understand the 20th century, for good and ill.",
+"translator": "Samuel Moore (1888 edition)",
+"shelf": "Politics",
+"chapters": 5,
+"chars": 71890,
+"contents": [
+[
+"Preamble",
+0
+],
+[
+"I. Bourgeois and Proletarians",
+1
+],
+[
+"II. Proletarians and Communists",
+2
+],
+[
+"III. Socialist and Communist Literature",
+3
+],
+[
+"IV. Position of the Communists",
+4
+]
+]
+},
+{
 "id": "frankenstein",
 "title": "Frankenstein",
 "author": "Mary Shelley",
@@ -8240,5 +8394,1669 @@
 38
 ]
 ]
+},
+{
+"id": "emma",
+"title": "Emma",
+"author": "Jane Austen",
+"year": "1815",
+"blurb": "Handsome, clever and rich Emma Woodhouse plays matchmaker in her village, and gets almost everything wrong.",
+"shelf": "Novels",
+"chapters": 55,
+"chars": 873199,
+"contents": [
+[
+"Volume I, Chapter I",
+0
+],
+[
+"Volume I, Chapter II",
+1
+],
+[
+"Volume I, Chapter III",
+2
+],
+[
+"Volume I, Chapter IV",
+3
+],
+[
+"Volume I, Chapter V",
+4
+],
+[
+"Volume I, Chapter VI",
+5
+],
+[
+"Volume I, Chapter VII",
+6
+],
+[
+"Volume I, Chapter VIII",
+7
+],
+[
+"Volume I, Chapter IX",
+8
+],
+[
+"Volume I, Chapter X",
+9
+],
+[
+"Volume I, Chapter XI",
+10
+],
+[
+"Volume I, Chapter XII",
+11
+],
+[
+"Volume I, Chapter XIII",
+12
+],
+[
+"Volume I, Chapter XIV",
+13
+],
+[
+"Volume I, Chapter XV",
+14
+],
+[
+"Volume I, Chapter XVI",
+15
+],
+[
+"Volume I, Chapter XVII",
+16
+],
+[
+"Volume I, Chapter XVIII",
+17
+],
+[
+"Volume II, Chapter I",
+18
+],
+[
+"Volume II, Chapter II",
+19
+],
+[
+"Volume II, Chapter III",
+20
+],
+[
+"Volume II, Chapter IV",
+21
+],
+[
+"Volume II, Chapter V",
+22
+],
+[
+"Volume II, Chapter VI",
+23
+],
+[
+"Volume II, Chapter VII",
+24
+],
+[
+"Volume II, Chapter VIII",
+25
+],
+[
+"Volume II, Chapter IX",
+26
+],
+[
+"Volume II, Chapter X",
+27
+],
+[
+"Volume II, Chapter XI",
+28
+],
+[
+"Volume II, Chapter XII",
+29
+],
+[
+"Volume II, Chapter XIII",
+30
+],
+[
+"Volume II, Chapter XIV",
+31
+],
+[
+"Volume II, Chapter XV",
+32
+],
+[
+"Volume II, Chapter XVI",
+33
+],
+[
+"Volume II, Chapter XVII",
+34
+],
+[
+"Volume II, Chapter XVIII",
+35
+],
+[
+"Volume III, Chapter I",
+36
+],
+[
+"Volume III, Chapter II",
+37
+],
+[
+"Volume III, Chapter III",
+38
+],
+[
+"Volume III, Chapter IV",
+39
+],
+[
+"Volume III, Chapter V",
+40
+],
+[
+"Volume III, Chapter VI",
+41
+],
+[
+"Volume III, Chapter VII",
+42
+],
+[
+"Volume III, Chapter VIII",
+43
+],
+[
+"Volume III, Chapter IX",
+44
+],
+[
+"Volume III, Chapter X",
+45
+],
+[
+"Volume III, Chapter XI",
+46
+],
+[
+"Volume III, Chapter XII",
+47
+],
+[
+"Volume III, Chapter XIII",
+48
+],
+[
+"Volume III, Chapter XIV",
+49
+],
+[
+"Volume III, Chapter XV",
+50
+],
+[
+"Volume III, Chapter XVI",
+51
+],
+[
+"Volume III, Chapter XVII",
+52
+],
+[
+"Volume III, Chapter XVIII",
+53
+],
+[
+"Volume III, Chapter XIX",
+54
+]
+]
+},
+{
+"id": "war-and-peace-1",
+"title": "War and Peace, Books 1–4",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1805–1807: Pierre, Andrew and Natasha in the salons of St. Petersburg and Moscow, and the battle of Austerlitz.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 84,
+"chars": 878854,
+"contents": [
+[
+"Book One (1805), Chapter I",
+0
+],
+[
+"Book One (1805), Chapter II",
+1
+],
+[
+"Book One (1805), Chapter III",
+2
+],
+[
+"Book One (1805), Chapter IV",
+3
+],
+[
+"Book One (1805), Chapter V",
+4
+],
+[
+"Book One (1805), Chapter VI",
+5
+],
+[
+"Book One (1805), Chapter VII",
+6
+],
+[
+"Book One (1805), Chapter VIII",
+7
+],
+[
+"Book One (1805), Chapter IX",
+8
+],
+[
+"Book One (1805), Chapter X",
+9
+],
+[
+"Book One (1805), Chapter XI",
+10
+],
+[
+"Book One (1805), Chapter XII",
+11
+],
+[
+"Book One (1805), Chapter XIII",
+12
+],
+[
+"Book One (1805), Chapter XIV",
+13
+],
+[
+"Book One (1805), Chapter XV",
+14
+],
+[
+"Book One (1805), Chapter XVI",
+15
+],
+[
+"Book One (1805), Chapter XVII",
+16
+],
+[
+"Book One (1805), Chapter XVIII",
+17
+],
+[
+"Book One (1805), Chapter XIX",
+18
+],
+[
+"Book One (1805), Chapter XX",
+19
+],
+[
+"Book One (1805), Chapter XXI",
+20
+],
+[
+"Book One (1805), Chapter XXII",
+21
+],
+[
+"Book One (1805), Chapter XXIII",
+22
+],
+[
+"Book One (1805), Chapter XXIV",
+23
+],
+[
+"Book One (1805), Chapter XXV",
+24
+],
+[
+"Book One (1805), Chapter XXVI",
+25
+],
+[
+"Book One (1805), Chapter XXVII",
+26
+],
+[
+"Book One (1805), Chapter XXVIII",
+27
+],
+[
+"Book Two (1805), Chapter I",
+28
+],
+[
+"Book Two (1805), Chapter II",
+29
+],
+[
+"Book Two (1805), Chapter III",
+30
+],
+[
+"Book Two (1805), Chapter IV",
+31
+],
+[
+"Book Two (1805), Chapter V",
+32
+],
+[
+"Book Two (1805), Chapter VI",
+33
+],
+[
+"Book Two (1805), Chapter VII",
+34
+],
+[
+"Book Two (1805), Chapter VIII",
+35
+],
+[
+"Book Two (1805), Chapter IX",
+36
+],
+[
+"Book Two (1805), Chapter X",
+37
+],
+[
+"Book Two (1805), Chapter XI",
+38
+],
+[
+"Book Two (1805), Chapter XII",
+39
+],
+[
+"Book Two (1805), Chapter XIII",
+40
+],
+[
+"Book Two (1805), Chapter XIV",
+41
+],
+[
+"Book Two (1805), Chapter XV",
+42
+],
+[
+"Book Two (1805), Chapter XVI",
+43
+],
+[
+"Book Two (1805), Chapter XVII",
+44
+],
+[
+"Book Two (1805), Chapter XVIII",
+45
+],
+[
+"Book Two (1805), Chapter XIX",
+46
+],
+[
+"Book Two (1805), Chapter XX",
+47
+],
+[
+"Book Two (1805), Chapter XXI",
+48
+],
+[
+"Book Three (1805), Chapter I",
+49
+],
+[
+"Book Three (1805), Chapter II",
+50
+],
+[
+"Book Three (1805), Chapter III",
+51
+],
+[
+"Book Three (1805), Chapter IV",
+52
+],
+[
+"Book Three (1805), Chapter V",
+53
+],
+[
+"Book Three (1805), Chapter VI",
+54
+],
+[
+"Book Three (1805), Chapter VII",
+55
+],
+[
+"Book Three (1805), Chapter VIII",
+56
+],
+[
+"Book Three (1805), Chapter IX",
+57
+],
+[
+"Book Three (1805), Chapter X",
+58
+],
+[
+"Book Three (1805), Chapter XI",
+59
+]
+]
+},
+{
+"id": "war-and-peace-2",
+"title": "War and Peace, Books 5–8",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1806–1811: Pierre joins the Freemasons, Andrew finds hope again, and Natasha falls into Anatole's trap.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 83,
+"chars": 676641,
+"contents": [
+[
+"Book Five (1806–07), Chapter I",
+0
+],
+[
+"Book Five (1806–07), Chapter II",
+1
+],
+[
+"Book Five (1806–07), Chapter III",
+2
+],
+[
+"Book Five (1806–07), Chapter IV",
+3
+],
+[
+"Book Five (1806–07), Chapter V",
+4
+],
+[
+"Book Five (1806–07), Chapter VI",
+5
+],
+[
+"Book Five (1806–07), Chapter VII",
+6
+],
+[
+"Book Five (1806–07), Chapter VIII",
+7
+],
+[
+"Book Five (1806–07), Chapter IX",
+8
+],
+[
+"Book Five (1806–07), Chapter X",
+9
+],
+[
+"Book Five (1806–07), Chapter XI",
+10
+],
+[
+"Book Five (1806–07), Chapter XII",
+11
+],
+[
+"Book Five (1806–07), Chapter XIII",
+12
+],
+[
+"Book Five (1806–07), Chapter XIV",
+13
+],
+[
+"Book Five (1806–07), Chapter XV",
+14
+],
+[
+"Book Five (1806–07), Chapter XVI",
+15
+],
+[
+"Book Five (1806–07), Chapter XVII",
+16
+],
+[
+"Book Five (1806–07), Chapter XVIII",
+17
+],
+[
+"Book Five (1806–07), Chapter XIX",
+18
+],
+[
+"Book Five (1806–07), Chapter XX",
+19
+],
+[
+"Book Five (1806–07), Chapter XXI",
+20
+],
+[
+"Book Five (1806–07), Chapter XXII",
+21
+],
+[
+"Book Six (1808–10), Chapter I",
+22
+],
+[
+"Book Six (1808–10), Chapter II",
+23
+],
+[
+"Book Six (1808–10), Chapter III",
+24
+],
+[
+"Book Six (1808–10), Chapter IV",
+25
+],
+[
+"Book Six (1808–10), Chapter V",
+26
+],
+[
+"Book Six (1808–10), Chapter VI",
+27
+],
+[
+"Book Six (1808–10), Chapter VII",
+28
+],
+[
+"Book Six (1808–10), Chapter VIII",
+29
+],
+[
+"Book Six (1808–10), Chapter IX",
+30
+],
+[
+"Book Six (1808–10), Chapter X",
+31
+],
+[
+"Book Six (1808–10), Chapter XI",
+32
+],
+[
+"Book Six (1808–10), Chapter XII",
+33
+],
+[
+"Book Six (1808–10), Chapter XIII",
+34
+],
+[
+"Book Six (1808–10), Chapter XIV",
+35
+],
+[
+"Book Six (1808–10), Chapter XV",
+36
+],
+[
+"Book Six (1808–10), Chapter XVI",
+37
+],
+[
+"Book Six (1808–10), Chapter XVII",
+38
+],
+[
+"Book Six (1808–10), Chapter XVIII",
+39
+],
+[
+"Book Six (1808–10), Chapter XIX",
+40
+],
+[
+"Book Six (1808–10), Chapter XX",
+41
+],
+[
+"Book Six (1808–10), Chapter XXI",
+42
+],
+[
+"Book Six (1808–10), Chapter XXII",
+43
+],
+[
+"Book Six (1808–10), Chapter XXIII",
+44
+],
+[
+"Book Six (1808–10), Chapter XXIV",
+45
+],
+[
+"Book Six (1808–10), Chapter XXV",
+46
+],
+[
+"Book Six (1808–10), Chapter XXVI",
+47
+],
+[
+"Book Seven (1810–11), Chapter I",
+48
+],
+[
+"Book Seven (1810–11), Chapter II",
+49
+],
+[
+"Book Seven (1810–11), Chapter III",
+50
+],
+[
+"Book Seven (1810–11), Chapter IV",
+51
+],
+[
+"Book Seven (1810–11), Chapter V",
+52
+],
+[
+"Book Seven (1810–11), Chapter VI",
+53
+],
+[
+"Book Seven (1810–11), Chapter VII",
+54
+],
+[
+"Book Seven (1810–11), Chapter VIII",
+55
+],
+[
+"Book Seven (1810–11), Chapter IX",
+56
+],
+[
+"Book Seven (1810–11), Chapter X",
+57
+],
+[
+"Book Seven (1810–11), Chapter XI",
+58
+],
+[
+"Book Seven (1810–11), Chapter XII",
+59
+]
+]
+},
+{
+"id": "war-and-peace-3",
+"title": "War and Peace, Books 9–12",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1812: Napoleon invades Russia, the battle of Borodino, and Moscow burns.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 112,
+"chars": 1010011,
+"contents": [
+[
+"Book Nine (1812), Chapter I",
+0
+],
+[
+"Book Nine (1812), Chapter II",
+1
+],
+[
+"Book Nine (1812), Chapter III",
+2
+],
+[
+"Book Nine (1812), Chapter IV",
+3
+],
+[
+"Book Nine (1812), Chapter V",
+4
+],
+[
+"Book Nine (1812), Chapter VI",
+5
+],
+[
+"Book Nine (1812), Chapter VII",
+6
+],
+[
+"Book Nine (1812), Chapter VIII",
+7
+],
+[
+"Book Nine (1812), Chapter IX",
+8
+],
+[
+"Book Nine (1812), Chapter X",
+9
+],
+[
+"Book Nine (1812), Chapter XI",
+10
+],
+[
+"Book Nine (1812), Chapter XII",
+11
+],
+[
+"Book Nine (1812), Chapter XIII",
+12
+],
+[
+"Book Nine (1812), Chapter XIV",
+13
+],
+[
+"Book Nine (1812), Chapter XV",
+14
+],
+[
+"Book Nine (1812), Chapter XVI",
+15
+],
+[
+"Book Nine (1812), Chapter XVII",
+16
+],
+[
+"Book Nine (1812), Chapter XVIII",
+17
+],
+[
+"Book Nine (1812), Chapter XIX",
+18
+],
+[
+"Book Nine (1812), Chapter XX",
+19
+],
+[
+"Book Nine (1812), Chapter XXI",
+20
+],
+[
+"Book Nine (1812), Chapter XXII",
+21
+],
+[
+"Book Nine (1812), Chapter XXIII",
+22
+],
+[
+"Book Ten (1812), Chapter I",
+23
+],
+[
+"Book Ten (1812), Chapter II",
+24
+],
+[
+"Book Ten (1812), Chapter III",
+25
+],
+[
+"Book Ten (1812), Chapter IV",
+26
+],
+[
+"Book Ten (1812), Chapter V",
+27
+],
+[
+"Book Ten (1812), Chapter VI",
+28
+],
+[
+"Book Ten (1812), Chapter VII",
+29
+],
+[
+"Book Ten (1812), Chapter VIII",
+30
+],
+[
+"Book Ten (1812), Chapter IX",
+31
+],
+[
+"Book Ten (1812), Chapter X",
+32
+],
+[
+"Book Ten (1812), Chapter XI",
+33
+],
+[
+"Book Ten (1812), Chapter XII",
+34
+],
+[
+"Book Ten (1812), Chapter XIII",
+35
+],
+[
+"Book Ten (1812), Chapter XIV",
+36
+],
+[
+"Book Ten (1812), Chapter XV",
+37
+],
+[
+"Book Ten (1812), Chapter XVI",
+38
+],
+[
+"Book Ten (1812), Chapter XVII",
+39
+],
+[
+"Book Ten (1812), Chapter XVIII",
+40
+],
+[
+"Book Ten (1812), Chapter XIX",
+41
+],
+[
+"Book Ten (1812), Chapter XX",
+42
+],
+[
+"Book Ten (1812), Chapter XXI",
+43
+],
+[
+"Book Ten (1812), Chapter XXII",
+44
+],
+[
+"Book Ten (1812), Chapter XXIII",
+45
+],
+[
+"Book Ten (1812), Chapter XXIV",
+46
+],
+[
+"Book Ten (1812), Chapter XXV",
+47
+],
+[
+"Book Ten (1812), Chapter XXVI",
+48
+],
+[
+"Book Ten (1812), Chapter XXVII",
+49
+],
+[
+"Book Ten (1812), Chapter XXVIII",
+50
+],
+[
+"Book Ten (1812), Chapter XXIX",
+51
+],
+[
+"Book Ten (1812), Chapter XXX",
+52
+],
+[
+"Book Ten (1812), Chapter XXXI",
+53
+],
+[
+"Book Ten (1812), Chapter XXXII",
+54
+],
+[
+"Book Ten (1812), Chapter XXXIII",
+55
+],
+[
+"Book Ten (1812), Chapter XXXIV",
+56
+],
+[
+"Book Ten (1812), Chapter XXXV",
+57
+],
+[
+"Book Ten (1812), Chapter XXXVI",
+58
+],
+[
+"Book Ten (1812), Chapter XXXVII",
+59
+]
+]
+},
+{
+"id": "war-and-peace-4",
+"title": "War and Peace, Books 13–15 and Epilogues",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1812–1820: the French retreat, Pierre as a prisoner, and how the survivors rebuild their lives; then Tolstoy's own essay on history.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 86,
+"chars": 605819,
+"contents": [
+[
+"Book Thirteen (1812), Chapter I",
+0
+],
+[
+"Book Thirteen (1812), Chapter II",
+1
+],
+[
+"Book Thirteen (1812), Chapter III",
+2
+],
+[
+"Book Thirteen (1812), Chapter IV",
+3
+],
+[
+"Book Thirteen (1812), Chapter V",
+4
+],
+[
+"Book Thirteen (1812), Chapter VI",
+5
+],
+[
+"Book Thirteen (1812), Chapter VII",
+6
+],
+[
+"Book Thirteen (1812), Chapter VIII",
+7
+],
+[
+"Book Thirteen (1812), Chapter IX",
+8
+],
+[
+"Book Thirteen (1812), Chapter X",
+9
+],
+[
+"Book Thirteen (1812), Chapter XI",
+10
+],
+[
+"Book Thirteen (1812), Chapter XII",
+11
+],
+[
+"Book Thirteen (1812), Chapter XIII",
+12
+],
+[
+"Book Thirteen (1812), Chapter XIV",
+13
+],
+[
+"Book Thirteen (1812), Chapter XV",
+14
+],
+[
+"Book Thirteen (1812), Chapter XVI",
+15
+],
+[
+"Book Thirteen (1812), Chapter XVII",
+16
+],
+[
+"Book Thirteen (1812), Chapter XVIII",
+17
+],
+[
+"Book Thirteen (1812), Chapter XIX",
+18
+],
+[
+"Book Fourteen (1812), Chapter I",
+19
+],
+[
+"Book Fourteen (1812), Chapter II",
+20
+],
+[
+"Book Fourteen (1812), Chapter III",
+21
+],
+[
+"Book Fourteen (1812), Chapter IV",
+22
+],
+[
+"Book Fourteen (1812), Chapter V",
+23
+],
+[
+"Book Fourteen (1812), Chapter VI",
+24
+],
+[
+"Book Fourteen (1812), Chapter VII",
+25
+],
+[
+"Book Fourteen (1812), Chapter VIII",
+26
+],
+[
+"Book Fourteen (1812), Chapter IX",
+27
+],
+[
+"Book Fourteen (1812), Chapter X",
+28
+],
+[
+"Book Fourteen (1812), Chapter XI",
+29
+],
+[
+"Book Fourteen (1812), Chapter XII",
+30
+],
+[
+"Book Fourteen (1812), Chapter XIII",
+31
+],
+[
+"Book Fourteen (1812), Chapter XIV",
+32
+],
+[
+"Book Fourteen (1812), Chapter XV",
+33
+],
+[
+"Book Fourteen (1812), Chapter XVI",
+34
+],
+[
+"Book Fourteen (1812), Chapter XVII",
+35
+],
+[
+"Book Fourteen (1812), Chapter XVIII",
+36
+],
+[
+"Book Fourteen (1812), Chapter XIX",
+37
+],
+[
+"Book Fifteen (1812–13), Chapter I",
+38
+],
+[
+"Book Fifteen (1812–13), Chapter II",
+39
+],
+[
+"Book Fifteen (1812–13), Chapter III",
+40
+],
+[
+"Book Fifteen (1812–13), Chapter IV",
+41
+],
+[
+"Book Fifteen (1812–13), Chapter V",
+42
+],
+[
+"Book Fifteen (1812–13), Chapter VI",
+43
+],
+[
+"Book Fifteen (1812–13), Chapter VII",
+44
+],
+[
+"Book Fifteen (1812–13), Chapter VIII",
+45
+],
+[
+"Book Fifteen (1812–13), Chapter IX",
+46
+],
+[
+"Book Fifteen (1812–13), Chapter X",
+47
+],
+[
+"Book Fifteen (1812–13), Chapter XI",
+48
+],
+[
+"Book Fifteen (1812–13), Chapter XII",
+49
+],
+[
+"Book Fifteen (1812–13), Chapter XIII",
+50
+],
+[
+"Book Fifteen (1812–13), Chapter XIV",
+51
+],
+[
+"Book Fifteen (1812–13), Chapter XV",
+52
+],
+[
+"Book Fifteen (1812–13), Chapter XVI",
+53
+],
+[
+"Book Fifteen (1812–13), Chapter XVII",
+54
+],
+[
+"Book Fifteen (1812–13), Chapter XVIII",
+55
+],
+[
+"Book Fifteen (1812–13), Chapter XIX",
+56
+],
+[
+"Book Fifteen (1812–13), Chapter XX",
+57
+],
+[
+"First Epilogue, Chapter I",
+58
+],
+[
+"First Epilogue, Chapter II",
+59
+]
+]
+},
+{
+"id": "karamazov-1",
+"title": "The Brothers Karamazov, Parts I–II",
+"author": "Fyodor Dostoevsky",
+"year": "1880",
+"blurb": "Three brothers and their monstrous father: faith, doubt and freedom, including \"The Grand Inquisitor\" and the life of Father Zossima.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 41,
+"chars": 795692,
+"contents": [
+[
+"Book I, Chapter I · Fyodor Pavlovitch Karamazov",
+0
+],
+[
+"Book I, Chapter II · He Gets Rid Of His Eldest Son",
+1
+],
+[
+"Book I, Chapter III · The Second Marriage And The Second Family",
+2
+],
+[
+"Book I, Chapter IV · The Third Son, Alyosha",
+3
+],
+[
+"Book I, Chapter V · Elders",
+4
+],
+[
+"Book II, Chapter I · They Arrive At The Monastery",
+5
+],
+[
+"Book II, Chapter II · The Old Buffoon",
+6
+],
+[
+"Book II, Chapter III · Peasant Women Who Have Faith",
+7
+],
+[
+"Book II, Chapter IV · A Lady Of Little Faith",
+8
+],
+[
+"Book II, Chapter V · So Be It! So Be It!",
+9
+],
+[
+"Book II, Chapter VI · Why Is Such A Man Alive?",
+10
+],
+[
+"Book II, Chapter VII · A Young Man Bent On A Career",
+11
+],
+[
+"Book II, Chapter VIII · The Scandalous Scene",
+12
+],
+[
+"Book III, Chapter I · In The Servants’ Quarters",
+13
+],
+[
+"Book III, Chapter II · Lizaveta",
+14
+],
+[
+"Book III, Chapter III · The Confession Of A Passionate Heart—In Verse",
+15
+],
+[
+"Book III, Chapter IV · The Confession Of A Passionate Heart—In Anecdote",
+16
+],
+[
+"Book III, Chapter V · The Confession Of A Passionate Heart—“Heels Up”",
+17
+],
+[
+"Book III, Chapter VI · Smerdyakov",
+18
+],
+[
+"Book III, Chapter VII · The Controversy",
+19
+],
+[
+"Book III, Chapter VIII · Over The Brandy",
+20
+],
+[
+"Book III, Chapter IX · The Sensualists",
+21
+],
+[
+"Book III, Chapter X · Both Together",
+22
+],
+[
+"Book III, Chapter XI · Another Reputation Ruined",
+23
+],
+[
+"Book IV, Chapter I · Father Ferapont",
+24
+],
+[
+"Book IV, Chapter II · At His Father’s",
+25
+],
+[
+"Book IV, Chapter III · A Meeting With The Schoolboys",
+26
+],
+[
+"Book IV, Chapter IV · At The Hohlakovs’",
+27
+],
+[
+"Book IV, Chapter V · A Laceration In The Drawing-Room",
+28
+],
+[
+"Book IV, Chapter VI · A Laceration In The Cottage",
+29
+],
+[
+"Book IV, Chapter VII · And In The Open Air",
+30
+],
+[
+"Book V, Chapter I · The Engagement",
+31
+],
+[
+"Book V, Chapter II · Smerdyakov With A Guitar",
+32
+],
+[
+"Book V, Chapter III · The Brothers Make Friends",
+33
+],
+[
+"Book V, Chapter IV · Rebellion",
+34
+],
+[
+"Book V, Chapter V · The Grand Inquisitor",
+35
+],
+[
+"Book V, Chapter VI · For Awhile A Very Obscure One",
+36
+],
+[
+"Book V, Chapter VII · “It’s Always Worth While Speaking To A Clever Man”",
+37
+],
+[
+"Book VI, Chapter I · Father Zossima And His Visitors",
+38
+],
+[
+"Book VI, Chapter II · The Duel",
+39
+],
+[
+"Book VI, Chapter III · Conversations And Exhortations Of Father Zossima",
+40
+]
+]
+},
+{
+"id": "karamazov-2",
+"title": "The Brothers Karamazov, Parts III–IV",
+"author": "Fyodor Dostoevsky",
+"year": "1880",
+"blurb": "Old Karamazov is murdered. Who did it? Mitya's arrest and trial, the schoolboys of Book X, and Ivan's nightmare.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 55,
+"chars": 1117803,
+"contents": [
+[
+"Book VII, Chapter I · The Breath Of Corruption",
+0
+],
+[
+"Book VII, Chapter II · A Critical Moment",
+1
+],
+[
+"Book VII, Chapter III · An Onion",
+2
+],
+[
+"Book VII, Chapter IV · Cana Of Galilee",
+3
+],
+[
+"Book VIII, Chapter I · Kuzma Samsonov",
+4
+],
+[
+"Book VIII, Chapter II · Lyagavy",
+5
+],
+[
+"Book VIII, Chapter III · Gold-Mines",
+6
+],
+[
+"Book VIII, Chapter IV · In The Dark",
+7
+],
+[
+"Book VIII, Chapter V · A Sudden Resolution",
+8
+],
+[
+"Book VIII, Chapter VI · “I Am Coming, Too!”",
+9
+],
+[
+"Book VIII, Chapter VII · The First And Rightful Lover",
+10
+],
+[
+"Book VIII, Chapter VIII · Delirium",
+11
+],
+[
+"Book IX, Chapter I · The Beginning Of Perhotin’s Official Career",
+12
+],
+[
+"Book IX, Chapter II · The Alarm",
+13
+],
+[
+"Book IX, Chapter III · The Sufferings Of A Soul, The First Ordeal",
+14
+],
+[
+"Book IX, Chapter IV · The Second Ordeal",
+15
+],
+[
+"Book IX, Chapter V · The Third Ordeal",
+16
+],
+[
+"Book IX, Chapter VI · The Prosecutor Catches Mitya",
+17
+],
+[
+"Book IX, Chapter VII · Mitya’s Great Secret. Received With Hisses",
+18
+],
+[
+"Book IX, Chapter VIII · The Evidence Of The Witnesses. The Babe",
+19
+],
+[
+"Book IX, Chapter IX · They Carry Mitya Away",
+20
+],
+[
+"Book X, Chapter I · Kolya Krassotkin",
+21
+],
+[
+"Book X, Chapter II · Children",
+22
+],
+[
+"Book X, Chapter III · The Schoolboy",
+23
+],
+[
+"Book X, Chapter IV · The Lost Dog",
+24
+],
+[
+"Book X, Chapter V · By Ilusha’s Bedside",
+25
+],
+[
+"Book X, Chapter VI · Precocity",
+26
+],
+[
+"Book X, Chapter VII · Ilusha",
+27
+],
+[
+"Book XI, Chapter I · At Grushenka’s",
+28
+],
+[
+"Book XI, Chapter II · The Injured Foot",
+29
+],
+[
+"Book XI, Chapter III · A Little Demon",
+30
+],
+[
+"Book XI, Chapter IV · A Hymn And A Secret",
+31
+],
+[
+"Book XI, Chapter V · Not You, Not You!",
+32
+],
+[
+"Book XI, Chapter VI · The First Interview With Smerdyakov",
+33
+],
+[
+"Book XI, Chapter VII · The Second Visit To Smerdyakov",
+34
+],
+[
+"Book XI, Chapter VIII · The Third And Last Interview With Smerdyakov",
+35
+],
+[
+"Book XI, Chapter IX · The Devil. Ivan’s Nightmare",
+36
+],
+[
+"Book XI, Chapter X · “It Was He Who Said That”",
+37
+],
+[
+"Book XII, Chapter I · The Fatal Day",
+38
+],
+[
+"Book XII, Chapter II · Dangerous Witnesses",
+39
+],
+[
+"Book XII, Chapter III · The Medical Experts And A Pound Of Nuts",
+40
+],
+[
+"Book XII, Chapter IV · Fortune Smiles On Mitya",
+41
+],
+[
+"Book XII, Chapter V · A Sudden Catastrophe",
+42
+],
+[
+"Book XII, Chapter VI · The Prosecutor’s Speech. Sketches Of Character",
+43
+],
+[
+"Book XII, Chapter VII · An Historical Survey",
+44
+],
+[
+"Book XII, Chapter VIII · A Treatise On Smerdyakov",
+45
+],
+[
+"Book XII, Chapter IX · The Galloping Troika. The End Of The Prosecutor’s Speech.",
+46
+],
+[
+"Book XII, Chapter X · The Speech For The Defense. An Argument That Cuts Both Ways",
+47
+],
+[
+"Book XII, Chapter XI · There Was No Money. There Was No Robbery",
+48
+],
+[
+"Book XII, Chapter XII · And There Was No Murder Either",
+49
+],
+[
+"Book XII, Chapter XIII · A Corrupter Of Thought",
+50
+],
+[
+"Book XII, Chapter XIV · The Peasants Stand Firm",
+51
+],
+[
+"Epilogue, Chapter I · Plans For Mitya’s Escape",
+52
+],
+[
+"Epilogue, Chapter II · For A Moment The Lie Becomes Truth",
+53
+],
+[
+"Epilogue, Chapter III · Ilusha’s Funeral. The Speech At The Stone",
+54
+]
+]
+},
+{
+"id": "huck-finn",
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": "1884",
+"blurb": "Huck runs away down the Mississippi on a raft with Jim, a man escaping slavery. Strong period language about race, as Twain wrote it.",
+"shelf": "Novels",
+"chapters": 43,
+"chars": 555595
 }
 ]

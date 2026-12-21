@@ -279,7 +279,7 @@ def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.', label='Chapter', prefix
     if not os.path.exists(SRC + f): return {}
     L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
     out = {}
-    for n in range(a - 1, b):
+    for n in range(a - 1, min(b, len(L))):
         m = re.fullmatch(head, L[n].strip())
         if not m: continue
         t = []; j = n + 1
@@ -288,6 +288,47 @@ def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.', label='Chapter', prefix
         out_t = f"{prefix}{label} {m.group(1)}" + (f" · {nice(' '.join(t))}" if t else '')
         out[n + 1] = out_t
     return out
+def nexttitle_marks(f, a, b, head=r'Chapter ([IVXLC]+)\.', books=r'^Book ([IVXLC]+)\.', label='Chapter'):
+    """Karamazov style: "Book I. Name", then "Chapter I." with its title on the next line -> mark on the title line."""
+    import os
+    if not os.path.exists(SRC + f): return {}
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    out = {}; bk = ''
+    for n in range(a - 1, b):
+        s = L[n].strip()
+        mb = re.match(books, s)
+        if mb: bk = f"Book {mb.group(1)}, "; continue
+        if s == 'EPILOGUE': bk = 'Epilogue, '; continue
+        m = re.fullmatch(head, s)
+        if not m: continue
+        j = n + 1
+        while j < len(L) and not L[j].strip(): j += 1
+        out[j + 1] = f"{bk}{label} {m.group(1)} · {L[j].strip()}"
+    return out
+def wp_marks(a, b):
+    """War and Peace: "BOOK ONE: 1805" then "CHAPTER I" (no titles) -> {line: "Book One (1805), Chapter I"}."""
+    import os
+    if not os.path.exists(SRC + '2600.txt'): return {}
+    L = open(SRC + '2600.txt', encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    out = {}; bk = ''
+    for n in range(a - 1, b):
+        s = L[n].strip()
+        m = re.fullmatch(r'BOOK ([A-Z]+): (.+)', s)
+        if m: bk = f"Book {m.group(1).title()} ({m.group(2).replace(' - ', '–')}), "; continue
+        if re.fullmatch(r'(FIRST|SECOND) EPILOGUE(: .+)?', s): bk = s.split(':')[0].title() + ', '; continue
+        m = re.fullmatch(r'CHAPTER ([IVXLC]+)', s)
+        if m: out[n + 1] = f"{bk}Chapter {m.group(1)}"
+    return out
+def faust_scene(m):
+    """Faust: blank the scene's name and cast-list lines after its number, keeping line numbers, so the first speaker stays."""
+    ls = m[2].split('\n')[:-1]; out = list(ls)
+    k = next((i for i, l in enumerate(ls) if l.strip()), len(ls))
+    while k < len(ls) and ls[k].strip() and not re.search(r'[a-z]', ls[k]): out[k] = ''; k += 1   # the scene's name
+    for i, l in enumerate(ls):
+        if re.search(r'[a-z]', l): break
+        nxt = next((x for x in ls[i + 1:] if x.strip()), 'x')
+        if l.strip() and not re.search(r'[a-z]', nxt) and not nxt.startswith('('): out[i] = ''
+    return f'\n{m[1]}\n' + ''.join(x + '\n' for x in out)
 def chaucer_tf():
     """Tale headings: the named tale, then its "THE PROLOGUE." and "THE TALE." parts."""
     st = ['']
@@ -454,6 +495,37 @@ dict(id='magna-carta', pg=10000, file='10000.txt', title='Magna Carta', author='
      blurb="The 1215 charter that first put England's king under the law.", start=1027, first='The Great Charter', cap=30000),
 dict(id='douglass', pg=23, file='23.txt', title='Narrative of the Life of Frederick Douglass', author='Frederick Douglass', year='1845', shelf='History',
      blurb='A man born into slavery tells how he learned to read and escaped to freedom.', start=538, head=r'^\s*CHAPTER '+R+r'\s*$'),
+# ---- Great books batch 4
+dict(id='faust-1', pg=14591, file='14591.txt', title='Faust, Part One', author='Johann Wolfgang von Goethe', year='1808', tr='Bayard Taylor', shelf='Epics & Plays',
+     blurb='A restless scholar bets his soul with the devil Mephistopheles for one moment of true happiness, and wrecks the life of Margaret.',
+     start=528, verse=True, speakers=True, marks={528: 'Dedication', 569: 'Prelude at the Theatre', 824: 'Prologue in Heaven', **chapter_marks('14591.txt', 1030, 9054, head=r'([IVXL]+)', label='Scene')},
+     subs=[(r'\n([IVXL]+)\n((?:[^\n]*\n){1,14})', faust_scene), (r'\n\n([A-Z][A-Z’-]+(?: [A-Z’-]+)*)\n\n(?=\S)', '\n\n\n\\1\n'), (r'\n([A-Z][A-Z’-]+(?: [A-Z’-]+)*) (\(_[^\n]*\))\n\n(?=\S)', '\n\\1\n\\2\n')],
+     skip=r'^\[(?i:illustration)|^FIRST PART OF THE TRAGEDY$'),
+dict(id='emma', pg=158, file='158.txt', title='Emma', author='Jane Austen', year='1815', shelf='Novels',
+     blurb='Handsome, clever and rich Emma Woodhouse plays matchmaker in her village, and gets almost everything wrong.', start=108,
+     marks={**chapter_marks('158.txt', 103, 5172, head=r'CHAPTER ([IVXL]+)', prefix='Volume I, '), **chapter_marks('158.txt', 5173, 10697, head=r'CHAPTER ([IVXL]+)', prefix='Volume II, '), **chapter_marks('158.txt', 10698, 17000, head=r'CHAPTER ([IVXL]+)', prefix='Volume III, ')},
+     skip=r'^VOLUME [IVX]+$'),
+dict(id='communist-manifesto', pg=61, file='61.txt', title='The Communist Manifesto', author='Karl Marx and Friedrich Engels', year='1848', tr='Samuel Moore (1888 edition)', shelf='Politics',
+     blurb='The short, fiery 1848 pamphlet that argued all history is class struggle; read it to understand the 20th century, for good and ill.',
+     start=53, first='Preamble', marks={81: 'I. Bourgeois and Proletarians', 564: 'II. Proletarians and Communists', 970: 'III. Socialist and Communist Literature', 1374: 'IV. Position of the Communists'},
+     skip=r'^(BOURGEOIS AND|PROLETARIANS AND|SOCIALIST AND|POSITION OF THE|OPPOSITION PARTIES)', merge=0),
+dict(id='war-and-peace-1', pg=2600, file='2600.txt', title='War and Peace, Books 1–4', author='Leo Tolstoy', year='1869', tr='Louise and Aylmer Maude', shelf='Novels',
+     blurb='1805–1807: Pierre, Andrew and Natasha in the salons of St. Petersburg and Moscow, and the battle of Austerlitz.', start=832, marks=wp_marks(832, 19432), stop=r'^BOOK FIVE: '),
+dict(id='war-and-peace-2', pg=2600, file='2600.txt', title='War and Peace, Books 5–8', author='Leo Tolstoy', year='1869', tr='Louise and Aylmer Maude', shelf='Novels',
+     blurb="1806–1811: Pierre joins the Freemasons, Andrew finds hope again, and Natasha falls into Anatole's trap.", start=19433, marks=wp_marks(19433, 33403), stop=r'^BOOK NINE: '),
+dict(id='war-and-peace-3', pg=2600, file='2600.txt', title='War and Peace, Books 9–12', author='Leo Tolstoy', year='1869', tr='Louise and Aylmer Maude', shelf='Novels',
+     blurb='1812: Napoleon invades Russia, the battle of Borodino, and Moscow burns.', start=33404, marks=wp_marks(33404, 53561), stop=r'^BOOK THIRTEEN: '),
+dict(id='war-and-peace-4', pg=2600, file='2600.txt', title='War and Peace, Books 13–15 and Epilogues', author='Leo Tolstoy', year='1869', tr='Louise and Aylmer Maude', shelf='Novels',
+     blurb="1812–1820: the French retreat, Pierre as a prisoner, and how the survivors rebuild their lives; then Tolstoy's own essay on history.", start=53562, marks=wp_marks(53562, 65691)),
+dict(id='karamazov-1', pg=28054, file='28054.txt', title='The Brothers Karamazov, Parts I–II', author='Fyodor Dostoevsky', year='1880', tr='Constance Garnett', shelf='Novels',
+     blurb='Three brothers and their monstrous father: faith, doubt and freedom, including "The Grand Inquisitor" and the life of Father Zossima.', start=175,
+     marks=nexttitle_marks('28054.txt', 170, 15144), stop=r'^PART III$', skip=r'^Chapter [IVXLC]+\.$|^Book [IVXLC]+\. |^PART [IV]+$'),
+dict(id='karamazov-2', pg=28054, file='28054.txt', title='The Brothers Karamazov, Parts III–IV', author='Fyodor Dostoevsky', year='1880', tr='Constance Garnett', shelf='Novels',
+     blurb="Old Karamazov is murdered. Who did it? Mitya's arrest and trial, the schoolboys of Book X, and Ivan's nightmare.", start=15150,
+     marks=nexttitle_marks('28054.txt', 15145, 37286), skip=r'^Chapter [IVXLC]+\.$|^Book [IVXLC]+\. |^PART [IV]+$|^EPILOGUE$'),
+dict(id='huck-finn', pg=76, file='76.txt', title='Adventures of Huckleberry Finn', author='Mark Twain', year='1884', shelf='Novels',
+     blurb='Huck runs away down the Mississippi on a raft with Jim, a man escaping slavery. Strong period language about race, as Twain wrote it.',
+     start=418, head=r'^CHAPTER ([IVXL]+\.|THE LAST)\s*$', tf=lambda t: nice(t.rstrip('.')), stop=r'^THE END\. YOURS TRULY'),
 # ---- Politics & founding texts
 dict(id='wealth-of-nations-1', pg=3300, file='3300.txt', title='The Wealth of Nations, Books I–III', author='Adam Smith', year='1776', shelf='Politics',
      blurb='The founding book of economics: the division of labour, the "invisible hand", prices, wages, rent and capital.', start=222,
