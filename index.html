@@ -286,6 +286,8 @@ h3.sec:first-child{margin-top:0}
 .bookrow .bt{display:flex;flex-direction:column;min-width:0}.bookrow b{font-family:var(--font-head);font-weight:400;font-size:16px;line-height:1.15}.bookrow i{font-size:12.5px;color:var(--ink-soft)}
 .libsearch{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:9px 12px;margin:0 0 8px;border-radius:8px;border:1px solid var(--vellum-edge);background:var(--paper);color:var(--ink)}.libsearch:focus{outline:2px solid var(--verdigris);outline-offset:1px}
 .findhit{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--vellum-edge);padding:8px 4px;color:var(--ink);font-family:var(--font-read);font-size:15.5px}.findhit small{display:block;font-family:var(--font-ui);font-size:12px;color:var(--ink-faint)}.findhit mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit;border-radius:2px}
+.leaf p.marked{position:relative}.leaf p.marked::before{content:"";position:absolute;left:-14px;top:.2em;width:7px;height:16px;background:var(--rubric);clip-path:polygon(0 0,100% 0,100% 100%,50% 75%,0 100%)}
+.marks{display:grid;gap:8px}.markrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border:1px solid var(--vellum-edge);border-radius:8px;padding:8px 10px}.markrow>button:first-child{background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer}.markrow b{display:block;font-family:var(--font-head);font-weight:400;font-size:16px}.markrow small{color:var(--ink-soft)}.markrow q{display:block;font-family:var(--font-read);font-style:italic;font-size:15px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.markrow.here{border-color:var(--rubric)}
 .leaf p.flash{animation:flashp 2.6s ease-out}@keyframes flashp{0%,35%{background:color-mix(in srgb,var(--gold) 30%,transparent)}100%{background:transparent}}
 .libtop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}.libview{display:flex;gap:4px;padding:4px 0 8px}
 .spine.add{background:repeating-linear-gradient(45deg,var(--vellum-edge) 0 6px,transparent 6px 12px);color:var(--ink);border:2px dashed var(--ink-faint)}
@@ -562,6 +564,7 @@ h3.sec:first-child{margin-top:0}
         <button class="btn small" id="prevCh" title="Previous chapter" aria-label="Previous chapter">‹</button>
         <select id="chSel" aria-label="Chapter"></select>
         <button class="btn small" id="nextCh" title="Next chapter" aria-label="Next chapter">›</button>
+        <button class="btn small" id="markBtn" title="Bookmarks" aria-label="Bookmarks"><svg viewBox="0 0 10 12" width="12" height="14" shape-rendering="crispEdges" aria-hidden="true"><path d="M1 0h8v12L5 9 1 12z" fill="currentColor"/></svg></button>
         <button class="btn small" id="findBtn" title="Search this book" aria-label="Search this book">⌕</button>
         <button class="btn small" id="fontDown" aria-label="Smaller text">A−</button>
         <button class="btn small" id="fontUp" aria-label="Larger text">A+</button>
@@ -678,6 +681,7 @@ let dbRef=null,saveT=null,loaded=false;
 function save(){if(!loaded)return;clearTimeout(saveT);saveT=setTimeout(flush,1200)}
 async function flush(){const json=JSON.stringify(S);lsSet("lantern-save",json);if(dbRef){try{await dbRef.set({json,at:Date.now()})}catch(e){console.warn("db save",e)}}}
 window.addEventListener("pagehide",()=>{lsSet("lantern-save",JSON.stringify(S))});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&loaded)lsSet("lantern-save",JSON.stringify(S))});
 function merge(saved){const d=DEFAULT();const s=Object.assign(d,saved||{});s.profile=Object.assign(DEFAULT().profile,s.profile);s.familiar=Object.assign(DEFAULT().familiar,s.familiar);s.settings=Object.assign(DEFAULT().settings,s.settings);s.stats=Object.assign(DEFAULT().stats,s.stats);return s}
 async function loadState(){
   const local=lsGet("lantern-save");let fromLocal=null;try{fromLocal=local?JSON.parse(local):null}catch{}
@@ -1042,7 +1046,7 @@ function voicePara(pEl,t){
   return pEl;
 }
 function showChapter(i,top=0){
-  CH=i;const c=BOOK.chapters[i];const p=prog(BOOK.id);p.ch=i;
+  CH=i;const c=BOOK.chapters[i];const p=prog(BOOK.id);p.ch=i;p.top=top;
   $("#chSel").value=i;$("#prevCh").disabled=i===0;$("#nextCh").disabled=i===BOOK.chapters.length-1;
   const leaf=$("#leaf");leaf.textContent="";
   leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
@@ -1051,7 +1055,10 @@ function showChapter(i,top=0){
   leaf.append(frag);
   leaf.append(el("div",{class:"endmark",text:i<BOOK.chapters.length-1?"Here ends “"+c.title+"”.":"Finis."}),el("div",{style:"text-align:center;margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap"},el("button",{class:"btn primary",text:"Quiz me on this",onclick:startQuiz}),i<BOOK.chapters.length-1?el("button",{class:"btn",text:"Next part ›",onclick:()=>showChapter(i+1)}):null));
   const pages=$("#pages");
-  requestAnimationFrame(()=>{const tp=leaf.querySelector(`p[data-i="${top}"]`);pages.scrollTop=top&&tp?tp.offsetTop-pages.offsetTop-20:0;observe()});
+  const place=()=>{const tp=leaf.querySelector(`p[data-i="${top}"]`);pages.scrollTop=top&&tp?tp.offsetTop-pages.offsetTop-20:0};
+  requestAnimationFrame(()=>{place();observe()});markParas();
+  // fancy fonts arrive a moment later and shift the text, so put the reader back on the same paragraph once they do
+  if(top&&document.fonts)document.fonts.ready.then(()=>{if(CH===i&&prog(BOOK.id).top===top)place()});
   noteWhere();updateFoot();save();
 }
 function observe(){
@@ -1485,6 +1492,26 @@ function openFind(){if(!BOOK)return;const out=el("div",{});const inp=el("input",
   let tm;inp.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(run,200)});
   modal("Search this book",el("div",{},inp,out));setTimeout(()=>inp.focus(),50)}
 $("#findBtn").addEventListener("click",openFind);
+/* bookmarks: the exact spot is kept automatically; players can also place as many named ribbons as they like */
+function curTop(){const pages=$("#pages");const ps=$("#leaf").querySelectorAll("p[data-i]");const y=pages.scrollTop+pages.offsetTop+30;let top=0;for(const n of ps){if(n.offsetTop>y)break;top=+n.dataset.i}return top}
+function markParas(){if(!BOOK)return;S.marks=S.marks||[];$("#leaf").querySelectorAll("p.marked").forEach(n=>n.classList.remove("marked"));for(const m of S.marks)if(m.b===BOOK.id&&m.ch===CH){const n=$("#leaf").querySelector(`p[data-i="${m.i}"]`);if(n)n.classList.add("marked")}}
+async function goMark(m){closeModal();if(!BOOK||BOOK.id!==m.b){const p=prog(m.b);p.ch=m.ch;p.top=m.i;await openBook(m.b,true)}else showChapter(m.ch,m.i);setView("read");setTimeout(()=>{const pe=$("#leaf").querySelector(`p[data-i="${m.i}"]`);if(pe)pe.classList.add("flash")},300)}
+function openMarks(){S.marks=S.marks||[];const list=el("div",{class:"marks"});
+  const draw=()=>{list.textContent="";const here=BOOK?curTop():0;
+    const ms=S.marks.slice().sort((a,b)=>(BOOK&&b.b===BOOK.id)-(BOOK&&a.b===BOOK.id)||b.at-a.at);
+    if(!ms.length)list.append(el("p",{class:"small",style:"color:var(--ink-soft);margin:4px 0",text:"No bookmarks yet. Tap the button above to tie a ribbon at the spot you're reading."}));
+    for(const m of ms){const bk=CATALOG.find(c=>c.id===m.b);if(!bk)continue;
+      const row=el("div",{class:"markrow"+(BOOK&&m.b===BOOK.id&&m.ch===CH&&Math.abs(m.i-here)<3?" here":"")},
+        el("button",{onclick:()=>goMark(m)},el("b",{text:m.name||bk.title}),el("small",{text:(m.name?bk.title+" · ":"")+(m.part||"")}),el("q",{text:m.t})),
+        el("div",{style:"display:flex;gap:4px"},el("button",{class:"btn small",title:"Rename","aria-label":"Rename bookmark",text:"✎",onclick:()=>{const inp=el("input",{class:"libsearch",value:m.name||"",placeholder:"Name this bookmark","aria-label":"Bookmark name"});row.firstChild.replaceWith(inp);inp.focus();const done=()=>{m.name=inp.value.trim().slice(0,60);save();draw()};inp.addEventListener("keydown",e=>{if(e.key==="Enter")done()});inp.addEventListener("blur",done)}}),
+          el("button",{class:"btn small",title:"Remove","aria-label":"Remove bookmark",text:"×",onclick:()=>{S.marks=S.marks.filter(x=>x!==m);save();markParas();draw()}})));
+      list.append(row)}};
+  const add=el("button",{class:"btn primary",style:"width:100%;margin-bottom:10px",text:BOOK?"🎀 Bookmark this spot":"Open a book to add a bookmark",onclick:()=>{if(!BOOK)return;const i=curTop();if(S.marks.some(m=>m.b===BOOK.id&&m.ch===CH&&m.i===i)){toast("This spot already has a ribbon");return}
+    const t=(BOOK.chapters[CH].paras[i]||"").replace(/\s+/g," ").slice(0,90);S.marks.push({b:BOOK.id,ch:CH,i,t,part:BOOK.chapters[CH].title,at:Date.now()});save();markParas();chime?.();toast("Ribbon tied at "+BOOK.chapters[CH].title);draw()}});
+  const auto=el("p",{class:"small",style:"color:var(--ink-soft);margin:10px 0 0",text:"Your place in every book is also saved by itself, down to the paragraph. Tap ✎ to name a bookmark."});
+  draw();modal("Bookmarks",el("div",{},add,list,auto))}
+$("#markBtn").addEventListener("click",openMarks);
+
 $("#quizBtn").addEventListener("click",startQuiz);$("#quizBtn2").addEventListener("click",()=>{setView("read");startQuiz()});
 
 /* ================= candle focus timer ================= */
@@ -1622,6 +1649,7 @@ function renderAll(){
   await loadCatalog();
   await openBook(S.lastBook||"republic",true);
   loadState();
+  {const p=BOOK&&S.progress[BOOK.id];if(p&&(p.ch||p.top))setTimeout(()=>toast("Back where you left off: "+BOOK.chapters[CH].title),900)}
   {const crew=document.getElementById("splashCrew");if(crew){crew.insertAdjacentHTML("afterbegin",`<span class="sch">${scholarSVG(S.profile)}</span><span class="fam">${famSVG(S.familiar.kind)}</span>`)}}
 })();
 })();
