@@ -2793,6 +2793,63 @@
 ]
 },
 {
+"id": "hesiod",
+"title": "Hesiod and the Homeric Hymns",
+"author": "Hesiod and others",
+"year": "c. 700 BC",
+"blurb": "Works and Days (a farmer's year and advice to a lazy brother), the Theogony (how the gods were born), the Shield of Heracles, and the Homeric hymns to the gods.",
+"translator": "Hugh G. Evelyn-White",
+"shelf": "Epics & Plays",
+"chapters": 12,
+"chars": 302217,
+"contents": [
+[
+"Works and Days",
+0
+],
+[
+"Theogony",
+1
+],
+[
+"The Shield of Heracles",
+3
+],
+[
+"Homeric Hymn I · To Dionysus – Homeric Hymn II · To Demeter",
+4
+],
+[
+"Homeric Hymn III · To Delian Apollo",
+5
+],
+[
+"Homeric Hymn IV · To Hermes",
+6
+],
+[
+"Homeric Hymn V · To Aphrodite",
+7
+],
+[
+"Homeric Hymn VI · To Aphrodite – Homeric Hymn X · To Aphrodite",
+8
+],
+[
+"Homeric Hymn XI · To Athena – Homeric Hymn XXI · To Apollo",
+9
+],
+[
+"Homeric Hymn XXII · To Poseidon – Homeric Hymn XXXI · To Helios",
+10
+],
+[
+"Homeric Hymn XXXII · To Selene – Homeric Hymn XXXIII · To the Dioscuri",
+11
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -4312,6 +4369,287 @@
 ]
 },
 {
+"id": "spinoza-ethics",
+"title": "Ethics",
+"author": "Benedict de Spinoza",
+"year": "1677",
+"blurb": "God, mind and emotions worked out like geometry, with definitions, proofs and notes, ending in the freedom that comes from understanding.",
+"translator": "R. H. M. Elwes",
+"shelf": "Philosophy",
+"chapters": 11,
+"chars": 494763,
+"contents": [
+[
+"Part I · Concerning God",
+0
+],
+[
+"Part II · On the Nature and Origin of the Mind",
+2
+],
+[
+"Part III · On the Origin and Nature of the Emotions",
+4
+],
+[
+"Part IV · Of Human Bondage, or the Strength of the Emotions",
+7
+],
+[
+"Part V · Of the Power of the Understanding, or of Human Freedom",
+10
+]
+]
+},
+{
+"id": "locke-essay-1",
+"title": "An Essay Concerning Human Understanding, Books I–II",
+"author": "John Locke",
+"year": "1690",
+"blurb": "The mind starts as \"white paper\": Locke argues all our ideas come from experience, and maps simple and complex ideas, identity and the self.",
+"shelf": "Philosophy",
+"chapters": 38,
+"chars": 793383,
+"contents": [
+[
+"Book I, Chapter I · Introduction",
+0
+],
+[
+"Book I, Chapter II · No Innate Speculative Principles",
+1
+],
+[
+"Book I, Chapter III · No Innate Practical Principles",
+2
+],
+[
+"Book I, Chapter IV · Other Considerations Concerning Innate Principles, Both Speculative and Practical",
+3
+],
+[
+"Book II, Chapter I · Of Ideas in General, and Their Original",
+4
+],
+[
+"Book II, Chapter II · Of Simple Ideas",
+5
+],
+[
+"Book II, Chapter III · Of Simple Ideas of Sense",
+6
+],
+[
+"Book II, Chapter IV · Idea of Solidity",
+7
+],
+[
+"Book II, Chapter V · Of Simple Ideas of Divers Senses",
+8
+],
+[
+"Book II, Chapter VI · Of Simple Ideas of Reflection",
+9
+],
+[
+"Book II, Chapter VII · Of Simple Ideas of Both Sensation and Reflection",
+10
+],
+[
+"Book II, Chapter VIII · Some Further Considerations Concerning Our Simple Ideas of Sensation",
+11
+],
+[
+"Book II, Chapter IX · Of Perception",
+12
+],
+[
+"Book II, Chapter X · Of Retention",
+13
+],
+[
+"Book II, Chapter XI · Of Discerning, and Other Operations of the Mind",
+14
+],
+[
+"Book II, Chapter XII · Of Complex Ideas",
+15
+],
+[
+"Book II, Chapter XIII · Complex Ideas of Simple Modes:—And First, of the Simple Modes of Idea of Space",
+16
+],
+[
+"Book II, Chapter XIV · Idea of Duration and Its Simple Modes",
+17
+],
+[
+"Book II, Chapter XV · Ideas of Duration and Expansion, Considered Together",
+18
+],
+[
+"Book II, Chapter XVI · Idea of Number",
+19
+],
+[
+"Book II, Chapter XVII · Of Infinity",
+20
+],
+[
+"Book II, Chapter XVIII · Other Simple Modes",
+21
+],
+[
+"Book II, Chapter XIX · Of the Modes of Thinking",
+22
+],
+[
+"Book II, Chapter XX · Of Modes of Pleasure and Pain",
+23
+],
+[
+"Book II, Chapter XXI · Of Power",
+24
+],
+[
+"Book II, Chapter XXII · Of Mixed Modes",
+26
+],
+[
+"Book II, Chapter XXIII · Of Our Complex Ideas of Substances",
+27
+],
+[
+"Book II, Chapter XXIV · Of Collective Ideas of Substances",
+28
+],
+[
+"Book II, Chapter XXV · Of Relation",
+29
+],
+[
+"Book II, Chapter XXVI · Of Cause and Effect, and Other Relations",
+30
+],
+[
+"Book II, Chapter XXVII · Of Identity and Diversity",
+31
+],
+[
+"Book II, Chapter XXVIII · Of Other Relations",
+32
+],
+[
+"Book II, Chapter XXIX · Of Clear and Obscure, Distinct and Confused Ideas",
+33
+],
+[
+"Book II, Chapter XXX · Of Real and Fantastical Ideas",
+34
+],
+[
+"Book II, Chapter XXXI · Of Adequate and Inadequate Ideas",
+35
+],
+[
+"Book II, Chapter XXXII · Of True and False Ideas",
+36
+],
+[
+"Book II, Chapter XXXIII · Of the Association of Ideas",
+37
+]
+]
+},
+{
+"id": "locke-essay-2",
+"title": "An Essay Concerning Human Understanding, Books III–IV",
+"author": "John Locke",
+"year": "1690",
+"blurb": "How words can mislead us, and what we can truly know, from certain knowledge to faith, reason and probability.",
+"shelf": "Philosophy",
+"chapters": 24,
+"chars": 700558,
+"contents": [
+[
+"Book III, Chapter I · Of Words or Language in General",
+0
+],
+[
+"Book III, Chapter II · Of the Signification of Words",
+1
+],
+[
+"Book III, Chapter III · Of General Terms",
+2
+],
+[
+"Book III, Chapter IV · Of the Names of Simple Ideas",
+3
+],
+[
+"Book III, Chapter V · Of the Names of Mixed Modes and Relations",
+4
+],
+[
+"Book III, Chapter VI · Of the Names of Substances",
+5
+],
+[
+"Book III, Chapter VII · Of Particles",
+7
+],
+[
+"Book III, Chapter VIII · Of Abstract and Concrete Terms",
+8
+],
+[
+"Book III, Chapter IX · Of the Imperfection of Words",
+9
+],
+[
+"Book III, Chapter X · Of the Abuse of Words",
+10
+],
+[
+"Book III, Chapter XI · Of the Remedies of the Foregoing Imperfections and Abuses of Words",
+11
+],
+[
+"Book IV, Chapter I · Of Knowledge in General",
+12
+],
+[
+"Book IV, Chapter II · Of the Degrees of Our Knowledge",
+13
+],
+[
+"Book IV, Chapter III · Of the Extent of Human Knowledge",
+14
+],
+[
+"Book IV, Chapter XI · Of Our Knowledge of the Existence of Other Things",
+18
+],
+[
+"Book IV, Chapter XIII · Some Further Considerations Concerning Our Knowledge",
+19
+],
+[
+"Book IV, Chapter XVIII · Of Faith and Reason, and Their Distinct Provinces",
+21
+],
+[
+"Book IV, Chapter XX · Of Wrong Assent, or Error",
+22
+],
+[
+"Book IV, Chapter XXI · Of the Division of the Sciences",
+23
+]
+]
+},
+{
 "id": "bible-ot",
 "title": "The Bible: Old Testament",
 "author": "King James Version",
@@ -5659,6 +5997,353 @@
 "shelf": "Religion",
 "chapters": 8,
 "chars": 195893
+},
+{
+"id": "teresa-life",
+"title": "The Life of St. Teresa of Jesus",
+"author": "Teresa of Ávila",
+"year": "1565",
+"blurb": "The great Spanish mystic tells her own story: a worldly girlhood, years of struggle in prayer, visions, and founding a reformed convent.",
+"translator": "David Lewis",
+"shelf": "Religion",
+"chapters": 42,
+"chars": 921343,
+"contents": [
+[
+"Chapter I · Childhood and Early Impressions",
+0
+],
+[
+"Chapter II · Early Impressions",
+1
+],
+[
+"Chapter III · The Blessing of Being with Good People",
+2
+],
+[
+"Chapter IV · Our Lord Helps Her to Become a Nun. Her Many Infirmities",
+3
+],
+[
+"Chapter V · Illness and Patience of the Saint",
+4
+],
+[
+"Chapter VI · The Great Debt She Owed to Our Lord for His Mercy to Her",
+5
+],
+[
+"Chapter VII · Lukewarmness",
+6
+],
+[
+"Chapter VIII · The Saint Ceases Not to Pray",
+7
+],
+[
+"Chapter IX · The Means Whereby Our Lord Quickened Her Soul, Gave Her Light in Her Darkness, and Made Her Strong in Goodness",
+8
+],
+[
+"Chapter X · The Graces She Received in Prayer",
+9
+],
+[
+"Chapter XI · Why Men Do Not Attain Quickly to the Perfect Love of God",
+10
+],
+[
+"Chapter XII · What We Can Ourselves Do",
+11
+],
+[
+"Chapter XIII · Of Certain Temptations of Satan. Instructions Relating Thereto",
+12
+],
+[
+"Chapter XIV · The Second State of Prayer. Its Supernatural Character",
+13
+],
+[
+"Chapter XV · Instructions for Those Who Have Attained to the Prayer of Quiet",
+14
+],
+[
+"Chapter XVI · The Third State of Prayer",
+15
+],
+[
+"Chapter XVII · The Third State of Prayer",
+16
+],
+[
+"Chapter XVIII · The Fourth State of Prayer",
+17
+],
+[
+"Chapter XIX · The Effects of This Fourth State of Prayer",
+18
+],
+[
+"Chapter XX · The Difference Between Union and Rapture",
+19
+],
+[
+"Chapter XXI · Conclusion of the Subject",
+20
+],
+[
+"Chapter XXII · The Security of Contemplatives Lies in Their Not Ascending to High Things if Our Lord Does Not Raise Them",
+21
+],
+[
+"Chapter XXIII · The Saint Resumes the History of Her Life",
+22
+],
+[
+"Chapter XXIV · Progress Under Obedience",
+23
+],
+[
+"Chapter XXV · Divine Locutions. Discussions on That Subject",
+24
+],
+[
+"Chapter XXVI · How the Fears of the Saint Vanished",
+25
+],
+[
+"Chapter XXVII · The Saint Prays to Be Directed by a Different Way",
+26
+],
+[
+"Chapter XXVIII · Visions of the Sacred Humanity, and of the Glorified Bodies",
+27
+],
+[
+"Chapter XXIX · Of Visions",
+28
+],
+[
+"Chapter XXX · St",
+29
+],
+[
+"Chapter XXXI · Of Certain Outward Temptations and Appearances of Satan",
+30
+],
+[
+"Chapter XXXII · Our Lord Shows St",
+31
+],
+[
+"Chapter XXXIII · The Foundation of the Monastery Hindered",
+32
+],
+[
+"Chapter XXXIV · The Saint Leaves Her Monastery of the Incarnation for a Time, at the Command of Her Superior",
+33
+],
+[
+"Chapter XXXV · The Foundation of the House of St",
+34
+],
+[
+"Chapter XXXVI · The Foundation of the Monastery of St",
+35
+],
+[
+"Chapter XXXVII · The Effects of the Divine Graces in the Soul",
+36
+],
+[
+"Chapter XXXVIII · Certain Heavenly Secrets, Visions, and Revelations",
+37
+],
+[
+"Chapter XXXIX · Other Graces Bestowed on the Saint",
+38
+],
+[
+"Chapter XL · Visions, Revelations, and Locutions",
+39
+]
+]
+},
+{
+"id": "calvin-institutes-1",
+"title": "Institutes of the Christian Religion, Book I",
+"author": "John Calvin",
+"year": "1559",
+"blurb": "The great handbook of Reformed theology begins: knowing God and knowing ourselves, Scripture, the Trinity, creation and providence.",
+"translator": "John Allen",
+"shelf": "Religion",
+"chapters": 20,
+"chars": 460843,
+"contents": [
+[
+"Argument of Book I",
+0
+],
+[
+"Book I, Chapter I · The Connection Between The Knowledge Of God And The Knowledge Of Ourselves",
+1
+],
+[
+"Book I, Chapter II · The Nature And Tendency Of The Knowledge Of God",
+2
+],
+[
+"Book I, Chapter III · The Human Mind Naturally Endued With The Knowledge Of God",
+3
+],
+[
+"Book I, Chapter IV · This Knowledge Extinguished Or Corrupted, Partly By Ignorance, Partly By Wickedness",
+4
+],
+[
+"Book I, Chapter V · The Knowledge Of God Conspicuous In The Formation And Continual Government Of The World",
+5
+],
+[
+"Book I, Chapter VI · The Guidance And Teaching Of The Scripture Necessary To Lead To The Knowledge Of God The Creator",
+6
+],
+[
+"Book I, Chapter VII · The Testimony Of The Spirit Necessary To Confirm The Scripture, In Order To The Complete Establishment Of Its Authority",
+7
+],
+[
+"Book I, Chapter VIII · Rational Proofs To Establish The Belief Of The Scripture",
+8
+],
+[
+"Book I, Chapter IX · The Fanaticism Which Discards The Scripture, Under The Pretence Of Resorting To Immediate Revelations, Subversive Of Every Principle Of Piety",
+9
+],
+[
+"Book I, Chapter X · All Idolatrous Worship Discountenanced In The Scripture, By Its Exclusive Opposition Of The True God To All The Fictitious Deities Of The Heathen",
+10
+],
+[
+"Book I, Chapter XI · Unlawfulness Of Ascribing To God A Visible Form",
+11
+],
+[
+"Book I, Chapter XII · God Contradistinguished From Idols, That He May Be Solely And Supremely Worshipped",
+12
+],
+[
+"Book I, Chapter XIII · One Divine Essence, Containing Three Persons; Taught In The Scriptures From The Beginning",
+13
+],
+[
+"Book I, Chapter XIV · The True God Clearly Distinguished In The Scripture From All Fictitious Ones By The Creation Of The World",
+15
+],
+[
+"Book I, Chapter XV · The State Of Man At His Creation, The Faculties Of The Soul, The Divine Image, Free Will, And The Original Purity Of His Nature",
+16
+],
+[
+"Book I, Chapter XVI · God’s Preservation And Support Of The World By His Power, And His Government Of Every Part Of It By His Providence",
+17
+],
+[
+"Book I, Chapter XVII · The Proper Application Of This Doctrine To Render It Useful To Us",
+18
+],
+[
+"Book I, Chapter XVIII · God Uses The Agency Of The Impious, And Inclines Their Minds To Execute His Judgments, Yet Without The Least Stain Of His Perfect Purity",
+19
+]
+]
+},
+{
+"id": "calvin-institutes-2",
+"title": "Institutes of the Christian Religion, Book II",
+"author": "John Calvin",
+"year": "1559",
+"blurb": "Sin and the fall, the bondage of the will, the Law and the Ten Commandments, and Christ as prophet, king and priest.",
+"translator": "John Allen",
+"shelf": "Religion",
+"chapters": 21,
+"chars": 698333,
+"contents": [
+[
+"Argument of Book II",
+0
+],
+[
+"Book II, Chapter I · The Fall And Defection Of Adam The Cause Of The Curse Inflicted On All Mankind, And Of Their Degeneracy From Their Primitive Condition",
+1
+],
+[
+"Book II, Chapter II · Man, In His Present State, Despoiled Of Freedom Of Will, And Subjected To A Miserable Slavery",
+2
+],
+[
+"Book II, Chapter III · Every Thing That Proceeds From The Corrupt Nature Of Man Worthy Of Condemnation",
+4
+],
+[
+"Book II, Chapter IV · The Operation Of God In The Hearts Of Men",
+5
+],
+[
+"Book II, Chapter V · A Refutation Of The Objections Commonly Urged In Support Of Free Will",
+6
+],
+[
+"Book II, Chapter VI · Redemption For Lost Man To Be Sought In Christ",
+7
+],
+[
+"Book II, Chapter VII · The Law Given, Not To Confine The Ancient People To Itself, But To Encourage Their Hope Of Salvation In Christ, Till The Time Of His Coming",
+8
+],
+[
+"Book II, Chapter VIII · An Exposition Of The Moral Law",
+9
+],
+[
+"Book II, Chapter IX · Christ, Though Known To The Jews Under The Law, Yet Clearly Revealed Only In The Gospel",
+12
+],
+[
+"Book II, Chapter X · The Similarity Of The Old And New Testaments",
+13
+],
+[
+"Book II, Chapter XI · The Difference Of The Two Testaments",
+14
+],
+[
+"Book II, Chapter XII · The Necessity Of Christ Becoming Man In Order To Fulfil The Office Of Mediator",
+15
+],
+[
+"Book II, Chapter XIII · Christ’s Assumption Of Real Humanity",
+16
+],
+[
+"Book II, Chapter XIV · The Union Of The Two Natures Constituting The Person Of The Mediator",
+17
+],
+[
+"Book II, Chapter XV · The Consideration Of Christ’s Three Offices, Prophetical, Regal, And Sacerdotal, Necessary To Our Knowing The End Of His Mission From The Father, And The Benefits Which He Confers On Us",
+18
+],
+[
+"Book II, Chapter XVI · Christ’s Execution Of The Office Of A Redeemer To Procure Our Salvation",
+19
+],
+[
+"Book II, Chapter XVII · Christ Truly And Properly Said To Have Merited The Grace Of God And Salvation For Us",
+20
+]
+]
 },
 {
 "id": "poetics",
@@ -7168,6 +7853,28 @@
 ]
 },
 {
+"id": "livy-1",
+"title": "The History of Rome, Books I–IV",
+"author": "Livy",
+"year": "c. 25 BC",
+"blurb": "Rome's founding legends: Romulus and Remus, the kings, Lucretia, Brutus and the birth of the Republic, and its early wars.",
+"translator": "D. Spillan",
+"shelf": "History",
+"chapters": 14,
+"chars": 740549
+},
+{
+"id": "livy-2",
+"title": "The History of Rome, Books V–VIII",
+"author": "Livy",
+"year": "c. 25 BC",
+"blurb": "Camillus, the siege of Veii, the Gauls sack Rome, and the wars with the Samnites.",
+"translator": "D. Spillan",
+"shelf": "History",
+"chapters": 12,
+"chars": 566829
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",
@@ -8324,6 +9031,511 @@
 [
 "Chapter 13 · Some Instances of the Folly Which the Ignorance of Women Generates; with Concluding Reflections on the Moral Improvement That a Revolution in Female Manners Might Naturally Be Expected to Produce",
 15
+]
+]
+},
+{
+"id": "faraday-candle",
+"title": "The Chemical History of a Candle",
+"author": "Michael Faraday",
+"year": "1861",
+"blurb": "Six Christmas lectures for young people: everything about how a candle burns, from the flame to the air we breathe.",
+"shelf": "Science",
+"chapters": 7,
+"chars": 211117,
+"contents": [
+[
+"Lecture I · A Candle: The Flame—Its Sources—Structure—Mobility—Brightness",
+0
+],
+[
+"Lecture II · A Candle: Brightness of the Flame—Air Necessary for Combustion—Production of Water",
+1
+],
+[
+"Lecture III · Products: Water from the Combustion—Nature of Water—A Compound—Hydrogen",
+2
+],
+[
+"Lecture IV · Hydrogen in the Candle—Burns Into Water—The Other Part of Water—Oxygen",
+3
+],
+[
+"Lecture V · Oxygen Present in the Air—Nature of the Atmosphere—Its Properties—Other Products from the Candle—Carbonic Acid—Its Properties",
+4
+],
+[
+"Lecture VI · Carbon or Charcoal—Coal-Gas—Respiration and Its Analogy to the Burning of a Candle—Conclusion",
+5
+]
+]
+},
+{
+"id": "huygens-light",
+"title": "Treatise on Light",
+"author": "Christiaan Huygens",
+"year": "1690",
+"blurb": "Light as a wave: Huygens explains reflection, refraction and the strange double image in Iceland crystal.",
+"translator": "Silvanus P. Thompson",
+"shelf": "Science",
+"chapters": 7,
+"chars": 192332,
+"contents": [
+[
+"Chapter I · On Rays Propagated in Straight Lines",
+0
+],
+[
+"Chapter II · On Reflexion",
+1
+],
+[
+"Chapter III · On Refraction",
+2
+],
+[
+"Chapter IV · On the Refraction of the Air",
+3
+],
+[
+"Chapter V · On the Strange Refraction of Iceland Crystal",
+4
+],
+[
+"Chapter VI · On the Figures of the Transparent Bodies",
+6
+]
+]
+},
+{
+"id": "sidereal-messenger",
+"title": "The Sidereal Messenger",
+"author": "Galileo Galilei",
+"year": "1610",
+"blurb": "Galileo turns his new telescope on the sky and finds mountains on the Moon, countless stars, and four moons circling Jupiter.",
+"translator": "Edward Stafford Carlos",
+"shelf": "Science",
+"chapters": 3,
+"chars": 126824,
+"contents": [
+[
+"The Sidereal Messenger",
+0
+],
+[
+"Kepler's Preface to the Dioptrics",
+2
+]
+]
+},
+{
+"id": "opticks",
+"title": "Opticks",
+"author": "Isaac Newton",
+"year": "1704",
+"blurb": "Newton splits white light with prisms into colours, explains the rainbow, and ends with famous open \"Queries\" about nature.",
+"shelf": "Science",
+"chapters": 11,
+"chars": 426799
+},
+{
+"id": "descent-of-man-1",
+"title": "The Descent of Man, Part I",
+"author": "Charles Darwin",
+"year": "1871",
+"blurb": "Darwin argues that humans evolved from earlier animals, comparing bodies, minds and morals with other creatures.",
+"shelf": "Science",
+"chapters": 11,
+"chars": 552119,
+"contents": [
+[
+"Chapter I · The Evidence of the Descent of Man from Some Lower Form",
+0
+],
+[
+"Chapter II · On the Manner of Development of Man from Some Lower Form",
+1
+],
+[
+"Chapter III · Comparison of the Mental Powers of Man and the Lower Animals",
+3
+],
+[
+"Chapter V · On the Development of the Intellectual and Moral Faculties During Primeval and Civilised Times",
+7
+],
+[
+"Chapter VI · On the Affinities and Genealogy of Man",
+8
+],
+[
+"Chapter VII · On the Races of Man",
+9
+]
+]
+},
+{
+"id": "descent-of-man-2",
+"title": "The Descent of Man, Parts II–III",
+"author": "Charles Darwin",
+"year": "1871",
+"blurb": "Sexual selection: why peacocks have tails, why birds sing, and how Darwin thought choice of mates shaped animals and people.",
+"shelf": "Science",
+"chapters": 25,
+"chars": 1064969,
+"contents": [
+[
+"Chapter VIII · Principles of Sexual Selection",
+0
+],
+[
+"Chapter IX · Secondary Sexual Characters in the Lower Classes of the Animal Kingdom",
+3
+],
+[
+"Chapter X · Secondary Sexual Characters of Insects",
+4
+],
+[
+"Chapter XII · Secondary Sexual Characters of Fishes, Amphibians, and Reptiles",
+8
+],
+[
+"Chapter XIII · Secondary Sexual Characters of Birds",
+10
+],
+[
+"Chapter XVII · Secondary Sexual Characters of Mammals",
+17
+],
+[
+"Chapter XIX · Secondary Sexual Characters of Man",
+21
+],
+[
+"Chapter XXI · General a Summary and Conclusion",
+24
+]
+]
+},
+{
+"id": "lyell-geology-1",
+"title": "Principles of Geology, Book I",
+"author": "Charles Lyell",
+"year": "1830",
+"blurb": "The book that taught Darwin to think in deep time: the history of geology, and Lyell's case that slow, everyday forces shaped the Earth.",
+"shelf": "Science",
+"chapters": 15,
+"chars": 557539,
+"contents": [
+[
+"Book I, Chapter I",
+0
+],
+[
+"Book I, Chapter II · Historical Sketch of the Progress of Geology",
+1
+],
+[
+"Book I, Chapter III",
+2
+],
+[
+"Book I, Chapter IV",
+4
+],
+[
+"Book I, Chapter V · Prejudices Which Have Retarded the Progress of Geology",
+5
+],
+[
+"Book I, Chapter VI · Doctrine of the Discordance of the Ancient and Modern Causes of Change Controverted",
+6
+],
+[
+"Book I, Chapter VII · Farther Examination of the Question As to the Assumed Discordance of the Ancient and Modern Causes of Change",
+7
+],
+[
+"Book I, Chapter VIII · On Former Changes in Physical Geography and Climate",
+8
+],
+[
+"Book I, Chapter IX · Theory of the Progressive Development of Organic Life at Successive Geological Periods",
+9
+],
+[
+"Book I, Chapter X · Supposed Intensity of Aqueous Forces at Remote Periods",
+11
+],
+[
+"Book I, Chapter XI · On the Supposed Former Intensity of the Igneous Forces",
+12
+],
+[
+"Book I, Chapter XII · Difference in Texture of the Older and Newer Rocks",
+13
+],
+[
+"Book I, Chapter XIII · Uniformity in the Series of Past Changes in the Animate and Inanimate World",
+14
+]
+]
+},
+{
+"id": "lyell-geology-2",
+"title": "Principles of Geology, Book II",
+"author": "Charles Lyell",
+"year": "1830",
+"blurb": "Rivers, seas, volcanoes and earthquakes at work today, and how they change the land.",
+"shelf": "Science",
+"chapters": 25,
+"chars": 1002186,
+"contents": [
+[
+"Book II, Chapter XIV",
+0
+],
+[
+"Book II, Chapter XV · Transportation of Solid Matter by Ice",
+1
+],
+[
+"Book II, Chapter XVI · Phenomena of Springs",
+2
+],
+[
+"Book II, Chapter XVII · Reproductive Effects of Rivers",
+3
+],
+[
+"Book II, Chapter XVIII",
+4
+],
+[
+"Book II, Chapter XIX · Destroying and Transporting Effects of Tides and Currents",
+6
+],
+[
+"Book II, Chapter XX",
+8
+],
+[
+"Book II, Chapter XXI · Reproductive Effects of Tides and Currents",
+9
+],
+[
+"Book II, Chapter XXII · Igneous Causes",
+10
+],
+[
+"Book II, Chapter XXIII · Volcanic District of Naples",
+11
+],
+[
+"Book II, Chapter XXIV",
+12
+],
+[
+"Book II, Chapter XXV · Etna",
+14
+],
+[
+"Book II, Chapter XXVI",
+16
+],
+[
+"Book II, Chapter XXVII · Earthquakes and Their Effects",
+18
+],
+[
+"Book II, Chapter XXVIII · Earthquake in Calabria, 1783",
+19
+],
+[
+"Book II, Chapter XXIX",
+20
+],
+[
+"Book II, Chapter XXX · Elevation and Subsidence of Land Without Earthquakes",
+22
+],
+[
+"Book II, Chapter XXXI · Causes of Earthquakes and Volcanoes",
+23
+],
+[
+"Book II, Chapter XXXII",
+24
+]
+]
+},
+{
+"id": "lyell-geology-3",
+"title": "Principles of Geology, Book III",
+"author": "Charles Lyell",
+"year": "1830",
+"blurb": "How plants and animals spread, change and die out, and how their remains are buried in rock.",
+"shelf": "Science",
+"chapters": 21,
+"chars": 843068,
+"contents": [
+[
+"Book III, Chapter XXXIII · Changes of the Organic World Now in Progress",
+0
+],
+[
+"Book III, Chapter XXXIV",
+1
+],
+[
+"Book III, Chapter XXXV",
+2
+],
+[
+"Book III, Chapter XXXVI",
+3
+],
+[
+"Book III, Chapter XXXVII · Laws Which Regulate the Geographical Distribution of Species",
+4
+],
+[
+"Book III, Chapter XXXVIII · Laws Which Regulate the Geographical Distribution of",
+5
+],
+[
+"Book III, Chapter XXXIX · Laws Which Regulate the Geographical Distribution of",
+6
+],
+[
+"Book III, Chapter XL · Theories Respecting the Original Introduction of Species",
+7
+],
+[
+"Book III, Chapter XLI · Extinction of Species.--Changes in the Stations of Animals",
+8
+],
+[
+"Book III, Chapter XLII · Extinction of Species.--Influence of Inorganic Causes",
+9
+],
+[
+"Book III, Chapter XLIII · Extinction and Creation of Species",
+10
+],
+[
+"Book III, Chapter XLIV · Effects Produced by the Powers of Vitality on the State of the Earth's Surface",
+11
+],
+[
+"Book III, Chapter XLV · Inclosing of Fossils in Peat, Brown Sand, and Volcanic Ejections",
+12
+],
+[
+"Book III, Chapter XLVI · Burying of Fossils in Alluvial Deposits and in Caves",
+13
+],
+[
+"Book III, Chapter XLVII · Imbedding of Organic Remains in Subaqueous Deposits",
+14
+],
+[
+"Book III, Chapter XLVIII · Imbedding of the Remains of Man and His Works in Subaqueous Strata",
+15
+],
+[
+"Book III, Chapter XLIX · Imbedding of Aquatic Species in Subaqueous Strata",
+16
+],
+[
+"Book III, Chapter L · Formation of Coral Reefs",
+17
+]
+]
+},
+{
+"id": "lavoisier-chemistry",
+"title": "Elements of Chemistry, Part I",
+"author": "Antoine Lavoisier",
+"year": "1789",
+"blurb": "The book that founded modern chemistry: oxygen, the new names for chemical substances, and the rule that nothing is lost in a reaction.",
+"translator": "Robert Kerr",
+"shelf": "Science",
+"chapters": 18,
+"chars": 229924,
+"contents": [
+[
+"The Author's Preface",
+0
+],
+[
+"Chapter I · Of the Combinations of Caloric, and the Formation of Elastic Aeriform Fluids",
+1
+],
+[
+"Chapter II · General Views relative to the Formation and Composition of our Atmosphere",
+2
+],
+[
+"Chapter III · Analysis of Atmospheric Air, and its Division into two Elastic Fluids; the one fit for Respiration, the other incapable of being respired",
+3
+],
+[
+"Chapter IV · Nomenclature of the several Constituent Parts of Atmospheric Air",
+4
+],
+[
+"Chapter V · Of the Decomposition of Oxygen Gas by Sulphur, Phosphorus, and Charcoal--and of the Formation of Acids in general",
+5
+],
+[
+"Chapter VI · Of the Nomenclature of Acids in general, and particularly of those drawn from Nitre and Sea-Salt",
+6
+],
+[
+"Chapter VII · Of the Decomposition of Oxygen Gas by means of Metals, and the Formation of Metallic Oxyds",
+7
+],
+[
+"Chapter VIII · Of the Radical Principle of Water, and of its Decomposition by Charcoal and Iron",
+8
+],
+[
+"Chapter IX · Of the quantities of Caloric disengaged from different species of Combustion",
+9
+],
+[
+"Chapter X · Of the Combination of Combustible Substances with each other",
+10
+],
+[
+"Chapter XI · Observations upon Oxyds and Acids with several Bases--and upon the Composition of Animal and Vegetable Substances",
+11
+],
+[
+"Chapter XII · Of the Decomposition of Vegetable and Animal Substances by the Action of Fire",
+12
+],
+[
+"Chapter XIII · Of the Decomposition of Vegetable Oxyds by the Vinous Fermentation",
+13
+],
+[
+"Chapter XIV · Of the Putrefactive Fermentation",
+14
+],
+[
+"Chapter XV · Of the Acetous Fermentation",
+15
+],
+[
+"Chapter XVI · Of the Formation of Neutral Salts, and of their different Bases",
+16
+],
+[
+"Chapter XVII · Continuation of the Observations upon Salifiable Bases, and the Formation of Neutral Salts",
+17
 ]
 ]
 },
@@ -11005,7 +12217,7 @@
 45
 ],
 [
-"Book XII, Chapter IX · The Galloping Troika. The End Of The Prosecutor’s Speech.",
+"Book XII, Chapter IX · The Galloping Troika. The End Of The Prosecutor’s Speech",
 46
 ],
 [
@@ -11488,5 +12700,525 @@
 18
 ]
 ]
+},
+{
+"id": "moby-dick-1",
+"title": "Moby-Dick, Chapters 1–59",
+"author": "Herman Melville",
+"year": "1851",
+"blurb": "\"Call me Ishmael.\" A young sailor signs on with Captain Ahab, who wants revenge on the white whale that took his leg.",
+"shelf": "Novels",
+"chapters": 59,
+"chars": 581349,
+"contents": [
+[
+"Chapter 1 · Loomings",
+0
+],
+[
+"Chapter 2 · The Carpet-Bag",
+1
+],
+[
+"Chapter 3 · The Spouter-Inn",
+2
+],
+[
+"Chapter 4 · The Counterpane",
+3
+],
+[
+"Chapter 5 · Breakfast",
+4
+],
+[
+"Chapter 6 · The Street",
+5
+],
+[
+"Chapter 7 · The Chapel",
+6
+],
+[
+"Chapter 8 · The Pulpit",
+7
+],
+[
+"Chapter 9 · The Sermon",
+8
+],
+[
+"Chapter 10 · A Bosom Friend",
+9
+],
+[
+"Chapter 11 · Nightgown",
+10
+],
+[
+"Chapter 12 · Biographical",
+11
+],
+[
+"Chapter 13 · Wheelbarrow",
+12
+],
+[
+"Chapter 14 · Nantucket",
+13
+],
+[
+"Chapter 15 · Chowder",
+14
+],
+[
+"Chapter 16 · The Ship",
+15
+],
+[
+"Chapter 17 · The Ramadan",
+16
+],
+[
+"Chapter 18 · His Mark",
+17
+],
+[
+"Chapter 19 · The Prophet",
+18
+],
+[
+"Chapter 20 · All Astir",
+19
+],
+[
+"Chapter 21 · Going Aboard",
+20
+],
+[
+"Chapter 22 · Merry Christmas",
+21
+],
+[
+"Chapter 23 · The Lee Shore",
+22
+],
+[
+"Chapter 24 · The Advocate",
+23
+],
+[
+"Chapter 25 · Postscript",
+24
+],
+[
+"Chapter 26 · Knights and Squires",
+25
+],
+[
+"Chapter 27 · Knights and Squires",
+26
+],
+[
+"Chapter 28 · Ahab",
+27
+],
+[
+"Chapter 29 · Enter Ahab; to Him, Stubb",
+28
+],
+[
+"Chapter 30 · The Pipe",
+29
+],
+[
+"Chapter 31 · Queen Mab",
+30
+],
+[
+"Chapter 32 · Cetology",
+31
+],
+[
+"Chapter 33 · The Specksnyder",
+32
+],
+[
+"Chapter 34 · The Cabin-Table",
+33
+],
+[
+"Chapter 35 · The Mast-Head",
+34
+],
+[
+"Chapter 36 · The Quarter-Deck",
+35
+],
+[
+"Chapter 37 · Sunset",
+36
+],
+[
+"Chapter 38 · Dusk",
+37
+],
+[
+"Chapter 39 · First Night-Watch",
+38
+],
+[
+"Chapter 40 · Midnight, Forecastle",
+39
+],
+[
+"Chapter 41 · Moby Dick",
+40
+],
+[
+"Chapter 42 · The Whiteness of the Whale",
+41
+],
+[
+"Chapter 43 · Hark!",
+42
+],
+[
+"Chapter 44 · The Chart",
+43
+],
+[
+"Chapter 45 · The Affidavit",
+44
+],
+[
+"Chapter 46 · Surmises",
+45
+],
+[
+"Chapter 47 · The Mat-Maker",
+46
+],
+[
+"Chapter 48 · The First Lowering",
+47
+],
+[
+"Chapter 49 · The Hyena",
+48
+],
+[
+"Chapter 50 · Ahab’s Boat and Crew. Fedallah",
+49
+],
+[
+"Chapter 51 · The Spirit-Spout",
+50
+],
+[
+"Chapter 52 · The Albatross",
+51
+],
+[
+"Chapter 53 · The Gam",
+52
+],
+[
+"Chapter 54 · The Town-Ho’s Story",
+53
+],
+[
+"Chapter 55 · Of the Monstrous Pictures of Whales",
+54
+],
+[
+"Chapter 56 · Of the Less Erroneous Pictures of Whales, and the True",
+55
+],
+[
+"Chapter 57 · Of Whales in Paint; in Teeth; in Wood; in Sheet-Iron; in",
+56
+],
+[
+"Chapter 58 · Brit",
+57
+],
+[
+"Chapter 59 · Squid",
+58
+]
+]
+},
+{
+"id": "moby-dick-2",
+"title": "Moby-Dick, Chapters 60–135",
+"author": "Herman Melville",
+"year": "1851",
+"blurb": "The hunt: whales chased and cut up, strange meetings with other ships, and the three-day chase of Moby Dick.",
+"shelf": "Novels",
+"chapters": 77,
+"chars": 600492,
+"contents": [
+[
+"Chapter 60 · The Line",
+0
+],
+[
+"Chapter 61 · Stubb Kills a Whale",
+1
+],
+[
+"Chapter 62 · The Dart",
+2
+],
+[
+"Chapter 63 · The Crotch",
+3
+],
+[
+"Chapter 64 · Stubb’s Supper",
+4
+],
+[
+"Chapter 65 · The Whale as a Dish",
+5
+],
+[
+"Chapter 66 · The Shark Massacre",
+6
+],
+[
+"Chapter 67 · Cutting In",
+7
+],
+[
+"Chapter 68 · The Blanket",
+8
+],
+[
+"Chapter 69 · The Funeral",
+9
+],
+[
+"Chapter 70 · The Sphynx",
+10
+],
+[
+"Chapter 71 · The Jeroboam’s Story",
+11
+],
+[
+"Chapter 72 · The Monkey-Rope",
+12
+],
+[
+"Chapter 73 · Stubb and Flask kill a Right Whale; and Then Have a Talk",
+13
+],
+[
+"Chapter 74 · The Sperm Whale’s Head—Contrasted View",
+14
+],
+[
+"Chapter 75 · The Right Whale’s Head—Contrasted View",
+15
+],
+[
+"Chapter 76 · The Battering-Ram",
+16
+],
+[
+"Chapter 77 · The Great Heidelburgh Tun",
+17
+],
+[
+"Chapter 78 · Cistern and Buckets",
+18
+],
+[
+"Chapter 79 · The Prairie",
+19
+],
+[
+"Chapter 80 · The Nut",
+20
+],
+[
+"Chapter 81 · The Pequod Meets The Virgin",
+21
+],
+[
+"Chapter 82 · The Honor and Glory of Whaling",
+22
+],
+[
+"Chapter 83 · Jonah Historically Regarded",
+23
+],
+[
+"Chapter 84 · Pitchpoling",
+24
+],
+[
+"Chapter 85 · The Fountain",
+25
+],
+[
+"Chapter 86 · The Tail",
+26
+],
+[
+"Chapter 87 · The Grand Armada",
+27
+],
+[
+"Chapter 88 · Schools and Schoolmasters",
+28
+],
+[
+"Chapter 89 · Fast-Fish and Loose-Fish",
+29
+],
+[
+"Chapter 90 · Heads or Tails",
+30
+],
+[
+"Chapter 91 · The Pequod Meets The Rose-Bud",
+31
+],
+[
+"Chapter 92 · Ambergris",
+32
+],
+[
+"Chapter 93 · The Castaway",
+33
+],
+[
+"Chapter 94 · A Squeeze of the Hand",
+34
+],
+[
+"Chapter 95 · The Cassock",
+35
+],
+[
+"Chapter 96 · The Try-Works",
+36
+],
+[
+"Chapter 97 · The Lamp",
+37
+],
+[
+"Chapter 98 · Stowing Down and Clearing Up",
+38
+],
+[
+"Chapter 99 · The Doubloon",
+39
+],
+[
+"Chapter 100 · Leg and Arm",
+40
+],
+[
+"Chapter 101 · The Decanter",
+41
+],
+[
+"Chapter 102 · A Bower in the Arsacides",
+42
+],
+[
+"Chapter 103 · Measurement of The Whale’s Skeleton",
+43
+],
+[
+"Chapter 104 · The Fossil Whale",
+44
+],
+[
+"Chapter 105 · Does the Whale’s Magnitude Diminish?—Will He Perish?",
+45
+],
+[
+"Chapter 106 · Ahab’s Leg",
+46
+],
+[
+"Chapter 107 · The Carpenter",
+47
+],
+[
+"Chapter 108 · Ahab and the Carpenter",
+48
+],
+[
+"Chapter 109 · Ahab and Starbuck in the Cabin",
+49
+],
+[
+"Chapter 110 · Queequeg in His Coffin",
+50
+],
+[
+"Chapter 111 · The Pacific",
+51
+],
+[
+"Chapter 112 · The Blacksmith",
+52
+],
+[
+"Chapter 113 · The Forge",
+53
+],
+[
+"Chapter 114 · The Gilder",
+54
+],
+[
+"Chapter 115 · The Pequod Meets The Bachelor",
+55
+],
+[
+"Chapter 116 · The Dying Whale",
+56
+],
+[
+"Chapter 117 · The Whale Watch",
+57
+],
+[
+"Chapter 118 · The Quadrant",
+58
+],
+[
+"Chapter 119 · The Candles",
+59
+]
+]
+},
+{
+"id": "middlemarch-1",
+"title": "Middlemarch, Books I–IV",
+"author": "George Eliot",
+"year": "1871",
+"blurb": "Life in a small English town: idealistic Dorothea marries the dry scholar Casaubon, and young Doctor Lydgate arrives with big plans.",
+"shelf": "Novels",
+"chapters": 43,
+"chars": 902057
+},
+{
+"id": "middlemarch-2",
+"title": "Middlemarch, Books V–VIII",
+"author": "George Eliot",
+"year": "1871",
+"blurb": "Secrets come out: Casaubon's will, the banker Bulstrode's past, and Dorothea's choice. One of the greatest English novels.",
+"shelf": "Novels",
+"chapters": 45,
+"chars": 864217
 }
 ]

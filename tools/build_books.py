@@ -110,6 +110,10 @@ def build(b):
         p = [x for x in p if not JUNK.match(x) and not (b.get('skip') and re.search(b['skip'], x))]
         norm = lambda x: re.sub(r'[^a-z]', '', x.lower())
         while p and s['title'] and len(p[0]) < 120 and p[0].upper() == p[0] and (norm(p[0]) in norm(s['title']) or norm(s['title'].split(' · ')[0]) in norm(p[0])): p = p[1:]
+        if b.get('drop_title_para') and p and len(p[0]) < 300:
+            t0, p0 = norm(s['title'].split(' · ')[-1]), norm(p[0])
+            if t0 and p0 and (t0 in p0 or p0 in t0): p = p[1:]
+            if ' · ' in s['title']: a_, b_ = s['title'].split(' · ', 1); s['title'] = a_ + ' · ' + re.split(r'(?<=[a-z])\. ', b_)[0]
         if sum(len(x) for x in p) < b.get('min', 200): continue
         chapters.append({'title': s['title'], 'paras': p})
     joined = []
@@ -153,6 +157,7 @@ def build(b):
             if acc >= size * idx and idx < k:
                 out.append({'title': f"{c['title']} · part {idx}", 'paras': part}); part = []; idx += 1
         if part: out.append({'title': f"{c['title']} · part {idx}" if idx > 1 else c['title'], 'paras': part})
+    if b.get('note') and out: out[0]['paras'].insert(0, "Scholar's note: " + b['note'])
     book = {'id': b['id'], 'title': b['title'], 'author': b['author'], 'year': b['year'], 'blurb': b['blurb'], 'verse': verse,
             **({'poems': True} if b.get('poems') else {}),
             'source': 'Public domain' + (f"; translated by {b['tr']}" if b.get('tr') else ''), 'chapters': out}
@@ -288,7 +293,7 @@ def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.', label='Chapter', prefix
         out_t = f"{prefix}{label} {m.group(1)}" + (f" · {nice(' '.join(t))}" if t else '')
         out[n + 1] = out_t
     return out
-def nexttitle_marks(f, a, b, head=r'Chapter ([IVXLC]+)\.', books=r'^Book ([IVXLC]+)\.', label='Chapter'):
+def nexttitle_marks(f, a, b, head=r'Chapter ([IVXLC]+)\.', books=r'^Book ([IVXLC]+)\.', label='Chapter', join=False):
     """Karamazov style: "Book I. Name", then "Chapter I." with its title on the next line -> mark on the title line."""
     import os
     if not os.path.exists(SRC + f): return {}
@@ -303,7 +308,9 @@ def nexttitle_marks(f, a, b, head=r'Chapter ([IVXLC]+)\.', books=r'^Book ([IVXLC
         if not m: continue
         j = n + 1
         while j < len(L) and not L[j].strip(): j += 1
-        out[j + 1] = f"{bk}{label} {m.group(1)} · {L[j].strip()}"
+        t = L[j].strip(); k = j + 1
+        while join and k < len(L) and L[k].strip(): t += ' ' + L[k].strip(); k += 1
+        out[j + 1] = f"{bk}{label} {m.group(1)} · {re.sub(r'\s+', ' ', t.replace('_', '')).strip().rstrip('.')}"
     return out
 def wp_marks(a, b):
     """War and Peace: "BOOK ONE: 1805" then "CHAPTER I" (no titles) -> {line: "Book One (1805), Chapter I"}."""
@@ -350,6 +357,22 @@ def toc_head(f, a, b):
     L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
     ts = [re.sub(r'^\s*[IVXL]+\.\s*', '', l).strip() for l in L[a - 1:b] if l.strip()]
     return r'^(' + '|'.join(re.escape(t) for t in ts) + r')\s*$'
+SCI = ("This is a historical science book. Some of its ideas have since been corrected or replaced, "
+       "so read it to see how science grew, not as today's textbook.")
+def joined_marks(f, a, b, head, prefix=''):
+    """Headings that run onto the next lines ("Chapter I. The Connection Between ... / Of Ourselves.") -> one title. Use with drop_title_para."""
+    import os
+    if not os.path.exists(SRC + f): return {}
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    out = {}
+    for n in range(a - 1, min(b, len(L))):
+        m = re.match(head, L[n].strip())
+        if not m: continue
+        t = [L[n].strip()]; j = n + 1
+        while j < len(L) and L[j].strip(): t.append(L[j].strip()); j += 1
+        t = re.sub(r'\s+', ' ', ' '.join(t)).rstrip('.')
+        out[n + 1] = prefix + re.sub(r'^Chapter ([IVXL]+)\. ', r'Chapter \1 · ', t)
+    return out
 def chaucer_tf():
     """Tale headings: the named tale, then its "THE PROLOGUE." and "THE TALE." parts."""
     st = ['']
@@ -590,6 +613,81 @@ dict(id='genealogy-of-morals', pg=52319, file='52319.txt', title='The Genealogy 
      marks={393: 'First Essay: "Good and Evil," "Good and Bad"', 1446: 'Second Essay: "Guilt," "Bad Conscience," and the Like', 2859: 'Third Essay: What Is the Meaning of Ascetic Ideals?'}, stop=r'^PEOPLES AND COUNTRIES\. Translated'),
 dict(id='sonnets', pg=1041, file='1041.txt', title="Shakespeare's Sonnets", author='William Shakespeare', year='1609', shelf='Epics & Plays', verse=True, poems=True,
      blurb='154 sonnets on love, beauty, time and death, to a fair youth and a mysterious dark lady.', start=35, head=r'^\s*[IVXLC]+\s*$', tf=lambda t: str(sum({'I':1,'V':5,'X':10,'L':50,'C':100}[c] * (-1 if i + 1 < len(t.strip()) and {'I':1,'V':5,'X':10,'L':50,'C':100}[c] < {'I':1,'V':5,'X':10,'L':50,'C':100}[t.strip()[i + 1]] else 1) for i, c in enumerate(t.strip()))), merge=5000, unit='Sonnets ', keep_sub=True, min=50),
+# ---- Great books, the rest of the list
+dict(id='moby-dick-1', pg=2701, file='2701.txt', title='Moby-Dick, Chapters 1–59', author='Herman Melville', year='1851', shelf='Novels',
+     blurb='"Call me Ishmael." A young sailor signs on with Captain Ahab, who wants revenge on the white whale that took his leg.', start=861,
+     head=r'^CHAPTER \d+\. ', tf=lambda t: re.sub(r'^CHAPTER (\d+)\. ', r'Chapter \1 · ', t).rstrip('.'), stop=r'^CHAPTER 60\. '),
+dict(id='moby-dick-2', pg=2701, file='2701.txt', title='Moby-Dick, Chapters 60–135', author='Herman Melville', year='1851', shelf='Novels',
+     blurb='The hunt: whales chased and cut up, strange meetings with other ships, and the three-day chase of Moby Dick.', start=11139,
+     head=r'^(CHAPTER \d+\. |Epilogue$)', tf=lambda t: re.sub(r'^CHAPTER (\d+)\. ', r'Chapter \1 · ', t).rstrip('.')),
+dict(id='middlemarch-1', pg=145, file='145.txt', title='Middlemarch, Books I–IV', author='George Eliot', year='1871', shelf='Novels',
+     blurb="Life in a small English town: idealistic Dorothea marries the dry scholar Casaubon, and young Doctor Lydgate arrives with big plans.", start=152,
+     head=r'^\s*(PRELUDE|CHAPTER [IVXLC]+)\.\s*$', stop=r'^\s*BOOK V\.\s*$', skip=r'^BOOK [IVX]+\.$|^[A-Z][A-Z .’\'-]+\.$'),
+dict(id='middlemarch-2', pg=145, file='145.txt', title='Middlemarch, Books V–VIII', author='George Eliot', year='1871', shelf='Novels',
+     blurb="Secrets come out: Casaubon's will, the banker Bulstrode's past, and Dorothea's choice. One of the greatest English novels.", start=17161,
+     head=r'^\s*(FINALE|CHAPTER [IVXLC]+)\.\s*$', stop=r'^THE END\s*$', skip=r'^BOOK [IVX]+\.$|^[A-Z][A-Z .’\'-]+\.$'),
+dict(id='livy-1', pg=19725, file='19725.txt', title='The History of Rome, Books I–IV', author='Livy', year='c. 25 BC', tr='D. Spillan', shelf='History',
+     blurb="Rome's founding legends: Romulus and Remus, the kings, Lucretia, Brutus and the birth of the Republic, and its early wars.", start=112,
+     head=r'^BOOK [IVX]+\.?\s*$', stop=r'^BOOK V\.\s*$', skip=r'^CHAPTER I\.$'),
+dict(id='livy-2', pg=19725, file='19725.txt', title='The History of Rome, Books V–VIII', author='Livy', year='c. 25 BC', tr='D. Spillan', shelf='History',
+     blurb='Camillus, the siege of Veii, the Gauls sack Rome, and the wars with the Samnites.', start=11859, head=r'^BOOK [IVX]+\.?\s*$', skip=r'BUNGAY\.$'),
+# spinoza.txt = PG 919, 920, 948, 971, 975 joined (text between the START/END lines, minus the "End of Project Gutenberg's" lines)
+dict(id='spinoza-ethics', pg=919, file='spinoza.txt', title='Ethics', author='Benedict de Spinoza', year='1677', tr='R. H. M. Elwes', shelf='Philosophy',
+     blurb='God, mind and emotions worked out like geometry, with definitions, proofs and notes, ending in the freedom that comes from understanding.', start=1,
+     head=r'^(?i:part) [IVX]+:', tf=lambda t: re.sub(r'^\w+ ([IVX]+):\s+(.*)', lambda m: f'Part {m[1]} · {nice(m[2].upper())}', t),
+     skip=r'^End of (Part|Project Gutenberg)|^Produced by|^Benedict de Spinoza, THE ETHICS|^\(Ethica Ordine|^Translated by R'),
+dict(id='teresa-life', pg=8120, file='8120.txt', title='The Life of St. Teresa of Jesus', author='Teresa of Ávila', year='1565', tr='David Lewis', shelf='Religion',
+     blurb="The great Spanish mystic tells her own story: a worldly girlhood, years of struggle in prayer, visions, and founding a reformed convent.", start=2264,
+     marks=nexttitle_marks('8120.txt', 2264, 20072, head=r'Chapter ([IVXL]+)\.', join=True), skip=r'^Chapter [IVXL]+\.$', stop=r'^Index\.$', drop_title_para=True),
+dict(id='faraday-candle', pg=14474, file='14474.txt', title='The Chemical History of a Candle', author='Michael Faraday', year='1861', shelf='Science',
+     blurb='Six Christmas lectures for young people: everything about how a candle burns, from the flame to the air we breathe.', start=145, note=SCI,
+     marks={**chapter_marks('14474.txt', 145, 2935, head=r'LECTURE ([IVX]+)\.', label='Lecture'), 2936: 'Lecture on Platinum'}, stop=r'^Poster’s note', drop=r'^NOTES\.$'),
+dict(id='huygens-light', pg=14725, file='14725.txt', title='Treatise on Light', author='Christiaan Huygens', year='1690', tr='Silvanus P. Thompson', shelf='Science',
+     blurb='Light as a wave: Huygens explains reflection, refraction and the strange double image in Iceland crystal.', start=378, note=SCI,
+     marks=chapter_marks('14725.txt', 378, 4100, head=r'CHAPTER ([IVX]+)\.?'), drop=r'^FOOTNOTES:', stop=r'^INDEX\s*$'),
+dict(id='sidereal-messenger', pg=46036, file='46036.txt', title='The Sidereal Messenger', author='Galileo Galilei', year='1610', tr='Edward Stafford Carlos', shelf='Science',
+     blurb="Galileo turns his new telescope on the sky and finds mountains on the Moon, countless stars, and four moons circling Jupiter.", start=406, note=SCI,
+     first='The Sidereal Messenger', marks={2120: "Kepler's Preface to the Dioptrics"}, skip=r'^FIG\.|^\s*\||Edinburgh University Press'),
+dict(id='opticks', pg=33504, file='33504.txt', title='Opticks', author='Isaac Newton', year='1704', shelf='Science',
+     blurb='Newton splits white light with prisms into colours, explains the rainbow, and ends with famous open "Queries" about nature.', start=147, note=SCI,
+     marks={147: 'Book I, Part I', 2580: 'Book I, Part II', 4270: 'Book II, Part I', 5031: 'Book II, Part II', 5507: 'Book II, Part III', 6569: 'Book II, Part IV', 7203: 'Book III'}, drop=r'^FOOTNOTES:'),
+dict(id='descent-of-man-1', pg=2300, file='2300.txt', title='The Descent of Man, Part I', author='Charles Darwin', year='1871', shelf='Science',
+     blurb='Darwin argues that humans evolved from earlier animals, comparing bodies, minds and morals with other creatures.', start=488,
+     note=SCI + " Darwin also shares the Victorian prejudices of his time about race and about women, which science has since rejected.",
+     marks=chapter_marks('2300.txt', 488, 9188, head=r'CHAPTER ([IVXL]+)\.'), stop=r'^PART II\.$', skip=r'^PART I\.$'),
+dict(id='descent-of-man-2', pg=2300, file='2300.txt', title='The Descent of Man, Parts II–III', author='Charles Darwin', year='1871', shelf='Science',
+     blurb='Sexual selection: why peacocks have tails, why birds sing, and how Darwin thought choice of mates shaped animals and people.', start=9189,
+     note=SCI + " Darwin also shares the Victorian prejudices of his time about race and about women, which science has since rejected.",
+     marks=chapter_marks('2300.txt', 9189, 25862, head=r'CHAPTER ([IVXL]+)\.'), stop=r'^INDEX\.', skip=r'^PART I+\.$'),
+dict(id='hesiod', pg=348, file='348.txt', title='Hesiod and the Homeric Hymns', author='Hesiod and others', year='c. 700 BC', tr='Hugh G. Evelyn-White', shelf='Epics & Plays',
+     blurb="Works and Days (a farmer's year and advice to a lazy brother), the Theogony (how the gods were born), the Shield of Heracles, and the Homeric hymns to the gods.",
+     start=1520, marks={1520: 'Works and Days', 2324: None, 2453: 'Theogony', 4314: 'The Shield of Heracles', 4754: None, 5149: 'Homeric Hymn I · To Dionysus'},
+     head=r'^[IVX]+\. TO [A-Z]', tf=lambda t: 'Homeric Hymn ' + nice(re.sub(r'\s*\d+$', '', t)).replace('. ', ' · ', 1), stop=r'^FRAGMENTS OF THE EPIC CYCLE',
+     strip=r'\(ll?\. [\d, -]+\)\s*|(?<=[a-z,.;:!?’”])\s?\d{3,4}\b', skip=r'^\*[\s*]+$|^I\. TO DIONYSUS', merge=6000),
+dict(id='locke-essay-1', pg=10615, file='10615.txt', title='An Essay Concerning Human Understanding, Books I–II', author='John Locke', year='1690', shelf='Philosophy',
+     blurb='The mind starts as "white paper": Locke argues all our ideas come from experience, and maps simple and complex ideas, identity and the self.', start=655,
+     marks={**chapter_marks('10615.txt', 655, 3008, prefix='Book I, '), **chapter_marks('10615.txt', 3009, 15000, prefix='Book II, ')}, skip=r'^BOOK I+$|^END OF VOLUME I$'),
+dict(id='locke-essay-2', pg=10616, file='10616.txt', title='An Essay Concerning Human Understanding, Books III–IV', author='John Locke', year='1690', shelf='Philosophy',
+     blurb='How words can mislead us, and what we can truly know, from certain knowledge to faith, reason and probability.', start=84,
+     marks={**chapter_marks('10616.txt', 84, 5126, prefix='Book III, '), **chapter_marks('10616.txt', 5127, 13000, prefix='Book IV, ')}, skip=r'^BOOK I[IV]+$'),
+dict(id='lyell-geology-1', pg=33224, file='33224.txt', title='Principles of Geology, Book I', author='Charles Lyell', year='1830', shelf='Science',
+     blurb="The book that taught Darwin to think in deep time: the history of geology, and Lyell's case that slow, everyday forces shaped the Earth.", start=444, note=SCI,
+     marks=chapter_marks('33224.txt', 444, 9501, prefix='Book I, '), stop=r'^BOOK II\.$', skip=r'^BOOK I\.$'),
+dict(id='lyell-geology-2', pg=33224, file='33224.txt', title='Principles of Geology, Book II', author='Charles Lyell', year='1830', shelf='Science',
+     blurb='Rivers, seas, volcanoes and earthquakes at work today, and how they change the land.', start=9502, note=SCI,
+     marks=chapter_marks('33224.txt', 9502, 26128, prefix='Book II, '), stop=r'^BOOK III\.$', skip=r'^BOOK II\.$'),
+dict(id='lyell-geology-3', pg=33224, file='33224.txt', title='Principles of Geology, Book III', author='Charles Lyell', year='1830', shelf='Science',
+     blurb='How plants and animals spread, change and die out, and how their remains are buried in rock.', start=26129, note=SCI,
+     marks=chapter_marks('33224.txt', 26129, 47000, prefix='Book III, '), skip=r'^BOOK III\.$'),
+dict(id='calvin-institutes-1', pg=45001, file='45001.txt', title='Institutes of the Christian Religion, Book I', author='John Calvin', year='1559', tr='John Allen', shelf='Religion',
+     blurb='The great handbook of Reformed theology begins: knowing God and knowing ourselves, Scripture, the Trinity, creation and providence.', start=1435, first='Argument of Book I',
+     marks=joined_marks('45001.txt', 1435, 8292, r'Chapter [IVXL]+\. ', prefix='Book I, '), stop=r'^BOOK II\. ', strip=r'\(\d+\)', drop_title_para=True, skip=r'^BOOK I\. '),
+dict(id='calvin-institutes-2', pg=45001, file='45001.txt', title='Institutes of the Christian Religion, Book II', author='John Calvin', year='1559', tr='John Allen', shelf='Religion',
+     blurb='Sin and the fall, the bondage of the will, the Law and the Ten Commandments, and Christ as prophet, king and priest.', start=8293, first='Argument of Book II',
+     marks=joined_marks('45001.txt', 8293, 18661, r'Chapter [IVXL]+\. ', prefix='Book II, '), stop=r'^BOOK III\. ', strip=r'\(\d+\)', drop_title_para=True, skip=r'^BOOK II\. |^ON THE KNOWLEDGE OF GOD|^WHICH WAS|^PATRIARCHS'),
+dict(id='lavoisier-chemistry', pg=30775, file='30775.txt', title='Elements of Chemistry, Part I', author='Antoine Lavoisier', year='1789', tr='Robert Kerr', shelf='Science',
+     blurb='The book that founded modern chemistry: oxygen, the new names for chemical substances, and the rule that nothing is lost in a reaction.', start=250, note=SCI,
+     first="The Author's Preface", marks={702: None, **nexttitle_marks('30775.txt', 1196, 5014, head=r'CHAP\. ([IVX]+)\.', join=True), 5015: None}, skip=r'^CHAP\. [IVX]+\.$', drop_title_para=True),
 # ---- Politics & founding texts
 dict(id='wealth-of-nations-1', pg=3300, file='3300.txt', title='The Wealth of Nations, Books I–III', author='Adam Smith', year='1776', shelf='Politics',
      blurb='The founding book of economics: the division of labour, the "invisible hand", prices, wages, rent and capital.', start=222,
@@ -716,7 +814,7 @@ if __name__ == '__main__':
         old = {c['id']: c for c in cat}
         for c in cat: c.setdefault('shelf', ORIGINAL_SHELVES.get(c['id'], 'Other'))
         old.update(metas)
-        order = ['Epics & Plays', 'Philosophy', 'Religion', 'Oratory & Rhetoric', 'History', 'Politics', 'Novels', 'Other']
+        order = ['Epics & Plays', 'Philosophy', 'Religion', 'Oratory & Rhetoric', 'History', 'Politics', 'Science', 'Novels', 'Other']
         allb = sorted(old.values(), key=lambda c: order.index(c['shelf']))
         for c in allb:
             if c['id'] in TAGS: c['tags'] = TAGS[c['id']]
