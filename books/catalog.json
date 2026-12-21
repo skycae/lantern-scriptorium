@@ -1914,6 +1914,31 @@
 ]
 },
 {
+"id": "euripides",
+"title": "Medea, Hippolytus and The Bacchae",
+"author": "Euripides",
+"year": "431–405 BC",
+"blurb": "Three great tragedies: Medea's revenge on Jason, Phaedra's fatal love for her stepson, and the god Dionysus punishing Thebes.",
+"translator": "Theodore Alois Buckley",
+"shelf": "Epics & Plays",
+"chapters": 6,
+"chars": 208533,
+"contents": [
+[
+"Medea",
+0
+],
+[
+"Hippolytus",
+2
+],
+[
+"The Bacchae",
+4
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -2471,6 +2496,511 @@
 "shelf": "Philosophy",
 "chapters": 6,
 "chars": 145555
+},
+{
+"id": "montaigne-1",
+"title": "Montaigne's Essays, Book I",
+"author": "Michel de Montaigne",
+"year": "1580",
+"blurb": "Book One: on fear, friendship, cannibals, the education of children, and how to philosophise is to learn to die.",
+"translator": "Charles Cotton, edited by W. C. Hazlitt",
+"shelf": "Philosophy",
+"chapters": 35,
+"chars": 776968,
+"contents": [
+[
+"Chapter I · That Men by Various Ways Arrive at the Same End",
+0
+],
+[
+"Chapter II · Of Sorrow – Chapter III · That Our Affections Carry Themselves Beyond Us",
+1
+],
+[
+"Chapter IV · That the Soul Expends Its Passions Upon False Objects, Where the True Are Wanting – Chapter V · Whether the Governor of a Place Besieged Ought Himself to Go Out to Parley",
+2
+],
+[
+"Chapter VI · That the Hour of Parley Dangerous – Chapter VIII · Of Idleness",
+3
+],
+[
+"Chapter IX · Of Liars",
+4
+],
+[
+"Chapter X · Of Quick or Slow Speech – Chapter XI · Of Prognostications",
+5
+],
+[
+"Chapter XII · Of Constancy – Chapter XIII · The Ceremony of the Interview of Princes",
+6
+],
+[
+"Chapter XIV · That Men Are Justly Punished for Being Obstinate in the Defence of a Fort That Is Not in Reason to Be Defended – Chapter XVI · A Proceeding of Some Ambassadors",
+7
+],
+[
+"Chapter XVII · Of Fear – Chapter XVIII · That Men Are Not to Judge of Our Happiness Till After Death",
+8
+],
+[
+"Chapter XIX · That to Study Philosopy Is to Learn to Die",
+9
+],
+[
+"Chapter XX · Of the Force of Imagination",
+10
+],
+[
+"Chapter XXI · That the Profit of One Man Is the Damage of Another – Chapter XXII · Of Custom, and That We Should Not Easily Change a Law Received",
+11
+],
+[
+"Chapter XXIII · Various Events from the Same Counsel",
+12
+],
+[
+"Chapter XXIV · Of Pedantry",
+13
+],
+[
+"Chapter XXV · Of the Education of Children",
+14
+],
+[
+"Chapter XXVI · That It Is Folly to Measure Truth and Error by Our Own Capacity",
+16
+],
+[
+"Chapter XXVII · Of Friendship",
+17
+],
+[
+"Chapter XXX · Of Cannibals",
+18
+],
+[
+"Chapter XXXI · That a Man Is Soberly to Judge of the Divine Ordinances – Chapter XXXIII · That Fortune Is Oftentimes Observed to Act by the Rule of Reason",
+19
+],
+[
+"Chapter XXXIV · Of One Defect in Our Government – Chapter XXXV · Of the Custom of Wearing Clothes",
+20
+],
+[
+"Chapter XXXVI · Of Cato the Younger",
+21
+],
+[
+"Chapter XXXVII · That We Laugh and Cry for the Same Thing – Chapter XXXVIII · Of Solitude",
+22
+],
+[
+"Chapter XXXIX · A Consideration Upon Cicero",
+23
+],
+[
+"Chapter XL · That the Relish for Good and Evil Depends in Great Measure Upon the Opinion We Have of Them",
+24
+],
+[
+"Chapter XLI · Not to Communicate a Man’s Honour – Chapter XLII · Of the Inequality Amoungst Us",
+25
+],
+[
+"Chapter XLIII · Of Sumptuary Laws – Chapter XLIV · Of Sleep",
+26
+],
+[
+"Chapter XLV · Of the Battle of Dreux – Chapter XLVI · Of Names",
+27
+],
+[
+"Chapter XLVII · Of the Uncertainty of Our Judgment",
+28
+],
+[
+"Chapter XLVIII · Of War Horses, or Destriers",
+29
+],
+[
+"Chapter XLIX · Of Ancient Customs",
+30
+],
+[
+"Chapter L · Of Democritus and Heraclitus – Chapter LI · Of the Vanity of Words",
+31
+],
+[
+"Chapter LII · Of the Parsimony of the Ancients – Chapter LIV · Of Vain Subtleties",
+32
+],
+[
+"Chapter LV · Of Smells – Chapter LVI · Of Prayers",
+33
+],
+[
+"Chapter LVII · Of Age",
+34
+]
+]
+},
+{
+"id": "montaigne-2",
+"title": "Montaigne's Essays, Book II",
+"author": "Michel de Montaigne",
+"year": "1580",
+"blurb": "Book Two, with the long Apology for Raymond Sebond: what can we really know?",
+"translator": "Charles Cotton, edited by W. C. Hazlitt",
+"shelf": "Philosophy",
+"chapters": 35,
+"chars": 1093475,
+"contents": [
+[
+"Chapter I · Of the Inconstancy of Our Actions",
+0
+],
+[
+"Chapter II · Of Drunkenness",
+1
+],
+[
+"Chapter III · A Custom of the Isle of Cea",
+2
+],
+[
+"Chapter IV · To-Morrow’s a New Day – Chapter V · Of Conscience",
+3
+],
+[
+"Chapter VI · Use Makes Perfect",
+4
+],
+[
+"Chapter VII · Of Recompenses of Honour – Chapter VIII · Of the Affection of Fathers to Their Children",
+5
+],
+[
+"Chapter IX · Of the Arms of the Parthians – Chapter X · Of Books",
+6
+],
+[
+"Chapter XI · Of Cruelty",
+7
+],
+[
+"Chapter XIII · Of Judging of the Death of Another",
+15
+],
+[
+"Chapter XIV · That Our Mind Hinders Itself – Chapter XV · That Our Desires Are Augmented by Difficulty",
+16
+],
+[
+"Chapter XVI · Of Glory",
+17
+],
+[
+"Chapter XVII · Of Presumption",
+18
+],
+[
+"Chapter XVIII · Of Giving the Lie",
+20
+],
+[
+"Chapter XIX · Of Liberty of Conscience",
+21
+],
+[
+"Chapter XX · That We Taste Nothing Pure – Chapter XXI · Against Idleness",
+22
+],
+[
+"Chapter XXII · Of Posting – Chapter XXIII · Of Ill Means Employed to a Good End",
+23
+],
+[
+"Chapter XXIV · Of the Roman Grandeur – Chapter XXVI · Of Thumbs",
+24
+],
+[
+"Chapter XXVII · Cowardice the Mother of Cruelty",
+25
+],
+[
+"Chapter XXVIII · All Things Have Their Season – Chapter XXIX · Of Virtue",
+26
+],
+[
+"Chapter XXXI · Of Anger",
+27
+],
+[
+"Chapter XXXII · Defence of Seneca and Plutarch",
+28
+],
+[
+"Chapter XXXIII · The Story of Spurina",
+29
+],
+[
+"Chapter XXXIV · Observation on the Means to Carry on a War According to Julius Caesar",
+30
+],
+[
+"Chapter XXXV · Of Three Good Women",
+31
+],
+[
+"Chapter XXXVI · Of the Most Excellent Men",
+32
+],
+[
+"Chapter XXXVII · Of the Resemblance of Children to Their Fathers",
+33
+]
+]
+},
+{
+"id": "montaigne-3",
+"title": "Montaigne's Essays, Book III",
+"author": "Michel de Montaigne",
+"year": "1588",
+"blurb": "Book Three, his last and most personal essays: on repentance, vanity, experience and living well.",
+"translator": "Charles Cotton, edited by W. C. Hazlitt",
+"shelf": "Philosophy",
+"chapters": 19,
+"chars": 814273,
+"contents": [
+[
+"Chapter I · Of Profit and Honesty",
+0
+],
+[
+"Chapter II · Of Repentance",
+1
+],
+[
+"Chapter III · Of Three Commerces",
+2
+],
+[
+"Chapter V · Upon Some Verses of Virgil",
+3
+],
+[
+"Chapter VI · Of Coaches",
+6
+],
+[
+"Chapter VII · Of the Inconvenience of Greatness",
+7
+],
+[
+"Chapter VIII · Of the Art of Conference",
+8
+],
+[
+"Chapter IX · Of Vanity",
+9
+],
+[
+"Chapter X · Of Managing the Will",
+12
+],
+[
+"Chapter XI · Of Cripples",
+13
+],
+[
+"Chapter XII · Of Physiognomy",
+14
+],
+[
+"Chapter XIII · Of Experience",
+16
+]
+]
+},
+{
+"id": "descartes-method",
+"title": "Discourse on the Method",
+"author": "René Descartes",
+"year": "1637",
+"blurb": "\"I think, therefore I am\": Descartes doubts everything he can, to find one thing he cannot doubt, and a method for the sciences.",
+"translator": "John Veitch",
+"shelf": "Philosophy",
+"chapters": 7,
+"chars": 128013
+},
+{
+"id": "rousseau-inequality",
+"title": "Discourse on Inequality",
+"author": "Jean-Jacques Rousseau",
+"year": "1755",
+"blurb": "Where does inequality among people come from? Rousseau imagines humans in a state of nature, and how property changed everything.",
+"shelf": "Philosophy",
+"chapters": 5,
+"chars": 149889,
+"contents": [
+[
+"Dedication and Preface",
+0
+],
+[
+"First Part",
+1
+],
+[
+"Second Part",
+3
+]
+]
+},
+{
+"id": "kant-groundwork",
+"title": "Groundwork of the Metaphysics of Morals",
+"author": "Immanuel Kant",
+"year": "1785",
+"blurb": "The categorical imperative: act only on a rule you could will to be a law for everyone, and treat people as ends, never merely as means.",
+"translator": "Thomas Kingsmill Abbott",
+"shelf": "Philosophy",
+"chapters": 4,
+"chars": 162545,
+"contents": [
+[
+"First Section",
+0
+],
+[
+"Second Section",
+1
+],
+[
+"Third Section",
+3
+]
+]
+},
+{
+"id": "epictetus-discourses",
+"title": "Discourses of Epictetus",
+"author": "Epictetus",
+"year": "c. 108",
+"blurb": "A freed slave's Stoic lessons, taken down by his student: what is in our power, and what is not.",
+"translator": "George Long",
+"shelf": "Philosophy",
+"chapters": 9,
+"chars": 318884,
+"contents": [
+[
+"Selected Discourses",
+0
+],
+[
+"The Encheiridion, or Manual",
+7
+]
+]
+},
+{
+"id": "pascal-pensees",
+"title": "Pensées",
+"author": "Blaise Pascal",
+"year": "1670",
+"blurb": "Notes for an unfinished defence of Christianity: the wager, the thinking reed, and \"the heart has its reasons which reason knows nothing of.\"",
+"translator": "C. Kegan Paul",
+"shelf": "Philosophy",
+"chapters": 21,
+"chars": 524149,
+"contents": [
+[
+"General Introduction",
+0
+],
+[
+"Preface to the First Part – Man's Disproportion",
+1
+],
+[
+"Diversion",
+2
+],
+[
+"The Greatness and Littleness of Man – Of the Deceptive Powers of the Imagination",
+3
+],
+[
+"Of Justice, Customs, and Prejudices",
+4
+],
+[
+"The Weakness, Unrest, and Defects of Man",
+5
+],
+[
+"Preface to the Second Part – Of the Need of Seeking Truth",
+6
+],
+[
+"The Philosophers",
+7
+],
+[
+"Thoughts on Mahomet and on China – Of the Jewish People",
+8
+],
+[
+"The Authenticity of the Sacred Books – The Prophecies",
+9
+],
+[
+"Of Types in General and of Their Lawfulness",
+10
+],
+[
+"That the Jewish Law Was Figurative",
+11
+],
+[
+"Of the True Religion and Its Characteristics – The Excellence of the Christian Religion",
+12
+],
+[
+"Of Original Sin – The Perpetuity of the Christian Religion",
+13
+],
+[
+"Proofs of the Christian Religion",
+14
+],
+[
+"Proofs of the Divinity of Jesus Christ",
+15
+],
+[
+"The Mission and Greatness of Jesus Christ – The Mystery of Jesus",
+16
+],
+[
+"Of the True Righteous Man and of the True Christian",
+17
+],
+[
+"The Arrangement – The Miracle of the Holy Thorn",
+18
+],
+[
+"Jesuits and Jansenists",
+19
+],
+[
+"Thoughts on Style – Various Thoughts",
+20
+]
+]
 },
 {
 "id": "bible-ot",

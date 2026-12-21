@@ -283,6 +283,7 @@ def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.'):
         m = re.fullmatch(head, L[n].strip())
         if not m: continue
         t = []; j = n + 1
+        while j < len(L) and not L[j].strip() and j < n + 3: j += 1
         while j < len(L) and L[j].strip() and not re.search(r'[a-z]', L[j]): t.append(L[j].strip()); j += 1
         out[n + 1] = f"Chapter {m.group(1)}" + (f" · {nice(' '.join(t))}" if t else '')
     return out
@@ -323,6 +324,10 @@ dict(id='canterbury', pg=2383, file='2383.txt', title='The Canterbury Tales', au
      blurb='Thirty pilgrims riding to Canterbury tell each other stories: knights, millers, a wife of Bath and a pardoner, funny, rude and holy.',
      start=1348, first='The General Prologue', head=r"^(THE [A-Z’ ]+ TALE|CHAUCER’S TALE OF [A-ZŒ ]+|THE PROLOGUE|THE TALE)\.?\s*(<\w>)?\s*$", tf=chaucer_tf(), stop=r'^THE END OF THE CANTERBURY TALES', drop=r'^ *Notes? to ',
      subs=[(r'(?m)^(.*?\S) {3,}\S.*$', r'\1'), (r' ?<\w+>', ''), (r'\*', '')], cap=45000),
+dict(id='euripides', speakers=True, pg=15081, file='15081.txt', title='Medea, Hippolytus and The Bacchae', author='Euripides', year='431–405 BC', tr='Theodore Alois Buckley', shelf='Epics & Plays',
+     blurb="Three great tragedies: Medea's revenge on Jason, Phaedra's fatal love for her stepson, and the god Dionysus punishing Thebes.",
+     start=6175, first='Medea', marks={7536: None, 7750: 'Hippolytus', 9217: None, 10896: 'The Bacchae'}, stop=r'^NOTES ON THE BACCH', cap=45000,
+     skip=r'^Persons Represented|^The Argument|^PERSONS REPRESENTED|^(?:[A-Z][A-Z ]+\. ){3,}|^THE ARGUMENT|^(MEDEA|HIPPOLYTUS|THE BACCHÆ)\.$|^\*[ *]+$|^[A-Z][^\n]*\n(?:[A-Z][A-Z .,Æ]+\n){3,}'),
 dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='J. Lesslie Hall', shelf='Epics & Plays', verse=True,
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
@@ -348,6 +353,22 @@ dict(id='crito', pg=1657, file='1657.txt', title='Crito', author='Plato', year='
      blurb="In prison before his death, Socrates explains to his friend Crito why he will not escape.", start=167, first='Crito', cap=25000),
 dict(id='phaedo', pg=1658, file='1658.txt', title='Phaedo', author='Plato', year='c. 375 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb="Socrates' last day: his arguments that the soul is immortal, and his calm death.", start=1381, first='Phaedo', cap=25000),
+dict(id='montaigne-1', pg=3600, file='3600.txt', title="Montaigne's Essays, Book I", author='Michel de Montaigne', year='1580', tr='Charles Cotton, edited by W. C. Hazlitt', shelf='Philosophy',
+     blurb='Book One: on fear, friendship, cannibals, the education of children, and how to philosophise is to learn to die.', start=2109, marks=chapter_marks('3600.txt', 2109, 16395, r'CHAPTER ([IVXLC]+)'), stop=r'^ESSAYS OF MONTAIGNE$|^\*\*\* END', drop=r'ETEXT EDITOR’S BOOKMARKS', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", merge=9000),
+dict(id='montaigne-2', pg=3600, file='3600.txt', title="Montaigne's Essays, Book II", author='Michel de Montaigne', year='1580', tr='Charles Cotton, edited by W. C. Hazlitt', shelf='Philosophy',
+     blurb='Book Two, with the long Apology for Raymond Sebond: what can we really know?', start=16400, marks=chapter_marks('3600.txt', 16400, 36156, r'CHAPTER ([IVXLC]+)'), stop=r'^ESSAYS OF MONTAIGNE$|^\*\*\* END', drop=r'ETEXT EDITOR’S BOOKMARKS', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", merge=9000),
+dict(id='montaigne-3', pg=3600, file='3600.txt', title="Montaigne's Essays, Book III", author='Michel de Montaigne', year='1588', tr='Charles Cotton, edited by W. C. Hazlitt', shelf='Philosophy',
+     blurb='Book Three, his last and most personal essays: on repentance, vanity, experience and living well.', start=36163, marks=chapter_marks('3600.txt', 36163, 52200, r'CHAPTER ([IVXLC]+)'), stop=r'^ESSAYS OF MONTAIGNE$|^\*\*\* END', drop=r'ETEXT EDITOR’S BOOKMARKS', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", merge=9000),
+dict(id='descartes-method', pg=59, file='59.txt', title='Discourse on the Method', author='René Descartes', year='1637', tr='John Veitch', shelf='Philosophy',
+     blurb='"I think, therefore I am": Descartes doubts everything he can, to find one thing he cannot doubt, and a method for the sciences.', start=54, head=r'^(PART [IVX]+|PREFATORY NOTE BY THE AUTHOR)$'),
+dict(id='rousseau-inequality', pg=11136, file='11136.txt', title='Discourse on Inequality', author='Jean-Jacques Rousseau', year='1755', shelf='Philosophy',
+     blurb='Where does inequality among people come from? Rousseau imagines humans in a state of nature, and how property changed everything.', start=88, first='The Question of the Academy of Dijon', head=r'^(DISCOURSE FIRST PART|SECOND PART|A DISCOURSE UPON THE ORIGIN)', tf=lambda t: 'Dedication and Preface' if t.startswith('A DISCOURSE') else nice(t.replace('DISCOURSE ', '')), skip=r'^MANKIND$|^\[?Transcriber|Indented lines indicate'),
+dict(id='kant-groundwork', pg=5682, file='5682.txt', title='Groundwork of the Metaphysics of Morals', author='Immanuel Kant', year='1785', tr='Thomas Kingsmill Abbott', shelf='Philosophy',
+     blurb='The categorical imperative: act only on a rule you could will to be a law for everyone, and treat people as ends, never merely as means.', start=275, first='First Section', head=r'^\s+(SECOND|THIRD) SECTION\s*$', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$"),
+dict(id='epictetus-discourses', pg=10661, file='10661.txt', title='Discourses of Epictetus', author='Epictetus', year='c. 108', tr='George Long', shelf='Philosophy',
+     blurb="A freed slave's Stoic lessons, taken down by his student: what is in our power, and what is not.", start=148, head=r'^(A SELECTION FROM THE DISCOURSES|THE ENCHEIRIDION)', tf=lambda t: 'Selected Discourses' if 'SELECTION' in t else 'The Encheiridion, or Manual', cap=40000),
+dict(id='pascal-pensees', pg=46921, file='46921.txt', title='Pensées', author='Blaise Pascal', year='1670', tr='C. Kegan Paul', shelf='Philosophy',
+     blurb='Notes for an unfinished defence of Christianity: the wager, the thinking reed, and "the heart has its reasons which reason knows nothing of."', start=409, head=r"^_((?!FOR )[A-Z][A-Z ,.’'-]{5,})_\.?\s*$", tf=lambda t: nice(t.strip('_. ')), drop=r'^_NOTES', stop=r'^\s*(_INDEX|INDEX:|\[?Transcriber|TRANSCRIBER)', skip=r'WHITTINGHAM|CHISWICK PRESS', merge=12000),
 dict(id='symposium', pg=1600, file='1600.txt', title='Symposium', author='Plato', year='c. 385 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='A dinner party where friends take turns praising love.', start=970, first='Symposium', cap=25000),
 dict(id='ethics', pg=8438, file='8438.txt', title='Nicomachean Ethics', author='Aristotle', year='c. 340 BC', tr='D. P. Chase', shelf='Philosophy',
