@@ -2117,6 +2117,682 @@
 ]
 },
 {
+"id": "merchant-of-venice",
+"title": "The Merchant of Venice",
+"author": "William Shakespeare",
+"year": "1596",
+"blurb": "Antonio borrows from the moneylender Shylock with a pound of flesh as the bond, and Portia disguises herself as a lawyer. Its treatment of Shylock as a Jew is part of what readers still argue about.",
+"shelf": "Epics & Plays",
+"chapters": 20,
+"chars": 116847,
+"contents": [
+[
+"Act I, Scene I · Venice. A street",
+0
+],
+[
+"Act I, Scene II · Belmont. A room in Portia’s house",
+1
+],
+[
+"Act I, Scene III · Venice. A public place",
+2
+],
+[
+"Act II, Scene I · Belmont. A room in Portia’s house",
+3
+],
+[
+"Act II, Scene II · Venice. A street",
+4
+],
+[
+"Act II, Scene III · The same. A room in Shylock’s house",
+5
+],
+[
+"Act II, Scene IV · The same. A street",
+6
+],
+[
+"Act II, Scene V · The same. Before Shylock’s house",
+7
+],
+[
+"Act II, Scene VI · The same",
+8
+],
+[
+"Act II, Scene VII · Belmont. A room in Portia’s house",
+9
+],
+[
+"Act II, Scene VIII · Venice. A street",
+10
+],
+[
+"Act II, Scene IX · Belmont. A room in Portia’s house",
+11
+],
+[
+"Act III, Scene I · Venice. A street",
+12
+],
+[
+"Act III, Scene II · Belmont. A room in Portia’s house",
+13
+],
+[
+"Act III, Scene III · Venice. A street",
+14
+],
+[
+"Act III, Scene IV · Belmont. A room in Portia’s house",
+15
+],
+[
+"Act III, Scene V · The same. A garden",
+16
+],
+[
+"Act IV, Scene I · Venice. A court of justice",
+17
+],
+[
+"Act IV, Scene II · The same. A street",
+18
+],
+[
+"Act V, Scene I · Belmont. The avenue to Portia’s house",
+19
+]
+]
+},
+{
+"id": "richard-ii",
+"title": "Richard II",
+"author": "William Shakespeare",
+"year": "1595",
+"blurb": "A poetic, unwise king is pushed off his throne by his cousin Bolingbroke, starting the Wars of the Roses story.",
+"shelf": "Epics & Plays",
+"chapters": 19,
+"chars": 126555,
+"contents": [
+[
+"Act I, Scene I · London. A Room in the palace",
+0
+],
+[
+"Act I, Scene II · The same. A room in the Duke of Lancaster’s palace",
+1
+],
+[
+"Act I, Scene III · Open Space, near Coventry. Lists set out, and a Throne",
+2
+],
+[
+"Act I, Scene IV · London. A Room in the King’s Castle",
+3
+],
+[
+"Act II, Scene I · London. An Apartment in Ely House",
+4
+],
+[
+"Act II, Scene II · The Same. A Room in the Castle",
+5
+],
+[
+"Act II, Scene III · The Wolds in Gloucestershire",
+6
+],
+[
+"Act II, Scene IV · A camp in Wales",
+7
+],
+[
+"Act III, Scene I · Bristol. Bolingbroke’s camp",
+8
+],
+[
+"Act III, Scene II · The coast of Wales. A castle in view",
+9
+],
+[
+"Act III, Scene III · Wales. Before Flint Castle",
+10
+],
+[
+"Act III, Scene IV · Langley. The Duke of York’s garden",
+11
+],
+[
+"Act IV, Scene I · Westminster Hall",
+12
+],
+[
+"Act V, Scene I · London. A street leading to the Tower",
+13
+],
+[
+"Act V, Scene II · The same. A room in the Duke of York’s palace",
+14
+],
+[
+"Act V, Scene III · Windsor. A room in the Castle",
+15
+],
+[
+"Act V, Scene IV · Another room in the Castle",
+16
+],
+[
+"Act V, Scene V · Pomfret. The dungeon of the Castle",
+17
+],
+[
+"Act V, Scene VI · Windsor. An Apartment in the Castle",
+18
+]
+]
+},
+{
+"id": "henry-iv-1",
+"title": "Henry IV, Part 1",
+"author": "William Shakespeare",
+"year": "1597",
+"blurb": "Prince Hal drinks with Falstaff in the taverns, then must face the rebel Hotspur in battle.",
+"shelf": "Epics & Plays",
+"chapters": 19,
+"chars": 137065,
+"contents": [
+[
+"Act I, Scene I · London. A Room in the Palace",
+0
+],
+[
+"Act I, Scene II · The same. An Apartment of Prince Henry’s",
+1
+],
+[
+"Act I, Scene III · The Same. A Room in the Palace",
+2
+],
+[
+"Act II, Scene I · Rochester. An Inn-Yard",
+3
+],
+[
+"Act II, Scene II · The Road by Gads-hill",
+4
+],
+[
+"Act II, Scene III · Warkworth. A Room in the Castle",
+5
+],
+[
+"Act II, Scene IV · Eastcheap. A Room in the Boar’s Head Tavern",
+6
+],
+[
+"Act III, Scene I · Bangor. A Room in the Archdeacon’s House",
+7
+],
+[
+"Act III, Scene II · London. A Room in the Palace",
+8
+],
+[
+"Act III, Scene III · Eastcheap. A Room in the Boar’s Head Tavern",
+9
+],
+[
+"Act IV, Scene I · The Rebel Camp near Shrewsbury",
+10
+],
+[
+"Act IV, Scene II · A public Road near Coventry",
+11
+],
+[
+"Act IV, Scene III · The Rebel Camp near Shrewsbury",
+12
+],
+[
+"Act IV, Scene IV · York. A Room in the Archbishop’s Palace",
+13
+],
+[
+"Act V, Scene I · The King’s Camp near Shrewsbury",
+14
+],
+[
+"Act V, Scene II · The Rebel Camp",
+15
+],
+[
+"Act V, Scene III · Plain between the Camps",
+16
+],
+[
+"Act V, Scene IV · Another Part of the Field",
+17
+],
+[
+"Act V, Scene V · Another Part of the Field",
+18
+]
+]
+},
+{
+"id": "henry-iv-2",
+"title": "Henry IV, Part 2",
+"author": "William Shakespeare",
+"year": "1598",
+"blurb": "The old king is dying, the rebels rise again, and Hal must decide what to do about Falstaff.",
+"shelf": "Epics & Plays",
+"chapters": 21,
+"chars": 148418,
+"contents": [
+[
+"Induction",
+0
+],
+[
+"Act I, Scene I · The same",
+1
+],
+[
+"Act I, Scene II · London. A street",
+2
+],
+[
+"Act I, Scene III · York. The Archbishop’s palace",
+3
+],
+[
+"Act II, Scene I · London. A street",
+4
+],
+[
+"Act II, Scene II · London. Another street",
+5
+],
+[
+"Act II, Scene III · Warkworth. Before the castle",
+6
+],
+[
+"Act II, Scene IV · London. The Boar’s head Tavern in Eastcheap",
+7
+],
+[
+"Act III, Scene I · Westminster. The palace",
+8
+],
+[
+"Act III, Scene II · Gloucestershire. Before Justice Shallow’s house",
+9
+],
+[
+"Act IV, Scene I · Yorkshire. Gaultree Forest",
+10
+],
+[
+"Act IV, Scene II · Another part of the forest",
+11
+],
+[
+"Act IV, Scene III · Another part of the forest",
+12
+],
+[
+"Act IV, Scene IV · Westminster. The Jerusalem Chamber",
+13
+],
+[
+"Act IV, Scene V · Another chamber",
+14
+],
+[
+"Act V, Scene I · Gloucestershire. Shallow’s house",
+15
+],
+[
+"Act V, Scene II · Westminster. The palace",
+16
+],
+[
+"Act V, Scene III · Gloucestershire. Shallow’s orchard",
+17
+],
+[
+"Act V, Scene IV · London. A street",
+18
+],
+[
+"Act V, Scene V · A public place near Westminster Abbey",
+19
+]
+]
+},
+{
+"id": "coriolanus",
+"title": "Coriolanus",
+"author": "William Shakespeare",
+"year": "1608",
+"blurb": "Rome's greatest soldier despises the common people, and their hatred drives him to join his enemies.",
+"shelf": "Epics & Plays",
+"chapters": 29,
+"chars": 159862,
+"contents": [
+[
+"Act I, Scene I · Rome. A street",
+0
+],
+[
+"Act I, Scene II · Corioles. The Senate House",
+1
+],
+[
+"Act I, Scene III · Rome. An apartment in Martius’ house",
+2
+],
+[
+"Act I, Scene IV · Before Corioles",
+3
+],
+[
+"Act I, Scene V · Within Corioles. A street",
+4
+],
+[
+"Act I, Scene VI · Near the camp of Cominius",
+5
+],
+[
+"Act I, Scene VII · The gates of Corioles",
+6
+],
+[
+"Act I, Scene VIII · A field of battle between the Roman and the Volscian camps",
+7
+],
+[
+"Act I, Scene IX · The Roman camp",
+8
+],
+[
+"Act I, Scene X · The camp of the Volsces",
+9
+],
+[
+"Act II, Scene I · Rome. A public place",
+10
+],
+[
+"Act II, Scene II · Rome. The Capitol",
+11
+],
+[
+"Act II, Scene III · Rome. The Forum",
+12
+],
+[
+"Act III, Scene I · Rome. A street",
+13
+],
+[
+"Act III, Scene II · Rome. A room in Coriolanus’s house",
+14
+],
+[
+"Act III, Scene III · Rome. The Forum",
+15
+],
+[
+"Act IV, Scene I · Rome. Before a gate of the city",
+16
+],
+[
+"Act IV, Scene II · Rome. A street near the gate",
+17
+],
+[
+"Act IV, Scene III · A highway between Rome and Antium",
+18
+],
+[
+"Act IV, Scene IV · Antium. Before Aufidius’s house",
+19
+],
+[
+"Act IV, Scene V · Antium. A hall in Aufidius’s house",
+20
+],
+[
+"Act IV, Scene VI · Rome. A public place",
+21
+],
+[
+"Act IV, Scene VII · A camp at a short distance from Rome",
+22
+],
+[
+"Act V, Scene I · Rome. A public place",
+23
+],
+[
+"Act V, Scene II · An Advanced post of the Volscian camp before Rome",
+24
+],
+[
+"Act V, Scene III · The tent of Coriolanus",
+25
+],
+[
+"Act V, Scene IV · Rome. A public place",
+26
+],
+[
+"Act V, Scene V · Rome. A street near the gate",
+27
+],
+[
+"Act V, Scene VI · Antium. A public place",
+28
+]
+]
+},
+{
+"id": "clouds",
+"title": "The Clouds",
+"author": "Aristophanes",
+"year": "423 BC",
+"blurb": "A comedy that mocks Socrates as a fraud who teaches sons to cheat their fathers' creditors; Plato says it helped turn Athens against him.",
+"translator": "W. J. Hickie",
+"shelf": "Epics & Plays",
+"chapters": 2,
+"chars": 82274
+},
+{
+"id": "tartuffe",
+"title": "Tartuffe",
+"author": "Molière",
+"year": "1664",
+"blurb": "A religious fraud worms his way into a rich family, and only the sharp-tongued maid sees through him.",
+"translator": "Curtis Hidden Page",
+"shelf": "Epics & Plays",
+"chapters": 33,
+"chars": 93718,
+"contents": [
+[
+"Act I, Scene III",
+2
+],
+[
+"Act II, Scene II",
+7
+],
+[
+"Act II, Scene III",
+8
+],
+[
+"Act II, Scene IV",
+9
+],
+[
+"Act III, Scene I",
+10
+],
+[
+"Act III, Scene II",
+11
+],
+[
+"Act III, Scene III",
+12
+],
+[
+"Act III, Scene IV",
+13
+],
+[
+"Act III, Scene V",
+14
+],
+[
+"Act III, Scene VI",
+15
+],
+[
+"Act III, Scene VII",
+16
+],
+[
+"Act IV, Scene II",
+18
+],
+[
+"Act IV, Scene III",
+19
+],
+[
+"Act IV, Scene IV",
+20
+],
+[
+"Act IV, Scene VI",
+22
+],
+[
+"Act IV, Scene VII",
+23
+],
+[
+"Act IV, Scene VIII",
+24
+],
+[
+"Act V, Scene III",
+27
+],
+[
+"Act V, Scene VII",
+31
+],
+[
+"Act V, Scene VIII",
+32
+]
+]
+},
+{
+"id": "sonnets",
+"title": "Shakespeare's Sonnets",
+"author": "William Shakespeare",
+"year": "1609",
+"blurb": "154 sonnets on love, beauty, time and death, to a fair youth and a mysterious dark lady.",
+"shelf": "Epics & Plays",
+"chapters": 18,
+"chars": 95263,
+"contents": [
+[
+"Sonnets 1 – 9",
+0
+],
+[
+"Sonnets 10 – 17",
+1
+],
+[
+"Sonnets 18 – 25",
+2
+],
+[
+"Sonnets 26 – 34",
+3
+],
+[
+"Sonnets 35 – 43",
+4
+],
+[
+"Sonnets 44 – 52",
+5
+],
+[
+"Sonnets 53 – 61",
+6
+],
+[
+"Sonnets 62 – 70",
+7
+],
+[
+"Sonnets 71 – 79",
+8
+],
+[
+"Sonnets 80 – 88",
+9
+],
+[
+"Sonnets 89 – 97",
+10
+],
+[
+"Sonnets 98 – 105",
+11
+],
+[
+"Sonnets 106 – 114",
+12
+],
+[
+"Sonnets 115 – 123",
+13
+],
+[
+"Sonnets 124 – 132",
+14
+],
+[
+"Sonnets 133 – 140",
+15
+],
+[
+"Sonnets 141 – 149",
+16
+],
+[
+"Sonnets 150 – 154",
+17
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -3470,6 +4146,172 @@
 ]
 },
 {
+"id": "hume-enquiry",
+"title": "An Enquiry Concerning Human Understanding",
+"author": "David Hume",
+"year": "1748",
+"blurb": "Where do our ideas come from, and can we ever know that one thing causes another? The book that woke Kant from his \"dogmatic slumber\".",
+"shelf": "Philosophy",
+"chapters": 12,
+"chars": 296556,
+"contents": [
+[
+"Section I · Of the Different Species of Philosophy",
+0
+],
+[
+"Section II · Of the Origin of Ideas",
+1
+],
+[
+"Section III · Of the Association of Ideas",
+2
+],
+[
+"Section IV · Sceptical Doubts Concerning the Operations of the Understanding",
+3
+],
+[
+"Section V · Sceptical Solution of These Doubts",
+4
+],
+[
+"Section VI · Of Probability[9]",
+5
+],
+[
+"Section VII · Of the Idea of Necessary Connexion",
+6
+],
+[
+"Section VIII · Of Liberty and Necessity",
+7
+],
+[
+"Section IX · Of the Reason of Animals",
+8
+],
+[
+"Section X · Of Miracles",
+9
+],
+[
+"Section XI · Of a Particular Providence and of a Future State",
+10
+],
+[
+"Section XII · Of the Academical or Sceptical Philosophy",
+11
+]
+]
+},
+{
+"id": "mill-utilitarianism",
+"title": "Utilitarianism",
+"author": "John Stuart Mill",
+"year": "1861",
+"blurb": "The case that right actions are the ones that bring the greatest happiness, and why some pleasures are higher than others.",
+"shelf": "Philosophy",
+"chapters": 5,
+"chars": 154274,
+"contents": [
+[
+"Chapter I · General Remarks",
+0
+],
+[
+"Chapter II · What Utilitarianism Is",
+1
+],
+[
+"Chapter III · Of the Ultimate Sanction of the Principle of Utility",
+2
+],
+[
+"Chapter IV · Of What Sort of Proof the Principle of Utility Is Susceptible",
+3
+],
+[
+"Chapter V · On the Connexion Between Justice and Utility",
+4
+]
+]
+},
+{
+"id": "beyond-good-and-evil",
+"title": "Beyond Good and Evil",
+"author": "Friedrich Nietzsche",
+"year": "1886",
+"blurb": "Nietzsche attacks the hidden assumptions of philosophers and of Christian morality, in short numbered aphorisms.",
+"translator": "Helen Zimmern",
+"shelf": "Philosophy",
+"chapters": 11,
+"chars": 379378,
+"contents": [
+[
+"Chapter I · Prejudices of Philosophers",
+1
+],
+[
+"Chapter II · The Free Spirit",
+2
+],
+[
+"Chapter III · The Religious Mood",
+3
+],
+[
+"Chapter IV · Apophthegms and Interludes",
+4
+],
+[
+"Chapter V · The Natural History of Morals",
+5
+],
+[
+"Chapter VI · We Scholars",
+6
+],
+[
+"Chapter VII · Our Virtues",
+7
+],
+[
+"Chapter VIII · Peoples and Countries",
+8
+],
+[
+"Chapter IX · What Is Noble?",
+9
+]
+]
+},
+{
+"id": "genealogy-of-morals",
+"title": "The Genealogy of Morals",
+"author": "Friedrich Nietzsche",
+"year": "1887",
+"blurb": "Three essays on where our ideas of good and evil, guilt and self-denial came from.",
+"translator": "Horace B. Samuel",
+"shelf": "Philosophy",
+"chapters": 8,
+"chars": 309090,
+"contents": [
+[
+"First Essay: \"Good and Evil,\" \"Good and Bad\"",
+1
+],
+[
+"Second Essay: \"Guilt,\" \"Bad Conscience,\" and the Like",
+3
+],
+[
+"Third Essay: What Is the Meaning of Ascetic Ideals?",
+5
+]
+]
+},
+{
 "id": "bible-ot",
 "title": "The Bible: Old Testament",
 "author": "King James Version",
@@ -4806,6 +5648,17 @@
 25
 ]
 ]
+},
+{
+"id": "praise-of-folly",
+"title": "The Praise of Folly",
+"author": "Desiderius Erasmus",
+"year": "1511",
+"blurb": "Folly herself gives a speech in her own praise, and along the way mocks kings, monks, scholars and the foolishness of the church.",
+"translator": "John Wilson (1668)",
+"shelf": "Religion",
+"chapters": 8,
+"chars": 195893
 },
 {
 "id": "poetics",
@@ -6239,6 +7092,82 @@
 "chars": 557272
 },
 {
+"id": "souls-of-black-folk",
+"title": "The Souls of Black Folk",
+"author": "W. E. B. Du Bois",
+"year": "1903",
+"blurb": "Essays on Black life in America after slavery, \"double consciousness\", and the \"problem of the color-line\".",
+"shelf": "History",
+"chapters": 16,
+"chars": 396332,
+"contents": [
+[
+"The Forethought",
+0
+],
+[
+"Chapter I · Of Our Spiritual Strivings",
+1
+],
+[
+"Chapter II · Of the Dawn of Freedom",
+2
+],
+[
+"Chapter III · Of Mr. Booker T. Washington and Others",
+3
+],
+[
+"Chapter IV · Of the Meaning of Progress",
+4
+],
+[
+"Chapter V · Of the Wings of Atalanta",
+5
+],
+[
+"Chapter VI · Of the Training of Black Men",
+6
+],
+[
+"Chapter VII · Of the Black Belt",
+7
+],
+[
+"Chapter VIII · Of the Quest of the Golden Fleece",
+8
+],
+[
+"Chapter IX · Of the Sons of Master and Man",
+9
+],
+[
+"Chapter X · Of the Faith of the Fathers",
+10
+],
+[
+"Chapter XI · Of the Passing of the First-Born",
+11
+],
+[
+"Chapter XII · Of Alexander Crummell",
+12
+],
+[
+"Chapter XIII · Of the Coming of John",
+13
+],
+[
+"Chapter XIV · Of the Sorrow Songs",
+14
+],
+[
+"The Afterthought",
+15
+]
+]
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",
@@ -7331,6 +8260,70 @@
 [
 "IV. Position of the Communists",
 4
+]
+]
+},
+{
+"id": "wollstonecraft",
+"title": "A Vindication of the Rights of Woman",
+"author": "Mary Wollstonecraft",
+"year": "1792",
+"blurb": "An early, fierce argument that women are reasoning beings who deserve the same education as men.",
+"shelf": "Politics",
+"chapters": 16,
+"chars": 483561,
+"contents": [
+[
+"Chapter 1 · The Rights and Involved Duties of Mankind Considered",
+1
+],
+[
+"Chapter 2 · The Prevailing Opinion of a Sexual Character Discussed",
+2
+],
+[
+"Chapter 3 · The Same Subject Continued",
+3
+],
+[
+"Chapter 4 · Observations on the State of Degradation to Which Woman Is Reduced by Various Causes",
+4
+],
+[
+"Chapter 5 · Animadversions on Some of the Writers Who Have Rendered Women Objects of Pity, Bordering on Contempt",
+6
+],
+[
+"Chapter 6 · The Effect Which an Early Association of Ideas Has Upon the Character",
+8
+],
+[
+"Chapter 7 · Modesty Comprehensively Considered and Not As a Sexual Virtue",
+9
+],
+[
+"Chapter 8 · Morality Undermined by Sexual Notions of the Importance of a Good Reputation",
+10
+],
+[
+"Chapter 9 · Of the Pernicious Effects Which Arise from the Unnatural Distinctions Established in Society",
+11
+],
+[
+"Chapter 10 · Parental Affection",
+12
+],
+[
+"Chapter 11 · Duty to Parents",
+13
+],
+[
+"Chapter 12 · On National Education",
+14
+],
+[
+"Chapter 13 · Some Instances of the Folly Which the Ignorance of Women Generates; with Concluding Reflections on the Moral Improvement That a Revolution in Female Manners Might Naturally Be Expected to Produce",
+15
 ]
 ]
 },
@@ -10058,5 +11051,442 @@
 "shelf": "Novels",
 "chapters": 43,
 "chars": 555595
+},
+{
+"id": "candide",
+"title": "Candide",
+"author": "Voltaire",
+"year": "1759",
+"blurb": "A cheerful young man is told this is \"the best of all possible worlds\", then meets war, earthquakes, pirates and the Inquisition.",
+"translator": "anonymous (Modern Library, 1918)",
+"shelf": "Novels",
+"chapters": 30,
+"chars": 179642,
+"contents": [
+[
+"Chapter I · How Candide Was Brought Up in a Magnificent Castle, and How He Was Expelled Thence",
+0
+],
+[
+"Chapter II · What Became of Candide Among the Bulgarians",
+1
+],
+[
+"Chapter III · How Candide Made His Escape from the Bulgarians, and What Afterwards Became of Him",
+2
+],
+[
+"Chapter IV · How Candide Found His Old Master Pangloss, and What Happened to Them",
+3
+],
+[
+"Chapter V · Tempest, Shipwreck, Earthquake, and What Became of Doctor Pangloss, Candide, and James the Anabaptist",
+4
+],
+[
+"Chapter VI · How the Portuguese Made a Beautiful Auto-Da-Fe, to Prevent Any Further Earthquakes; and How Candide Was Publicly Whipped",
+5
+],
+[
+"Chapter VII · How the Old Woman Took Care of Candide, and How He Found the Object He Loved",
+6
+],
+[
+"Chapter VIII · The History of Cunegonde",
+7
+],
+[
+"Chapter IX · What Became of Cunegonde, Candide, the Grand Inquisitor, and the Jew",
+8
+],
+[
+"Chapter X · In What Distress Candide, Cunegonde, and the Old Woman Arrived at Cadiz; and of Their Embarkation",
+9
+],
+[
+"Chapter XI · History of the Old Woman",
+10
+],
+[
+"Chapter XII · The Adventures of the Old Woman Continued",
+11
+],
+[
+"Chapter XIII · How Candide Was Forced Away from His Fair Cunegonde and the Old Woman",
+12
+],
+[
+"Chapter XIV · How Candide and Cacambo Were Received by the Jesuits of Paraguay",
+13
+],
+[
+"Chapter XV · How Candide Killed the Brother of His Dear Cunegonde",
+14
+],
+[
+"Chapter XVI · Adventures of the Two Travellers, with Two Girls, Two Monkeys, and the Savages Called Oreillons",
+15
+],
+[
+"Chapter XVII · Arrival of Candide and His Valet at El Dorado, and What They Saw There",
+16
+],
+[
+"Chapter XVIII · What They Saw in the Country of El Dorado",
+17
+],
+[
+"Chapter XIX · What Happened to Them at Surinam and How Candide Got Acquainted with Martin",
+18
+],
+[
+"Chapter XX · What Happened at Sea to Candide and Martin",
+19
+],
+[
+"Chapter XXI · Candide and Martin, Reasoning, Draw Near the Coast of France",
+20
+],
+[
+"Chapter XXII · What Happened in France to Candide and Martin",
+21
+],
+[
+"Chapter XXIII · Candide and Martin Touched Upon the Coast of England, and What They Saw There",
+22
+],
+[
+"Chapter XXIV · Of Paquette and Friar Giroflee",
+23
+],
+[
+"Chapter XXV · The Visit to Lord Pococurante, a Noble Venetian",
+24
+],
+[
+"Chapter XXVI · Of a Supper Which Candide and Martin Took with Six Strangers, and Who They Were.[34]",
+25
+],
+[
+"Chapter XXVII · Candide's Voyage to Constantinople",
+26
+],
+[
+"Chapter XXVIII · What Happened to Candide, Cunegonde, Pangloss, Martin, Etc",
+27
+],
+[
+"Chapter XXIX · How Candide Found Cunegonde and the Old Woman Again",
+28
+],
+[
+"Chapter XXX · The Conclusion",
+29
+]
+]
+},
+{
+"id": "scarlet-letter",
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": "1850",
+"blurb": "In Puritan Boston, Hester Prynne must wear a scarlet A, while the father of her child hides his sin.",
+"shelf": "Novels",
+"chapters": 26,
+"chars": 477393,
+"contents": [
+[
+"The Custom-House",
+0
+],
+[
+"The Prison Door",
+2
+],
+[
+"The Market-Place",
+3
+],
+[
+"The Recognition",
+4
+],
+[
+"The Interview",
+5
+],
+[
+"Hester at Her Needle",
+6
+],
+[
+"Pearl",
+7
+],
+[
+"The Governor’s Hall",
+8
+],
+[
+"The Elf-Child and the Minister",
+9
+],
+[
+"The Leech",
+10
+],
+[
+"The Leech and His Patient",
+11
+],
+[
+"The Interior of a Heart",
+12
+],
+[
+"The Minister’s Vigil",
+13
+],
+[
+"Another View of Hester",
+14
+],
+[
+"Hester and the Physician",
+15
+],
+[
+"Hester and Pearl",
+16
+],
+[
+"A Forest Walk",
+17
+],
+[
+"The Pastor and His Parishioner",
+18
+],
+[
+"A Flood of Sunshine",
+19
+],
+[
+"The Child at the Brookside",
+20
+],
+[
+"The Minister in a Maze",
+21
+],
+[
+"The New England Holiday",
+22
+],
+[
+"The Procession",
+23
+],
+[
+"The Revelation of the Scarlet Letter",
+24
+],
+[
+"Conclusion",
+25
+]
+]
+},
+{
+"id": "heart-of-darkness",
+"title": "Heart of Darkness",
+"author": "Joseph Conrad",
+"year": "1899",
+"blurb": "Marlow travels up the Congo River to find Kurtz, an ivory trader gone mad; a dark look at colonial greed, with that era's racist language.",
+"shelf": "Novels",
+"chapters": 6,
+"chars": 209375
+},
+{
+"id": "crime-and-punishment-1",
+"title": "Crime and Punishment, Parts I–III",
+"author": "Fyodor Dostoevsky",
+"year": "1866",
+"blurb": "A poor student, Raskolnikov, talks himself into murder for a \"higher\" cause, then is torn apart by guilt.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 20,
+"chars": 574624,
+"contents": [
+[
+"Part I, Chapter I",
+0
+],
+[
+"Part I, Chapter II",
+1
+],
+[
+"Part I, Chapter III",
+2
+],
+[
+"Part I, Chapter IV",
+3
+],
+[
+"Part I, Chapter V",
+4
+],
+[
+"Part I, Chapter VI",
+5
+],
+[
+"Part I, Chapter VII",
+6
+],
+[
+"Part II, Chapter I",
+7
+],
+[
+"Part II, Chapter II",
+8
+],
+[
+"Part II, Chapter III",
+9
+],
+[
+"Part II, Chapter IV",
+10
+],
+[
+"Part II, Chapter V",
+11
+],
+[
+"Part II, Chapter VI",
+12
+],
+[
+"Part II, Chapter VII",
+13
+],
+[
+"Part III, Chapter I",
+14
+],
+[
+"Part III, Chapter II",
+15
+],
+[
+"Part III, Chapter III",
+16
+],
+[
+"Part III, Chapter IV",
+17
+],
+[
+"Part III, Chapter V",
+18
+],
+[
+"Part III, Chapter VI",
+19
+]
+]
+},
+{
+"id": "crime-and-punishment-2",
+"title": "Crime and Punishment, Parts IV–VI",
+"author": "Fyodor Dostoevsky",
+"year": "1866",
+"blurb": "The detective Porfiry closes in, Sonia reads him the raising of Lazarus, and Raskolnikov finally confesses.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 20,
+"chars": 546833,
+"contents": [
+[
+"Part IV, Chapter I",
+0
+],
+[
+"Part IV, Chapter II",
+1
+],
+[
+"Part IV, Chapter III",
+2
+],
+[
+"Part IV, Chapter IV",
+3
+],
+[
+"Part IV, Chapter V",
+4
+],
+[
+"Part IV, Chapter VI",
+5
+],
+[
+"Part V, Chapter I",
+6
+],
+[
+"Part V, Chapter II",
+7
+],
+[
+"Part V, Chapter III",
+8
+],
+[
+"Part V, Chapter IV",
+9
+],
+[
+"Part V, Chapter V",
+10
+],
+[
+"Part VI, Chapter I",
+11
+],
+[
+"Part VI, Chapter II",
+12
+],
+[
+"Part VI, Chapter III",
+13
+],
+[
+"Part VI, Chapter IV",
+14
+],
+[
+"Part VI, Chapter V",
+15
+],
+[
+"Part VI, Chapter VI",
+16
+],
+[
+"Part VI, Chapter VII",
+17
+],
+[
+"Part VI, Chapter VIII",
+18
+]
+]
 }
 ]

@@ -329,6 +329,27 @@ def faust_scene(m):
         nxt = next((x for x in ls[i + 1:] if x.strip()), 'x')
         if l.strip() and not re.search(r'[a-z]', nxt) and not nxt.startswith('('): out[i] = ''
     return f'\n{m[1]}\n' + ''.join(x + '\n' for x in out)
+def partch_marks(f, a, b, part=r'PART ([IVX]+)', ch=r'CHAPTER ([IVXL]+)'):
+    """Novels in parts whose chapters restart each part -> {line: "Part I, Chapter III"}."""
+    import os
+    if not os.path.exists(SRC + f): return {}
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    out = {}; pt = ''
+    for n in range(a - 1, min(b, len(L))):
+        s = L[n].strip()
+        m = re.fullmatch(part, s)
+        if m: pt = f"Part {m.group(1)}, "; continue
+        if s == 'EPILOGUE': pt = ''; out[n + 1] = 'Epilogue'; continue
+        m = re.fullmatch(ch, s)
+        if m: out[n + 1] = f"{pt}Chapter {m.group(1)}"
+    return out
+def toc_head(f, a, b):
+    """A heading regex made from the chapter titles in a contents list ("XII. THE MINISTER'S VIGIL")."""
+    import os
+    if not os.path.exists(SRC + f): return r'^$x'
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    ts = [re.sub(r'^\s*[IVXL]+\.\s*', '', l).strip() for l in L[a - 1:b] if l.strip()]
+    return r'^(' + '|'.join(re.escape(t) for t in ts) + r')\s*$'
 def chaucer_tf():
     """Tale headings: the named tale, then its "THE PROLOGUE." and "THE TALE." parts."""
     st = ['']
@@ -388,6 +409,11 @@ play('macbeth', 1533, 'Macbeth', '1606', 'Three witches, a prophecy, and a Scott
 play('othello', 1531, 'Othello', '1604', 'A great general is poisoned with jealousy by the man he trusts most.'),
 play('king-lear', 1532, 'King Lear', '1606', 'An old king divides his kingdom by flattery and loses everything.'),
 play('julius-caesar', 1522, 'Julius Caesar', '1599', "The plot to kill Caesar, Brutus's doubts, and Mark Antony's famous speech."),
+play('merchant-of-venice', 1515, 'The Merchant of Venice', '1596', 'Antonio borrows from the moneylender Shylock with a pound of flesh as the bond, and Portia disguises herself as a lawyer. Its treatment of Shylock as a Jew is part of what readers still argue about.'),
+play('richard-ii', 1512, 'Richard II', '1595', 'A poetic, unwise king is pushed off his throne by his cousin Bolingbroke, starting the Wars of the Roses story.'),
+play('henry-iv-1', 1516, 'Henry IV, Part 1', '1597', 'Prince Hal drinks with Falstaff in the taverns, then must face the rebel Hotspur in battle.'),
+dict(play('henry-iv-2', 1518, 'Henry IV, Part 2', '1598', 'The old king is dying, the rebels rise again, and Hal must decide what to do about Falstaff.'), start=126, first='Induction'),
+play('coriolanus', 1535, 'Coriolanus', '1608', "Rome's greatest soldier despises the common people, and their hatred drives him to join his enemies."),
 # ---- Philosophy
 dict(id='apology', pg=1656, file='1656.txt', title='Apology', author='Plato', year='c. 399 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='Socrates defends his life and his questioning at his trial in Athens.', start=470, first='The Defence of Socrates', cap=25000),
@@ -526,6 +552,44 @@ dict(id='karamazov-2', pg=28054, file='28054.txt', title='The Brothers Karamazov
 dict(id='huck-finn', pg=76, file='76.txt', title='Adventures of Huckleberry Finn', author='Mark Twain', year='1884', shelf='Novels',
      blurb='Huck runs away down the Mississippi on a raft with Jim, a man escaping slavery. Strong period language about race, as Twain wrote it.',
      start=418, head=r'^CHAPTER ([IVXL]+\.|THE LAST)\s*$', tf=lambda t: nice(t.rstrip('.')), stop=r'^THE END\. YOURS TRULY'),
+# ---- Great books, second tier
+dict(id='clouds', pg=2562, file='2562.txt', title='The Clouds', author='Aristophanes', year='423 BC', tr='W. J. Hickie', shelf='Epics & Plays',
+     blurb="A comedy that mocks Socrates as a fraud who teaches sons to cheat their fathers' creditors; Plato says it helped turn Athens against him.", start=71, first='The Clouds'),
+dict(id='tartuffe', pg=2027, file='2027.txt', title='Tartuffe', author='Molière', year='1664', tr='Curtis Hidden Page', shelf='Epics & Plays', verse=True, speakers=True,
+     blurb='A religious fraud worms his way into a rich family, and only the sharp-tongued maid sees through him.', start=128,
+     head=r'^\s*(ACT [IVX]+|SCENE [IVX]+)\s*$', tf=lambda t, st=['']: (st.__setitem__(0, t.split()[1]) or 'Act ' + st[0]) if t.startswith('ACT') else f"Act {st[0]}, Scene {t.split()[1]}"),
+dict(id='candide', pg=19942, file='19942.txt', title='Candide', author='Voltaire', year='1759', tr='anonymous (Modern Library, 1918)', shelf='Novels',
+     blurb='A cheerful young man is told this is "the best of all possible worlds", then meets war, earthquakes, pirates and the Inquisition.', start=313,
+     marks=chapter_marks('19942.txt', 313, 4152, head=r'([IVXL]+)'), stop=r'^FOOTNOTES:'),
+dict(id='praise-of-folly', pg=9371, file='9371.txt', title='The Praise of Folly', author='Desiderius Erasmus', year='1511', tr='John Wilson (1668)', shelf='Religion',
+     blurb='Folly herself gives a speech in her own praise, and along the way mocks kings, monks, scholars and the foolishness of the church.', start=157, first='Folly Speaks', cap=25000, stop=r'^End of Project Gutenberg'),
+dict(id='hume-enquiry', pg=9662, file='9662.txt', title='An Enquiry Concerning Human Understanding', author='David Hume', year='1748', shelf='Philosophy',
+     blurb='Where do our ideas come from, and can we ever know that one thing causes another? The book that woke Kant from his "dogmatic slumber".', start=92,
+     marks=chapter_marks('9662.txt', 92, 5294, head=r'SECTION ([IVXL]+)\.', label='Section'), stop=r'^INDEX\s*$', skip=r'^PART [IVX]+\.$'),
+dict(id='mill-utilitarianism', pg=11224, file='11224.txt', title='Utilitarianism', author='John Stuart Mill', year='1861', shelf='Philosophy',
+     blurb='The case that right actions are the ones that bring the greatest happiness, and why some pleasures are higher than others.', start=76,
+     marks=chapter_marks('11224.txt', 76, 2567, head=r'CHAPTER ([IVX]+)\.'), drop=r'^FOOTNOTES:'),
+dict(id='wollstonecraft', pg=3420, file='3420.txt', title='A Vindication of the Rights of Woman', author='Mary Wollstonecraft', year='1792', shelf='Politics',
+     blurb="An early, fierce argument that women are reasoning beings who deserve the same education as men.", start=464,
+     marks={464: 'Introduction', **chapter_marks('3420.txt', 672, 9149, head=r'CHAPTER (\d+)\.')}),
+dict(id='souls-of-black-folk', pg=408, file='408.txt', fixes={'be not indeed\n\nTHE END': 'be not indeed\nTHE END.'}, title='The Souls of Black Folk', author='W. E. B. Du Bois', year='1903', shelf='History',
+     blurb='Essays on Black life in America after slavery, "double consciousness", and the "problem of the color-line".', start=60,
+     marks={60: 'The Forethought', 6732: 'The Afterthought', **nexttitle_marks('408.txt', 100, 6731, head=r'([IVX]+)\.')}, skip=r'^\[Illustration\]$|^[IVX]+\.$'),
+dict(id='scarlet-letter', pg=33, file='33.txt', title='The Scarlet Letter', author='Nathaniel Hawthorne', year='1850', shelf='Novels',
+     blurb='In Puritan Boston, Hester Prynne must wear a scarlet A, while the father of her child hides his sin.', start=69, head=toc_head('33.txt', 39, 64)),
+dict(id='heart-of-darkness', pg=219, file='219.txt', title='Heart of Darkness', author='Joseph Conrad', year='1899', shelf='Novels',
+     blurb="Marlow travels up the Congo River to find Kurtz, an ivory trader gone mad; a dark look at colonial greed, with that era's racist language.", start=46, marks={46: 'Part I', 1293: 'Part II', 2322: 'Part III'}),
+dict(id='crime-and-punishment-1', pg=2554, file='2554.txt', title='Crime and Punishment, Parts I–III', author='Fyodor Dostoevsky', year='1866', tr='Constance Garnett', shelf='Novels',
+     blurb='A poor student, Raskolnikov, talks himself into murder for a "higher" cause, then is torn apart by guilt.', start=203, marks=partch_marks('2554.txt', 203, 11595), stop=r'^PART IV$', skip=r'^PART [IVX]+$'),
+dict(id='crime-and-punishment-2', pg=2554, file='2554.txt', title='Crime and Punishment, Parts IV–VI', author='Fyodor Dostoevsky', year='1866', tr='Constance Garnett', shelf='Novels',
+     blurb='The detective Porfiry closes in, Sonia reads him the raising of Lazarus, and Raskolnikov finally confesses.', start=11596, marks=partch_marks('2554.txt', 11596, 22400), skip=r'^PART [IVX]+$'),
+dict(id='beyond-good-and-evil', pg=4363, file='4363.txt', title='Beyond Good and Evil', author='Friedrich Nietzsche', year='1886', tr='Helen Zimmern', shelf='Philosophy',
+     blurb="Nietzsche attacks the hidden assumptions of philosophers and of Christian morality, in short numbered aphorisms.", start=79, first='Preface', head=r'^CHAPTER [IVX]+\.', tf=lambda t: re.sub(r'^CHAPTER ([IVX]+)\. (.*)', lambda m: f'Chapter {m[1]} · {nice(m[2])}', t)),
+dict(id='genealogy-of-morals', pg=52319, file='52319.txt', title='The Genealogy of Morals', author='Friedrich Nietzsche', year='1887', tr='Horace B. Samuel', shelf='Philosophy',
+     blurb='Three essays on where our ideas of good and evil, guilt and self-denial came from.', start=91, first='Preface',
+     marks={393: 'First Essay: "Good and Evil," "Good and Bad"', 1446: 'Second Essay: "Guilt," "Bad Conscience," and the Like', 2859: 'Third Essay: What Is the Meaning of Ascetic Ideals?'}, stop=r'^PEOPLES AND COUNTRIES\. Translated'),
+dict(id='sonnets', pg=1041, file='1041.txt', title="Shakespeare's Sonnets", author='William Shakespeare', year='1609', shelf='Epics & Plays', verse=True, poems=True,
+     blurb='154 sonnets on love, beauty, time and death, to a fair youth and a mysterious dark lady.', start=35, head=r'^\s*[IVXLC]+\s*$', tf=lambda t: str(sum({'I':1,'V':5,'X':10,'L':50,'C':100}[c] * (-1 if i + 1 < len(t.strip()) and {'I':1,'V':5,'X':10,'L':50,'C':100}[c] < {'I':1,'V':5,'X':10,'L':50,'C':100}[t.strip()[i + 1]] else 1) for i, c in enumerate(t.strip()))), merge=5000, unit='Sonnets ', keep_sub=True, min=50),
 # ---- Politics & founding texts
 dict(id='wealth-of-nations-1', pg=3300, file='3300.txt', title='The Wealth of Nations, Books I–III', author='Adam Smith', year='1776', shelf='Politics',
      blurb='The founding book of economics: the division of labour, the "invisible hand", prices, wages, rent and capital.', start=222,
