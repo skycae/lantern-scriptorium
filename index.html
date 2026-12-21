@@ -137,6 +137,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .degrees{margin:10px 0 4px;padding:8px 10px 10px;background:linear-gradient(#5b2330,#43182a);border:2px solid #2a0f18;border-top:6px solid #7a5230;border-radius:0 0 10px 10px;clip-path:polygon(0 0,100% 0,100% 100%,92% calc(100% - 8px),84% 100%,76% calc(100% - 8px),68% 100%,60% calc(100% - 8px),52% 100%,44% calc(100% - 8px),36% 100%,28% calc(100% - 8px),20% 100%,12% calc(100% - 8px),4% 100%,0 calc(100% - 8px));padding-bottom:18px}
 .degrees h3{font-family:var(--font-head);font-weight:400;font-size:16px;margin:0 0 2px;text-align:center;color:#f6e2b8}
 .degrees .dsub{font-size:12px;text-align:center;color:#e8c9a0;margin-bottom:6px}
+.arts{margin-top:10px;border-top:1px dashed #a8686f;padding-top:8px}.arts h4{margin:6px 0 4px;font:600 11.5px var(--font-ui);letter-spacing:.12em;text-transform:uppercase;color:#e8c9a0;text-align:center}
+.artrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:6px}.art{background:rgba(0,0,0,.18);border:1px solid #6e2c3c;border-radius:8px;padding:6px;text-align:center;color:#f6e2b8;cursor:pointer;font:inherit}.art .ic{font-size:18px;line-height:1}.art b{display:block;font:600 12px var(--font-ui)}.art small{display:block;font-size:10.5px;color:#e8c9a0}.art .dbar{display:block;width:70%;height:4px;margin:4px auto 0;background:#2a0f18;border-radius:2px;overflow:hidden}.art .dbar i{display:block;height:100%;background:#e8c46a}.art.lv0{opacity:.75}.art.lv3{box-shadow:0 0 0 1px #f1cc6a,0 0 10px rgba(241,204,106,.5)}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px}
 .dbadge{background:none;border:0;padding:2px;color:#f6e2b8;font-size:10.5px;line-height:1.1;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
 .dbadge svg{width:34px;height:40px;image-rendering:pixelated}
@@ -882,6 +884,7 @@ function renderPortrait(){applyOrder();$("#portraitSvg").innerHTML=scholarSVG(S.
 let CATALOG=[];const bookCache={};
 async function loadCatalog(){
   try{const r=await fetch("books/catalog.json");CATALOG=await r.json()}catch(e){CATALOG=[]}
+  for(const b of CATALOG){const a=artsOf(b.id);if(a.length){b.tags=[...(b.tags||[])];for(const g of new Set(a.map(x=>ARTS[x].group)))if(!b.tags.includes(g))b.tags.push(g)}}
   const ups=await idbAll();for(const u of ups)if(!CATALOG.find(c=>c.id===u.id))CATALOG.push({id:u.id,title:u.title,author:u.author||"Your upload",year:"",blurb:"A text you added to your own shelf. It stays in this browser only.",chapters:u.chapters.length,chars:u.chapters.reduce((a,c)=>a+c.paras.join("").length,0),upload:true});
 }
 async function getBook(id){
@@ -1095,6 +1098,27 @@ function degreeSVG(tier,subject){const c=tier?DEG_TIERS[tier-1].c:"#8a7a62",O="#
   // tier ribbon stars
   for(let i=0;i<tier;i++)R(4+i*4,16,3,2,["#c08a52","#d7dbe6","#f1cc6a"][i]);
   return `<svg viewBox="0 0 17 18" shape-rendering="crispEdges" aria-hidden="true">${px.join("")}</svg>`}
+/* ===== the seven liberal arts: trivium and quadrivium. Each art gathers books that practised it; reading them earns its levels ===== */
+const ARTS={
+ grammar:{group:"Trivium",ic:"📖",n:"Grammar",d:"Reading and understanding the great poets and authors, the first step of a medieval education.",books:["aeneid","iliad","odyssey","metamorphoses","beowulf","roland","paradise-lost","inferno","sophocles","quintilian"]},
+ logic:{group:"Trivium",ic:"⚖",n:"Logic",d:"Dialectic: reasoning, defining terms and testing arguments by question and answer.",books:["republic","gorgias","symposium","apology","ethics","politics","lucretius","leviathan","on-liberty","poetics","enchiridion"]},
+ rhetoric:{group:"Trivium",ic:"🗣",n:"Rhetoric",d:"The art of persuasive speech, from Cicero and Demosthenes to Quintilian.",books:["cicero-orator","cicero-duties","demosthenes-1","demosthenes-2","quintilian","tacitus-oratory","gorgias","julius-caesar","common-sense","federalist","rights-of-man","burke"]},
+ arithmetic:{group:"Quadrivium",ic:"🔢",n:"Arithmetic",d:"Number in itself. Plato's guardians begin their higher studies with it in Republic VII.",books:["republic"]},
+ geometry:{group:"Quadrivium",ic:"📐",n:"Geometry",d:"Number in space. 'Let no one ignorant of geometry enter', said the sign attributed to Plato's Academy.",books:["republic","new-atlantis"]},
+ music:{group:"Quadrivium",ic:"🎵",n:"Music",d:"Number in time: harmony and proportion, as Boethius and Plato taught it.",books:["republic","boethius"]},
+ astronomy:{group:"Quadrivium",ic:"✶",n:"Astronomy",d:"Number in motion: the heavens and their order.",books:["lucretius","paradise-lost","inferno","boethius","new-atlantis"]}};
+const ART_LV=[3,10,25],ART_TITLE=["Novice","Adept","Master"];
+function artsOf(id){return Object.keys(ARTS).filter(k=>ARTS[k].books.includes(id))}
+function artStats(){const st={};for(const k in ARTS){let parts=0;for(const id of ARTS[k].books)parts+=Object.keys(S.progress?.[id]?.done||{}).length;const lv=ART_LV.filter(n=>parts>=n).length;st[k]={parts,lv,next:ART_LV[lv]}}return st}
+function renderArts(box,loadedNow){const st=artStats();S.arts=S.arts||{};const wrap=el("div",{class:"arts"});
+  for(const grp of ["Trivium","Quadrivium"]){wrap.append(el("h4",{text:grp==="Trivium"?"Trivium · the arts of words":"Quadrivium · the arts of number"}));const row=el("div",{class:"artrow"});
+    for(const k in ARTS){if(ARTS[k].group!==grp)continue;const a=ARTS[k],x=st[k];
+      if(x.lv>(S.arts[k]||0)){if(loadedNow){const lv=x.lv;setTimeout(()=>{chime();toast("✦ "+ART_TITLE[lv-1]+" of "+a.n+"!",true);gainInk(25*lv,ART_TITLE[lv-1]+" of "+a.n)},1200)}S.arts[k]=x.lv}
+      const pc=x.next?Math.min(100,Math.round(x.parts/x.next*100)):100;
+      row.append(el("button",{class:"art lv"+x.lv,title:a.d,onclick:()=>{const titles=a.books.map(id=>CATALOG.find(c=>c.id===id)?.title).filter(Boolean);modal(a.n+" · "+a.group,el("div",{},el("p",{text:a.d}),el("p",{class:"small",style:"color:var(--ink-soft)",text:x.next?`${x.parts} of ${x.next} parts read toward ${ART_TITLE[x.lv]} of ${a.n}.`:`You are a Master of ${a.n}.`}),el("h3",{class:"sec",text:"Books for this art"}),el("p",{text:titles.join(" · ")||"The curator is still looking for books for this art."}),a.group==="Quadrivium"?el("p",{class:"small",style:"color:var(--ink-soft)",text:"More books for the arts of number (Euclid, Boethius on music, Ptolemy) are on the curator's wish list."}):""))}},
+        el("div",{class:"ic",text:a.ic}),el("b",{text:a.n}),el("small",{text:x.lv?ART_TITLE[x.lv-1]:"—"}),el("span",{class:"dbar"},el("i",{style:`width:${pc}%`}))))}
+    wrap.append(row)}
+  box.append(wrap)}
 function renderDegrees(){
   const box=$("#degrees");if(!box)return;const st=degreeStats();S.degrees=S.degrees||{};let total=0,newly=[];
   for(const k in st){total+=st[k].tier;const was=S.degrees[k]||0;if(st[k].tier>was){if(loaded)newly.push([k,st[k].tier]);S.degrees[k]=st[k].tier}}
@@ -1104,7 +1128,7 @@ function renderDegrees(){
   for(const k of Object.keys(st).sort()){const x=st[k],t=x.tier,isNew=newly.some(n=>n[0]===k);
     const b=el("button",{class:"dbadge"+(t?"":" locked")+(isNew?" new":""),title:k,onclick:()=>{const n=x.next;toast(n?`${k}: ${Math.min(x.parts,n.parts)}/${n.parts} parts read, ${Math.min(x.quiz,n.quiz)}/${n.quiz} quizzes passed toward ${n.name}`:`${k}: Doctor! The highest degree.`)}});
     b.innerHTML=degreeSVG(t,k);b.append(el("span",{text:k.replace(" & Rhetoric","").replace("Epics & Plays","Epics")}),el("span",{style:"opacity:.8",text:t?DEG_TIERS[t-1].k:"—"}),el("span",{class:"dbar"},el("i",{style:`width:${Math.round(x.pct*100)}%`})));grid.append(b)}
-  box.append(grid);
+  box.append(grid);renderArts(box,loaded);
   if(newly.length){const [k,t]=newly[0],d=DEG_TIERS[t-1];const sum=newly.reduce((a,[,tt])=>a+DEG_TIERS.slice(0,tt).reduce((x,y)=>x+y.ink,0),0);setTimeout(()=>{chime();gainInk(sum,"degree"+(newly.length>1?"s":"")+": "+newly.map(n=>DEG_TIERS[n[1]-1].k+" "+n[0]).join(", "));toast("🎓 "+d.name+" in "+k+"!",true);say(`<b>${famName()}:</b> A ${esc(d.name)} in ${esc(k)}! The masters have granted you your degree.`);save()},80)}
 }
 /* the living desk: candle light, the cat, steam, and keepsakes earned from degrees */
