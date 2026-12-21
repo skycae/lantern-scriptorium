@@ -210,6 +210,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tabs{display:flex;gap:2px;padding:8px 10px 0;border-bottom:1px solid var(--vellum-edge)}
 .tab{background:transparent;border:0;border-bottom:3px solid transparent;padding:6px 10px;font-family:var(--font-head);font-size:17px;color:var(--ink-soft)}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--rubric)}
+.duebadge{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:9px;background:var(--rubric);color:#fff;font:600 11.5px/18px var(--font-ui);vertical-align:2px}
+.mem{display:grid;gap:12px}.mem .bar{height:8px;border-radius:4px;background:var(--vellum-edge);overflow:hidden}.mem .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));transition:width .5s}
+.mcard{border:1px solid var(--vellum-edge);border-radius:10px;padding:16px;background:color-mix(in srgb,var(--paper) 70%,transparent);min-height:150px;display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 14px var(--shadow)}
+.mcard.glow{box-shadow:0 0 0 2px var(--gold-hi),0 0 24px color-mix(in srgb,var(--gold-hi) 55%,transparent)}
+.mcard .front{font-family:var(--font-read);font-size:19px;line-height:1.45}.mcard .meta{font-size:12.5px;color:var(--ink-soft)}.mcard .back{font-family:var(--font-read);font-size:16.5px;border-top:1px dashed var(--vellum-edge);padding-top:10px}
+.mboxes{display:flex;gap:4px;align-items:center;font-size:12px;color:var(--ink-soft)}.mboxes i{width:12px;height:12px;border-radius:3px;background:var(--vellum-edge)}.mboxes i.on{background:var(--gold-hi)}
 .tabpanel{flex:1;min-height:0;overflow-y:auto;padding:12px 14px 20px}
 .lined{background-image:repeating-linear-gradient(180deg,transparent 0 27px,var(--paper-line) 27px 28px);background-attachment:local}
 textarea,input[type=text],input[type=number],select{font:inherit;color:var(--ink)}
@@ -579,6 +585,7 @@ h3.sec:first-child{margin-top:0}
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" id="tabNotes" aria-selected="true" data-tab="notes">Notes</button>
         <button class="tab" role="tab" id="tabQuests" aria-selected="false" data-tab="quests">Quests</button>
+        <button class="tab" role="tab" id="tabMemory" aria-selected="false" data-tab="memory">Memory<span class="duebadge" id="memDue" hidden></span></button>
         <button class="tab" role="tab" id="tabLedger" aria-selected="false" data-tab="ledger">Ledger</button>
       </div>
       <div class="tabpanel lined" id="panelNotes" role="tabpanel">
@@ -614,6 +621,7 @@ h3.sec:first-child{margin-top:0}
           <button class="btn primary" type="submit">Add quest</button>
         </form>
       </div>
+      <div class="tabpanel" id="panelMemory" role="tabpanel" hidden></div>
       <div class="tabpanel" id="panelLedger" role="tabpanel" hidden></div>
     </section>
   </main>
@@ -1195,7 +1203,36 @@ $("#noteSave").addEventListener("click",()=>{
   day().notes++;gainInk(3,"note written");renderNotes();renderQuests();
 });
 $("#noteFilter").addEventListener("change",renderNotes);
-function renderNotes(){
+/* ===== memory cards: a gentle daily review (Leitner boxes) made from your notebook quotes and missed quiz questions ===== */
+const MEM_GAPS=[0,1,2,4,8,16,32],MEM_TOP=6,MEM_DAILY=5;
+function addDays(n){const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function memSync(){S.cards=S.cards||{};for(const n of S.notes||[])if(n.quote&&!S.cards[n.id])S.cards[n.id]={type:"n",box:0,due:today()};for(const id in S.cards)if(S.cards[id].type==="n"&&!(S.notes||[]).some(n=>n.id===id))delete S.cards[id]}
+function memDue(){memSync();return Object.entries(S.cards).filter(([,c])=>c.due<=today()&&c.box<MEM_TOP+1).sort((a,b)=>a[1].box-b[1].box||(a[1].due<b[1].due?-1:1))}
+function memBadge(){const st=S.memDay?.d===today()?S.memDay.n:0;const n=Math.max(0,Math.min(MEM_DAILY-st,memDue().length));const b=$("#memDue");if(b){b.hidden=!n;b.textContent=n}}
+function memAddMissed(missed,book,chTitle){S.cards=S.cards||{};let n=0;for(const m of missed){const id="q-"+book.id+"-"+m.q.slice(0,60);if(S.cards[id])continue;S.cards[id]={type:"q",box:1,due:addDays(1),q:m.q,choices:m.choices,answer:m.answer,explain:m.explain||"",book:book.id,bookTitle:book.title,chTitle};n++}if(n)toast(n+" memory card"+(n>1?"s":"")+" made from missed questions");memBadge()}
+function renderMemory(){const box=$("#panelMemory");if(!box)return;box.textContent="";
+  S.memDay=S.memDay?.d===today()?S.memDay:{d:today(),n:0,ok:0};S.memStreak=S.memStreak||{last:"",n:0};
+  const due=memDue(),left=Math.max(0,MEM_DAILY-S.memDay.n),total=Object.keys(S.cards).length,glowing=Object.values(S.cards).filter(c=>c.box>=MEM_TOP).length;
+  const wrap=el("div",{class:"mem"});box.append(wrap);
+  wrap.append(el("div",{},el("div",{style:"display:flex;justify-content:space-between;font-size:13px;color:var(--ink-soft);margin-bottom:4px"},el("span",{text:`Today's review: ${S.memDay.n} / ${MEM_DAILY}`}),el("span",{text:S.memStreak.n?`🔥 ${S.memStreak.n}-day remembering streak`:"Finish a review to start a streak"})),el("div",{class:"bar"},el("i",{style:`width:${Math.min(100,S.memDay.n/MEM_DAILY*100)}%`}))));
+  if(!total){wrap.append(el("p",{class:"small",style:"color:var(--ink-soft)",text:"Memory cards grow from your reading. Copy a passage into your notebook, or miss a quiz question, and a card appears here for a quick daily review."}));memBadge();return}
+  if(!left||!due.length){wrap.append(el("div",{class:"mcard",style:"align-items:center;justify-content:center;text-align:center"},el("div",{class:"front",text:!left?"All done for today ✦":"No cards due right now."}),el("div",{class:"meta",text:`${total} card${total>1?"s":""} in your deck · ${glowing} glowing in long-term memory. Come back tomorrow for the next few.`})));
+    if(left&&due.length===0&&S.memDay.n===0){}memBadge();return}
+  const [id,c]=due[0];const card=el("div",{class:"mcard"+(c.box>=MEM_TOP-1?" glow":"")});wrap.append(card);
+  const boxes=el("div",{class:"mboxes"},el("span",{text:"Memory: "}));for(let k=1;k<=MEM_TOP;k++)boxes.append(el("i",{class:k<=c.box?"on":""}));
+  const grade=ok=>{const was=c.box;c.box=ok?Math.min(MEM_TOP,c.box+1):Math.max(1,c.box-1);c.due=addDays(ok?MEM_GAPS[c.box]:1);S.memDay.n++;if(ok)S.memDay.ok++;
+    let ink=ok?2:1;if(ok&&c.box===MEM_TOP&&was<MEM_TOP){ink+=5;chime();toast("✨ This card now glows: it's in your long-term memory!",true)}
+    if(S.memDay.n>=MEM_DAILY||!memDue().length){ink+=5;if(S.memStreak.last!==today()){S.memStreak.n=S.memStreak.last===addDays(-1)||S.memStreak.last===addDays(-2)?S.memStreak.n+1:1;S.memStreak.last=today()}chime();say(`<b>${famName()}:</b> Review done! ${S.memDay.ok} remembered. Those ideas are settling in like ink into vellum.`)}
+    gainInk(ink,ok?"remembered":"practised");save();renderMemory()};
+  if(c.type==="q"){card.append(el("div",{class:"meta",text:(c.bookTitle||"")+(c.chTitle?" · "+c.chTitle:"")}),el("div",{class:"front",text:c.q}),boxes);
+    const ch=el("div",{style:"display:grid;gap:6px"});c.choices.forEach((t,k)=>ch.append(el("button",{class:"choice",text:t,onclick:()=>{ch.querySelectorAll("button").forEach((x,j)=>{x.disabled=true;if(j===c.answer)x.classList.add("right");else if(j===k)x.classList.add("wrong")});
+      if(c.explain)card.append(el("div",{class:"back",text:c.explain}));card.append(el("div",{class:"qfoot"},el("span"),el("button",{class:"btn primary",text:"Next card",onclick:()=>grade(k===c.answer)})))}})));card.append(ch)}
+  else{const n=(S.notes||[]).find(x=>x.id===id);if(!n){delete S.cards[id];renderMemory();return}
+    card.append(el("div",{class:"meta",text:"Which book is this from, and what was happening?"}),el("div",{class:"front",text:"“"+n.quote.slice(0,400)+(n.quote.length>400?"…":"")+"”"}),boxes);
+    const show=el("button",{class:"btn primary",text:"Show answer",onclick:()=>{show.remove();card.append(el("div",{class:"back"},el("b",{text:(n.bookTitle||"")+(n.chTitle?" · "+n.chTitle:"")}),n.text?el("div",{style:"margin-top:4px;white-space:pre-wrap",text:n.text}):null),
+      el("div",{class:"qfoot"},el("button",{class:"btn",text:"Not yet",onclick:()=>grade(false)}),el("button",{class:"btn gold",text:"I remembered ✦",onclick:()=>grade(true)})))}});card.append(show)}
+  memBadge()}
+function renderNotes(){memBadge();
   const box=$("#notesList");box.textContent="";const all=$("#noteFilter").value==="all";
   const list=S.notes.filter(n=>all||n.book===BOOK?.id);
   if(!list.length){box.append(el("div",{class:"empty",text:all?"Your notebook is empty. Select a passage in the book to copy it here, or write a thought above.":"No notes for this book yet. Select a passage to copy it here, or write a thought above."}));return}
@@ -1281,7 +1318,7 @@ function renderLedger(){
 function renderLedgerIfOpen(){if(!$("#panelLedger").hidden)renderLedger()}
 
 /* ================= tabs & views ================= */
-function setTab(t){document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));$("#panelNotes").hidden=t!=="notes";$("#panelQuests").hidden=t!=="quests";$("#panelLedger").hidden=t!=="ledger";if(t==="ledger")renderLedger();if(t==="quests")renderQuests()}
+function setTab(t){document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));$("#panelNotes").hidden=t!=="notes";$("#panelQuests").hidden=t!=="quests";$("#panelLedger").hidden=t!=="ledger";$("#panelMemory").hidden=t!=="memory";if(t==="memory")renderMemory();if(t==="ledger")renderLedger();if(t==="quests")renderQuests()}
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
 function setView(v,fromHist){if(!fromHist&&$("#desk").dataset.view!==v)try{history.pushState({v},"")}catch{}$("#desk").dataset.view=v;$("#app").dataset.view=v;document.querySelectorAll(".mobtabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.view===v)))}
 document.querySelectorAll(".mobtabs button").forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
@@ -1426,7 +1463,7 @@ function runQuiz(body,quiz,upto,chTitle){
       body.append(el("div",{class:"scorebig",text:score+" / "+total}),el("p",{class:"intro",style:"text-align:center",text:pass?(score===total?"Flawless! "+S.familiar.name+" is delighted.":"Well read. "+S.familiar.name+" approves."):"A good start. Reread the passage and try again."}));
       const earned=score*10+(pass?10:0);
       S.stats.quizzes.push({book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle,score,total,ts:Date.now()});
-      if(pass){day().quizzes++;const p=prog(BOOK.id);p.quizFrom=p.quizFrom||{};p.quizFrom[CH]=upto}
+      if(missed.length)memAddMissed(missed,BOOK,chTitle);if(pass){day().quizzes++;const p=prog(BOOK.id);p.quizFrom=p.quizFrom||{};p.quizFrom[CH]=upto}
       gainInk(earned,"quiz "+score+"/"+total);renderQuests();
       const row=el("div",{class:"qfoot"});
       if(missed.length)row.append(el("button",{class:"btn",text:"Copy missed questions to notes",onclick:e=>{for(const m of missed)S.notes.unshift({id:uid(),book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle,quote:m.quote,text:"Q: "+m.q+"\nA: "+m.choices[m.answer]+(m.explain?"\n"+m.explain:""),ts:Date.now()});renderNotes();save();e.target.disabled=true;e.target.textContent="Copied"}}));else row.append(el("span"));
