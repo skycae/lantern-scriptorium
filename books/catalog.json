@@ -1946,8 +1946,54 @@
 "blurb": "Queen Phaedra is consumed by a forbidden love for her stepson Hippolytus, France's greatest tragedy.",
 "translator": "Robert Bruce Boswell",
 "shelf": "Epics & Plays",
-"chapters": 5,
-"chars": 73922
+"chapters": 24,
+"chars": 73513,
+"contents": [
+[
+"Act I, Scene III",
+2
+],
+[
+"Act II, Scene II",
+6
+],
+[
+"Act II, Scene III",
+7
+],
+[
+"Act II, Scene IV",
+8
+],
+[
+"Act II, Scene VI",
+10
+],
+[
+"Act III, Scene III",
+12
+],
+[
+"Act III, Scene IV",
+13
+],
+[
+"Act IV, Scene IV",
+15
+],
+[
+"Act IV, Scene VI",
+17
+],
+[
+"Act V, Scene III",
+19
+],
+[
+"Act V, Scene VII",
+23
+]
+]
 },
 {
 "id": "republic",

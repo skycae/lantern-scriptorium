@@ -330,7 +330,7 @@ dict(id='euripides', speakers=True, pg=15081, file='15081.txt', title='Medea, Hi
      start=6175, first='Medea', marks={7536: None, 7750: 'Hippolytus', 9217: None, 10896: 'The Bacchae'}, stop=r'^NOTES ON THE BACCH', cap=45000,
      skip=r'^Persons Represented|^The Argument|^PERSONS REPRESENTED|^(?:[A-Z][A-Z ]+\. ){3,}|^THE ARGUMENT|^(MEDEA|HIPPOLYTUS|THE BACCHÆ)\.$|^\*[ *]+$|^[A-Z][^\n]*\n(?:[A-Z][A-Z .,Æ]+\n){3,}'),
 dict(id='phaedra', speakers=True, pg=1977, file='1977.txt', title='Phaedra', author='Jean Racine', year='1677', tr='Robert Bruce Boswell', shelf='Epics & Plays', verse=True,
-     blurb="Queen Phaedra is consumed by a forbidden love for her stepson Hippolytus, France's greatest tragedy.", start=117, head=r'^(ACT [IVX]+|SCENE [IVX]+)\s*$', tf=shk_tf(), subs=[(r'(?m)^ {10}', ''), (r'(?m)^SCENE ([IVX]+)\s*$', r'SCENE \1.')]),
+     blurb="Queen Phaedra is consumed by a forbidden love for her stepson Hippolytus, France's greatest tragedy.", start=117, head=r'^(ACT [IVX]+|SCENE [IVX]+\.?)\s*$', tf=shk_tf(), subs=[(r'(?m)^ {10}', ''), (r'(?m)^SCENE ([IVX]+)\s*$', r'SCENE \1.')]),
 dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='J. Lesslie Hall', shelf='Epics & Plays', verse=True,
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
