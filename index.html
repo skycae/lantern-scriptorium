@@ -122,6 +122,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .portrait .nm{font-family:var(--font-head);font-size:18px;margin-top:2px}
 .portrait .ord{font-size:12.5px;color:var(--ink-soft)}
 .portrait button{margin-top:8px}
+.streakcard{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--vellum);border:1px solid var(--vellum-edge);border-radius:10px;padding:10px 12px;margin-top:12px;box-shadow:0 4px 14px var(--shadow)}
+.streakcard .flame{width:34px;height:42px;image-rendering:pixelated}.streakcard .flame.lit{animation:flick 1.4s ease-in-out infinite;transform-origin:50% 100%;filter:drop-shadow(0 0 6px #f2a441)}.streakcard .flame.out{filter:grayscale(1);opacity:.5}
+.streakcard b{font-family:var(--font-head);font-weight:400;font-size:18px;display:block}.streakcard .wk{display:flex;gap:5px;margin-top:4px}.streakcard .wk span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:10.5px;background:var(--vellum-edge);color:var(--ink-soft)}.streakcard .wk span.on{background:linear-gradient(180deg,#f6c04a,#e8902a);color:#2a1d08}.streakcard .wk span.fz{background:#9cc3d8;color:#18303c}.streakcard .wk span.today{outline:2px solid var(--gold-hi);outline-offset:1px}
+.streakcard .fz{font-size:12.5px;color:var(--ink-soft)}
+.chest{background:none;border:0;padding:0;cursor:pointer;position:relative}.chest svg{width:46px;height:40px;image-rendering:pixelated;display:block}.chest.ready svg{animation:sprBob 1s steps(2) infinite;filter:drop-shadow(0 0 8px #f2b541)}.chest.locked{opacity:.55}.chest small{display:block;font-size:10.5px;color:var(--ink-soft);text-align:center}
+.chestpop{text-align:center}.chestpop svg{width:120px;height:104px;image-rendering:pixelated;animation:chestOpen .6s ease-out}.chestpop .prize{font-family:var(--font-display);font-size:30px;color:var(--gold-hi);margin:8px 0 2px;animation:mottoIn .8s .3s both}
+@keyframes chestOpen{0%{transform:scale(.6) rotate(-6deg)}60%{transform:scale(1.12) rotate(3deg)}100%{transform:scale(1)}}
 .portrait .motto{display:block;margin:8px auto 0;max-width:280px;background:none;border:0;padding:4px 8px;font-family:var(--font-read);font-style:italic;font-size:15.5px;line-height:1.35;color:var(--ink);cursor:pointer;border-radius:6px;animation:mottoIn .8s ease}.portrait .motto small{display:block;font-style:normal;font-family:var(--font-ui);font-size:11.5px;color:var(--ink-soft);margin-top:2px}.portrait .motto.empty{color:var(--ink-faint);font-size:13.5px;border:1px dashed var(--vellum-edge)}
 @keyframes mottoIn{from{opacity:0;transform:translateY(4px)}}
 .mottolist{display:grid;gap:6px;max-height:44vh;overflow:auto}.mottolist button{text-align:left;background:none;border:1px solid var(--vellum-edge);border-radius:8px;padding:8px 10px;font-family:var(--font-read);font-style:italic;font-size:15px;color:inherit;cursor:pointer}.mottolist button[aria-pressed="true"]{border-color:var(--gold-hi);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold-hi) 40%,transparent)}.mottolist small{display:block;font-style:normal;font-family:var(--font-ui);font-size:11.5px;color:var(--ink-soft)}
@@ -545,6 +552,7 @@ h3.sec:first-child{margin-top:0}
         <button class="btn" id="pDress" type="button">Change my look</button>
         <button class="btn" id="pBackup" type="button" title="Keep a copy of your progress, or move it to another device">Back up my progress</button>
       </div>
+      <section class="streakcard" id="streakCard" aria-label="Your streak"></section>
       <div class="familiar-spot">
         <div class="bubble" id="bubble" aria-live="polite"></div>
         <button class="familiar" id="familiarBtn" title="Pet your familiar"><span id="famSvg"></span></button>
@@ -1189,7 +1197,7 @@ $("#fontDown").addEventListener("click",()=>setSize(-1));$("#fontUp").addEventLi
 let lastActive=0,scrollT;
 $("#pages").addEventListener("scroll",()=>{lastActive=Date.now();clearTimeout(scrollT);scrollT=setTimeout(()=>{const pages=$("#pages");const ps=$("#leaf").querySelectorAll("p[data-i]");const y=pages.scrollTop+pages.offsetTop+30;let top=0;for(const n of ps){if(n.offsetTop>y)break;top=+n.dataset.i}if(BOOK){prog(BOOK.id).top=top;save()}},300)},{passive:true});
 ["keydown","pointerdown","pointermove"].forEach(ev=>document.addEventListener(ev,()=>{lastActive=Date.now()},{passive:true}));
-setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;checkGoal();renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
+setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;checkGoal();streakTick();renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
 
 /* selection toolbar */
 let selText="";
@@ -1210,6 +1218,41 @@ $("#noteSave").addEventListener("click",()=>{
   day().notes++;gainInk(3,"note written");renderNotes();renderQuests();
 });
 $("#noteFilter").addEventListener("change",renderNotes);
+/* ===== streak flame with freeze days, and a daily surprise chest ===== */
+const STREAK_MAX_FREEZE=2;
+function dkey(dt){return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")}
+function studied(k){const d=S.stats.days[k];return !!d&&((d.min||0)>0||(d.chars||0)>2000)}
+function streakInfo(){S.frozen=S.frozen||{};let n=0;const dt=new Date();if(!studied(dkey(dt)))dt.setDate(dt.getDate()-1);
+  for(;;){const k=dkey(dt);if(studied(k))n++;else if(!S.frozen[k])break;dt.setDate(dt.getDate()-1)}return n}
+function streakCheck(){S.frozen=S.frozen||{};if(S.freezes==null)S.freezes=1;if(S.streakChecked===today())return;S.streakChecked=today();
+  // a missed day (yesterday or the day before) is covered by a freeze if the streak was alive before it
+  for(const back of [2,1]){const dt=new Date();dt.setDate(dt.getDate()-back);const k=dkey(dt);if(studied(k)||S.frozen[k])continue;const prev=new Date(dt);prev.setDate(prev.getDate()-1);
+    if((studied(dkey(prev))||S.frozen[dkey(prev)])&&S.freezes>0){S.freezes--;S.frozen[k]=1;setTimeout(()=>toast("❄ A freeze day kept your streak safe while you were away."),1500)}}
+  save()}
+function streakTick(){const n=streakInfo();S.freezeAt=S.freezeAt||0;if(n>=7&&n%7===0&&S.freezeAt!==n&&studied(today())){S.freezeAt=n;if((S.freezes||0)<STREAK_MAX_FREEZE){S.freezes=(S.freezes||0)+1;toast("🔥 "+n+"-day streak! You earned a freeze day ❄",true);chime()}}
+  if(S.chestDay!==today()&&(day().min||0)>=1&&!S.chestNoted){S.chestNoted=today();toast("🎁 Your daily surprise is ready on the Desk!")}renderStreak()}
+function flameSVG(lit){const O="#2a160c",Y="#ffe9a0",A="#f6c04a",R="#e8902a",D="#b5531c";const px=[];const R_=(x,y,w,h,f)=>px.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`);
+  R_(4,0,1,1,O);R_(3,1,1,2,O);R_(5,1,1,1,O);R_(6,2,1,2,O);R_(2,3,1,3,O);R_(7,4,1,4,O);R_(1,6,1,3,O);R_(2,9,1,1,O);R_(6,8,1,2,O);R_(3,10,4,1,O);
+  R_(4,1,1,2,D);R_(3,3,3,3,R);R_(5,2,1,1,R);R_(2,6,5,3,R);R_(3,9,3,1,D);R_(4,4,2,4,A);R_(3,7,1,2,A);R_(4,6,1,3,Y);R_(5,8,1,1,Y);
+  return `<svg class="flame ${lit?"lit":"out"}" viewBox="0 0 9 11" shape-rendering="crispEdges" aria-hidden="true">${px.join("")}</svg>`}
+function chestSVG(open){const O="#1a120c",W="#8a5a2e",w="#b07a40",G="#f1cc6a",g="#c99a36";const px=[];const R_=(x,y,w_,h,f)=>px.push(`<rect x="${x}" y="${y}" width="${w_}" height="${h}" fill="${f}"/>`);
+  if(open){R_(1,0,12,1,O);R_(1,1,1,4,O);R_(12,1,1,4,O);R_(2,1,10,3,w);R_(2,4,10,1,W);R_(3,5,8,2,G);R_(5,4,1,1,"#fff6");R_(9,5,1,1,"#fff8")}
+  else{R_(2,2,10,1,O);R_(1,3,1,3,O);R_(12,3,1,3,O);R_(2,3,10,3,w);R_(2,5,10,1,W)}
+  R_(1,6,12,1,O);R_(0,7,1,5,O);R_(13,7,1,5,O);R_(1,12,12,1,O);R_(1,7,12,5,W);R_(1,7,12,1,w);R_(6,6,2,4,g);R_(6,7,2,2,G);R_(1,9,12,1,g);
+  return `<svg viewBox="0 0 14 13" shape-rendering="crispEdges" aria-hidden="true">${px.join("")}</svg>`}
+function renderStreak(){const box=$("#streakCard");if(!box)return;const n=streakInfo(),lit=studied(today());box.textContent="";
+  const f=el("div");f.innerHTML=flameSVG(n>0);box.append(f);
+  const mid=el("div",{},el("b",{text:n?`${n}-day streak`:"Start a streak today"}));const wk=el("div",{class:"wk"});
+  for(let i=6;i>=0;i--){const dt=new Date();dt.setDate(dt.getDate()-i);const k=dkey(dt);wk.append(el("span",{class:(studied(k)?"on":S.frozen?.[k]?"fz":"")+(i===0?" today":""),title:k,text:S.frozen?.[k]&&!studied(k)?"❄":"SMTWTFS"[dt.getDay()]}))}
+  mid.append(wk,el("div",{class:"fz",text:`❄ ${S.freezes||0} freeze day${(S.freezes||0)===1?"":"s"} saved · ${lit?"today counts ✦":"read a minute to keep it going"}`}));box.append(mid);
+  const opened=S.chestDay===today(),ready=!opened&&(day().min||0)>=1;
+  const c=el("button",{class:"chest"+(ready?" ready":opened?"":" locked"),title:ready?"Open your daily surprise":opened?"Come back tomorrow for another surprise":"Read for a minute to unlock today's surprise",onclick:openChest});c.innerHTML=chestSVG(opened);c.append(el("small",{text:ready?"Open!":opened?"Opened":"1 min"}));box.append(c)}
+function openChest(){if(S.chestDay===today()){toast("You've opened today's surprise. Another waits tomorrow.");return}if((day().min||0)<1){toast("Read for one minute to unlock today's surprise.");return}
+  S.chestDay=today();const r=Math.random();let prize,ink;const n=streakInfo();
+  if(r<.06){ink=60;prize="A golden folio! +60 ink"}else if(r<.16&&(S.freezes||0)<STREAK_MAX_FREEZE){S.freezes=(S.freezes||0)+1;ink=5;prize="A freeze day ❄ + 5 ink"}else{ink=8+Math.floor(Math.random()*13)+Math.min(10,n);prize="+"+ink+" ink"}
+  const d=el("div",{class:"chestpop"});d.innerHTML=chestSVG(true);d.append(el("div",{class:"prize",text:prize}),el("p",{class:"small",style:"color:var(--ink-soft)",text:n>1?`Your ${n}-day streak adds a little extra. See you tomorrow!`:"Come back tomorrow for another surprise."}));
+  modal("Daily surprise",d);chime();gainInk(ink,"daily surprise");renderStreak();save()}
+function renderNotes(){renderMotto();memBadge();
 /* ===== motto: a favourite line shown under your scholar on the Desk ===== */
 function mottoPick(){S.motto=S.motto||{};const qs=(S.notes||[]).filter(n=>n.quote&&n.quote.length<=220);
   if(S.motto.rotate&&qs.length){const n=qs[Math.floor(Date.now()/36e5/6)%qs.length];return {t:n.quote,by:n.bookTitle}}
@@ -1224,7 +1267,6 @@ function openMotto(){S.motto=S.motto||{};const qs=(S.notes||[]).filter(n=>n.quot
   modal("Your motto",el("div",{style:"display:grid;gap:10px"},el("p",{class:"small",style:"margin:0;color:var(--ink-soft)",text:"A line to live by, shown under your scholar. Pick one of your notebook quotes or write your own."}),list,own,
     el("div",{class:"qfoot"},el("button",{class:"btn",text:"Clear",onclick:()=>{S.motto={};save();renderMotto();closeModal()}}),el("button",{class:"btn primary",text:"Use my words",onclick:()=>{const t=own.value.trim();if(!t)return;S.motto={t:t.slice(0,200)};save();renderMotto();closeModal();toast("Motto chosen ✦")}})),rot))}
 $("#pMotto").addEventListener("click",openMotto);
-function renderNotes(){renderMotto();memBadge();
 /* ===== scholar's notes: short study guides written by the team's scholars (books/guides/<id>.json) ===== */
 const GUIDES=["republic","prince","boethius","meditations","apology","iliad","frankenstein","beowulf"];
 async function openGuide(){if(!BOOK)return;let g;try{g=await (await fetch("books/guides/"+BOOK.id+".json")).json()}catch{toast("The notes are on a shelf we can't reach right now.");return}
@@ -1735,7 +1777,7 @@ function renderAll(){
   renderAll();setTab("notes");
   await loadCatalog();
   await openBook(S.lastBook||"republic",true);
-  loadState();
+  loadState();streakCheck();renderStreak();
   {const p=BOOK&&S.progress[BOOK.id];if(p&&(p.ch||p.top))setTimeout(()=>toast("Back where you left off: "+BOOK.chapters[CH].title),900)}
   {const crew=document.getElementById("splashCrew");if(crew){crew.insertAdjacentHTML("afterbegin",`<span class="sch">${scholarSVG(S.profile)}</span><span class="fam">${famSVG(S.familiar.kind)}</span>`)}}
 })();
