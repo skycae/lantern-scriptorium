@@ -1,6 +1,6 @@
 // Keeps the game working offline. Bump VERSION whenever the game changes.
-const VERSION="scriptorium-v63";
-const SHELL=["./","index.html","tower.js","floors/floors.json","floors/observatory.json","floors/laboratory.json","floors/anatomy.json","manifest.webmanifest","books/catalog.json","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","art/splash.png","art/wall.png","art/still.png","art/wood.png"];
+const VERSION="scriptorium-v64";
+const SHELL=["./","index.html","tower.js","floors/floors.json","floors/observatory.json","floors/laboratory.json","floors/anatomy.json","floors/probes.json","manifest.webmanifest","books/catalog.json","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","art/splash.png","art/wall.png","art/still.png","art/wood.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{

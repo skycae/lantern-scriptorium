@@ -150,6 +150,10 @@ document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https
 @keyframes twf{50%{opacity:.7}}.tw-flick{animation:twf 2.4s infinite alternate}
 @media(prefers-reduced-motion:reduce){.tw-flick{animation:none}}
 .hbtn#btnTower svg{width:16px;height:16px}
+.tw-fact{margin-top:8px;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
+.tw-fact summary{cursor:pointer;min-height:32px;padding:4px 0}
+.tw-fact b{color:var(--t-card-ink)}.tw-fact ul{margin:4px 0;padding-left:20px}.tw-fact a{color:var(--t-ac)}.tw-fact p{margin:4px 0}
+.tw-conf{display:inline-block;vertical-align:middle;margin:0 6px 2px 2px;width:42px;height:7px;border-radius:4px;background:#0003;overflow:hidden;flex:none}.tw-conf i{display:block;height:100%;background:var(--t-ac)}
 </style>`);
 
 /* ---------- root ---------- */
@@ -198,13 +202,28 @@ function renderFloor(id){
 }
 function openStation(i){stopTimer();const s=DATA[cur].stations[i];station=s;const w=$("#twWork");w.hidden=false;(KINDS[s.type]||(()=>{w.textContent="Coming soon."}))(w,s);w.scrollIntoView({behavior:"smooth",block:"start"})}
 
+/* ---------- sources and "how sure is science?" ----------
+   Any fact-bearing entry may carry sources: [{title,url,kind,licence} or a string id into the floor's
+   "library"], confidence (0-100: the chance the statement is true as worded) and confWhy (one line).
+   An entry without them inherits from its unit, mission or station. The old single "source" string also works. */
+const SURE=[[97,"settled, measured again and again"],[85,"strong consensus"],[70,"good evidence, but the numbers are uncertain"],[40,"a leading idea, still debated"],[0,"speculative"]];
+function srcList(arr){const lib=DATA[cur]?.library||{};return (arr||[]).map(x=>typeof x==="string"?(lib[x]||(/^https?:/.test(x)?{title:x.replace(/^https?:\/\/(www\.)?/,"").split("/")[0],url:x}:{title:x})):x).filter(Boolean)}
+function fact(...chain){
+  chain=chain.filter(x=>x&&typeof x==="object");
+  const conf=chain.find(x=>x.confidence!=null)?.confidence,why=chain.find(x=>x.confWhy)?.confWhy;
+  let src=chain.find(x=>x.sources?.length)?.sources;if(!src){const old=chain.find(x=>x.source)?.source;if(old)src=[old]}
+  const list=srcList(src);if(conf==null&&!list.length)return "";
+  const lab=conf!=null?SURE.find(([t])=>conf>=t)[1]:"";
+  return `<details class="tw-fact"><summary>${conf!=null?`<span class="tw-conf"><i style="width:${conf}%"></i></span>How sure is science? <b>${conf}%</b>, ${lab}`:"Where this comes from"}${list.length?` · ${list.length} source${list.length>1?"s":""}`:""}</summary>${why?`<p>${esc(why)}</p>`:""}${list.length?`<ul>${list.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`:esc(x.title)}${x.kind?` <span class="sm">(${esc(x.kind)}${x.licence?", "+esc(x.licence):""})</span>`:""}</li>`).join("")}</ul>`:""}</details>`;
+}
+
 /* ---------- station kinds (reusable by any floor) ---------- */
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function ask(box,q,opts,ans,why,onDone){
+function ask(box,q,opts,ans,why,onDone,fx){
   box.innerHTML=`<p><b>${esc(q)}</b></p><div class="tw-opts">${opts.map((o,i)=>`<button class="tw-opt" data-i="${i}">${esc(o)}</button>`).join("")}</div><p class="tw-msg"></p>`;
   let tries=0,done=false;
   box.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{if(done)return;const i=+b.dataset.i,m=box.querySelector(".tw-msg");tries++;
-    if(i===ans){done=true;b.classList.add("ok");m.textContent=(tries===1?"Right! ":"Yes, that's it. ")+(why||"");onDone&&onDone(tries===1)}
+    if(i===ans){done=true;b.classList.add("ok");m.textContent=(tries===1?"Right! ":"Yes, that's it. ")+(why||"");if(fx)m.insertAdjacentHTML("afterend",fx);onDone&&onDone(tries===1)}
     else{b.classList.add("no");m.textContent="Not quite. Try another."}});
 }
 const KINDS={
@@ -223,7 +242,7 @@ const KINDS={
       const {q,i}=pool[n];const order=shuffle(q.a.map((t,k)=>({t,k})));
       w.innerHTML=`<p class="tw-lbl">${esc(s.title)} · ${n+1} of ${pool.length}${q.topic?" · "+esc(q.topic):""}</p><div id="twQ"></div>`;
       ask($("#twQ"),q.q,order.map(o=>o.t),order.findIndex(o=>o.k===q.ok),q.why,first=>{box[i]=first?(box[i]>0?box[i]+1:1):0;if(first){right++;award(cur,2,3)}else L.save();
-        $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twNext">${n+1<pool.length?"Next question":"See my score"}</button>`);$("#twNext").onclick=()=>{n++;next()}})};
+        $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twNext">${n+1<pool.length?"Next question":"See my score"}</button>`);$("#twNext").onclick=()=>{n++;next()}},fact(q,s))};
     next();
   },
   /* identify: a mystery item and a clue. Guess first, then run the tests, then see if you were right. */
@@ -238,14 +257,14 @@ const KINDS={
       $("#twTests").querySelectorAll(".tw-opt").forEach(t=>t.onclick=()=>{const k=t.dataset.k;if(ran.has(k))return;ran.add(k);t.classList.add("on");
         $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(s.tests.find(x=>x.key===k).label)}.</b> ${esc(item.props[k]||"No result.")}</div>`);
         if(ran.size===s.tests.length){const ok=guess===item.name;$("#twM").textContent=(ok?`Your guess was right: ${item.name}. `:`It's ${item.name}, not ${guess}. `)+(item.note||"");
-          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;
+          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",fact(item,s));
           $("#twM").insertAdjacentHTML("afterend",`<button class="tw-opt" id="twNext" style="margin-top:8px">Next ${esc(s.noun||"specimen")}</button>`);$("#twNext").onclick=()=>KINDS.identify(w,s)}})});
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
   cabinet(w,s){
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-chips">${s.items.map((x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`).join("")}</div><div id="twCab"></div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{w.querySelectorAll(".tw-opt").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
-      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>`});
+      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
   },
   /* the scientist's loop: hypothesis, readings before the clock runs out, verdict */
   mission(w,s){
@@ -257,16 +276,27 @@ const KINDS={
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-opts">${s.sets.map((c,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["S:"+c.name]?"✦ ":""}${esc(c.name)} <span class="sm">· ${esc(c.when)}</span></button>`).join("")}</div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runSky(w,s,s.sets[+b.dataset.i]));
   },
+  /* space probes and missions, grouped by status; each finding carries its own sources and certainty */
+  probes(w,s){
+    const G=[["active","Working now"],["extended mission","On an extended mission"],["en route","On the way"],["silent but tracked","Silent, but still tracked"]];
+    const items=s.items||[];
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${G.map(([k,l])=>{const g=items.filter(p=>p.status===k);return g.length?`<h3 style="margin-top:12px">${l}</h3><div class="tw-chips">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)}</button>`).join("")}</div>`:""}).join("")}<div id="twPr"></div>`;
+    w.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-id]").forEach(c=>c.classList.toggle("on",c===b));const p=items.find(x=>x.id===b.dataset.id);
+      const row=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:"";
+      $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3><dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",p.status+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}${row("Where now",p.where)}${row("Its goal",p.goal)}</dl>
+        ${(p.findings||[]).length?`<p style="margin-top:10px"><b>What it found</b></p>${p.findings.map(f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`).join("")}`:""}${p.next?`<p style="margin-top:10px"><b>Next:</b> ${esc(p.next)}</p>`:""}${fact({sources:p.sources})}`;
+      const d=doneSet(cur);if(!d["P:"+p.id]){d["P:"+p.id]=1;award(cur,2,2)}});
+  },
   /* a link out to a whole interactive lesson somewhere else */
   link(w,s){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p>${esc(s.text)}</p><p><a class="tw-opt" style="display:inline-block;text-decoration:none" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.button||"Open it")}</a></p>`}
 };
 function unit(w,s,u){
   let k=0;const show=()=>{const c=u.cards[k];
-    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p>${fact(c,u,s)}<div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
     $("#twBk").onclick=()=>KINDS.lessons(w,s);$("#twNx").onclick=()=>{k++;k<u.cards.length?show():check()}};
   const check=()=>{const q=u.check;w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · check</p><div id="twQ"></div>`;
     ask($("#twQ"),q.q,q.a,q.ok,q.why,first=>{const d=doneSet(cur),was=d["L:"+u.id];d["L:"+u.id]=1;award(cur,was?1:5,was?1:8,was?null:"lesson learned");
-      $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)})};
+      $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)},fact(q,u,s))};
   show();
 }
 let tick=null;const stopTimer=()=>{clearInterval(tick);tick=null};
@@ -280,11 +310,11 @@ function runMission(w,s,m){
     $("#twLog").innerHTML=`<div class="tw-log"><b>Observing log.</b> Hypothesis: ${esc(m.hyp[hyp])}.</div>`;
     $("#twR").innerHTML=`<p style="margin-top:12px"><b>Point an instrument:</b></p><div class="tw-chips">${m.readings.map((r,i)=>`<button class="tw-opt" data-i="${i}">${esc(r.tool)}</button>`).join("")}</div>`;
     $("#twR").querySelectorAll(".tw-opt").forEach(c=>c.onclick=()=>{const i=+c.dataset.i;if(got.has(i)||!tick)return;got.add(i);c.classList.add("on");
-      $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(m.readings[i].tool)}.</b> ${esc(m.readings[i].text)}</div>`);
-      if(got.size===m.readings.length){stopTimer();$("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>What scientists think.</b> ${esc(m.verdict)}</div>`);
+      $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(m.readings[i].tool)}.</b> ${esc(m.readings[i].text)}${fact(m.readings[i],m,s)}</div>`);
+      if(got.size===m.readings.length){stopTimer();const V=typeof m.verdict==="string"?{text:m.verdict}:m.verdict;$("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>What scientists think.</b> ${esc(V.text)}${fact(V,m,s)}</div>`);
         $("#twM").textContent=(m.fit?.[hyp]||"Now you have evidence to decide.")+" A wrong guess is never a loss: it's data.";
         const d=doneSet(cur),was=d["M:"+m.id];d["M:"+m.id]=1;award(cur,was?3:10,was?3:15,was?null:"mission logged");
-        if(m.check){$("#twM").insertAdjacentHTML("afterend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)})}}});
+        if(m.check){$("#twM").insertAdjacentHTML("afterend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)},fact(m.check,V,m,s))}}});
     tick=setInterval(()=>{left--;$("#twTm").textContent=fmt(left);$("#twTb").style.width=left/total*100+"%";
       if(left<=0){stopTimer();$("#twM").innerHTML=`${esc(m.short||m.target)} has set. Your readings stay in the log. `;const b=document.createElement("button");b.className="tw-opt";b.textContent="Try again tomorrow night";b.onclick=()=>runMission(w,s,m);$("#twM").append(b)}},1000)});
 }
@@ -300,7 +330,7 @@ function runSky(w,s,c){
       const d=doneSet(cur),was=d["S:"+c.name];d["S:"+c.name]=1;award(cur,was?2:8,was?2:10,was?null:"constellation learned");return}
     $("#twAsk").innerHTML=`<b>Find ${esc(c.tasks[k].find)}.</b> ${esc(c.tasks[k].hint)}`};
   w.querySelectorAll(".tw-star").forEach(e=>e.onclick=()=>{if(k>=c.tasks.length)return;const i=+e.dataset.i,t=c.tasks[k];
-    if(i===t.star){$("#twNm").insertAdjacentHTML("beforeend",name(i));$("#twM").textContent=t.why||"";k++;ask()}
+    if(i===t.star){$("#twNm").insertAdjacentHTML("beforeend",name(i));$("#twM").innerHTML=esc(t.why||"")+fact(t,c,s);k++;ask()}
     else $("#twM").textContent=st[i][2]?`That's ${st[i][2]}. Keep looking.`:"Not that one. Keep looking."});
   ask();
 }
@@ -321,7 +351,7 @@ const hb=$(".hud-btns");if(hb){const b=document.createElement("button");b.classN
 
 (async function boot(){
   try{FLOORS=await (await fetch("floors/floors.json")).json()}catch(e){console.warn("tower: no floor list",e);return}
-  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();d.stations.forEach(st=>{if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[]});DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
+  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();for(const st of d.stations){if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[];if(st.itemsFile){try{const x=await (await fetch(st.itemsFile)).json();st.items=Array.isArray(x)?x:(x.probes||x.items||[])}catch(e){st.items=st.items||[]}}}DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
   let first=false;try{first=sessionStorage.getItem("tower-seen")!=="1";sessionStorage.setItem("tower-seen","1")}catch{}
   if(!location.hash&&first)history.replaceState(null,"","#tower");
   route();
