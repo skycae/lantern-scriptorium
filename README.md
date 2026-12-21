@@ -15,3 +15,13 @@ It is a web app: open the website on a phone and add it to the home screen to us
 - `tools/build_books.py`: builds the other books and `books/catalog.json`. Each book's entry says where its text starts, how chapters are marked, and which shelf it goes on. To add a book, add an entry and rerun it.
 
 When you change the game, bump `VERSION` in `sw.js` so phones pick up the new version.
+
+## The Study Tower
+
+The game opens on the Study Tower. The Scriptorium is its ground floor; other subjects are floors above and below it.
+
+- `tower.js` draws the tower and runs every floor. It shares the scholar, familiar, ink, save and daily goal with the Scriptorium through `window.Lantern`.
+- `floors/floors.json` lists the floors from top to bottom. A floor with `"planned": true` shows boarded up.
+- `floors/<id>.json` holds an open floor: its colours (`theme`), rank ladder (`ranks`, with study hours and the course each rank is like) and study stations.
+- Station types any floor can reuse: `lessons` (cards plus a check question), `quiz` (rounds of five with spaced repetition), `identify` (guess a mystery item, then run tests), `cabinet` (reference cards), `mission` (hypothesis, timed readings, verdict), `sky` (find stars on a star map) and `link`.
+- To open a new floor (Botany's Greenhouse is next): write `floors/greenhouse.json`, give it a `file` in `floors.json` and drop `planned`, and add the file to `SHELL` in `sw.js`. A scene can be added to `SCENES` in `tower.js`; without one the floor gets a simple scene in its own colours.
