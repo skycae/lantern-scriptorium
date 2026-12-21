@@ -1,0 +1,21 @@
+{
+  "packageId": "io.github.skycae.scriptorium",
+  "host": "skycae.github.io",
+  "name": "The Lantern Scriptorium",
+  "launcherName": "Scriptorium",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#160d08",
+  "navigationColor": "#160d08",
+  "backgroundColor": "#160d08",
+  "enableNotifications": false,
+  "startUrl": "/lantern-scriptorium/",
+  "iconUrl": "https://skycae.github.io/lantern-scriptorium/icons/icon-512.png",
+  "maskableIconUrl": "https://skycae.github.io/lantern-scriptorium/icons/icon-maskable-512.png",
+  "webManifestUrl": "https://skycae.github.io/lantern-scriptorium/manifest.webmanifest",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": {"path": "./android.keystore", "alias": "android"},
+  "fallbackType": "customtabs",
+  "minSdkVersion": 21
+}
