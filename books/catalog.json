@@ -1534,6 +1534,386 @@
 ]
 },
 {
+"id": "oresteia",
+"title": "The Oresteia",
+"author": "Aeschylus",
+"year": "458 BC",
+"blurb": "Agamemnon comes home from Troy to his wife's revenge, his son avenges him, and the Furies hunt the son until Athena sets up a court.",
+"translator": "E. D. A. Morshead",
+"shelf": "Epics & Plays",
+"chapters": 6,
+"chars": 189400,
+"contents": [
+[
+"Agamemnon",
+0
+],
+[
+"The Libation-Bearers",
+2
+],
+[
+"The Furies",
+4
+]
+]
+},
+{
+"id": "purgatorio",
+"title": "Purgatorio",
+"author": "Dante Alighieri",
+"year": "c. 1320",
+"blurb": "Dante and Virgil climb the mountain of Purgatory, where souls are made clean, and Dante meets Beatrice at the top.",
+"translator": "Henry Wadsworth Longfellow",
+"shelf": "Epics & Plays",
+"chapters": 17,
+"chars": 213163,
+"contents": [
+[
+"Canto I – Canto II",
+0
+],
+[
+"Canto III – Canto IV",
+1
+],
+[
+"Canto V – Canto VI",
+2
+],
+[
+"Canto VII – Canto VIII",
+3
+],
+[
+"Canto IX – Canto X",
+4
+],
+[
+"Canto XI – Canto XII",
+5
+],
+[
+"Canto XIII – Canto XIV",
+6
+],
+[
+"Canto XV – Canto XVI",
+7
+],
+[
+"Canto XVII – Canto XVIII",
+8
+],
+[
+"Canto XIX – Canto XX",
+9
+],
+[
+"Canto XXI – Canto XXII",
+10
+],
+[
+"Canto XXIII – Canto XXIV",
+11
+],
+[
+"Canto XXV – Canto XXVI",
+12
+],
+[
+"Canto XXVII – Canto XXVIII",
+13
+],
+[
+"Canto XXIX – Canto XXX",
+14
+],
+[
+"Canto XXXI – Canto XXXII",
+15
+]
+]
+},
+{
+"id": "paradiso",
+"title": "Paradiso",
+"author": "Dante Alighieri",
+"year": "c. 1320",
+"blurb": "Beatrice leads Dante up through the heavens to the vision of God, the end of the Divine Comedy.",
+"translator": "Henry Wadsworth Longfellow",
+"shelf": "Epics & Plays",
+"chapters": 17,
+"chars": 214605,
+"contents": [
+[
+"Canto I – Canto II",
+0
+],
+[
+"Canto III – Canto IV",
+1
+],
+[
+"Canto V – Canto VI",
+2
+],
+[
+"Canto VII – Canto VIII",
+3
+],
+[
+"Canto IX – Canto X",
+4
+],
+[
+"Canto XI – Canto XII",
+5
+],
+[
+"Canto XIII – Canto XIV",
+6
+],
+[
+"Canto XV – Canto XVI",
+7
+],
+[
+"Canto XVII – Canto XVIII",
+8
+],
+[
+"Canto XIX – Canto XX",
+9
+],
+[
+"Canto XXI – Canto XXII",
+10
+],
+[
+"Canto XXIII – Canto XXIV",
+11
+],
+[
+"Canto XXV – Canto XXVI",
+12
+],
+[
+"Canto XXVII – Canto XXVIII",
+13
+],
+[
+"Canto XXIX – Canto XXX",
+14
+],
+[
+"Canto XXXI – Canto XXXII",
+15
+]
+]
+},
+{
+"id": "canterbury",
+"title": "The Canterbury Tales",
+"author": "Geoffrey Chaucer",
+"year": "c. 1400",
+"blurb": "Thirty pilgrims riding to Canterbury tell each other stories: knights, millers, a wife of Bath and a pardoner, funny, rude and holy.",
+"translator": "modernised spelling by D. Laing Purves",
+"shelf": "Epics & Plays",
+"chapters": 51,
+"chars": 785207,
+"contents": [
+[
+"The General Prologue",
+0
+],
+[
+"The Knight’s Tale",
+1
+],
+[
+"The Miller’s Tale · Prologue",
+3
+],
+[
+"The Miller’s Tale",
+4
+],
+[
+"The Reeve’s Tale · Prologue",
+5
+],
+[
+"The Reeve’s Tale",
+6
+],
+[
+"The Cook’s Tale · Prologue",
+7
+],
+[
+"The Cook’s Tale",
+8
+],
+[
+"The Man of Law’s Tale · Prologue",
+9
+],
+[
+"The Man of Law’s Tale",
+10
+],
+[
+"The Wife of Bath’s Tale · Prologue",
+11
+],
+[
+"The Wife of Bath’s Tale",
+12
+],
+[
+"The Friar’s Tale · Prologue",
+13
+],
+[
+"The Friar’s Tale",
+14
+],
+[
+"The Sompnour’s Tale · Prologue",
+15
+],
+[
+"The Sompnour’s Tale",
+16
+],
+[
+"The Clerk’s Tale · Prologue",
+17
+],
+[
+"The Clerk’s Tale",
+18
+],
+[
+"The Merchant’s Tale · Prologue",
+20
+],
+[
+"The Merchant’s Tale",
+21
+],
+[
+"The Squire’s Tale · Prologue",
+23
+],
+[
+"The Squire’s Tale",
+24
+],
+[
+"The Franklin’s Tale · Prologue",
+25
+],
+[
+"The Franklin’s Tale",
+26
+],
+[
+"The Doctor’s Tale · Prologue",
+27
+],
+[
+"The Doctor’s Tale",
+28
+],
+[
+"The Pardoner’s Tale · Prologue",
+29
+],
+[
+"The Pardoner’s Tale",
+30
+],
+[
+"The Shipman’s Tale · Prologue",
+31
+],
+[
+"The Shipman’s Tale",
+32
+],
+[
+"The Prioress’s Tale · Prologue",
+33
+],
+[
+"The Prioress’s Tale",
+34
+],
+[
+"Chaucer’s Tale of Sir Thopas · Prologue",
+35
+],
+[
+"Chaucer’s Tale of Sir Thopas",
+36
+],
+[
+"Chaucer’s Tale of Melibœus · Prologue",
+37
+],
+[
+"Chaucer’s Tale of Melibœus",
+38
+],
+[
+"The Monk’s Tale · Prologue",
+39
+],
+[
+"The Monk’s Tale",
+40
+],
+[
+"The Nun’s Priest’s Tale · Prologue",
+41
+],
+[
+"The Nun’s Priest’s Tale",
+42
+],
+[
+"The Second Nun’s Tale",
+43
+],
+[
+"The Canon’s Yeoman’s Tale · Prologue",
+44
+],
+[
+"The Canon’s Yeoman’s Tale",
+45
+],
+[
+"The Manciple’s Tale · Prologue",
+46
+],
+[
+"The Manciple’s Tale",
+47
+],
+[
+"The Parson’s Tale · Prologue",
+48
+],
+[
+"The Parson’s Tale",
+49
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -2058,6 +2438,39 @@
 23
 ]
 ]
+},
+{
+"id": "meno",
+"title": "Meno",
+"author": "Plato",
+"year": "c. 385 BC",
+"blurb": "Can virtue be taught? Socrates helps a slave boy discover geometry and argues that learning is remembering.",
+"translator": "Benjamin Jowett",
+"shelf": "Philosophy",
+"chapters": 3,
+"chars": 67994
+},
+{
+"id": "crito",
+"title": "Crito",
+"author": "Plato",
+"year": "c. 399 BC",
+"blurb": "In prison before his death, Socrates explains to his friend Crito why he will not escape.",
+"translator": "Benjamin Jowett",
+"shelf": "Philosophy",
+"chapters": 2,
+"chars": 28398
+},
+{
+"id": "phaedo",
+"title": "Phaedo",
+"author": "Plato",
+"year": "c. 375 BC",
+"blurb": "Socrates' last day: his arguments that the soul is immortal, and his calm death.",
+"translator": "Benjamin Jowett",
+"shelf": "Philosophy",
+"chapters": 6,
+"chars": 145555
 },
 {
 "id": "bible-ot",
@@ -6047,6 +6460,472 @@
 [
 "Chapters 116 – 117",
 65
+]
+]
+},
+{
+"id": "quixote-1",
+"title": "Don Quixote, Part One",
+"author": "Miguel de Cervantes",
+"year": "1605",
+"blurb": "A Spanish gentleman reads so many tales of knights that he becomes one, and rides out with his squire Sancho Panza.",
+"translator": "John Ormsby",
+"shelf": "Novels",
+"chapters": 50,
+"chars": 1027162,
+"contents": [
+[
+"Chapter I · Which Treats of the Character and Pursuits of the Famous Gentleman Don Quixote of La Mancha",
+0
+],
+[
+"Chapter II · Which Treats of the First Sally the Ingenious Don Quixote Made from Home",
+1
+],
+[
+"Chapter III · Wherein Is Related the Droll Way in Which Don Quixote Had Himself Dubbed a Knight",
+2
+],
+[
+"Chapter IV · Of What Happened to Our Knight When He Left the Inn",
+3
+],
+[
+"Chapter V · In Which the Narrative of Our Knight’s Mishap Is Continued – Chapter VI · Of the Diverting and Important Scrutiny Which the Curate and the Barber Made in the Library of Our Ingenious Gentleman",
+4
+],
+[
+"Chapter VII · Of the Second Sally of Our Worthy Knight Don Quixote of La Mancha",
+5
+],
+[
+"Chapter VIII · Of the Good Fortune Which the Valiant Don Quixote Had in the Terrible and Undreamt-Of Adventure of the Windmills, with Other Occurrences Worthy to Be Fitly Recorded",
+6
+],
+[
+"Chapter IX · In Which Is Concluded and Finished the Terrific Battle Between the Gallant Biscayan and the Valiant Manchegan",
+7
+],
+[
+"Chapter X · Of the Pleasant Discourse That Passed Between Don Quixote and His Squire Sancho Panza",
+8
+],
+[
+"Chapter XI · What Befell Don Quixote with Certain Goatherds",
+9
+],
+[
+"Chapter XII · Of What a Goatherd Related to Those with Don Quixote",
+10
+],
+[
+"Chapter XIII · In Which Is Ended the Story of the Shepherdess Marcela, with Other Incidents",
+11
+],
+[
+"Chapter XIV · Wherein Are Inserted the Despairing Verses of the Dead Shepherd, Together with Other Incidents Not Looked for",
+12
+],
+[
+"Chapter XV · In Which Is Related the Unfortunate Adventure That Don Quixote Fell in with When He Fell Out with Certain Heartless Yanguesans",
+13
+],
+[
+"Chapter XVI · Of What Happened to the Ingenious Gentleman in the Inn Which He Took to Be a Castle",
+14
+],
+[
+"Chapter XVII · In Which Are Contained the Innumerable Troubles Which the Brave Don Quixote and His Good Squire Sancho Panza Endured in the Inn, Which to His Misfortune He Took to Be a Castle",
+15
+],
+[
+"Chapter XVIII · In Which Is Related the Discourse Sancho Panza Held with His Master, Don Quixote, and Other Adventures Worth Relating",
+16
+],
+[
+"Chapter XIX · Of the Shrewd Discourse Which Sancho Held with His Master, and of the Adventure That Befell Him with a Dead Body, Together with Other Notable Occurrences",
+17
+],
+[
+"Chapter XX · Of the Unexampled and Unheard-Of Adventure Which Was Achieved by the Valiant Don Quixote of La Mancha with Less Peril Than Any Ever Achieved by Any Famous Knight in the World",
+18
+],
+[
+"Chapter XXI · Which Treats of the Exalted Adventure and Rich Prize of Mambrino’s Helmet, Together with Other Things That Happened to Our Invincible Knight",
+19
+],
+[
+"Chapter XXII · Of the Freedom Don Quixote Conferred on Several Unfortunates Who Against Their Will Were Being Carried Where They Had No Wish to Go",
+20
+],
+[
+"Chapter XXIII · Of What Befell Don Quixote in the Sierra Morena, Which Was One of the Rarest Adventures Related in This Veracious History",
+21
+],
+[
+"Chapter XXIV · In Which Is Continued the Adventure of the Sierra Morena",
+22
+],
+[
+"Chapter XXV · Which Treats of the Strange Things That Happened to the Stout Knight of La Mancha in the Sierra Morena, and of His Imitation of the Penance of Beltenebros",
+23
+],
+[
+"Chapter XXVI · In Which Are Continued the Refinements Wherewith Don Quixote Played the Part of a Lover in the Sierra Morena",
+24
+],
+[
+"Chapter XXVII · Of How the Curate and the Barber Proceeded with Their Scheme; Together with Other Matters Worthy of Record in This Great History",
+25
+],
+[
+"Chapter XXVIII · Which Treats of the Strange and Delightful Adventure That Befell the Curate and the Barber in the Same Sierra",
+26
+],
+[
+"Chapter XXIX · Which Treats of the Droll Device and Method Adopted to Extricate Our Love-Stricken Knight from the Severe Penance He Had Imposed Upon Himself",
+27
+],
+[
+"Chapter XXX · Which Treats of Address Displayed by the Fair Dorothea, with Other Matters Pleasant and Amusing",
+28
+],
+[
+"Chapter XXXI · Of the Delectable Discussion Between Don Quixote and Sancho Panza, His Squire, Together with Other Incidents",
+29
+],
+[
+"Chapter XXXII · Which Treats of What Befell Don Quixote’s Party at the Inn",
+30
+],
+[
+"Chapter XXXIII · In Which Is Related the Novel of “The Ill-Advised Curiosity”",
+31
+],
+[
+"Chapter XXXIV · In Which Is Continued the Novel of “The Ill-Advised Curiosity”",
+32
+],
+[
+"Chapter XXXV · Which Treats of the Heroic and Prodigious Battle Don Quixote Had with Certain Skins of Red Wine, and Brings the Novel of “The Ill-Advised Curiosity” to a Close",
+33
+],
+[
+"Chapter XXXVI · Which Treats of More Curious Incidents That Occurred at the Inn",
+34
+],
+[
+"Chapter XXXVII · In Which Is Continued the Story of the Famous Princess Micomicona, with Other Droll Adventures",
+35
+],
+[
+"Chapter XXXVIII · Which Treats of the Curious Discourse Don Quixote Delivered on Arms and Letters – Chapter XXXIX · Wherein the Captive Relates His Life and Adventures",
+36
+],
+[
+"Chapter XL · In Which the Story of the Captive Is Continued",
+37
+],
+[
+"Chapter XLI · In Which the Captive Still Continues His Adventures",
+38
+],
+[
+"Chapter XLII · Which Treats of What Further Took Place in the Inn, and of Several Other Things Worth Knowing",
+39
+],
+[
+"Chapter XLIII · Wherein Is Related the Pleasant Story of the Muleteer, Together with Other Strange Things That Came to Pass in the Inn",
+40
+],
+[
+"Chapter XLIV · In Which Are Continued the Unheard-Of Adventures of the Inn",
+41
+],
+[
+"Chapter XLV · In Which the Doubtful Question of Mambrino’s Helmet and the Pack-Saddle Is Finally Settled, with Other Adventures That Occurred in Truth and Earnest",
+42
+],
+[
+"Chapter XLVI · Of the End of the Notable Adventure of the Officers of the Holy Brotherhood; and of the Great Ferocity of Our Worthy Knight, Don Quixote",
+43
+],
+[
+"Chapter XLVII · Of the Strange Manner in Which Don Quixote of La Mancha Was Carried Away Enchanted, Together with Other Remarkable Incidents",
+44
+],
+[
+"Chapter XLVIII · In Which the Canon Pursues the Subject of the Books of Chivalry, with Other Matters Worthy of His Wit",
+45
+],
+[
+"Chapter XLIX · Which Treats of the Shrewd Conversation Which Sancho Panza Held with His Master Don Quixote",
+46
+],
+[
+"Chapter L · Of the Shrewd Controversy Which Don Quixote and the Canon Held, Together with Other Incidents",
+47
+],
+[
+"Chapter LI · Which Deals with What the Goatherd Told Those Who Were Carrying Off Don Quixote",
+48
+],
+[
+"Chapter LII · Of the Quarrel That Don Quixote Had with the Goatherd, Together with the Rare Adventure of the Penitents, Which with an Expenditure of Sweat He Brought to a Happy Conclusion",
+49
+]
+]
+},
+{
+"id": "quixote-2",
+"title": "Don Quixote, Part Two",
+"author": "Miguel de Cervantes",
+"year": "1615",
+"blurb": "Don Quixote and Sancho ride out again, now famous from Part One, meeting dukes, enchanters and the Knight of the White Moon.",
+"translator": "John Ormsby",
+"shelf": "Novels",
+"chapters": 67,
+"chars": 1095249,
+"contents": [
+[
+"Chapter I · Of the Interview the Curate and the Barber Had with Don Quixote About His Malady",
+0
+],
+[
+"Chapter II · Which Treats of the Notable Altercation Which Sancho Panza Had with Don Quixote’s Niece, and Housekeeper, Together with Other Droll Matters",
+1
+],
+[
+"Chapter III · Of the Laughable Conversation That Passed Between Don Quixote, Sancho Panza, and the Bachelor Samson Carrasco",
+2
+],
+[
+"Chapter IV · In Which Sancho Panza Gives a Satisfactory Reply to the Doubts and Questions of the Bachelor Samson Carrasco, Together with Other Matters Worth Knowing and Telling",
+3
+],
+[
+"Chapter V · Of the Shrewd and Droll Conversation That Passed Between Sancho Panza and His Wife Teresa Panza, and Other Matters Worthy of Being Duly Recorded",
+4
+],
+[
+"Chapter VI · Of What Took Place Between Don Quixote and His Niece and Housekeeper; One of the Most Important Chapters in the Whole History",
+5
+],
+[
+"Chapter VII · Of What Passed Between Don Quixote and His Squire, Together with Other Very Notable Incidents",
+6
+],
+[
+"Chapter VIII · Wherein Is Related What Befell Don Quixote on His Way to See His Lady Dulcinea Del Toboso",
+7
+],
+[
+"Chapter IX · Wherein Is Related What Will Be Seen There – Chapter X · Wherein Is Related the Crafty Device Sancho Adopted to Enchant the Lady Dulcinea, and Other Incidents As Ludicrous As They Are True",
+8
+],
+[
+"Chapter XI · Of the Strange Adventure Which the Valiant Don Quixote Had with the Car or Cart of “The Cortes of Death”",
+9
+],
+[
+"Chapter XII · Of the Strange Adventure Which Befell the Valiant Don Quixote with the Bold Knight of the Mirrors",
+10
+],
+[
+"Chapter XIII · In Which Is Continued the Adventure of the Knight of the Grove, Together with the Sensible, Original, and Tranquil Colloquy That Passed Between the Two Squires",
+11
+],
+[
+"Chapter XIV · Wherein Is Continued the Adventure of the Knight of the Grove",
+12
+],
+[
+"Chapter XV · Wherein It Is Told and Known Who the Knight of the Mirrors and His Squire Were – Chapter XVI · Of What Befell Don Quixote with a Discreet Gentleman of La Mancha",
+13
+],
+[
+"Chapter XVII · Wherein Is Shown the Furthest and Highest Point Which the Unexampled Courage of Don Quixote Reached or Could Reach; Together with the Happily Achieved Adventure of the Lions",
+14
+],
+[
+"Chapter XVIII · Of What Happened Don Quixote in the Castle or House of the Knight of the Green Gaban, Together with Other Matters Out of the Common",
+15
+],
+[
+"Chapter XIX · In Which Is Related the Adventure of the Enamoured Shepherd, Together with Other Truly Droll Incidents",
+16
+],
+[
+"Chapter XX · Wherein an Account Is Given of the Wedding of Camacho the Rich, Together with the Incident of Basilio the Poor",
+17
+],
+[
+"Chapter XXI · In Which Camacho’s Wedding Is Continued, with Other Delightful Incidents",
+18
+],
+[
+"Chapter XXII · Wherein Is Related the Grand Adventure of the Cave of Montesinos in the Heart of La Mancha, Which the Valiant Don Quixote Brought to a Happy Termination",
+19
+],
+[
+"Chapter XXIII · Of the Wonderful Things the Incomparable Don Quixote Said He Saw in the Profound Cave of Montesinos, the Impossibility and Magnitude of Which Cause This Adventure to Be Deemed Apocryphal",
+20
+],
+[
+"Chapter XXIV · Wherein Are Related a Thousand Trifling Matters, As Trivial As They Are Necessary to the Right Understanding of This Great History",
+21
+],
+[
+"Chapter XXV · Wherein Is Set Down the Braying Adventure, and the Droll One of the Puppet-Showman, Together with the Memorable Divinations of the Divining Ape",
+22
+],
+[
+"Chapter XXVI · Wherein Is Continued the Droll Adventure of the Puppet-Showman, Together with Other Things in Truth Right Good",
+23
+],
+[
+"Chapter XXVII · Wherein It Is Shown Who Master Pedro and His Ape Were, Together with the Mishap Don Quixote Had in the Braying Adventure, Which He Did Not Conclude As He Would Have Liked or As He Had Expected",
+24
+],
+[
+"Chapter XXVIII · Of Matters That Benengeli Says He Who Reads Them Will Know, If He Reads Them with Attention",
+25
+],
+[
+"Chapter XXIX · Of the Famous Adventure of the Enchanted Bark",
+26
+],
+[
+"Chapter XXX · Of Don Quixote’s Adventure with a Fair Huntress",
+27
+],
+[
+"Chapter XXXI · Which Treats of Many and Great Matters",
+28
+],
+[
+"Chapter XXXII · Of the Reply Don Quixote Gave His Censurer, with Other Incidents, Grave and Droll",
+29
+],
+[
+"Chapter XXXIII · Of the Delectable Discourse Which the Duchess and Her Damsels Held with Sancho Panza, Well Worth Reading and Noting",
+30
+],
+[
+"Chapter XXXIV · Which Relates How They Learned the Way in Which They Were to Disenchant the Peerless Dulcinea Del Toboso, Which Is One of the Rarest Adventures in This Book",
+31
+],
+[
+"Chapter XXXV · Wherein Is Continued the Instruction Given to Don Quixote Touching the Disenchantment of Dulcinea, Together with Other Marvellous Incidents",
+32
+],
+[
+"Chapter XXXVI · Wherein Is Related the Strange and Undreamt-Of Adventure of the Distressed Duenna, Alias the Countess Trifaldi, Together with a Letter Which Sancho Panza Wrote to His Wife, Teresa Panza",
+33
+],
+[
+"Chapter XXXVII · Wherein Is Continued the Notable Adventure of the Distressed Duenna – Chapter XXXVIII · Wherein Is Told the Distressed Duenna’s Tale of Her Misfortunes",
+34
+],
+[
+"Chapter XXXIX · In Which the Trifaldi Continues Her Marvellous and Memorable Story – Chapter XL · Of Matters Relating and Belonging to This Adventure and to This Memorable History",
+35
+],
+[
+"Chapter XLI · Of the Arrival of Clavileño and the End of This Protracted Adventure",
+36
+],
+[
+"Chapter XLII · Of the Counsels Which Don Quixote Gave Sancho Panza Before He Set Out to Govern the Island, Together with Other Well-Considered Matters",
+37
+],
+[
+"Chapter XLIII · Of the Second Set of Counsels Don Quixote Gave Sancho Panza",
+38
+],
+[
+"Chapter XLIV · How Sancho Panza Was Conducted to His Government, and of the Strange Adventure That Befell Don Quixote in the Castle",
+39
+],
+[
+"Chapter XLV · Of How the Great Sancho Panza Took Possession of His Island, and of How He Made a Beginning in Governing",
+40
+],
+[
+"Chapter XLVI · Of the Terrible Bell and Cat Fright That Don Quixote Got in the Course of the Enamoured Altisidora’s Wooing – Chapter XLVII · Wherein Is Continued the Account of How Sancho Panza Conducted Himself in His Government",
+41
+],
+[
+"Chapter XLVIII · Of What Befell Don Quixote with Doña Rodriguez, the Duchess’s Duenna, Together with Other Occurrences Worthy of Record and Eternal Remembrance",
+42
+],
+[
+"Chapter XLIX · Of What Happened Sancho in Making the Round of His Island",
+43
+],
+[
+"Chapter L · Wherein Is Set Forth Who the Enchanters and Executioners Were Who Flogged the Duenna and Pinched Don Quixote, and Also What Befell the Page Who Carried the Letter to Teresa Panza, Sancho Panza’s Wife",
+44
+],
+[
+"Chapter LI · Of the Progress of Sancho’s Government, and Other Such Entertaining Matters",
+45
+],
+[
+"Chapter LII · Wherein Is Related the Adventure of the Second Distressed or Afflicted Duenna, Otherwise Called Doña Rodriguez",
+46
+],
+[
+"Chapter LIII · Of the Troublous End and Termination Sancho Panza’s Government Came to",
+47
+],
+[
+"Chapter LIV · Which Deals with Matters Relating to This History and No Other",
+48
+],
+[
+"Chapter LV · Of What Befell Sancho on the Road, and Other Things That Cannot Be Surpassed",
+49
+],
+[
+"Chapter LVI · Of the Prodigious and Unparalleled Battle That Took Place Between Don Quixote of La Mancha and the Lacquey Tosilos in Defence of the Daughter of Doña Rodriguez",
+50
+],
+[
+"Chapter LVII · Which Treats of How Don Quixote Took Leave of the Duke, and of What Followed with the Witty and Impudent Altisidora, One of the Duchess’s Damsels – Chapter LVIII · Which Tells How Adventures Came Crowding on Don Quixote in Such Numbers That They Gave One Another No Breathing-Time",
+51
+],
+[
+"Chapter LIX · Wherein Is Related the Strange Thing, Which May Be Regarded As an Adventure, That Happened Don Quixote",
+52
+],
+[
+"Chapter LX · Of What Happened Don Quixote on His Way to Barcelona",
+53
+],
+[
+"Chapter LXI · Of What Happened Don Quixote on Entering Barcelona, Together with Other Matters That Partake of the True Rather Than of the Ingenious – Chapter LXII · Which Deals with the Adventure of the Enchanted Head, Together with Other Trivial Matters Which Cannot Be Left Untold",
+54
+],
+[
+"Chapter LXIII · Of the Mishap That Befell Sancho Panza Through the Visit to the Galleys, and the Strange Adventure of the Fair Morisco",
+55
+],
+[
+"Chapter LXIV · Treating of the Adventure Which Gave Don Quixote More Unhappiness Than All That Had Hitherto Befallen Him",
+56
+],
+[
+"Chapter LXV · Wherein Is Made Known Who the Knight of the White Moon Was; Likewise Don Gregorio’s Release, and Other Events",
+57
+],
+[
+"Chapter LXVI · Which Treats of What He Who Reads Will See, or What He Who Has It Read to Him Will Hear",
+58
+],
+[
+"Chapter LXVII · Of the Resolution Don Quixote Formed to Turn Shepherd and Take to a Life in the Fields While the Year for Which He Had Given His Word Was Running Its Course; with Other Events Truly Delectable and Happy",
+59
 ]
 ]
 }

@@ -60,7 +60,7 @@ def nice(t):
         small = {'of', 'the', 'and', 'on', 'in', 'to', 'a', 'an', 'for', 'or', 'by', 'with', 'at', 'from'}
         w = t.title().split(' ')
         t = ' '.join(x.lower() if i and x.lower() in small else x for i, x in enumerate(w))
-    t = re.sub(r"(\w)'S\b", r"\1's", t).rstrip(',;:').strip()
+    t = re.sub(r"(\w)(['’])S\b", r"\1\2s", t).rstrip(',;:').strip()
     t = re.sub(r'\b[A-Za-z]+\b', lambda m: m.group(0).upper() if ROMAN.fullmatch(m.group(0).upper()) and m.group(0) not in ('I', 'a', 'A', 'mix', 'did', 'Did', 'civil', 'Civil') else m.group(0), t)
     return re.sub(r'([.:] )([a-z])', lambda m: m.group(1) + m.group(2).upper(), t)
 ROMAN = re.compile(r'(?=[MDCLXVI])M*(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})')
@@ -273,6 +273,27 @@ def toc_marks(f, toc, body):
         m = re.fullmatch(r'([IVXL]+)\.?\s*', L[n])
         if m and m.group(1) in titles: out[n + 1] = f"{m.group(1)}. {titles[m.group(1)]}"
     return out
+def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.'):
+    """"CHAPTER IV." followed by its title in capitals on the next lines -> {line: "Chapter IV · Title"}."""
+    import os
+    if not os.path.exists(SRC + f): return {}
+    L = open(SRC + f, encoding='utf-8', errors='replace').read().replace('\r', '').split('\n')
+    out = {}
+    for n in range(a - 1, b):
+        m = re.fullmatch(head, L[n].strip())
+        if not m: continue
+        t = []; j = n + 1
+        while j < len(L) and L[j].strip() and not re.search(r'[a-z]', L[j]): t.append(L[j].strip()); j += 1
+        out[n + 1] = f"Chapter {m.group(1)}" + (f" · {nice(' '.join(t))}" if t else '')
+    return out
+def chaucer_tf():
+    """Tale headings: the named tale, then its "THE PROLOGUE." and "THE TALE." parts."""
+    st = ['']
+    def f(t):
+        t = re.sub(r'\s*<\w+>\s*', '', t).strip().rstrip('.')
+        if re.match(r'THE (PROLOGUE|TALE)$', t): return st[0] + (' · Prologue' if 'PROLOGUE' in t else '')
+        st[0] = nice(t); return st[0]
+    return f
 def play(id, pg, title, year, blurb):
     return dict(SHK, id=id, pg=pg, file=f's{pg}.txt', title=title, year=year, blurb=blurb, start=shk_start(f's{pg}.txt'), tf=shk_tf(), skip=r'^heard\.$')
 CAES = r'^(CAIUS JULIUS CAESAR|CAIUS JULIUS CASAR|D\. OCTAVIUS CAESAR AUGUSTUS|TIBERIUS NERO CAESAR|CAIUS CAESAR CALIGULA|TIBERIUS CLAUDIUS DRUSUS CAESAR|NERO CLAUDIUS CAESAR|SERGIUS SULPICIUS GALBA|A\.  SALVIUS OTHO|AULUS VITELLIUS|T\. FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS VESPASIANUS AUGUSTUS|TITUS FLAVIUS DOMITIANUS)\.'
@@ -290,6 +311,18 @@ dict(id='metamorphoses', pg=21765, file='21765.txt', title='Metamorphoses (Books
      blurb='The great book of Greek and Roman myths, from Creation to Medea.', start=488, head=r'^BOOK THE [A-Z]+\.\s*$', stop=r'^\s*(INDEX|FOOTNOTES)\s*$', stop2=r"^The Hamilton, Locke and Clark"),
 dict(id='inferno', pg=1001, file='1001.txt', title='Inferno', author='Dante Alighieri', year='c. 1320', tr='Henry Wadsworth Longfellow', shelf='Epics & Plays', verse=True,
      blurb="Dante's guided descent through the nine circles of Hell.", start=192, head=r'^Inferno: Canto', tf=lambda t: t.replace('Inferno: ', ''), merge=9000),
+dict(id='oresteia', speakers=True, pg=8604, file='8604.txt', title='The Oresteia', author='Aeschylus', year='458 BC', tr='E. D. A. Morshead', shelf='Epics & Plays', verse=True,
+     blurb="Agamemnon comes home from Troy to his wife's revenge, his son avenges him, and the Furies hunt the son until Athena sets up a court.",
+     start=106, first='Agamemnon', marks={2639: 'The Libation-Bearers', 4336: 'The Furies'}, cap=45000, skip=r'^DRAMATIS PERSONAE|^AGAMEMNON$|^[A-Z][^\n]*\n(?:[A-Z][A-Z ]+\n){3,}',   # cast lists
+     subs=[(r'(?m)^([B-HJ-NP-Z]) ([a-z]+)', r'\1\2'), (r'(?m)^_([A-Z][a-z-]+)_ ([A-Z][A-Z ,]+)$', r'[\1 \2.]')]),   # split drop capitals: "L ord"
+dict(id='purgatorio', pg=1002, file='1002.txt', title='Purgatorio', author='Dante Alighieri', year='c. 1320', tr='Henry Wadsworth Longfellow', shelf='Epics & Plays', verse=True,
+     blurb='Dante and Virgil climb the mountain of Purgatory, where souls are made clean, and Dante meets Beatrice at the top.', start=80, head=r'^Purgatorio: Canto', tf=lambda t: t.replace('Purgatorio: ', ''), merge=9000),
+dict(id='paradiso', pg=1003, file='1003.txt', title='Paradiso', author='Dante Alighieri', year='c. 1320', tr='Henry Wadsworth Longfellow', shelf='Epics & Plays', verse=True,
+     blurb='Beatrice leads Dante up through the heavens to the vision of God, the end of the Divine Comedy.', start=81, head=r'^Paradiso: Canto', tf=lambda t: t.replace('Paradiso: ', ''), merge=9000),
+dict(id='canterbury', pg=2383, file='2383.txt', title='The Canterbury Tales', author='Geoffrey Chaucer', year='c. 1400', tr='modernised spelling by D. Laing Purves', shelf='Epics & Plays', verse=True,
+     blurb='Thirty pilgrims riding to Canterbury tell each other stories: knights, millers, a wife of Bath and a pardoner, funny, rude and holy.',
+     start=1348, first='The General Prologue', head=r"^(THE [A-Z’ ]+ TALE|CHAUCER’S TALE OF [A-ZŒ ]+|THE PROLOGUE|THE TALE)\.?\s*(<\w>)?\s*$", tf=chaucer_tf(), stop=r'^THE END OF THE CANTERBURY TALES', drop=r'^ *Notes? to ',
+     subs=[(r'(?m)^(.*?\S) {3,}\S.*$', r'\1'), (r' ?<\w+>', ''), (r'\*', '')], cap=45000),
 dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='J. Lesslie Hall', shelf='Epics & Plays', verse=True,
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
@@ -309,6 +342,12 @@ play('julius-caesar', 1522, 'Julius Caesar', '1599', "The plot to kill Caesar, B
 # ---- Philosophy
 dict(id='apology', pg=1656, file='1656.txt', title='Apology', author='Plato', year='c. 399 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='Socrates defends his life and his questioning at his trial in Athens.', start=470, first='The Defence of Socrates', cap=25000),
+dict(id='meno', pg=1643, file='1643.txt', title='Meno', author='Plato', year='c. 385 BC', tr='Benjamin Jowett', shelf='Philosophy',
+     blurb="Can virtue be taught? Socrates helps a slave boy discover geometry and argues that learning is remembering.", start=897, first='Meno', cap=25000),
+dict(id='crito', pg=1657, file='1657.txt', title='Crito', author='Plato', year='c. 399 BC', tr='Benjamin Jowett', shelf='Philosophy',
+     blurb="In prison before his death, Socrates explains to his friend Crito why he will not escape.", start=167, first='Crito', cap=25000),
+dict(id='phaedo', pg=1658, file='1658.txt', title='Phaedo', author='Plato', year='c. 375 BC', tr='Benjamin Jowett', shelf='Philosophy',
+     blurb="Socrates' last day: his arguments that the soul is immortal, and his calm death.", start=1381, first='Phaedo', cap=25000),
 dict(id='symposium', pg=1600, file='1600.txt', title='Symposium', author='Plato', year='c. 385 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='A dinner party where friends take turns praising love.', start=970, first='Symposium', cap=25000),
 dict(id='ethics', pg=8438, file='8438.txt', title='Nicomachean Ethics', author='Aristotle', year='c. 340 BC', tr='D. P. Chase', shelf='Philosophy',
@@ -400,6 +439,12 @@ dict(id='tocqueville', pg=815, file='815.txt', title='Democracy in America, Vol.
 dict(id='on-liberty', pg=34901, file='34901.txt', title='On Liberty', author='John Stuart Mill', year='1859', shelf='Politics',
      blurb='Why free speech and personal freedom matter, and where they stop.', start=490, head=r'^CHAPTER '+R+r'\.'),
 # ---- Novels
+dict(id='quixote-1', pg=996, file='996.txt', title='Don Quixote, Part One', author='Miguel de Cervantes', year='1605', tr='John Ormsby', shelf='Novels',
+     blurb='A Spanish gentleman reads so many tales of knights that he becomes one, and rides out with his squire Sancho Panza.',
+     start=2666, marks=chapter_marks('996.txt', 2666, 21694), stop=r'^Volume II$', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$"+r'|\.jpg \(|^Full Size$', merge=9000),
+dict(id='quixote-2', pg=996, file='996.txt', title='Don Quixote, Part Two', author='Miguel de Cervantes', year='1615', tr='John Ormsby', shelf='Novels',
+     blurb="Don Quixote and Sancho ride out again, now famous from Part One, meeting dukes, enchanters and the Knight of the White Moon.",
+     start=21894, marks=chapter_marks('996.txt', 21894, 42939), skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$"+r'|\.jpg \(|^Full Size$', merge=9000),
 dict(id='monte-cristo', pg=1184, file='1184.txt', title='The Count of Monte Cristo', author='Alexandre Dumas', year='1844', shelf='Novels',
      blurb='Betrayed and locked away for years, Edmond Dantès escapes, finds a fortune and plans a patient revenge.', start=39, head=r'^Chapter \d+\. ', tf=lambda t: t.split('.')[0].split()[1], merge=30000, unit='Chapters '),
 dict(id='tale-of-two-cities', pg=98, file='98.txt', title='A Tale of Two Cities', author='Charles Dickens', year='1859', shelf='Novels',
