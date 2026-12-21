@@ -122,6 +122,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .portrait .nm{font-family:var(--font-head);font-size:18px;margin-top:2px}
 .portrait .ord{font-size:12.5px;color:var(--ink-soft)}
 .portrait button{margin-top:8px}
+.streakcard{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--vellum);border:1px solid var(--vellum-edge);border-radius:10px;padding:10px 12px;margin-top:12px;box-shadow:0 4px 14px var(--shadow)}
+.streakcard .flame{width:34px;height:42px;image-rendering:pixelated}.streakcard .flame.lit{animation:flick 1.4s ease-in-out infinite;transform-origin:50% 100%;filter:drop-shadow(0 0 6px #f2a441)}.streakcard .flame.out{filter:grayscale(1);opacity:.5}
+.streakcard b{font-family:var(--font-head);font-weight:400;font-size:18px;display:block}.streakcard .wk{display:flex;gap:5px;margin-top:4px}.streakcard .wk span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:10.5px;background:var(--vellum-edge);color:var(--ink-soft)}.streakcard .wk span.on{background:linear-gradient(180deg,#f6c04a,#e8902a);color:#2a1d08}.streakcard .wk span.fz{background:#9cc3d8;color:#18303c}.streakcard .wk span.today{outline:2px solid var(--gold-hi);outline-offset:1px}
+.streakcard .fz{font-size:12.5px;color:var(--ink-soft)}
+.chest{background:none;border:0;padding:0;cursor:pointer;position:relative}.chest svg{width:46px;height:40px;image-rendering:pixelated;display:block}.chest.ready svg{animation:sprBob 1s steps(2) infinite;filter:drop-shadow(0 0 8px #f2b541)}.chest.locked{opacity:.55}.chest small{display:block;font-size:10.5px;color:var(--ink-soft);text-align:center}
+.chestpop{text-align:center}.chestpop svg{width:120px;height:104px;image-rendering:pixelated;animation:chestOpen .6s ease-out}.chestpop .prize{font-family:var(--font-display);font-size:30px;color:var(--gold-hi);margin:8px 0 2px;animation:mottoIn .8s .3s both}
+@keyframes chestOpen{0%{transform:scale(.6) rotate(-6deg)}60%{transform:scale(1.12) rotate(3deg)}100%{transform:scale(1)}}
+.portrait .motto{display:block;margin:8px auto 0;max-width:280px;background:none;border:0;padding:4px 8px;font-family:var(--font-read);font-style:italic;font-size:15.5px;line-height:1.35;color:var(--ink);cursor:pointer;border-radius:6px;animation:mottoIn .8s ease}.portrait .motto small{display:block;font-style:normal;font-family:var(--font-ui);font-size:11.5px;color:var(--ink-soft);margin-top:2px}.portrait .motto.empty{color:var(--ink-faint);font-size:13.5px;border:1px dashed var(--vellum-edge)}
+@keyframes mottoIn{from{opacity:0;transform:translateY(4px)}}
+.mottolist{display:grid;gap:6px;max-height:44vh;overflow:auto}.mottolist button{text-align:left;background:none;border:1px solid var(--vellum-edge);border-radius:8px;padding:8px 10px;font-family:var(--font-read);font-style:italic;font-size:15px;color:inherit;cursor:pointer}.mottolist button[aria-pressed="true"]{border-color:var(--gold-hi);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold-hi) 40%,transparent)}.mottolist small{display:block;font-style:normal;font-family:var(--font-ui);font-size:11.5px;color:var(--ink-soft)}
 .familiar-spot{position:relative;padding-top:70px}
 .bubble{position:absolute;left:0;right:0;top:0;background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 11px;font-family:var(--font-read);font-size:15.5px;line-height:1.3;box-shadow:0 3px 10px var(--shadow);min-height:56px}
 .bubble::after{content:"";position:absolute;left:50%;bottom:-9px;border:9px solid transparent;border-bottom:0;border-top-color:var(--paper);transform:translateX(-50%)}
@@ -139,6 +149,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .degrees .dsub{font-size:12px;text-align:center;color:#e8c9a0;margin-bottom:6px}
 .upkeepbtn{display:flex;gap:10px;align-items:center;width:100%;margin:10px 0 0;padding:8px 12px;background:var(--vellum);border:1px solid var(--vellum-edge);border-radius:10px;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 4px 14px var(--shadow)}.upkeepbtn .ic{font-size:24px}.upkeepbtn b{display:block;font-family:var(--font-head);font-weight:400;font-size:17px}.upkeepbtn small{color:var(--ink-soft);font-size:12.5px}
 .upkeep{display:grid;gap:8px;justify-items:center}.upkeep canvas{width:100%;max-width:480px;image-rendering:pixelated;border-radius:8px;touch-action:manipulation;border:2px solid var(--oak-hi);background:#2a1a12}.upkeep .hudline{display:flex;justify-content:space-between;width:100%;max-width:480px;font-variant-numeric:tabular-nums}.upkeep .tbar{width:100%;max-width:480px;height:6px;border-radius:3px;background:var(--vellum-edge);overflow:hidden}.upkeep .tbar i{display:block;height:100%;background:linear-gradient(90deg,#7fa66a,#b7d98a)}
+.arts{margin-top:10px;border-top:1px dashed #a8686f;padding-top:8px}.arts h4{margin:6px 0 4px;font:600 11.5px var(--font-ui);letter-spacing:.12em;text-transform:uppercase;color:#e8c9a0;text-align:center}
+.artrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:6px}.art{background:rgba(0,0,0,.18);border:1px solid #6e2c3c;border-radius:8px;padding:6px;text-align:center;color:#f6e2b8;cursor:pointer;font:inherit}.art .ic{font-size:18px;line-height:1}.art b{display:block;font:600 12px var(--font-ui)}.art small{display:block;font-size:10.5px;color:#e8c9a0}.art .dbar{display:block;width:70%;height:4px;margin:4px auto 0;background:#2a0f18;border-radius:2px;overflow:hidden}.art .dbar i{display:block;height:100%;background:#e8c46a}.art.lv0{opacity:.75}.art.lv3{box-shadow:0 0 0 1px #f1cc6a,0 0 10px rgba(241,204,106,.5)}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px}
 .dbadge{background:none;border:0;padding:2px;color:#f6e2b8;font-size:10.5px;line-height:1.1;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
 .dbadge svg{width:34px;height:40px;image-rendering:pixelated}
@@ -201,6 +213,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .leaf .endmark{text-align:center;margin:2em 0 0;color:var(--ink-soft);font-style:italic}
 .readprog{height:3px;background:var(--vellum-edge)}
 .readprog i{display:block;height:100%;width:0;background:var(--rubric)}
+.listen{display:flex;gap:4px;margin-left:auto}.listen .btn.small{min-height:30px;padding:2px 10px}#listenBtn[aria-pressed="true"]{background:var(--verdigris);color:var(--on-accent);border-color:var(--verdigris)}
+.leaf p.speaking{background:color-mix(in srgb,var(--gold-hi) 14%,transparent);box-shadow:-6px 0 0 color-mix(in srgb,var(--gold-hi) 14%,transparent),6px 0 0 color-mix(in srgb,var(--gold-hi) 14%,transparent);border-radius:3px;transition:background .4s}
 .bookfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px;border-top:1px solid var(--vellum-edge);font-size:13px;color:var(--ink-soft);flex-wrap:wrap}
 .selbar{position:fixed;z-index:40;display:flex;gap:4px;background:var(--ink);color:var(--vellum);padding:4px;border-radius:8px;box-shadow:0 4px 14px var(--shadow)}
 .selbar button{background:transparent;border:0;color:var(--vellum);padding:5px 9px;border-radius:5px;font-size:13.5px}
@@ -212,6 +226,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tabs{display:flex;gap:2px;padding:8px 10px 0;border-bottom:1px solid var(--vellum-edge)}
 .tab{background:transparent;border:0;border-bottom:3px solid transparent;padding:6px 10px;font-family:var(--font-head);font-size:17px;color:var(--ink-soft)}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--rubric)}
+.guide h3{font-family:var(--font-head);font-weight:400;font-size:18px;margin:14px 0 4px;color:var(--rubric)}.guide p,.guide li{font-family:var(--font-read);font-size:16.5px;line-height:1.45}.guide ul,.guide ol{margin:0;padding-left:20px}.guide dt{font-weight:600;margin-top:6px}.guide dd{margin:0 0 0 12px;font-family:var(--font-read)}
+.duebadge{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:9px;background:var(--rubric);color:#fff;font:600 11.5px/18px var(--font-ui);vertical-align:2px}
+.mem{display:grid;gap:12px}.mem .bar{height:8px;border-radius:4px;background:var(--vellum-edge);overflow:hidden}.mem .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-hi));transition:width .5s}
+.mcard{border:1px solid var(--vellum-edge);border-radius:10px;padding:16px;background:color-mix(in srgb,var(--paper) 70%,transparent);min-height:150px;display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 14px var(--shadow)}
+.mcard.glow{box-shadow:0 0 0 2px var(--gold-hi),0 0 24px color-mix(in srgb,var(--gold-hi) 55%,transparent)}
+.mcard .front{font-family:var(--font-read);font-size:19px;line-height:1.45}.mcard .meta{font-size:12.5px;color:var(--ink-soft)}.mcard .back{font-family:var(--font-read);font-size:16.5px;border-top:1px dashed var(--vellum-edge);padding-top:10px}
+.mboxes{display:flex;gap:4px;align-items:center;font-size:12px;color:var(--ink-soft)}.mboxes i{width:12px;height:12px;border-radius:3px;background:var(--vellum-edge)}.mboxes i.on{background:var(--gold-hi)}
 .tabpanel{flex:1;min-height:0;overflow-y:auto;padding:12px 14px 20px}
 .lined{background-image:repeating-linear-gradient(180deg,transparent 0 27px,var(--paper-line) 27px 28px);background-attachment:local}
 textarea,input[type=text],input[type=number],select{font:inherit;color:var(--ink)}
@@ -403,9 +424,12 @@ h3.sec:first-child{margin-top:0}
 .splash .orn{color:#d4ae4a;letter-spacing:.5em;font-size:14px;margin-bottom:6px}
 .splash .hint{display:block;margin-top:14px;font-size:13.5px;color:#cbb791;font-family:var(--font-ui)}
 /* ---------- desk still life ---------- */
-.still{position:relative;display:block;width:100%;max-width:360px;margin:4px auto 0}
-.still img{display:block;width:100%;image-rendering:pixelated}
+.stillwrap{width:100%;max-width:360px;margin:4px auto 0}.still{position:relative;display:block;width:100%;overflow-x:auto;overflow-y:visible;padding-top:12px;scrollbar-width:thin}.stillin{position:relative;width:200%}
+.still img{display:block;width:50%;image-rendering:pixelated}
 .still svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.stillbar{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-faint);margin-top:4px}
+.still.edit .keep{outline:none}.still.edit .keep rect{animation:none}.still .keep.sel{animation:sprBob .6s steps(2) infinite}.still .deskhit{fill:transparent}.still.edit .deskhit{fill:rgba(241,204,106,.08);stroke:#d4ae4a;stroke-width:.3;stroke-dasharray:1 1;cursor:crosshair}
+.still .tierglow{animation:twinkle 2.2s infinite}
 .still .px{shape-rendering:crispEdges}
 .still .glow{animation:glow 3.1s ease-in-out infinite;mix-blend-mode:screen}
 @keyframes glow{0%,100%{opacity:.75}30%{opacity:1}55%{opacity:.6}80%{opacity:.95}}
@@ -531,9 +555,11 @@ h3.sec:first-child{margin-top:0}
         <div id="portraitSvg"></div>
         <div class="nm" id="pName">Scholar</div>
         <div class="ord" id="pOrder">Order of the Lantern</div>
+        <button class="motto" id="pMotto" type="button" title="Choose your motto"></button>
         <button class="btn" id="pDress" type="button">Change my look</button>
         <button class="btn" id="pBackup" type="button" title="Keep a copy of your progress, or move it to another device">Back up my progress</button>
       </div>
+      <section class="streakcard" id="streakCard" aria-label="Your streak"></section>
       <div class="familiar-spot">
         <div class="bubble" id="bubble" aria-live="polite"></div>
         <button class="familiar" id="familiarBtn" title="Pet your familiar"><span id="famSvg"></span></button>
@@ -557,7 +583,7 @@ h3.sec:first-child{margin-top:0}
           </div>
         </div>
       </div>
-      <div class="still" id="still"><img src="art/still.png" alt=""><svg id="stillFx" viewBox="0 0 120 40" aria-label="Your desk"></svg></div>
+      <div class="stillwrap"><div class="still" id="still"><div class="stillin"><img src="art/still.png" alt=""><svg id="stillFx" viewBox="0 0 240 40" aria-label="Your desk"></svg></div></div><div class="stillbar"><span id="stillHint">Scroll the desk →</span><button class="btn small" id="arrangeBtn" aria-pressed="false">Arrange desk</button></div></div>
 
     </aside>
 
@@ -575,13 +601,14 @@ h3.sec:first-child{margin-top:0}
       </div>
       <div class="readprog"><i id="readProg"></i></div>
       <div class="pages" id="pages"><div class="leaf" id="leaf"><div class="loading">Taking the book down from the shelf…</div></div></div>
-      <div class="bookfoot"><span id="footL">—</span><span id="footR">Select a passage to copy it into your notebook or ask your familiar about it.</span></div>
+      <div class="bookfoot"><span id="footL">—</span><span class="listen"><button class="btn small" id="listenBtn" title="Have a monk read to you" aria-pressed="false">▶ Listen</button><button class="btn small" id="voiceBtn" title="Choose the reading voice" aria-label="Choose the reading voice">⚙</button></span><span id="footR">Select a passage to copy it into your notebook or ask your familiar about it.</span></div>
     </section>
 
     <section class="pane notebook" aria-label="Your notebook">
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" id="tabNotes" aria-selected="true" data-tab="notes">Notes</button>
         <button class="tab" role="tab" id="tabQuests" aria-selected="false" data-tab="quests">Quests</button>
+        <button class="tab" role="tab" id="tabMemory" aria-selected="false" data-tab="memory">Memory<span class="duebadge" id="memDue" hidden></span></button>
         <button class="tab" role="tab" id="tabLedger" aria-selected="false" data-tab="ledger">Ledger</button>
       </div>
       <div class="tabpanel lined" id="panelNotes" role="tabpanel">
@@ -617,6 +644,7 @@ h3.sec:first-child{margin-top:0}
           <button class="btn primary" type="submit">Add quest</button>
         </form>
       </div>
+      <div class="tabpanel" id="panelMemory" role="tabpanel" hidden></div>
       <div class="tabpanel" id="panelLedger" role="tabpanel" hidden></div>
     </section>
   </main>
@@ -885,6 +913,7 @@ function renderPortrait(){applyOrder();$("#portraitSvg").innerHTML=scholarSVG(S.
 let CATALOG=[];const bookCache={};
 async function loadCatalog(){
   try{const r=await fetch("books/catalog.json");CATALOG=await r.json()}catch(e){CATALOG=[]}
+  for(const b of CATALOG){const a=artsOf(b.id);if(a.length){b.tags=[...(b.tags||[])];for(const g of new Set(a.map(x=>ARTS[x].group)))if(!b.tags.includes(g))b.tags.push(g)}}
   const ups=await idbAll();for(const u of ups)if(!CATALOG.find(c=>c.id===u.id))CATALOG.push({id:u.id,title:u.title,author:u.author||"Your upload",year:"",blurb:"A text you added to your own shelf. It stays in this browser only.",chapters:u.chapters.length,chars:u.chapters.reduce((a,c)=>a+c.paras.join("").length,0),upload:true});
 }
 async function getBook(id){
@@ -1049,10 +1078,10 @@ function voicePara(pEl,t){
   return pEl;
 }
 function showChapter(i,top=0){
-  CH=i;const c=BOOK.chapters[i];const p=prog(BOOK.id);p.ch=i;p.top=top;
+  if(typeof ttsOn!=="undefined"&&ttsOn&&ttsCh!==i)ttsStop();CH=i;const c=BOOK.chapters[i];const p=prog(BOOK.id);p.ch=i;p.top=top;
   $("#chSel").value=i;$("#prevCh").disabled=i===0;$("#nextCh").disabled=i===BOOK.chapters.length-1;
   const leaf=$("#leaf");leaf.textContent="";
-  leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),el("div",{class:"orn",text:"✦ ✦ ✦"}));
+  leaf.append(el("h2",{text:c.title}),el("div",{class:"byline",text:BOOK.title+" · "+BOOK.author}),GUIDES.includes(BOOK.id)?el("div",{style:"text-align:center;margin:8px 0 0"},el("button",{class:"btn small guidebtn",text:"📜 Scholar's notes",onclick:openGuide})):"",el("div",{class:"orn",text:"✦ ✦ ✦"}));
   const frag=document.createDocumentFragment();let first=true;DLG=NARRATED[BOOK.id]?{narr:NARRATED[BOOK.id],last:null,other:null}:null;
   c.paras.forEach((t,k)=>{const cls=[];if(BOOK.poems&&!BOOK.verse&&t.includes("\n")&&!(SPK.test(t)&&t.split("\n").length==2)){frag.append(el("p",{class:"verse poem","data-i":k,text:t}));return}if(BOOK.verse)cls.push("verse");if(/^\s*\[/.test(t)&&!BOOK.verse&&t.length>40)cls.push("note");else if(first&&!BOOK.verse&&t.length>120&&/^[A-Za-z]/.test(t)){cls.push("first");first=false}frag.append(voicePara(el("p",{class:cls.join(" "),"data-i":k}),t))});
   leaf.append(frag);
@@ -1133,6 +1162,27 @@ function openUpkeep(){const W=160,H=100,cv=el("canvas",{width:W,height:H}),ctx=c
 function renderUpkeepBtn(){const s=$("#upkeepSub");if(!s)return;const u=S.upkeep;s.textContent=u?.best?`Best: ${u.best} cleared${u.d===today()&&u.n>=3?" · ink resets tomorrow":""}`:"Chase off bookworms, dust and mould"}
 $("#upkeepBtn").addEventListener("click",openUpkeep);
 function renderDegrees(){renderUpkeepBtn();
+/* ===== the seven liberal arts: trivium and quadrivium. Each art gathers books that practised it; reading them earns its levels ===== */
+const ARTS={
+ grammar:{group:"Trivium",ic:"📖",n:"Grammar",d:"Reading and understanding the great poets and authors, the first step of a medieval education.",books:["aeneid","iliad","odyssey","metamorphoses","beowulf","roland","paradise-lost","inferno","sophocles","quintilian"]},
+ logic:{group:"Trivium",ic:"⚖",n:"Logic",d:"Dialectic: reasoning, defining terms and testing arguments by question and answer.",books:["republic","gorgias","symposium","apology","ethics","politics","lucretius","leviathan","on-liberty","poetics","enchiridion"]},
+ rhetoric:{group:"Trivium",ic:"🗣",n:"Rhetoric",d:"The art of persuasive speech, from Cicero and Demosthenes to Quintilian.",books:["cicero-orator","cicero-duties","demosthenes-1","demosthenes-2","quintilian","tacitus-oratory","gorgias","julius-caesar","common-sense","federalist","rights-of-man","burke"]},
+ arithmetic:{group:"Quadrivium",ic:"🔢",n:"Arithmetic",d:"Number in itself. Plato's guardians begin their higher studies with it in Republic VII.",books:["republic"]},
+ geometry:{group:"Quadrivium",ic:"📐",n:"Geometry",d:"Number in space. 'Let no one ignorant of geometry enter', said the sign attributed to Plato's Academy.",books:["republic","new-atlantis"]},
+ music:{group:"Quadrivium",ic:"🎵",n:"Music",d:"Number in time: harmony and proportion, as Boethius and Plato taught it.",books:["republic","boethius"]},
+ astronomy:{group:"Quadrivium",ic:"✶",n:"Astronomy",d:"Number in motion: the heavens and their order.",books:["lucretius","paradise-lost","inferno","boethius","new-atlantis"]}};
+const ART_LV=[3,10,25],ART_TITLE=["Novice","Adept","Master"];
+function artsOf(id){return Object.keys(ARTS).filter(k=>ARTS[k].books.includes(id))}
+function artStats(){const st={};for(const k in ARTS){let parts=0;for(const id of ARTS[k].books)parts+=Object.keys(S.progress?.[id]?.done||{}).length;const lv=ART_LV.filter(n=>parts>=n).length;st[k]={parts,lv,next:ART_LV[lv]}}return st}
+function renderArts(box,loadedNow){const st=artStats();S.arts=S.arts||{};const wrap=el("div",{class:"arts"});
+  for(const grp of ["Trivium","Quadrivium"]){wrap.append(el("h4",{text:grp==="Trivium"?"Trivium · the arts of words":"Quadrivium · the arts of number"}));const row=el("div",{class:"artrow"});
+    for(const k in ARTS){if(ARTS[k].group!==grp)continue;const a=ARTS[k],x=st[k];
+      if(x.lv>(S.arts[k]||0)){if(loadedNow){const lv=x.lv;setTimeout(()=>{chime();toast("✦ "+ART_TITLE[lv-1]+" of "+a.n+"!",true);gainInk(25*lv,ART_TITLE[lv-1]+" of "+a.n)},1200)}S.arts[k]=x.lv}
+      const pc=x.next?Math.min(100,Math.round(x.parts/x.next*100)):100;
+      row.append(el("button",{class:"art lv"+x.lv,title:a.d,onclick:()=>{const titles=a.books.map(id=>CATALOG.find(c=>c.id===id)?.title).filter(Boolean);modal(a.n+" · "+a.group,el("div",{},el("p",{text:a.d}),el("p",{class:"small",style:"color:var(--ink-soft)",text:x.next?`${x.parts} of ${x.next} parts read toward ${ART_TITLE[x.lv]} of ${a.n}.`:`You are a Master of ${a.n}.`}),el("h3",{class:"sec",text:"Books for this art"}),el("p",{text:titles.join(" · ")||"The curator is still looking for books for this art."}),a.group==="Quadrivium"?el("p",{class:"small",style:"color:var(--ink-soft)",text:"More books for the arts of number (Euclid, Boethius on music, Ptolemy) are on the curator's wish list."}):""))}},
+        el("div",{class:"ic",text:a.ic}),el("b",{text:a.n}),el("small",{text:x.lv?ART_TITLE[x.lv-1]:"—"}),el("span",{class:"dbar"},el("i",{style:`width:${pc}%`}))))}
+    wrap.append(row)}
+  box.append(wrap)}
   const box=$("#degrees");if(!box)return;const st=degreeStats();S.degrees=S.degrees||{};let total=0,newly=[];
   for(const k in st){total+=st[k].tier;const was=S.degrees[k]||0;if(st[k].tier>was){if(loaded)newly.push([k,st[k].tier]);S.degrees[k]=st[k].tier}}
   const ot=ORDER_TITLES[S.profile.order]||ORDER_TITLES.lantern,title=ot[total>=6?3:total>=3?2:total>=1?1:0];
@@ -1141,7 +1191,7 @@ function renderDegrees(){renderUpkeepBtn();
   for(const k of Object.keys(st).sort()){const x=st[k],t=x.tier,isNew=newly.some(n=>n[0]===k);
     const b=el("button",{class:"dbadge"+(t?"":" locked")+(isNew?" new":""),title:k,onclick:()=>{const n=x.next;toast(n?`${k}: ${Math.min(x.parts,n.parts)}/${n.parts} parts read, ${Math.min(x.quiz,n.quiz)}/${n.quiz} quizzes passed toward ${n.name}`:`${k}: Doctor! The highest degree.`)}});
     b.innerHTML=degreeSVG(t,k);b.append(el("span",{text:k.replace(" & Rhetoric","").replace("Epics & Plays","Epics")}),el("span",{style:"opacity:.8",text:t?DEG_TIERS[t-1].k:"—"}),el("span",{class:"dbar"},el("i",{style:`width:${Math.round(x.pct*100)}%`})));grid.append(b)}
-  box.append(grid);
+  box.append(grid);renderArts(box,loaded);
   if(newly.length){const [k,t]=newly[0],d=DEG_TIERS[t-1];const sum=newly.reduce((a,[,tt])=>a+DEG_TIERS.slice(0,tt).reduce((x,y)=>x+y.ink,0),0);setTimeout(()=>{chime();gainInk(sum,"degree"+(newly.length>1?"s":"")+": "+newly.map(n=>DEG_TIERS[n[1]-1].k+" "+n[0]).join(", "));toast("🎓 "+d.name+" in "+k+"!",true);say(`<b>${famName()}:</b> A ${esc(d.name)} in ${esc(k)}! The masters have granted you your degree.`);save()},80)}
 }
 /* the living desk: candle light, the cat, steam, and keepsakes earned from degrees */
@@ -1156,6 +1206,12 @@ const KEEPSAKES={
  "Epics & Plays":["Theatre mask",[".kkkkk.","kwwwwwk","kwkwkwk","kwwwwwk","kwkkkwk",".kwwwk.","..kkk.."]],
  "Novels":["Hourglass",["kbbbbbk",".kwwwk.","..kgk..","...k...","..kgk..",".kgggk.","kbbbbbk"]]};
 function pxGrid(rows,x0,y0){let o="";rows.forEach((r,y)=>[...r].forEach((c,x)=>{if(KEEP_PAL[c])o+=`<rect x="${x0+x}" y="${y0+y}" width="1" height="1" fill="${KEEP_PAL[c]}"/>`}));return o}
+let deskEdit=false,deskSel=null;
+const DESK_BUSY=[[4,26],[31,39],[62,91],[91,106],[106,119]];
+function deskTap(ev){if(!deskEdit)return;if(!deskSel){toast("Tap a keepsake first, then a spot to move it to");return}const sv=$("#stillFx");const pt=sv.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const p=pt.matrixTransform(sv.getScreenCTM().inverse());
+  const x=Math.max(0,Math.min(232,Math.round(p.x-3.5)));if(DESK_BUSY.some(([a,b])=>x+7>a&&x<b)){toast("That spot is taken. Try an empty stretch of desk.");return}
+  if(Object.entries(S.deskPos).some(([k,v])=>k!==deskSel&&Math.abs(v-x)<7)){toast("Another keepsake is there");return}
+  S.deskPos[deskSel]=x;deskSel=null;save();renderStill();chime?.()}
 function renderStill(newly){
   const sv=$("#stillFx");if(!sv)return;const R=(x,y,f,c="")=>`<rect class="${c}" x="${x}" y="${y}" width="1" height="1" fill="${f}"/>`;
   let o=`<defs><radialGradient id="cglow"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".55"/><stop offset=".45" stop-color="#f2a441" stop-opacity=".18"/><stop offset="1" stop-color="#f2a441" stop-opacity="0"/></radialGradient></defs>`;
@@ -1167,19 +1223,24 @@ function renderStill(newly){
   [[94,0],[97,1.2],[100,2.4]].forEach(([x,d])=>o+=`<rect class="steam" x="${x}" y="15" width="1" height="2" fill="#e9dcc4" style="animation-delay:${d}s"/>`);
   [[30,14,0],[42,18,2.3],[26,20,4.6]].forEach(([x,y,d])=>o+=`<rect class="mote" x="${x}" y="${y}" width=".6" height=".6" fill="#ffe6a3" style="animation-delay:${d}s"/>`);
   // keepsakes from degrees, in the empty space beside the candle
+  // the desk goes on past the ink pot: a second stretch of the same wooden top
+  o+=`<clipPath id="deskTop"><rect x="120" y="27" width="120" height="13"/></clipPath><image href="art/still.png" x="120" y="0" width="120" height="40" clip-path="url(#deskTop)" style="image-rendering:pixelated"/>`;
+  o+=`<rect class="deskhit" id="deskHit" x="0" y="16" width="240" height="12"/>`;
   const earned=Object.keys(S.degrees||{}).filter(k=>S.degrees[k]>0&&KEEPSAKES[k]).sort((a,b)=>S.degrees[b]-S.degrees[a]);
-  const slots=[42,50,58];
-  slots.forEach((x,i)=>{const k=earned[i];
-    if(k){const [nm,g]=KEEPSAKES[k];o+=`<g class="keep${newly&&newly.includes(k)?" new":""}" data-k="${esc(k)}"><title>${esc(nm)} (${esc(k)} degree)</title>${pxGrid(g,x,28-g.length)}</g>`}
-    else if(i===earned.length)o+=`<rect class="slot" data-k="" x="${x}" y="20" width="7" height="8"><title>An empty spot for a keepsake</title></rect>`});
+  S.deskPos=S.deskPos||{};const free=[42,50,58,124,134,144,154,164,174,184].filter(x=>!Object.values(S.deskPos).includes(x));
+  earned.forEach(k=>{if(S.deskPos[k]==null)S.deskPos[k]=free.shift()??(200+Math.random()*30|0)});
+  earned.forEach(k=>{const x=S.deskPos[k],[nm,g]=KEEPSAKES[k],t=S.degrees[k];o+=`<g class="keep${newly&&newly.includes(k)?" new":""}${deskSel===k?" sel":""}" data-k="${esc(k)}"><title>${esc(nm)} (${esc(k)} degree)</title>${pxGrid(g,x,28-g.length)}${t>=2?`<rect class="tierglow" x="${x+6}" y="${27-g.length}" width="1" height="1" fill="#fff3c4"/>`:""}${t>=3?`<rect class="tierglow" x="${x}" y="${26-g.length}" width="1" height="1" fill="#fff3c4" style="animation-delay:1s"/>`:""}</g>`});
+  if(!earned.length)o+=`<rect class="slot" data-k="" x="50" y="20" width="7" height="8"><title>An empty spot for a keepsake</title></rect>`;
   o+=`</g><rect class="hit" id="catHit" x="70" y="0" width="18" height="16"><title>Pet the cat</title></rect>`;
   sv.innerHTML=o;
-  sv.querySelectorAll(".keep,.slot").forEach(g=>g.addEventListener("click",()=>{const k=g.dataset.k;
+  sv.querySelectorAll(".keep,.slot").forEach(g=>g.addEventListener("click",ev=>{const k=g.dataset.k;
+    if(deskEdit&&k){ev.stopPropagation();deskSel=deskSel===k?null:k;renderStill();if(deskSel)toast("Now tap an empty spot on the desk");return}
     if(!k){toast("Earn a degree and a keepsake will appear here");return}
     toast(KEEPSAKES[k][0]+": a keepsake for your "+DEG_TIERS[S.degrees[k]-1].name+" in "+k)}));
   if(earned.length>3)sv.setAttribute("aria-label","Your desk, with "+earned.length+" keepsakes");
-  $("#catHit").addEventListener("click",petCat);
+  $("#catHit").addEventListener("click",petCat);$("#deskHit").addEventListener("click",deskTap);$("#still").classList.toggle("edit",deskEdit);
 }
+$("#arrangeBtn").addEventListener("click",()=>{deskEdit=!deskEdit;deskSel=null;const b=$("#arrangeBtn");b.setAttribute("aria-pressed",String(deskEdit));b.textContent=deskEdit?"Done":"Arrange desk";$("#stillHint").textContent=deskEdit?"Tap a keepsake, then a spot":"Scroll the desk →";renderStill();if(deskEdit&&!Object.keys(S.degrees||{}).some(k=>S.degrees[k]>0))toast("Earn a degree to get keepsakes to arrange")});
 function petCat(){const sv=$("#stillFx");const h=document.createElementNS("http://www.w3.org/2000/svg","g");h.setAttribute("class","heart px");
   h.innerHTML=pxGrid([".r.r.","rrrrr",".rrr.","..r.."].map(r=>r),73+Math.round(Math.random()*5),-5);sv.append(h);setTimeout(()=>h.remove(),1500);
   purr();if(S.catDay!==today()){S.catDay=today();gainInk(3,"the desk cat purrs")}else toast("Purr…")}
@@ -1211,7 +1272,7 @@ $("#fontDown").addEventListener("click",()=>setSize(-1));$("#fontUp").addEventLi
 let lastActive=0,scrollT;
 $("#pages").addEventListener("scroll",()=>{lastActive=Date.now();clearTimeout(scrollT);scrollT=setTimeout(()=>{const pages=$("#pages");const ps=$("#leaf").querySelectorAll("p[data-i]");const y=pages.scrollTop+pages.offsetTop+30;let top=0;for(const n of ps){if(n.offsetTop>y)break;top=+n.dataset.i}if(BOOK){prog(BOOK.id).top=top;save()}},300)},{passive:true});
 ["keydown","pointerdown","pointermove"].forEach(ev=>document.addEventListener(ev,()=>{lastActive=Date.now()},{passive:true}));
-setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;checkGoal();renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
+setInterval(()=>{if(document.visibilityState!=="visible"||!BOOK)return;if(Date.now()-lastActive>120000&&!candle.running)return;const d=day();d.sec=(d.sec||0)+5;if(d.sec>=60){d.sec-=60;d.min++;checkGoal();streakTick();renderQuests();renderLedgerIfOpen();if(d.min%10===0)say(`<b>${famName()}</b> ${FAM_VOICE[S.familiar.kind].tic}. ${d.min} minutes of study today.`);save()}},5000);
 
 /* selection toolbar */
 let selText="";
@@ -1232,7 +1293,93 @@ $("#noteSave").addEventListener("click",()=>{
   day().notes++;gainInk(3,"note written");renderNotes();renderQuests();
 });
 $("#noteFilter").addEventListener("change",renderNotes);
-function renderNotes(){
+/* ===== streak flame with freeze days, and a daily surprise chest ===== */
+const STREAK_MAX_FREEZE=2;
+function dkey(dt){return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")}
+function studied(k){const d=S.stats.days[k];return !!d&&((d.min||0)>0||(d.chars||0)>2000)}
+function streakInfo(){S.frozen=S.frozen||{};let n=0;const dt=new Date();if(!studied(dkey(dt)))dt.setDate(dt.getDate()-1);
+  for(;;){const k=dkey(dt);if(studied(k))n++;else if(!S.frozen[k])break;dt.setDate(dt.getDate()-1)}return n}
+function streakCheck(){S.frozen=S.frozen||{};if(S.freezes==null)S.freezes=1;if(S.streakChecked===today())return;S.streakChecked=today();
+  // a missed day (yesterday or the day before) is covered by a freeze if the streak was alive before it
+  for(const back of [2,1]){const dt=new Date();dt.setDate(dt.getDate()-back);const k=dkey(dt);if(studied(k)||S.frozen[k])continue;const prev=new Date(dt);prev.setDate(prev.getDate()-1);
+    if((studied(dkey(prev))||S.frozen[dkey(prev)])&&S.freezes>0){S.freezes--;S.frozen[k]=1;setTimeout(()=>toast("❄ A freeze day kept your streak safe while you were away."),1500)}}
+  save()}
+function streakTick(){const n=streakInfo();S.freezeAt=S.freezeAt||0;if(n>=7&&n%7===0&&S.freezeAt!==n&&studied(today())){S.freezeAt=n;if((S.freezes||0)<STREAK_MAX_FREEZE){S.freezes=(S.freezes||0)+1;toast("🔥 "+n+"-day streak! You earned a freeze day ❄",true);chime()}}
+  if(S.chestDay!==today()&&(day().min||0)>=1&&!S.chestNoted){S.chestNoted=today();toast("🎁 Your daily surprise is ready on the Desk!")}renderStreak()}
+function flameSVG(lit){const O="#2a160c",Y="#ffe9a0",A="#f6c04a",R="#e8902a",D="#b5531c";const px=[];const R_=(x,y,w,h,f)=>px.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`);
+  R_(4,0,1,1,O);R_(3,1,1,2,O);R_(5,1,1,1,O);R_(6,2,1,2,O);R_(2,3,1,3,O);R_(7,4,1,4,O);R_(1,6,1,3,O);R_(2,9,1,1,O);R_(6,8,1,2,O);R_(3,10,4,1,O);
+  R_(4,1,1,2,D);R_(3,3,3,3,R);R_(5,2,1,1,R);R_(2,6,5,3,R);R_(3,9,3,1,D);R_(4,4,2,4,A);R_(3,7,1,2,A);R_(4,6,1,3,Y);R_(5,8,1,1,Y);
+  return `<svg class="flame ${lit?"lit":"out"}" viewBox="0 0 9 11" shape-rendering="crispEdges" aria-hidden="true">${px.join("")}</svg>`}
+function chestSVG(open){const O="#1a120c",W="#8a5a2e",w="#b07a40",G="#f1cc6a",g="#c99a36";const px=[];const R_=(x,y,w_,h,f)=>px.push(`<rect x="${x}" y="${y}" width="${w_}" height="${h}" fill="${f}"/>`);
+  if(open){R_(1,0,12,1,O);R_(1,1,1,4,O);R_(12,1,1,4,O);R_(2,1,10,3,w);R_(2,4,10,1,W);R_(3,5,8,2,G);R_(5,4,1,1,"#fff6");R_(9,5,1,1,"#fff8")}
+  else{R_(2,2,10,1,O);R_(1,3,1,3,O);R_(12,3,1,3,O);R_(2,3,10,3,w);R_(2,5,10,1,W)}
+  R_(1,6,12,1,O);R_(0,7,1,5,O);R_(13,7,1,5,O);R_(1,12,12,1,O);R_(1,7,12,5,W);R_(1,7,12,1,w);R_(6,6,2,4,g);R_(6,7,2,2,G);R_(1,9,12,1,g);
+  return `<svg viewBox="0 0 14 13" shape-rendering="crispEdges" aria-hidden="true">${px.join("")}</svg>`}
+function renderStreak(){const box=$("#streakCard");if(!box)return;const n=streakInfo(),lit=studied(today());box.textContent="";
+  const f=el("div");f.innerHTML=flameSVG(n>0);box.append(f);
+  const mid=el("div",{},el("b",{text:n?`${n}-day streak`:"Start a streak today"}));const wk=el("div",{class:"wk"});
+  for(let i=6;i>=0;i--){const dt=new Date();dt.setDate(dt.getDate()-i);const k=dkey(dt);wk.append(el("span",{class:(studied(k)?"on":S.frozen?.[k]?"fz":"")+(i===0?" today":""),title:k,text:S.frozen?.[k]&&!studied(k)?"❄":"SMTWTFS"[dt.getDay()]}))}
+  mid.append(wk,el("div",{class:"fz",text:`❄ ${S.freezes||0} freeze day${(S.freezes||0)===1?"":"s"} saved · ${lit?"today counts ✦":"read a minute to keep it going"}`}));box.append(mid);
+  const opened=S.chestDay===today(),ready=!opened&&(day().min||0)>=1;
+  const c=el("button",{class:"chest"+(ready?" ready":opened?"":" locked"),title:ready?"Open your daily surprise":opened?"Come back tomorrow for another surprise":"Read for a minute to unlock today's surprise",onclick:openChest});c.innerHTML=chestSVG(opened);c.append(el("small",{text:ready?"Open!":opened?"Opened":"1 min"}));box.append(c)}
+function openChest(){if(S.chestDay===today()){toast("You've opened today's surprise. Another waits tomorrow.");return}if((day().min||0)<1){toast("Read for one minute to unlock today's surprise.");return}
+  S.chestDay=today();const r=Math.random();let prize,ink;const n=streakInfo();
+  if(r<.06){ink=60;prize="A golden folio! +60 ink"}else if(r<.16&&(S.freezes||0)<STREAK_MAX_FREEZE){S.freezes=(S.freezes||0)+1;ink=5;prize="A freeze day ❄ + 5 ink"}else{ink=8+Math.floor(Math.random()*13)+Math.min(10,n);prize="+"+ink+" ink"}
+  const d=el("div",{class:"chestpop"});d.innerHTML=chestSVG(true);d.append(el("div",{class:"prize",text:prize}),el("p",{class:"small",style:"color:var(--ink-soft)",text:n>1?`Your ${n}-day streak adds a little extra. See you tomorrow!`:"Come back tomorrow for another surprise."}));
+  modal("Daily surprise",d);chime();gainInk(ink,"daily surprise");renderStreak();save()}
+function renderNotes(){renderMotto();memBadge();
+/* ===== motto: a favourite line shown under your scholar on the Desk ===== */
+function mottoPick(){S.motto=S.motto||{};const qs=(S.notes||[]).filter(n=>n.quote&&n.quote.length<=220);
+  if(S.motto.rotate&&qs.length){const n=qs[Math.floor(Date.now()/36e5/6)%qs.length];return {t:n.quote,by:n.bookTitle}}
+  return S.motto.t?{t:S.motto.t,by:S.motto.by}:null}
+function renderMotto(){const b=$("#pMotto");if(!b)return;const m=mottoPick();b.textContent="";b.classList.toggle("empty",!m);
+  if(m){b.append("“"+m.t.replace(/\s+/g," ")+"”");if(m.by)b.append(el("small",{text:"— "+m.by}))}else b.textContent="✎ Choose a motto for your scholar"}
+function openMotto(){S.motto=S.motto||{};const qs=(S.notes||[]).filter(n=>n.quote&&n.quote.length<=220);
+  const own=el("textarea",{rows:"2",placeholder:"Or write your own words…",style:"width:100%;font-family:var(--font-read);font-size:16px;padding:8px",text:""});own.value=!S.motto.by&&S.motto.t?S.motto.t:"";
+  const list=el("div",{class:"mottolist"});if(!qs.length)list.append(el("p",{class:"small",style:"color:var(--ink-soft);margin:0",text:"Copy a short passage into your notebook and it will show up here to choose."}));
+  qs.forEach(n=>list.append(el("button",{"aria-pressed":String(S.motto.t===n.quote&&!S.motto.rotate),onclick:()=>{S.motto={t:n.quote,by:n.bookTitle};save();renderMotto();closeModal();toast("Motto chosen ✦")}},"“"+n.quote.replace(/\s+/g," ")+"”",el("small",{text:n.bookTitle||""}))));
+  const rot=el("label",{style:"display:flex;gap:8px;align-items:center;font-size:14px"},el("input",{type:"checkbox"}),"Rotate through my notebook quotes");rot.firstChild.checked=!!S.motto.rotate;rot.firstChild.addEventListener("change",e=>{S.motto.rotate=e.target.checked;save();renderMotto()});
+  modal("Your motto",el("div",{style:"display:grid;gap:10px"},el("p",{class:"small",style:"margin:0;color:var(--ink-soft)",text:"A line to live by, shown under your scholar. Pick one of your notebook quotes or write your own."}),list,own,
+    el("div",{class:"qfoot"},el("button",{class:"btn",text:"Clear",onclick:()=>{S.motto={};save();renderMotto();closeModal()}}),el("button",{class:"btn primary",text:"Use my words",onclick:()=>{const t=own.value.trim();if(!t)return;S.motto={t:t.slice(0,200)};save();renderMotto();closeModal();toast("Motto chosen ✦")}})),rot))}
+$("#pMotto").addEventListener("click",openMotto);
+/* ===== scholar's notes: short study guides written by the team's scholars (books/guides/<id>.json) ===== */
+const GUIDES=["republic","prince","boethius","meditations","apology","iliad","frankenstein","beowulf"];
+async function openGuide(){if(!BOOK)return;let g;try{g=await (await fetch("books/guides/"+BOOK.id+".json")).json()}catch{toast("The notes are on a shelf we can't reach right now.");return}
+  const d=el("div",{class:"guide"});const H=t=>el("h3",{text:t});
+  d.append(H("Who and when"),el("p",{text:g.who}),H("Background"),el("p",{text:g.background}),H("Key ideas"));
+  const ul=el("ul");g.ideas.forEach(t=>ul.append(el("li",{text:t})));d.append(ul,H("Key terms"));
+  const dl=el("dl");g.terms.forEach(([t,x])=>dl.append(el("dt",{text:t}),el("dd",{text:x})));d.append(dl,H("Questions to think about"));
+  const ol=el("ol");g.questions.forEach(t=>ol.append(el("li",{text:t})));d.append(ol);
+  modal("Scholar's notes · "+BOOK.title,d);S.guidesRead=S.guidesRead||{};if(!S.guidesRead[BOOK.id]){S.guidesRead[BOOK.id]=1;gainInk(5,"read the scholar's notes")}}
+/* ===== memory cards: a gentle daily review (Leitner boxes) made from your notebook quotes and missed quiz questions ===== */
+const MEM_GAPS=[0,1,2,4,8,16,32],MEM_TOP=6,MEM_DAILY=5;
+function addDays(n){const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function memSync(){S.cards=S.cards||{};for(const n of S.notes||[])if(n.quote&&!S.cards[n.id])S.cards[n.id]={type:"n",box:0,due:today()};for(const id in S.cards)if(S.cards[id].type==="n"&&!(S.notes||[]).some(n=>n.id===id))delete S.cards[id]}
+function memDue(){memSync();return Object.entries(S.cards).filter(([,c])=>c.due<=today()&&c.box<MEM_TOP+1).sort((a,b)=>a[1].box-b[1].box||(a[1].due<b[1].due?-1:1))}
+function memBadge(){const st=S.memDay?.d===today()?S.memDay.n:0;const n=Math.max(0,Math.min(MEM_DAILY-st,memDue().length));const b=$("#memDue");if(b){b.hidden=!n;b.textContent=n}}
+function memAddMissed(missed,book,chTitle){S.cards=S.cards||{};let n=0;for(const m of missed){const id="q-"+book.id+"-"+m.q.slice(0,60);if(S.cards[id])continue;S.cards[id]={type:"q",box:1,due:addDays(1),q:m.q,choices:m.choices,answer:m.answer,explain:m.explain||"",book:book.id,bookTitle:book.title,chTitle};n++}if(n)toast(n+" memory card"+(n>1?"s":"")+" made from missed questions");memBadge()}
+function renderMemory(){const box=$("#panelMemory");if(!box)return;box.textContent="";
+  S.memDay=S.memDay?.d===today()?S.memDay:{d:today(),n:0,ok:0};S.memStreak=S.memStreak||{last:"",n:0};
+  const due=memDue(),left=Math.max(0,MEM_DAILY-S.memDay.n),total=Object.keys(S.cards).length,glowing=Object.values(S.cards).filter(c=>c.box>=MEM_TOP).length;
+  const wrap=el("div",{class:"mem"});box.append(wrap);
+  wrap.append(el("div",{},el("div",{style:"display:flex;justify-content:space-between;font-size:13px;color:var(--ink-soft);margin-bottom:4px"},el("span",{text:`Today's review: ${S.memDay.n} / ${MEM_DAILY}`}),el("span",{text:S.memStreak.n?`🔥 ${S.memStreak.n}-day remembering streak`:"Finish a review to start a streak"})),el("div",{class:"bar"},el("i",{style:`width:${Math.min(100,S.memDay.n/MEM_DAILY*100)}%`}))));
+  if(!total){wrap.append(el("p",{class:"small",style:"color:var(--ink-soft)",text:"Memory cards grow from your reading. Copy a passage into your notebook, or miss a quiz question, and a card appears here for a quick daily review."}));memBadge();return}
+  if(!left||!due.length){wrap.append(el("div",{class:"mcard",style:"align-items:center;justify-content:center;text-align:center"},el("div",{class:"front",text:!left?"All done for today ✦":"No cards due right now."}),el("div",{class:"meta",text:`${total} card${total>1?"s":""} in your deck · ${glowing} glowing in long-term memory. Come back tomorrow for the next few.`})));
+    if(left&&due.length===0&&S.memDay.n===0){}memBadge();return}
+  const [id,c]=due[0];const card=el("div",{class:"mcard"+(c.box>=MEM_TOP-1?" glow":"")});wrap.append(card);
+  const boxes=el("div",{class:"mboxes"},el("span",{text:"Memory: "}));for(let k=1;k<=MEM_TOP;k++)boxes.append(el("i",{class:k<=c.box?"on":""}));
+  const grade=ok=>{const was=c.box;c.box=ok?Math.min(MEM_TOP,c.box+1):Math.max(1,c.box-1);c.due=addDays(ok?MEM_GAPS[c.box]:1);S.memDay.n++;if(ok)S.memDay.ok++;
+    let ink=ok?2:1;if(ok&&c.box===MEM_TOP&&was<MEM_TOP){ink+=5;chime();toast("✨ This card now glows: it's in your long-term memory!",true)}
+    if(S.memDay.n>=MEM_DAILY||!memDue().length){ink+=5;if(S.memStreak.last!==today()){S.memStreak.n=S.memStreak.last===addDays(-1)||S.memStreak.last===addDays(-2)?S.memStreak.n+1:1;S.memStreak.last=today()}chime();say(`<b>${famName()}:</b> Review done! ${S.memDay.ok} remembered. Those ideas are settling in like ink into vellum.`)}
+    gainInk(ink,ok?"remembered":"practised");save();renderMemory()};
+  if(c.type==="q"){card.append(el("div",{class:"meta",text:(c.bookTitle||"")+(c.chTitle?" · "+c.chTitle:"")}),el("div",{class:"front",text:c.q}),boxes);
+    const ch=el("div",{style:"display:grid;gap:6px"});c.choices.forEach((t,k)=>ch.append(el("button",{class:"choice",text:t,onclick:()=>{ch.querySelectorAll("button").forEach((x,j)=>{x.disabled=true;if(j===c.answer)x.classList.add("right");else if(j===k)x.classList.add("wrong")});
+      if(c.explain)card.append(el("div",{class:"back",text:c.explain}));card.append(el("div",{class:"qfoot"},el("span"),el("button",{class:"btn primary",text:"Next card",onclick:()=>grade(k===c.answer)})))}})));card.append(ch)}
+  else{const n=(S.notes||[]).find(x=>x.id===id);if(!n){delete S.cards[id];renderMemory();return}
+    card.append(el("div",{class:"meta",text:"Which book is this from, and what was happening?"}),el("div",{class:"front",text:"“"+n.quote.slice(0,400)+(n.quote.length>400?"…":"")+"”"}),boxes);
+    const show=el("button",{class:"btn primary",text:"Show answer",onclick:()=>{show.remove();card.append(el("div",{class:"back"},el("b",{text:(n.bookTitle||"")+(n.chTitle?" · "+n.chTitle:"")}),n.text?el("div",{style:"margin-top:4px;white-space:pre-wrap",text:n.text}):null),
+      el("div",{class:"qfoot"},el("button",{class:"btn",text:"Not yet",onclick:()=>grade(false)}),el("button",{class:"btn gold",text:"I remembered ✦",onclick:()=>grade(true)})))}});card.append(show)}
+  memBadge()}
   const box=$("#notesList");box.textContent="";const all=$("#noteFilter").value==="all";
   const list=S.notes.filter(n=>all||n.book===BOOK?.id);
   if(!list.length){box.append(el("div",{class:"empty",text:all?"Your notebook is empty. Select a passage in the book to copy it here, or write a thought above.":"No notes for this book yet. Select a passage to copy it here, or write a thought above."}));return}
@@ -1318,7 +1465,7 @@ function renderLedger(){
 function renderLedgerIfOpen(){if(!$("#panelLedger").hidden)renderLedger()}
 
 /* ================= tabs & views ================= */
-function setTab(t){document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));$("#panelNotes").hidden=t!=="notes";$("#panelQuests").hidden=t!=="quests";$("#panelLedger").hidden=t!=="ledger";if(t==="ledger")renderLedger();if(t==="quests")renderQuests()}
+function setTab(t){document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===t)));$("#panelNotes").hidden=t!=="notes";$("#panelQuests").hidden=t!=="quests";$("#panelLedger").hidden=t!=="ledger";$("#panelMemory").hidden=t!=="memory";if(t==="memory")renderMemory();if(t==="ledger")renderLedger();if(t==="quests")renderQuests()}
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
 function setView(v,fromHist){if(!fromHist&&$("#desk").dataset.view!==v)try{history.pushState({v},"")}catch{}$("#desk").dataset.view=v;$("#app").dataset.view=v;document.querySelectorAll(".mobtabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.view===v)))}
 document.querySelectorAll(".mobtabs button").forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
@@ -1463,7 +1610,7 @@ function runQuiz(body,quiz,upto,chTitle){
       body.append(el("div",{class:"scorebig",text:score+" / "+total}),el("p",{class:"intro",style:"text-align:center",text:pass?(score===total?"Flawless! "+S.familiar.name+" is delighted.":"Well read. "+S.familiar.name+" approves."):"A good start. Reread the passage and try again."}));
       const earned=score*10+(pass?10:0);
       S.stats.quizzes.push({book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle,score,total,ts:Date.now()});
-      if(pass){day().quizzes++;const p=prog(BOOK.id);p.quizFrom=p.quizFrom||{};p.quizFrom[CH]=upto}
+      if(missed.length)memAddMissed(missed,BOOK,chTitle);if(pass){day().quizzes++;const p=prog(BOOK.id);p.quizFrom=p.quizFrom||{};p.quizFrom[CH]=upto}
       gainInk(earned,"quiz "+score+"/"+total);renderQuests();
       const row=el("div",{class:"qfoot"});
       if(missed.length)row.append(el("button",{class:"btn",text:"Copy missed questions to notes",onclick:e=>{for(const m of missed)S.notes.unshift({id:uid(),book:BOOK.id,bookTitle:BOOK.title,ch:CH,chTitle,quote:m.quote,text:"Q: "+m.q+"\nA: "+m.choices[m.answer]+(m.explain?"\n"+m.explain:""),ts:Date.now()});renderNotes();save();e.target.disabled=true;e.target.textContent="Copied"}}));else row.append(el("span"));
@@ -1490,6 +1637,8 @@ const AIS={claude:["Claude","https://claude.ai/new?q="],chatgpt:["ChatGPT","http
 function aiPrompt(passage){return `I'm reading "${BOOK.title}" by ${BOOK.author} (${BOOK.chapters[CH].title}). Please explain this passage in plain modern English for a curious student: what it means, any difficult words or references, and how it fits the argument or story around it.\n\n"${passage.slice(0,1500)}"`}
 async function askYourAI(passage){const k=S.settings.ai||"claude";const[name,url,noPrefill]=AIS[k]||AIS.claude;const q=aiPrompt(passage);let copied=false;try{await navigator.clipboard.writeText(q);copied=true}catch(e){}
   window.open(noPrefill?url:url+encodeURIComponent(q),"_blank","noopener");toast(noPrefill?(copied?"Question copied. Paste it into "+name+".":"Opening "+name+"."):"Opening "+name+" with your question.")}
+/* Muse's glossary of 222 classical names and terms, merged into the scholar's glossary (our own entries win) */
+fetch("books/glossary.json").then(r=>r.json()).then(g=>{for(const[k,v]of Object.entries(g)){const key=k.toLowerCase();if(!GLOSS[key])GLOSS[key]=k+": "+v.d}}).catch(()=>{});
 function offlineExplain(passage,body,ans){
   ans.textContent="";const words=passage.trim().replace(/[^A-Za-z'\- ]/g," ").trim().split(/\s+/).filter(Boolean);
   const def=el("div",{class:"defn"});ans.append(def);
@@ -1548,6 +1697,24 @@ function openMarks(){S.marks=S.marks||[];const list=el("div",{class:"marks"});
   const auto=el("p",{class:"small",style:"color:var(--ink-soft);margin:10px 0 0",text:"Your place in every book is also saved by itself, down to the paragraph. Tap ✎ to name a bookmark."});
   draw();modal("Bookmarks",el("div",{},add,list,auto))}
 $("#markBtn").addEventListener("click",openMarks);
+/* ===== read aloud: the browser's own voices read the page, like a monk reading to you ===== */
+const TTS=window.speechSynthesis;var ttsOn=false,ttsI=0,ttsCh=-1,ttsQ=[];
+function ttsVoices(){return (TTS?.getVoices()||[]).filter(v=>/^en/i.test(v.lang))}
+function ttsVoice(){const vs=ttsVoices();S.settings=S.settings||{};return vs.find(v=>v.name===S.settings.voice)||vs.find(v=>/daniel|george|arthur|oliver|uk english male|male/i.test(v.name))||vs.find(v=>/en-GB/i.test(v.lang))||vs[0]}
+function ttsChunks(t){t=t.replace(/\s+/g," ").trim();const out=[];for(const s of t.match(/[^.!?;:]+[.!?;:]*["”’)]*\s*/g)||[t]){if(out.length&&(out[out.length-1]+s).length<220)out[out.length-1]+=s;else out.push(s)}return out}
+function ttsMark(){document.querySelectorAll("#leaf p.speaking").forEach(n=>n.classList.remove("speaking"));const n=$("#leaf").querySelector(`p[data-i="${ttsI}"]`);if(n){n.classList.add("speaking");const pg=$("#pages"),r=n.getBoundingClientRect(),pr=pg.getBoundingClientRect();if(r.top<pr.top+20||r.bottom>pr.bottom-40)pg.scrollTo({top:n.offsetTop-pg.offsetTop-60,behavior:"smooth"})}}
+function ttsNext(){if(!ttsOn||!BOOK)return;if(!ttsQ.length){const ps=BOOK.chapters[CH].paras;ttsI++;if(ttsI>=ps.length){ttsStop();toast("Here ends “"+BOOK.chapters[CH].title+"”.");return}ttsQ=ttsChunks(ps[ttsI]);ttsMark();if(!ttsQ.length)return ttsNext()}
+  const u=new SpeechSynthesisUtterance(ttsQ.shift());const v=ttsVoice();if(v){u.voice=v;u.lang=v.lang}u.rate=S.settings.voiceRate||.9;u.pitch=.85;u.onend=()=>setTimeout(ttsNext,ttsQ.length?60:350);u.onerror=e=>{if(e.error!=="interrupted"&&e.error!=="canceled")ttsStop()};TTS.speak(u)}
+function ttsStart(){if(!TTS){toast("This browser can't read aloud. Try Chrome or Safari.");return}if(!BOOK)return;ttsOn=true;ttsCh=CH;ttsI=curTop()-1;ttsQ=[];TTS.cancel();$("#listenBtn").textContent="❚❚ Pause";$("#listenBtn").setAttribute("aria-pressed","true");ttsNext();lastActive=Date.now()}
+function ttsStop(){ttsOn=false;ttsQ=[];TTS?.cancel();const b=$("#listenBtn");if(b){b.textContent="▶ Listen";b.setAttribute("aria-pressed","false")}document.querySelectorAll("#leaf p.speaking").forEach(n=>n.classList.remove("speaking"))}
+$("#listenBtn").addEventListener("click",()=>ttsOn?ttsStop():ttsStart());
+setInterval(()=>{if(ttsOn)lastActive=Date.now()},20000);
+$("#voiceBtn").addEventListener("click",()=>{const vs=ttsVoices();const sel=el("select",{"aria-label":"Voice",style:"width:100%;padding:8px;font-size:15px"});if(!vs.length)sel.append(el("option",{text:"No voices found on this device"}));vs.forEach(v=>sel.append(el("option",{value:v.name,text:v.name+" ("+v.lang+")"})));const cur=ttsVoice();if(cur)sel.value=cur.name;
+  const rate=el("input",{type:"range",min:"0.6",max:"1.3",step:"0.05",value:String(S.settings.voiceRate||.9),style:"width:100%"});
+  sel.addEventListener("change",()=>{S.settings.voice=sel.value;save()});rate.addEventListener("input",()=>{S.settings.voiceRate=+rate.value;save()});
+  modal("Reading voice",el("div",{style:"display:grid;gap:12px"},el("p",{class:"small",style:"margin:0;color:var(--ink-soft)",text:"Voices come from your phone or computer, so the choice differs on each device. Deep, slow voices sound most like a monk."}),sel,el("label",{class:"small",text:"Speed"}),rate,el("button",{class:"btn",text:"Try it",onclick:()=>{TTS?.cancel();const u=new SpeechSynthesisUtterance("In the beginning was the Word.");const v=ttsVoice();if(v)u.voice=v;u.rate=S.settings.voiceRate||.9;u.pitch=.85;TTS?.speak(u)}})))});
+if(TTS)TTS.onvoiceschanged=()=>{};
+
 
 $("#quizBtn").addEventListener("click",startQuiz);$("#quizBtn2").addEventListener("click",()=>{setView("read");startQuiz()});
 
@@ -1685,7 +1852,7 @@ function renderAll(){
   renderAll();setTab("notes");
   await loadCatalog();
   await openBook(S.lastBook||"republic",true);
-  loadState();
+  loadState();streakCheck();renderStreak();
   {const p=BOOK&&S.progress[BOOK.id];if(p&&(p.ch||p.top))setTimeout(()=>toast("Back where you left off: "+BOOK.chapters[CH].title),900)}
   {const crew=document.getElementById("splashCrew");if(crew){crew.insertAdjacentHTML("afterbegin",`<span class="sch">${scholarSVG(S.profile)}</span><span class="fam">${famSVG(S.familiar.kind)}</span>`)}}
 })();
