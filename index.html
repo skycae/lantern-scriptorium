@@ -401,9 +401,12 @@ h3.sec:first-child{margin-top:0}
 .splash .orn{color:#d4ae4a;letter-spacing:.5em;font-size:14px;margin-bottom:6px}
 .splash .hint{display:block;margin-top:14px;font-size:13.5px;color:#cbb791;font-family:var(--font-ui)}
 /* ---------- desk still life ---------- */
-.still{position:relative;display:block;width:100%;max-width:360px;margin:4px auto 0}
-.still img{display:block;width:100%;image-rendering:pixelated}
+.stillwrap{width:100%;max-width:360px;margin:4px auto 0}.still{position:relative;display:block;width:100%;overflow-x:auto;overflow-y:visible;padding-top:12px;scrollbar-width:thin}.stillin{position:relative;width:200%}
+.still img{display:block;width:50%;image-rendering:pixelated}
 .still svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.stillbar{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-faint);margin-top:4px}
+.still.edit .keep{outline:none}.still.edit .keep rect{animation:none}.still .keep.sel{animation:sprBob .6s steps(2) infinite}.still .deskhit{fill:transparent}.still.edit .deskhit{fill:rgba(241,204,106,.08);stroke:#d4ae4a;stroke-width:.3;stroke-dasharray:1 1;cursor:crosshair}
+.still .tierglow{animation:twinkle 2.2s infinite}
 .still .px{shape-rendering:crispEdges}
 .still .glow{animation:glow 3.1s ease-in-out infinite;mix-blend-mode:screen}
 @keyframes glow{0%,100%{opacity:.75}30%{opacity:1}55%{opacity:.6}80%{opacity:.95}}
@@ -554,7 +557,7 @@ h3.sec:first-child{margin-top:0}
           </div>
         </div>
       </div>
-      <div class="still" id="still"><img src="art/still.png" alt=""><svg id="stillFx" viewBox="0 0 120 40" aria-label="Your desk"></svg></div>
+      <div class="stillwrap"><div class="still" id="still"><div class="stillin"><img src="art/still.png" alt=""><svg id="stillFx" viewBox="0 0 240 40" aria-label="Your desk"></svg></div></div><div class="stillbar"><span id="stillHint">Scroll the desk →</span><button class="btn small" id="arrangeBtn" aria-pressed="false">Arrange desk</button></div></div>
 
     </aside>
 
@@ -1119,6 +1122,12 @@ const KEEPSAKES={
  "Epics & Plays":["Theatre mask",[".kkkkk.","kwwwwwk","kwkwkwk","kwwwwwk","kwkkkwk",".kwwwk.","..kkk.."]],
  "Novels":["Hourglass",["kbbbbbk",".kwwwk.","..kgk..","...k...","..kgk..",".kgggk.","kbbbbbk"]]};
 function pxGrid(rows,x0,y0){let o="";rows.forEach((r,y)=>[...r].forEach((c,x)=>{if(KEEP_PAL[c])o+=`<rect x="${x0+x}" y="${y0+y}" width="1" height="1" fill="${KEEP_PAL[c]}"/>`}));return o}
+let deskEdit=false,deskSel=null;
+const DESK_BUSY=[[4,26],[31,39],[62,91],[91,106],[106,119]];
+function deskTap(ev){if(!deskEdit)return;if(!deskSel){toast("Tap a keepsake first, then a spot to move it to");return}const sv=$("#stillFx");const pt=sv.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const p=pt.matrixTransform(sv.getScreenCTM().inverse());
+  const x=Math.max(0,Math.min(232,Math.round(p.x-3.5)));if(DESK_BUSY.some(([a,b])=>x+7>a&&x<b)){toast("That spot is taken. Try an empty stretch of desk.");return}
+  if(Object.entries(S.deskPos).some(([k,v])=>k!==deskSel&&Math.abs(v-x)<7)){toast("Another keepsake is there");return}
+  S.deskPos[deskSel]=x;deskSel=null;save();renderStill();chime?.()}
 function renderStill(newly){
   const sv=$("#stillFx");if(!sv)return;const R=(x,y,f,c="")=>`<rect class="${c}" x="${x}" y="${y}" width="1" height="1" fill="${f}"/>`;
   let o=`<defs><radialGradient id="cglow"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".55"/><stop offset=".45" stop-color="#f2a441" stop-opacity=".18"/><stop offset="1" stop-color="#f2a441" stop-opacity="0"/></radialGradient></defs>`;
@@ -1130,19 +1139,24 @@ function renderStill(newly){
   [[94,0],[97,1.2],[100,2.4]].forEach(([x,d])=>o+=`<rect class="steam" x="${x}" y="15" width="1" height="2" fill="#e9dcc4" style="animation-delay:${d}s"/>`);
   [[30,14,0],[42,18,2.3],[26,20,4.6]].forEach(([x,y,d])=>o+=`<rect class="mote" x="${x}" y="${y}" width=".6" height=".6" fill="#ffe6a3" style="animation-delay:${d}s"/>`);
   // keepsakes from degrees, in the empty space beside the candle
+  // the desk goes on past the ink pot: a second stretch of the same wooden top
+  o+=`<clipPath id="deskTop"><rect x="120" y="27" width="120" height="13"/></clipPath><image href="art/still.png" x="120" y="0" width="120" height="40" clip-path="url(#deskTop)" style="image-rendering:pixelated"/>`;
+  o+=`<rect class="deskhit" id="deskHit" x="0" y="16" width="240" height="12"/>`;
   const earned=Object.keys(S.degrees||{}).filter(k=>S.degrees[k]>0&&KEEPSAKES[k]).sort((a,b)=>S.degrees[b]-S.degrees[a]);
-  const slots=[42,50,58];
-  slots.forEach((x,i)=>{const k=earned[i];
-    if(k){const [nm,g]=KEEPSAKES[k];o+=`<g class="keep${newly&&newly.includes(k)?" new":""}" data-k="${esc(k)}"><title>${esc(nm)} (${esc(k)} degree)</title>${pxGrid(g,x,28-g.length)}</g>`}
-    else if(i===earned.length)o+=`<rect class="slot" data-k="" x="${x}" y="20" width="7" height="8"><title>An empty spot for a keepsake</title></rect>`});
+  S.deskPos=S.deskPos||{};const free=[42,50,58,124,134,144,154,164,174,184].filter(x=>!Object.values(S.deskPos).includes(x));
+  earned.forEach(k=>{if(S.deskPos[k]==null)S.deskPos[k]=free.shift()??(200+Math.random()*30|0)});
+  earned.forEach(k=>{const x=S.deskPos[k],[nm,g]=KEEPSAKES[k],t=S.degrees[k];o+=`<g class="keep${newly&&newly.includes(k)?" new":""}${deskSel===k?" sel":""}" data-k="${esc(k)}"><title>${esc(nm)} (${esc(k)} degree)</title>${pxGrid(g,x,28-g.length)}${t>=2?`<rect class="tierglow" x="${x+6}" y="${27-g.length}" width="1" height="1" fill="#fff3c4"/>`:""}${t>=3?`<rect class="tierglow" x="${x}" y="${26-g.length}" width="1" height="1" fill="#fff3c4" style="animation-delay:1s"/>`:""}</g>`});
+  if(!earned.length)o+=`<rect class="slot" data-k="" x="50" y="20" width="7" height="8"><title>An empty spot for a keepsake</title></rect>`;
   o+=`</g><rect class="hit" id="catHit" x="70" y="0" width="18" height="16"><title>Pet the cat</title></rect>`;
   sv.innerHTML=o;
-  sv.querySelectorAll(".keep,.slot").forEach(g=>g.addEventListener("click",()=>{const k=g.dataset.k;
+  sv.querySelectorAll(".keep,.slot").forEach(g=>g.addEventListener("click",ev=>{const k=g.dataset.k;
+    if(deskEdit&&k){ev.stopPropagation();deskSel=deskSel===k?null:k;renderStill();if(deskSel)toast("Now tap an empty spot on the desk");return}
     if(!k){toast("Earn a degree and a keepsake will appear here");return}
     toast(KEEPSAKES[k][0]+": a keepsake for your "+DEG_TIERS[S.degrees[k]-1].name+" in "+k)}));
   if(earned.length>3)sv.setAttribute("aria-label","Your desk, with "+earned.length+" keepsakes");
-  $("#catHit").addEventListener("click",petCat);
+  $("#catHit").addEventListener("click",petCat);$("#deskHit").addEventListener("click",deskTap);$("#still").classList.toggle("edit",deskEdit);
 }
+$("#arrangeBtn").addEventListener("click",()=>{deskEdit=!deskEdit;deskSel=null;const b=$("#arrangeBtn");b.setAttribute("aria-pressed",String(deskEdit));b.textContent=deskEdit?"Done":"Arrange desk";$("#stillHint").textContent=deskEdit?"Tap a keepsake, then a spot":"Scroll the desk →";renderStill();if(deskEdit&&!Object.keys(S.degrees||{}).some(k=>S.degrees[k]>0))toast("Earn a degree to get keepsakes to arrange")});
 function petCat(){const sv=$("#stillFx");const h=document.createElementNS("http://www.w3.org/2000/svg","g");h.setAttribute("class","heart px");
   h.innerHTML=pxGrid([".r.r.","rrrrr",".rrr.","..r.."].map(r=>r),73+Math.round(Math.random()*5),-5);sv.append(h);setTimeout(()=>h.remove(),1500);
   purr();if(S.catDay!==today()){S.catDay=today();gainInk(3,"the desk cat purrs")}else toast("Purr…")}
