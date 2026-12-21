@@ -1215,7 +1215,6 @@ async function openGuide(){if(!BOOK)return;let g;try{g=await (await fetch("books
   const dl=el("dl");g.terms.forEach(([t,x])=>dl.append(el("dt",{text:t}),el("dd",{text:x})));d.append(dl,H("Questions to think about"));
   const ol=el("ol");g.questions.forEach(t=>ol.append(el("li",{text:t})));d.append(ol);
   modal("Scholar's notes · "+BOOK.title,d);S.guidesRead=S.guidesRead||{};if(!S.guidesRead[BOOK.id]){S.guidesRead[BOOK.id]=1;gainInk(5,"read the scholar's notes")}}
-function renderNotes(){
 /* ===== memory cards: a gentle daily review (Leitner boxes) made from your notebook quotes and missed quiz questions ===== */
 const MEM_GAPS=[0,1,2,4,8,16,32],MEM_TOP=6,MEM_DAILY=5;
 function addDays(n){const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
