@@ -499,7 +499,7 @@ h3.sec:first-child{margin-top:0}
     <div class="orn">✦ ❦ ✦</div>
     <h1>The Lantern Scriptorium</h1>
     <p>Pull up a chair. The candle is lit.</p>
-    <button class="go" id="splashGo">Open the book</button>
+    <button class="go" id="splashGo">Enter the tower</button>
     <span class="hint" id="installHint"></span>
   </div>
 </div>
@@ -1652,8 +1652,11 @@ function renderAll(){
   {const p=BOOK&&S.progress[BOOK.id];if(p&&(p.ch||p.top))setTimeout(()=>toast("Back where you left off: "+BOOK.chapters[CH].title),900)}
   {const crew=document.getElementById("splashCrew");if(crew){crew.insertAdjacentHTML("afterbegin",`<span class="sch">${scholarSVG(S.profile)}</span><span class="fam">${famSVG(S.familiar.kind)}</span>`)}}
 })();
+/* bridge for the Study Tower (tower.js): shared scholar, familiar, ink and save */
+window.Lantern={get S(){return S},save,gainInk,rankOf,RANKS,toast,esc,day,renderGoal,scholarSVG,famSVG};
 })();
 </script>
+<script src="tower.js"></script>
 <script>
 /* ================= welcome screen & app install ================= */
 (function(){

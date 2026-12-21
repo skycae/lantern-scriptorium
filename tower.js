@@ -1,0 +1,329 @@
+/* The Study Tower: the game's home screen, with one floor per subject.
+   The Lantern Scriptorium (index.html) is the ground floor. Every other floor is data:
+   floors/floors.json lists the tower from top to bottom, and each open floor has its own
+   floors/<id>.json with its look, ranks and study stations. To add a floor, add a line to
+   floors.json (with "planned": true it shows boarded up), then write floors/<id>.json.
+   A floor gets a generic scene from its colours unless SCENES below has one for it.
+   Shared across floors: scholar, familiar, ink, saves, daily goal and the Polymath rank. */
+(function(){
+"use strict";
+const L=window.Lantern;if(!L)return;
+const $=s=>document.querySelector(s);
+const esc=L.esc;
+let FLOORS=[],DATA={},cur=null,station=null;
+
+/* ---------- state (kept inside the scriptorium save) ---------- */
+function T(){const S=L.S;S.tower=S.tower||{};const t=S.tower;t.xp=t.xp||{};t.done=t.done||{};t.box=t.box||{};t.sec=t.sec||{};return t}
+const xpOf=id=>T().xp[id]||0;
+function doneSet(id){return T().done[id]||(T().done[id]={})}
+function award(id,xp,ink,why){
+  const t=T(),before=rankIdx(id);t.xp[id]=(t.xp[id]||0)+xp;
+  if(ink)L.gainInk(ink,why);else L.save();
+  const after=rankIdx(id);
+  if(after>before){const r=DATA[id].ranks[after];L.toast(`New ${(DATA[id].rankLabel||DATA[id].subject).toLowerCase()} rank: ${r.name}!`,true)}
+  renderLadder();renderChip();
+}
+
+/* ---------- ranks ---------- */
+function rankIdx(id){
+  if(id==="scriptorium")return L.rankOf(L.S.ink);
+  const rs=DATA[id]?.ranks;if(!rs)return 0;let i=0;rs.forEach((r,k)=>{if(xpOf(id)>=r.at)i=k});return i}
+function rankFrac(id){const n=id==="scriptorium"?L.RANKS.length:DATA[id].ranks.length;return rankIdx(id)/(n-1)}
+const POLY=[
+  ["Wanderer","Where every scholar begins"],
+  ["Apprentice of the Tower","Reach the second rank on two floors"],
+  ["Journeyman of the Tower","Reach the second rank on every open floor"],
+  ["Polymath","Get halfway up the ranks on every open floor"],
+  ["Sage of the Tower","Reach the top rank on every open floor"]];
+function polyIdx(){
+  const open=FLOORS.filter(f=>!f.planned&&(f.kind==="scriptorium"||DATA[f.id])).map(f=>f.id);
+  const second=open.filter(id=>rankIdx(id)>=1).length,half=open.every(id=>rankFrac(id)>=.5),top=open.every(id=>rankFrac(id)>=1);
+  return top?4:half?3:second===open.length?2:second>=2?1:0}
+
+/* ---------- study time: a minute of real study on a floor is 1 xp and 1 ink, and counts toward today's goal ---------- */
+let lastAct=0,secBank=0;
+["pointerdown","keydown","scroll"].forEach(e=>addEventListener(e,()=>{lastAct=Date.now()},{passive:true,capture:true}));
+setInterval(()=>{
+  if(!cur||cur==="tower"||!DATA[cur]||document.hidden||Date.now()-lastAct>120000)return;
+  secBank+=15;const t=T();t.sec[cur]=(t.sec[cur]||0)+15;
+  if(secBank>=60){secBank-=60;const d=L.day();d.min=(d.min||0)+1;award(cur,1,1);L.renderGoal()}
+},15000);
+
+/* ---------- pixel helpers ---------- */
+const R=(x,y,w,h,f,x2="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${x2}/>`;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const dots=(n,x0,y0,w,h,c)=>{let o="";for(let i=0;i<n;i++)o+=R(x0+Math.floor(rnd()*w),y0+Math.floor(rnd()*h),1,1,c);return o};
+const arch=(x,y,w,h,f)=>{let o="";const r=w/2;for(let k=0;k<r;k++){const d=Math.round(Math.sqrt(r*r-(r-k)**2));o+=R(x+r-d,y+k,d*2,1,f)}return o+R(x,y+r,w,h-r,f)};
+const bricks=(c,step=10)=>{let o="";for(let y=0;y<90;y+=step)for(let x=(y/step)%2?0:step;x<160;x+=step*2)o+=R(x,y,step*2-1,step-1,c);return o};
+const SCENES={
+  observatory(){let o="";[[0,10,"#123a40"],[10,12,"#1f5c5a"],[22,12,"#5b8fb9"],[34,12,"#c3a6e0"],[46,14,"#3f9e7a"],[60,10,"#8fd3a0"],[70,20,"#164448"]].forEach(([y,h,c])=>o+=R(0,y,160,h,c));
+    for(let x=0;x<160;x+=4)o+=R(x,22,2,1,"#123a40")+R(x+2,34,2,1,"#5b8fb9")+R(x,46,2,1,"#c3a6e0");
+    [12,130].forEach(x=>{o+=arch(x,22,18,38,"#d9f0c8")+arch(x+2,24,14,36,"#0d1f2a")+R(x+8,26,1,34,"#d9f0c8")+R(x+2,44,14,1,"#d9f0c8")+dots(6,x+2,28,14,30,"#fff")});
+    o+=R(64,0,32,70,"#e8a83a")+R(66,0,28,70,"#0d1f2a")+dots(16,66,2,28,60,"#e6eaff");
+    o+=`<circle cx="80" cy="16" r="7" fill="#f3c9a0"/>${R(73,13,14,1,"#c98a5a")+R(73,18,14,1,"#c98a5a")}<circle cx="83" cy="15" r="7" fill="#0d1f2a"/><circle cx="74" cy="40" r="2" fill="#d9f0c8"/><circle cx="74" cy="40" r="4" fill="none" stroke="#f9c74f"/>`;
+    [[40,30],[52,18],[110,26],[122,14]].forEach(([x,h])=>{o+=R(x,0,1,h,"#3f9e7a");for(let y=2;y<h;y+=5)o+=R(x+1,y,2,1,"#8fd3a0");o+=R(x,h,2,2,"#f28c74")});
+    o+=`<g transform="rotate(-40 98 60)">${R(76,56,44,9,"#8fd3a0")+R(76,58,44,2,"#d9f0c8")+R(116,54,8,13,"#e8a83a")}</g><polygon points="88,70 96,58 104,70" fill="none" stroke="#e8a83a" stroke-width="2"/>`;return o},
+  laboratory(){let o=R(0,0,160,90,"#2a231c")+bricks("#332a21");
+    o+=R(8,22,50,3,"#6b4a2a")+R(8,44,50,3,"#6b4a2a");
+    ["#5ee6d0","#9b5de5","#7cf0c8","#e8b04a","#5ee6d0"].forEach((c,i)=>{o+=R(11+i*9,13,6,9,"#dff")+R(12+i*9,16,4,6,c)+R(12+i*9,11,4,2,"#6b4428")});
+    [["#9b5de5",14,36],["#e58fa0",30,40],["#5ee6d0",44,38]].forEach(([c,x,y])=>{o+=`<polygon points="${x},${y+8} ${x+3},${y} ${x+6},${y+8}" fill="${c}"/>`});
+    o+=R(0,72,160,18,"#1a1510");for(let x=0;x<160;x+=7)o+=R(x,71,4,1,"#5d7a3a")+R(x+1,70,2,1,"#7a8f4a");
+    [[100,"#9b5de5"],[110,"#b98cf0"],[118,"#7a3fc4"],[136,"#5ee6d0"],[144,"#3fbfa8"]].forEach(([x,c],i)=>{const h=14+(i%3)*8;o+=`<polygon points="${x},72 ${x+5},${72-h} ${x+10},72" fill="${c}"/>`});
+    o+=R(60,58,40,4,"#5a4a3a")+R(64,62,3,10,"#3a2e24")+R(93,62,3,10,"#3a2e24")+`<g opacity=".18"><circle cx="80" cy="30" r="16" fill="#f0a840" class="tw-flick"/></g>`+R(76,24,8,10,"#5a3a1c")+R(77,26,6,6,"#ffd27a")+R(79,18,2,6,"#6b4a2a");
+    return o+`<polygon points="72,58 75,50 78,58" fill="#e8b04a"/>`+R(84,54,6,4,"#c8c8d0")},
+  anatomy(){let o=R(0,0,160,90,"#2e1e22")+bricks("#36242a",12);
+    for(let i=0;i<4;i++)o+=R(0,58+i*4,160,4,i%2?"#4a2f33":"#55363a");
+    o+=arch(66,4,28,44,"#c9b48a")+arch(68,6,24,41,"#f3e6c8");
+    o+=`<g fill="none" stroke="#b23a48" stroke-width="1.5"><path d="M80 14 v28 M80 20 h-6 v10 M80 20 h6 v10 M80 30 l-4 8 M80 30 l4 8"/></g><circle cx="80" cy="12" r="3" fill="#e8a0a8"/><circle cx="80" cy="24" r="2.5" fill="#b23a48"/>`;
+    o+=R(10,20,40,3,"#6b4a2a")+R(110,20,40,3,"#6b4a2a");
+    ["#e8a0a8","#b23a48","#f3e6c8","#7aa6c9"].forEach((c,i)=>{o+=R(13+i*9,10,6,10,"#e8eef0")+R(14+i*9,13,4,7,c)});
+    o+=`<g transform="translate(120 4)">${R(2,6,6,10,"#e8eef0")}<circle cx="5" cy="4" r="3" fill="#f3e6c8"/>${R(16,6,10,10,"#e8eef0")+R(18,9,6,6,"#e8a0a8")}</g>`;
+    o+=R(0,74,160,16,"#1f1416")+R(52,62,56,4,"#8a6a4a")+R(56,66,3,8,"#5a4030")+R(101,66,3,8,"#5a4030")+R(70,58,20,4,"#f3e6c8");
+    return o+`<g opacity=".18"><circle cx="40" cy="40" r="16" fill="#f2b544" class="tw-flick"/></g>`+R(38,42,4,10,"#efe2c0")+R(39,38,2,4,"#f2b544")}
+};
+function genericScene(th){let o=R(0,0,160,90,th.bg)+bricks(th.panel)+R(0,72,160,18,"#00000055");return o+arch(66,10,28,44,th.ac2)+arch(68,12,24,41,th.bg)+dots(10,69,14,22,30,th.ac)}
+function sceneHTML(id){seed=id.length*97+3;const th=DATA[id].theme;
+  const p=L.S.profile,f=L.S.familiar;
+  return `<div class="tw-scene"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(SCENES[id]||(()=>genericScene(th)))()}</svg><span class="tw-sch">${L.scholarSVG(p)}</span><span class="tw-fam">${L.famSVG(f.kind)}</span></div>`}
+
+/* ---------- styles ---------- */
+document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Silkscreen&display=swap"><style>
+#tower{position:fixed;inset:0;z-index:30;overflow-y:auto;overscroll-behavior:contain;background:var(--t-bg);color:var(--t-ink);font:17px/1.5 "EB Garamond",Georgia,serif;transition:background .4s;
+  --t-bg:#16100d;--t-panel:#241914;--t-ink:#f1e4cc;--t-dim:#b8a68a;--t-ac:#e0b14a;--t-ac2:#7a1f2b;--t-glow:#f2b544;--t-line:#d9a441;--t-card-ink:var(--t-ink);--t-head:"Cinzel",serif}
+#tower[hidden]{display:none}
+#tower *{box-sizing:border-box;min-width:0}
+#tower .tw-in{max-width:620px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(40px + env(safe-area-inset-bottom,0px))}
+#tower h1,#tower h2,#tower h3{font-family:var(--t-head);margin:0;line-height:1.15}
+#tower h1{font-family:"Cinzel Decorative","Cinzel",serif;color:#d9a441;font-size:clamp(26px,7vw,38px)}
+#tower h2{color:var(--t-ac);font-size:clamp(21px,5.4vw,28px)}
+#tower h3{color:var(--t-ac);font-size:17px;margin-bottom:6px}
+#tower p{margin:.4em 0}
+#tower button{font:inherit;color:inherit;cursor:pointer}
+#tower button:focus-visible{outline:2px solid var(--t-ac);outline-offset:2px}
+#tower svg{display:block;width:100%;height:auto;shape-rendering:crispEdges}
+#tower .sm{font-size:15px;color:var(--t-dim)}
+#tower .card{background:var(--t-panel);color:var(--t-card-ink);border:1px solid color-mix(in srgb,var(--t-line) 55%,transparent);border-radius:6px;padding:14px;margin-top:14px}
+#tower .card .sm{color:var(--t-card-dim,var(--t-dim))}
+#tower .bar{height:8px;background:#0005;border-radius:4px;overflow:hidden;margin-top:4px}#tower .bar i{display:block;height:100%;background:var(--t-ac)}
+.tw-me{display:flex;gap:12px;align-items:center}.tw-me .pic{width:48px;flex:none}
+.tw-dome{width:56%;margin:14px auto -1px}
+.tw-floor{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;padding:12px 14px;border:0;border-left:6px solid #3b302b;border-right:6px solid #3b302b;border-top:4px solid #3b302b;text-align:start;background:linear-gradient(90deg,color-mix(in srgb,var(--g,#000) 16%,transparent),transparent 60%),repeating-linear-gradient(0deg,transparent 0 15px,#0003 15px 16px),#2b2420}
+.tw-floor .win{width:60px;height:70px;flex:none;border-radius:30px 30px 2px 2px;border:3px solid #574437}
+.tw-floor b{display:block;font-family:Cinzel,serif;font-size:17px;color:#d9a441;line-height:1.1}
+.tw-floor span{font-size:15px;color:#cbb898}
+.tw-floor .rk{margin-left:auto;font-size:13px;color:#cbb898;text-align:end;flex:none;max-width:34%}
+.tw-floor:not([disabled]):hover .win{box-shadow:0 0 18px var(--g)}
+.tw-floor[disabled]{cursor:default;filter:saturate(.25) brightness(.7)}
+.tw-ground{height:10px;background:#3a2a1c;border-radius:2px;margin:0 -10px}
+.tw-cellar{border-color:#22302d;background:linear-gradient(90deg,color-mix(in srgb,var(--g) 16%,transparent),transparent 60%),repeating-linear-gradient(0deg,transparent 0 15px,#0004 15px 16px),#1d2422}
+.tw-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.tw-btn{background:none;border:1px solid var(--t-line);color:var(--t-line);border-radius:4px;padding:8px 12px;min-height:44px;font-family:Cinzel,serif;font-size:14px;flex:none}
+.tw-chip{margin-left:auto;font-size:13px;color:var(--t-dim);text-align:end}
+.tw-scene{position:relative;border:3px solid var(--t-line);border-radius:4px;overflow:hidden;aspect-ratio:16/8;box-shadow:0 0 40px color-mix(in srgb,var(--t-glow) 30%,transparent)}
+.tw-scene>svg{position:absolute;inset:0;height:100%}
+.tw-sch{position:absolute;left:22%;bottom:6%;width:13%}.tw-fam{position:absolute;left:37%;bottom:6%;width:10%}
+.tw-sch svg,.tw-fam svg{shape-rendering:crispEdges}
+.tw-say{margin-top:10px;font-size:16px}.tw-say b{color:var(--t-ac)}
+.tw-st{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:12px}
+.tw-st button,.tw-opt{min-height:44px;background:color-mix(in srgb,var(--t-ac2) 28%,var(--t-panel));color:var(--t-card-ink);border:1px solid color-mix(in srgb,var(--t-ac) 50%,transparent);border-radius:4px;padding:8px 12px;text-align:start}
+.tw-st button b{display:block;font-family:var(--t-head);color:var(--t-ac);font-size:15px}.tw-st button span{font-size:14px;color:var(--t-card-dim,var(--t-dim))}
+.tw-st button[aria-pressed=true]{box-shadow:0 0 0 2px var(--t-ac) inset}
+.tw-opts{display:grid;gap:8px;margin-top:10px}
+.tw-opt.ok{background:color-mix(in srgb,#3fa36b 55%,var(--t-panel));border-color:#7fe0a5}
+.tw-opt.no{opacity:.55;text-decoration:line-through}
+.tw-opt.pick{box-shadow:0 0 0 2px var(--t-ac) inset}
+.tw-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.tw-chips .tw-opt{padding:8px 12px}
+.tw-chips .tw-opt.on{box-shadow:0 0 0 2px var(--t-ac) inset}
+.tw-msg{min-height:1.4em;color:var(--t-ac);font-weight:600;margin-top:8px}
+.tw-lbl{font-family:Silkscreen,monospace;font-size:13px;color:var(--t-ac);margin:6px 0 2px}
+.tw-log{border-left:4px solid var(--t-ac);padding:6px 10px;margin-top:8px;font-size:16px;background:#00000014}
+.tw-timer{display:flex;align-items:center;gap:10px;margin-top:12px;font-family:Silkscreen,monospace;font-size:13px}.tw-timer b{font-family:"Pixelify Sans";font-size:22px;color:var(--t-ac)}.tw-timer .bar{flex:1;margin:0!important}
+.tw-lad{display:grid;gap:10px;margin-top:6px}
+.tw-lad>div{display:grid;grid-template-columns:22px 1fr auto;gap:4px 10px;align-items:start}
+.tw-lad em{width:16px;height:16px;margin:4px 3px;border:2px solid var(--t-ac);transform:rotate(45deg);display:block}
+.tw-lad .got em{background:var(--t-ac)}.tw-lad .no{opacity:.75}
+.tw-lad b{font-family:var(--t-head);font-size:15px}.tw-lad small{grid-column:2/4;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
+.tw-lad .h{font-size:13px;color:var(--t-card-dim,var(--t-dim));text-align:end}
+.tw-stats{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin-top:8px}.tw-stats dt{color:var(--t-card-dim,var(--t-dim))}.tw-stats dd{margin:0}
+.tw-star{cursor:pointer;shape-rendering:geometricPrecision}
+.tw-sky{background:#070a20;border-radius:4px;shape-rendering:geometricPrecision!important}
+@keyframes twf{50%{opacity:.7}}.tw-flick{animation:twf 2.4s infinite alternate}
+@media(prefers-reduced-motion:reduce){.tw-flick{animation:none}}
+.hbtn#btnTower svg{width:16px;height:16px}
+</style>`);
+
+/* ---------- root ---------- */
+const root=document.createElement("div");root.id="tower";root.hidden=true;root.innerHTML=`<div class="tw-in" id="twIn"></div>`;document.body.append(root);
+const IN=()=>$("#twIn");
+function theme(th){const s=root.style;const map={bg:"--t-bg",panel:"--t-panel",ink:"--t-ink",dim:"--t-dim",ac:"--t-ac",ac2:"--t-ac2",glow:"--t-glow",line:"--t-line",cardInk:"--t-card-ink",cardDim:"--t-card-dim",head:"--t-head"};
+  for(const[k,v]of Object.entries(map))s.removeProperty(v);if(th)for(const[k,v]of Object.entries(th))if(map[k])s.setProperty(map[k],v)}
+
+function renderTower(){
+  theme(null);
+  const p=L.S.profile,pi=polyIdx(),nx=POLY[pi+1];
+  const dome=`<svg class="tw-dome" viewBox="0 0 64 34" aria-hidden="true">${arch(4,4,56,30,"#3b302b")+arch(8,8,48,26,"#1b2260")+R(29,8,6,26,"#0b0f2a")+R(31,12,1,1,"#fff")+R(33,18,1,1,"#f5d76e")+R(30,24,1,1,"#fff")+R(30,0,4,4,"#d9a441")}</svg>`;
+  IN().innerHTML=`<h1>The Study Tower</h1><p class="sm">Tap a lit room to climb to it. Your scholar, familiar and ink go with you to every floor.</p>
+  <div class="card tw-me"><div class="pic">${L.scholarSVG(p)}</div><div style="flex:1"><h3 style="margin:0">${esc(p.name)} · ${POLY[pi][0]}</h3>
+  <div class="sm">${L.S.ink.toLocaleString()} ink · ${nx?"Next, "+nx[0]+": "+nx[1].toLowerCase():"The highest rank in the tower"}</div><div class="bar"><i style="width:${(pi/(POLY.length-1))*100}%"></i></div></div></div>
+  ${dome}<div id="twFloors"></div>
+  <div class="card"><h3>The Polymath rank</h3><p class="sm">Every floor has its own rank ladder. The Polymath rank rises as you climb on more than one.</p><div class="tw-lad">${POLY.map((r,i)=>`<div class="${i<=pi?"got":"no"}"><em></em><b>${r[0]}</b><span></span><small>${r[1]}</small></div>`).join("")}</div></div>`;
+  $("#twFloors").innerHTML=FLOORS.map(f=>{
+    if(f.planned||(!f.kind&&!DATA[f.id]))return `<button class="tw-floor" disabled><div class="win" style="background:${f.win}"></div><div><b>${esc(f.name)}</b><span>${esc(f.subject)}, ${f.planned?"planned":"loading"}</span></div></button>`;
+    const rk=f.kind==="scriptorium"?L.RANKS[rankIdx(f.id)][1]:DATA[f.id].ranks[rankIdx(f.id)].name;
+    return `${f.cellar?'<div class="tw-ground"></div>':""}<button class="tw-floor ${f.cellar?"tw-cellar":""}" data-k="${f.id}" style="--g:${f.glow}"><div class="win" style="background:${f.win}"></div><div><b>${esc(f.name)}</b><span>${esc(f.short)}</span></div><div class="rk">${esc(f.subject)}<br>${esc(rk)}</div></button>`}).join("");
+  $("#twFloors").querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>go(b.dataset.k));
+}
+
+function renderChip(){const c=$("#twChip");if(c&&DATA[cur])c.textContent=DATA[cur].ranks[rankIdx(cur)].name}
+function renderLadder(){
+  const box=$("#twLad");if(!box||!DATA[cur])return;const d=DATA[cur],k=rankIdx(cur),xp=xpOf(cur),nxt=d.ranks[k+1];
+  const mins=Math.round((T().sec[cur]||0)/60);
+  $("#twLadH").textContent=`${d.rankLabel||d.subject} ranks · you are ${d.ranks[k].name}`;
+  box.innerHTML=d.ranks.map((r,i)=>`<div class="${i<=k?"got":"no"}"><em></em><b>${esc(r.name)}</b><span class="h">${r.hours?"about "+r.hours.toLocaleString()+" hrs":"start"}</span><small>${esc(r.equiv)}</small></div>`).join("")+
+   `<div style="display:block"><div class="bar"><i style="width:${nxt?Math.min(100,(xp-d.ranks[k].at)/(nxt.at-d.ranks[k].at)*100):100}%"></i></div><p class="sm">${mins} min studied here · ${xp.toLocaleString()} study points${nxt?`, ${(nxt.at-xp).toLocaleString()} more to ${esc(nxt.name)}`:""}. A minute of study is 1 point; right answers add more.</p></div>`;
+}
+
+function renderFloor(id){
+  const d=DATA[id];theme(d.theme);station=null;
+  IN().innerHTML=`<div class="tw-top"><button class="tw-btn" id="twBack" aria-label="Back to the tower stairs">↕ Stairs</button><h2>${esc(d.name)}</h2><span class="tw-chip" id="twChip"></span></div>
+  ${sceneHTML(id)}<p class="tw-say"><b>${esc(L.S.familiar.name)}:</b> ${esc(d.greet)}</p><p class="sm">${esc(d.vibe)}</p>
+  <div class="tw-st" id="twSt">${d.stations.map((s,i)=>`<button data-i="${i}" aria-pressed="false"><b>${esc(s.title)}</b><span>${esc(s.blurb)}</span></button>`).join("")}</div>
+  <div class="card" id="twWork" hidden></div>
+  <div class="card"><h3 id="twLadH"></h3><div class="tw-lad" id="twLad"></div></div>
+  ${d.links?`<div class="card"><h3>Further study</h3>${d.links.map(l=>`<p><a href="${esc(l.url)}" style="color:var(--t-ac)" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="sm">${esc(l.note||"")}</span></p>`).join("")}</div>`:""}
+  <p style="text-align:center;margin-top:20px"><button class="tw-btn" id="twBack2">Back down the stairs</button></p>`;
+  $("#twBack").onclick=$("#twBack2").onclick=()=>go("tower");
+  $("#twSt").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("#twSt").querySelectorAll("button").forEach(c=>c.setAttribute("aria-pressed",c===b));openStation(+b.dataset.i)});
+  renderChip();renderLadder();root.scrollTop=0;
+}
+function openStation(i){stopTimer();const s=DATA[cur].stations[i];station=s;const w=$("#twWork");w.hidden=false;(KINDS[s.type]||(()=>{w.textContent="Coming soon."}))(w,s);w.scrollIntoView({behavior:"smooth",block:"start"})}
+
+/* ---------- station kinds (reusable by any floor) ---------- */
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function ask(box,q,opts,ans,why,onDone){
+  box.innerHTML=`<p><b>${esc(q)}</b></p><div class="tw-opts">${opts.map((o,i)=>`<button class="tw-opt" data-i="${i}">${esc(o)}</button>`).join("")}</div><p class="tw-msg"></p>`;
+  let tries=0,done=false;
+  box.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{if(done)return;const i=+b.dataset.i,m=box.querySelector(".tw-msg");tries++;
+    if(i===ans){done=true;b.classList.add("ok");m.textContent=(tries===1?"Right! ":"Yes, that's it. ")+(why||"");onDone&&onDone(tries===1)}
+    else{b.classList.add("no");m.textContent="Not quite. Try another."}});
+}
+const KINDS={
+  /* lesson units: read a few cards, then one check question. Good for the Study Alcove of any floor. */
+  lessons(w,s){
+    const ds=doneSet(cur);
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"No timer here. Read at your own pace.")}</p><div class="tw-opts">${s.units.map((u,i)=>`<button class="tw-opt" data-i="${i}">${ds["L:"+u.id]?"✦ ":""}${esc(u.title)} <span class="sm">· ${esc(u.level||"")}</span></button>`).join("")}</div>`;
+    w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>unit(w,s,s.units[+b.dataset.i]));
+  },
+  /* a quiz round of 5, favouring questions you have missed or not seen (simple spaced repetition) */
+  quiz(w,s){
+    const box=T().box[cur]||(T().box[cur]={});
+    const pool=s.questions.map((q,i)=>({q,i,b:box[i]??-1})).sort((a,b)=>a.b-b.b||Math.random()-.5).slice(0,5);
+    let n=0,right=0;
+    const next=()=>{if(n>=pool.length){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><h3>${right} of ${pool.length} right</h3><p class="sm">Missed ones come back sooner next round.</p><button class="tw-opt" id="twAgain">Another round</button>`;$("#twAgain").onclick=()=>KINDS.quiz(w,s);return}
+      const {q,i}=pool[n];const order=shuffle(q.a.map((t,k)=>({t,k})));
+      w.innerHTML=`<p class="tw-lbl">${esc(s.title)} · ${n+1} of ${pool.length}${q.topic?" · "+esc(q.topic):""}</p><div id="twQ"></div>`;
+      ask($("#twQ"),q.q,order.map(o=>o.t),order.findIndex(o=>o.k===q.ok),q.why,first=>{box[i]=first?(box[i]>0?box[i]+1:1):0;if(first){right++;award(cur,2,3)}else L.save();
+        $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twNext">${n+1<pool.length?"Next question":"See my score"}</button>`);$("#twNext").onclick=()=>{n++;next()}})};
+    next();
+  },
+  /* identify: a mystery item and a clue. Guess first, then run the tests, then see if you were right. */
+  identify(w,s){
+    const c=s.cases[Math.floor(Math.random()*s.cases.length)],item=s.items.find(x=>x.name===c.item);
+    const others=shuffle(s.items.filter(x=>x!==item)).slice(0,3),choices=shuffle([item,...others]);
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)} · mystery ${esc(s.noun||"specimen")}</p><h3>${esc(c.clue)}</h3><p>Make your guess first, then test it.</p>
+    <div class="tw-opts" id="twG">${choices.map(x=>`<button class="tw-opt" data-n="${esc(x.name)}">${esc(x.name)}</button>`).join("")}</div><div id="twTests"></div><div id="twLog"></div><p class="tw-msg" id="twM"></p>`;
+    let guess=null;const ran=new Set();
+    w.querySelectorAll("#twG .tw-opt").forEach(b=>b.onclick=()=>{if(guess)return;guess=b.dataset.n;b.classList.add("pick");
+      $("#twTests").innerHTML=`<p style="margin-top:12px"><b>${esc(s.testsLabel||"Lab stations")}:</b></p><div class="tw-chips">${s.tests.map(t=>`<button class="tw-opt" data-k="${t.key}">${esc(t.label)}</button>`).join("")}</div>`;
+      $("#twTests").querySelectorAll(".tw-opt").forEach(t=>t.onclick=()=>{const k=t.dataset.k;if(ran.has(k))return;ran.add(k);t.classList.add("on");
+        $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(s.tests.find(x=>x.key===k).label)}.</b> ${esc(item.props[k]||"No result.")}</div>`);
+        if(ran.size===s.tests.length){const ok=guess===item.name;$("#twM").textContent=(ok?`Your guess was right: ${item.name}. `:`It's ${item.name}, not ${guess}. `)+(item.note||"");
+          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;
+          $("#twM").insertAdjacentHTML("afterend",`<button class="tw-opt" id="twNext" style="margin-top:8px">Next ${esc(s.noun||"specimen")}</button>`);$("#twNext").onclick=()=>KINDS.identify(w,s)}})});
+  },
+  /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
+  cabinet(w,s){
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-chips">${s.items.map((x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`).join("")}</div><div id="twCab"></div>`;
+    w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{w.querySelectorAll(".tw-opt").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
+      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>`});
+  },
+  /* the scientist's loop: hypothesis, readings before the clock runs out, verdict */
+  mission(w,s){
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-opts">${s.missions.map((m,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["M:"+m.id]?"✦ ":""}${esc(m.target)} <span class="sm">· ${esc(m.level||"")}</span></button>`).join("")}</div>`;
+    w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runMission(w,s,s.missions[+b.dataset.i]));
+  },
+  /* star map: tap the named stars; lines and names appear as you find them */
+  sky(w,s){
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-opts">${s.sets.map((c,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["S:"+c.name]?"✦ ":""}${esc(c.name)} <span class="sm">· ${esc(c.when)}</span></button>`).join("")}</div>`;
+    w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runSky(w,s,s.sets[+b.dataset.i]));
+  },
+  /* a link out to a whole interactive lesson somewhere else */
+  link(w,s){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p>${esc(s.text)}</p><p><a class="tw-opt" style="display:inline-block;text-decoration:none" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.button||"Open it")}</a></p>`}
+};
+function unit(w,s,u){
+  let k=0;const show=()=>{const c=u.cards[k];
+    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
+    $("#twBk").onclick=()=>KINDS.lessons(w,s);$("#twNx").onclick=()=>{k++;k<u.cards.length?show():check()}};
+  const check=()=>{const q=u.check;w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · check</p><div id="twQ"></div>`;
+    ask($("#twQ"),q.q,q.a,q.ok,q.why,first=>{const d=doneSet(cur),was=d["L:"+u.id];d["L:"+u.id]=1;award(cur,was?1:5,was?1:8,was?null:"lesson learned");
+      $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)})};
+  show();
+}
+let tick=null;const stopTimer=()=>{clearInterval(tick);tick=null};
+function runMission(w,s,m){
+  stopTimer();const total=m.time||120;let left=total,hyp=-1;const got=new Set();
+  const fmt=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;
+  w.innerHTML=`<p class="tw-lbl">Now observing: ${esc(m.target)}</p><h3>${esc(m.q)}</h3><p class="sm">Make your hypothesis, then take every reading before ${esc(m.short||m.target)} sets.</p>
+  <div class="tw-opts" id="twH">${m.hyp.map((h,i)=>`<button class="tw-opt" data-i="${i}">${esc(h)}</button>`).join("")}</div>
+  <div class="tw-timer">${esc(m.short||m.target)} sets in <b id="twTm">${fmt(total)}</b><div class="bar"><i id="twTb" style="width:100%"></i></div></div><div id="twR"></div><div id="twLog"></div><p class="tw-msg" id="twM"></p>`;
+  w.querySelectorAll("#twH .tw-opt").forEach(b=>b.onclick=()=>{if(hyp>=0)return;hyp=+b.dataset.i;b.classList.add("pick");
+    $("#twLog").innerHTML=`<div class="tw-log"><b>Observing log.</b> Hypothesis: ${esc(m.hyp[hyp])}.</div>`;
+    $("#twR").innerHTML=`<p style="margin-top:12px"><b>Point an instrument:</b></p><div class="tw-chips">${m.readings.map((r,i)=>`<button class="tw-opt" data-i="${i}">${esc(r.tool)}</button>`).join("")}</div>`;
+    $("#twR").querySelectorAll(".tw-opt").forEach(c=>c.onclick=()=>{const i=+c.dataset.i;if(got.has(i)||!tick)return;got.add(i);c.classList.add("on");
+      $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(m.readings[i].tool)}.</b> ${esc(m.readings[i].text)}</div>`);
+      if(got.size===m.readings.length){stopTimer();$("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>What scientists think.</b> ${esc(m.verdict)}</div>`);
+        $("#twM").textContent=(m.fit?.[hyp]||"Now you have evidence to decide.")+" A wrong guess is never a loss: it's data.";
+        const d=doneSet(cur),was=d["M:"+m.id];d["M:"+m.id]=1;award(cur,was?3:10,was?3:15,was?null:"mission logged");
+        if(m.check){$("#twM").insertAdjacentHTML("afterend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)})}}});
+    tick=setInterval(()=>{left--;$("#twTm").textContent=fmt(left);$("#twTb").style.width=left/total*100+"%";
+      if(left<=0){stopTimer();$("#twM").innerHTML=`${esc(m.short||m.target)} has set. Your readings stay in the log. `;const b=document.createElement("button");b.className="tw-opt";b.textContent="Try again tomorrow night";b.onclick=()=>runMission(w,s,m);$("#twM").append(b)}},1000)});
+}
+function runSky(w,s,c){
+  seed=c.name.length*31;let bg="";for(let i=0;i<46;i++)bg+=`<circle cx="${(rnd()*120).toFixed(1)}" cy="${(rnd()*100).toFixed(1)}" r="${(rnd()*.6+.25).toFixed(2)}" fill="#c9d3f0" opacity=".55"/>`;
+  const st=c.stars;let k=0;
+  w.innerHTML=`<p class="tw-lbl">Star map · ${esc(c.name)}</p><p class="sm">${esc(c.about)}</p>
+  <svg viewBox="0 0 120 100" class="tw-sky">${bg}<g id="twLn"></g>${st.map((x,i)=>`<circle cx="${x[0]}" cy="${x[1]}" r="${x[3]||1.6}" fill="${x[4]||"#f4f6ff"}"/><circle class="tw-star" data-i="${i}" cx="${x[0]}" cy="${x[1]}" r="7" fill="transparent"/>`).join("")}<g id="twNm"></g></svg>
+  <p id="twAsk" style="margin-top:8px"></p><p class="tw-msg" id="twM"></p>`;
+  const name=i=>`<text x="${st[i][0]}" y="${st[i][1]-3.5}" font-size="4" fill="#f5d76e" text-anchor="middle" font-family="Cinzel">${esc(st[i][2])}</text>`;
+  const ask=()=>{if(k>=c.tasks.length){$("#twLn").innerHTML=c.lines.map(([a,b])=>`<line x1="${st[a][0]}" y1="${st[a][1]}" x2="${st[b][0]}" y2="${st[b][1]}" stroke="#f5d76e" stroke-width=".5" opacity=".8"/>`).join("");
+      $("#twNm").innerHTML=st.map((x,i)=>x[2]?name(i):"").join("");$("#twAsk").innerHTML=`<b>${esc(c.name)} found.</b> ${esc(c.done)}`;
+      const d=doneSet(cur),was=d["S:"+c.name];d["S:"+c.name]=1;award(cur,was?2:8,was?2:10,was?null:"constellation learned");return}
+    $("#twAsk").innerHTML=`<b>Find ${esc(c.tasks[k].find)}.</b> ${esc(c.tasks[k].hint)}`};
+  w.querySelectorAll(".tw-star").forEach(e=>e.onclick=()=>{if(k>=c.tasks.length)return;const i=+e.dataset.i,t=c.tasks[k];
+    if(i===t.star){$("#twNm").insertAdjacentHTML("beforeend",name(i));$("#twM").textContent=t.why||"";k++;ask()}
+    else $("#twM").textContent=st[i][2]?`That's ${st[i][2]}. Keep looking.`:"Not that one. Keep looking."});
+  ask();
+}
+
+/* ---------- navigation: #tower, #<floor id>, anything else is the scriptorium ---------- */
+function go(id){if(id==="scriptorium"){location.hash="scriptorium";return}location.hash=id}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));stopTimer();
+  if(h==="tower"){cur="tower";root.hidden=false;renderTower();document.title="The Study Tower";return}
+  if(DATA[h]){cur=h;root.hidden=false;renderFloor(h);document.title=DATA[h].name;return}
+  cur=null;root.hidden=true;document.title="The Lantern Scriptorium";
+}
+addEventListener("hashchange",route);
+
+/* stairs button in the scriptorium's top bar */
+const hb=$(".hud-btns");if(hb){const b=document.createElement("button");b.className="hbtn";b.id="btnTower";b.title="Climb the tower stairs to other floors";
+  b.innerHTML=`<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14h4v-3h3V8h3V5h2V3h-4v3H7v3H4v3H2z" fill="currentColor"/></svg><span class="lbl">Tower</span>`;b.onclick=()=>go("tower");hb.prepend(b)}
+
+(async function boot(){
+  try{FLOORS=await (await fetch("floors/floors.json")).json()}catch(e){console.warn("tower: no floor list",e);return}
+  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();d.stations.forEach(st=>{if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[]});DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
+  let first=false;try{first=sessionStorage.getItem("tower-seen")!=="1";sessionStorage.setItem("tower-seen","1")}catch{}
+  if(!location.hash&&first)history.replaceState(null,"","#tower");
+  route();
+})();
+})();

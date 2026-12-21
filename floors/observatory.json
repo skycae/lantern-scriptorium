@@ -1,0 +1,231 @@
+{
+  "id": "observatory",
+  "name": "Planetary Observatory",
+  "subject": "Astronomy",
+  "greet": "The dome is open and Jupiter is up. Shall we look at something real tonight?",
+  "vibe": "Solarpunk evening at the top of the tower: jade and teal walls, a lavender-to-sunflower sky, hanging vines and a brass-and-jade telescope. Study here is the scientist's loop: observe a real world, make a guess, measure before it sets, then decide.",
+  "theme": {"bg": "#123a40", "panel": "#fdf3dc", "ink": "#e9f7ee", "dim": "#a9d3c4", "ac": "#c9701f", "ac2": "#f9c74f", "glow": "#c3a6e0", "line": "#e8a83a", "cardInk": "#123a40", "cardDim": "#4f7d72", "head": "\"Pixelify Sans\", Cinzel, sans-serif"},
+  "ranks": [
+    {"name": "Cadet", "at": 0, "hours": 0, "equiv": "Where every astronomer begins"},
+    {"name": "Stargazer", "at": 1200, "hours": 20, "equiv": "Like a primary school space unit: the sky, the Moon, the planets"},
+    {"name": "Explorer", "at": 3600, "hours": 60, "equiv": "Like an evening amateur astronomy class"},
+    {"name": "Scientist", "at": 12000, "hours": 200, "equiv": "Like high school earth and space science plus a first-year university astronomy course"},
+    {"name": "Researcher", "at": 30000, "hours": 500, "equiv": "Like three or four university astronomy courses, with real data and coding"}
+  ],
+  "stations": [
+    {"type": "mission", "title": "Telescope", "blurb": "Guess, then measure before the world sets",
+     "intro": "Pick a world. Your familiar asks a question, you make a hypothesis, then take every reading before it sinks below the horizon.",
+     "missions": [
+      {"id": "europa", "target": "Europa, an icy moon of Jupiter", "short": "Europa", "level": "Cadet", "time": 120,
+       "q": "Could anything live under Europa's ice?",
+       "hyp": ["Yes, there is liquid water down there", "No, it is frozen solid", "I'm not sure yet"],
+       "readings": [
+        {"tool": "Thermometer", "text": "Infrared reading: the surface is about −160 °C. Far too cold for liquid water on top."},
+        {"tool": "Magnetometer", "text": "The Galileo probe sensed Europa's magnetic field change as Jupiter's field swept past it: the sign of salty water, which carries electricity, under the ice."},
+        {"tool": "Squeeze test", "text": "Jupiter's gravity stretches and squeezes Europa on every 3.5-day orbit. The flexing warms its insides, the way a paperclip warms up when you bend it back and forth."}
+       ],
+       "verdict": "A salty ocean, with more water than all of Earth's oceans, probably lies under ice about 15 to 25 km thick. Whether anything lives there is still unknown. NASA's Europa Clipper arrives in 2030 to look closer.",
+       "fit": ["Your hypothesis fits the readings.", "The readings point the other way.", "Now you have evidence to decide."],
+       "check": {"q": "What keeps Europa's hidden ocean from freezing?", "a": ["Sunlight shining through the ice", "Heat from being squeezed by Jupiter's gravity", "Hot air above the surface"], "ok": 1, "why": "Tidal heating: Jupiter's pull flexes the moon and warms it from inside."}},
+      {"id": "titan", "target": "Titan, the biggest moon of Saturn", "short": "Titan", "level": "Cadet", "time": 120,
+       "q": "Could you go swimming in Titan's lakes?",
+       "hyp": ["Yes, they are lakes of water", "They are lakes, but not of water", "There are no lakes on Titan"],
+       "readings": [
+        {"tool": "Thermometer", "text": "The surface is about −179 °C. Any water there is frozen as hard as rock."},
+        {"tool": "Radar", "text": "The Cassini probe's radar saw smooth, dark patches near the north pole: lakes and seas of liquid. The biggest, Kraken Mare, is about the size of the Caspian Sea."},
+        {"tool": "Spectroscope", "text": "The liquid is methane and ethane, the gases we burn for cooking on Earth. At Titan's cold they are liquid, and they fall as rain."},
+        {"tool": "Barometer", "text": "The air pressure is about one and a half times Earth's, in a thick, hazy atmosphere that is mostly nitrogen."}
+       ],
+       "verdict": "Titan is the only world besides Earth known to have liquid lakes, rivers and rain on its surface, but the liquid is methane and ethane, not water. NASA's Dragonfly, a flying drone lander, is planned to launch in 2028 to explore it.",
+       "fit": ["Not water: the readings show it is too cold for that.", "Your hypothesis fits the readings.", "The radar found lakes after all."],
+       "check": {"q": "What fills Titan's lakes?", "a": ["Water", "Liquid methane and ethane", "Lava"], "ok": 1, "why": "At about −179 °C, methane and ethane are liquids."}},
+      {"id": "mars", "target": "Mars, the red planet", "short": "Mars", "level": "Cadet", "time": 120,
+       "q": "Did water ever flow on Mars?",
+       "hyp": ["Yes, long ago", "No, never", "Yes, and rivers still flow there today"],
+       "readings": [
+        {"tool": "Camera", "text": "Dry river valleys and a fan-shaped delta in Jezero Crater, where the Perseverance rover landed in 2021. A river once flowed into a lake there."},
+        {"tool": "Thermometer", "text": "The average temperature is about −60 °C, and the air is less than 1% as thick as Earth's. Liquid water on the surface would quickly freeze or boil away."},
+        {"tool": "Radar", "text": "Water ice sits in the polar caps and under the ground across much of the planet."},
+        {"tool": "Rock kit", "text": "The Curiosity and Perseverance rovers found clays and layered rocks that only form in water."}
+       ],
+       "verdict": "Billions of years ago Mars had rivers and lakes. Today its water is mostly frozen. Whether life ever began there is still an open question; Perseverance has sealed rock samples that a future mission may bring back to Earth.",
+       "fit": ["Your hypothesis fits the readings.", "The rocks and river valleys say otherwise.", "Long ago, yes, but not today: it is too cold and the air is too thin."],
+       "check": {"q": "Why can't liquid water stay on the surface of Mars today?", "a": ["The air is too thin and it is too cold", "It is too hot", "Mars has no gravity"], "ok": 0, "why": "With such thin air and freezing cold, water freezes or boils off."}},
+      {"id": "enceladus", "target": "Enceladus, a small moon of Saturn", "short": "Enceladus", "level": "Explorer", "time": 120,
+       "q": "What are the jets shooting out of Enceladus?",
+       "hyp": ["Water from an ocean under the ice", "Lava from volcanoes", "Dust kicked up by meteorites"],
+       "readings": [
+        {"tool": "Camera", "text": "About a hundred jets spray from four long cracks near the south pole, nicknamed the tiger stripes."},
+        {"tool": "Spectroscope", "text": "The spray is water vapour and ice grains, with salt, tiny bits of rock and simple carbon-based molecules mixed in."},
+        {"tool": "Thermometer", "text": "The tiger stripes are much warmer than the ice around them: heat is leaking out from inside."},
+        {"tool": "Particle catcher", "text": "Cassini flew through the plumes and found hydrogen gas, a possible food for microbes, like at the hot vents on Earth's sea floor."}
+       ],
+       "verdict": "Enceladus has a salty ocean under its ice, and it sprays some of it into space. That spray even makes one of Saturn's rings, the E ring. It is one of the best places in the solar system to look for life.",
+       "fit": ["Your hypothesis fits the readings.", "No lava here: the jets are water.", "Not dust: the jets come from cracks, and they are water."],
+       "check": {"q": "Why is Enceladus exciting for scientists looking for life?", "a": ["It has liquid water, energy and carbon chemistry", "It is the biggest moon", "It is closest to the Sun"], "ok": 0, "why": "Water, energy and carbon compounds are three things life as we know it needs."}},
+      {"id": "venus", "target": "Venus, Earth's neighbour", "short": "Venus", "level": "Explorer", "time": 120,
+       "q": "Could anything live on the surface of Venus?",
+       "hyp": ["Yes, it is Earth's twin", "No, it is far too harsh", "Only at the cooler poles"],
+       "readings": [
+        {"tool": "Thermometer", "text": "The surface is about 465 °C everywhere, poles included. That is hotter than Mercury and hot enough to melt lead."},
+        {"tool": "Barometer", "text": "The air pressure is about 90 times Earth's, like being 900 m deep in the ocean."},
+        {"tool": "Spectroscope", "text": "The air is mostly carbon dioxide, under clouds of sulfuric acid. The carbon dioxide traps heat: a runaway greenhouse effect."},
+        {"tool": "Radar", "text": "The Magellan probe mapped the surface through the clouds: volcanoes and lava plains everywhere."}
+       ],
+       "verdict": "Venus is about the same size as Earth, but its surface is one of the harshest places in the solar system. Some scientists wonder about the milder cloud layers about 50 km up, but there is no evidence of life there.",
+       "fit": ["Same size as Earth, but nothing like it: the readings say no.", "Your hypothesis fits the readings.", "The poles are just as hot: the thick air spreads the heat everywhere."],
+       "check": {"q": "Why is Venus hotter than Mercury, even though Mercury is closer to the Sun?", "a": ["Its thick carbon dioxide air traps heat", "It has more volcanoes than any planet", "It spins faster"], "ok": 0, "why": "A runaway greenhouse effect keeps the heat in."}}
+     ]},
+    {"type": "sky", "title": "Star map", "blurb": "Learn the constellations by finding them",
+     "intro": "Tap the stars your familiar names. The pictures are simplified, but the patterns and star names are real.",
+     "sets": [
+      {"name": "Orion, the hunter", "when": "Winter evenings",
+       "about": "Orion stands high on winter evenings, and you can see him from almost everywhere on Earth.",
+       "stars": [[30,22,"Betelgeuse",2.6,"#ffb27a"],[76,26,"Bellatrix",1.8],[48,54,"Alnitak",1.6],[55,50,"Alnilam",1.6],[62,46,"Mintaka",1.6],[38,84,"Saiph",1.8],[82,80,"Rigel",2.5,"#bcd4ff"],[8,78,"Sirius",3,"#e6f0ff"]],
+       "lines": [[0,1],[0,2],[1,4],[2,3],[3,4],[2,5],[4,6]],
+       "tasks": [
+        {"find": "Alnilam", "hint": "The belt is three bright stars in a short straight row. Alnilam is the middle one.", "star": 3, "why": "Alnilam, the middle of Orion's belt."},
+        {"find": "Betelgeuse", "hint": "Orion's left shoulder, as you look at him, glows orange-red.", "star": 0, "why": "Betelgeuse is a red supergiant, so big it would swallow Mars's orbit if it sat where the Sun is."},
+        {"find": "Rigel", "hint": "His foot, diagonally across from Betelgeuse, shines blue-white.", "star": 6, "why": "Blue-white stars like Rigel are much hotter than red ones like Betelgeuse."},
+        {"find": "Sirius", "hint": "Follow the belt down and to the left until you reach the brightest star in the night sky.", "star": 7, "why": "Sirius, the Dog Star: about 8.6 light-years away."}
+       ],
+       "done": "Star-hopping, like following the belt to Sirius, is how astronomers find their way around the sky."},
+      {"name": "The Big Dipper and the North Star", "when": "All year, northern sky",
+       "about": "The Big Dipper is part of the Great Bear. In the northern hemisphere it never sets, and it points to the North Star.",
+       "stars": [[82,68,"Dubhe",2],[84,80,"Merak",1.9],[70,84,"Phecda",1.8],[68,72,"Megrez",1.4],[56,74,"Alioth",2],[44,76,"Mizar",1.9],[32,86,"Alkaid",1.9],[72,18,"Polaris",2.1],[52,24,"",1.3],[40,20,"",1.1]],
+       "lines": [[6,5],[5,4],[4,3],[3,0],[0,1],[1,2],[2,3],[0,7],[7,8],[8,9]],
+       "tasks": [
+        {"find": "Dubhe", "hint": "The bowl's two outer stars are the Pointers. Dubhe is the one at the top of the bowl.", "star": 0, "why": "Dubhe and Merak are the Pointers."},
+        {"find": "Polaris", "hint": "Follow the Pointers up from Merak through Dubhe, about five times the gap between them.", "star": 7, "why": "Polaris, the North Star, sits almost exactly above Earth's North Pole, so it barely moves all night."},
+        {"find": "Mizar", "hint": "The middle star of the handle, where it bends.", "star": 5, "why": "Sharp eyes can see a faint companion, Alcor, right beside Mizar. It was an old eyesight test."}
+       ],
+       "done": "Face Polaris and you are facing north. The whole sky seems to turn around it through the night."},
+      {"name": "Cassiopeia, the queen", "when": "Autumn evenings, northern sky",
+       "about": "Cassiopeia is a bright W or M shape on the other side of Polaris from the Big Dipper.",
+       "stars": [[18,40,"Caph",1.7],[38,58,"Schedar",1.9],[58,42,"Navi",1.9],[76,58,"Ruchbah",1.6],[96,40,"Segin",1.3]],
+       "lines": [[0,1],[1,2],[2,3],[3,4]],
+       "tasks": [
+        {"find": "Navi", "hint": "The middle point of the W.", "star": 2, "why": "Navi was a nickname given by an astronaut, Gus Grissom, who used stars to steer by."},
+        {"find": "Schedar", "hint": "The first low point of the W, on the left.", "star": 1, "why": "Schedar is an orange giant star, its name from the Arabic for breast."}
+       ],
+       "done": "When the Big Dipper is low, Cassiopeia is high, and the other way round. Between them, they always help you find north."},
+      {"name": "The Summer Triangle", "when": "Summer evenings",
+       "about": "Three bright stars from three constellations make a huge triangle overhead on summer nights.",
+       "stars": [[40,22,"Vega",2.6,"#e6f0ff"],[92,32,"Deneb",2.2],[60,84,"Altair",2.3],[86,52,"",1.1],[80,68,"",1],[24,30,"",1],[30,36,"",1]],
+       "lines": [[0,1],[1,2],[2,0],[1,3],[3,4]],
+       "tasks": [
+        {"find": "Vega", "hint": "The brightest of the three, blue-white, at the top of the triangle.", "star": 0, "why": "Vega, in the Lyre, is about 25 light-years away."},
+        {"find": "Altair", "hint": "The point of the triangle nearest the bottom.", "star": 2, "why": "Altair, in the Eagle, spins so fast it bulges at its middle."},
+        {"find": "Deneb", "hint": "The last corner, at the tail of the Swan.", "star": 1, "why": "Deneb looks dimmer than Vega but is really far brighter: it is well over a thousand light-years away."}
+       ],
+       "done": "On a dark night the Milky Way runs right through the Summer Triangle."},
+      {"name": "Scorpius, the scorpion", "when": "Summer evenings, low in the south",
+       "about": "A long curving line of stars like a scorpion, with a red heart.",
+       "stars": [[24,24,"",1.3],[30,16,"",1.4],[34,30,"",1.2],[50,40,"Antares",2.6,"#ff9a6a"],[58,52,"",1.2],[62,64,"",1.3],[64,76,"",1.3],[72,84,"",1.3],[84,86,"Shaula",1.9],[92,78,"",1.4]],
+       "lines": [[1,0],[0,2],[0,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9]],
+       "tasks": [
+        {"find": "Antares", "hint": "The scorpion's red heart.", "star": 3, "why": "Antares means rival of Mars, because it is just as red."},
+        {"find": "Shaula", "hint": "Follow the curl of the tail to the stinger.", "star": 8, "why": "Shaula means the raised tail, in Arabic."}
+       ],
+       "done": "In Greek myth, Scorpius and Orion are enemies, so they are never in the sky together: one rises as the other sets."}
+     ]},
+    {"type": "lessons", "title": "Study Alcove", "blurb": "The Cadet lessons, with no timer",
+     "intro": "The seven things every beginning astronomer learns. Read the cards, then answer one question.",
+     "units": [
+      {"id": "sky", "title": "Finding your way in the sky", "level": "Cadet", "cards": [
+        {"h": "The sky turns", "p": "Through the night, stars rise in the east and set in the west, like the Sun. It is really the Earth spinning once a day."},
+        {"h": "The still point", "p": "In the northern hemisphere, Polaris sits almost still while everything turns around it. In the southern hemisphere there is no bright pole star; people use the Southern Cross instead."},
+        {"h": "The sky changes with the seasons", "p": "As Earth travels around the Sun, we look out at different parts of space at night. That is why Orion is a winter constellation and Scorpius a summer one."}],
+       "check": {"q": "Why do the stars seem to move across the sky during the night?", "a": ["The stars are moving very fast", "The Earth is spinning", "The clouds carry them"], "ok": 1, "why": "Earth spins once a day, so the whole sky seems to turn."}},
+      {"id": "moon", "title": "Moon phases and eclipses", "level": "Cadet", "cards": [
+        {"h": "Half lit, always", "p": "The Sun always lights half of the Moon. As the Moon circles Earth over about 29.5 days, we see different amounts of that lit half: new, crescent, quarter, gibbous, full."},
+        {"h": "Not Earth's shadow", "p": "Phases are not caused by Earth's shadow. They are just our changing view of the lit half."},
+        {"h": "Eclipses", "p": "A solar eclipse is when the Moon passes in front of the Sun. A lunar eclipse is when the Moon passes into Earth's shadow and turns a coppery red."}],
+       "check": {"q": "What causes the phases of the Moon?", "a": ["Earth's shadow falling on it", "Our changing view of its sunlit half", "Clouds on the Moon"], "ok": 1, "why": "The Sun always lights half of it; we see different amounts of that half."}},
+      {"id": "planets", "title": "Wanderers: the planets", "level": "Cadet", "cards": [
+        {"h": "Wandering stars", "p": "Planet comes from the Greek for wanderer. Night by night, planets slowly drift against the fixed patterns of the stars."},
+        {"h": "Rocky and giant", "p": "The four inner planets, Mercury, Venus, Earth and Mars, are small and rocky. The four outer ones, Jupiter, Saturn, Uranus and Neptune, are giants made mostly of gas and ice."},
+        {"h": "Star or planet?", "p": "A simple trick: stars twinkle, while planets usually shine with a steadier light."}],
+       "check": {"q": "Which of these is a rocky planet?", "a": ["Jupiter", "Mars", "Neptune"], "ok": 1, "why": "Mars is one of the four small rocky inner planets."}},
+      {"id": "light", "title": "Light and colour", "level": "Cadet", "cards": [
+        {"h": "Colour is temperature", "p": "A star's colour tells its temperature. Red stars are the coolest, yellow ones like the Sun are in the middle, and blue-white stars are the hottest."},
+        {"h": "Splitting light", "p": "A prism or spectroscope splits starlight into a rainbow. Dark lines in that rainbow show which chemicals are in the star or a planet's air."},
+        {"h": "Looking back in time", "p": "Light takes time to travel. Sunlight is about 8 minutes old when it reaches you. When you look at a distant star, you see it as it was long ago."}],
+       "check": {"q": "Which star is hottest?", "a": ["A red star", "A yellow star", "A blue-white star"], "ok": 2, "why": "Blue-white stars are the hottest, red ones the coolest."}},
+      {"id": "scale", "title": "Scale and distance", "level": "Explorer", "cards": [
+        {"h": "The astronomical unit", "p": "The distance from Earth to the Sun, about 150 million km, is called 1 astronomical unit (AU). Jupiter is about 5.2 AU from the Sun; Neptune about 30."},
+        {"h": "The light-year", "p": "A light-year is how far light travels in a year: about 9.5 trillion km. It measures distance, not time. The nearest star after the Sun, Proxima Centauri, is about 4.2 light-years away."},
+        {"h": "Parallax", "p": "Hold up a finger and blink each eye: it seems to jump. Measure a nearby star in January and July, from opposite sides of Earth's orbit, and it shifts the same way. The smaller the shift, the farther the star."}],
+       "check": {"q": "What does a light-year measure?", "a": ["Time", "Distance", "Brightness"], "ok": 1, "why": "It is the distance light travels in one year."}},
+      {"id": "telescopes", "title": "Telescopes", "level": "Explorer", "cards": [
+        {"h": "Light buckets", "p": "A telescope's main job is to collect light. The wider its main lens or mirror (its aperture), the fainter the things it can show you."},
+        {"h": "Lenses and mirrors", "p": "Refractors use lenses, like Galileo's in 1609. Reflectors use curved mirrors, an idea Isaac Newton built in 1668. Today's biggest telescopes are all reflectors."},
+        {"h": "Magnification is not everything", "p": "Magnification depends on the eyepiece. Too much just makes a blurry, dim picture; aperture matters more."}],
+       "check": {"q": "What lets a telescope show fainter objects?", "a": ["A wider aperture", "A longer tripod", "A stronger eyepiece"], "ok": 0, "why": "A wider lens or mirror collects more light."}},
+      {"id": "gravity", "title": "Gravity and orbits", "level": "Explorer", "cards": [
+        {"h": "Falling around", "p": "An orbit is falling while moving sideways so fast that you keep missing the ground. The Moon is always falling towards Earth, and always missing."},
+        {"h": "Kepler's rules", "p": "Johannes Kepler found that planets move in ellipses, speed up when closer to the Sun, and that farther planets take much longer to go around. Mercury's year is 88 days; Neptune's is about 165 years."},
+        {"h": "Tides and tidal heating", "p": "Gravity pulls harder on the near side of a world than the far side. On Earth that makes ocean tides; on moons like Europa and Io it flexes the rock and heats them up. Io is so heated it has hundreds of active volcanoes."}],
+       "check": {"q": "In Kepler's rules, when does a planet move fastest?", "a": ["When it is closest to the Sun", "When it is farthest from the Sun", "It always moves at the same speed"], "ok": 0, "why": "A planet speeds up as it swings close to the Sun."}},
+      {"id": "method", "title": "Thinking like a scientist", "level": "Cadet", "cards": [
+        {"h": "Ask and guess", "p": "Every mission starts with a question. Your hypothesis is your best guess at the answer, written down before you look."},
+        {"h": "Test and record", "p": "Then you measure, and write what you see in your observing log, even when it surprises you. Especially when it surprises you."},
+        {"h": "Wrong is useful", "p": "If the data disagree with your guess, you have learned something real. Scientists change their minds when the evidence says so."}],
+       "check": {"q": "Your reading doesn't match your hypothesis. What should you do?", "a": ["Ignore the reading", "Record it and rethink your guess", "Change the reading to match"], "ok": 1, "why": "Surprising data are how science moves forward."}}
+     ]},
+    {"type": "quiz", "title": "Quiz me", "blurb": "Rounds of five; missed ones come back",
+     "questions": [
+      {"q": "Which planet is closest to the Sun?", "a": ["Mercury", "Venus", "Mars", "Earth"], "ok": 0, "why": "Mercury, about 0.39 AU from the Sun.", "topic": "Planets"},
+      {"q": "Which planet is the largest?", "a": ["Saturn", "Jupiter", "Neptune", "Earth"], "ok": 1, "why": "Jupiter: more than twice the mass of all the other planets together.", "topic": "Planets"},
+      {"q": "Which is the hottest planet?", "a": ["Mercury", "Venus", "Mars", "Jupiter"], "ok": 1, "why": "Venus, at about 465 °C, because of its greenhouse atmosphere.", "topic": "Planets"},
+      {"q": "Which planet has the shortest year?", "a": ["Mercury", "Venus", "Mars", "Earth"], "ok": 0, "why": "Mercury goes around the Sun in about 88 Earth days.", "topic": "Orbits"},
+      {"q": "Which planet spins on its side, like a rolling ball?", "a": ["Uranus", "Neptune", "Saturn", "Mars"], "ok": 0, "why": "Uranus is tipped over by about 98 degrees.", "topic": "Planets"},
+      {"q": "What is Jupiter's Great Red Spot?", "a": ["A giant storm", "A volcano", "A crater", "A red moon"], "ok": 0, "why": "A storm wider than Earth that has raged for centuries.", "topic": "Planets"},
+      {"q": "What are Saturn's rings mostly made of?", "a": ["Ice", "Gas", "Lava", "Sand only"], "ok": 0, "why": "Mostly chunks of water ice, from dust-sized to house-sized.", "topic": "Planets"},
+      {"q": "Roughly how long does sunlight take to reach Earth?", "a": ["8 seconds", "8 minutes", "8 hours", "8 days"], "ok": 1, "why": "About 8 minutes 20 seconds.", "topic": "Light"},
+      {"q": "Which colour of star is coolest?", "a": ["Blue-white", "Yellow", "Red", "White"], "ok": 2, "why": "Red stars are the coolest.", "topic": "Light"},
+      {"q": "What is the Sun?", "a": ["A planet", "A star", "A comet", "A galaxy"], "ok": 1, "why": "A fairly ordinary yellow star.", "topic": "Stars"},
+      {"q": "What is the nearest star to Earth?", "a": ["Polaris", "Sirius", "The Sun", "Proxima Centauri"], "ok": 2, "why": "The Sun. After it comes Proxima Centauri, about 4.2 light-years away.", "topic": "Stars"},
+      {"q": "Which star stays almost still in the northern sky?", "a": ["Sirius", "Polaris", "Vega", "Betelgeuse"], "ok": 1, "why": "Polaris sits almost above Earth's North Pole.", "topic": "Sky"},
+      {"q": "What do Orion's belt stars point down to?", "a": ["Polaris", "Sirius", "Vega", "The Moon"], "ok": 1, "why": "Follow the belt down-left to Sirius, the brightest star in the night sky.", "topic": "Sky"},
+      {"q": "About how long is the Moon's cycle of phases?", "a": ["A week", "About 29.5 days", "A year", "24 hours"], "ok": 1, "why": "From new moon to new moon is about 29.5 days.", "topic": "Moon"},
+      {"q": "During a solar eclipse, what blocks the Sun?", "a": ["Earth", "The Moon", "Clouds", "Venus"], "ok": 1, "why": "The Moon passes between Earth and the Sun.", "topic": "Moon"},
+      {"q": "What colour does the Moon often turn during a total lunar eclipse?", "a": ["Green", "Coppery red", "Bright blue", "It vanishes completely"], "ok": 1, "why": "Sunlight bent through Earth's air, red like a sunset, still reaches it.", "topic": "Moon"},
+      {"q": "What does 1 AU measure?", "a": ["The Earth–Sun distance", "A light-year", "Earth's width", "The Moon's orbit"], "ok": 0, "why": "About 150 million km.", "topic": "Scale"},
+      {"q": "Who first turned a telescope to the sky and saw Jupiter's moons, in 1610?", "a": ["Newton", "Galileo", "Kepler", "Copernicus"], "ok": 1, "why": "Galileo found Io, Europa, Ganymede and Callisto.", "topic": "History"},
+      {"q": "Which is the biggest moon in the solar system?", "a": ["Titan", "Ganymede", "Our Moon", "Europa"], "ok": 1, "why": "Jupiter's Ganymede is even bigger than the planet Mercury.", "topic": "Moons"},
+      {"q": "Which moon has the most active volcanoes?", "a": ["Io", "Europa", "Titan", "Our Moon"], "ok": 0, "why": "Io, heated by Jupiter's tides, has hundreds of active volcanoes.", "topic": "Moons"},
+      {"q": "Why is Pluto called a dwarf planet?", "a": ["It hasn't cleared other objects from its orbit", "It has no moons", "It is made of gas", "It is too hot"], "ok": 0, "why": "In 2006 astronomers decided a full planet must clear its orbital path. Pluto shares its zone with many icy bodies.", "topic": "Planets"},
+      {"q": "Which telescope, launched in 2021, sees in infrared from far out in space?", "a": ["Hubble", "James Webb", "Kepler", "Galileo"], "ok": 1, "why": "The James Webb Space Telescope.", "topic": "Telescopes"},
+      {"q": "Planets move in what shape of orbit, according to Kepler?", "a": ["Perfect circles", "Ellipses", "Squares", "Spirals"], "ok": 1, "why": "Ellipses, slightly stretched circles.", "topic": "Orbits"},
+      {"q": "Why do we have seasons on Earth?", "a": ["Earth gets closer to and farther from the Sun", "Earth's axis is tilted", "The Sun gets hotter and cooler", "The Moon blocks sunlight"], "ok": 1, "why": "The tilt means each hemisphere leans toward the Sun for part of the year.", "topic": "Sky"},
+      {"q": "What is the name of our galaxy?", "a": ["Andromeda", "The Milky Way", "Orion", "The Big Dipper"], "ok": 1, "why": "The Milky Way, a spiral of hundreds of billions of stars.", "topic": "Stars"},
+      {"q": "Which part of a telescope matters most for seeing faint things?", "a": ["Aperture", "Eyepiece", "Tripod", "Finder"], "ok": 0, "why": "The wider the lens or mirror, the more light it gathers.", "topic": "Telescopes"},
+      {"q": "Which world has lakes of liquid methane?", "a": ["Mars", "Titan", "Europa", "Venus"], "ok": 1, "why": "Saturn's moon Titan.", "topic": "Moons"},
+      {"q": "Twinkling is usually a sign that a light in the sky is…", "a": ["A star", "A planet", "The Moon", "A satellite"], "ok": 0, "why": "Stars are tiny points, so air ripples make them twinkle; planets shine steadier.", "topic": "Sky"},
+      {"q": "Mars looks red because of…", "a": ["Rust (iron oxide) in its dust", "Hot lava", "Red plants", "A red atmosphere of fire"], "ok": 0, "why": "Iron-rich dust has rusted.", "topic": "Planets"},
+      {"q": "Which shape is the constellation Cassiopeia?", "a": ["A W", "A cross", "A square", "A triangle"], "ok": 0, "why": "A W or an M, depending on the time of night.", "topic": "Sky"}
+     ]},
+    {"type": "cabinet", "title": "Atlas of worlds", "blurb": "Facts for every planet and a few moons",
+     "intro": "Tap a world. Numbers are rounded; temperatures are averages or typical surface values.",
+     "fields": [{"key": "kind", "label": "What it is"}, {"key": "dist", "label": "From the Sun"}, {"key": "day", "label": "One day"}, {"key": "year", "label": "One year"}, {"key": "moons", "label": "Moons"}, {"key": "temp", "label": "Temperature"}],
+     "items": [
+      {"name": "Mercury", "color": "#b5a99a", "props": {"kind": "Rocky planet", "dist": "0.39 AU", "day": "176 Earth days, sunrise to sunrise", "year": "88 days", "moons": "0", "temp": "−180 °C at night to 430 °C by day"}, "note": "No air to hold heat in, so it swings from freezing to scorching."},
+      {"name": "Venus", "color": "#e8c98a", "props": {"kind": "Rocky planet", "dist": "0.72 AU", "day": "117 Earth days, sunrise to sunrise; it spins backwards", "year": "225 days", "moons": "0", "temp": "About 465 °C"}, "note": "The hottest planet, under clouds of sulfuric acid."},
+      {"name": "Earth", "color": "#5b8fb9", "props": {"kind": "Rocky planet", "dist": "1 AU", "day": "24 hours", "year": "365.25 days", "moons": "1", "temp": "About 15 °C"}, "note": "The only world known to have life, and liquid water oceans on its surface."},
+      {"name": "Mars", "color": "#c1663f", "props": {"kind": "Rocky planet", "dist": "1.52 AU", "day": "24 h 40 min", "year": "687 days", "moons": "2 (Phobos and Deimos)", "temp": "About −60 °C"}, "note": "Home of Olympus Mons, the biggest volcano in the solar system."},
+      {"name": "Jupiter", "color": "#d9a679", "props": {"kind": "Gas giant", "dist": "5.2 AU", "day": "9 h 56 min", "year": "11.9 years", "moons": "Over 90", "temp": "About −110 °C at the cloud tops"}, "note": "The biggest planet, with the Great Red Spot storm."},
+      {"name": "Saturn", "color": "#e3cf9a", "props": {"kind": "Gas giant", "dist": "9.5 AU", "day": "10 h 33 min", "year": "29.5 years", "moons": "Over 270", "temp": "About −140 °C at the cloud tops"}, "note": "Its rings are mostly ice; it is so light it would float in a big enough bath."},
+      {"name": "Uranus", "color": "#9fd8d8", "props": {"kind": "Ice giant", "dist": "19.2 AU", "day": "17 h 14 min", "year": "84 years", "moons": "About 29", "temp": "About −195 °C"}, "note": "Tipped on its side, so each pole gets 42 years of sunlight then 42 of darkness."},
+      {"name": "Neptune", "color": "#4a6fd1", "props": {"kind": "Ice giant", "dist": "30 AU", "day": "16 h 6 min", "year": "165 years", "moons": "16", "temp": "About −200 °C"}, "note": "Its winds are the fastest in the solar system, over 2,000 km/h."},
+      {"name": "Pluto", "color": "#d8c3a8", "props": {"kind": "Dwarf planet", "dist": "39.5 AU on average", "day": "6.4 Earth days", "year": "248 years", "moons": "5", "temp": "About −230 °C"}, "note": "New Horizons flew past in 2015 and found a heart-shaped glacier of nitrogen ice."},
+      {"name": "The Moon", "color": "#cfcfcf", "props": {"kind": "Earth's moon", "dist": "384,400 km from Earth", "day": "29.5 Earth days", "year": "Goes around Earth every 27.3 days", "moons": "·", "temp": "−170 °C at night to 120 °C by day"}, "note": "It always shows Earth the same face. Twelve people walked on it between 1969 and 1972."},
+      {"name": "Europa", "color": "#d9f0c8", "props": {"kind": "Icy moon of Jupiter", "dist": "671,000 km from Jupiter", "day": "3.5 Earth days", "year": "Goes around Jupiter every 3.5 days", "moons": "·", "temp": "About −160 °C"}, "note": "A hidden salty ocean under the ice."},
+      {"name": "Titan", "color": "#e8a83a", "props": {"kind": "Largest moon of Saturn", "dist": "1.2 million km from Saturn", "day": "16 Earth days", "year": "Goes around Saturn every 16 days", "moons": "·", "temp": "About −179 °C"}, "note": "Thick orange haze, and lakes of liquid methane."}
+     ]}
+  ],
+  "links": [
+    {"title": "NASA Science: Solar System", "url": "https://science.nasa.gov/solar-system/", "note": "Up-to-date facts and images for every world."},
+    {"title": "Stellarium Web", "url": "https://stellarium-web.org/", "note": "A free planetarium in your browser: see tonight's real sky."}
+  ]
+}
