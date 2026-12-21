@@ -1502,6 +1502,8 @@ const AIS={claude:["Claude","https://claude.ai/new?q="],chatgpt:["ChatGPT","http
 function aiPrompt(passage){return `I'm reading "${BOOK.title}" by ${BOOK.author} (${BOOK.chapters[CH].title}). Please explain this passage in plain modern English for a curious student: what it means, any difficult words or references, and how it fits the argument or story around it.\n\n"${passage.slice(0,1500)}"`}
 async function askYourAI(passage){const k=S.settings.ai||"claude";const[name,url,noPrefill]=AIS[k]||AIS.claude;const q=aiPrompt(passage);let copied=false;try{await navigator.clipboard.writeText(q);copied=true}catch(e){}
   window.open(noPrefill?url:url+encodeURIComponent(q),"_blank","noopener");toast(noPrefill?(copied?"Question copied. Paste it into "+name+".":"Opening "+name+"."):"Opening "+name+" with your question.")}
+/* Muse's glossary of 222 classical names and terms, merged into the scholar's glossary (our own entries win) */
+fetch("books/glossary.json").then(r=>r.json()).then(g=>{for(const[k,v]of Object.entries(g)){const key=k.toLowerCase();if(!GLOSS[key])GLOSS[key]=k+": "+v.d}}).catch(()=>{});
 function offlineExplain(passage,body,ans){
   ans.textContent="";const words=passage.trim().replace(/[^A-Za-z'\- ]/g," ").trim().split(/\s+/).filter(Boolean);
   const def=el("div",{class:"defn"});ans.append(def);
