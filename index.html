@@ -1161,7 +1161,6 @@ function openUpkeep(){const W=160,H=100,cv=el("canvas",{width:W,height:H}),ctx=c
   draw(performance.now());modal("Book upkeep",box,()=>{running=false;cancelAnimationFrame(raf)})}
 function renderUpkeepBtn(){const s=$("#upkeepSub");if(!s)return;const u=S.upkeep;s.textContent=u?.best?`Best: ${u.best} cleared${u.d===today()&&u.n>=3?" · ink resets tomorrow":""}`:"Chase off bookworms, dust and mould"}
 $("#upkeepBtn").addEventListener("click",openUpkeep);
-function renderDegrees(){renderUpkeepBtn();
 /* ===== the seven liberal arts: trivium and quadrivium. Each art gathers books that practised it; reading them earns its levels ===== */
 const ARTS={
  grammar:{group:"Trivium",ic:"📖",n:"Grammar",d:"Reading and understanding the great poets and authors, the first step of a medieval education.",books:["aeneid","iliad","odyssey","metamorphoses","beowulf","roland","paradise-lost","inferno","sophocles","quintilian"]},
@@ -1183,6 +1182,7 @@ function renderArts(box,loadedNow){const st=artStats();S.arts=S.arts||{};const w
         el("div",{class:"ic",text:a.ic}),el("b",{text:a.n}),el("small",{text:x.lv?ART_TITLE[x.lv-1]:"—"}),el("span",{class:"dbar"},el("i",{style:`width:${pc}%`}))))}
     wrap.append(row)}
   box.append(wrap)}
+function renderDegrees(){renderUpkeepBtn();
   const box=$("#degrees");if(!box)return;const st=degreeStats();S.degrees=S.degrees||{};let total=0,newly=[];
   for(const k in st){total+=st[k].tier;const was=S.degrees[k]||0;if(st[k].tier>was){if(loaded)newly.push([k,st[k].tier]);S.degrees[k]=st[k].tier}}
   const ot=ORDER_TITLES[S.profile.order]||ORDER_TITLES.lantern,title=ot[total>=6?3:total>=3?2:total>=1?1:0];
@@ -1327,7 +1327,6 @@ function openChest(){if(S.chestDay===today()){toast("You've opened today's surpr
   if(r<.06){ink=60;prize="A golden folio! +60 ink"}else if(r<.16&&(S.freezes||0)<STREAK_MAX_FREEZE){S.freezes=(S.freezes||0)+1;ink=5;prize="A freeze day ❄ + 5 ink"}else{ink=8+Math.floor(Math.random()*13)+Math.min(10,n);prize="+"+ink+" ink"}
   const d=el("div",{class:"chestpop"});d.innerHTML=chestSVG(true);d.append(el("div",{class:"prize",text:prize}),el("p",{class:"small",style:"color:var(--ink-soft)",text:n>1?`Your ${n}-day streak adds a little extra. See you tomorrow!`:"Come back tomorrow for another surprise."}));
   modal("Daily surprise",d);chime();gainInk(ink,"daily surprise");renderStreak();save()}
-function renderNotes(){renderMotto();memBadge();
 /* ===== motto: a favourite line shown under your scholar on the Desk ===== */
 function mottoPick(){S.motto=S.motto||{};const qs=(S.notes||[]).filter(n=>n.quote&&n.quote.length<=220);
   if(S.motto.rotate&&qs.length){const n=qs[Math.floor(Date.now()/36e5/6)%qs.length];return {t:n.quote,by:n.bookTitle}}
@@ -1380,6 +1379,7 @@ function renderMemory(){const box=$("#panelMemory");if(!box)return;box.textConte
     const show=el("button",{class:"btn primary",text:"Show answer",onclick:()=>{show.remove();card.append(el("div",{class:"back"},el("b",{text:(n.bookTitle||"")+(n.chTitle?" · "+n.chTitle:"")}),n.text?el("div",{style:"margin-top:4px;white-space:pre-wrap",text:n.text}):null),
       el("div",{class:"qfoot"},el("button",{class:"btn",text:"Not yet",onclick:()=>grade(false)}),el("button",{class:"btn gold",text:"I remembered ✦",onclick:()=>grade(true)})))}});card.append(show)}
   memBadge()}
+function renderNotes(){renderMotto();memBadge();
   const box=$("#notesList");box.textContent="";const all=$("#noteFilter").value==="all";
   const list=S.notes.filter(n=>all||n.book===BOOK?.id);
   if(!list.length){box.append(el("div",{class:"empty",text:all?"Your notebook is empty. Select a passage in the book to copy it here, or write a thought above.":"No notes for this book yet. Select a passage to copy it here, or write a thought above."}));return}
