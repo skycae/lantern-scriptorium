@@ -1534,6 +1534,1265 @@
 ]
 },
 {
+"id": "oresteia",
+"title": "The Oresteia",
+"author": "Aeschylus",
+"year": "458 BC",
+"blurb": "Agamemnon comes home from Troy to his wife's revenge, his son avenges him, and the Furies hunt the son until Athena sets up a court.",
+"translator": "E. D. A. Morshead",
+"shelf": "Epics & Plays",
+"chapters": 6,
+"chars": 189400,
+"contents": [
+[
+"Agamemnon",
+0
+],
+[
+"The Libation-Bearers",
+2
+],
+[
+"The Furies",
+4
+]
+]
+},
+{
+"id": "purgatorio",
+"title": "Purgatorio",
+"author": "Dante Alighieri",
+"year": "c. 1320",
+"blurb": "Dante and Virgil climb the mountain of Purgatory, where souls are made clean, and Dante meets Beatrice at the top.",
+"translator": "Henry Wadsworth Longfellow",
+"shelf": "Epics & Plays",
+"chapters": 17,
+"chars": 213163,
+"contents": [
+[
+"Canto I – Canto II",
+0
+],
+[
+"Canto III – Canto IV",
+1
+],
+[
+"Canto V – Canto VI",
+2
+],
+[
+"Canto VII – Canto VIII",
+3
+],
+[
+"Canto IX – Canto X",
+4
+],
+[
+"Canto XI – Canto XII",
+5
+],
+[
+"Canto XIII – Canto XIV",
+6
+],
+[
+"Canto XV – Canto XVI",
+7
+],
+[
+"Canto XVII – Canto XVIII",
+8
+],
+[
+"Canto XIX – Canto XX",
+9
+],
+[
+"Canto XXI – Canto XXII",
+10
+],
+[
+"Canto XXIII – Canto XXIV",
+11
+],
+[
+"Canto XXV – Canto XXVI",
+12
+],
+[
+"Canto XXVII – Canto XXVIII",
+13
+],
+[
+"Canto XXIX – Canto XXX",
+14
+],
+[
+"Canto XXXI – Canto XXXII",
+15
+]
+]
+},
+{
+"id": "paradiso",
+"title": "Paradiso",
+"author": "Dante Alighieri",
+"year": "c. 1320",
+"blurb": "Beatrice leads Dante up through the heavens to the vision of God, the end of the Divine Comedy.",
+"translator": "Henry Wadsworth Longfellow",
+"shelf": "Epics & Plays",
+"chapters": 17,
+"chars": 214605,
+"contents": [
+[
+"Canto I – Canto II",
+0
+],
+[
+"Canto III – Canto IV",
+1
+],
+[
+"Canto V – Canto VI",
+2
+],
+[
+"Canto VII – Canto VIII",
+3
+],
+[
+"Canto IX – Canto X",
+4
+],
+[
+"Canto XI – Canto XII",
+5
+],
+[
+"Canto XIII – Canto XIV",
+6
+],
+[
+"Canto XV – Canto XVI",
+7
+],
+[
+"Canto XVII – Canto XVIII",
+8
+],
+[
+"Canto XIX – Canto XX",
+9
+],
+[
+"Canto XXI – Canto XXII",
+10
+],
+[
+"Canto XXIII – Canto XXIV",
+11
+],
+[
+"Canto XXV – Canto XXVI",
+12
+],
+[
+"Canto XXVII – Canto XXVIII",
+13
+],
+[
+"Canto XXIX – Canto XXX",
+14
+],
+[
+"Canto XXXI – Canto XXXII",
+15
+]
+]
+},
+{
+"id": "canterbury",
+"title": "The Canterbury Tales",
+"author": "Geoffrey Chaucer",
+"year": "c. 1400",
+"blurb": "Thirty pilgrims riding to Canterbury tell each other stories: knights, millers, a wife of Bath and a pardoner, funny, rude and holy.",
+"translator": "modernised spelling by D. Laing Purves",
+"shelf": "Epics & Plays",
+"chapters": 51,
+"chars": 785207,
+"contents": [
+[
+"The General Prologue",
+0
+],
+[
+"The Knight’s Tale",
+1
+],
+[
+"The Miller’s Tale · Prologue",
+3
+],
+[
+"The Miller’s Tale",
+4
+],
+[
+"The Reeve’s Tale · Prologue",
+5
+],
+[
+"The Reeve’s Tale",
+6
+],
+[
+"The Cook’s Tale · Prologue",
+7
+],
+[
+"The Cook’s Tale",
+8
+],
+[
+"The Man of Law’s Tale · Prologue",
+9
+],
+[
+"The Man of Law’s Tale",
+10
+],
+[
+"The Wife of Bath’s Tale · Prologue",
+11
+],
+[
+"The Wife of Bath’s Tale",
+12
+],
+[
+"The Friar’s Tale · Prologue",
+13
+],
+[
+"The Friar’s Tale",
+14
+],
+[
+"The Sompnour’s Tale · Prologue",
+15
+],
+[
+"The Sompnour’s Tale",
+16
+],
+[
+"The Clerk’s Tale · Prologue",
+17
+],
+[
+"The Clerk’s Tale",
+18
+],
+[
+"The Merchant’s Tale · Prologue",
+20
+],
+[
+"The Merchant’s Tale",
+21
+],
+[
+"The Squire’s Tale · Prologue",
+23
+],
+[
+"The Squire’s Tale",
+24
+],
+[
+"The Franklin’s Tale · Prologue",
+25
+],
+[
+"The Franklin’s Tale",
+26
+],
+[
+"The Doctor’s Tale · Prologue",
+27
+],
+[
+"The Doctor’s Tale",
+28
+],
+[
+"The Pardoner’s Tale · Prologue",
+29
+],
+[
+"The Pardoner’s Tale",
+30
+],
+[
+"The Shipman’s Tale · Prologue",
+31
+],
+[
+"The Shipman’s Tale",
+32
+],
+[
+"The Prioress’s Tale · Prologue",
+33
+],
+[
+"The Prioress’s Tale",
+34
+],
+[
+"Chaucer’s Tale of Sir Thopas · Prologue",
+35
+],
+[
+"Chaucer’s Tale of Sir Thopas",
+36
+],
+[
+"Chaucer’s Tale of Melibœus · Prologue",
+37
+],
+[
+"Chaucer’s Tale of Melibœus",
+38
+],
+[
+"The Monk’s Tale · Prologue",
+39
+],
+[
+"The Monk’s Tale",
+40
+],
+[
+"The Nun’s Priest’s Tale · Prologue",
+41
+],
+[
+"The Nun’s Priest’s Tale",
+42
+],
+[
+"The Second Nun’s Tale",
+43
+],
+[
+"The Canon’s Yeoman’s Tale · Prologue",
+44
+],
+[
+"The Canon’s Yeoman’s Tale",
+45
+],
+[
+"The Manciple’s Tale · Prologue",
+46
+],
+[
+"The Manciple’s Tale",
+47
+],
+[
+"The Parson’s Tale · Prologue",
+48
+],
+[
+"The Parson’s Tale",
+49
+]
+]
+},
+{
+"id": "euripides",
+"title": "Medea, Hippolytus and The Bacchae",
+"author": "Euripides",
+"year": "431–405 BC",
+"blurb": "Three great tragedies: Medea's revenge on Jason, Phaedra's fatal love for her stepson, and the god Dionysus punishing Thebes.",
+"translator": "Theodore Alois Buckley",
+"shelf": "Epics & Plays",
+"chapters": 6,
+"chars": 208533,
+"contents": [
+[
+"Medea",
+0
+],
+[
+"Hippolytus",
+2
+],
+[
+"The Bacchae",
+4
+]
+]
+},
+{
+"id": "phaedra",
+"title": "Phaedra",
+"author": "Jean Racine",
+"year": "1677",
+"blurb": "Queen Phaedra is consumed by a forbidden love for her stepson Hippolytus, France's greatest tragedy.",
+"translator": "Robert Bruce Boswell",
+"shelf": "Epics & Plays",
+"chapters": 24,
+"chars": 73513,
+"contents": [
+[
+"Act I, Scene III",
+2
+],
+[
+"Act II, Scene II",
+6
+],
+[
+"Act II, Scene III",
+7
+],
+[
+"Act II, Scene IV",
+8
+],
+[
+"Act II, Scene VI",
+10
+],
+[
+"Act III, Scene III",
+12
+],
+[
+"Act III, Scene IV",
+13
+],
+[
+"Act IV, Scene IV",
+15
+],
+[
+"Act IV, Scene VI",
+17
+],
+[
+"Act V, Scene III",
+19
+],
+[
+"Act V, Scene VII",
+23
+]
+]
+},
+{
+"id": "faust-1",
+"title": "Faust, Part One",
+"author": "Johann Wolfgang von Goethe",
+"year": "1808",
+"blurb": "A restless scholar bets his soul with the devil Mephistopheles for one moment of true happiness, and wrecks the life of Margaret.",
+"translator": "Bayard Taylor",
+"shelf": "Epics & Plays",
+"chapters": 28,
+"chars": 191999,
+"contents": [
+[
+"Dedication",
+0
+],
+[
+"Prelude at the Theatre",
+1
+],
+[
+"Scene I · Night",
+3
+],
+[
+"Scene II · Before the City-Gate",
+4
+],
+[
+"Scene III · The Study",
+5
+],
+[
+"Scene IV · The Study",
+6
+],
+[
+"Scene V · Auerbach’s Cellar in Leipzig Carousal of Jolly Companions",
+7
+],
+[
+"Scene VI · Witches’ Kitchen",
+8
+],
+[
+"Scene VII · Street",
+9
+],
+[
+"Scene VIII · Evening a Small, Neatly Kept Chamber",
+10
+],
+[
+"Scene IX · Promenade",
+11
+],
+[
+"Scene X · The Neighbor’s House",
+12
+],
+[
+"Scene XI · A Street",
+13
+],
+[
+"Scene XII · Garden",
+14
+],
+[
+"Scene XIII · A Garden-Arbor",
+15
+],
+[
+"Scene XIV · Forest and Cavern",
+16
+],
+[
+"Scene XV · Margaret’s Room",
+17
+],
+[
+"Scene XVI · Martha’s Garden",
+18
+],
+[
+"Scene XVII · At the Fountain",
+19
+],
+[
+"Scene XVIII · Donjon",
+20
+],
+[
+"Scene XIX · Night",
+21
+],
+[
+"Scene XX · Cathedral",
+22
+],
+[
+"Scene XXI · Walpurgis-Night",
+23
+],
+[
+"Scene XXII · Walpurgis-Night’s Dream",
+24
+],
+[
+"Scene XXIII · Dreary Day",
+25
+],
+[
+"Scene XXIV · Night",
+26
+],
+[
+"Scene XXV · Dungeon",
+27
+]
+]
+},
+{
+"id": "merchant-of-venice",
+"title": "The Merchant of Venice",
+"author": "William Shakespeare",
+"year": "1596",
+"blurb": "Antonio borrows from the moneylender Shylock with a pound of flesh as the bond, and Portia disguises herself as a lawyer. Its treatment of Shylock as a Jew is part of what readers still argue about.",
+"shelf": "Epics & Plays",
+"chapters": 20,
+"chars": 116847,
+"contents": [
+[
+"Act I, Scene I · Venice. A street",
+0
+],
+[
+"Act I, Scene II · Belmont. A room in Portia’s house",
+1
+],
+[
+"Act I, Scene III · Venice. A public place",
+2
+],
+[
+"Act II, Scene I · Belmont. A room in Portia’s house",
+3
+],
+[
+"Act II, Scene II · Venice. A street",
+4
+],
+[
+"Act II, Scene III · The same. A room in Shylock’s house",
+5
+],
+[
+"Act II, Scene IV · The same. A street",
+6
+],
+[
+"Act II, Scene V · The same. Before Shylock’s house",
+7
+],
+[
+"Act II, Scene VI · The same",
+8
+],
+[
+"Act II, Scene VII · Belmont. A room in Portia’s house",
+9
+],
+[
+"Act II, Scene VIII · Venice. A street",
+10
+],
+[
+"Act II, Scene IX · Belmont. A room in Portia’s house",
+11
+],
+[
+"Act III, Scene I · Venice. A street",
+12
+],
+[
+"Act III, Scene II · Belmont. A room in Portia’s house",
+13
+],
+[
+"Act III, Scene III · Venice. A street",
+14
+],
+[
+"Act III, Scene IV · Belmont. A room in Portia’s house",
+15
+],
+[
+"Act III, Scene V · The same. A garden",
+16
+],
+[
+"Act IV, Scene I · Venice. A court of justice",
+17
+],
+[
+"Act IV, Scene II · The same. A street",
+18
+],
+[
+"Act V, Scene I · Belmont. The avenue to Portia’s house",
+19
+]
+]
+},
+{
+"id": "richard-ii",
+"title": "Richard II",
+"author": "William Shakespeare",
+"year": "1595",
+"blurb": "A poetic, unwise king is pushed off his throne by his cousin Bolingbroke, starting the Wars of the Roses story.",
+"shelf": "Epics & Plays",
+"chapters": 19,
+"chars": 126555,
+"contents": [
+[
+"Act I, Scene I · London. A Room in the palace",
+0
+],
+[
+"Act I, Scene II · The same. A room in the Duke of Lancaster’s palace",
+1
+],
+[
+"Act I, Scene III · Open Space, near Coventry. Lists set out, and a Throne",
+2
+],
+[
+"Act I, Scene IV · London. A Room in the King’s Castle",
+3
+],
+[
+"Act II, Scene I · London. An Apartment in Ely House",
+4
+],
+[
+"Act II, Scene II · The Same. A Room in the Castle",
+5
+],
+[
+"Act II, Scene III · The Wolds in Gloucestershire",
+6
+],
+[
+"Act II, Scene IV · A camp in Wales",
+7
+],
+[
+"Act III, Scene I · Bristol. Bolingbroke’s camp",
+8
+],
+[
+"Act III, Scene II · The coast of Wales. A castle in view",
+9
+],
+[
+"Act III, Scene III · Wales. Before Flint Castle",
+10
+],
+[
+"Act III, Scene IV · Langley. The Duke of York’s garden",
+11
+],
+[
+"Act IV, Scene I · Westminster Hall",
+12
+],
+[
+"Act V, Scene I · London. A street leading to the Tower",
+13
+],
+[
+"Act V, Scene II · The same. A room in the Duke of York’s palace",
+14
+],
+[
+"Act V, Scene III · Windsor. A room in the Castle",
+15
+],
+[
+"Act V, Scene IV · Another room in the Castle",
+16
+],
+[
+"Act V, Scene V · Pomfret. The dungeon of the Castle",
+17
+],
+[
+"Act V, Scene VI · Windsor. An Apartment in the Castle",
+18
+]
+]
+},
+{
+"id": "henry-iv-1",
+"title": "Henry IV, Part 1",
+"author": "William Shakespeare",
+"year": "1597",
+"blurb": "Prince Hal drinks with Falstaff in the taverns, then must face the rebel Hotspur in battle.",
+"shelf": "Epics & Plays",
+"chapters": 19,
+"chars": 137065,
+"contents": [
+[
+"Act I, Scene I · London. A Room in the Palace",
+0
+],
+[
+"Act I, Scene II · The same. An Apartment of Prince Henry’s",
+1
+],
+[
+"Act I, Scene III · The Same. A Room in the Palace",
+2
+],
+[
+"Act II, Scene I · Rochester. An Inn-Yard",
+3
+],
+[
+"Act II, Scene II · The Road by Gads-hill",
+4
+],
+[
+"Act II, Scene III · Warkworth. A Room in the Castle",
+5
+],
+[
+"Act II, Scene IV · Eastcheap. A Room in the Boar’s Head Tavern",
+6
+],
+[
+"Act III, Scene I · Bangor. A Room in the Archdeacon’s House",
+7
+],
+[
+"Act III, Scene II · London. A Room in the Palace",
+8
+],
+[
+"Act III, Scene III · Eastcheap. A Room in the Boar’s Head Tavern",
+9
+],
+[
+"Act IV, Scene I · The Rebel Camp near Shrewsbury",
+10
+],
+[
+"Act IV, Scene II · A public Road near Coventry",
+11
+],
+[
+"Act IV, Scene III · The Rebel Camp near Shrewsbury",
+12
+],
+[
+"Act IV, Scene IV · York. A Room in the Archbishop’s Palace",
+13
+],
+[
+"Act V, Scene I · The King’s Camp near Shrewsbury",
+14
+],
+[
+"Act V, Scene II · The Rebel Camp",
+15
+],
+[
+"Act V, Scene III · Plain between the Camps",
+16
+],
+[
+"Act V, Scene IV · Another Part of the Field",
+17
+],
+[
+"Act V, Scene V · Another Part of the Field",
+18
+]
+]
+},
+{
+"id": "henry-iv-2",
+"title": "Henry IV, Part 2",
+"author": "William Shakespeare",
+"year": "1598",
+"blurb": "The old king is dying, the rebels rise again, and Hal must decide what to do about Falstaff.",
+"shelf": "Epics & Plays",
+"chapters": 21,
+"chars": 148418,
+"contents": [
+[
+"Induction",
+0
+],
+[
+"Act I, Scene I · The same",
+1
+],
+[
+"Act I, Scene II · London. A street",
+2
+],
+[
+"Act I, Scene III · York. The Archbishop’s palace",
+3
+],
+[
+"Act II, Scene I · London. A street",
+4
+],
+[
+"Act II, Scene II · London. Another street",
+5
+],
+[
+"Act II, Scene III · Warkworth. Before the castle",
+6
+],
+[
+"Act II, Scene IV · London. The Boar’s head Tavern in Eastcheap",
+7
+],
+[
+"Act III, Scene I · Westminster. The palace",
+8
+],
+[
+"Act III, Scene II · Gloucestershire. Before Justice Shallow’s house",
+9
+],
+[
+"Act IV, Scene I · Yorkshire. Gaultree Forest",
+10
+],
+[
+"Act IV, Scene II · Another part of the forest",
+11
+],
+[
+"Act IV, Scene III · Another part of the forest",
+12
+],
+[
+"Act IV, Scene IV · Westminster. The Jerusalem Chamber",
+13
+],
+[
+"Act IV, Scene V · Another chamber",
+14
+],
+[
+"Act V, Scene I · Gloucestershire. Shallow’s house",
+15
+],
+[
+"Act V, Scene II · Westminster. The palace",
+16
+],
+[
+"Act V, Scene III · Gloucestershire. Shallow’s orchard",
+17
+],
+[
+"Act V, Scene IV · London. A street",
+18
+],
+[
+"Act V, Scene V · A public place near Westminster Abbey",
+19
+]
+]
+},
+{
+"id": "coriolanus",
+"title": "Coriolanus",
+"author": "William Shakespeare",
+"year": "1608",
+"blurb": "Rome's greatest soldier despises the common people, and their hatred drives him to join his enemies.",
+"shelf": "Epics & Plays",
+"chapters": 29,
+"chars": 159862,
+"contents": [
+[
+"Act I, Scene I · Rome. A street",
+0
+],
+[
+"Act I, Scene II · Corioles. The Senate House",
+1
+],
+[
+"Act I, Scene III · Rome. An apartment in Martius’ house",
+2
+],
+[
+"Act I, Scene IV · Before Corioles",
+3
+],
+[
+"Act I, Scene V · Within Corioles. A street",
+4
+],
+[
+"Act I, Scene VI · Near the camp of Cominius",
+5
+],
+[
+"Act I, Scene VII · The gates of Corioles",
+6
+],
+[
+"Act I, Scene VIII · A field of battle between the Roman and the Volscian camps",
+7
+],
+[
+"Act I, Scene IX · The Roman camp",
+8
+],
+[
+"Act I, Scene X · The camp of the Volsces",
+9
+],
+[
+"Act II, Scene I · Rome. A public place",
+10
+],
+[
+"Act II, Scene II · Rome. The Capitol",
+11
+],
+[
+"Act II, Scene III · Rome. The Forum",
+12
+],
+[
+"Act III, Scene I · Rome. A street",
+13
+],
+[
+"Act III, Scene II · Rome. A room in Coriolanus’s house",
+14
+],
+[
+"Act III, Scene III · Rome. The Forum",
+15
+],
+[
+"Act IV, Scene I · Rome. Before a gate of the city",
+16
+],
+[
+"Act IV, Scene II · Rome. A street near the gate",
+17
+],
+[
+"Act IV, Scene III · A highway between Rome and Antium",
+18
+],
+[
+"Act IV, Scene IV · Antium. Before Aufidius’s house",
+19
+],
+[
+"Act IV, Scene V · Antium. A hall in Aufidius’s house",
+20
+],
+[
+"Act IV, Scene VI · Rome. A public place",
+21
+],
+[
+"Act IV, Scene VII · A camp at a short distance from Rome",
+22
+],
+[
+"Act V, Scene I · Rome. A public place",
+23
+],
+[
+"Act V, Scene II · An Advanced post of the Volscian camp before Rome",
+24
+],
+[
+"Act V, Scene III · The tent of Coriolanus",
+25
+],
+[
+"Act V, Scene IV · Rome. A public place",
+26
+],
+[
+"Act V, Scene V · Rome. A street near the gate",
+27
+],
+[
+"Act V, Scene VI · Antium. A public place",
+28
+]
+]
+},
+{
+"id": "clouds",
+"title": "The Clouds",
+"author": "Aristophanes",
+"year": "423 BC",
+"blurb": "A comedy that mocks Socrates as a fraud who teaches sons to cheat their fathers' creditors; Plato says it helped turn Athens against him.",
+"translator": "W. J. Hickie",
+"shelf": "Epics & Plays",
+"chapters": 2,
+"chars": 82274
+},
+{
+"id": "tartuffe",
+"title": "Tartuffe",
+"author": "Molière",
+"year": "1664",
+"blurb": "A religious fraud worms his way into a rich family, and only the sharp-tongued maid sees through him.",
+"translator": "Curtis Hidden Page",
+"shelf": "Epics & Plays",
+"chapters": 33,
+"chars": 93718,
+"contents": [
+[
+"Act I, Scene III",
+2
+],
+[
+"Act II, Scene II",
+7
+],
+[
+"Act II, Scene III",
+8
+],
+[
+"Act II, Scene IV",
+9
+],
+[
+"Act III, Scene I",
+10
+],
+[
+"Act III, Scene II",
+11
+],
+[
+"Act III, Scene III",
+12
+],
+[
+"Act III, Scene IV",
+13
+],
+[
+"Act III, Scene V",
+14
+],
+[
+"Act III, Scene VI",
+15
+],
+[
+"Act III, Scene VII",
+16
+],
+[
+"Act IV, Scene II",
+18
+],
+[
+"Act IV, Scene III",
+19
+],
+[
+"Act IV, Scene IV",
+20
+],
+[
+"Act IV, Scene VI",
+22
+],
+[
+"Act IV, Scene VII",
+23
+],
+[
+"Act IV, Scene VIII",
+24
+],
+[
+"Act V, Scene III",
+27
+],
+[
+"Act V, Scene VII",
+31
+],
+[
+"Act V, Scene VIII",
+32
+]
+]
+},
+{
+"id": "sonnets",
+"title": "Shakespeare's Sonnets",
+"author": "William Shakespeare",
+"year": "1609",
+"blurb": "154 sonnets on love, beauty, time and death, to a fair youth and a mysterious dark lady.",
+"shelf": "Epics & Plays",
+"chapters": 18,
+"chars": 95263,
+"contents": [
+[
+"Sonnets 1 – 9",
+0
+],
+[
+"Sonnets 10 – 17",
+1
+],
+[
+"Sonnets 18 – 25",
+2
+],
+[
+"Sonnets 26 – 34",
+3
+],
+[
+"Sonnets 35 – 43",
+4
+],
+[
+"Sonnets 44 – 52",
+5
+],
+[
+"Sonnets 53 – 61",
+6
+],
+[
+"Sonnets 62 – 70",
+7
+],
+[
+"Sonnets 71 – 79",
+8
+],
+[
+"Sonnets 80 – 88",
+9
+],
+[
+"Sonnets 89 – 97",
+10
+],
+[
+"Sonnets 98 – 105",
+11
+],
+[
+"Sonnets 106 – 114",
+12
+],
+[
+"Sonnets 115 – 123",
+13
+],
+[
+"Sonnets 124 – 132",
+14
+],
+[
+"Sonnets 133 – 140",
+15
+],
+[
+"Sonnets 141 – 149",
+16
+],
+[
+"Sonnets 150 – 154",
+17
+]
+]
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -2056,6 +3315,999 @@
 [
 "Recapitulation and Conclusion",
 23
+]
+]
+},
+{
+"id": "meno",
+"title": "Meno",
+"author": "Plato",
+"year": "c. 385 BC",
+"blurb": "Can virtue be taught? Socrates helps a slave boy discover geometry and argues that learning is remembering.",
+"translator": "Benjamin Jowett",
+"shelf": "Philosophy",
+"chapters": 3,
+"chars": 67994
+},
+{
+"id": "crito",
+"title": "Crito",
+"author": "Plato",
+"year": "c. 399 BC",
+"blurb": "In prison before his death, Socrates explains to his friend Crito why he will not escape.",
+"translator": "Benjamin Jowett",
+"shelf": "Philosophy",
+"chapters": 2,
+"chars": 28398
+},
+{
+"id": "phaedo",
+"title": "Phaedo",
+"author": "Plato",
+"year": "c. 375 BC",
+"blurb": "Socrates' last day: his arguments that the soul is immortal, and his calm death.",
+"translator": "Benjamin Jowett",
+"shelf": "Philosophy",
+"chapters": 6,
+"chars": 145555
+},
+{
+"id": "montaigne-1",
+"title": "Montaigne's Essays, Book I",
+"author": "Michel de Montaigne",
+"year": "1580",
+"blurb": "Book One: on fear, friendship, cannibals, the education of children, and how to philosophise is to learn to die.",
+"translator": "Charles Cotton, edited by W. C. Hazlitt",
+"shelf": "Philosophy",
+"chapters": 35,
+"chars": 776968,
+"contents": [
+[
+"Chapter I · That Men by Various Ways Arrive at the Same End",
+0
+],
+[
+"Chapter II · Of Sorrow – Chapter III · That Our Affections Carry Themselves Beyond Us",
+1
+],
+[
+"Chapter IV · That the Soul Expends Its Passions Upon False Objects, Where the True Are Wanting – Chapter V · Whether the Governor of a Place Besieged Ought Himself to Go Out to Parley",
+2
+],
+[
+"Chapter VI · That the Hour of Parley Dangerous – Chapter VIII · Of Idleness",
+3
+],
+[
+"Chapter IX · Of Liars",
+4
+],
+[
+"Chapter X · Of Quick or Slow Speech – Chapter XI · Of Prognostications",
+5
+],
+[
+"Chapter XII · Of Constancy – Chapter XIII · The Ceremony of the Interview of Princes",
+6
+],
+[
+"Chapter XIV · That Men Are Justly Punished for Being Obstinate in the Defence of a Fort That Is Not in Reason to Be Defended – Chapter XVI · A Proceeding of Some Ambassadors",
+7
+],
+[
+"Chapter XVII · Of Fear – Chapter XVIII · That Men Are Not to Judge of Our Happiness Till After Death",
+8
+],
+[
+"Chapter XIX · That to Study Philosopy Is to Learn to Die",
+9
+],
+[
+"Chapter XX · Of the Force of Imagination",
+10
+],
+[
+"Chapter XXI · That the Profit of One Man Is the Damage of Another – Chapter XXII · Of Custom, and That We Should Not Easily Change a Law Received",
+11
+],
+[
+"Chapter XXIII · Various Events from the Same Counsel",
+12
+],
+[
+"Chapter XXIV · Of Pedantry",
+13
+],
+[
+"Chapter XXV · Of the Education of Children",
+14
+],
+[
+"Chapter XXVI · That It Is Folly to Measure Truth and Error by Our Own Capacity",
+16
+],
+[
+"Chapter XXVII · Of Friendship",
+17
+],
+[
+"Chapter XXX · Of Cannibals",
+18
+],
+[
+"Chapter XXXI · That a Man Is Soberly to Judge of the Divine Ordinances – Chapter XXXIII · That Fortune Is Oftentimes Observed to Act by the Rule of Reason",
+19
+],
+[
+"Chapter XXXIV · Of One Defect in Our Government – Chapter XXXV · Of the Custom of Wearing Clothes",
+20
+],
+[
+"Chapter XXXVI · Of Cato the Younger",
+21
+],
+[
+"Chapter XXXVII · That We Laugh and Cry for the Same Thing – Chapter XXXVIII · Of Solitude",
+22
+],
+[
+"Chapter XXXIX · A Consideration Upon Cicero",
+23
+],
+[
+"Chapter XL · That the Relish for Good and Evil Depends in Great Measure Upon the Opinion We Have of Them",
+24
+],
+[
+"Chapter XLI · Not to Communicate a Man’s Honour – Chapter XLII · Of the Inequality Amoungst Us",
+25
+],
+[
+"Chapter XLIII · Of Sumptuary Laws – Chapter XLIV · Of Sleep",
+26
+],
+[
+"Chapter XLV · Of the Battle of Dreux – Chapter XLVI · Of Names",
+27
+],
+[
+"Chapter XLVII · Of the Uncertainty of Our Judgment",
+28
+],
+[
+"Chapter XLVIII · Of War Horses, or Destriers",
+29
+],
+[
+"Chapter XLIX · Of Ancient Customs",
+30
+],
+[
+"Chapter L · Of Democritus and Heraclitus – Chapter LI · Of the Vanity of Words",
+31
+],
+[
+"Chapter LII · Of the Parsimony of the Ancients – Chapter LIV · Of Vain Subtleties",
+32
+],
+[
+"Chapter LV · Of Smells – Chapter LVI · Of Prayers",
+33
+],
+[
+"Chapter LVII · Of Age",
+34
+]
+]
+},
+{
+"id": "montaigne-2",
+"title": "Montaigne's Essays, Book II",
+"author": "Michel de Montaigne",
+"year": "1580",
+"blurb": "Book Two, with the long Apology for Raymond Sebond: what can we really know?",
+"translator": "Charles Cotton, edited by W. C. Hazlitt",
+"shelf": "Philosophy",
+"chapters": 35,
+"chars": 1093475,
+"contents": [
+[
+"Chapter I · Of the Inconstancy of Our Actions",
+0
+],
+[
+"Chapter II · Of Drunkenness",
+1
+],
+[
+"Chapter III · A Custom of the Isle of Cea",
+2
+],
+[
+"Chapter IV · To-Morrow’s a New Day – Chapter V · Of Conscience",
+3
+],
+[
+"Chapter VI · Use Makes Perfect",
+4
+],
+[
+"Chapter VII · Of Recompenses of Honour – Chapter VIII · Of the Affection of Fathers to Their Children",
+5
+],
+[
+"Chapter IX · Of the Arms of the Parthians – Chapter X · Of Books",
+6
+],
+[
+"Chapter XI · Of Cruelty",
+7
+],
+[
+"Chapter XIII · Of Judging of the Death of Another",
+15
+],
+[
+"Chapter XIV · That Our Mind Hinders Itself – Chapter XV · That Our Desires Are Augmented by Difficulty",
+16
+],
+[
+"Chapter XVI · Of Glory",
+17
+],
+[
+"Chapter XVII · Of Presumption",
+18
+],
+[
+"Chapter XVIII · Of Giving the Lie",
+20
+],
+[
+"Chapter XIX · Of Liberty of Conscience",
+21
+],
+[
+"Chapter XX · That We Taste Nothing Pure – Chapter XXI · Against Idleness",
+22
+],
+[
+"Chapter XXII · Of Posting – Chapter XXIII · Of Ill Means Employed to a Good End",
+23
+],
+[
+"Chapter XXIV · Of the Roman Grandeur – Chapter XXVI · Of Thumbs",
+24
+],
+[
+"Chapter XXVII · Cowardice the Mother of Cruelty",
+25
+],
+[
+"Chapter XXVIII · All Things Have Their Season – Chapter XXIX · Of Virtue",
+26
+],
+[
+"Chapter XXXI · Of Anger",
+27
+],
+[
+"Chapter XXXII · Defence of Seneca and Plutarch",
+28
+],
+[
+"Chapter XXXIII · The Story of Spurina",
+29
+],
+[
+"Chapter XXXIV · Observation on the Means to Carry on a War According to Julius Caesar",
+30
+],
+[
+"Chapter XXXV · Of Three Good Women",
+31
+],
+[
+"Chapter XXXVI · Of the Most Excellent Men",
+32
+],
+[
+"Chapter XXXVII · Of the Resemblance of Children to Their Fathers",
+33
+]
+]
+},
+{
+"id": "montaigne-3",
+"title": "Montaigne's Essays, Book III",
+"author": "Michel de Montaigne",
+"year": "1588",
+"blurb": "Book Three, his last and most personal essays: on repentance, vanity, experience and living well.",
+"translator": "Charles Cotton, edited by W. C. Hazlitt",
+"shelf": "Philosophy",
+"chapters": 19,
+"chars": 814273,
+"contents": [
+[
+"Chapter I · Of Profit and Honesty",
+0
+],
+[
+"Chapter II · Of Repentance",
+1
+],
+[
+"Chapter III · Of Three Commerces",
+2
+],
+[
+"Chapter V · Upon Some Verses of Virgil",
+3
+],
+[
+"Chapter VI · Of Coaches",
+6
+],
+[
+"Chapter VII · Of the Inconvenience of Greatness",
+7
+],
+[
+"Chapter VIII · Of the Art of Conference",
+8
+],
+[
+"Chapter IX · Of Vanity",
+9
+],
+[
+"Chapter X · Of Managing the Will",
+12
+],
+[
+"Chapter XI · Of Cripples",
+13
+],
+[
+"Chapter XII · Of Physiognomy",
+14
+],
+[
+"Chapter XIII · Of Experience",
+16
+]
+]
+},
+{
+"id": "descartes-method",
+"title": "Discourse on the Method",
+"author": "René Descartes",
+"year": "1637",
+"blurb": "\"I think, therefore I am\": Descartes doubts everything he can, to find one thing he cannot doubt, and a method for the sciences.",
+"translator": "John Veitch",
+"shelf": "Philosophy",
+"chapters": 7,
+"chars": 128013
+},
+{
+"id": "rousseau-inequality",
+"title": "Discourse on Inequality",
+"author": "Jean-Jacques Rousseau",
+"year": "1755",
+"blurb": "Where does inequality among people come from? Rousseau imagines humans in a state of nature, and how property changed everything.",
+"shelf": "Philosophy",
+"chapters": 5,
+"chars": 149889,
+"contents": [
+[
+"Dedication and Preface",
+0
+],
+[
+"First Part",
+1
+],
+[
+"Second Part",
+3
+]
+]
+},
+{
+"id": "kant-groundwork",
+"title": "Groundwork of the Metaphysics of Morals",
+"author": "Immanuel Kant",
+"year": "1785",
+"blurb": "The categorical imperative: act only on a rule you could will to be a law for everyone, and treat people as ends, never merely as means.",
+"translator": "Thomas Kingsmill Abbott",
+"shelf": "Philosophy",
+"chapters": 4,
+"chars": 162545,
+"contents": [
+[
+"First Section",
+0
+],
+[
+"Second Section",
+1
+],
+[
+"Third Section",
+3
+]
+]
+},
+{
+"id": "epictetus-discourses",
+"title": "Discourses of Epictetus",
+"author": "Epictetus",
+"year": "c. 108",
+"blurb": "A freed slave's Stoic lessons, taken down by his student: what is in our power, and what is not.",
+"translator": "George Long",
+"shelf": "Philosophy",
+"chapters": 9,
+"chars": 318884,
+"contents": [
+[
+"Selected Discourses",
+0
+],
+[
+"The Encheiridion, or Manual",
+7
+]
+]
+},
+{
+"id": "pascal-pensees",
+"title": "Pensées",
+"author": "Blaise Pascal",
+"year": "1670",
+"blurb": "Notes for an unfinished defence of Christianity: the wager, the thinking reed, and \"the heart has its reasons which reason knows nothing of.\"",
+"translator": "C. Kegan Paul",
+"shelf": "Philosophy",
+"chapters": 21,
+"chars": 524149,
+"contents": [
+[
+"General Introduction",
+0
+],
+[
+"Preface to the First Part – Man's Disproportion",
+1
+],
+[
+"Diversion",
+2
+],
+[
+"The Greatness and Littleness of Man – Of the Deceptive Powers of the Imagination",
+3
+],
+[
+"Of Justice, Customs, and Prejudices",
+4
+],
+[
+"The Weakness, Unrest, and Defects of Man",
+5
+],
+[
+"Preface to the Second Part – Of the Need of Seeking Truth",
+6
+],
+[
+"The Philosophers",
+7
+],
+[
+"Thoughts on Mahomet and on China – Of the Jewish People",
+8
+],
+[
+"The Authenticity of the Sacred Books – The Prophecies",
+9
+],
+[
+"Of Types in General and of Their Lawfulness",
+10
+],
+[
+"That the Jewish Law Was Figurative",
+11
+],
+[
+"Of the True Religion and Its Characteristics – The Excellence of the Christian Religion",
+12
+],
+[
+"Of Original Sin – The Perpetuity of the Christian Religion",
+13
+],
+[
+"Proofs of the Christian Religion",
+14
+],
+[
+"Proofs of the Divinity of Jesus Christ",
+15
+],
+[
+"The Mission and Greatness of Jesus Christ – The Mystery of Jesus",
+16
+],
+[
+"Of the True Righteous Man and of the True Christian",
+17
+],
+[
+"The Arrangement – The Miracle of the Holy Thorn",
+18
+],
+[
+"Jesuits and Jansenists",
+19
+],
+[
+"Thoughts on Style – Various Thoughts",
+20
+]
+]
+},
+{
+"id": "novum-organum",
+"title": "Novum Organum",
+"author": "Francis Bacon",
+"year": "1620",
+"blurb": "Bacon's new method for science: test nature with careful experiments, and beware the four 'idols' that trick the mind.",
+"translator": "edited by Joseph Devey",
+"shelf": "Philosophy",
+"chapters": 13,
+"chars": 460558,
+"contents": [
+[
+"Novum Organum",
+0
+],
+[
+"Aphorisms · Book I",
+1
+],
+[
+"Aphorisms · Book II",
+5
+]
+]
+},
+{
+"id": "plotinus-1",
+"title": "The Enneads of Plotinus, Vol. 1",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "The great work of Neoplatonism: the One, Intelligence and the Soul, and how the soul climbs back to its source. Guthrie arranges the treatises in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 22,
+"chars": 383551,
+"contents": [
+[
+"First Ennead, Book Sixth",
+0
+],
+[
+"Fourth Ennead, Book Seven",
+1
+],
+[
+"Third Ennead, Book First",
+3
+],
+[
+"Fourth Ennead, Book First",
+4
+],
+[
+"Fifth Ennead, Book Nine",
+5
+],
+[
+"Fourth Ennead, Book Eighth",
+6
+],
+[
+"Fifth Ennead, Book Four",
+7
+],
+[
+"Fourth Ennead, Book Nine",
+8
+],
+[
+"Sixth Ennead, Book Nine",
+9
+],
+[
+"Fifth Ennead, Book One",
+10
+],
+[
+"Fifth Ennead, Book Two",
+11
+],
+[
+"Second Ennead, Book Four",
+12
+],
+[
+"Third Ennead, Book Nine",
+13
+],
+[
+"Second Ennead, Book Two",
+14
+],
+[
+"Third Ennead, Book Four",
+15
+],
+[
+"First Ennead, Book Nine",
+16
+],
+[
+"Second Ennead, Book Six",
+17
+],
+[
+"Fifth Ennead, Book Seven",
+18
+],
+[
+"First Ennead, Book Two",
+19
+],
+[
+"First Ennead, Book Three",
+20
+],
+[
+"Fourth Ennead, Book Two",
+21
+]
+]
+},
+{
+"id": "plotinus-2",
+"title": "The Enneads of Plotinus, Vol. 2",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "Volume 2 of the Enneads, in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 18,
+"chars": 580782,
+"contents": [
+[
+"Sixth Ennead, Book Four",
+0
+],
+[
+"Sixth Ennead, Book Five",
+2
+],
+[
+"Fifth Ennead, Book Sixth",
+3
+],
+[
+"Second Ennead, Book Five",
+4
+],
+[
+"Third Ennead, Book Sixth",
+5
+],
+[
+"Fourth Ennead, Book Three",
+7
+],
+[
+"Fourth Ennead, Book Four",
+9
+],
+[
+"Fourth Ennead, Book Five",
+12
+],
+[
+"Third Ennead, Book Eight",
+13
+],
+[
+"Fifth Ennead, Book Eight",
+14
+],
+[
+"Fifth Ennead, Book Five",
+15
+],
+[
+"Second Ennead, Book Nine",
+16
+]
+]
+},
+{
+"id": "plotinus-3",
+"title": "The Enneads of Plotinus, Vol. 3",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "Volume 3 of the Enneads, in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 20,
+"chars": 603742,
+"contents": [
+[
+"Sixth Ennead, Book Six",
+0
+],
+[
+"Second Ennead, Book Eight",
+2
+],
+[
+"First Ennead, Book Five",
+3
+],
+[
+"Second Ennead, Book Seven",
+4
+],
+[
+"Sixth Ennead, Book Seven",
+5
+],
+[
+"Sixth Ennead, Book Eight",
+8
+],
+[
+"Second Ennead, Book One",
+10
+],
+[
+"Fourth Ennead, Book Six",
+11
+],
+[
+"Sixth Ennead, Book One",
+12
+],
+[
+"Sixth Ennead, Book Two",
+14
+],
+[
+"Sixth Ennead, Book Three",
+16
+],
+[
+"Third Ennead, Book Seven",
+18
+]
+]
+},
+{
+"id": "plotinus-4",
+"title": "The Enneads of Plotinus, Vol. 4",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "Volume 4 of the Enneads, in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 10,
+"chars": 300969,
+"contents": [
+[
+"First Ennead, Book Four",
+0
+],
+[
+"Third Ennead, Book Two",
+1
+],
+[
+"Third Ennead, Book Three",
+3
+],
+[
+"Fifth Ennead, Book Three",
+4
+],
+[
+"First Ennead, Book Eight",
+6
+],
+[
+"Second Ennead, Book Three",
+7
+],
+[
+"First Ennead, Book One",
+8
+],
+[
+"First Ennead, Book Seven",
+9
+]
+]
+},
+{
+"id": "hume-enquiry",
+"title": "An Enquiry Concerning Human Understanding",
+"author": "David Hume",
+"year": "1748",
+"blurb": "Where do our ideas come from, and can we ever know that one thing causes another? The book that woke Kant from his \"dogmatic slumber\".",
+"shelf": "Philosophy",
+"chapters": 12,
+"chars": 296556,
+"contents": [
+[
+"Section I · Of the Different Species of Philosophy",
+0
+],
+[
+"Section II · Of the Origin of Ideas",
+1
+],
+[
+"Section III · Of the Association of Ideas",
+2
+],
+[
+"Section IV · Sceptical Doubts Concerning the Operations of the Understanding",
+3
+],
+[
+"Section V · Sceptical Solution of These Doubts",
+4
+],
+[
+"Section VI · Of Probability[9]",
+5
+],
+[
+"Section VII · Of the Idea of Necessary Connexion",
+6
+],
+[
+"Section VIII · Of Liberty and Necessity",
+7
+],
+[
+"Section IX · Of the Reason of Animals",
+8
+],
+[
+"Section X · Of Miracles",
+9
+],
+[
+"Section XI · Of a Particular Providence and of a Future State",
+10
+],
+[
+"Section XII · Of the Academical or Sceptical Philosophy",
+11
+]
+]
+},
+{
+"id": "mill-utilitarianism",
+"title": "Utilitarianism",
+"author": "John Stuart Mill",
+"year": "1861",
+"blurb": "The case that right actions are the ones that bring the greatest happiness, and why some pleasures are higher than others.",
+"shelf": "Philosophy",
+"chapters": 5,
+"chars": 154274,
+"contents": [
+[
+"Chapter I · General Remarks",
+0
+],
+[
+"Chapter II · What Utilitarianism Is",
+1
+],
+[
+"Chapter III · Of the Ultimate Sanction of the Principle of Utility",
+2
+],
+[
+"Chapter IV · Of What Sort of Proof the Principle of Utility Is Susceptible",
+3
+],
+[
+"Chapter V · On the Connexion Between Justice and Utility",
+4
+]
+]
+},
+{
+"id": "beyond-good-and-evil",
+"title": "Beyond Good and Evil",
+"author": "Friedrich Nietzsche",
+"year": "1886",
+"blurb": "Nietzsche attacks the hidden assumptions of philosophers and of Christian morality, in short numbered aphorisms.",
+"translator": "Helen Zimmern",
+"shelf": "Philosophy",
+"chapters": 11,
+"chars": 379378,
+"contents": [
+[
+"Chapter I · Prejudices of Philosophers",
+1
+],
+[
+"Chapter II · The Free Spirit",
+2
+],
+[
+"Chapter III · The Religious Mood",
+3
+],
+[
+"Chapter IV · Apophthegms and Interludes",
+4
+],
+[
+"Chapter V · The Natural History of Morals",
+5
+],
+[
+"Chapter VI · We Scholars",
+6
+],
+[
+"Chapter VII · Our Virtues",
+7
+],
+[
+"Chapter VIII · Peoples and Countries",
+8
+],
+[
+"Chapter IX · What Is Noble?",
+9
+]
+]
+},
+{
+"id": "genealogy-of-morals",
+"title": "The Genealogy of Morals",
+"author": "Friedrich Nietzsche",
+"year": "1887",
+"blurb": "Three essays on where our ideas of good and evil, guilt and self-denial came from.",
+"translator": "Horace B. Samuel",
+"shelf": "Philosophy",
+"chapters": 8,
+"chars": 309090,
+"contents": [
+[
+"First Essay: \"Good and Evil,\" \"Good and Bad\"",
+1
+],
+[
+"Second Essay: \"Guilt,\" \"Bad Conscience,\" and the Like",
+3
+],
+[
+"Third Essay: What Is the Meaning of Ascetic Ideals?",
+5
 ]
 ]
 },
@@ -3287,6 +5539,126 @@
 20
 ]
 ]
+},
+{
+"id": "aquinas-god",
+"title": "Summa Theologica: On God",
+"author": "Thomas Aquinas",
+"year": "1274",
+"blurb": "The first 26 questions of the Summa: what theology is, the five ways to prove God exists, and what can be known about God.",
+"translator": "Fathers of the English Dominican Province",
+"shelf": "Religion",
+"chapters": 26,
+"chars": 694817,
+"contents": [
+[
+"Question 1 · The Nature and Extent of Sacred Doctrine",
+0
+],
+[
+"Question 2 · The Existence of God",
+1
+],
+[
+"Question 3 · Of the Simplicity of God",
+2
+],
+[
+"Question 4 · The Perfection of God",
+3
+],
+[
+"Question 5 · Of Goodness in General",
+4
+],
+[
+"Question 6 · The Goodness of God",
+5
+],
+[
+"Question 7 · The Infinity of God",
+6
+],
+[
+"Question 8 · The Existence of God in Things",
+7
+],
+[
+"Question 9 · The Immutability of God – Question 10 · The Eternity of God",
+8
+],
+[
+"Question 11 · The Unity of God",
+9
+],
+[
+"Question 12 · How God Is Known by Us",
+10
+],
+[
+"Question 13 · The Names of God",
+11
+],
+[
+"Question 14 · Of God's Knowledge",
+13
+],
+[
+"Question 15 · Of Ideas",
+15
+],
+[
+"Question 16 · Of Truth",
+16
+],
+[
+"Question 17 · Concerning Falsity",
+17
+],
+[
+"Question 18 · The Life of God",
+18
+],
+[
+"Question 19 · The Will of God",
+19
+],
+[
+"Question 20 · God's Love",
+20
+],
+[
+"Question 21 · The Justice and Mercy of God",
+21
+],
+[
+"Question 22 · The Providence of God",
+22
+],
+[
+"Question 23 · Of Predestination",
+23
+],
+[
+"Question 24 · The Book of Life – Question 25 · The Power of God",
+24
+],
+[
+"Question 26 · Of the Divine Beatitude",
+25
+]
+]
+},
+{
+"id": "praise-of-folly",
+"title": "The Praise of Folly",
+"author": "Desiderius Erasmus",
+"year": "1511",
+"blurb": "Folly herself gives a speech in her own praise, and along the way mocks kings, monks, scholars and the foolishness of the church.",
+"translator": "John Wilson (1668)",
+"shelf": "Religion",
+"chapters": 8,
+"chars": 195893
 },
 {
 "id": "poetics",
@@ -4709,6 +7081,93 @@
 ]
 },
 {
+"id": "tacitus-annals",
+"title": "The Annals: The Reign of Tiberius",
+"author": "Tacitus",
+"year": "c. 116",
+"blurb": "The first six books of the Annals: the dark, suspicious reign of Tiberius, Germanicus, and the rise and fall of Sejanus.",
+"translator": "Thomas Gordon",
+"shelf": "History",
+"chapters": 14,
+"chars": 557272
+},
+{
+"id": "souls-of-black-folk",
+"title": "The Souls of Black Folk",
+"author": "W. E. B. Du Bois",
+"year": "1903",
+"blurb": "Essays on Black life in America after slavery, \"double consciousness\", and the \"problem of the color-line\".",
+"shelf": "History",
+"chapters": 16,
+"chars": 396332,
+"contents": [
+[
+"The Forethought",
+0
+],
+[
+"Chapter I · Of Our Spiritual Strivings",
+1
+],
+[
+"Chapter II · Of the Dawn of Freedom",
+2
+],
+[
+"Chapter III · Of Mr. Booker T. Washington and Others",
+3
+],
+[
+"Chapter IV · Of the Meaning of Progress",
+4
+],
+[
+"Chapter V · Of the Wings of Atalanta",
+5
+],
+[
+"Chapter VI · Of the Training of Black Men",
+6
+],
+[
+"Chapter VII · Of the Black Belt",
+7
+],
+[
+"Chapter VIII · Of the Quest of the Golden Fleece",
+8
+],
+[
+"Chapter IX · Of the Sons of Master and Man",
+9
+],
+[
+"Chapter X · Of the Faith of the Fathers",
+10
+],
+[
+"Chapter XI · Of the Passing of the First-Born",
+11
+],
+[
+"Chapter XII · Of Alexander Crummell",
+12
+],
+[
+"Chapter XIII · Of the Coming of John",
+13
+],
+[
+"Chapter XIV · Of the Sorrow Songs",
+14
+],
+[
+"The Afterthought",
+15
+]
+]
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",
@@ -5624,6 +8083,251 @@
 ]
 },
 {
+"id": "wealth-of-nations-1",
+"title": "The Wealth of Nations, Books I–III",
+"author": "Adam Smith",
+"year": "1776",
+"blurb": "The founding book of economics: the division of labour, the \"invisible hand\", prices, wages, rent and capital.",
+"shelf": "Politics",
+"chapters": 25,
+"chars": 925442,
+"contents": [
+[
+"Book I, Chapter I · Of the Division of Labour",
+0
+],
+[
+"Book I, Chapter II · Of the Principle Which Gives Occasion to the Division of Labour – Book I, Chapter III · That the Division of Labour Is Limited by the Extent of the Market",
+1
+],
+[
+"Book I, Chapter IV · Of the Origin and Use of Money",
+2
+],
+[
+"Book I, Chapter V · Of the Real and Nominal Price of Commodities, or of Their Price in Labour, and Their Price in Money",
+3
+],
+[
+"Book I, Chapter VI · Of the Component Part of the Price of Commodities",
+4
+],
+[
+"Book I, Chapter VII · Of the Natural and Market Price of Commodities",
+5
+],
+[
+"Book I, Chapter VIII · Of the Wages of Labour",
+6
+],
+[
+"Book I, Chapter IX · Of the Profits of Stock",
+7
+],
+[
+"Book I, Chapter X · Of Wages and Profit in the Different Employments of Labour and Stock",
+8
+],
+[
+"Book I, Chapter XI · Of the Rent of Land",
+10
+],
+[
+"Book II, Chapter I · Of the Division of Stock",
+15
+],
+[
+"Book II, Chapter II · Of Money, Considered As a Particular Branch of the General Stock of the Society, or of the Expense of Maintaining the National Capital",
+16
+],
+[
+"Book II, Chapter III · Of the Accumulation of Capital, or of Productive and Unproductive Labour",
+18
+],
+[
+"Book II, Chapter IV · Of Stock Lent at Interest",
+19
+],
+[
+"Book II, Chapter V · Of the Different Employments of Capitals",
+20
+],
+[
+"Book III, Chapter I · Of the Natural Progress of Opulence",
+21
+],
+[
+"Book III, Chapter II · Of the Discouragement of Agriculture in the Ancient State of Europe, After the Fall of the Roman Empire",
+22
+],
+[
+"Book III, Chapter III · Of the Rise and Progress of Cities and Towns, After the Fall of the Roman Empire",
+23
+],
+[
+"Book III, Chapter IV · How the Commerce of Towns Contributed to the Improvement of the Country",
+24
+]
+]
+},
+{
+"id": "wealth-of-nations-2",
+"title": "The Wealth of Nations, Books IV–V",
+"author": "Adam Smith",
+"year": "1776",
+"blurb": "Smith takes apart the mercantile system of trade rules, then asks what a government should pay for and how to tax fairly.",
+"shelf": "Politics",
+"chapters": 27,
+"chars": 1271309,
+"contents": [
+[
+"Book IV, Chapter I · Of the Principle of the Commercial or Mercantile System",
+0
+],
+[
+"Book IV, Chapter II · Of Restraints Upon Importation from Foreign Countries of Such Goods As Can Be Produced at Home",
+1
+],
+[
+"Book IV, Chapter III · Of the Extraordinary Restraints Upon the Importation of Goods of Almost All Kinds, from Those Countries with Which the Balance Is Supposed to Be Disadvantageous",
+2
+],
+[
+"Book IV, Chapter IV · Of Drawbacks",
+4
+],
+[
+"Book IV, Chapter V · Of Bounties",
+5
+],
+[
+"Book IV, Chapter VI · Of Treaties of Commerce",
+7
+],
+[
+"Book IV, Chapter VII · Of Colonies",
+8
+],
+[
+"Book IV, Chapter VIII · Conclusion of the Mercantile System",
+12
+],
+[
+"Book IV, Chapter IX · Of the Agricultural Systems, or of Those Systems of Political Economy Which Represent the Produce of Land, As Either the Sole or the Principal Source of the Revenue and Wealth of Every Country",
+13
+],
+[
+"Appendix to Book IV – Book V, Chapter I · Of the Expenses of the Sovereign or Commonwealth",
+15
+],
+[
+"Book V, Chapter II · Of the Sources of the General or Public Revenue of the Society",
+21
+],
+[
+"Book V, Chapter III · Of Public Debts",
+25
+]
+]
+},
+{
+"id": "communist-manifesto",
+"title": "The Communist Manifesto",
+"author": "Karl Marx and Friedrich Engels",
+"year": "1848",
+"blurb": "The short, fiery 1848 pamphlet that argued all history is class struggle; read it to understand the 20th century, for good and ill.",
+"translator": "Samuel Moore (1888 edition)",
+"shelf": "Politics",
+"chapters": 5,
+"chars": 71890,
+"contents": [
+[
+"Preamble",
+0
+],
+[
+"I. Bourgeois and Proletarians",
+1
+],
+[
+"II. Proletarians and Communists",
+2
+],
+[
+"III. Socialist and Communist Literature",
+3
+],
+[
+"IV. Position of the Communists",
+4
+]
+]
+},
+{
+"id": "wollstonecraft",
+"title": "A Vindication of the Rights of Woman",
+"author": "Mary Wollstonecraft",
+"year": "1792",
+"blurb": "An early, fierce argument that women are reasoning beings who deserve the same education as men.",
+"shelf": "Politics",
+"chapters": 16,
+"chars": 483561,
+"contents": [
+[
+"Chapter 1 · The Rights and Involved Duties of Mankind Considered",
+1
+],
+[
+"Chapter 2 · The Prevailing Opinion of a Sexual Character Discussed",
+2
+],
+[
+"Chapter 3 · The Same Subject Continued",
+3
+],
+[
+"Chapter 4 · Observations on the State of Degradation to Which Woman Is Reduced by Various Causes",
+4
+],
+[
+"Chapter 5 · Animadversions on Some of the Writers Who Have Rendered Women Objects of Pity, Bordering on Contempt",
+6
+],
+[
+"Chapter 6 · The Effect Which an Early Association of Ideas Has Upon the Character",
+8
+],
+[
+"Chapter 7 · Modesty Comprehensively Considered and Not As a Sexual Virtue",
+9
+],
+[
+"Chapter 8 · Morality Undermined by Sexual Notions of the Importance of a Good Reputation",
+10
+],
+[
+"Chapter 9 · Of the Pernicious Effects Which Arise from the Unnatural Distinctions Established in Society",
+11
+],
+[
+"Chapter 10 · Parental Affection",
+12
+],
+[
+"Chapter 11 · Duty to Parents",
+13
+],
+[
+"Chapter 12 · On National Education",
+14
+],
+[
+"Chapter 13 · Some Instances of the Folly Which the Ignorance of Women Generates; with Concluding Reflections on the Moral Improvement That a Revolution in Female Manners Might Naturally Be Expected to Produce",
+15
+]
+]
+},
+{
 "id": "frankenstein",
 "title": "Frankenstein",
 "author": "Mary Shelley",
@@ -6047,6 +8751,2741 @@
 [
 "Chapters 116 – 117",
 65
+]
+]
+},
+{
+"id": "quixote-1",
+"title": "Don Quixote, Part One",
+"author": "Miguel de Cervantes",
+"year": "1605",
+"blurb": "A Spanish gentleman reads so many tales of knights that he becomes one, and rides out with his squire Sancho Panza.",
+"translator": "John Ormsby",
+"shelf": "Novels",
+"chapters": 50,
+"chars": 1027162,
+"contents": [
+[
+"Chapter I · Which Treats of the Character and Pursuits of the Famous Gentleman Don Quixote of La Mancha",
+0
+],
+[
+"Chapter II · Which Treats of the First Sally the Ingenious Don Quixote Made from Home",
+1
+],
+[
+"Chapter III · Wherein Is Related the Droll Way in Which Don Quixote Had Himself Dubbed a Knight",
+2
+],
+[
+"Chapter IV · Of What Happened to Our Knight When He Left the Inn",
+3
+],
+[
+"Chapter V · In Which the Narrative of Our Knight’s Mishap Is Continued – Chapter VI · Of the Diverting and Important Scrutiny Which the Curate and the Barber Made in the Library of Our Ingenious Gentleman",
+4
+],
+[
+"Chapter VII · Of the Second Sally of Our Worthy Knight Don Quixote of La Mancha",
+5
+],
+[
+"Chapter VIII · Of the Good Fortune Which the Valiant Don Quixote Had in the Terrible and Undreamt-Of Adventure of the Windmills, with Other Occurrences Worthy to Be Fitly Recorded",
+6
+],
+[
+"Chapter IX · In Which Is Concluded and Finished the Terrific Battle Between the Gallant Biscayan and the Valiant Manchegan",
+7
+],
+[
+"Chapter X · Of the Pleasant Discourse That Passed Between Don Quixote and His Squire Sancho Panza",
+8
+],
+[
+"Chapter XI · What Befell Don Quixote with Certain Goatherds",
+9
+],
+[
+"Chapter XII · Of What a Goatherd Related to Those with Don Quixote",
+10
+],
+[
+"Chapter XIII · In Which Is Ended the Story of the Shepherdess Marcela, with Other Incidents",
+11
+],
+[
+"Chapter XIV · Wherein Are Inserted the Despairing Verses of the Dead Shepherd, Together with Other Incidents Not Looked for",
+12
+],
+[
+"Chapter XV · In Which Is Related the Unfortunate Adventure That Don Quixote Fell in with When He Fell Out with Certain Heartless Yanguesans",
+13
+],
+[
+"Chapter XVI · Of What Happened to the Ingenious Gentleman in the Inn Which He Took to Be a Castle",
+14
+],
+[
+"Chapter XVII · In Which Are Contained the Innumerable Troubles Which the Brave Don Quixote and His Good Squire Sancho Panza Endured in the Inn, Which to His Misfortune He Took to Be a Castle",
+15
+],
+[
+"Chapter XVIII · In Which Is Related the Discourse Sancho Panza Held with His Master, Don Quixote, and Other Adventures Worth Relating",
+16
+],
+[
+"Chapter XIX · Of the Shrewd Discourse Which Sancho Held with His Master, and of the Adventure That Befell Him with a Dead Body, Together with Other Notable Occurrences",
+17
+],
+[
+"Chapter XX · Of the Unexampled and Unheard-Of Adventure Which Was Achieved by the Valiant Don Quixote of La Mancha with Less Peril Than Any Ever Achieved by Any Famous Knight in the World",
+18
+],
+[
+"Chapter XXI · Which Treats of the Exalted Adventure and Rich Prize of Mambrino’s Helmet, Together with Other Things That Happened to Our Invincible Knight",
+19
+],
+[
+"Chapter XXII · Of the Freedom Don Quixote Conferred on Several Unfortunates Who Against Their Will Were Being Carried Where They Had No Wish to Go",
+20
+],
+[
+"Chapter XXIII · Of What Befell Don Quixote in the Sierra Morena, Which Was One of the Rarest Adventures Related in This Veracious History",
+21
+],
+[
+"Chapter XXIV · In Which Is Continued the Adventure of the Sierra Morena",
+22
+],
+[
+"Chapter XXV · Which Treats of the Strange Things That Happened to the Stout Knight of La Mancha in the Sierra Morena, and of His Imitation of the Penance of Beltenebros",
+23
+],
+[
+"Chapter XXVI · In Which Are Continued the Refinements Wherewith Don Quixote Played the Part of a Lover in the Sierra Morena",
+24
+],
+[
+"Chapter XXVII · Of How the Curate and the Barber Proceeded with Their Scheme; Together with Other Matters Worthy of Record in This Great History",
+25
+],
+[
+"Chapter XXVIII · Which Treats of the Strange and Delightful Adventure That Befell the Curate and the Barber in the Same Sierra",
+26
+],
+[
+"Chapter XXIX · Which Treats of the Droll Device and Method Adopted to Extricate Our Love-Stricken Knight from the Severe Penance He Had Imposed Upon Himself",
+27
+],
+[
+"Chapter XXX · Which Treats of Address Displayed by the Fair Dorothea, with Other Matters Pleasant and Amusing",
+28
+],
+[
+"Chapter XXXI · Of the Delectable Discussion Between Don Quixote and Sancho Panza, His Squire, Together with Other Incidents",
+29
+],
+[
+"Chapter XXXII · Which Treats of What Befell Don Quixote’s Party at the Inn",
+30
+],
+[
+"Chapter XXXIII · In Which Is Related the Novel of “The Ill-Advised Curiosity”",
+31
+],
+[
+"Chapter XXXIV · In Which Is Continued the Novel of “The Ill-Advised Curiosity”",
+32
+],
+[
+"Chapter XXXV · Which Treats of the Heroic and Prodigious Battle Don Quixote Had with Certain Skins of Red Wine, and Brings the Novel of “The Ill-Advised Curiosity” to a Close",
+33
+],
+[
+"Chapter XXXVI · Which Treats of More Curious Incidents That Occurred at the Inn",
+34
+],
+[
+"Chapter XXXVII · In Which Is Continued the Story of the Famous Princess Micomicona, with Other Droll Adventures",
+35
+],
+[
+"Chapter XXXVIII · Which Treats of the Curious Discourse Don Quixote Delivered on Arms and Letters – Chapter XXXIX · Wherein the Captive Relates His Life and Adventures",
+36
+],
+[
+"Chapter XL · In Which the Story of the Captive Is Continued",
+37
+],
+[
+"Chapter XLI · In Which the Captive Still Continues His Adventures",
+38
+],
+[
+"Chapter XLII · Which Treats of What Further Took Place in the Inn, and of Several Other Things Worth Knowing",
+39
+],
+[
+"Chapter XLIII · Wherein Is Related the Pleasant Story of the Muleteer, Together with Other Strange Things That Came to Pass in the Inn",
+40
+],
+[
+"Chapter XLIV · In Which Are Continued the Unheard-Of Adventures of the Inn",
+41
+],
+[
+"Chapter XLV · In Which the Doubtful Question of Mambrino’s Helmet and the Pack-Saddle Is Finally Settled, with Other Adventures That Occurred in Truth and Earnest",
+42
+],
+[
+"Chapter XLVI · Of the End of the Notable Adventure of the Officers of the Holy Brotherhood; and of the Great Ferocity of Our Worthy Knight, Don Quixote",
+43
+],
+[
+"Chapter XLVII · Of the Strange Manner in Which Don Quixote of La Mancha Was Carried Away Enchanted, Together with Other Remarkable Incidents",
+44
+],
+[
+"Chapter XLVIII · In Which the Canon Pursues the Subject of the Books of Chivalry, with Other Matters Worthy of His Wit",
+45
+],
+[
+"Chapter XLIX · Which Treats of the Shrewd Conversation Which Sancho Panza Held with His Master Don Quixote",
+46
+],
+[
+"Chapter L · Of the Shrewd Controversy Which Don Quixote and the Canon Held, Together with Other Incidents",
+47
+],
+[
+"Chapter LI · Which Deals with What the Goatherd Told Those Who Were Carrying Off Don Quixote",
+48
+],
+[
+"Chapter LII · Of the Quarrel That Don Quixote Had with the Goatherd, Together with the Rare Adventure of the Penitents, Which with an Expenditure of Sweat He Brought to a Happy Conclusion",
+49
+]
+]
+},
+{
+"id": "quixote-2",
+"title": "Don Quixote, Part Two",
+"author": "Miguel de Cervantes",
+"year": "1615",
+"blurb": "Don Quixote and Sancho ride out again, now famous from Part One, meeting dukes, enchanters and the Knight of the White Moon.",
+"translator": "John Ormsby",
+"shelf": "Novels",
+"chapters": 67,
+"chars": 1095249,
+"contents": [
+[
+"Chapter I · Of the Interview the Curate and the Barber Had with Don Quixote About His Malady",
+0
+],
+[
+"Chapter II · Which Treats of the Notable Altercation Which Sancho Panza Had with Don Quixote’s Niece, and Housekeeper, Together with Other Droll Matters",
+1
+],
+[
+"Chapter III · Of the Laughable Conversation That Passed Between Don Quixote, Sancho Panza, and the Bachelor Samson Carrasco",
+2
+],
+[
+"Chapter IV · In Which Sancho Panza Gives a Satisfactory Reply to the Doubts and Questions of the Bachelor Samson Carrasco, Together with Other Matters Worth Knowing and Telling",
+3
+],
+[
+"Chapter V · Of the Shrewd and Droll Conversation That Passed Between Sancho Panza and His Wife Teresa Panza, and Other Matters Worthy of Being Duly Recorded",
+4
+],
+[
+"Chapter VI · Of What Took Place Between Don Quixote and His Niece and Housekeeper; One of the Most Important Chapters in the Whole History",
+5
+],
+[
+"Chapter VII · Of What Passed Between Don Quixote and His Squire, Together with Other Very Notable Incidents",
+6
+],
+[
+"Chapter VIII · Wherein Is Related What Befell Don Quixote on His Way to See His Lady Dulcinea Del Toboso",
+7
+],
+[
+"Chapter IX · Wherein Is Related What Will Be Seen There – Chapter X · Wherein Is Related the Crafty Device Sancho Adopted to Enchant the Lady Dulcinea, and Other Incidents As Ludicrous As They Are True",
+8
+],
+[
+"Chapter XI · Of the Strange Adventure Which the Valiant Don Quixote Had with the Car or Cart of “The Cortes of Death”",
+9
+],
+[
+"Chapter XII · Of the Strange Adventure Which Befell the Valiant Don Quixote with the Bold Knight of the Mirrors",
+10
+],
+[
+"Chapter XIII · In Which Is Continued the Adventure of the Knight of the Grove, Together with the Sensible, Original, and Tranquil Colloquy That Passed Between the Two Squires",
+11
+],
+[
+"Chapter XIV · Wherein Is Continued the Adventure of the Knight of the Grove",
+12
+],
+[
+"Chapter XV · Wherein It Is Told and Known Who the Knight of the Mirrors and His Squire Were – Chapter XVI · Of What Befell Don Quixote with a Discreet Gentleman of La Mancha",
+13
+],
+[
+"Chapter XVII · Wherein Is Shown the Furthest and Highest Point Which the Unexampled Courage of Don Quixote Reached or Could Reach; Together with the Happily Achieved Adventure of the Lions",
+14
+],
+[
+"Chapter XVIII · Of What Happened Don Quixote in the Castle or House of the Knight of the Green Gaban, Together with Other Matters Out of the Common",
+15
+],
+[
+"Chapter XIX · In Which Is Related the Adventure of the Enamoured Shepherd, Together with Other Truly Droll Incidents",
+16
+],
+[
+"Chapter XX · Wherein an Account Is Given of the Wedding of Camacho the Rich, Together with the Incident of Basilio the Poor",
+17
+],
+[
+"Chapter XXI · In Which Camacho’s Wedding Is Continued, with Other Delightful Incidents",
+18
+],
+[
+"Chapter XXII · Wherein Is Related the Grand Adventure of the Cave of Montesinos in the Heart of La Mancha, Which the Valiant Don Quixote Brought to a Happy Termination",
+19
+],
+[
+"Chapter XXIII · Of the Wonderful Things the Incomparable Don Quixote Said He Saw in the Profound Cave of Montesinos, the Impossibility and Magnitude of Which Cause This Adventure to Be Deemed Apocryphal",
+20
+],
+[
+"Chapter XXIV · Wherein Are Related a Thousand Trifling Matters, As Trivial As They Are Necessary to the Right Understanding of This Great History",
+21
+],
+[
+"Chapter XXV · Wherein Is Set Down the Braying Adventure, and the Droll One of the Puppet-Showman, Together with the Memorable Divinations of the Divining Ape",
+22
+],
+[
+"Chapter XXVI · Wherein Is Continued the Droll Adventure of the Puppet-Showman, Together with Other Things in Truth Right Good",
+23
+],
+[
+"Chapter XXVII · Wherein It Is Shown Who Master Pedro and His Ape Were, Together with the Mishap Don Quixote Had in the Braying Adventure, Which He Did Not Conclude As He Would Have Liked or As He Had Expected",
+24
+],
+[
+"Chapter XXVIII · Of Matters That Benengeli Says He Who Reads Them Will Know, If He Reads Them with Attention",
+25
+],
+[
+"Chapter XXIX · Of the Famous Adventure of the Enchanted Bark",
+26
+],
+[
+"Chapter XXX · Of Don Quixote’s Adventure with a Fair Huntress",
+27
+],
+[
+"Chapter XXXI · Which Treats of Many and Great Matters",
+28
+],
+[
+"Chapter XXXII · Of the Reply Don Quixote Gave His Censurer, with Other Incidents, Grave and Droll",
+29
+],
+[
+"Chapter XXXIII · Of the Delectable Discourse Which the Duchess and Her Damsels Held with Sancho Panza, Well Worth Reading and Noting",
+30
+],
+[
+"Chapter XXXIV · Which Relates How They Learned the Way in Which They Were to Disenchant the Peerless Dulcinea Del Toboso, Which Is One of the Rarest Adventures in This Book",
+31
+],
+[
+"Chapter XXXV · Wherein Is Continued the Instruction Given to Don Quixote Touching the Disenchantment of Dulcinea, Together with Other Marvellous Incidents",
+32
+],
+[
+"Chapter XXXVI · Wherein Is Related the Strange and Undreamt-Of Adventure of the Distressed Duenna, Alias the Countess Trifaldi, Together with a Letter Which Sancho Panza Wrote to His Wife, Teresa Panza",
+33
+],
+[
+"Chapter XXXVII · Wherein Is Continued the Notable Adventure of the Distressed Duenna – Chapter XXXVIII · Wherein Is Told the Distressed Duenna’s Tale of Her Misfortunes",
+34
+],
+[
+"Chapter XXXIX · In Which the Trifaldi Continues Her Marvellous and Memorable Story – Chapter XL · Of Matters Relating and Belonging to This Adventure and to This Memorable History",
+35
+],
+[
+"Chapter XLI · Of the Arrival of Clavileño and the End of This Protracted Adventure",
+36
+],
+[
+"Chapter XLII · Of the Counsels Which Don Quixote Gave Sancho Panza Before He Set Out to Govern the Island, Together with Other Well-Considered Matters",
+37
+],
+[
+"Chapter XLIII · Of the Second Set of Counsels Don Quixote Gave Sancho Panza",
+38
+],
+[
+"Chapter XLIV · How Sancho Panza Was Conducted to His Government, and of the Strange Adventure That Befell Don Quixote in the Castle",
+39
+],
+[
+"Chapter XLV · Of How the Great Sancho Panza Took Possession of His Island, and of How He Made a Beginning in Governing",
+40
+],
+[
+"Chapter XLVI · Of the Terrible Bell and Cat Fright That Don Quixote Got in the Course of the Enamoured Altisidora’s Wooing – Chapter XLVII · Wherein Is Continued the Account of How Sancho Panza Conducted Himself in His Government",
+41
+],
+[
+"Chapter XLVIII · Of What Befell Don Quixote with Doña Rodriguez, the Duchess’s Duenna, Together with Other Occurrences Worthy of Record and Eternal Remembrance",
+42
+],
+[
+"Chapter XLIX · Of What Happened Sancho in Making the Round of His Island",
+43
+],
+[
+"Chapter L · Wherein Is Set Forth Who the Enchanters and Executioners Were Who Flogged the Duenna and Pinched Don Quixote, and Also What Befell the Page Who Carried the Letter to Teresa Panza, Sancho Panza’s Wife",
+44
+],
+[
+"Chapter LI · Of the Progress of Sancho’s Government, and Other Such Entertaining Matters",
+45
+],
+[
+"Chapter LII · Wherein Is Related the Adventure of the Second Distressed or Afflicted Duenna, Otherwise Called Doña Rodriguez",
+46
+],
+[
+"Chapter LIII · Of the Troublous End and Termination Sancho Panza’s Government Came to",
+47
+],
+[
+"Chapter LIV · Which Deals with Matters Relating to This History and No Other",
+48
+],
+[
+"Chapter LV · Of What Befell Sancho on the Road, and Other Things That Cannot Be Surpassed",
+49
+],
+[
+"Chapter LVI · Of the Prodigious and Unparalleled Battle That Took Place Between Don Quixote of La Mancha and the Lacquey Tosilos in Defence of the Daughter of Doña Rodriguez",
+50
+],
+[
+"Chapter LVII · Which Treats of How Don Quixote Took Leave of the Duke, and of What Followed with the Witty and Impudent Altisidora, One of the Duchess’s Damsels – Chapter LVIII · Which Tells How Adventures Came Crowding on Don Quixote in Such Numbers That They Gave One Another No Breathing-Time",
+51
+],
+[
+"Chapter LIX · Wherein Is Related the Strange Thing, Which May Be Regarded As an Adventure, That Happened Don Quixote",
+52
+],
+[
+"Chapter LX · Of What Happened Don Quixote on His Way to Barcelona",
+53
+],
+[
+"Chapter LXI · Of What Happened Don Quixote on Entering Barcelona, Together with Other Matters That Partake of the True Rather Than of the Ingenious – Chapter LXII · Which Deals with the Adventure of the Enchanted Head, Together with Other Trivial Matters Which Cannot Be Left Untold",
+54
+],
+[
+"Chapter LXIII · Of the Mishap That Befell Sancho Panza Through the Visit to the Galleys, and the Strange Adventure of the Fair Morisco",
+55
+],
+[
+"Chapter LXIV · Treating of the Adventure Which Gave Don Quixote More Unhappiness Than All That Had Hitherto Befallen Him",
+56
+],
+[
+"Chapter LXV · Wherein Is Made Known Who the Knight of the White Moon Was; Likewise Don Gregorio’s Release, and Other Events",
+57
+],
+[
+"Chapter LXVI · Which Treats of What He Who Reads Will See, or What He Who Has It Read to Him Will Hear",
+58
+],
+[
+"Chapter LXVII · Of the Resolution Don Quixote Formed to Turn Shepherd and Take to a Life in the Fields While the Year for Which He Had Given His Word Was Running Its Course; with Other Events Truly Delectable and Happy",
+59
+]
+]
+},
+{
+"id": "gulliver",
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": "1726",
+"blurb": "A ship's surgeon is shipwrecked among the tiny Lilliputians, the giant Brobdingnagians, the flying island of Laputa and the wise horses: a sharp satire of humankind.",
+"shelf": "Novels",
+"chapters": 39,
+"chars": 567236,
+"contents": [
+[
+"Lilliput: Chapter I",
+0
+],
+[
+"Lilliput: Chapter II",
+1
+],
+[
+"Lilliput: Chapter III",
+2
+],
+[
+"Lilliput: Chapter IV",
+3
+],
+[
+"Lilliput: Chapter V",
+4
+],
+[
+"Lilliput: Chapter VI",
+5
+],
+[
+"Lilliput: Chapter VII",
+6
+],
+[
+"Lilliput: Chapter VIII",
+7
+],
+[
+"Brobdingnag: Chapter I",
+8
+],
+[
+"Brobdingnag: Chapter II",
+9
+],
+[
+"Brobdingnag: Chapter III",
+10
+],
+[
+"Brobdingnag: Chapter IV",
+11
+],
+[
+"Brobdingnag: Chapter V",
+12
+],
+[
+"Brobdingnag: Chapter VI",
+13
+],
+[
+"Brobdingnag: Chapter VII",
+14
+],
+[
+"Brobdingnag: Chapter VIII",
+15
+],
+[
+"Laputa: Chapter I",
+16
+],
+[
+"Laputa: Chapter II",
+17
+],
+[
+"Laputa: Chapter III",
+18
+],
+[
+"Laputa: Chapter IV",
+19
+],
+[
+"Laputa: Chapter V",
+20
+],
+[
+"Laputa: Chapter VI",
+21
+],
+[
+"Laputa: Chapter VII",
+22
+],
+[
+"Laputa: Chapter VIII",
+23
+],
+[
+"Laputa: Chapter IX",
+24
+],
+[
+"Laputa: Chapter X",
+25
+],
+[
+"Laputa: Chapter XI",
+26
+],
+[
+"Houyhnhnms: Chapter I",
+27
+],
+[
+"Houyhnhnms: Chapter II",
+28
+],
+[
+"Houyhnhnms: Chapter III",
+29
+],
+[
+"Houyhnhnms: Chapter IV",
+30
+],
+[
+"Houyhnhnms: Chapter V",
+31
+],
+[
+"Houyhnhnms: Chapter VI",
+32
+],
+[
+"Houyhnhnms: Chapter VII",
+33
+],
+[
+"Houyhnhnms: Chapter VIII",
+34
+],
+[
+"Houyhnhnms: Chapter IX",
+35
+],
+[
+"Houyhnhnms: Chapter X",
+36
+],
+[
+"Houyhnhnms: Chapter XI",
+37
+],
+[
+"Houyhnhnms: Chapter XII",
+38
+]
+]
+},
+{
+"id": "emma",
+"title": "Emma",
+"author": "Jane Austen",
+"year": "1815",
+"blurb": "Handsome, clever and rich Emma Woodhouse plays matchmaker in her village, and gets almost everything wrong.",
+"shelf": "Novels",
+"chapters": 55,
+"chars": 873199,
+"contents": [
+[
+"Volume I, Chapter I",
+0
+],
+[
+"Volume I, Chapter II",
+1
+],
+[
+"Volume I, Chapter III",
+2
+],
+[
+"Volume I, Chapter IV",
+3
+],
+[
+"Volume I, Chapter V",
+4
+],
+[
+"Volume I, Chapter VI",
+5
+],
+[
+"Volume I, Chapter VII",
+6
+],
+[
+"Volume I, Chapter VIII",
+7
+],
+[
+"Volume I, Chapter IX",
+8
+],
+[
+"Volume I, Chapter X",
+9
+],
+[
+"Volume I, Chapter XI",
+10
+],
+[
+"Volume I, Chapter XII",
+11
+],
+[
+"Volume I, Chapter XIII",
+12
+],
+[
+"Volume I, Chapter XIV",
+13
+],
+[
+"Volume I, Chapter XV",
+14
+],
+[
+"Volume I, Chapter XVI",
+15
+],
+[
+"Volume I, Chapter XVII",
+16
+],
+[
+"Volume I, Chapter XVIII",
+17
+],
+[
+"Volume II, Chapter I",
+18
+],
+[
+"Volume II, Chapter II",
+19
+],
+[
+"Volume II, Chapter III",
+20
+],
+[
+"Volume II, Chapter IV",
+21
+],
+[
+"Volume II, Chapter V",
+22
+],
+[
+"Volume II, Chapter VI",
+23
+],
+[
+"Volume II, Chapter VII",
+24
+],
+[
+"Volume II, Chapter VIII",
+25
+],
+[
+"Volume II, Chapter IX",
+26
+],
+[
+"Volume II, Chapter X",
+27
+],
+[
+"Volume II, Chapter XI",
+28
+],
+[
+"Volume II, Chapter XII",
+29
+],
+[
+"Volume II, Chapter XIII",
+30
+],
+[
+"Volume II, Chapter XIV",
+31
+],
+[
+"Volume II, Chapter XV",
+32
+],
+[
+"Volume II, Chapter XVI",
+33
+],
+[
+"Volume II, Chapter XVII",
+34
+],
+[
+"Volume II, Chapter XVIII",
+35
+],
+[
+"Volume III, Chapter I",
+36
+],
+[
+"Volume III, Chapter II",
+37
+],
+[
+"Volume III, Chapter III",
+38
+],
+[
+"Volume III, Chapter IV",
+39
+],
+[
+"Volume III, Chapter V",
+40
+],
+[
+"Volume III, Chapter VI",
+41
+],
+[
+"Volume III, Chapter VII",
+42
+],
+[
+"Volume III, Chapter VIII",
+43
+],
+[
+"Volume III, Chapter IX",
+44
+],
+[
+"Volume III, Chapter X",
+45
+],
+[
+"Volume III, Chapter XI",
+46
+],
+[
+"Volume III, Chapter XII",
+47
+],
+[
+"Volume III, Chapter XIII",
+48
+],
+[
+"Volume III, Chapter XIV",
+49
+],
+[
+"Volume III, Chapter XV",
+50
+],
+[
+"Volume III, Chapter XVI",
+51
+],
+[
+"Volume III, Chapter XVII",
+52
+],
+[
+"Volume III, Chapter XVIII",
+53
+],
+[
+"Volume III, Chapter XIX",
+54
+]
+]
+},
+{
+"id": "war-and-peace-1",
+"title": "War and Peace, Books 1–4",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1805–1807: Pierre, Andrew and Natasha in the salons of St. Petersburg and Moscow, and the battle of Austerlitz.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 84,
+"chars": 878854,
+"contents": [
+[
+"Book One (1805), Chapter I",
+0
+],
+[
+"Book One (1805), Chapter II",
+1
+],
+[
+"Book One (1805), Chapter III",
+2
+],
+[
+"Book One (1805), Chapter IV",
+3
+],
+[
+"Book One (1805), Chapter V",
+4
+],
+[
+"Book One (1805), Chapter VI",
+5
+],
+[
+"Book One (1805), Chapter VII",
+6
+],
+[
+"Book One (1805), Chapter VIII",
+7
+],
+[
+"Book One (1805), Chapter IX",
+8
+],
+[
+"Book One (1805), Chapter X",
+9
+],
+[
+"Book One (1805), Chapter XI",
+10
+],
+[
+"Book One (1805), Chapter XII",
+11
+],
+[
+"Book One (1805), Chapter XIII",
+12
+],
+[
+"Book One (1805), Chapter XIV",
+13
+],
+[
+"Book One (1805), Chapter XV",
+14
+],
+[
+"Book One (1805), Chapter XVI",
+15
+],
+[
+"Book One (1805), Chapter XVII",
+16
+],
+[
+"Book One (1805), Chapter XVIII",
+17
+],
+[
+"Book One (1805), Chapter XIX",
+18
+],
+[
+"Book One (1805), Chapter XX",
+19
+],
+[
+"Book One (1805), Chapter XXI",
+20
+],
+[
+"Book One (1805), Chapter XXII",
+21
+],
+[
+"Book One (1805), Chapter XXIII",
+22
+],
+[
+"Book One (1805), Chapter XXIV",
+23
+],
+[
+"Book One (1805), Chapter XXV",
+24
+],
+[
+"Book One (1805), Chapter XXVI",
+25
+],
+[
+"Book One (1805), Chapter XXVII",
+26
+],
+[
+"Book One (1805), Chapter XXVIII",
+27
+],
+[
+"Book Two (1805), Chapter I",
+28
+],
+[
+"Book Two (1805), Chapter II",
+29
+],
+[
+"Book Two (1805), Chapter III",
+30
+],
+[
+"Book Two (1805), Chapter IV",
+31
+],
+[
+"Book Two (1805), Chapter V",
+32
+],
+[
+"Book Two (1805), Chapter VI",
+33
+],
+[
+"Book Two (1805), Chapter VII",
+34
+],
+[
+"Book Two (1805), Chapter VIII",
+35
+],
+[
+"Book Two (1805), Chapter IX",
+36
+],
+[
+"Book Two (1805), Chapter X",
+37
+],
+[
+"Book Two (1805), Chapter XI",
+38
+],
+[
+"Book Two (1805), Chapter XII",
+39
+],
+[
+"Book Two (1805), Chapter XIII",
+40
+],
+[
+"Book Two (1805), Chapter XIV",
+41
+],
+[
+"Book Two (1805), Chapter XV",
+42
+],
+[
+"Book Two (1805), Chapter XVI",
+43
+],
+[
+"Book Two (1805), Chapter XVII",
+44
+],
+[
+"Book Two (1805), Chapter XVIII",
+45
+],
+[
+"Book Two (1805), Chapter XIX",
+46
+],
+[
+"Book Two (1805), Chapter XX",
+47
+],
+[
+"Book Two (1805), Chapter XXI",
+48
+],
+[
+"Book Three (1805), Chapter I",
+49
+],
+[
+"Book Three (1805), Chapter II",
+50
+],
+[
+"Book Three (1805), Chapter III",
+51
+],
+[
+"Book Three (1805), Chapter IV",
+52
+],
+[
+"Book Three (1805), Chapter V",
+53
+],
+[
+"Book Three (1805), Chapter VI",
+54
+],
+[
+"Book Three (1805), Chapter VII",
+55
+],
+[
+"Book Three (1805), Chapter VIII",
+56
+],
+[
+"Book Three (1805), Chapter IX",
+57
+],
+[
+"Book Three (1805), Chapter X",
+58
+],
+[
+"Book Three (1805), Chapter XI",
+59
+]
+]
+},
+{
+"id": "war-and-peace-2",
+"title": "War and Peace, Books 5–8",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1806–1811: Pierre joins the Freemasons, Andrew finds hope again, and Natasha falls into Anatole's trap.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 83,
+"chars": 676641,
+"contents": [
+[
+"Book Five (1806–07), Chapter I",
+0
+],
+[
+"Book Five (1806–07), Chapter II",
+1
+],
+[
+"Book Five (1806–07), Chapter III",
+2
+],
+[
+"Book Five (1806–07), Chapter IV",
+3
+],
+[
+"Book Five (1806–07), Chapter V",
+4
+],
+[
+"Book Five (1806–07), Chapter VI",
+5
+],
+[
+"Book Five (1806–07), Chapter VII",
+6
+],
+[
+"Book Five (1806–07), Chapter VIII",
+7
+],
+[
+"Book Five (1806–07), Chapter IX",
+8
+],
+[
+"Book Five (1806–07), Chapter X",
+9
+],
+[
+"Book Five (1806–07), Chapter XI",
+10
+],
+[
+"Book Five (1806–07), Chapter XII",
+11
+],
+[
+"Book Five (1806–07), Chapter XIII",
+12
+],
+[
+"Book Five (1806–07), Chapter XIV",
+13
+],
+[
+"Book Five (1806–07), Chapter XV",
+14
+],
+[
+"Book Five (1806–07), Chapter XVI",
+15
+],
+[
+"Book Five (1806–07), Chapter XVII",
+16
+],
+[
+"Book Five (1806–07), Chapter XVIII",
+17
+],
+[
+"Book Five (1806–07), Chapter XIX",
+18
+],
+[
+"Book Five (1806–07), Chapter XX",
+19
+],
+[
+"Book Five (1806–07), Chapter XXI",
+20
+],
+[
+"Book Five (1806–07), Chapter XXII",
+21
+],
+[
+"Book Six (1808–10), Chapter I",
+22
+],
+[
+"Book Six (1808–10), Chapter II",
+23
+],
+[
+"Book Six (1808–10), Chapter III",
+24
+],
+[
+"Book Six (1808–10), Chapter IV",
+25
+],
+[
+"Book Six (1808–10), Chapter V",
+26
+],
+[
+"Book Six (1808–10), Chapter VI",
+27
+],
+[
+"Book Six (1808–10), Chapter VII",
+28
+],
+[
+"Book Six (1808–10), Chapter VIII",
+29
+],
+[
+"Book Six (1808–10), Chapter IX",
+30
+],
+[
+"Book Six (1808–10), Chapter X",
+31
+],
+[
+"Book Six (1808–10), Chapter XI",
+32
+],
+[
+"Book Six (1808–10), Chapter XII",
+33
+],
+[
+"Book Six (1808–10), Chapter XIII",
+34
+],
+[
+"Book Six (1808–10), Chapter XIV",
+35
+],
+[
+"Book Six (1808–10), Chapter XV",
+36
+],
+[
+"Book Six (1808–10), Chapter XVI",
+37
+],
+[
+"Book Six (1808–10), Chapter XVII",
+38
+],
+[
+"Book Six (1808–10), Chapter XVIII",
+39
+],
+[
+"Book Six (1808–10), Chapter XIX",
+40
+],
+[
+"Book Six (1808–10), Chapter XX",
+41
+],
+[
+"Book Six (1808–10), Chapter XXI",
+42
+],
+[
+"Book Six (1808–10), Chapter XXII",
+43
+],
+[
+"Book Six (1808–10), Chapter XXIII",
+44
+],
+[
+"Book Six (1808–10), Chapter XXIV",
+45
+],
+[
+"Book Six (1808–10), Chapter XXV",
+46
+],
+[
+"Book Six (1808–10), Chapter XXVI",
+47
+],
+[
+"Book Seven (1810–11), Chapter I",
+48
+],
+[
+"Book Seven (1810–11), Chapter II",
+49
+],
+[
+"Book Seven (1810–11), Chapter III",
+50
+],
+[
+"Book Seven (1810–11), Chapter IV",
+51
+],
+[
+"Book Seven (1810–11), Chapter V",
+52
+],
+[
+"Book Seven (1810–11), Chapter VI",
+53
+],
+[
+"Book Seven (1810–11), Chapter VII",
+54
+],
+[
+"Book Seven (1810–11), Chapter VIII",
+55
+],
+[
+"Book Seven (1810–11), Chapter IX",
+56
+],
+[
+"Book Seven (1810–11), Chapter X",
+57
+],
+[
+"Book Seven (1810–11), Chapter XI",
+58
+],
+[
+"Book Seven (1810–11), Chapter XII",
+59
+]
+]
+},
+{
+"id": "war-and-peace-3",
+"title": "War and Peace, Books 9–12",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1812: Napoleon invades Russia, the battle of Borodino, and Moscow burns.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 112,
+"chars": 1010011,
+"contents": [
+[
+"Book Nine (1812), Chapter I",
+0
+],
+[
+"Book Nine (1812), Chapter II",
+1
+],
+[
+"Book Nine (1812), Chapter III",
+2
+],
+[
+"Book Nine (1812), Chapter IV",
+3
+],
+[
+"Book Nine (1812), Chapter V",
+4
+],
+[
+"Book Nine (1812), Chapter VI",
+5
+],
+[
+"Book Nine (1812), Chapter VII",
+6
+],
+[
+"Book Nine (1812), Chapter VIII",
+7
+],
+[
+"Book Nine (1812), Chapter IX",
+8
+],
+[
+"Book Nine (1812), Chapter X",
+9
+],
+[
+"Book Nine (1812), Chapter XI",
+10
+],
+[
+"Book Nine (1812), Chapter XII",
+11
+],
+[
+"Book Nine (1812), Chapter XIII",
+12
+],
+[
+"Book Nine (1812), Chapter XIV",
+13
+],
+[
+"Book Nine (1812), Chapter XV",
+14
+],
+[
+"Book Nine (1812), Chapter XVI",
+15
+],
+[
+"Book Nine (1812), Chapter XVII",
+16
+],
+[
+"Book Nine (1812), Chapter XVIII",
+17
+],
+[
+"Book Nine (1812), Chapter XIX",
+18
+],
+[
+"Book Nine (1812), Chapter XX",
+19
+],
+[
+"Book Nine (1812), Chapter XXI",
+20
+],
+[
+"Book Nine (1812), Chapter XXII",
+21
+],
+[
+"Book Nine (1812), Chapter XXIII",
+22
+],
+[
+"Book Ten (1812), Chapter I",
+23
+],
+[
+"Book Ten (1812), Chapter II",
+24
+],
+[
+"Book Ten (1812), Chapter III",
+25
+],
+[
+"Book Ten (1812), Chapter IV",
+26
+],
+[
+"Book Ten (1812), Chapter V",
+27
+],
+[
+"Book Ten (1812), Chapter VI",
+28
+],
+[
+"Book Ten (1812), Chapter VII",
+29
+],
+[
+"Book Ten (1812), Chapter VIII",
+30
+],
+[
+"Book Ten (1812), Chapter IX",
+31
+],
+[
+"Book Ten (1812), Chapter X",
+32
+],
+[
+"Book Ten (1812), Chapter XI",
+33
+],
+[
+"Book Ten (1812), Chapter XII",
+34
+],
+[
+"Book Ten (1812), Chapter XIII",
+35
+],
+[
+"Book Ten (1812), Chapter XIV",
+36
+],
+[
+"Book Ten (1812), Chapter XV",
+37
+],
+[
+"Book Ten (1812), Chapter XVI",
+38
+],
+[
+"Book Ten (1812), Chapter XVII",
+39
+],
+[
+"Book Ten (1812), Chapter XVIII",
+40
+],
+[
+"Book Ten (1812), Chapter XIX",
+41
+],
+[
+"Book Ten (1812), Chapter XX",
+42
+],
+[
+"Book Ten (1812), Chapter XXI",
+43
+],
+[
+"Book Ten (1812), Chapter XXII",
+44
+],
+[
+"Book Ten (1812), Chapter XXIII",
+45
+],
+[
+"Book Ten (1812), Chapter XXIV",
+46
+],
+[
+"Book Ten (1812), Chapter XXV",
+47
+],
+[
+"Book Ten (1812), Chapter XXVI",
+48
+],
+[
+"Book Ten (1812), Chapter XXVII",
+49
+],
+[
+"Book Ten (1812), Chapter XXVIII",
+50
+],
+[
+"Book Ten (1812), Chapter XXIX",
+51
+],
+[
+"Book Ten (1812), Chapter XXX",
+52
+],
+[
+"Book Ten (1812), Chapter XXXI",
+53
+],
+[
+"Book Ten (1812), Chapter XXXII",
+54
+],
+[
+"Book Ten (1812), Chapter XXXIII",
+55
+],
+[
+"Book Ten (1812), Chapter XXXIV",
+56
+],
+[
+"Book Ten (1812), Chapter XXXV",
+57
+],
+[
+"Book Ten (1812), Chapter XXXVI",
+58
+],
+[
+"Book Ten (1812), Chapter XXXVII",
+59
+]
+]
+},
+{
+"id": "war-and-peace-4",
+"title": "War and Peace, Books 13–15 and Epilogues",
+"author": "Leo Tolstoy",
+"year": "1869",
+"blurb": "1812–1820: the French retreat, Pierre as a prisoner, and how the survivors rebuild their lives; then Tolstoy's own essay on history.",
+"translator": "Louise and Aylmer Maude",
+"shelf": "Novels",
+"chapters": 86,
+"chars": 605819,
+"contents": [
+[
+"Book Thirteen (1812), Chapter I",
+0
+],
+[
+"Book Thirteen (1812), Chapter II",
+1
+],
+[
+"Book Thirteen (1812), Chapter III",
+2
+],
+[
+"Book Thirteen (1812), Chapter IV",
+3
+],
+[
+"Book Thirteen (1812), Chapter V",
+4
+],
+[
+"Book Thirteen (1812), Chapter VI",
+5
+],
+[
+"Book Thirteen (1812), Chapter VII",
+6
+],
+[
+"Book Thirteen (1812), Chapter VIII",
+7
+],
+[
+"Book Thirteen (1812), Chapter IX",
+8
+],
+[
+"Book Thirteen (1812), Chapter X",
+9
+],
+[
+"Book Thirteen (1812), Chapter XI",
+10
+],
+[
+"Book Thirteen (1812), Chapter XII",
+11
+],
+[
+"Book Thirteen (1812), Chapter XIII",
+12
+],
+[
+"Book Thirteen (1812), Chapter XIV",
+13
+],
+[
+"Book Thirteen (1812), Chapter XV",
+14
+],
+[
+"Book Thirteen (1812), Chapter XVI",
+15
+],
+[
+"Book Thirteen (1812), Chapter XVII",
+16
+],
+[
+"Book Thirteen (1812), Chapter XVIII",
+17
+],
+[
+"Book Thirteen (1812), Chapter XIX",
+18
+],
+[
+"Book Fourteen (1812), Chapter I",
+19
+],
+[
+"Book Fourteen (1812), Chapter II",
+20
+],
+[
+"Book Fourteen (1812), Chapter III",
+21
+],
+[
+"Book Fourteen (1812), Chapter IV",
+22
+],
+[
+"Book Fourteen (1812), Chapter V",
+23
+],
+[
+"Book Fourteen (1812), Chapter VI",
+24
+],
+[
+"Book Fourteen (1812), Chapter VII",
+25
+],
+[
+"Book Fourteen (1812), Chapter VIII",
+26
+],
+[
+"Book Fourteen (1812), Chapter IX",
+27
+],
+[
+"Book Fourteen (1812), Chapter X",
+28
+],
+[
+"Book Fourteen (1812), Chapter XI",
+29
+],
+[
+"Book Fourteen (1812), Chapter XII",
+30
+],
+[
+"Book Fourteen (1812), Chapter XIII",
+31
+],
+[
+"Book Fourteen (1812), Chapter XIV",
+32
+],
+[
+"Book Fourteen (1812), Chapter XV",
+33
+],
+[
+"Book Fourteen (1812), Chapter XVI",
+34
+],
+[
+"Book Fourteen (1812), Chapter XVII",
+35
+],
+[
+"Book Fourteen (1812), Chapter XVIII",
+36
+],
+[
+"Book Fourteen (1812), Chapter XIX",
+37
+],
+[
+"Book Fifteen (1812–13), Chapter I",
+38
+],
+[
+"Book Fifteen (1812–13), Chapter II",
+39
+],
+[
+"Book Fifteen (1812–13), Chapter III",
+40
+],
+[
+"Book Fifteen (1812–13), Chapter IV",
+41
+],
+[
+"Book Fifteen (1812–13), Chapter V",
+42
+],
+[
+"Book Fifteen (1812–13), Chapter VI",
+43
+],
+[
+"Book Fifteen (1812–13), Chapter VII",
+44
+],
+[
+"Book Fifteen (1812–13), Chapter VIII",
+45
+],
+[
+"Book Fifteen (1812–13), Chapter IX",
+46
+],
+[
+"Book Fifteen (1812–13), Chapter X",
+47
+],
+[
+"Book Fifteen (1812–13), Chapter XI",
+48
+],
+[
+"Book Fifteen (1812–13), Chapter XII",
+49
+],
+[
+"Book Fifteen (1812–13), Chapter XIII",
+50
+],
+[
+"Book Fifteen (1812–13), Chapter XIV",
+51
+],
+[
+"Book Fifteen (1812–13), Chapter XV",
+52
+],
+[
+"Book Fifteen (1812–13), Chapter XVI",
+53
+],
+[
+"Book Fifteen (1812–13), Chapter XVII",
+54
+],
+[
+"Book Fifteen (1812–13), Chapter XVIII",
+55
+],
+[
+"Book Fifteen (1812–13), Chapter XIX",
+56
+],
+[
+"Book Fifteen (1812–13), Chapter XX",
+57
+],
+[
+"First Epilogue, Chapter I",
+58
+],
+[
+"First Epilogue, Chapter II",
+59
+]
+]
+},
+{
+"id": "karamazov-1",
+"title": "The Brothers Karamazov, Parts I–II",
+"author": "Fyodor Dostoevsky",
+"year": "1880",
+"blurb": "Three brothers and their monstrous father: faith, doubt and freedom, including \"The Grand Inquisitor\" and the life of Father Zossima.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 41,
+"chars": 795692,
+"contents": [
+[
+"Book I, Chapter I · Fyodor Pavlovitch Karamazov",
+0
+],
+[
+"Book I, Chapter II · He Gets Rid Of His Eldest Son",
+1
+],
+[
+"Book I, Chapter III · The Second Marriage And The Second Family",
+2
+],
+[
+"Book I, Chapter IV · The Third Son, Alyosha",
+3
+],
+[
+"Book I, Chapter V · Elders",
+4
+],
+[
+"Book II, Chapter I · They Arrive At The Monastery",
+5
+],
+[
+"Book II, Chapter II · The Old Buffoon",
+6
+],
+[
+"Book II, Chapter III · Peasant Women Who Have Faith",
+7
+],
+[
+"Book II, Chapter IV · A Lady Of Little Faith",
+8
+],
+[
+"Book II, Chapter V · So Be It! So Be It!",
+9
+],
+[
+"Book II, Chapter VI · Why Is Such A Man Alive?",
+10
+],
+[
+"Book II, Chapter VII · A Young Man Bent On A Career",
+11
+],
+[
+"Book II, Chapter VIII · The Scandalous Scene",
+12
+],
+[
+"Book III, Chapter I · In The Servants’ Quarters",
+13
+],
+[
+"Book III, Chapter II · Lizaveta",
+14
+],
+[
+"Book III, Chapter III · The Confession Of A Passionate Heart—In Verse",
+15
+],
+[
+"Book III, Chapter IV · The Confession Of A Passionate Heart—In Anecdote",
+16
+],
+[
+"Book III, Chapter V · The Confession Of A Passionate Heart—“Heels Up”",
+17
+],
+[
+"Book III, Chapter VI · Smerdyakov",
+18
+],
+[
+"Book III, Chapter VII · The Controversy",
+19
+],
+[
+"Book III, Chapter VIII · Over The Brandy",
+20
+],
+[
+"Book III, Chapter IX · The Sensualists",
+21
+],
+[
+"Book III, Chapter X · Both Together",
+22
+],
+[
+"Book III, Chapter XI · Another Reputation Ruined",
+23
+],
+[
+"Book IV, Chapter I · Father Ferapont",
+24
+],
+[
+"Book IV, Chapter II · At His Father’s",
+25
+],
+[
+"Book IV, Chapter III · A Meeting With The Schoolboys",
+26
+],
+[
+"Book IV, Chapter IV · At The Hohlakovs’",
+27
+],
+[
+"Book IV, Chapter V · A Laceration In The Drawing-Room",
+28
+],
+[
+"Book IV, Chapter VI · A Laceration In The Cottage",
+29
+],
+[
+"Book IV, Chapter VII · And In The Open Air",
+30
+],
+[
+"Book V, Chapter I · The Engagement",
+31
+],
+[
+"Book V, Chapter II · Smerdyakov With A Guitar",
+32
+],
+[
+"Book V, Chapter III · The Brothers Make Friends",
+33
+],
+[
+"Book V, Chapter IV · Rebellion",
+34
+],
+[
+"Book V, Chapter V · The Grand Inquisitor",
+35
+],
+[
+"Book V, Chapter VI · For Awhile A Very Obscure One",
+36
+],
+[
+"Book V, Chapter VII · “It’s Always Worth While Speaking To A Clever Man”",
+37
+],
+[
+"Book VI, Chapter I · Father Zossima And His Visitors",
+38
+],
+[
+"Book VI, Chapter II · The Duel",
+39
+],
+[
+"Book VI, Chapter III · Conversations And Exhortations Of Father Zossima",
+40
+]
+]
+},
+{
+"id": "karamazov-2",
+"title": "The Brothers Karamazov, Parts III–IV",
+"author": "Fyodor Dostoevsky",
+"year": "1880",
+"blurb": "Old Karamazov is murdered. Who did it? Mitya's arrest and trial, the schoolboys of Book X, and Ivan's nightmare.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 55,
+"chars": 1117803,
+"contents": [
+[
+"Book VII, Chapter I · The Breath Of Corruption",
+0
+],
+[
+"Book VII, Chapter II · A Critical Moment",
+1
+],
+[
+"Book VII, Chapter III · An Onion",
+2
+],
+[
+"Book VII, Chapter IV · Cana Of Galilee",
+3
+],
+[
+"Book VIII, Chapter I · Kuzma Samsonov",
+4
+],
+[
+"Book VIII, Chapter II · Lyagavy",
+5
+],
+[
+"Book VIII, Chapter III · Gold-Mines",
+6
+],
+[
+"Book VIII, Chapter IV · In The Dark",
+7
+],
+[
+"Book VIII, Chapter V · A Sudden Resolution",
+8
+],
+[
+"Book VIII, Chapter VI · “I Am Coming, Too!”",
+9
+],
+[
+"Book VIII, Chapter VII · The First And Rightful Lover",
+10
+],
+[
+"Book VIII, Chapter VIII · Delirium",
+11
+],
+[
+"Book IX, Chapter I · The Beginning Of Perhotin’s Official Career",
+12
+],
+[
+"Book IX, Chapter II · The Alarm",
+13
+],
+[
+"Book IX, Chapter III · The Sufferings Of A Soul, The First Ordeal",
+14
+],
+[
+"Book IX, Chapter IV · The Second Ordeal",
+15
+],
+[
+"Book IX, Chapter V · The Third Ordeal",
+16
+],
+[
+"Book IX, Chapter VI · The Prosecutor Catches Mitya",
+17
+],
+[
+"Book IX, Chapter VII · Mitya’s Great Secret. Received With Hisses",
+18
+],
+[
+"Book IX, Chapter VIII · The Evidence Of The Witnesses. The Babe",
+19
+],
+[
+"Book IX, Chapter IX · They Carry Mitya Away",
+20
+],
+[
+"Book X, Chapter I · Kolya Krassotkin",
+21
+],
+[
+"Book X, Chapter II · Children",
+22
+],
+[
+"Book X, Chapter III · The Schoolboy",
+23
+],
+[
+"Book X, Chapter IV · The Lost Dog",
+24
+],
+[
+"Book X, Chapter V · By Ilusha’s Bedside",
+25
+],
+[
+"Book X, Chapter VI · Precocity",
+26
+],
+[
+"Book X, Chapter VII · Ilusha",
+27
+],
+[
+"Book XI, Chapter I · At Grushenka’s",
+28
+],
+[
+"Book XI, Chapter II · The Injured Foot",
+29
+],
+[
+"Book XI, Chapter III · A Little Demon",
+30
+],
+[
+"Book XI, Chapter IV · A Hymn And A Secret",
+31
+],
+[
+"Book XI, Chapter V · Not You, Not You!",
+32
+],
+[
+"Book XI, Chapter VI · The First Interview With Smerdyakov",
+33
+],
+[
+"Book XI, Chapter VII · The Second Visit To Smerdyakov",
+34
+],
+[
+"Book XI, Chapter VIII · The Third And Last Interview With Smerdyakov",
+35
+],
+[
+"Book XI, Chapter IX · The Devil. Ivan’s Nightmare",
+36
+],
+[
+"Book XI, Chapter X · “It Was He Who Said That”",
+37
+],
+[
+"Book XII, Chapter I · The Fatal Day",
+38
+],
+[
+"Book XII, Chapter II · Dangerous Witnesses",
+39
+],
+[
+"Book XII, Chapter III · The Medical Experts And A Pound Of Nuts",
+40
+],
+[
+"Book XII, Chapter IV · Fortune Smiles On Mitya",
+41
+],
+[
+"Book XII, Chapter V · A Sudden Catastrophe",
+42
+],
+[
+"Book XII, Chapter VI · The Prosecutor’s Speech. Sketches Of Character",
+43
+],
+[
+"Book XII, Chapter VII · An Historical Survey",
+44
+],
+[
+"Book XII, Chapter VIII · A Treatise On Smerdyakov",
+45
+],
+[
+"Book XII, Chapter IX · The Galloping Troika. The End Of The Prosecutor’s Speech.",
+46
+],
+[
+"Book XII, Chapter X · The Speech For The Defense. An Argument That Cuts Both Ways",
+47
+],
+[
+"Book XII, Chapter XI · There Was No Money. There Was No Robbery",
+48
+],
+[
+"Book XII, Chapter XII · And There Was No Murder Either",
+49
+],
+[
+"Book XII, Chapter XIII · A Corrupter Of Thought",
+50
+],
+[
+"Book XII, Chapter XIV · The Peasants Stand Firm",
+51
+],
+[
+"Epilogue, Chapter I · Plans For Mitya’s Escape",
+52
+],
+[
+"Epilogue, Chapter II · For A Moment The Lie Becomes Truth",
+53
+],
+[
+"Epilogue, Chapter III · Ilusha’s Funeral. The Speech At The Stone",
+54
+]
+]
+},
+{
+"id": "huck-finn",
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": "1884",
+"blurb": "Huck runs away down the Mississippi on a raft with Jim, a man escaping slavery. Strong period language about race, as Twain wrote it.",
+"shelf": "Novels",
+"chapters": 43,
+"chars": 555595
+},
+{
+"id": "candide",
+"title": "Candide",
+"author": "Voltaire",
+"year": "1759",
+"blurb": "A cheerful young man is told this is \"the best of all possible worlds\", then meets war, earthquakes, pirates and the Inquisition.",
+"translator": "anonymous (Modern Library, 1918)",
+"shelf": "Novels",
+"chapters": 30,
+"chars": 179642,
+"contents": [
+[
+"Chapter I · How Candide Was Brought Up in a Magnificent Castle, and How He Was Expelled Thence",
+0
+],
+[
+"Chapter II · What Became of Candide Among the Bulgarians",
+1
+],
+[
+"Chapter III · How Candide Made His Escape from the Bulgarians, and What Afterwards Became of Him",
+2
+],
+[
+"Chapter IV · How Candide Found His Old Master Pangloss, and What Happened to Them",
+3
+],
+[
+"Chapter V · Tempest, Shipwreck, Earthquake, and What Became of Doctor Pangloss, Candide, and James the Anabaptist",
+4
+],
+[
+"Chapter VI · How the Portuguese Made a Beautiful Auto-Da-Fe, to Prevent Any Further Earthquakes; and How Candide Was Publicly Whipped",
+5
+],
+[
+"Chapter VII · How the Old Woman Took Care of Candide, and How He Found the Object He Loved",
+6
+],
+[
+"Chapter VIII · The History of Cunegonde",
+7
+],
+[
+"Chapter IX · What Became of Cunegonde, Candide, the Grand Inquisitor, and the Jew",
+8
+],
+[
+"Chapter X · In What Distress Candide, Cunegonde, and the Old Woman Arrived at Cadiz; and of Their Embarkation",
+9
+],
+[
+"Chapter XI · History of the Old Woman",
+10
+],
+[
+"Chapter XII · The Adventures of the Old Woman Continued",
+11
+],
+[
+"Chapter XIII · How Candide Was Forced Away from His Fair Cunegonde and the Old Woman",
+12
+],
+[
+"Chapter XIV · How Candide and Cacambo Were Received by the Jesuits of Paraguay",
+13
+],
+[
+"Chapter XV · How Candide Killed the Brother of His Dear Cunegonde",
+14
+],
+[
+"Chapter XVI · Adventures of the Two Travellers, with Two Girls, Two Monkeys, and the Savages Called Oreillons",
+15
+],
+[
+"Chapter XVII · Arrival of Candide and His Valet at El Dorado, and What They Saw There",
+16
+],
+[
+"Chapter XVIII · What They Saw in the Country of El Dorado",
+17
+],
+[
+"Chapter XIX · What Happened to Them at Surinam and How Candide Got Acquainted with Martin",
+18
+],
+[
+"Chapter XX · What Happened at Sea to Candide and Martin",
+19
+],
+[
+"Chapter XXI · Candide and Martin, Reasoning, Draw Near the Coast of France",
+20
+],
+[
+"Chapter XXII · What Happened in France to Candide and Martin",
+21
+],
+[
+"Chapter XXIII · Candide and Martin Touched Upon the Coast of England, and What They Saw There",
+22
+],
+[
+"Chapter XXIV · Of Paquette and Friar Giroflee",
+23
+],
+[
+"Chapter XXV · The Visit to Lord Pococurante, a Noble Venetian",
+24
+],
+[
+"Chapter XXVI · Of a Supper Which Candide and Martin Took with Six Strangers, and Who They Were.[34]",
+25
+],
+[
+"Chapter XXVII · Candide's Voyage to Constantinople",
+26
+],
+[
+"Chapter XXVIII · What Happened to Candide, Cunegonde, Pangloss, Martin, Etc",
+27
+],
+[
+"Chapter XXIX · How Candide Found Cunegonde and the Old Woman Again",
+28
+],
+[
+"Chapter XXX · The Conclusion",
+29
+]
+]
+},
+{
+"id": "scarlet-letter",
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": "1850",
+"blurb": "In Puritan Boston, Hester Prynne must wear a scarlet A, while the father of her child hides his sin.",
+"shelf": "Novels",
+"chapters": 26,
+"chars": 477393,
+"contents": [
+[
+"The Custom-House",
+0
+],
+[
+"The Prison Door",
+2
+],
+[
+"The Market-Place",
+3
+],
+[
+"The Recognition",
+4
+],
+[
+"The Interview",
+5
+],
+[
+"Hester at Her Needle",
+6
+],
+[
+"Pearl",
+7
+],
+[
+"The Governor’s Hall",
+8
+],
+[
+"The Elf-Child and the Minister",
+9
+],
+[
+"The Leech",
+10
+],
+[
+"The Leech and His Patient",
+11
+],
+[
+"The Interior of a Heart",
+12
+],
+[
+"The Minister’s Vigil",
+13
+],
+[
+"Another View of Hester",
+14
+],
+[
+"Hester and the Physician",
+15
+],
+[
+"Hester and Pearl",
+16
+],
+[
+"A Forest Walk",
+17
+],
+[
+"The Pastor and His Parishioner",
+18
+],
+[
+"A Flood of Sunshine",
+19
+],
+[
+"The Child at the Brookside",
+20
+],
+[
+"The Minister in a Maze",
+21
+],
+[
+"The New England Holiday",
+22
+],
+[
+"The Procession",
+23
+],
+[
+"The Revelation of the Scarlet Letter",
+24
+],
+[
+"Conclusion",
+25
+]
+]
+},
+{
+"id": "heart-of-darkness",
+"title": "Heart of Darkness",
+"author": "Joseph Conrad",
+"year": "1899",
+"blurb": "Marlow travels up the Congo River to find Kurtz, an ivory trader gone mad; a dark look at colonial greed, with that era's racist language.",
+"shelf": "Novels",
+"chapters": 6,
+"chars": 209375
+},
+{
+"id": "crime-and-punishment-1",
+"title": "Crime and Punishment, Parts I–III",
+"author": "Fyodor Dostoevsky",
+"year": "1866",
+"blurb": "A poor student, Raskolnikov, talks himself into murder for a \"higher\" cause, then is torn apart by guilt.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 20,
+"chars": 574624,
+"contents": [
+[
+"Part I, Chapter I",
+0
+],
+[
+"Part I, Chapter II",
+1
+],
+[
+"Part I, Chapter III",
+2
+],
+[
+"Part I, Chapter IV",
+3
+],
+[
+"Part I, Chapter V",
+4
+],
+[
+"Part I, Chapter VI",
+5
+],
+[
+"Part I, Chapter VII",
+6
+],
+[
+"Part II, Chapter I",
+7
+],
+[
+"Part II, Chapter II",
+8
+],
+[
+"Part II, Chapter III",
+9
+],
+[
+"Part II, Chapter IV",
+10
+],
+[
+"Part II, Chapter V",
+11
+],
+[
+"Part II, Chapter VI",
+12
+],
+[
+"Part II, Chapter VII",
+13
+],
+[
+"Part III, Chapter I",
+14
+],
+[
+"Part III, Chapter II",
+15
+],
+[
+"Part III, Chapter III",
+16
+],
+[
+"Part III, Chapter IV",
+17
+],
+[
+"Part III, Chapter V",
+18
+],
+[
+"Part III, Chapter VI",
+19
+]
+]
+},
+{
+"id": "crime-and-punishment-2",
+"title": "Crime and Punishment, Parts IV–VI",
+"author": "Fyodor Dostoevsky",
+"year": "1866",
+"blurb": "The detective Porfiry closes in, Sonia reads him the raising of Lazarus, and Raskolnikov finally confesses.",
+"translator": "Constance Garnett",
+"shelf": "Novels",
+"chapters": 20,
+"chars": 546833,
+"contents": [
+[
+"Part IV, Chapter I",
+0
+],
+[
+"Part IV, Chapter II",
+1
+],
+[
+"Part IV, Chapter III",
+2
+],
+[
+"Part IV, Chapter IV",
+3
+],
+[
+"Part IV, Chapter V",
+4
+],
+[
+"Part IV, Chapter VI",
+5
+],
+[
+"Part V, Chapter I",
+6
+],
+[
+"Part V, Chapter II",
+7
+],
+[
+"Part V, Chapter III",
+8
+],
+[
+"Part V, Chapter IV",
+9
+],
+[
+"Part V, Chapter V",
+10
+],
+[
+"Part VI, Chapter I",
+11
+],
+[
+"Part VI, Chapter II",
+12
+],
+[
+"Part VI, Chapter III",
+13
+],
+[
+"Part VI, Chapter IV",
+14
+],
+[
+"Part VI, Chapter V",
+15
+],
+[
+"Part VI, Chapter VI",
+16
+],
+[
+"Part VI, Chapter VII",
+17
+],
+[
+"Part VI, Chapter VIII",
+18
 ]
 ]
 }
