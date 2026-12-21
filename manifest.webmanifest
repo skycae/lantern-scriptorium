@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "The Lantern Scriptorium",
   "short_name": "Scriptorium",
   "description": "A cozy study game: read classic books by candlelight, earn ink, and take quizzes from your familiar.",
@@ -9,8 +10,56 @@
   "background_color": "#160d08",
   "theme_color": "#160d08",
   "icons": [
-    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
-    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "books",
+    "games"
+  ],
+  "screenshots": [
+    {
+      "src": "store/screenshots/2-reading.png",
+      "sizes": "1082x1922",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Reading the Republic by candlelight"
+    },
+    {
+      "src": "store/screenshots/3-desk.png",
+      "sizes": "1082x1922",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Your scholar and familiar on the Desk"
+    },
+    {
+      "src": "store/screenshots/4-library.png",
+      "sizes": "1082x1922",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "The library of classics"
+    },
+    {
+      "src": "store/screenshots/1-welcome.png",
+      "sizes": "1082x1922",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "The Lantern Scriptorium"
+    }
   ]
 }
