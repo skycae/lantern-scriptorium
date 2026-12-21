@@ -70,6 +70,7 @@ JUNK = re.compile(r'(?i)^\W*(the end|finis|f i n i s|end of (vol|part|the)\b.*|l
 def build(b):
     raw = open(SRC + b['file'], encoding='utf-8', errors='replace').read().replace('\r', '')
     for x, y in b.get('fixes', {}).items(): raw = raw.replace(x, y)   # small typing fixes in the source text
+    for x, y in b.get('subs', []): raw = re.sub(x, y, raw)            # pattern fixes in the source text
     L = raw.split('\n')
     for i, l in enumerate(L):
         if re.search(r'(?i)END OF (THE|THIS) PROJECT GUTENBERG|^End of (the )?Project Gutenberg', l): L = L[:i]; break
@@ -416,6 +417,10 @@ dict(id='imitation', pg=1653, file='1653.txt', title='The Imitation of Christ', 
      blurb='Short chapters of quiet advice on humility, prayer and the inner life; one of the most read Christian books.', start=319, head=r'^(THE [A-Z]+ BOOK|CHAPTER [IVXL]+)\s*$', tf=imit(), merge=15000, skip=r'^\(\d+\) '),
 dict(id='pilgrims-progress', pg=131, file='131.txt', title="The Pilgrim's Progress", author='John Bunyan', year='1678', shelf='Religion',
      blurb='Christian leaves the City of Destruction for the Celestial City, an allegory told as a dream.', start=346, first="The Pilgrim's Progress", cap=30000),
+dict(id='saints-beasts', pg=28990, file='28990.txt', title='The Book of Saints and Friendly Beasts', author='Abbie Farwell Brown', year='1900', shelf='Religion', poems=True,
+     blurb='Gentle legends of saints and their animal friends: Saint Bridget and the wolf, Saint Gerasimus and his lion, Saint Francis and the birds.',
+     start=190, head=r"^(SAINT|THE|A CALENDAR)[A-Z ,'’&-]*$", stop=r'^\s*Transcriber', skip=r'^\s*$|Riverside Press',
+     subs=[(r"(?m)^(\s*)((?:[A-Z][A-Z']+ )*[A-Z][A-Z']+)(?= [a-z])", lambda m: m.group(1) + ' '.join(w.capitalize() for w in m.group(2).split(' ')))]),   # small capitals at the start of each story
 dict(id='gita', colon_speakers=True, pg=2388, file='2388.txt', title='The Bhagavad Gita', author='Anonymous', year='c. 200 BC', tr='Edwin Arnold', shelf='Religion', verse=True,
      blurb='On a battlefield, the prince Arjuna asks the god Krishna about duty, action and the self.', start=168, head=r'^\s*CHAPTER [IVXL]+\s*$', merge=9000),
 dict(id='dhammapada', pg=2017, file='2017.txt', title='The Dhammapada', author='Attributed to the Buddha', year='c. 250 BC', tr='F. Max Müller', shelf='Religion',
