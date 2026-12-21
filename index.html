@@ -1753,31 +1753,25 @@ function rain(on){
     const src=a.createBufferSource();src.buffer=buf;src.loop=true;const lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2400;const hp=a.createBiquadFilter();hp.type="highpass";hp.frequency.value=180;const g=a.createGain();g.gain.value=0;g.gain.linearRampToValueAtTime(.5,a.currentTime+1.5);src.connect(hp).connect(lp).connect(g).connect(a.destination);src.start();rainNode={src,g}}
   else if(!on&&rainNode){const{src,g}=rainNode;g.gain.linearRampToValueAtTime(0,a.currentTime+.8);setTimeout(()=>src.stop(),900);rainNode=null}
 }
-/* ===== background music: a gentle lute-and-drone tune made in code (never repeats exactly) ===== */
-let MUS=null;const MUS_VOL=[0,.22,.45],MUS_NAMES=["off","soft","full"];
-const MUS_CHORDS=[[50,57,62,65],[48,55,60,64],[46,53,58,62],[53,60,65,69],[50,57,62,65],[45,52,57,64],[46,53,58,62],[48,55,60,67]];
-const mf=n=>440*Math.pow(2,(n-69)/12);
+/* ===== background music: real public-domain (CC0) recordings, played softly in a shuffled loop ===== */
+let MUS=null;const MUS_VOL=[0,.25,.55],MUS_NAMES=["off","soft","full"];
+const MUS_TRACKS=[
+ {f:"music/chopin-nocturne-g-major.mp3",t:"Chopin · Nocturne in G major, Op. 37 No. 2",by:"Olga Gurevich"},
+ {f:"music/chopin-nocturne-f-minor.mp3",t:"Chopin · Nocturne in F minor, Op. 55 No. 1",by:"Musopen"},
+ {f:"music/chopin-nocturne-c-minor.mp3",t:"Chopin · Nocturne in C minor, B. 108",by:"Musopen"}];
 function music(level){
-  const a=ac();if(!a)return;if(a.state==="suspended")a.resume();
-  if(!level){if(MUS){const m=MUS;MUS=null;clearInterval(m.timer);m.out.gain.cancelScheduledValues(a.currentTime);m.out.gain.setTargetAtTime(0,a.currentTime,.4);setTimeout(()=>{try{m.out.disconnect()}catch{}},2500)}return}
-  if(MUS){MUS.out.gain.setTargetAtTime(MUS_VOL[level],a.currentTime,.5);return}
-  const out=a.createGain();out.gain.value=0;out.gain.setTargetAtTime(MUS_VOL[level],a.currentTime,1.2);
-  const lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.value=2600;
-  const dl=a.createDelay(1);dl.delayTime.value=.42;const fb=a.createGain();fb.gain.value=.32;const wet=a.createGain();wet.gain.value=.35;
-  lp.connect(out);lp.connect(dl);dl.connect(fb).connect(dl);dl.connect(wet).connect(out);out.connect(a.destination);
-  const m={out,bus:lp,next:a.currentTime+.3,step:0,chord:0,last:62,drone:null};MUS=m;
-  const pluck=(t,n,v)=>{const o=a.createOscillator(),o2=a.createOscillator(),g=a.createGain(),f=a.createBiquadFilter();o.type="triangle";o2.type="sine";o.frequency.value=mf(n);o2.frequency.value=mf(n+12);f.type="lowpass";f.frequency.setValueAtTime(3200,t);f.frequency.exponentialRampToValueAtTime(700,t+1.2);
-    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+2.4);const g2=a.createGain();g2.gain.value=.25;o.connect(f);o2.connect(g2).connect(f);f.connect(g).connect(m.bus);o.start(t);o2.start(t);o.stop(t+2.5);o2.stop(t+2.5)};
-  const drone=(t,ch)=>{if(m.drone){const d=m.drone;d.g.gain.setTargetAtTime(0,t,1.2);setTimeout(()=>{try{d.o.forEach(x=>x.stop())}catch{}},6000)}
-    const g=a.createGain();g.gain.value=0;g.gain.setTargetAtTime(.05,t,1.5);const o=[ch[0]-12,ch[1]-12].flatMap(n=>[0,4].map(dt=>{const x=a.createOscillator();x.type="sine";x.frequency.value=mf(n);x.detune.value=dt;x.connect(g);x.start(t);return x}));g.connect(m.bus);m.drone={g,o}};
-  const tick=()=>{if(MUS!==m)return;while(m.next<a.currentTime+.6){const t=m.next,beat=.62;
-      if(m.step%16===0){m.chord=(m.chord+(Math.random()<.7?1:2))%MUS_CHORDS.length;drone(t,MUS_CHORDS[m.chord]);pluck(t,MUS_CHORDS[m.chord][0],.16)}
-      const ch=MUS_CHORDS[m.chord],pool=[...ch,ch[1]+12,ch[2]+12];
-      if(Math.random()<.78){let n=pool.reduce((best,x)=>Math.abs(x-m.last)<Math.abs(best-m.last)&&x!==m.last?x:best,pool[(Math.random()*pool.length)|0]);if(Math.random()<.35)n=pool[(Math.random()*pool.length)|0];m.last=n;pluck(t+(Math.random()-.5)*.03,n,.07+Math.random()*.05)}
-      m.step++;m.next+=beat*(Math.random()<.15?2:1)}};
-  tick();m.timer=setInterval(tick,200);
+  if(!level){if(MUS){const m=MUS;MUS=null;musFade(m.el,0,1200,()=>{m.el.pause();if(m.url)URL.revokeObjectURL(m.url)})}return}
+  if(MUS){MUS.level=level;musFade(MUS.el,MUS_VOL[level],600);return}
+  const m={level,el:new Audio(),order:MUS_TRACKS.map((_,i)=>i).sort(()=>Math.random()-.5),i:0,url:null};MUS=m;
+  m.el.volume=0;m.el.addEventListener("ended",()=>{if(MUS===m){m.i=(m.i+1)%m.order.length;setTimeout(()=>MUS===m&&musPlay(m),2500)}});
+  musPlay(m);
 }
-function musicLabel(l){$("#musicLbl").textContent="Music: "+MUS_NAMES[l];$("#btnMusic").setAttribute("aria-pressed",String(l>0));$("#btnMusic").title=l?"Music is "+MUS_NAMES[l]+". Tap to "+(l<2?"turn it up":"turn it off")+".":"Music is off. Tap for soft lute music."}
+function musFade(el,to,ms,done){const from=el.volume,t0=performance.now();clearInterval(el._fade);el._fade=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);el.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(el._fade);done&&done()}},50)}
+// fetch the whole file so the saved (offline) copy works and phones don't need partial downloads
+async function musPlay(m){const tr=MUS_TRACKS[m.order[m.i]];
+  try{const b=await (await fetch(tr.f)).blob();if(MUS!==m)return;if(m.url)URL.revokeObjectURL(m.url);m.url=URL.createObjectURL(b);m.el.src=m.url;m.el.volume=0;await m.el.play();musFade(m.el,MUS_VOL[m.level],2500);toast("🎵 "+tr.t)}
+  catch(e){if(MUS===m)toast("Music needs a connection the first time it plays.")}}
+function musicLabel(l){$("#musicLbl").textContent="Music: "+MUS_NAMES[l];$("#btnMusic").setAttribute("aria-pressed",String(l>0));$("#btnMusic").title=l?"Music is "+MUS_NAMES[l]+". Tap to "+(l<2?"turn it up":"turn it off")+".":"Music is off. Tap for soft piano nocturnes."}
 $("#btnMusic").addEventListener("click",()=>{const l=((S.settings.music|0)+1)%3;S.settings.music=l;musicLabel(l);music(l);if(l===1)toast("Soft music on 🎵");save()});
 // browsers only allow sound after a tap, so a saved "on" starts with the first tap
 document.addEventListener("pointerdown",function first(){document.removeEventListener("pointerdown",first);if(S.settings.music&&!MUS)music(S.settings.music)},{once:false});
