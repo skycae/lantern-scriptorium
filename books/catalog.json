@@ -3193,6 +3193,102 @@
 ]
 },
 {
+"id": "saints-beasts",
+"title": "The Book of Saints and Friendly Beasts",
+"author": "Abbie Farwell Brown",
+"year": "1900",
+"blurb": "Gentle legends of saints and their animal friends: Saint Bridget and the wolf, Saint Gerasimus and his lion, Saint Francis and the birds.",
+"shelf": "Religion",
+"chapters": 21,
+"chars": 210649,
+"contents": [
+[
+"Saint Bridget and the King's Wolf",
+0
+],
+[
+"Saint Gerasimus and the Lion",
+1
+],
+[
+"Saint Keneth of the Gulls",
+2
+],
+[
+"Saint Launomar's Cow",
+3
+],
+[
+"Saint Werburgh & Her Goose",
+4
+],
+[
+"The Ballad of Saint Athracta's Stags",
+5
+],
+[
+"Saint Kentigern & the Robin",
+6
+],
+[
+"Saint Blaise and His Beasts",
+7
+],
+[
+"Saint Cuthbert's Peace",
+8
+],
+[
+"The Ballad of Saint Felix",
+9
+],
+[
+"Saint Fronto's Camels",
+10
+],
+[
+"The Blind Singer, Saint Herve",
+11
+],
+[
+"Saint Comgall and the Mice",
+12
+],
+[
+"The Wonders of Saint Berach",
+13
+],
+[
+"Saint Prisca, the Child Martyr",
+14
+],
+[
+"The Fish Who Helped Saint Gudwall",
+15
+],
+[
+"The Ballad of Saint Giles and the Deer",
+16
+],
+[
+"The Wolf-Mother of Saint Ailbe",
+17
+],
+[
+"Saint Rigobert's Dinner",
+18
+],
+[
+"Saint Francis of Assisi",
+19
+],
+[
+"A Calendar",
+20
+]
+]
+},
+{
 "id": "poetics",
 "title": "Poetics",
 "author": "Aristotle",
