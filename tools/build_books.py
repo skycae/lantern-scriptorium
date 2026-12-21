@@ -273,7 +273,7 @@ def toc_marks(f, toc, body):
         m = re.fullmatch(r'([IVXL]+)\.?\s*', L[n])
         if m and m.group(1) in titles: out[n + 1] = f"{m.group(1)}. {titles[m.group(1)]}"
     return out
-def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.'):
+def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.', label='Chapter', prefix=''):
     """"CHAPTER IV." followed by its title in capitals on the next lines -> {line: "Chapter IV · Title"}."""
     import os
     if not os.path.exists(SRC + f): return {}
@@ -285,7 +285,8 @@ def chapter_marks(f, a, b, head=r'CHAPTER ([IVXLC]+)\.'):
         t = []; j = n + 1
         while j < len(L) and not L[j].strip() and j < n + 3: j += 1
         while j < len(L) and L[j].strip() and not re.search(r'[a-z]', L[j]): t.append(L[j].strip()); j += 1
-        out[n + 1] = f"Chapter {m.group(1)}" + (f" · {nice(' '.join(t))}" if t else '')
+        out_t = f"{prefix}{label} {m.group(1)}" + (f" · {nice(' '.join(t))}" if t else '')
+        out[n + 1] = out_t
     return out
 def chaucer_tf():
     """Tale headings: the named tale, then its "THE PROLOGUE." and "THE TALE." parts."""
@@ -328,6 +329,8 @@ dict(id='euripides', speakers=True, pg=15081, file='15081.txt', title='Medea, Hi
      blurb="Three great tragedies: Medea's revenge on Jason, Phaedra's fatal love for her stepson, and the god Dionysus punishing Thebes.",
      start=6175, first='Medea', marks={7536: None, 7750: 'Hippolytus', 9217: None, 10896: 'The Bacchae'}, stop=r'^NOTES ON THE BACCH', cap=45000,
      skip=r'^Persons Represented|^The Argument|^PERSONS REPRESENTED|^(?:[A-Z][A-Z ]+\. ){3,}|^THE ARGUMENT|^(MEDEA|HIPPOLYTUS|THE BACCHÆ)\.$|^\*[ *]+$|^[A-Z][^\n]*\n(?:[A-Z][A-Z .,Æ]+\n){3,}'),
+dict(id='phaedra', speakers=True, pg=1977, file='1977.txt', title='Phaedra', author='Jean Racine', year='1677', tr='Robert Bruce Boswell', shelf='Epics & Plays', verse=True,
+     blurb="Queen Phaedra is consumed by a forbidden love for her stepson Hippolytus, France's greatest tragedy.", start=117, head=r'^(ACT [IVX]+|SCENE [IVX]+)\s*$', tf=shk_tf(), subs=[(r'(?m)^ {10}', ''), (r'(?m)^SCENE ([IVX]+)\s*$', r'SCENE \1.')]),
 dict(id='beowulf', linenums=True, pg=16328, file='16328.txt', title='Beowulf', author='Anonymous', year='c. 1000', tr='J. Lesslie Hall', shelf='Epics & Plays', verse=True,
      blurb='A hero fights the monster Grendel, its mother, and at last a dragon.', start=940, head=r'^'+R+r'\.\s*$', merge=7000, unit='Fitts ', stop=r'^ADDENDA'),
 dict(id='roland', pg=391, file='391.txt', title='The Song of Roland', author='Anonymous', year='c. 1100', tr='Charles Scott Moncrieff', shelf='Epics & Plays', verse=True,
@@ -369,6 +372,19 @@ dict(id='epictetus-discourses', pg=10661, file='10661.txt', title='Discourses of
      blurb="A freed slave's Stoic lessons, taken down by his student: what is in our power, and what is not.", start=148, head=r'^(A SELECTION FROM THE DISCOURSES|THE ENCHEIRIDION)', tf=lambda t: 'Selected Discourses' if 'SELECTION' in t else 'The Encheiridion, or Manual', cap=40000),
 dict(id='pascal-pensees', pg=46921, file='46921.txt', title='Pensées', author='Blaise Pascal', year='1670', tr='C. Kegan Paul', shelf='Philosophy',
      blurb='Notes for an unfinished defence of Christianity: the wager, the thinking reed, and "the heart has its reasons which reason knows nothing of."', start=409, head=r"^_((?!FOR )[A-Z][A-Z ,.’'-]{5,})_\.?\s*$", tf=lambda t: nice(t.strip('_. ')), drop=r'^_NOTES', stop=r'^\s*(_INDEX|INDEX:|\[?Transcriber|TRANSCRIBER)', skip=r'WHITTINGHAM|CHISWICK PRESS', merge=12000),
+dict(id='aquinas-god', pg=17611, file='17611.txt', title='Summa Theologica: On God', author='Thomas Aquinas', year='1274', tr='Fathers of the English Dominican Province', shelf='Religion',
+     blurb='The first 26 questions of the Summa: what theology is, the five ways to prove God exists, and what can be known about God.', start=309,
+     marks=chapter_marks('17611.txt', 309, 13739, head=r'QUESTION (\d+)', label='Question'), stop=r'^QUESTION 27\s*$', skip=r'^\((?i:in) \w+ Articles?\)$|'+r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", merge=12000),
+dict(id='novum-organum', pg=45988, file='45988.txt', title='Novum Organum', author='Francis Bacon', year='1620', tr='edited by Joseph Devey', shelf='Philosophy',
+     blurb="Bacon's new method for science: test nature with careful experiments, and beware the four 'idols' that trick the mind.", start=120, head=r'^(PREFACE|APHORISMS--BOOK [I]+)\s*$', tf=lambda t: nice(t.replace('--', ' · ')), subs=[(r'=([^=\n]+)=', r'\1')], stop=r'^\[Transcriber’s Notes', cap=40000),
+dict(id='plotinus-1', pg=42930, file='42930.txt', title='The Enneads of Plotinus, Vol. 1', author='Plotinus', year='c. 270', tr='Kenneth Sylvan Guthrie', shelf='Philosophy',
+     blurb="The great work of Neoplatonism: the One, Intelligence and the Soul, and how the soul climbs back to its source. Guthrie arranges the treatises in the order Plotinus wrote them.", start=1440, head=r'^[A-Z]+ ENNEAD, BOOK [A-Z]+\.$', stop=r'^(Transcriber|CONCORDANCE)', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", cap=45000),
+dict(id='plotinus-2', pg=42931, file='42931.txt', title='The Enneads of Plotinus, Vol. 2', author='Plotinus', year='c. 270', tr='Kenneth Sylvan Guthrie', shelf='Philosophy',
+     blurb='Volume 2 of the Enneads, in the order Plotinus wrote them.', start=79, head=r'^[A-Z]+ ENNEAD, BOOK [A-Z]+\.$', stop=r'^(Transcriber|CONCORDANCE)', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", cap=45000),
+dict(id='plotinus-3', pg=42932, file='42932.txt', title='The Enneads of Plotinus, Vol. 3', author='Plotinus', year='c. 270', tr='Kenneth Sylvan Guthrie', shelf='Philosophy',
+     blurb='Volume 3 of the Enneads, in the order Plotinus wrote them.', start=79, head=r'^[A-Z]+ ENNEAD, BOOK [A-Z]+\.$', stop=r'^(Transcriber|CONCORDANCE)', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", cap=45000),
+dict(id='plotinus-4', pg=42933, file='42933.txt', title='The Enneads of Plotinus, Vol. 4', author='Plotinus', year='c. 270', tr='Kenneth Sylvan Guthrie', shelf='Philosophy',
+     blurb='Volume 4 of the Enneads, in the order Plotinus wrote them.', start=81, head=r'^[A-Z]+ ENNEAD, BOOK [A-Z]+\.$', stop=r'^CONCORDANCE', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", cap=45000),
 dict(id='symposium', pg=1600, file='1600.txt', title='Symposium', author='Plato', year='c. 385 BC', tr='Benjamin Jowett', shelf='Philosophy',
      blurb='A dinner party where friends take turns praising love.', start=970, first='Symposium', cap=25000),
 dict(id='ethics', pg=8438, file='8438.txt', title='Nicomachean Ethics', author='Aristotle', year='c. 340 BC', tr='D. P. Chase', shelf='Philosophy',
@@ -426,6 +442,8 @@ dict(id='bourinot-canada', pg=22557, file='22557.txt', title='The Story of Canad
      start=731, marks=toc_marks('22557.txt', 203, 728), stop=r'^INDEX\.', strip=r'\{\d+\}', skip=r"^\s*$|^[A-Z][A-Z .,:;'’()0-9-]+\.?$"),
 dict(id='suetonius', pg=6400, file='6400.txt', title='The Twelve Caesars', author='Suetonius', year='121', tr='Alexander Thomson, revised by T. Forester', shelf='History',
      blurb='Gossipy, vivid lives of the first Roman emperors, from Julius Caesar to Domitian.', start=159, head=CAES, stop=r'^THE END OF THE TWELVE CAESARS', tf=lambda t: nice(t.replace('CASAR','CAESAR').split('[')[0])),
+dict(id='tacitus-annals', pg=7959, file='7959.txt', title='The Annals: The Reign of Tiberius', author='Tacitus', year='c. 116', tr='Thomas Gordon', shelf='History',
+     blurb='The first six books of the Annals: the dark, suspicious reign of Tiberius, Germanicus, and the rise and fall of Sejanus.', start=1011, head=r'^BOOK [IVX]+\s*$'),
 dict(id='tacitus-germany', pg=7524, file='7524.txt', title='Germany and Agricola', author='Tacitus', year='98', tr='Oxford translation', shelf='History',
      blurb="Rome's view of the German tribes, and the life of the general who conquered Britain.", start=194, first='Germany', marks={1088:'The Life of Agricola', 2266:None}),
 dict(id='gibbon', pg=731, file='731.txt', title='Decline and Fall of the Roman Empire, Vol. 1', author='Edward Gibbon', year='1776', shelf='History',
@@ -437,6 +455,12 @@ dict(id='magna-carta', pg=10000, file='10000.txt', title='Magna Carta', author='
 dict(id='douglass', pg=23, file='23.txt', title='Narrative of the Life of Frederick Douglass', author='Frederick Douglass', year='1845', shelf='History',
      blurb='A man born into slavery tells how he learned to read and escaped to freedom.', start=538, head=r'^\s*CHAPTER '+R+r'\s*$'),
 # ---- Politics & founding texts
+dict(id='wealth-of-nations-1', pg=3300, file='3300.txt', title='The Wealth of Nations, Books I–III', author='Adam Smith', year='1776', shelf='Politics',
+     blurb='The founding book of economics: the division of labour, the "invisible hand", prices, wages, rent and capital.', start=222,
+     marks={**chapter_marks('3300.txt', 222, 9659, prefix='Book I, '), **chapter_marks('3300.txt', 9746, 13442, prefix='Book II, '), **chapter_marks('3300.txt', 13449, 14929, prefix='Book III, ')}, stop=r'^BOOK IV\.$', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", merge=9000),
+dict(id='wealth-of-nations-2', pg=3300, file='3300.txt', title='The Wealth of Nations, Books IV–V', author='Adam Smith', year='1776', shelf='Politics',
+     blurb="Smith takes apart the mercantile system of trade rules, then asks what a government should pay for and how to tax fairly.", start=14952,
+     marks={**chapter_marks('3300.txt', 14952, 24793, prefix='Book IV, '), **chapter_marks('3300.txt', 24799, 34580, prefix='Book V, '), 24680: 'Appendix to Book IV'}, skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$", merge=9000),
 dict(id='utopia', pg=2130, file='2130.txt', title='Utopia', author='Thomas More', year='1516', tr='Gilbert Burnet', shelf='Politics',
      blurb='A traveller describes an island with no money, no private property, and strange laws.', start=169, first="Hythloday's Discourse", head=r'^OF (THE|THEIR) [A-Z ,]+$'),
 dict(id='locke', pg=7370, file='7370.txt', title='Second Treatise of Government', author='John Locke', year='1689', shelf='Politics',
@@ -460,6 +484,9 @@ dict(id='tocqueville', pg=815, file='815.txt', title='Democracy in America, Vol.
 dict(id='on-liberty', pg=34901, file='34901.txt', title='On Liberty', author='John Stuart Mill', year='1859', shelf='Politics',
      blurb='Why free speech and personal freedom matter, and where they stop.', start=490, head=r'^CHAPTER '+R+r'\.'),
 # ---- Novels
+dict(id='gulliver', pg=829, file='829.txt', title="Gulliver's Travels", author='Jonathan Swift', year='1726', shelf='Novels',
+     blurb='A ship\'s surgeon is shipwrecked among the tiny Lilliputians, the giant Brobdingnagians, the flying island of Laputa and the wise horses: a sharp satire of humankind.', start=253,
+     marks={**chapter_marks('829.txt', 253, 2385, prefix='Lilliput: '), **chapter_marks('829.txt', 2386, 4689, prefix='Brobdingnag: '), **chapter_marks('829.txt', 4690, 6920, prefix='Laputa: '), **chapter_marks('829.txt', 6921, 9573, prefix='Houyhnhnms: ')}, skip=r'^PART [IVX]+\. A VOYAGE|^AND JAPAN\.$', stop=r'^FOOTNOTES:'),
 dict(id='quixote-1', pg=996, file='996.txt', title='Don Quixote, Part One', author='Miguel de Cervantes', year='1605', tr='John Ormsby', shelf='Novels',
      blurb='A Spanish gentleman reads so many tales of knights that he becomes one, and rides out with his squire Sancho Panza.',
      start=2666, marks=chapter_marks('996.txt', 2666, 21694), stop=r'^Volume II$', skip=r"^[A-Z0-9][A-Z0-9 ,.;:’'“”!?()—-]+$"+r'|\.jpg \(|^Full Size$', merge=9000),

@@ -1939,6 +1939,17 @@
 ]
 },
 {
+"id": "phaedra",
+"title": "Phaedra",
+"author": "Jean Racine",
+"year": "1677",
+"blurb": "Queen Phaedra is consumed by a forbidden love for her stepson Hippolytus, France's greatest tragedy.",
+"translator": "Robert Bruce Boswell",
+"shelf": "Epics & Plays",
+"chapters": 5,
+"chars": 73922
+},
+{
 "id": "republic",
 "title": "The Republic",
 "author": "Plato",
@@ -2999,6 +3010,295 @@
 [
 "Thoughts on Style – Various Thoughts",
 20
+]
+]
+},
+{
+"id": "novum-organum",
+"title": "Novum Organum",
+"author": "Francis Bacon",
+"year": "1620",
+"blurb": "Bacon's new method for science: test nature with careful experiments, and beware the four 'idols' that trick the mind.",
+"translator": "edited by Joseph Devey",
+"shelf": "Philosophy",
+"chapters": 13,
+"chars": 460558,
+"contents": [
+[
+"Novum Organum",
+0
+],
+[
+"Aphorisms · Book I",
+1
+],
+[
+"Aphorisms · Book II",
+5
+]
+]
+},
+{
+"id": "plotinus-1",
+"title": "The Enneads of Plotinus, Vol. 1",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "The great work of Neoplatonism: the One, Intelligence and the Soul, and how the soul climbs back to its source. Guthrie arranges the treatises in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 22,
+"chars": 383551,
+"contents": [
+[
+"First Ennead, Book Sixth",
+0
+],
+[
+"Fourth Ennead, Book Seven",
+1
+],
+[
+"Third Ennead, Book First",
+3
+],
+[
+"Fourth Ennead, Book First",
+4
+],
+[
+"Fifth Ennead, Book Nine",
+5
+],
+[
+"Fourth Ennead, Book Eighth",
+6
+],
+[
+"Fifth Ennead, Book Four",
+7
+],
+[
+"Fourth Ennead, Book Nine",
+8
+],
+[
+"Sixth Ennead, Book Nine",
+9
+],
+[
+"Fifth Ennead, Book One",
+10
+],
+[
+"Fifth Ennead, Book Two",
+11
+],
+[
+"Second Ennead, Book Four",
+12
+],
+[
+"Third Ennead, Book Nine",
+13
+],
+[
+"Second Ennead, Book Two",
+14
+],
+[
+"Third Ennead, Book Four",
+15
+],
+[
+"First Ennead, Book Nine",
+16
+],
+[
+"Second Ennead, Book Six",
+17
+],
+[
+"Fifth Ennead, Book Seven",
+18
+],
+[
+"First Ennead, Book Two",
+19
+],
+[
+"First Ennead, Book Three",
+20
+],
+[
+"Fourth Ennead, Book Two",
+21
+]
+]
+},
+{
+"id": "plotinus-2",
+"title": "The Enneads of Plotinus, Vol. 2",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "Volume 2 of the Enneads, in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 18,
+"chars": 580782,
+"contents": [
+[
+"Sixth Ennead, Book Four",
+0
+],
+[
+"Sixth Ennead, Book Five",
+2
+],
+[
+"Fifth Ennead, Book Sixth",
+3
+],
+[
+"Second Ennead, Book Five",
+4
+],
+[
+"Third Ennead, Book Sixth",
+5
+],
+[
+"Fourth Ennead, Book Three",
+7
+],
+[
+"Fourth Ennead, Book Four",
+9
+],
+[
+"Fourth Ennead, Book Five",
+12
+],
+[
+"Third Ennead, Book Eight",
+13
+],
+[
+"Fifth Ennead, Book Eight",
+14
+],
+[
+"Fifth Ennead, Book Five",
+15
+],
+[
+"Second Ennead, Book Nine",
+16
+]
+]
+},
+{
+"id": "plotinus-3",
+"title": "The Enneads of Plotinus, Vol. 3",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "Volume 3 of the Enneads, in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 20,
+"chars": 603742,
+"contents": [
+[
+"Sixth Ennead, Book Six",
+0
+],
+[
+"Second Ennead, Book Eight",
+2
+],
+[
+"First Ennead, Book Five",
+3
+],
+[
+"Second Ennead, Book Seven",
+4
+],
+[
+"Sixth Ennead, Book Seven",
+5
+],
+[
+"Sixth Ennead, Book Eight",
+8
+],
+[
+"Second Ennead, Book One",
+10
+],
+[
+"Fourth Ennead, Book Six",
+11
+],
+[
+"Sixth Ennead, Book One",
+12
+],
+[
+"Sixth Ennead, Book Two",
+14
+],
+[
+"Sixth Ennead, Book Three",
+16
+],
+[
+"Third Ennead, Book Seven",
+18
+]
+]
+},
+{
+"id": "plotinus-4",
+"title": "The Enneads of Plotinus, Vol. 4",
+"author": "Plotinus",
+"year": "c. 270",
+"blurb": "Volume 4 of the Enneads, in the order Plotinus wrote them.",
+"translator": "Kenneth Sylvan Guthrie",
+"shelf": "Philosophy",
+"chapters": 10,
+"chars": 300969,
+"contents": [
+[
+"First Ennead, Book Four",
+0
+],
+[
+"Third Ennead, Book Two",
+1
+],
+[
+"Third Ennead, Book Three",
+3
+],
+[
+"Fifth Ennead, Book Three",
+4
+],
+[
+"First Ennead, Book Eight",
+6
+],
+[
+"Second Ennead, Book Three",
+7
+],
+[
+"First Ennead, Book One",
+8
+],
+[
+"First Ennead, Book Seven",
+9
 ]
 ]
 },
@@ -4228,6 +4528,115 @@
 [
 "A Calendar",
 20
+]
+]
+},
+{
+"id": "aquinas-god",
+"title": "Summa Theologica: On God",
+"author": "Thomas Aquinas",
+"year": "1274",
+"blurb": "The first 26 questions of the Summa: what theology is, the five ways to prove God exists, and what can be known about God.",
+"translator": "Fathers of the English Dominican Province",
+"shelf": "Religion",
+"chapters": 26,
+"chars": 694817,
+"contents": [
+[
+"Question 1 · The Nature and Extent of Sacred Doctrine",
+0
+],
+[
+"Question 2 · The Existence of God",
+1
+],
+[
+"Question 3 · Of the Simplicity of God",
+2
+],
+[
+"Question 4 · The Perfection of God",
+3
+],
+[
+"Question 5 · Of Goodness in General",
+4
+],
+[
+"Question 6 · The Goodness of God",
+5
+],
+[
+"Question 7 · The Infinity of God",
+6
+],
+[
+"Question 8 · The Existence of God in Things",
+7
+],
+[
+"Question 9 · The Immutability of God – Question 10 · The Eternity of God",
+8
+],
+[
+"Question 11 · The Unity of God",
+9
+],
+[
+"Question 12 · How God Is Known by Us",
+10
+],
+[
+"Question 13 · The Names of God",
+11
+],
+[
+"Question 14 · Of God's Knowledge",
+13
+],
+[
+"Question 15 · Of Ideas",
+15
+],
+[
+"Question 16 · Of Truth",
+16
+],
+[
+"Question 17 · Concerning Falsity",
+17
+],
+[
+"Question 18 · The Life of God",
+18
+],
+[
+"Question 19 · The Will of God",
+19
+],
+[
+"Question 20 · God's Love",
+20
+],
+[
+"Question 21 · The Justice and Mercy of God",
+21
+],
+[
+"Question 22 · The Providence of God",
+22
+],
+[
+"Question 23 · Of Predestination",
+23
+],
+[
+"Question 24 · The Book of Life – Question 25 · The Power of God",
+24
+],
+[
+"Question 26 · Of the Divine Beatitude",
+25
 ]
 ]
 },
@@ -5652,6 +6061,17 @@
 ]
 },
 {
+"id": "tacitus-annals",
+"title": "The Annals: The Reign of Tiberius",
+"author": "Tacitus",
+"year": "c. 116",
+"blurb": "The first six books of the Annals: the dark, suspicious reign of Tiberius, Germanicus, and the rise and fall of Sejanus.",
+"translator": "Thomas Gordon",
+"shelf": "History",
+"chapters": 14,
+"chars": 557272
+},
+{
 "id": "art-of-war",
 "title": "The Art of War",
 "author": "Sun Tzu",
@@ -6567,6 +6987,154 @@
 ]
 },
 {
+"id": "wealth-of-nations-1",
+"title": "The Wealth of Nations, Books I–III",
+"author": "Adam Smith",
+"year": "1776",
+"blurb": "The founding book of economics: the division of labour, the \"invisible hand\", prices, wages, rent and capital.",
+"shelf": "Politics",
+"chapters": 25,
+"chars": 925442,
+"contents": [
+[
+"Book I, Chapter I · Of the Division of Labour",
+0
+],
+[
+"Book I, Chapter II · Of the Principle Which Gives Occasion to the Division of Labour – Book I, Chapter III · That the Division of Labour Is Limited by the Extent of the Market",
+1
+],
+[
+"Book I, Chapter IV · Of the Origin and Use of Money",
+2
+],
+[
+"Book I, Chapter V · Of the Real and Nominal Price of Commodities, or of Their Price in Labour, and Their Price in Money",
+3
+],
+[
+"Book I, Chapter VI · Of the Component Part of the Price of Commodities",
+4
+],
+[
+"Book I, Chapter VII · Of the Natural and Market Price of Commodities",
+5
+],
+[
+"Book I, Chapter VIII · Of the Wages of Labour",
+6
+],
+[
+"Book I, Chapter IX · Of the Profits of Stock",
+7
+],
+[
+"Book I, Chapter X · Of Wages and Profit in the Different Employments of Labour and Stock",
+8
+],
+[
+"Book I, Chapter XI · Of the Rent of Land",
+10
+],
+[
+"Book II, Chapter I · Of the Division of Stock",
+15
+],
+[
+"Book II, Chapter II · Of Money, Considered As a Particular Branch of the General Stock of the Society, or of the Expense of Maintaining the National Capital",
+16
+],
+[
+"Book II, Chapter III · Of the Accumulation of Capital, or of Productive and Unproductive Labour",
+18
+],
+[
+"Book II, Chapter IV · Of Stock Lent at Interest",
+19
+],
+[
+"Book II, Chapter V · Of the Different Employments of Capitals",
+20
+],
+[
+"Book III, Chapter I · Of the Natural Progress of Opulence",
+21
+],
+[
+"Book III, Chapter II · Of the Discouragement of Agriculture in the Ancient State of Europe, After the Fall of the Roman Empire",
+22
+],
+[
+"Book III, Chapter III · Of the Rise and Progress of Cities and Towns, After the Fall of the Roman Empire",
+23
+],
+[
+"Book III, Chapter IV · How the Commerce of Towns Contributed to the Improvement of the Country",
+24
+]
+]
+},
+{
+"id": "wealth-of-nations-2",
+"title": "The Wealth of Nations, Books IV–V",
+"author": "Adam Smith",
+"year": "1776",
+"blurb": "Smith takes apart the mercantile system of trade rules, then asks what a government should pay for and how to tax fairly.",
+"shelf": "Politics",
+"chapters": 27,
+"chars": 1271309,
+"contents": [
+[
+"Book IV, Chapter I · Of the Principle of the Commercial or Mercantile System",
+0
+],
+[
+"Book IV, Chapter II · Of Restraints Upon Importation from Foreign Countries of Such Goods As Can Be Produced at Home",
+1
+],
+[
+"Book IV, Chapter III · Of the Extraordinary Restraints Upon the Importation of Goods of Almost All Kinds, from Those Countries with Which the Balance Is Supposed to Be Disadvantageous",
+2
+],
+[
+"Book IV, Chapter IV · Of Drawbacks",
+4
+],
+[
+"Book IV, Chapter V · Of Bounties",
+5
+],
+[
+"Book IV, Chapter VI · Of Treaties of Commerce",
+7
+],
+[
+"Book IV, Chapter VII · Of Colonies",
+8
+],
+[
+"Book IV, Chapter VIII · Conclusion of the Mercantile System",
+12
+],
+[
+"Book IV, Chapter IX · Of the Agricultural Systems, or of Those Systems of Political Economy Which Represent the Produce of Land, As Either the Sole or the Principal Source of the Revenue and Wealth of Every Country",
+13
+],
+[
+"Appendix to Book IV – Book V, Chapter I · Of the Expenses of the Sovereign or Commonwealth",
+15
+],
+[
+"Book V, Chapter II · Of the Sources of the General or Public Revenue of the Society",
+21
+],
+[
+"Book V, Chapter III · Of Public Debts",
+25
+]
+]
+},
+{
 "id": "frankenstein",
 "title": "Frankenstein",
 "author": "Mary Shelley",
@@ -7456,6 +8024,174 @@
 [
 "Chapter LXVII · Of the Resolution Don Quixote Formed to Turn Shepherd and Take to a Life in the Fields While the Year for Which He Had Given His Word Was Running Its Course; with Other Events Truly Delectable and Happy",
 59
+]
+]
+},
+{
+"id": "gulliver",
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": "1726",
+"blurb": "A ship's surgeon is shipwrecked among the tiny Lilliputians, the giant Brobdingnagians, the flying island of Laputa and the wise horses: a sharp satire of humankind.",
+"shelf": "Novels",
+"chapters": 39,
+"chars": 567236,
+"contents": [
+[
+"Lilliput: Chapter I",
+0
+],
+[
+"Lilliput: Chapter II",
+1
+],
+[
+"Lilliput: Chapter III",
+2
+],
+[
+"Lilliput: Chapter IV",
+3
+],
+[
+"Lilliput: Chapter V",
+4
+],
+[
+"Lilliput: Chapter VI",
+5
+],
+[
+"Lilliput: Chapter VII",
+6
+],
+[
+"Lilliput: Chapter VIII",
+7
+],
+[
+"Brobdingnag: Chapter I",
+8
+],
+[
+"Brobdingnag: Chapter II",
+9
+],
+[
+"Brobdingnag: Chapter III",
+10
+],
+[
+"Brobdingnag: Chapter IV",
+11
+],
+[
+"Brobdingnag: Chapter V",
+12
+],
+[
+"Brobdingnag: Chapter VI",
+13
+],
+[
+"Brobdingnag: Chapter VII",
+14
+],
+[
+"Brobdingnag: Chapter VIII",
+15
+],
+[
+"Laputa: Chapter I",
+16
+],
+[
+"Laputa: Chapter II",
+17
+],
+[
+"Laputa: Chapter III",
+18
+],
+[
+"Laputa: Chapter IV",
+19
+],
+[
+"Laputa: Chapter V",
+20
+],
+[
+"Laputa: Chapter VI",
+21
+],
+[
+"Laputa: Chapter VII",
+22
+],
+[
+"Laputa: Chapter VIII",
+23
+],
+[
+"Laputa: Chapter IX",
+24
+],
+[
+"Laputa: Chapter X",
+25
+],
+[
+"Laputa: Chapter XI",
+26
+],
+[
+"Houyhnhnms: Chapter I",
+27
+],
+[
+"Houyhnhnms: Chapter II",
+28
+],
+[
+"Houyhnhnms: Chapter III",
+29
+],
+[
+"Houyhnhnms: Chapter IV",
+30
+],
+[
+"Houyhnhnms: Chapter V",
+31
+],
+[
+"Houyhnhnms: Chapter VI",
+32
+],
+[
+"Houyhnhnms: Chapter VII",
+33
+],
+[
+"Houyhnhnms: Chapter VIII",
+34
+],
+[
+"Houyhnhnms: Chapter IX",
+35
+],
+[
+"Houyhnhnms: Chapter X",
+36
+],
+[
+"Houyhnhnms: Chapter XI",
+37
+],
+[
+"Houyhnhnms: Chapter XII",
+38
 ]
 ]
 }
