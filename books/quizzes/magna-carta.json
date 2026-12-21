@@ -1,0 +1,288 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "One meadow, one reluctant king, and sixty-three clauses that fence in a crown."
+ },
+ "questions": [
+  {
+   "q": "Why does the Charter put the freedom of the English Church first, before any baronial grievance?",
+   "choices": [
+    "Because it singles out freedom of elections as most important and essential to the Church, a grant John says he made of his own unconstrained will and had confirmed by Pope Innocent III before the quarrel with the barons arose",
+    "Because the barons agreed to drop every other demand if the Church's lands were restored first",
+    "Because the Church is promised the right to collect scutage and aids in the King's place",
+    "Because every later clause is said to depend on the archbishop's personal approval"
+   ],
+   "answer": 0,
+   "explain": "Clause 1 stresses that this grant predated the quarrel and was freely made, not extracted — and it frames all the liberties that follow as granted forever, to freemen and their heirs.",
+   "quote": "the freedom of elections, which is reckoned most important",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What does fixing the relief at the 'old relief' in clause 2 actually secure for an heir?",
+   "choices": [
+    "The right to inherit without paying anything at all to the King",
+    "A known, capped price for entering his inheritance — L100 for an earl's whole barony or a baron's whole barony, and 100s at most for a knight — instead of whatever sum the King might demand",
+    "The right to pay the relief in produce and services rather than money",
+    "Exemption from military service for the first year after inheriting"
+   ],
+   "answer": 1,
+   "explain": "The point is predictability: the sums are named in the Charter itself, and whoever owed less by ancient custom still gives less. An under-age heir in wardship, clause 3 adds, pays no relief or fine at all on coming of age.",
+   "quote": "he shall have his inheritance by the old relief,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "A guardian wastes a minor heir's estate. What remedy does the Charter give, and what is it protecting?",
+   "choices": [
+    "The heir may seize the guardian's own lands until he is repaid in full",
+    "The wardship passes to the heir's nearest relative, whoever that may be",
+    "The King takes amends from the guardian, and the land passes to two lawful and discreet men of the fee who answer for its issues — protecting an estate the heir cannot yet defend himself",
+    "The guardian is amerced by his peers according to the degree of the offence"
+   ],
+   "answer": 2,
+   "explain": "Wardship was a chance to strip an estate before the heir came of age. Clause 4 limits a guardian to reasonable produce, customs and services, and clause 5 requires him to keep up houses, mills and fishponds and hand the land back stocked with ploughs and wainage.",
+   "quote": "shall take from the land of the heir nothing but reasonable produce,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What does the Charter secure for a widow that she did not have to buy or beg for?",
+   "choices": [
+    "The right to hold her husband's lands for life, ahead of his heir",
+    "Release from all her husband's debts, including those owed to the Crown",
+    "Forty days in her husband's house, after which she must leave whether her dower is assigned or not",
+    "Her marriage portion and inheritance forthwith and without payment, her dower assigned within forty days — and, by clause 8, no compulsion to marry again while she prefers to live without a husband"
+   ],
+   "answer": 3,
+   "explain": "Clauses 7 and 8 attack two abuses at once: widows being charged for what was already theirs, and widows being married off against their will. The one condition is security not to remarry without her lord's consent.",
+   "quote": "No widow shall be compelled to marry, so long as she prefers to live without a husband;",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Why does clause 12 matter so much: no scutage or aid 'unless by common counsel of our kingdom'?",
+   "choices": [
+    "It makes taxation something the King must obtain counsel for, not simply impose — with only three standing exceptions: ransoming the King's person, knighting his eldest son, and marrying his eldest daughter once, and even then only a reasonable aid",
+    "It abolishes scutage and aids altogether, leaving the King to live off his demesne",
+    "It gives the city of London the right to veto any tax on the whole kingdom",
+    "It allows any aid the King wants, provided he calls it reasonable"
+   ],
+   "answer": 0,
+   "explain": "The clause does not end royal taxation; it fences it. Outside the three named occasions, the kingdom's common counsel is required — and clause 15 applies the same three-case limit to lords taking aids from their own free tenants.",
+   "quote": "No scutage not aid shall be imposed on our kingdom, unless by common counsel of our kingdom,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Why does clause 14 spell out the summons so carefully — individual letters to the great men, at least forty days' notice, a fixed place, and the reason stated in the letters?",
+   "choices": [
+    "So that the King can proceed even if nobody at all turns up",
+    "So 'common counsel' is a real, informed meeting rather than a surprise demand: those summoned know when, where and what they are being asked about, and business can proceed with those present even if not all come",
+    "So that sheriffs can collect the aid before the meeting takes place",
+    "So that only archbishops, bishops and abbots need ever be consulted"
+   ],
+   "answer": 1,
+   "explain": "Counsel that can be sprung on men unawares is no check at all. The clause also names who must be summoned severally — archbishops, bishops, abbots, earls and greater barons — with the lesser tenants-in-chief summoned generally through sheriffs and bailiffs.",
+   "quote": "in all letters of such summons we will specify the reason of the summons.",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What is new in clause 20's rule that amercements fit the degree of the offence, 'saving' a man's contentment, a merchant's merchandise and a villein's wainage?",
+   "choices": [
+    "Fines are abolished for slight offences",
+    "Earls and barons may set their own amercements",
+    "A fine must not destroy the offender's livelihood: it is proportioned to the offence, assessed by the oath of honest men of the neighbourhood, and leaves each man the tools of his living",
+    "A villein may never be amerced at all"
+   ],
+   "answer": 2,
+   "explain": "An amercement set at royal pleasure could ruin a man for a slight offence. Clause 20 ties the amount to gravity and to local sworn assessment, and clause 21 adds that earls and barons are amerced only through their peers.",
+   "quote": "he shall be amerced in accordance with the gravity of the offense,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Why require common pleas to be held in a fixed place instead of following the King's court?",
+   "choices": [
+    "Because the King's court had been destroyed and had nowhere to sit",
+    "Because common pleas are abolished and replaced by county courts",
+    "Because only pleas touching the Crown may be heard by travelling justices",
+    "Because a court that travels with the King makes suitors chase it around the realm; a fixed place makes ordinary civil justice findable and predictable — while clause 18 still sends justices out to the counties four times a year for the named assizes"
+   ],
+   "answer": 3,
+   "explain": "The Charter separates the two problems: everyday pleas get a settled home, and the assizes of novel disseisin, mort d'ancestor and darrein presentment are taken in their own county courts by two justiciaries with four knights chosen by the county.",
+   "quote": "Common pleas shall not follow our court, but shall be held in some fixed place.",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What abuse does clause 38 — no bailiff putting a man to his 'law' on his own unsupported complaint — shut down?",
+   "choices": [
+    "An official forcing someone to answer a charge, and risk the legal consequences of failing to clear himself, on the official's bare word, without credible witnesses brought for the purpose",
+    "A bailiff holding pleas of the Crown in place of the sheriff",
+    "A bailiff taking corn or provisions without paying for them",
+    "An official demanding more service for a knight's fee than is due from it"
+   ],
+   "answer": 0,
+   "explain": "The clause makes accusation need support: an officer's unsupported say-so is not enough to put a man to his law. It sits just before the great clauses 39 and 40 as part of the same due-process fence.",
+   "quote": "No bailiff for the future shall, upon his own unsupported complaint, put anyone to his \"law\",",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What does the famous clause 39 actually promise, in the Charter's own words?",
+   "choices": [
+    "That every person in England, of whatever status, may never be imprisoned for any reason",
+    "That no freeman shall be taken, imprisoned, disseised, exiled or in any way destroyed, nor will the King go or send upon him, except by the lawful judgment of his peers or by the law of the land",
+    "That trial by jury replaces all other forms of judgment from this date",
+    "That the King gives up the right to imprison anyone without the consent of the twenty-five barons"
+   ],
+   "answer": 1,
+   "explain": "Read the text closely: its word is 'freemen', and its test is lawful judgment of peers or the law of the land — not a jury trial in the modern sense. Later generations read it more broadly than its wording, but the Charter itself protects freemen against royal action outside lawful judgment.",
+   "quote": "except by the lawful judgment of his peers or by the law of the land.",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Clause 40 is one short sentence: 'To no one will we sell, to no one will we refuse or delay, right or justice.' What three abuses does it name?",
+   "choices": [
+    "Selling offices, refusing pardons, and delaying coronations",
+    "Selling land, refusing homage, and delaying military service",
+    "Justice treated as something to be bought, justice denied outright, and justice stalled — the sentence rules out all three ways a king could make right and justice depend on money or favour",
+    "Selling writs, refusing merchants entry, and delaying the assizes"
+   ],
+   "answer": 2,
+   "explain": "Its brevity is its force: unlike the clauses around it, it is not limited to freemen — it says 'to no one'. Clause 36 backs it up for one writ in particular, the writ of inquisition of life or limbs, which is to be granted freely and never denied.",
+   "quote": "To no one will we sell, to no one will we refuse or delay, right or justice.",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What does clause 41 secure for merchants, and where does its protection stop?",
+   "choices": [
+    "Free passage for English merchants only, in peace and war alike",
+    "Exemption from all tolls and customs for foreign merchants forever",
+    "The right to be detained with their goods at the outbreak of war until they pay for release",
+    "Safe entry, exit, travel and trading in England, quit of evil tolls — but merchants of a land at war with England may be detained, without injury to body or goods, until it is known how English merchants are treated in their land, so their safety follows the treatment of Englishmen abroad"
+   ],
+   "answer": 3,
+   "explain": "Trade needs safety that survives a change of politics. The wartime exception is reciprocal, not punitive: enemy merchants are held unharmed as a kind of guarantee, and clause 42 separately secures a general right to leave and return to the kingdom, war and allegiance excepted.",
+   "quote": "All merchants shall have safe and secure exit from England, and entry to England,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Clauses 28, 30 and 31 deal with officials taking corn, horses, carts and wood. What single principle runs through them?",
+   "choices": [
+    "The King's works may not simply requisition what they need: provisions must be paid for on the spot unless the seller agrees to wait, and a freeman's horses, carts or wood may not be taken against his will",
+    "The King may take anything for his castles, provided he pays within a year and a day",
+    "Only sheriffs, and never constables or bailiffs, may take goods for the King",
+    "Freemen must supply the King, but at prices they set themselves"
+   ],
+   "answer": 0,
+   "explain": "These are the everyday grievances behind the grand clauses: an official helping himself to a farmer's corn or a man's cart is royal power at its most felt. The Charter answers with payment, consent, or neither-taking-at-all.",
+   "quote": "No constable or other bailiff of ours shall take corn or other provisions from anyone without immediately tendering money therefor,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Why does clause 35 impose one measure of wine, ale and corn and one width of cloth across the whole realm?",
+   "choices": [
+    "To raise revenue by fining anyone who uses a local measure",
+    "So that buying and selling rest on the same standard everywhere — the London quarter for corn, two ells within the selvedges for cloth, and weights treated as measures — instead of measures that shift from place to place",
+    "To forbid the sale of wine and ale outside London",
+    "So that the King alone may fix prices for corn and cloth"
+   ],
+   "answer": 1,
+   "explain": "A measure that changes with the town is a standing invitation to cheat. The clause standardises quantity, not price — and it belongs with clause 41's protection of merchants as part of the Charter's concern for honest trade.",
+   "quote": "Let there be one measure of wine throughout our whole realm; and one measure of ale;",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Why does clause 48 have 'evil customs' about forests and warrens investigated by twelve sworn knights of the same county, chosen by the honest men of that county?",
+   "choices": [
+    "Because only knights were allowed to enter the royal forest",
+    "Because the King wanted the customs recorded before they were extended",
+    "Because the men who knew and suffered the local abuses were local: a sworn county inquest names them, and they are then to be utterly abolished within forty days of the inquest, never to be restored",
+    "Because the archbishop of Canterbury refused to conduct the inquiry"
+   ],
+   "answer": 2,
+   "explain": "Forest law was one of the sharpest grievances in the Charter — clauses 44 and 47 narrow who must answer forest courts and disafforest what John himself had afforested. Clause 48 gives the clean-up local knowledge and a deadline.",
+   "quote": "All evil customs connected with forests and warrens, foresters and warreners, sheriffs and their officers,",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Why do clauses 50 and 51 insist on removing Gerard of Athee's relations from their bailiwicks and banishing foreign-born knights, crossbowmen and mercenaries once peace is restored?",
+   "choices": [
+    "Because foreign soldiers were too expensive for the kingdom to keep",
+    "Because the barons wanted those bailiwicks and commands for themselves",
+    "Because the Charter forbids any foreigner from entering England thereafter",
+    "Because the war had been fought, on the barons' side, against a king ruling through foreign favourites and hired soldiers 'to the kingdom's hurt' — the clauses strip out the personnel of that rule, naming the men and their whole brood"
+   ],
+   "answer": 3,
+   "explain": "This is personal in a way few clauses are: clause 50 names Engelard of Cigogne, the Chanceaux brothers, Philip Mark and others. The demand is not about foreigners in general — clause 41 protects foreign merchants — but about who holds royal power and arms.",
+   "quote": "we will banish from the kingdom all foreign born knights, crossbowmen, serjeants, and mercenary soldiers",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What does clause 60 add that keeps the Charter from restraining only the King?",
+   "choices": [
+    "It requires the liberties to be observed by everyone in the kingdom, clergy and laymen alike, towards their own men, just as the King has granted them towards his — so a lord cannot do to his tenants what the King is now forbidden to do to him",
+    "It requires every man in the kingdom to swear the oath described in clause 61",
+    "It extends the Charter's liberties to Wales and Scotland on the same terms",
+    "It gives the twenty-five barons authority over every lord's court"
+   ],
+   "answer": 0,
+   "explain": "Without this clause, relief caps, aid limits and proportionate amercements would bind the top of the feudal ladder only. Clause 60 pushes the same customs down it — clause 15 had already done the same for aids taken from free tenants.",
+   "quote": "as far as pertains to them towards their men.",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "Under clause 61's security, what must happen before the twenty-five barons may move against the King?",
+   "choices": [
+    "The archbishop of Canterbury must excommunicate the King",
+    "The offence must be notified to four of the twenty-five, who go to the King (or the justiciar, if he is out of the realm), lay the transgression before him and petition for redress — and only if it is not corrected within forty days does the matter pass to the whole twenty-five",
+    "A majority of the twenty-five must vote twice, forty days apart",
+    "The barons must first seize a royal castle as a pledge"
+   ],
+   "answer": 1,
+   "explain": "The machinery is graduated, not a licence for instant revolt: complaint by four, a chance to redress, a fixed forty-day clock. Only then does the drastic remedy in the next stage become available.",
+   "quote": "petition to have that transgression redressed without delay.",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What remedy does clause 61 give the twenty-five barons, with the community of the whole realm, once the forty days have run out — and what are its limits?",
+   "choices": [
+    "They may depose the King and choose another in his place",
+    "They may execute the King's offending bailiffs and justiciar",
+    "They may distrain and distress the King in all possible ways — seizing his castles, lands and possessions — until redress is obtained as they deem fit, but saving harmless the persons of the King, the queen and their children; and when redress is obtained, they resume their old relations towards him",
+    "They may withhold all taxes and services from the Crown forever"
+   ],
+   "answer": 2,
+   "explain": "The remedy is coercion aimed at redress, not regime change: the King's person and family are expressly spared, and obedience resumes once the wrong is righted. The Charter even invites anyone in the country to swear to help the twenty-five, and binds the King to compel the unwilling to swear.",
+   "quote": "by seizing our castles, lands, possessions, and in any other way they can, until redress has been obtained as",
+   "anchor": "The Great Charter",
+   "part": 0
+  },
+  {
+   "q": "What does the final clause, 63, say about how long and for whom all of this is meant to last?",
+   "choices": [
+    "Until the King returns from his expedition, when the concessions may be reviewed",
+    "For one year and one day, like the lands of those convicted of felony",
+    "Only for the barons named in the preamble and their heirs",
+    "Forever: the men of the kingdom are to have and hold all the liberties, rights and concessions, for themselves and their heirs, of the King and his heirs, in all respects and in all places — with an oath taken on both sides to keep them in good faith and without evil intent"
+   ],
+   "answer": 3,
+   "explain": "That permanence is why the Charter is written as a grant 'forever' from clause 1 onwards, and why clause 61 adds that anything procured to revoke or diminish the concessions is to be void and null. The document closes by dating itself: given at Runnymede, on the fifteenth day of June, in the seventeenth year of John's reign.",
+   "quote": "have and hold all the aforesaid liberties, rights, and concessions, well and peaceably, freely and quietly,",
+   "anchor": "The Great Charter",
+   "part": 0
+  }
+ ]
+}
