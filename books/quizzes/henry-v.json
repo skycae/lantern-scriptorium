@@ -1,0 +1,3900 @@
+{
+ "intro": "",
+ "intros": {
+  "0": "Before the curtain: a single voice, a wooden O, and a war too big for any stage.",
+  "1": "Two churchmen, one threatening bill, and a king they say has changed overnight.",
+  "2": "A learned archbishop, a law about Salic land, and a tun of tennis balls.",
+  "3": "The fleet not yet sailed, and already three English bosoms are hollow.",
+  "4": "Old Eastcheap quarrels: a marriage, eight shillings, and a sick knight offstage.",
+  "5": "Three traitors urge severity on a drunk — and sign their own sentence.",
+  "6": "Falstaff is dead, and the Hostess tells how — between twelve and one, at the turn of the tide.",
+  "7": "The French court hears its king's rival is coming — and argues about how good he is.",
+  "8": "Silken streamers, a city dancing on the billows — and England left to grandfathers and babies.",
+  "9": "Once more unto the breach — the most famous rallying cry in the play.",
+  "10": "Under the same walls: three cowards hang back, a boy judges them, and three captains quarrel over Roman wars.",
+  "11": "Yield, or the blind and bloody soldier comes: Henry threatens Harfleur with the sack.",
+  "12": "A princess at her English lesson: de hand, de fingres, de nails — and two words she will not say.",
+  "13": "Harfleur is lost, the Somme is crossed — the French lords finally call for battle.",
+  "14": "A thief to hang, a friend refused, and a herald answered with a sick man's honesty.",
+  "15": "The night before: a horse praised like a mistress, and a hundred Englishmen apiece promised by ten o'clock.",
+  "16": "Fire answers fire across the dark — and a king walks his camp, thawing cold fear like the sun.",
+  "17": "A borrowed cloak, three soldiers, a glove exchanged — and a king alone with ceremony and God.",
+  "18": "Dawn in the French camp: the sun gilds their armour, and the English are already carrion in their eyes.",
+  "19": "Five to one, all fresh — and the King answers a wish for more men with the feast of Crispian.",
+  "20": "Pistol at war: one prisoner, two hundred crowns, and a boy to translate the bragging.",
+  "21": "The French lords, mid-rout: shame in their plumes, and one more charge to die in.",
+  "22": "York dead in Suffolk's arms — and a new alarum cuts the weeping short.",
+  "23": "Leeks, salmons and Alexander the Great — and a herald who comes, this time, to concede.",
+  "24": "A glove full of crowns, and a reckoning of the dead: ten thousand French, five and twenty English.",
+  "25": "Home to London without a triumph, and back to France for a peace the Chorus must skip to.",
+  "26": "Saint Davy's day remembered: Pistol eats his leek, and the Eastcheap world closes its accounts.",
+  "27": "Peace must be bought, a princess wooed in broken English, and one article about a title held back.",
+  "28": "The star of England, in little room — and a child king who will lose it all."
+ },
+ "questions": [
+  {
+   "q": "Why does the Chorus begin by apologising to the audience?",
+   "choices": [
+    "The theatre has caught fire and the play must be shortened",
+    "The King has forbidden any play about his wars",
+    "The company has lost its costumes and must perform in plain clothes",
+    "The stage and actors are too small and plain to show the vast fields of France and the battle of Agincourt as they really were"
+   ],
+   "answer": 3,
+   "explain": "The Chorus sets the contract for the whole play: the audience's imagination must do the work the scaffold cannot.",
+   "quote": "Can this cockpit hold The vasty fields of France?",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "What work does the Chorus ask the audience's thoughts to do?",
+   "choices": [
+    "Memorise the list of English and French nobles before the play begins",
+    "Judge which of the two kings has the better legal claim",
+    "Sing the responses when the Chorus gives the signal",
+    "Piece out the performance's imperfections, turning one actor into a thousand men and a few props into armies and fleets"
+   ],
+   "answer": 3,
+   "explain": "Again and again the Chorus hands the scene to the audience: your thoughts must deck our kings.",
+   "quote": "Piece out our imperfections with your thoughts.",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "Why does the Chorus wish for a 'Muse of fire'?",
+   "choices": [
+    "He wants the theatre's candles lit before the performance starts",
+    "He is calling for a volley of cannon to open the play",
+    "He wants inspiration that can rise to the brightest heaven of invention, equal to a subject of kings and war",
+    "He hopes a real fire will frighten the French actors off the stage"
+   ],
+   "answer": 2,
+   "explain": "The opening wish measures the gap between the greatness of the story and the smallness of the stage that must hold it.",
+   "quote": "O for a Muse of fire, that would ascend",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "What does the Chorus mean by saying a 'crooked figure may attest in little place a million'?",
+   "choices": [
+    "A bent old man can testify about a battle he saw long ago",
+    "A forged signature can steal a million crowns",
+    "A crooked sword proves its owner fought a million men",
+    "A cipher — a zero — written in an account can stand for a million, just as a few actors can stand for whole armies"
+   ],
+   "answer": 3,
+   "explain": "The actors call themselves ciphers to this great accompt: small signs that let the audience reckon huge numbers.",
+   "quote": "And let us, ciphers to this great accompt,",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "How does the Chorus picture the two kingdoms the play will show?",
+   "choices": [
+    "As two mighty monarchies shut inside the theatre's walls, their high fronts parted only by the perilous narrow ocean",
+    "As two armies already mingled in a single camp",
+    "As two chessboards set side by side on one table",
+    "As two gardens separated by a low hedge"
+   ],
+   "answer": 0,
+   "explain": "England and France are imagined face to face across the Channel, both somehow contained within the girdle of the theatre walls.",
+   "quote": "The perilous narrow ocean parts asunder",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "Why must the play turn 'the accomplishment of many years into an hour-glass'?",
+   "choices": [
+    "Because the story covers years, and the Chorus must jump over time, carrying kings here and there within a short performance",
+    "Because Henry counts the hours until his coronation",
+    "Because the French scenes are all set within a single hour",
+    "Because the actors are paid by the hour and must finish quickly"
+   ],
+   "answer": 0,
+   "explain": "The Chorus openly admits the play will leap across time, and asks the audience's patience for it.",
+   "quote": "Turning the accomplishment of many years Into an hour-glass",
+   "anchor": "Prologue",
+   "part": 0
+  },
+  {
+   "q": "What is the bill urged by the Commons that Canterbury and Ely are discussing?",
+   "choices": [
+    "A bill to make the Archbishop pay the King's debts",
+    "A bill to dissolve the monasteries at once",
+    "A bill to strip the Church of the temporal lands given to it by devout men's wills",
+    "A bill to forbid clergy from sitting in Parliament"
+   ],
+   "answer": 2,
+   "explain": "Canterbury spells out the stakes: the Church would lose the better half of its possession if the bill passes.",
+   "quote": "For all the temporal lands, which men devout",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "How large does Canterbury say the Church's loss would be?",
+   "choices": [
+    "Enough to pay for one new cathedral",
+    "About the value of a single manor in Kent",
+    "Exactly the cost of one ship and its crew",
+    "Enough to maintain fifteen earls, fifteen hundred knights, six thousand two hundred esquires and a hundred almshouses, besides a thousand pounds a year to the King"
+   ],
+   "answer": 3,
+   "explain": "The figures are the point: the bill would drink deep, as Ely says — it would drink the cup and all.",
+   "quote": "Full fifteen earls and fifteen hundred knights,",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "Why do the churchmen say Henry changed the moment his father died?",
+   "choices": [
+    "He was frightened by a ghost on the night of the coronation",
+    "His father's will ordered him to give up his old companions",
+    "His wildness seemed to die with his father; consideration, like an angel, whipped the offending Adam out of him",
+    "He fell ill and nearly died in the same week"
+   ],
+   "answer": 2,
+   "explain": "Canterbury presents the wild prince's reformation as sudden and complete — a paradise where a weed patch had been.",
+   "quote": "And whipped th’ offending Adam out of him,",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "What does Ely's strawberry image claim about the young prince?",
+   "choices": [
+    "That the prince was sweet but easily crushed",
+    "That the prince wasted his summers idling in gardens",
+    "That the prince hid his contemplation under the veil of wildness, as the strawberry grows wholesome underneath the nettle",
+    "That the prince's wild friends poisoned everything near them"
+   ],
+   "answer": 2,
+   "explain": "Ely argues the wildness was cover, not character: the good fruit ripened best neighboured by baser fruit.",
+   "quote": "The strawberry grows underneath the nettle,",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Canterbury say 'miracles are ceased'?",
+   "choices": [
+    "To argue Henry's learning cannot be a miracle, so it must have grown by natural, hidden means while he seemed wild",
+    "To complain that the Church no longer receives offerings",
+    "To deny that the King has truly changed at all",
+    "To explain why the bill cannot be resisted"
+   ],
+   "answer": 0,
+   "explain": "Since miracles are ceased, the bishops must admit the means by which things are perfected — hidden study under the wildness.",
+   "quote": "It must be so, for miracles are ceased,",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "What offer has Canterbury already made to the King about France?",
+   "choices": [
+    "That the Church will excommunicate the French King",
+    "That the clergy will give a greater sum toward the French cause than they ever gave any of his predecessors at one time",
+    "That Canterbury will personally lead a company of soldiers",
+    "That the Church will surrender its lands without a fight"
+   ],
+   "answer": 1,
+   "explain": "The offer links this scene to the next: church money for the French war is already on the table before the claim is argued.",
+   "quote": "As touching France, to give a greater sum",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "Why was Canterbury's full account of Henry's titles never heard?",
+   "choices": [
+    "The King fell asleep during the recital",
+    "The French ambassador craved audience at that moment, and the hour for hearing him had come",
+    "Ely objected that the titles were forged",
+    "A messenger arrived with news of a Scottish invasion"
+   ],
+   "answer": 1,
+   "explain": "The interruption is the scene's hinge: the embassy we are about to see cut across the clergy's private business.",
+   "quote": "The French ambassador upon that instant Craved audience",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "What does Canterbury claim about Henry's talk of war?",
+   "choices": [
+    "That he refuses ever to speak of war",
+    "That he can only talk of war in French",
+    "That his war talk frightens his counsellors into silence",
+    "That hearing him debate war is like hearing a fearful battle rendered in music"
+   ],
+   "answer": 3,
+   "explain": "Divinity, commonwealth, war, policy — Canterbury's catalogue shows a king suddenly master of every subject.",
+   "quote": "A fearful battle rendered you in music",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "What does the Gordian knot image say about Henry's grasp of policy?",
+   "choices": [
+    "He unlooses the knot of any cause of policy as familiarly as his garter",
+    "He cuts through legal problems with his sword",
+    "He ties his counsellors in knots of confusion",
+    "He refuses to untangle any dispute brought before him"
+   ],
+   "answer": 0,
+   "explain": "The Alexander allusion flatters Henry as a man who makes the hardest knots of state seem easy.",
+   "quote": "The Gordian knot of it he will unloose,",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "Why does this private scene come before the public claim to France is argued?",
+   "choices": [
+    "It shows the clergy's motive: a church threatened by the Commons' bill has strong reason to fund and bless the King's French war",
+    "It shows Canterbury plotting to depose the King",
+    "It proves the King has already decided to invade before hearing any advice",
+    "It introduces the Dauphin's tennis balls early"
+   ],
+   "answer": 0,
+   "explain": "Read carefully, the scene is a bargain taking shape — mitigation of the bill on one side, a mighty sum for France on the other.",
+   "quote": "How now for mitigation of this bill",
+   "anchor": "Act I, Scene I · London. An ante-chamber in the King’s palace",
+   "part": 1
+  },
+  {
+   "q": "Why does Henry charge Canterbury so solemnly before the Salic law speech?",
+   "choices": [
+    "Because he suspects Canterbury of being a French spy",
+    "Because he wants the speech kept secret from the French ambassador",
+    "Because many men now in health will shed their blood on the strength of what Canterbury says, so the Archbishop must not twist his reading",
+    "Because the law is written in Latin and Henry cannot read it"
+   ],
+   "answer": 2,
+   "explain": "Henry lays the war's guilt in advance on the conscience that authorises it: take heed how you awake our sleeping sword of war.",
+   "quote": "For God doth know how many now in health Shall drop their blood",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What is Canterbury's central claim about the Salic law?",
+   "choices": [
+    "That Salic land lies in Germany, between the Sala and the Elbe, so the law barring women was never devised for the realm of France",
+    "That Pharamond wrote the law specifically for France in the year 426",
+    "That the law was abolished by Charlemagne and so binds nobody",
+    "That the law bars Henry because his claim comes through a woman"
+   ],
+   "answer": 0,
+   "explain": "The whole speech turns on geography: the French, says Canterbury, unjustly gloze Salic land to be France.",
+   "quote": "That the land Salic is in Germany,",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What does the Latin tag 'In terram Salicam mulieres ne succedant' mean, as Canterbury renders it?",
+   "choices": [
+    "No woman shall leave Salic land",
+    "No man shall succeed through a woman anywhere",
+    "No king shall be crowned twice in one land",
+    "No woman shall succeed in Salic land"
+   ],
+   "answer": 3,
+   "explain": "This is the one bar produced against Henry's claim — everything else in the speech works to confine it to Germany.",
+   "quote": "No woman shall succeed in Salic land",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "Why does Canterbury rehearse the titles of Pepin, Hugh Capet and Lewis the Tenth?",
+   "choices": [
+    "To prove that France has had no lawful king for six hundred years",
+    "To show that French kings themselves held their crowns in right and title of the female, so the Salic bar would undo their own line",
+    "To flatter the French ambassador, who is descended from all three",
+    "To show that Henry is descended from Pharamond"
+   ],
+   "answer": 1,
+   "explain": "Pepin's, Capet's and Lewis's claims all ran through women — the French, Canterbury says, hide in a net of their own making.",
+   "quote": "To hold in right and title of the female.",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What scriptural text does Canterbury cite for Henry's claim?",
+   "choices": [
+    "The Book of Genesis: the younger shall serve the elder",
+    "The Psalms: the meek shall inherit the earth",
+    "The Book of Kings: ask, and it shall be given thee",
+    "The Book of Numbers: when the man dies, let the inheritance descend unto the daughter"
+   ],
+   "answer": 3,
+   "explain": "Canterbury rests the legal case on Scripture before turning to the valiant dead of Crécy and Agincourt's earlier wars.",
+   "quote": "When the man dies, let the inheritance",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "Besides invading France, what must Henry provide for, as he reminds the council?",
+   "choices": [
+    "A fleet to carry English settlers to France",
+    "A marriage alliance with Spain",
+    "Defence against the Scot, who will make road upon England while the army is overseas",
+    "New taxes on the city of London"
+   ],
+   "answer": 2,
+   "explain": "Henry's caution is strategic, not timid: his great-grandfather never went to France without the Scot pouring in like a tide into a breach.",
+   "quote": "But lay down our proportions to defend Against the Scot",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What point does Canterbury's parable of the honey-bees make?",
+   "choices": [
+    "That a kingdom, like a hive, divides its functions — some fight abroad, some trade, some govern at home — yet all work to one consent, obedience",
+    "That soldiers, like bees, die after they sting",
+    "That England should elect its officers as bees choose a king",
+    "That the clergy are the drones who should be expelled"
+   ],
+   "answer": 0,
+   "explain": "The bee commonwealth answers the Scottish worry: part of the kingdom can defend home while the armed hand fights abroad.",
+   "quote": "Creatures that by a rule in nature teach The act of order",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "How does Canterbury reassure Henry about Scotland from England's own history?",
+   "choices": [
+    "England has never once been invaded from the north",
+    "The Scots swore a perpetual peace in Edward the Third's time",
+    "The border castles have never fallen to any attack",
+    "When all her chivalry was in France, England not only defended herself but captured the King of Scots and sent him to France"
+   ],
+   "answer": 3,
+   "explain": "The example is meant to prove England has been more feared than harmed when her nobles were overseas.",
+   "quote": "But taken and impounded as a stray The King of Scots",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What does Westmorland's old saying advise?",
+   "choices": [
+    "First come, first served in all campaigns",
+    "Win Scotland, and France will surrender without a blow",
+    "Begin every war in the spring",
+    "If you will France win, then with Scotland first begin"
+   ],
+   "answer": 3,
+   "explain": "Exeter answers the saying: the cat need not stay home, since government in parts can guard the nest and fight abroad at once.",
+   "quote": "If that you will France win, Then with Scotland first begin",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What is the Dauphin's present to Henry, revealed by Exeter?",
+   "choices": [
+    "A set of golden rackets",
+    "A barrel of French wine",
+    "A horse and a suit of armour",
+    "A tun of tennis-balls"
+   ],
+   "answer": 3,
+   "explain": "The gift is the message: the Dauphin treats the claimant to the French crown as a youth fit for the tennis court, not the battlefield.",
+   "quote": "Tennis-balls, my liege.",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "Why is the gift an insult rather than a jest between princes?",
+   "choices": [
+    "Tennis balls are forbidden at the English court",
+    "The balls were sent without a covering letter",
+    "The gift arrived after the embassy had been dismissed",
+    "The Dauphin says Henry savours too much of his youth and cannot revel into dukedoms in France"
+   ],
+   "answer": 3,
+   "explain": "The Dauphin's message prices Henry's claim at nothing: there is nought in France that can be won with a nimble galliard.",
+   "quote": "You cannot revel into dukedoms there.",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "How does Henry turn the Dauphin's metaphor back on him?",
+   "choices": [
+    "He challenges the Dauphin to a tennis match at Calais",
+    "He orders the balls burned before the embassy",
+    "He sends the Dauphin a set of bowls in return",
+    "He promises to match his rackets to the balls and play a set in France that will strike the French King's crown into the hazard"
+   ],
+   "answer": 3,
+   "explain": "Henry accepts the tennis frame and raises the stakes: the game will be played in France, for a crown.",
+   "quote": "We will, in France, by God’s grace, play a set",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "What has the Dauphin's mock done, in Henry's warning to the ambassadors?",
+   "choices": [
+    "It has persuaded Henry to abandon his claim",
+    "It has insulted the Archbishop beyond pardon",
+    "It has voided the treaty between the two crowns",
+    "It has turned his balls to gun-stones, and his soul will stand charged for the vengeance and the widows the war will make"
+   ],
+   "answer": 3,
+   "explain": "Henry throws the war's coming grief back on the jest that provoked it: thousands will weep more than laughed at it.",
+   "quote": "Hath turn’d his balls to gun-stones, and his soul",
+   "anchor": "Act I, Scene II · The same. The presence chamber",
+   "part": 2
+  },
+  {
+   "q": "How does this Chorus describe England's young men as the war begins?",
+   "choices": [
+    "They are on fire; they sell the pasture to buy the horse and follow the mirror of all Christian kings",
+    "They are hiding from the press-gangs in the woods",
+    "They have refused to serve under so young a king",
+    "They are selling their horses to buy land while prices fall"
+   ],
+   "answer": 0,
+   "explain": "Silken dalliance lies in the wardrobe and the armourers thrive: the whole kingdom has changed its trade to war.",
+   "quote": "They sell the pasture now to buy the horse,",
+   "anchor": "Act II",
+   "part": 3
+  },
+  {
+   "q": "What does the Chorus say the French are doing in response to the preparations?",
+   "choices": [
+    "They have already surrendered Harfleur",
+    "They are preparing a tennis match for the Dauphin",
+    "Advised by good intelligence, they shake in fear and with pale policy seek to divert the English purposes",
+    "They have sent their army into Scotland"
+   ],
+   "answer": 2,
+   "explain": "France's answer to open preparation is secret policy — and the Chorus is about to name its instruments.",
+   "quote": "Seek to divert the English purposes.",
+   "anchor": "Act II",
+   "part": 3
+  },
+  {
+   "q": "Who are the three corrupted men the Chorus names?",
+   "choices": [
+    "Richard Earl of Cambridge, Henry Lord Scroop of Masham, and Sir Thomas Grey of Northumberland",
+    "Cambridge, Exeter, and the Bishop of Ely",
+    "Scroop, Grey, and the Dauphin's ambassador",
+    "Bardolph, Nym, and Pistol"
+   ],
+   "answer": 0,
+   "explain": "The Chorus names them before we meet them, so the audience watches the Southampton scene knowing what the King already knows.",
+   "quote": "One, Richard Earl of Cambridge, and the second,",
+   "anchor": "Act II",
+   "part": 3
+  },
+  {
+   "q": "For what have the three conspirators sold themselves?",
+   "choices": [
+    "For a dukedom in Normandy promised to each of them",
+    "For the gilt of France — French crowns, a nest of hollow bosoms filled with treacherous gold",
+    "For revenge on the King's father",
+    "For their religion, against a heretic king"
+   ],
+   "answer": 1,
+   "explain": "The Chorus puns on it: gilt, O guilt indeed. The price is money, not conviction.",
+   "quote": "Have, for the gilt of France,—O guilt indeed!—",
+   "anchor": "Act II",
+   "part": 3
+  },
+  {
+   "q": "Where is the scene shifted to at the end of this Chorus?",
+   "choices": [
+    "To Harfleur, under siege",
+    "To Southampton, where the King is set from London and about to take ship for France",
+    "To the French King's palace",
+    "To a tavern in Eastcheap"
+   ],
+   "answer": 1,
+   "explain": "Linger your patience on, says the Chorus, and we'll digest the abuse of distance — the playhouse is now Southampton.",
+   "quote": "Is now transported, gentles, to Southampton.",
+   "anchor": "Act II",
+   "part": 3
+  },
+  {
+   "q": "Why does the Chorus call England a little body with a mighty heart?",
+   "choices": [
+    "To mock England's small size compared with France",
+    "To explain why the fleet is so small",
+    "To ask what England might do for honour if all her children were kind and natural — unlike the traitors within her",
+    "To praise the King's personal courage only"
+   ],
+   "answer": 2,
+   "explain": "The compliment turns into the scene's sting: France has found in England a nest of hollow bosoms.",
+   "quote": "Like little body with a mighty heart,",
+   "anchor": "Act II",
+   "part": 3
+  },
+  {
+   "q": "Why are Nym and Pistol enemies when the scene opens?",
+   "choices": [
+    "Pistol has married Nell Quickly, who was troth-plight — betrothed — to Nym",
+    "Pistol owes Nym money for a horse",
+    "Nym stole Pistol's ancient and sold it",
+    "Pistol insulted Nym's sword before the Hostess"
+   ],
+   "answer": 0,
+   "explain": "Bardolph states it as certain fact: she did you wrong, for you were troth-plight to her.",
+   "quote": "certainly she did you wrong, for you were troth-plight to her",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "Why does the Hostess beg the men to put up their swords?",
+   "choices": [
+    "The watch is coming down the street",
+    "A dozen honest gentlewomen lodge with her, and a brawl will make people think she keeps a bawdy house",
+    "Sir John has ordered no fighting in his name",
+    "The swords might frighten the Boy"
+   ],
+   "answer": 1,
+   "explain": "Her living depends on the house's good name; drawn swords mean wilful adultery and murder will be assumed.",
+   "quote": "but it will be thought we keep a bawdy house straight.",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "How does Bardolph stop the fight the first time?",
+   "choices": [
+    "He throws a bucket of water over both men",
+    "He promises each of them a noble",
+    "He calls for the Hostess to fetch the watch",
+    "He draws and swears that whoever strikes the first stroke, he will run him up to the hilts, as he is a soldier"
+   ],
+   "answer": 3,
+   "explain": "The peacemaker's method is a bigger threat than either combatant's — and it works twice in the scene.",
+   "quote": "He that strikes the first stroke I’ll run him up to the hilts,",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "Why will Pistol not be called 'host'?",
+   "choices": [
+    "He scorns the term, and swears his Nell shall not keep lodgers",
+    "He has sold the tavern and is no longer its host",
+    "Only noblemen may use the title",
+    "He is ashamed of the tavern's debts"
+   ],
+   "answer": 0,
+   "explain": "Pistol's grandiosity is the joke: the braggart who married the hostess disdains the trade he married into.",
+   "quote": "Nor shall my Nell keep lodgers.",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "What news does the Boy bring that changes the scene?",
+   "choices": [
+    "His master — Falstaff — is very sick and would to bed, and asks for them",
+    "The King has landed in France",
+    "The tavern has been sold to new owners",
+    "Nell Quickly has left Pistol"
+   ],
+   "answer": 0,
+   "explain": "The quarrel evaporates at the news; the Hostess runs to him, and the men follow to condole the knight.",
+   "quote": "He is very sick, and would to bed.",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "What does the Hostess say the King has done to Falstaff?",
+   "choices": [
+    "Knighted him and sent him home",
+    "Killed his heart — Henry's rejection of his old companion has broken him",
+    "Given him a company to lead in France",
+    "Forgiven all his debts"
+   ],
+   "answer": 1,
+   "explain": "Nym agrees: the King has run bad humours on the knight. The old reign's rejection shadows the new reign's war.",
+   "quote": "The King has kill’d his heart.",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "What debt does Nym keep demanding through the scene?",
+   "choices": [
+    "A noble for the loan of his sword",
+    "Three half-pence for a lute-case",
+    "The eight shillings he won from Pistol at betting",
+    "A breakfast Pistol promised him last winter"
+   ],
+   "answer": 2,
+   "explain": "The quarrel is only settled when Pistol promises a noble in cash — more than the eight shillings — plus liquor and brotherhood.",
+   "quote": "You’ll pay me the eight shillings I won of you at betting?",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "On what terms does Pistol finally make peace with Nym?",
+   "choices": [
+    "Nym is to have Nell back after the war",
+    "They will divide Falstaff's goods between them",
+    "Bardolph will hold both their swords until France",
+    "A noble in present pay, liquor likewise, and a share in Pistol's profits as sutler to the camp"
+   ],
+   "answer": 3,
+   "explain": "Pistol's peace is a business proposition: friendship shall combine, and brotherhood — because the camp will pay.",
+   "quote": "I’ll live by Nym, and Nym shall live by me.",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "How does the Hostess describe Falstaff's sickness when she returns?",
+   "choices": [
+    "He is shaken with a burning quotidian tertian — a fever that shakes him daily",
+    "He has broken his leg falling from a horse",
+    "He is drunk and sleeping it off",
+    "He has lost his voice from shouting"
+   ],
+   "answer": 0,
+   "explain": "Her phrase is malaprop-medical, but the picture is plain: the fever is most lamentable to behold.",
+   "quote": "he is so shak’d of a burning quotidian tertian,",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "What is Nym's verbal habit, on display all through the scene?",
+   "choices": [
+    "He speaks only in verse",
+    "He speaks in short, flat maxims and keeps concluding that 'that is the humour of it'",
+    "He answers every question with a question",
+    "He translates everything into French"
+   ],
+   "answer": 1,
+   "explain": "Nym's few words are his character: things must be as they may, and there's an end.",
+   "quote": "That is my rest, that is the rendezvous of it.",
+   "anchor": "Act II, Scene I · London. A street",
+   "part": 4
+  },
+  {
+   "q": "How has the King learned of the conspiracy, according to Exeter and Bedford?",
+   "choices": [
+    "A French deserter confessed it in Rouen",
+    "By interception — the King has note of all they intend, from intelligence they dream not of",
+    "Scroop confessed it himself in his sleep",
+    "The Dauphin warned Henry in a letter"
+   ],
+   "answer": 1,
+   "explain": "The audience, like the King, watches the traitors perform loyalty over a trap already set.",
+   "quote": "By interception which they dream not of.",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "Why does Henry order the drunken man who railed against him to be released?",
+   "choices": [
+    "The man is a kinsman of the Earl of Cambridge",
+    "The prisons of Southampton are full",
+    "He judges it was excess of wine that set the man on, and on better advice pardons him",
+    "The man has offered to serve as a spy in France"
+   ],
+   "answer": 2,
+   "explain": "The pardon is a test laid in the traitors' path: will they counsel mercy or severity?",
+   "quote": "It was excess of wine that set him on,",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "Why is the traitors' advice — to punish the drunk — so damaging to themselves?",
+   "choices": [
+    "It reveals that all three of them drink too much",
+    "It breaks the law of the council chamber",
+    "It shows disrespect to the Bishop of Ely",
+    "Henry turns it back on them: the mercy that was alive in him is, by their own counsel, suppressed and killed, so they cannot ask for mercy now"
+   ],
+   "answer": 3,
+   "explain": "This is the trap's spring. Their own reasons turn into their bosoms, as dogs upon their masters.",
+   "quote": "By your own counsel is suppress’d and kill’d.",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "What happens when the three are given their 'commissions' to read?",
+   "choices": [
+    "They find promotions to command in France",
+    "The papers expose their treason; they lose all colour, their cheeks turned paper, and they confess and submit to the King's mercy",
+    "They refuse to read anything in the King's presence",
+    "They discover the fleet has already sailed without them"
+   ],
+   "answer": 1,
+   "explain": "Henry has handed each man the evidence against himself — the scene's most theatrical stroke.",
+   "quote": "Their cheeks are paper.—Why, what read you there,",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "Why does Henry dwell longest and most bitterly on Scroop?",
+   "choices": [
+    "Scroop was the only one of the three who took French gold",
+    "Scroop had planned to kill Henry with his own hand",
+    "Scroop bore the key of all his counsels and knew the very bottom of his soul, yet practised on him for foreign hire",
+    "Scroop was Henry's rival for the throne"
+   ],
+   "answer": 2,
+   "explain": "Cambridge and Grey get sentences; Scroop gets a lament. The nearer the trust, the stranger the fall.",
+   "quote": "Thou that didst bear the key of all my counsels,",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "What does Cambridge say about the French gold in his confession?",
+   "choices": [
+    "That he never received a single crown",
+    "That he took the gold intending to betray France instead",
+    "That the gold did not seduce him, though he admitted it as a motive the sooner to effect what he intended",
+    "That Grey forced him to accept it at sword-point"
+   ],
+   "answer": 2,
+   "explain": "Cambridge's distinction hints at a purpose of his own behind the plot, beyond French pay.",
+   "quote": "For me, the gold of France did not seduce,",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "How does Grey respond to being discovered?",
+   "choices": [
+    "He denies everything and demands trial by combat",
+    "He curses the King and France together",
+    "He says no faithful subject ever rejoiced more at the discovery of dangerous treason than he does at being prevented from a damned enterprise",
+    "He begs to be sent as a prisoner to the Dauphin"
+   ],
+   "answer": 2,
+   "explain": "All three traitors accept the discovery as God's prevention — repentance more than defiance.",
+   "quote": "Prevented from a damned enterprise.",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "Why does Henry call Scroop's fall 'another fall of man'?",
+   "choices": [
+    "Because Scroop fell from a horse at Southampton",
+    "Because Scroop was named after Adam",
+    "Because Scroop seemed so perfectly dutiful, grave and religious that his treason leaves a blot of suspicion on every well-endowed man",
+    "Because the treason happened in a garden"
+   ],
+   "answer": 2,
+   "explain": "If Scroop could seem all virtues and be false, Henry asks, how shall any man's show be trusted again?",
+   "quote": "For this revolt of thine, methinks, is like Another fall of man.",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "On what ground does Henry refuse the traitors personal revenge or pardon?",
+   "choices": [
+    "He is bound by a vow to his father",
+    "The council votes against him",
+    "Touching his own person he seeks no revenge, but he must tender his kingdom's safety, and so delivers them to her laws",
+    "He fears the French will retaliate for the executions"
+   ],
+   "answer": 2,
+   "explain": "The distinction is the speech's core: the King as man forgives; the King as kingdom must execute.",
+   "quote": "Touching our person seek we no revenge;",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "How does Henry read the discovery of the treason for the expedition?",
+   "choices": [
+    "As an omen that the fleet should stay in port",
+    "As proof that France cannot be invaded this year",
+    "As God's gracious bringing of hidden danger to light, smoothing every rub on the way to a fair and lucky war",
+    "As a warning to disband the army and start again"
+   ],
+   "answer": 2,
+   "explain": "The scene ends in confidence: no king of England, if not king of France.",
+   "quote": "No king of England, if not king of France!",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "Why does Henry first ask the traitors' opinions of the expedition's chances?",
+   "choices": [
+    "To let them praise the enterprise and profess zeal while he already knows they have conspired to kill him before it sails",
+    "Because he genuinely doubts the army can cut through France",
+    "To decide whether Cambridge should command the fleet",
+    "Because council law requires three opinions before embarking"
+   ],
+   "answer": 0,
+   "explain": "Their smooth loyalty — hearts created of duty and zeal — is played for the audience's irony: allegiance sits crowned in their bosoms, says Westmorland, sarcastically.",
+   "quote": "As if allegiance in their bosoms sat Crowned with faith and constant loyalty.",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "What earlier favour does Henry recall having shown Cambridge?",
+   "choices": [
+    "He gave Cambridge command of the fleet",
+    "He pardoned Cambridge for a previous treason",
+    "He furnished Cambridge with all the appurtenances belonging to his honour, and was apt to accord to his requests",
+    "He married Cambridge to a French princess"
+   ],
+   "answer": 2,
+   "explain": "Ingratitude is Henry's theme with all three: bounty received, and a few light crowns accepted against it.",
+   "quote": "You know how apt our love was to accord",
+   "anchor": "Act II, Scene II · Southampton. A council-chamber",
+   "part": 5
+  },
+  {
+   "q": "Why will Pistol not go with the Hostess toward Staines?",
+   "choices": [
+    "He has been ordered to guard the tavern",
+    "His manly heart yearns — Falstaff is dead, and they must yearn therefore",
+    "He fears meeting Nym on the road",
+    "He is waiting for a ship at London Bridge"
+   ],
+   "answer": 1,
+   "explain": "The scene is a farewell: the old Eastcheap world is breaking up and marching to France without its centre.",
+   "quote": "for Falstaff he is dead, And we must yearn therefore.",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "Where does the Hostess insist Falstaff has gone?",
+   "choices": [
+    "To purgatory, to be prayed for",
+    "To the Elysian fields of the poets",
+    "To Arthur's bosom — he is not in hell, if ever man went to Arthur's bosom",
+    "She refuses to say, for fear of ill luck"
+   ],
+   "answer": 2,
+   "explain": "Her malapropism for Abraham's bosom is also her faith: he made as fine an end as any christom child.",
+   "quote": "He’s in Arthur’s bosom, if ever man went to Arthur’s bosom.",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "From what signs did the Hostess know Falstaff was dying?",
+   "choices": [
+    "He called for a priest and his sword at once",
+    "He fumbled with the sheets, played with flowers, smiled upon his fingers' ends, and his nose was as sharp as a pen",
+    "He sang a psalm and asked for sack",
+    "He sat up and demanded his accounts"
+   ],
+   "answer": 1,
+   "explain": "The details are a nurse's death-watch, remembered exactly — down to his babbling of green fields.",
+   "quote": "his nose was as sharp as a pen, and ’a babbled of green fields",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "What did Falstaff cry out in his last illness, by the Hostess's account?",
+   "choices": [
+    "For sack, and for his sword",
+    "For the King, to forgive him",
+    "For Doll Tearsheet, three or four times",
+    "“God, God, God!” three or four times — though she had begged him not to trouble himself with such thoughts yet"
+   ],
+   "answer": 3,
+   "explain": "Her comfort was worldly: she hoped there was no need to think of God yet. He thought otherwise.",
+   "quote": "So ’a cried out, “God, God, God!” three or four times.",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "How did the Hostess track the cold of death creeping over Falstaff?",
+   "choices": [
+    "She watched the colour leave his face in the mirror",
+    "She felt his pulse stop at the wrist",
+    "She put her hand in the bed: his feet were as cold as any stone, then his knees, and so upward and upward, all cold as any stone",
+    "The sheets froze stiff around him"
+   ],
+   "answer": 2,
+   "explain": "The homely, precise account is why the scene survives its comedy — grief told in a landlady's words.",
+   "quote": "and they were as cold as any stone.",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "What do the Boy and the Hostess dispute about Falstaff's ravings?",
+   "choices": [
+    "Whether he asked for the King or the Dauphin",
+    "Whether he died at noon or midnight",
+    "Whether he cried out of women — the Boy says he called them devils incarnate; the Hostess denies it and blames his dislike of carnation",
+    "Whether he left his money to Pistol or to Nym"
+   ],
+   "answer": 2,
+   "explain": "Their corrections of each other build the deathbed picture piece by piece, neither quite reliable, both devoted.",
+   "quote": "Yes, that ’a did; and said they were devils incarnate.",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "What is Bardolph's epitaph for Falstaff?",
+   "choices": [
+    "He was the best captain in England",
+    "His nose will light them to France",
+    "The fuel is gone that maintained that fire — all the riches he got in Falstaff's service",
+    "He died as he lived, in a tavern"
+   ],
+   "answer": 2,
+   "explain": "The fire is Falstaff's famous red nose and spirit together; Bardolph, who stole in his service, is left with nothing.",
+   "quote": "Well, the fuel is gone that maintain’d that fire.",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "What is Pistol's parting creed to the Hostess?",
+   "choices": [
+    "Trust all men until France",
+    "Pay nothing and pitch everything",
+    "The word is 'Pitch and Pay'; trust none, for oaths are straws and men's faiths are wafer-cakes",
+    "Oaths are sacred and must never be broken"
+   ],
+   "answer": 2,
+   "explain": "Pistol's farewell doctrine is the camp-follower's philosophy: hold-fast is the only dog.",
+   "quote": "For oaths are straws, men’s faiths are wafer-cakes",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "How does Pistol picture their work in France as they leave?",
+   "choices": [
+    "Like surgeons, to heal the wounded of both sides",
+    "Like merchants, to sell wine to the French",
+    "Like horse-leeches, to suck the very blood of France",
+    "Like pilgrims, to visit the shrines of Normandy"
+   ],
+   "answer": 2,
+   "explain": "The Boy's aside — that is but unwholesome food, they say — punctures the brag with a child's plain sense.",
+   "quote": "Let us to France; like horse-leeches, my boys,",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "At what hour does the Hostess say Falstaff died?",
+   "choices": [
+    "At dawn, as the cocks crowed",
+    "Even just between twelve and one, at the turning of the tide",
+    "At midnight exactly, by the tavern clock",
+    "In the evening, before supper"
+   ],
+   "answer": 1,
+   "explain": "The tide-turn is folklore timing: souls were said to ebb with the tide, and the Hostess times the death by it.",
+   "quote": "’A parted even just between twelve and one, even at the turning o’ the tide",
+   "anchor": "Act II, Scene III · London. Before a tavern",
+   "part": 6
+  },
+  {
+   "q": "What does the French King order at the opening of the scene?",
+   "choices": [
+    "That the court remove to Rouen at once",
+    "That an embassy of apology be sent to Henry",
+    "That the Dauphin be sent to command in Scotland",
+    "That the dukes make forth and the Dauphin, with swift dispatch, line and new repair the towns of war with men of courage and means of defence"
+   ],
+   "answer": 3,
+   "explain": "The King, unlike his son, takes the invasion seriously from the first line: England's approaches are as fierce as waters to the sucking of a gulf.",
+   "quote": "To line and new repair our towns of war",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "How does the Dauphin describe Henry to his father?",
+   "choices": [
+    "As a second Edward the Black Prince",
+    "As a scholar-king too fond of books to fight",
+    "As a vain, giddy, shallow, humorous youth, bearing the sceptre so fantastically that fear attends England not",
+    "As a tyrant feared by all his nobles"
+   ],
+   "answer": 2,
+   "explain": "The Dauphin's contempt is the court's danger: he is still fighting the prince of the Eastcheap stories.",
+   "quote": "By a vain, giddy, shallow, humorous youth,",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "How does the Constable answer the Dauphin's contempt?",
+   "choices": [
+    "Henry is indeed a fool, but a lucky one",
+    "Henry's vanities were but the outside of the Roman Brutus, covering discretion with a coat of folly",
+    "The ambassadors were bribed to praise Henry",
+    "England's nobles rule the King in everything"
+   ],
+   "answer": 1,
+   "explain": "Brutus feigned folly to survive a tyrant; the Constable warns that Henry's wildness hid the same kind of discretion.",
+   "quote": "Covering discretion with a coat of folly;",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What does the Constable's gardener image add to the Brutus comparison?",
+   "choices": [
+    "Gardeners prune young trees as fathers should prune sons",
+    "Gardeners hide with ordure the roots that shall first spring and be most delicate — as Henry's folly hid his growing worth",
+    "Roots rot if they are covered too long",
+    "A garden left alone will grow to wildness"
+   ],
+   "answer": 1,
+   "explain": "The image makes Henry's wasted youth a kind of husbandry: what looked like dung was feeding the delicate root.",
+   "quote": "As gardeners do with ordure hide those roots",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What rule of defence does the Dauphin himself lay down, despite his contempt?",
+   "choices": [
+    "Always attack before the enemy lands",
+    "In cases of defence it is best to weigh the enemy more mighty than he seems, so the proportions of defence are filled",
+    "Never repair a town that can be abandoned",
+    "Trust to the number of your nobles, not their arms"
+   ],
+   "answer": 1,
+   "explain": "The Dauphin states the wise rule and then breaks it — a niggardly projection, he says, spoils the coat by scanting a little cloth.",
+   "quote": "In cases of defence ’tis best to weigh The enemy more mighty than he seems,",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What memory does the French King invoke to stiffen the court?",
+   "choices": [
+    "The burning of Joan of Arc",
+    "The loss of Calais to Edward the Third",
+    "Crécy, where the Black Prince captured France's princes while his father stood smiling on the hill — Henry is bred of that bloody strain",
+    "The Dauphin's childhood visit to England"
+   ],
+   "answer": 2,
+   "explain": "The King's fear is genealogical: this is a stem of that victorious stock, and its native mightiness is to be feared.",
+   "quote": "When Cressy battle fatally was struck,",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What does Exeter demand of the French King in Henry's name?",
+   "choices": [
+    "That he divest himself of the crown of France and the borrowed glories that by law of nature and of nations belong to Henry and his heirs",
+    "That he pay a ransom of a million crowns",
+    "That he surrender the Dauphin as a hostage",
+    "That he give up Harfleur and Calais only"
+   ],
+   "answer": 0,
+   "explain": "The demand is total — crown and all wide-stretched honours — backed by the pedigree derived from Edward the Third.",
+   "quote": "The borrowed glories that by gift of heaven,",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What does Exeter threaten if the crown is refused — or hidden?",
+   "choices": [
+    "A blockade of French ports for one year",
+    "Bloody constraint: if they hide the crown even in their hearts, Henry will rake for it there",
+    "That England will appeal to the Pope",
+    "That the English army will winter in Normandy and no more"
+   ],
+   "answer": 1,
+   "explain": "The threat makes refusal itself an act of war, and lays the coming widows' tears and orphans' cries on the French King's head.",
+   "quote": "for if you hide the crown Even in your hearts, there will he rake for it.",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What does the Dauphin admit to Exeter about the tennis balls?",
+   "choices": [
+    "That the gift was his father's idea, not his",
+    "That the balls were meant for the French King's court",
+    "That he regrets the gift and begs pardon for it",
+    "That he presented Henry with the Paris balls as matching to his youth and vanity, desiring nothing but odds with England"
+   ],
+   "answer": 3,
+   "explain": "Exeter promises the Louvre shall shake for it; the Dauphin, unrepentant, owns the insult before the whole court.",
+   "quote": "As matching to his youth and vanity, I did present him with the Paris balls.",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "How does Exeter describe the Henry the French will now meet?",
+   "choices": [
+    "A king grown merciful and slow to anger",
+    "A king who weighs time even to the utmost grain, far from the promise of his greener days — as the French will read in their own losses",
+    "A king who has forgotten his claim in hunting",
+    "A king dependent wholly on his archbishop"
+   ],
+   "answer": 1,
+   "explain": "The subjects have found the difference in wonder, Exeter says; France will find it in losses.",
+   "quote": "Now he weighs time Even to the utmost grain.",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "Why does the French King put off his answer until tomorrow?",
+   "choices": [
+    "A night is but small breath and little pause to answer matters of this consequence",
+    "He is waiting for the Scots to land in England",
+    "He wishes to consult the Dauphin's astrologer",
+    "The court is about to dine"
+   ],
+   "answer": 0,
+   "explain": "The delay is courteous and real: Exeter warns the King is footed in France already, so the pause is short.",
+   "quote": "A night is but small breath and little pause",
+   "anchor": "Act II, Scene IV · France. The King’s palace",
+   "part": 7
+  },
+  {
+   "q": "What does this Chorus ask us to suppose we have seen?",
+   "choices": [
+    "The King landing at Calais after the victory",
+    "The fleet scattered by a storm in the Channel",
+    "The King reviewing his army on Blackheath",
+    "The well-appointed king at Hampton pier, embarking his royalty with his brave fleet and its silken streamers"
+   ],
+   "answer": 3,
+   "explain": "The scene flies on imagined wings: ship-boys climbing the hempen tackle, the shrill whistle ordering sounds confused.",
+   "quote": "The well-appointed king at Hampton pier Embark his royalty",
+   "anchor": "Act III",
+   "part": 8
+  },
+  {
+   "q": "How does the fleet appear to the fancy of the audience?",
+   "choices": [
+    "Like a line of black rocks along the shore",
+    "Like a city on the inconstant billows dancing, holding due course to Harfleur",
+    "Like a flock of swans on a river",
+    "Like a bridge built across the sea"
+   ],
+   "answer": 1,
+   "explain": "The image makes the invasion splendid and fragile at once — a city afloat on dancing water.",
+   "quote": "A city on the inconstant billows dancing;",
+   "anchor": "Act III",
+   "part": 8
+  },
+  {
+   "q": "Who is left to guard England, in the Chorus's picture?",
+   "choices": [
+    "The Scots, under a new treaty",
+    "The King's brothers and the whole council",
+    "Grandsires, babies, and old women — all either past or not arrived to pith and puissance",
+    "Mercenaries hired from Germany"
+   ],
+   "answer": 2,
+   "explain": "Every chin enriched with one appearing hair has followed the choice-drawn cavaliers to France.",
+   "quote": "Guarded with grandsires, babies, and old women,",
+   "anchor": "Act III",
+   "part": 8
+  },
+  {
+   "q": "What offer from the French King does the Chorus report, and what is Henry's answer?",
+   "choices": [
+    "The crown of France in exchange for Calais",
+    "Half of Normandy if Henry sails home",
+    "Katharine alone, without dowry or towns",
+    "Katharine and some petty and unprofitable dukedoms as her dowry — the offer likes not, and the cannon are touched off"
+   ],
+   "answer": 3,
+   "explain": "The reported offer is the siege's frame: what France will pay to end it is far below what Henry came for.",
+   "quote": "Katharine his daughter, and with her, to dowry, Some petty and unprofitable dukedoms.",
+   "anchor": "Act III",
+   "part": 8
+  },
+  {
+   "q": "What happens the moment the offer is refused?",
+   "choices": [
+    "The French ambassadors are imprisoned",
+    "Henry orders the fleet back to Hampton",
+    "Harfleur surrenders without a shot",
+    "The nimble gunner with his linstock touches the devilish cannon, and down goes all before them"
+   ],
+   "answer": 3,
+   "explain": "The Chorus times the refusal to the alarum: diplomacy ends and the chambers go off in the same breath.",
+   "quote": "With linstock now the devilish cannon touches,",
+   "anchor": "Act III",
+   "part": 8
+  },
+  {
+   "q": "What does the Chorus ask at the very end?",
+   "choices": [
+    "That the audience applaud the gunner",
+    "That no one leave before the siege is done",
+    "That the story be checked against the chronicles",
+    "That the audience be kind, and eke out the performance with their minds"
+   ],
+   "answer": 3,
+   "explain": "The request repeats the Prologue's bargain: imagination must supply what the stage cannot.",
+   "quote": "And eke out our performance with your mind.",
+   "anchor": "Act III",
+   "part": 8
+  },
+  {
+   "q": "What choice does Henry put before his soldiers at the breach?",
+   "choices": [
+    "Forward into the breach, or be tried for cowardice at Calais",
+    "Take the breach, or burn the scaling-ladders",
+    "Storm the town, or starve before its walls",
+    "Once more unto the breach, or close the wall up with our English dead"
+   ],
+   "answer": 3,
+   "explain": "The alternative is stark: the wall will be filled, with attackers or with their bodies.",
+   "quote": "Once more unto the breach, dear friends, once more,",
+   "anchor": "Act III, Scene I · France. Before Harfleur",
+   "part": 9
+  },
+  {
+   "q": "How should men behave in war, by contrast with peace?",
+   "choices": [
+    "In peace nothing becomes a man like modest stillness and humility; in war he must imitate the action of the tiger",
+    "In peace he should practise rage daily",
+    "In war he should remember his manners above all",
+    "In war he should disguise himself as a priest"
+   ],
+   "answer": 0,
+   "explain": "The speech is a transformation drill: stiffen the sinews, summon up the blood, lend the eye a terrible aspect.",
+   "quote": "But when the blast of war blows in our ears, Then imitate the action of the tiger;",
+   "anchor": "Act III, Scene I · France. Before Harfleur",
+   "part": 9
+  },
+  {
+   "q": "Why does Henry call on the soldiers' fathers?",
+   "choices": [
+    "Their fathers, like so many Alexanders, fought in these parts from morning to evening; the sons must not dishonour their mothers by proving themselves base-born",
+    "Their fathers have sent letters ordering them home",
+    "Their fathers hold the town against them",
+    "Their fathers owe money to the French"
+   ],
+   "answer": 0,
+   "explain": "Lineage is the spur: attest that those whom you called fathers did beget you.",
+   "quote": "Dishonour not your mothers; now attest",
+   "anchor": "Act III, Scene I · France. Before Harfleur",
+   "part": 9
+  },
+  {
+   "q": "What does Henry ask the yeomen to prove?",
+   "choices": [
+    "That they are worth their breeding — to show here in France the mettle of their English pasture",
+    "That they can outshoot the French crossbowmen",
+    "That they deserve knighthood after the siege",
+    "That their farms will prosper without them"
+   ],
+   "answer": 0,
+   "explain": "The appeal levels the army: there is none so mean and base that has not noble lustre in his eyes.",
+   "quote": "let us swear That you are worth your breeding, which I doubt not;",
+   "anchor": "Act III, Scene I · France. Before Harfleur",
+   "part": 9
+  },
+  {
+   "q": "How does Henry picture his men in the moment before the charge?",
+   "choices": [
+    "Like greyhounds in the slips, straining upon the start — the game's afoot",
+    "Like hounds asleep before the fire",
+    "Like chessmen waiting to be moved",
+    "Like ships becalmed off Harfleur"
+   ],
+   "answer": 0,
+   "explain": "The hunting image releases the speech's stored energy into the charge and the cry for Harry, England and Saint George.",
+   "quote": "I see you stand like greyhounds in the slips,",
+   "anchor": "Act III, Scene I · France. Before Harfleur",
+   "part": 9
+  },
+  {
+   "q": "What is the closing cry of the charge?",
+   "choices": [
+    "For Harry and the Church of Canterbury!",
+    "Saint George and the Dauphin down!",
+    "God for Harry! England and Saint George!",
+    "England, and the Earl of Cambridge!"
+   ],
+   "answer": 2,
+   "explain": "The cry binds king, country and patron saint into one shout — the speech's whole argument in seven words.",
+   "quote": "Cry, “God for Harry! England and Saint George!”",
+   "anchor": "Act III, Scene I · France. Before Harfleur",
+   "part": 9
+  },
+  {
+   "q": "Why do Nym, Bardolph and Pistol hang back from the breach?",
+   "choices": [
+    "They have been ordered to guard the camp",
+    "Their weapons have been confiscated",
+    "The knocks are too hot — Nym says for his own part he has not a case of lives",
+    "They are waiting for the Boy to bring ale"
+   ],
+   "answer": 2,
+   "explain": "Against Henry's speech we hear the ranks' reality: humours abound, and God's vassals drop and die.",
+   "quote": "Pray thee, corporal, stay. The knocks are too hot;",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "What does the Boy wish for in the middle of the assault?",
+   "choices": [
+    "To be knighted on the field",
+    "To carry the King's standard",
+    "To see the French King captured",
+    "To be in an alehouse in London — he would give all his fame for a pot of ale and safety"
+   ],
+   "answer": 3,
+   "explain": "Pistol agrees with him in song. The Boy's honesty is the scene's measure of the braggarts around him.",
+   "quote": "I would give all my fame for a pot of ale and safety.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "What does Fluellen do when he finds the three?",
+   "choices": [
+    "He drives them up to the breach, calling them dogs and cullions, deaf to Pistol's pleas for lenity",
+    "He arrests them for desertion",
+    "He sends them back to the ships",
+    "He gives them money to buy breakfast"
+   ],
+   "answer": 0,
+   "explain": "The Welsh captain is discipline in person — the first of the scene's two kinds of soldiering.",
+   "quote": "Up to the breach, you dogs! Avaunt, you cullions!",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "How does the Boy anatomise Bardolph?",
+   "choices": [
+    "He is white-livered and red-faced, by which he faces it out but fights not",
+    "He is the bravest man in the company",
+    "He is a scholar who hates fighting",
+    "He fights well but steals nothing"
+   ],
+   "answer": 0,
+   "explain": "Each of the three gets a sentence: a cowardice matched to a humour, summed up like a muster-roll of rogues.",
+   "quote": "he is white-liver’d and red-fac’d; by the means whereof ’a faces it out, but fights not.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "How does the Boy anatomise Pistol?",
+   "choices": [
+    "He has a quiet tongue and a killing sword",
+    "He has a killing tongue and a quiet sword, by which he breaks words and keeps whole weapons",
+    "He is silent in company and deadly in battle",
+    "He lends his sword to braver men"
+   ],
+   "answer": 1,
+   "explain": "The antithesis is the character: all the violence is in the language.",
+   "quote": "he hath a killing tongue and a quiet sword;",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "What does the Boy say the three will do in the army?",
+   "choices": [
+    "They will steal anything, and call it purchase",
+    "They will desert to the French for pay",
+    "They will volunteer for the mines",
+    "They will write letters home for the illiterate"
+   ],
+   "answer": 0,
+   "explain": "Bardolph stole a lute-case and sold it for three halfpence; in Calais they stole a fire-shovel — the men would carry coals.",
+   "quote": "They will steal anything, and call it purchase.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "Why must the Boy leave their service?",
+   "choices": [
+    "Their villainy goes against his weak stomach, and he must cast it up and seek some better service",
+    "They have stopped paying his wages",
+    "Pistol has threatened to beat him",
+    "The King has promoted him to the artillery"
+   ],
+   "answer": 0,
+   "explain": "The child is the only one in the scene with a conscience about pocketing up of wrongs — and it costs him his place.",
+   "quote": "Their villainy goes against my weak stomach, and therefore I must cast it up.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "What is Fluellen's complaint about the mines at Harfleur?",
+   "choices": [
+    "They are too deep and have flooded",
+    "The miners are on strike for higher pay",
+    "They are not according to the disciplines of war; the enemy has dug four yards under the countermines and will blow up all",
+    "The Duke has forbidden mining altogether"
+   ],
+   "answer": 2,
+   "explain": "Fluellen's professional outrage is comic, but the point is real: the siege works are behind the enemy's.",
+   "quote": "the mines is not according to the disciplines of the war.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "Who is directing the siege works for the Duke of Gloucester?",
+   "choices": [
+    "Captain Fluellen himself",
+    "Captain Macmorris, an Irishman — a very valiant gentleman, by Gower's account",
+    "A German engineer hired at Calais",
+    "The Earl of Warwick"
+   ],
+   "answer": 1,
+   "explain": "Fluellen calls Macmorris an ass with no more knowledge of the Roman disciplines than a puppy-dog — before Macmorris walks in.",
+   "quote": "is altogether directed by an Irishman, a very valiant gentleman, i’ faith.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "Why is Macmorris furious when he enters?",
+   "choices": [
+    "His miners have been paid in false coin",
+    "The work is given over and the trumpet has sounded the retreat; he would have blown up the town in an hour",
+    "Fluellen has insulted Ireland in his hearing",
+    "The French have flooded his mine"
+   ],
+   "answer": 1,
+   "explain": "His rage is the professional's: the day is hot, the town is besieged, and we talk and do nothing.",
+   "quote": "I would have blowed up the town, so Chrish save me, la! in an hour.",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "How does the captains' quarrel ignite?",
+   "choices": [
+    "Macmorris mocks the leek in Fluellen's cap",
+    "Jamy claims Scotland beat Ireland in the Roman wars",
+    "Gower tells Macmorris what Fluellen said of him",
+    "Fluellen begins that there are not many of Macmorris's nation — and Macmorris explodes: what is my nation? Is a villain, and a bastard, and a knave?"
+   ],
+   "answer": 3,
+   "explain": "The unfinished sentence is enough: the four nations of the army nearly fight each other under the enemy's walls, until the parley sounds.",
+   "quote": "Of my nation! What ish my nation?",
+   "anchor": "Act III, Scene II · The same",
+   "part": 10
+  },
+  {
+   "q": "On what terms does Henry open the parley?",
+   "choices": [
+    "He offers the town a month's truce",
+    "He demands hostages before he will speak at all",
+    "This is the latest parley he will admit: give yourselves to his best mercy, or defy him to his worst",
+    "He offers to pay for the town's surrender"
+   ],
+   "answer": 2,
+   "explain": "The whole speech hangs on timing — while his soldiers are still in his command, mercy is available; after, it is not.",
+   "quote": "This is the latest parle we will admit;",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "What will happen to mercy if the battery begins again?",
+   "choices": [
+    "Mercy will be doubled for the women and children",
+    "The gates of mercy shall be all shut up, and the fleshed soldier shall range with conscience wide as hell",
+    "The town will be taxed but not harmed",
+    "Exeter will intercede for the town"
+   ],
+   "answer": 1,
+   "explain": "Henry presents the sack not as his order but as his loss of control — war let loose cannot be reined.",
+   "quote": "The gates of mercy shall be all shut up,",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "How does Henry shift the blame for what would follow?",
+   "choices": [
+    "He blames the Dauphin's tennis balls",
+    "He blames Exeter for advising the siege",
+    "He tells the men of Harfleur that if their pure maidens fall into violation, they themselves are the cause, for refusing to yield",
+    "He blames the town's priests for preaching resistance"
+   ],
+   "answer": 2,
+   "explain": "The rhetorical move is brutal: the governor can still prevent every horror named, by opening the gates now.",
+   "quote": "What is’t to me, when you yourselves are cause,",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "What comparison does Henry use for commanding soldiers in their spoil?",
+   "choices": [
+    "It is like commanding the tide to turn",
+    "It is like ordering bees back to the hive",
+    "It is like teaching hounds to spare the hare",
+    "It is as bootless as sending precepts to the leviathan to come ashore"
+   ],
+   "answer": 3,
+   "explain": "The sea-monster image admits the truth inside the threat: an army in a sack is a force of nature, not an instrument.",
+   "quote": "As send precepts to the leviathan To come ashore.",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "Why must the town decide now, while the wind of grace still blows?",
+   "choices": [
+    "Because the fleet sails at the next tide",
+    "Because the French army will arrive by nightfall",
+    "Because his cannon are nearly out of shot",
+    "While his soldiers are yet in his command and the cool and temperate wind of grace overblows the clouds of murder, spoil and villainy"
+   ],
+   "answer": 3,
+   "explain": "Grace is figured as weather — a cool wind that will not blow long over the filthy clouds of heady murder.",
+   "quote": "Whiles yet my soldiers are in my command,",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "Which horrors does Henry catalogue if the town holds out?",
+   "choices": [
+    "Daughters defiled, fathers' reverend heads dashed to the walls, and naked infants spitted upon pikes",
+    "The town's bells melted and its walls razed",
+    "The citizens sold as slaves in Calais",
+    "The wells poisoned and the fields salted"
+   ],
+   "answer": 0,
+   "explain": "The catalogue is deliberately unbearable — it is meant to be surrendered to, not read calmly.",
+   "quote": "Your naked infants spitted upon pikes,",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "What does Henry compare the mothers' howls to?",
+   "choices": [
+    "The widows of Crécy keening for their lords",
+    "The wives of Jewry breaking the clouds at Herod's bloody-hunting slaughtermen",
+    "The women of Troy at the city's fall",
+    "The mothers of the innocents of Bethlehem is wrong — he names the wives of Jewry under Herod"
+   ],
+   "answer": 1,
+   "explain": "The biblical echo sharpens the threat: a sack of Harfleur would replay Herod's massacre.",
+   "quote": "Do break the clouds, as did the wives of Jewry",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "Why does the Governor yield the town?",
+   "choices": [
+    "The walls have already been breached in three places",
+    "The Dauphin, of whom they entreated succours, returns word that his powers are not yet ready to raise so great a siege",
+    "The citizens have risen against him",
+    "Henry has offered him a pension in England"
+   ],
+   "answer": 1,
+   "explain": "The town's expectation ends with the Dauphin's failure — France's promises, again, arrive too late.",
+   "quote": "Returns us that his powers are yet not ready To raise so great a siege.",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "What orders does Henry give Exeter for Harfleur?",
+   "choices": [
+    "Enter it, remain, fortify it strongly against the French — and use mercy to them all",
+    "Burn it and march the citizens to Calais",
+    "Hold it for three days and then abandon it",
+    "Hand it back if the Dauphin approaches"
+   ],
+   "answer": 0,
+   "explain": "The threat is instantly replaced by discipline: the town that yielded gets the mercy the speech promised.",
+   "quote": "Go you and enter Harfleur; there remain, And fortify it strongly ’gainst the French.",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "Why does Henry march for Calais after taking Harfleur?",
+   "choices": [
+    "Winter is coming on and sickness is growing upon his soldiers",
+    "He has run out of money for the campaign",
+    "The French have offered him Katharine in marriage",
+    "His ships have been ordered home"
+   ],
+   "answer": 0,
+   "explain": "Victory is already being taxed by disease — the army that reaches Agincourt will be a remnant of this one.",
+   "quote": "The winter coming on, and sickness growing Upon our soldiers, we will retire to Calais.",
+   "anchor": "Act III, Scene III · Before the gates",
+   "part": 11
+  },
+  {
+   "q": "Why is Katharine learning English, as she tells Alice?",
+   "choices": [
+    "She must learn to speak it — Alice has been in England and speaks the language well",
+    "She hopes to spy on the English camp",
+    "Her father has forbidden her to speak French",
+    "She is translating a letter from Henry herself"
+   ],
+   "answer": 0,
+   "explain": "The scene's errand is plain and momentous: the French princess is preparing to deal with the English in their own tongue.",
+   "quote": "Je te prie, m’enseignez; il faut que j’apprenne à parler.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "What are the first two English words Katharine wins?",
+   "choices": [
+    "De arm and de elbow",
+    "De hand and de fingres — she counts herself a good scholar for gaining two words of English so quickly",
+    "De nick and de sin",
+    "De foot and de coun"
+   ],
+   "answer": 1,
+   "explain": "She repeats the lesson like a charm, delighted with her speed as a scholar.",
+   "quote": "La main, de hand; les doigts, de fingres.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "What does Alice confess about 'the fingers'?",
+   "choices": [
+    "She has forgotten the word for a moment — ma foi, she forgets the fingers, but she will remember",
+    "She never learned it in England",
+    "She says the English have no word for fingers",
+    "She claims fingers and toes share one word"
+   ],
+   "answer": 0,
+   "explain": "The teacher's lapse is part of the scene's charm: the lesson proceeds by fits, corrections and repetitions.",
+   "quote": "Ma foi, j’oublie les doigts; mais je me souviendrai.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "How does Katharine mispronounce 'elbow' in her recitations?",
+   "choices": [
+    "As de arm-bone",
+    "She refuses to say it at all",
+    "As de bilbow, then d'ilbow, before Alice's corrections settle her on d'elbow",
+    "As de nick"
+   ],
+   "answer": 2,
+   "explain": "The slips are the comedy — and they mark how foreign the invader's language still is in her mouth.",
+   "quote": "d’hand, de fingres, de nails, d’arm, de bilbow.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "What does Katharine call her chin in her recitation?",
+   "choices": [
+    "De nick",
+    "De mails",
+    "De sin — her pronunciation of 'chin,' corrected by Alice to de chin",
+    "De elbow"
+   ],
+   "answer": 2,
+   "explain": "Nick for neck and sin for chin: the lesson builds the body word by word, from hand to foot.",
+   "quote": "Le col, de nick; le menton, de sin.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "Why will Katharine not pronounce 'foot' and 'coun' before the lords of France?",
+   "choices": [
+    "They are too difficult for her tongue",
+    "They are words of an evil sound — corruptible, gross and immodest, not for ladies of honour to use",
+    "Alice has taught them wrongly on purpose",
+    "They are English oaths forbidden at court"
+   ],
+   "answer": 1,
+   "explain": "In French ears the innocent English words sound obscene; the joke is on language itself, not on the princess.",
+   "quote": "ils sont les mots de son mauvais, corruptible, gros, et impudique,",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "What does Alice assure Katharine about her pronunciation?",
+   "choices": [
+    "That no Englishman will understand a word",
+    "That she pronounces the words as right as the natives of England",
+    "That she sounds exactly like a Scot",
+    "That her father will be angry at her accent"
+   ],
+   "answer": 1,
+   "explain": "The praise is generous beyond the evidence — Alice is as encouraging as her pupil is eager.",
+   "quote": "vous prononcez les mots aussi droit que les natifs d’Angleterre.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "How does Katharine rate herself as a scholar early in the lesson?",
+   "choices": [
+    "She despairs of ever learning",
+    "She thinks she is the good scholar — she has gained two words of English quickly",
+    "She says Alice is a poor teacher",
+    "She asks to stop after the first word"
+   ],
+   "answer": 1,
+   "explain": "Her confidence grows with every recitation, until the lesson ends with dinner and 'excellent, madame!'",
+   "quote": "je suis le bon écolier; j’ai gagné deux mots d’anglais vitement",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "Why does this quiet lesson belong in the middle of a war play?",
+   "choices": [
+    "It gives the French court a scene of spying",
+    "It explains how Alice will betray Harfleur",
+    "It shows Katharine plotting against her father",
+    "It turns the enemy princess into a person preparing, word by word, for the peace — and the marriage — the war is moving toward"
+   ],
+   "answer": 3,
+   "explain": "Placed between Harfleur's fall and the march to Agincourt, the lesson is the play's future being rehearsed in vocabulary.",
+   "quote": "C’est assez pour une fois. Allons-nous à dîner.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "What small error keeps recurring in Katharine's final recitation?",
+   "choices": [
+    "She says de mails for de nails, and must be corrected by Alice each time",
+    "She forgets de hand entirely",
+    "She calls the elbow de nick",
+    "She ends with the French words instead"
+   ],
+   "answer": 0,
+   "explain": "The repetitions are how the lesson sticks — for her, and for the audience learning her character.",
+   "quote": "De nails, de arm, de ilbow.",
+   "anchor": "Act III, Scene IV · The French King’s palace",
+   "part": 12
+  },
+  {
+   "q": "What news opens the scene?",
+   "choices": [
+    "Henry has passed the river Somme",
+    "The Dauphin has raised the siege of Harfleur",
+    "The English fleet has been sunk",
+    "Henry is dead of sickness in Picardy"
+   ],
+   "answer": 0,
+   "explain": "The crossing means the English are loose in France on the road to Calais — and the court must fight or be shamed.",
+   "quote": "’Tis certain he hath pass’d the river Somme.",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What does the Constable say France must do if Henry is not fought?",
+   "choices": [
+    "Pay him whatever ransom he asks",
+    "Quit France altogether and give their vineyards to a barbarous people",
+    "Burn the vineyards themselves",
+    "Send the Dauphin to England as hostage"
+   ],
+   "answer": 1,
+   "explain": "The Constable's honour-logic allows no middle course: fight, or surrender the country field by field.",
+   "quote": "And give our vineyards to a barbarous people.",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "How does the Dauphin explain the English soldiers' sudden growth?",
+   "choices": [
+    "They have hired German mercenaries",
+    "They are scions of French stock put into wild and savage stock, sprung up suddenly into the clouds above their grafters",
+    "They eat better beef than the French",
+    "They were trained by the Scots"
+   ],
+   "answer": 1,
+   "explain": "The gardening image grudgingly admits kinship: these Normans' descendants are French grafts gone wild.",
+   "quote": "Our scions put in wild and savage stock,",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What does Bourbon swear he will do if the English march on unfought?",
+   "choices": [
+    "Challenge Henry to single combat",
+    "Resign his command to the Constable",
+    "Sell his dukedom to buy a slobbery and dirty farm in that nook-shotten isle of Albion",
+    "Retire to a monastery"
+   ],
+   "answer": 2,
+   "explain": "Bourbon's oath prices his shame: better an English farm than a French dukedom disgraced.",
+   "quote": "Normans, but bastard Normans, Norman bastards!",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What puzzle does the Constable pose about English valour?",
+   "choices": [
+    "Why the English fight better at sea than on land",
+    "Why English horses outrun French ones",
+    "Why English archers never miss",
+    "How a foggy, raw, dull climate — where the sun looks pale and the drink is barley-broth — decocts such cold blood to valiant heat"
+   ],
+   "answer": 3,
+   "explain": "The climate argument cuts against France: quick blood spirited with wine seems frosty beside the foggy people's sweat.",
+   "quote": "Is not their climate foggy, raw, and dull,",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What taunt from the French ladies do the lords report?",
+   "choices": [
+    "That the lords spend too much on armour",
+    "That the men's mettle is bred out, and the ladies will give their bodies to the lust of English youth to new-store France",
+    "That the Dauphin's horse is handsomer than its master",
+    "That the court should move to Paris for safety"
+   ],
+   "answer": 1,
+   "explain": "Shame is being administered at home as well as in the field — the dancing-schools taunt says French grace is only in their heels.",
+   "quote": "Our mettle is bred out, and they will give Their bodies to the lust of English youth",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What errand is Montjoy sent on?",
+   "choices": [
+    "To offer Katharine's hand in marriage",
+    "To invite Henry to a conference at Rouen",
+    "To demand the return of Harfleur",
+    "To greet England with sharp defiance, and to ask what willing ransom Henry will give"
+   ],
+   "answer": 3,
+   "explain": "The ransom question assumes the battle already won — the Constable is sure Henry will drop his heart into the sink of fear.",
+   "quote": "And let him say to England that we send To know what willing ransom he will give.",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What order does the French King give the Dauphin, to his dismay?",
+   "choices": [
+    "The Dauphin shall lead the vanguard",
+    "The Dauphin shall carry the defiance himself",
+    "The Dauphin shall guard the Somme bridges",
+    "The Dauphin shall stay with the King in Rouen while the others go to the field"
+   ],
+   "answer": 3,
+   "explain": "The prince who sent the tennis balls is benched by his own father — 'be patient, for you shall remain with us.'",
+   "quote": "Prince Dauphin, you shall stay with us in Rouen.",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "What image does the King use for the French descent on Henry's host?",
+   "choices": [
+    "They shall rush on him as the melted snow rushes upon the valleys beneath the Alps",
+    "They shall fall like night on a camp of sleepers",
+    "They shall come like bees to a hive",
+    "They shall sweep him up like leaves in autumn"
+   ],
+   "answer": 0,
+   "explain": "The King imagines overwhelming natural force — and a captive chariot into Rouen for the prisoner.",
+   "quote": "Rush on his host, as doth the melted snow Upon the valleys,",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "Why is the Constable almost sorry for Henry?",
+   "choices": [
+    "His numbers are so few and his soldiers sick and famished in their march, that at the sight of the French army he will offer ransom for achievement",
+    "Henry has no archers left at all",
+    "Henry's brothers have deserted him",
+    "The English have lost their artillery in the Somme"
+   ],
+   "answer": 0,
+   "explain": "The pity is contempt in dress clothes — and it sets up how wrong the French reading of the English army will prove.",
+   "quote": "He’ll drop his heart into the sink of fear",
+   "anchor": "Act III, Scene V · The same",
+   "part": 13
+  },
+  {
+   "q": "How does Fluellen describe Exeter's conduct at the bridge?",
+   "choices": [
+    "Exeter is as magnanimous as Agamemnon and keeps the bridge most valiantly, with excellent discipline",
+    "Exeter has abandoned the bridge to the French",
+    "Exeter was wounded and carried to the ships",
+    "Exeter is besieged in Harfleur and cannot be relieved"
+   ],
+   "answer": 0,
+   "explain": "Fluellen's praise is total — soul, heart, duty, life and uttermost power all honour the Duke.",
+   "quote": "The Duke of Exeter is as magnanimous as Agamemnon;",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "Who is the ancient lieutenant at the bridge whom Fluellen praises as another Mark Antony?",
+   "choices": [
+    "Captain Macmorris",
+    "Ancient Pistol — a man of no estimation in the world who yet did gallant service there",
+    "Sir Thomas Erpingham",
+    "The Boy, promoted for bravery"
+   ],
+   "answer": 1,
+   "explain": "The joke is structural: Fluellen does not know Pistol as Gower does, and praises the counterfeit in good faith.",
+   "quote": "he is as valiant a man as Mark Antony;",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "Why is Bardolph to be hanged?",
+   "choices": [
+    "He deserted at the breach of Harfleur",
+    "He struck Captain Fluellen on duty",
+    "He stole the King's plate",
+    "He has stolen a pax — a sacred object — from a church, and Exeter has given the doom of death for it"
+   ],
+   "answer": 3,
+   "explain": "The theft is small in price and capital in kind: robbing a church breaks the King's proclaimed discipline.",
+   "quote": "For he hath stolen a pax, and hanged must ’a be,—",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "Why does Fluellen refuse to plead for Bardolph's life?",
+   "choices": [
+    "He hates Bardolph and wants him dead",
+    "He fears Exeter's anger too much",
+    "Discipline ought to be used — he would desire the Duke to execute even his own brother rather than bend it",
+    "He believes Bardolph is guilty of worse crimes"
+   ],
+   "answer": 2,
+   "explain": "Fluellen's refusal is the professional soldier's creed, set against Pistol's plea of friendship.",
+   "quote": "for discipline ought to be used.",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "How does Pistol take the refusal?",
+   "choices": [
+    "He weeps and begs on his knees",
+    "He offers Fluellen a noble to reconsider",
+    "He curses Fluellen — die and be damned, and the fico for thy friendship — and gives him the fig of Spain",
+    "He goes to plead with Exeter himself"
+   ],
+   "answer": 2,
+   "explain": "The grand style collapses into the obscene gesture: Pistol's friendship was only ever a transaction.",
+   "quote": "Die and be damn’d! and fico for thy friendship!",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What does Gower say Pistol really is?",
+   "choices": [
+    "A veteran of the Spanish wars",
+    "A bawd and a cutpurse — a counterfeit soldier who learns great commanders' names and the phrase of war by rote to grace himself in London",
+    "A gentleman ruined by gambling",
+    "A deserter from the French army"
+   ],
+   "answer": 1,
+   "explain": "Gower's portrait is the scene's warning: learn to know such slanders of the age, or you may be marvellously mistook.",
+   "quote": "they will learn you by rote where services were done;",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What does Henry say when Fluellen reports Bardolph's case?",
+   "choices": [
+    "He pardons Bardolph for old acquaintance' sake",
+    "We would have all such offenders so cut off — the King confirms the sentence on his old companion without hesitation",
+    "He orders the case reheard at Calais",
+    "He blames Exeter for exceeding his orders"
+   ],
+   "answer": 1,
+   "explain": "The new reign's discipline costs the King his Eastcheap past, one acquaintance at a time.",
+   "quote": "We would have all such offenders so cut off;",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What are Henry's orders for the march through France?",
+   "choices": [
+    "Every village is to pay a tax in kind",
+    "The army may take what it needs and pay at Calais",
+    "Churches may be robbed but not burned",
+    "Nothing is to be compelled from the villages or taken but paid for, and no French person upbraided in disdainful language"
+   ],
+   "answer": 3,
+   "explain": "The policy is strategy as much as mercy: when lenity and cruelty play for a kingdom, the gentler gamester is the soonest winner.",
+   "quote": "for when lenity and cruelty play for a kingdom, the gentler gamester is the soonest winner.",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What is the burden of Montjoy's message from the French King?",
+   "choices": [
+    "France could have rebuked Henry at Harfleur but thought it not good to bruise an injury till it were full ripe; now he must consider of his ransom",
+    "France offers to trade Harfleur for Calais",
+    "France demands an apology for the tennis-ball speech",
+    "France proposes a truce until Easter"
+   ],
+   "answer": 0,
+   "explain": "The herald's imperial voice prices French losses, subjects and disgrace — and finds Henry's whole kingdom too poor to answer them.",
+   "quote": "but that we thought not good to bruise an injury till it were full ripe.",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What does Henry unexpectedly confess to Montjoy?",
+   "choices": [
+    "That his people are with sickness much enfeebled, his numbers lessened, and the few he has are almost no better than so many French",
+    "That he regrets leaving England",
+    "That his claim to France was Canterbury's idea",
+    "That he will pay any ransom named"
+   ],
+   "answer": 0,
+   "explain": "The candour is disarming and deliberate — he even apologises for bragging, blaming the vice on the air of France.",
+   "quote": "My people are with sickness much enfeebled, My numbers lessen’d,",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What does Henry say his ransom is?",
+   "choices": [
+    "This frail and worthless trunk — his own body; his army is but a weak and sickly guard, yet God before, they will come on",
+    "Ten thousand crowns, to be paid at Calais",
+    "Harfleur, returned to France",
+    "His crown jewels, pawned to the clergy"
+   ],
+   "answer": 0,
+   "explain": "The answer turns weakness into defiance: what France can take from him is only himself.",
+   "quote": "My ransom is this frail and worthless trunk,",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "How does Henry sum up his whole answer to the French King?",
+   "choices": [
+    "We will fight at dawn whatever the odds",
+    "We would not seek a battle, as we are; nor, as we are, will we shun it",
+    "We withdraw to Calais under safe conduct",
+    "We ask three days to consider the ransom"
+   ],
+   "answer": 1,
+   "explain": "The balanced sentence is the march's strategy in one line — retreat intended, battle accepted if forced.",
+   "quote": "We would not seek a battle, as we are; Nor, as we are, we say we will not shun it.",
+   "anchor": "Act III, Scene VI · The English camp in Picardy",
+   "part": 14
+  },
+  {
+   "q": "What fills the French lords' talk as they wait for morning?",
+   "choices": [
+    "Plans for dividing England after the victory",
+    "The wording of Henry's ransom demand",
+    "Wagers on the weather",
+    "Horse and armour — each praising his own, impatient for the day"
+   ],
+   "answer": 3,
+   "explain": "The Constable's best armour of the world and Orleans's horse open an evening of competitive vanity.",
+   "quote": "Would it were day!",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "How does the Dauphin praise his horse?",
+   "choices": [
+    "It bounds from the earth as if its entrails were hairs — the flying horse, the Pegasus with nostrils of fire, pure air and fire",
+    "It is the fastest horse ever foaled in Normandy",
+    "It once outran a deer in the forest of Rouen",
+    "It fears neither cannon nor trumpet"
+   ],
+   "answer": 0,
+   "explain": "The praise is a set-piece of excess: the basest horn of its hoof is more musical than the pipe of Hermes.",
+   "quote": "le cheval volant, the Pegasus, qui a les narines de feu!",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "Why does the Dauphin call his horse his mistress?",
+   "choices": [
+    "The horse was a gift from his mistress",
+    "He intends to ride it to a lady's window",
+    "Orleans forced the comparison on him",
+    "He once wrote a sonnet in its praise beginning 'Wonder of nature' — the horse, he says, is his mistress, and bears him well"
+   ],
+   "answer": 3,
+   "explain": "Orleans teases that he has heard a sonnet begin so to a mistress; the Dauphin answers that the mistress imitated the horse.",
+   "quote": "I once writ a sonnet in his praise and began thus: “Wonder of nature,”—",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "What are the marks on the Constable's armour, and what does the Dauphin prophesy of them?",
+   "choices": [
+    "Stars — and some of them will fall tomorrow, the Dauphin hopes; the Constable answers that his sky shall not want",
+    "Suns — and they will dazzle the English",
+    "Lilies — and they will never be taken",
+    "Crosses — and they will protect him from arrows"
+   ],
+   "answer": 0,
+   "explain": "The exchange is witty and ominous at once: the audience knows whose sky empties at Agincourt.",
+   "quote": "And yet my sky shall not want.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "What does the Dauphin vow for tomorrow's ride?",
+   "choices": [
+    "He will trot a mile, and his way shall be paved with English faces",
+    "He will capture Henry before breakfast",
+    "He will spare every English prisoner",
+    "He will fight on foot among the archers"
+   ],
+   "answer": 0,
+   "explain": "The boast is the tennis-ball insult grown up: Englishmen as pavement under the prince's horse.",
+   "quote": "I will trot tomorrow a mile, and my way shall be paved with English faces.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "What wager does Rambures propose, and how does the Constable answer?",
+   "choices": [
+    "Rambures bets his armour against the Constable's horse",
+    "Rambures offers to fight Henry hand to hand",
+    "The Constable offers fifty prisoners against one",
+    "Rambures will hazard for twenty prisoners; the Constable says he must first go himself to hazard, ere he have them"
+   ],
+   "answer": 3,
+   "explain": "The prisoners are being counted before the battle — the court's confidence treats Englishmen as already captured.",
+   "quote": "You must first go yourself to hazard, ere you have them.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "How do the lords talk of the Dauphin once he has left to arm?",
+   "choices": [
+    "They agree he should command the army",
+    "They fear he will desert to the English",
+    "Orleans praises him as the most active gentleman of France; the Constable answers that his valour is a hooded valour which, when it appears, will bate",
+    "They praise his horsemanship without reserve"
+   ],
+   "answer": 2,
+   "explain": "The proverb-duel is the court's real verdict: he never did harm, says Orleans — nor will do none tomorrow, says the Constable.",
+   "quote": "’Tis a hooded valour; and when it appears, it will bate.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "What does the messenger report about the English position?",
+   "choices": [
+    "The English lie within fifteen hundred paces of the French tents, the ground measured by the Lord Grandpré",
+    "The English have fled toward Calais in the night",
+    "The English are embarking at Harfleur",
+    "The English have asked for a truce"
+   ],
+   "answer": 0,
+   "explain": "The nearness startles nobody — poor Harry of England, says the Constable, longs not for the dawning as we do.",
+   "quote": "the English lie within fifteen hundred paces of your tents.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "How does the Constable explain English courage?",
+   "choices": [
+    "Englishmen are trained from childhood in arms",
+    "English courage comes from their beer",
+    "The men sympathise with their mastiffs in robustious coming on, leaving their wits with their wives; fed on beef and iron and steel, they eat like wolves and fight like devils",
+    "Each Englishman fights for a French farm"
+   ],
+   "answer": 2,
+   "explain": "It is a compliment disguised as contempt: animal courage, no intellect — the reading that Agincourt will punish.",
+   "quote": "give them great meals of beef and iron and steel, they will eat like wolves and fight like devils.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "What does Orleans promise as they go to arm at two o'clock?",
+   "choices": [
+    "By ten, Henry will be brought in chains to Rouen",
+    "By ten, the English will have surrendered their bows",
+    "By ten, the Dauphin will have killed the King",
+    "By ten, they shall have each a hundred Englishmen"
+   ],
+   "answer": 3,
+   "explain": "The arithmetic of contempt: a hundred apiece, as if the battle were a hunt with a bag limit.",
+   "quote": "We shall have each a hundred Englishmen.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "What is the Constable's judgment of English apprehension?",
+   "choices": [
+    "The English are too frightened to sleep",
+    "If the English had any apprehension they would run away — they lack it, for their heads have no intellectual armour under their heavy head-pieces",
+    "The English understand the odds perfectly and despair",
+    "The English have sent to ask terms twice"
+   ],
+   "answer": 1,
+   "explain": "Orleans and the Constable compete in scorn while the army they despise waits fifteen hundred paces off.",
+   "quote": "If the English had any apprehension, they would run away.",
+   "anchor": "Act III, Scene VII · The French camp, near Agincourt",
+   "part": 15
+  },
+  {
+   "q": "How does the Chorus picture the two armies in the night?",
+   "choices": [
+    "Both armies sleep soundly until dawn",
+    "Fire answers fire, and through their paly flames each battle sees the other's umbered face, while sentinels almost hear each other's whispers",
+    "The French feast while the English pray",
+    "Rain has drowned every fire in both camps"
+   ],
+   "answer": 1,
+   "explain": "The armies are close enough to hear the armourers' hammers and the horses neighing threats at each other.",
+   "quote": "Fire answers fire, and through their paly flames Each battle sees the other’s umber’d face;",
+   "anchor": "Act IV",
+   "part": 16
+  },
+  {
+   "q": "How do the confident French spend the night, by the Chorus's account?",
+   "choices": [
+    "They hold a council of war until midnight",
+    "They send spies into the English camp",
+    "Secure in soul and proud of their numbers, they play at dice for the low-rated English and chide slow Night for limping away",
+    "They sharpen their swords in silence"
+   ],
+   "answer": 2,
+   "explain": "Dice for prisoners not yet taken: the Chorus borrows the French court's own gambling image from the scene before.",
+   "quote": "Do the low-rated English play at dice;",
+   "anchor": "Act IV",
+   "part": 16
+  },
+  {
+   "q": "How do the English spend the same night?",
+   "choices": [
+    "Drinking and singing in their tents",
+    "Like sacrifices by their watchful fires, sitting patiently and inwardly ruminating the morning's danger, with lank-lean cheeks and war-worn coats",
+    "Sharpening stakes and digging pits",
+    "Sleeping the sleep of the just"
+   ],
+   "answer": 1,
+   "explain": "Their gesture sad presents them to the gazing moon as so many horrid ghosts — the Chorus makes us look before Henry does.",
+   "quote": "Like sacrifices, by their watchful fires Sit patiently",
+   "anchor": "Act IV",
+   "part": 16
+  },
+  {
+   "q": "What does Henry do as he walks the camp?",
+   "choices": [
+    "He inspects the artillery and the horse lines",
+    "He hears confessions with the army's priests",
+    "He writes letters to be sent if he falls",
+    "He visits all his host, bids them good morrow with a modest smile, and calls them brothers, friends and countrymen"
+   ],
+   "answer": 3,
+   "explain": "On his royal face there is no note of how dread an army has enrounded him — the cheerfulness is deliberate policy.",
+   "quote": "And calls them brothers, friends, and countrymen.",
+   "anchor": "Act IV",
+   "part": 16
+  },
+  {
+   "q": "What does beholding Henry do for the common soldiers?",
+   "choices": [
+    "They beg him to call off the battle",
+    "They ask him for higher pay",
+    "They fall asleep reassured",
+    "Every wretch, pining and pale before, plucks comfort from his looks"
+   ],
+   "answer": 3,
+   "explain": "His liberal eye gives a largess universal like the sun, thawing cold fear in mean and gentle alike.",
+   "quote": "Beholding him, plucks comfort from his looks.",
+   "anchor": "Act IV",
+   "part": 16
+  },
+  {
+   "q": "What is 'a little touch of Harry in the night'?",
+   "choices": [
+    "A drink of wine the King gives each watch",
+    "A password whispered from tent to tent",
+    "The King's glove, passed hand to hand as a relic",
+    "The share of the King's own cheerful courage that passes into every soldier who sees him in the dark before the battle"
+   ],
+   "answer": 3,
+   "explain": "The Chorus's phrase names the whole scene's transaction: majesty, at night, becomes morale.",
+   "quote": "A little touch of Harry in the night.",
+   "anchor": "Act IV",
+   "part": 16
+  },
+  {
+   "q": "Why does Henry borrow Erpingham's cloak and send his brothers away?",
+   "choices": [
+    "He is cold and his own cloak is wet",
+    "He wants to walk the camp unrecognised and debate a while with his own bosom, in no other company",
+    "He plans to spy on the French camp",
+    "He means to desert if the camp looks hopeless"
+   ],
+   "answer": 1,
+   "explain": "The borrowed cloak makes the King a common soldier for one night — the scene's whole experiment depends on it.",
+   "quote": "Lend me thy cloak, Sir Thomas.",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "How does old Erpingham answer the offer of a softer lodging?",
+   "choices": [
+    "Not so — this lodging likes him better, since he may say, now lie I like a king",
+    "He accepts a pillow gladly",
+    "He complains of the turf of France",
+    "He asks to sleep in the King's pavilion"
+   ],
+   "answer": 0,
+   "explain": "The exchange inverts rank neatly: the knight on turf lies like a king, while the King is about to lie awake like a slave.",
+   "quote": "Since I may say, “Now lie I like a king.”",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What good does Henry find in the enemy at the scene's opening?",
+   "choices": [
+    "The French have sent provisions to the English camp",
+    "The French drums play pleasant music",
+    "The enemy's fires light the English camp",
+    "There is some soul of goodness in things evil: the bad neighbour makes the English early stirrers, which is healthful and good husbandry"
+   ],
+   "answer": 3,
+   "explain": "Henry moralises the devil himself into a preacher — the habit of mind he will use on the soldiers' fears all night.",
+   "quote": "There is some soul of goodness in things evil,",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What name does the disguised Henry give Pistol?",
+   "choices": [
+    "William of Windsor",
+    "Thomas Erpingham",
+    "Harry of Monmouth",
+    "Harry le Roy"
+   ],
+   "answer": 3,
+   "explain": "Pistol takes it for a Cornish name; Henry answers that he is a Welshman — and Pistol promises to knock Fluellen's leek about his pate.",
+   "quote": "Harry le Roy.",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What does Pistol threaten to do to Fluellen, and why does it matter later?",
+   "choices": [
+    "To report him to the King for noise",
+    "To eat his leek before his face",
+    "To steal his pay at Calais",
+    "To knock his leek about his pate on Saint Davy's day — the threat Henry, as Fluellen's supposed kinsman, answers in kind about Pistol's dagger"
+   ],
+   "answer": 3,
+   "explain": "The leek quarrel planted here flowers in Act V, when Fluellen makes Pistol eat the leek instead.",
+   "quote": "Tell him I’ll knock his leek about his pate Upon Saint Davy’s day.",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What is Fluellen scolding Gower about when Henry passes them?",
+   "choices": [
+    "Losing the password of the night",
+    "Neglecting the watches",
+    "Gambling with the French sentries",
+    "Speaking too loud: if the enemy is an ass and a fool and a prating coxcomb, the English need not be the same"
+   ],
+   "answer": 3,
+   "explain": "Henry's aside approves him: though it appear a little out of fashion, there is much care and valour in this Welshman.",
+   "quote": "is it meet, think you, that we should also, look you, be an ass and a fool and a prating coxcomb?",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "How does the disguised Henry describe the King to the soldiers?",
+   "choices": [
+    "The King feels no fear because he is anointed",
+    "The King has already fled to the ships",
+    "The King sleeps soundly, careless of the army",
+    "The King is but a man as I am: the violet smells to him as to me, and with his ceremonies laid by, in his nakedness he appears but a man"
+   ],
+   "answer": 3,
+   "explain": "It is the play's plainest statement of what kingship is under the robe — the seed of the ceremony soliloquy that follows.",
+   "quote": "For though I speak it to you, I think the King is but a man as I am.",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What does Bates wish for the King in the cold night?",
+   "choices": [
+    "That the King would attack at once",
+    "That the King would pay the army double",
+    "That the King would send for ten thousand more men",
+    "That the King were in the Thames up to the neck, and Bates by him, at all adventures, so they were quit of this place"
+   ],
+   "answer": 3,
+   "explain": "Henry answers for his hidden self: he thinks the King would not wish himself anywhere but where he is.",
+   "quote": "he could wish himself in Thames up to the neck;",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What is Williams's argument about a king's responsibility?",
+   "choices": [
+    "If the cause be not good, the King has a heavy reckoning to make when the legs and arms and heads chopped off in battle join together at the latter day crying, we died at such a place",
+    "The King answers for every soldier's sins in full",
+    "The King owes each soldier's widow a pension by law",
+    "The King must ransom every prisoner personally"
+   ],
+   "answer": 0,
+   "explain": "Williams's image is the strongest challenge Henry faces all night — stronger than any French herald.",
+   "quote": "But if the cause be not good, the King himself hath a heavy reckoning to make,",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "How does Henry answer Williams?",
+   "choices": [
+    "The cause is good because Canterbury proved it",
+    "Every subject's duty is the King's, but every subject's soul is his own: the King is not bound to answer the particular endings of his soldiers",
+    "A soldier's death is the soldier's own fault entirely",
+    "Kings answer to no one, not even God"
+   ],
+   "answer": 1,
+   "explain": "The merchant-and-servant examples build to the distinction: the King purposes their service, not their death.",
+   "quote": "Every subject’s duty is the King’s; but every subject’s soul is his own.",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "How is the quarrel between Henry and Williams formalised?",
+   "choices": [
+    "They exchange gloves: Williams will wear Henry's glove in his cap, and strike him a box on the ear if ever the other dares acknowledge his own glove there",
+    "They agree to wrestle after the battle",
+    "They write their names in Bates's book",
+    "They shake hands and part as friends"
+   ],
+   "answer": 0,
+   "explain": "Neither man knows he has just arranged a reckoning with the King himself — Bates warns them they have French quarrels enough.",
+   "quote": "Here’s my glove; give me another of thine.",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What, in the soliloquy, do kings have that private men have not?",
+   "choices": [
+    "Nothing at all, not even richer food",
+    "Wisdom denied to common men",
+    "Freedom from all care",
+    "Ceremony — general ceremony — an idol whose rents are poisoned flattery, and which cannot command health or sleep"
+   ],
+   "answer": 3,
+   "explain": "The slave crammed with distressful bread sleeps in Elysium while the King keeps watch to maintain the peace the peasant enjoys.",
+   "quote": "Can sleep so soundly as the wretched slave,",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What does Henry ask God not to do today?",
+   "choices": [
+    "Not to let the French win the toss",
+    "Not today to think upon the fault his father made in compassing the crown — for which he has reinterred Richard's body, endowed prayers and built two chantries",
+    "Not to send rain on the field",
+    "Not to remember Henry's wild youth"
+   ],
+   "answer": 1,
+   "explain": "The prayer admits what the night has been circling: the crown itself carries an old guilt the son is still paying for.",
+   "quote": "O, not today, think not upon the fault My father made in compassing the crown!",
+   "anchor": "Act IV, Scene I · The English camp at Agincourt",
+   "part": 17
+  },
+  {
+   "q": "What does the Constable hear as the French prepare to mount?",
+   "choices": [
+    "The English trumpets sounding a retreat",
+    "Rain beginning on the tents",
+    "Their steeds neighing for present service — the horses are readier than the morning",
+    "The Dauphin's horse being shod"
+   ],
+   "answer": 2,
+   "explain": "The whole scene is eagerness: armour gilded by the sun, blood up, day already too slow.",
+   "quote": "Hark, how our steeds for present service neigh!",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "What does the Dauphin propose doing to the horses?",
+   "choices": [
+    "Making incision in their hides, so their hot blood may spin in English eyes and dout them with superfluous courage",
+    "Feeding them double corn before the charge",
+    "Painting them with the lilies of France",
+    "Sending them riderless at the English lines"
+   ],
+   "answer": 0,
+   "explain": "The grotesque flourish is typical of the Dauphin: cruelty as style, offered as wit.",
+   "quote": "Mount them, and make incision in their hides,",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "How does the Constable picture the effect of the French army's mere appearance?",
+   "choices": [
+    "Beholding yon poor and starved band, their fair show shall suck away the English souls, leaving them but the shales and husks of men",
+    "The English will desert to the French for food",
+    "The English archers will break their bows",
+    "The English will beg to be taken prisoner at once"
+   ],
+   "answer": 0,
+   "explain": "Souls sucked away, husks left: the French expect a victory of spectacle before a blow is struck.",
+   "quote": "Leaving them but the shales and husks of men.",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "Who, in the Constable's boast, would alone be enough to clear the field?",
+   "choices": [
+    "Their superfluous lackeys and peasants swarming about the squares of battle, though the nobles stood by in idle speculation",
+    "The Dauphin and his horse",
+    "The Swiss mercenaries in French pay",
+    "The crossbowmen of Genoa"
+   ],
+   "answer": 0,
+   "explain": "Honour alone obliges the nobles to do a very little little themselves — and all is done.",
+   "quote": "were enough To purge this field of such a hilding foe,",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "How does Grandpré describe the English horsemen?",
+   "choices": [
+    "They sit like fixed candlesticks with torch-staves in their hands, their poor jades drooping their heads, gum roping from their pale-dead eyes",
+    "They prance and caracol like tournament knights",
+    "They are hidden behind their stakes",
+    "They have already dismounted and fled"
+   ],
+   "answer": 0,
+   "explain": "His set-piece is a still life of an army apparently already dead — description, he admits, cannot suit itself to so lifeless a show.",
+   "quote": "The horsemen sit like fixed candlesticks With torch-staves in their hand;",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "What does Grandpré say of Mars in the English host?",
+   "choices": [
+    "Mars has deserted to the French in the night",
+    "Mars rides openly at their head",
+    "Big Mars seems bankrupt in their beggared host, and faintly through a rusty beaver peeps",
+    "Their Mars is a boy with a wooden sword"
+   ],
+   "answer": 2,
+   "explain": "Even the god of war looks poor in that company — the knavish crows fly over them, impatient for their hour.",
+   "quote": "Big Mars seems bankrupt in their beggar’d host,",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "What is the Constable's verdict on the English as they wait?",
+   "choices": [
+    "They have said their prayers, and they stay for death",
+    "They are digging themselves in for a siege",
+    "They are drunk and incapable",
+    "They are waiting for reinforcements from Calais"
+   ],
+   "answer": 0,
+   "explain": "It is meant as contempt, but it accidentally describes an army that has made its peace — as Henry's night walk showed us.",
+   "quote": "They have said their prayers, and they stay for death.",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "What does the Dauphin jokingly propose sending the English?",
+   "choices": [
+    "A herald with terms of surrender",
+    "Wine and a surgeon",
+    "Their ransom bill, itemised",
+    "Dinners and fresh suits, and provender for their fasting horses — and after, to fight with them"
+   ],
+   "answer": 3,
+   "explain": "The joke completes the picture: the enemy as starving guests to be fed before they are killed.",
+   "quote": "Shall we go send them dinners and fresh suits",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "Why is the French confidence in this scene ironic for an audience that has seen the night scenes?",
+   "choices": [
+    "We have watched the 'lifeless' English made ready by their king, while the French have spent the night praising horses — exhaustion is being mistaken for helplessness",
+    "The French do not know Henry is dead",
+    "The English have secretly doubled their numbers",
+    "Rain has ruined the French armour"
+   ],
+   "answer": 0,
+   "explain": "The scene order is the irony: Grandpré's carrion army is the same host Henry called brothers a few hours before dawn.",
+   "quote": "And their executors, the knavish crows, Fly o’er them, all impatient for their hour.",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "Why does the Constable want a trumpet's banner?",
+   "choices": [
+    "To use it for his haste — he will take the banner from a trumpet as his own standard, so impatient is he to be on the field",
+    "His own banner was torn in the night",
+    "To signal a parley with Henry",
+    "To dress his horse for the charge"
+   ],
+   "answer": 0,
+   "explain": "The sun is high and we outwear the day: the scene ends in a rush that the battle will answer very differently.",
+   "quote": "I will the banner from a trumpet take, And use it for my haste.",
+   "anchor": "Act IV, Scene II · The French camp",
+   "part": 18
+  },
+  {
+   "q": "What odds does Exeter report?",
+   "choices": [
+    "The French have forty thousand, two to one",
+    "The French have full three-score thousand fighting men — five to one, and they all are fresh",
+    "The armies are near enough equal",
+    "The French have ten thousand, mostly servants"
+   ],
+   "answer": 1,
+   "explain": "Salisbury's farewell is spoken against those numbers: God's arm strike with us, 'tis a fearful odds.",
+   "quote": "There’s five to one; besides, they all are fresh.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What does Westmorland wish for as the King enters?",
+   "choices": [
+    "Rain to soften the ground",
+    "The fleet to come up the river",
+    "One ten thousand of those men in England that do no work today",
+    "News of the Scots' defeat"
+   ],
+   "answer": 2,
+   "explain": "The wish is the speech's trigger: everything Henry says for the next hundred lines answers this one sentence.",
+   "quote": "But one ten thousand of those men in England That do no work today!",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "Why does Henry refuse the wish?",
+   "choices": [
+    "Reinforcements would arrive too late to matter",
+    "England needs every man against the Scots",
+    "If they are marked to die, they are enough to do their country loss; and if to live, the fewer men, the greater share of honour",
+    "More men would eat more than the country can supply"
+   ],
+   "answer": 2,
+   "explain": "The logic turns scarcity into wealth: honour, unlike gold, is not diluted by being shared among few — it is concentrated.",
+   "quote": "The fewer men, the greater share of honour.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What is the one thing Henry confesses himself covetous of?",
+   "choices": [
+    "Gold — he would ransom himself for a fortune",
+    "Land — every village of France",
+    "Glory in the chronicles only",
+    "Honour — if it be a sin to covet honour, he is the most offending soul alive"
+   ],
+   "answer": 3,
+   "explain": "Not gold, not other men's cost or garments: the speech strips the King of every appetite but one.",
+   "quote": "But if it be a sin to covet honour, I am the most offending soul alive.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What does Henry offer any man who has no stomach to this fight?",
+   "choices": [
+    "Let him depart: his passport shall be made and crowns for convoy put into his purse — Henry would not die in that man's company",
+    "A place guarding the luggage",
+    "A week's rest in the rear",
+    "A horse to ride to Calais and back"
+   ],
+   "answer": 0,
+   "explain": "The offer shames desertion by funding it: fear is free to leave, and honour stays with those who remain.",
+   "quote": "His passport shall be made, And crowns for convoy put into his purse.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What day is it, and why does the name matter?",
+   "choices": [
+    "Saint George's day, England's patronal feast",
+    "The feast of Crispian: he that outlives this day will stand a tip-toe when the day is named, and rouse himself at the name of Crispian",
+    "Michaelmas, the quarter day",
+    "The anniversary of Crécy"
+   ],
+   "answer": 1,
+   "explain": "The feast gives the battle a yearly handle: memory will keep the day when the men themselves are old.",
+   "quote": "This day is call’d the feast of Crispian.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "How will the survivor keep the feast in old age?",
+   "choices": [
+    "Yearly on the vigil he will feast his neighbours, strip his sleeve, show his scars, and say: these wounds I had on Crispian's day",
+    "He will attend a service at Westminster",
+    "He will send money to the widows",
+    "He will march to London in procession"
+   ],
+   "answer": 0,
+   "explain": "The speech builds the veterans' future in detail — the story the good man will teach his son is this day's real prize.",
+   "quote": "Then will he strip his sleeve and show his scars,",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "How will the day's names live, according to Henry?",
+   "choices": [
+    "Carved on a monument in France",
+    "Familiar in the survivor's mouth as household words — Harry the King, Bedford and Exeter, Warwick and Talbot, Salisbury and Gloucester",
+    "Written in the King's own chronicle",
+    "Sung by the French in Rouen"
+   ],
+   "answer": 1,
+   "explain": "Household words: the speech promises not marble but kitchen-table immortality, in flowing cups freshly remembered.",
+   "quote": "Familiar in his mouth as household words,",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What does Henry promise the man who fights beside him, however low-born?",
+   "choices": [
+    "A knighthood and a French farm",
+    "A share of the ransoms equally with the nobles",
+    "Exemption from taxes for life",
+    "He that sheds his blood with me today shall be my brother; be he ne'er so vile, this day shall gentle his condition"
+   ],
+   "answer": 3,
+   "explain": "This is the speech's most radical promise: blood shed together re-makes rank, at least for this day and in memory.",
+   "quote": "We few, we happy few, we band of brothers.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What will gentlemen in England now abed feel, by Henry's prophecy?",
+   "choices": [
+    "They will envy the dead their graves",
+    "They will demand a second expedition",
+    "They will think themselves accursed they were not here, and hold their manhoods cheap while any speaks that fought upon Saint Crispin's day",
+    "They will curse Westmorland for his wish"
+   ],
+   "answer": 2,
+   "explain": "The stay-at-homes are written into the story as its losers — the speech recruits the future as well as the present.",
+   "quote": "And hold their manhoods cheap whiles any speaks That fought with us upon Saint Crispin’s day.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "Why has Montjoy come once more?",
+   "choices": [
+    "To offer the French King's daughter in marriage",
+    "To ask whether Henry will compound for his ransom before his most assured overthrow, and to bid the English mind their followers of repentance",
+    "To surrender the Constable's sword",
+    "To ask a truce for burying scouts"
+   ],
+   "answer": 1,
+   "explain": "The herald's errand of mercy is the speech's second test — Henry answers it as proudly as he answered Westmorland.",
+   "quote": "Once more I come to know of thee, King Harry, If for thy ransom thou wilt now compound,",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "How does Henry answer the ransom demand this time?",
+   "choices": [
+    "He offers Harfleur and his artillery",
+    "He asks until evening to consider",
+    "Bid them achieve me and then sell my bones — come no more for ransom, gentle herald; they shall have none but these my joints",
+    "He names a sum and asks for terms"
+   ],
+   "answer": 2,
+   "explain": "He adds the working-day defence: the host's gayness and gilt are besmirched with rainy marching, but their hearts are in the trim.",
+   "quote": "Come thou no more for ransom, gentle herald.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What does the Duke of York beg for, on his knee?",
+   "choices": [
+    "Leave to retire to Calais with the sick",
+    "Command of the archers",
+    "The leading of the vaward — the vanguard — which Henry grants: take it, brave York",
+    "The honour of guarding the King's person"
+   ],
+   "answer": 2,
+   "explain": "The grant is a death sentence neither man can know as such: York will die in the vaward he begged for.",
+   "quote": "My lord, most humbly on my knee I beg The leading of the vaward.",
+   "anchor": "Act IV, Scene III · The English camp",
+   "part": 19
+  },
+  {
+   "q": "What does Pistol demand of the French soldier he has captured?",
+   "choices": [
+    "Egregious ransom — or death on point of his fox, his sword",
+    "The soldier's horse and armour",
+    "Directions to the French King's tent",
+    "A letter of safe conduct to Rouen"
+   ],
+   "answer": 0,
+   "explain": "Pistol understands no French and the soldier no English; the Boy must carry the whole negotiation between them.",
+   "quote": "Except, O signieur, thou do give to me Egregious ransom.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "Who is 'O Signieur Dew', in Pistol's understanding?",
+   "choices": [
+    "The French King's brother",
+    "A gentleman — Pistol takes the soldier's cry of 'O Seigneur Dieu' as a name and title",
+    "A saint of the French army",
+    "The soldier's commanding officer"
+   ],
+   "answer": 1,
+   "explain": "The comedy is built on noise mistaken for sense — Pistol conducts a ransom in a language he is inventing as he goes.",
+   "quote": "O, Signieur Dew should be a gentleman.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "What is the prisoner's name, and what does Pistol make of it?",
+   "choices": [
+    "Monsieur le Roi — Pistol kneels to him",
+    "Monsieur le Fer — Pistol vows he will fer him, and firk him, and ferret him",
+    "Monsieur Montjoy — Pistol sends him to the King",
+    "Monsieur le Chat — Pistol laughs and lets him go"
+   ],
+   "answer": 1,
+   "explain": "The Boy cannot translate the puns back into French — fer, ferret and firk have no equivalents, and he says so.",
+   "quote": "He says his name is Master Fer.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "What ransom does the soldier offer for his life?",
+   "choices": [
+    "Forty crowns and his horse",
+    "A thousand crowns",
+    "Two hundred crowns — he is a gentleman of a good house",
+    "His sword and his spurs"
+   ],
+   "answer": 2,
+   "explain": "The Boy's translation inflates nothing; Pistol's fury abates exactly at the price named.",
+   "quote": "He is a gentleman of a good house; and for his ransom he will give you two hundred crowns.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "How does the soldier thank Pistol, in the Boy's rendering?",
+   "choices": [
+    "He curses Pistol in three languages",
+    "He promises to serve Pistol for a year",
+    "He esteems himself happy to have fallen into the hands of the most brave, valorous and thrice-worthy seigneur of England",
+    "He offers his sister's hand in marriage"
+   ],
+   "answer": 2,
+   "explain": "The flattery is the scene's sharpest irony: the emptiest vessel is being praised as England's finest knight.",
+   "quote": "the most brave, valorous, and thrice-worthy seigneur of England.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "What proverb does the Boy apply to Pistol when they are gone?",
+   "choices": [
+    "A rolling stone gathers no moss",
+    "Pride goes before a fall",
+    "The loudest dog fears the stick",
+    "The empty vessel makes the greatest sound — he never knew so full a voice issue from so empty a heart"
+   ],
+   "answer": 3,
+   "explain": "The Boy has now judged all three of his masters, and Pistol's sentence is the proverb every braggart earns.",
+   "quote": "but the saying is true, “The empty vessel makes the greatest sound.”",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "How does the Boy rate Pistol against Bardolph and Nym?",
+   "choices": [
+    "Pistol is worth both of them together",
+    "All three were equals in valour",
+    "Bardolph and Nym had ten times more valour than this roaring devil — and they are both hanged, as Pistol would be if he durst steal adventurously",
+    "Pistol at least has never stolen anything"
+   ],
+   "answer": 2,
+   "explain": "Even thieves outrank the braggart: their valour was real, only misused; his is a wooden dagger in an old play.",
+   "quote": "Bardolph and Nym had ten times more valour than this roaring devil",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "What danger does the Boy foresee as he goes to the luggage?",
+   "choices": [
+    "The English will plunder their own camp",
+    "The French might have a good prey of the camp, for there is none to guard the luggage but boys",
+    "Rain will spoil the King's tent",
+    "Pistol will come back for his crowns"
+   ],
+   "answer": 1,
+   "explain": "The aside is the scene's cold draught — the audience will remember it when Fluellen reports the boys killed.",
+   "quote": "for there is none to guard it but boys.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "What does Pistol mean to extract, in his mangled French?",
+   "choices": [
+    "Forty 'moys' — crowns — or he will fetch the soldier's rim out at his throat in drops of crimson blood",
+    "Forty horses for the King",
+    "The soldier's boots and spurs",
+    "A map of the French camp"
+   ],
+   "answer": 0,
+   "explain": "His 'moy' is his own coinage from the soldier's plea for mercy, turned into a price by misunderstanding.",
+   "quote": "Moy shall not serve; I will have forty moys,",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "Why does Pistol spare the soldier, by his own account?",
+   "choices": [
+    "As he sucks blood, he will some mercy show — mercy purchased by the promised crowns",
+    "The soldier is a kinsman of Fluellen's",
+    "The Boy begs for the man's life",
+    "The soldier disarms him in the struggle"
+   ],
+   "answer": 0,
+   "explain": "Mercy, in Pistol's economy, is a line item: it follows the crowns as surely as the threats preceded them.",
+   "quote": "As I suck blood, I will some mercy show.",
+   "anchor": "Act IV, Scene IV · The field of battle",
+   "part": 20
+  },
+  {
+   "q": "How do the French lords greet the state of the battle?",
+   "choices": [
+    "The day is lost, all is confounded — reproach and everlasting shame sits mocking in their plumes",
+    "They call for a parley at once",
+    "They blame the weather and demand a rematch",
+    "They agree the English cheated and appeal to the heralds"
+   ],
+   "answer": 0,
+   "explain": "The scene is the mirror of the morning's boasting: the same voices, the same superlatives, reversed.",
+   "quote": "Reproach and everlasting shame Sits mocking in our plumes.",
+   "anchor": "Act IV, Scene V · Another part of the field",
+   "part": 21
+  },
+  {
+   "q": "What does the Dauphin ask in disbelief?",
+   "choices": [
+    "Who gave the English their bows?",
+    "Where is the Constable's horse?",
+    "Are these the wretches that we played at dice for?",
+    "Shall we send for the King from Rouen?"
+   ],
+   "answer": 2,
+   "explain": "The dice image comes home: the Chorus showed the confident French playing at dice for the low-rated English in the night.",
+   "quote": "Be these the wretches that we play’d at dice for?",
+   "anchor": "Act IV, Scene V · Another part of the field",
+   "part": 21
+  },
+  {
+   "q": "What does Orleans ask about Henry?",
+   "choices": [
+    "Is this the king who plays at tennis?",
+    "Is this the king Canterbury serves?",
+    "Is this the king who borrowed a cloak?",
+    "Is this the king we sent to for his ransom?"
+   ],
+   "answer": 3,
+   "explain": "The ransom embassy, repeated all day, becomes the measure of French misjudgment.",
+   "quote": "Is this the king we sent to for his ransom?",
+   "anchor": "Act IV, Scene V · Another part of the field",
+   "part": 21
+  },
+  {
+   "q": "What does Bourbon call on his fellows to do?",
+   "choices": [
+    "Retreat to Rouen and save the army",
+    "Surrender their swords to Exeter",
+    "Die in honour — once more back again; and let him who will not follow Bourbon hold the chamber door like a base pandar while his daughter is contaminated",
+    "Burn the camp and flee by night"
+   ],
+   "answer": 2,
+   "explain": "Honour is now only a choice of deaths: Bourbon's shame-logic leaves no honourable way off the field but back into it.",
+   "quote": "Let’s die in honour! Once more back again!",
+   "anchor": "Act IV, Scene V · Another part of the field",
+   "part": 21
+  },
+  {
+   "q": "What does the Constable propose as their last order?",
+   "choices": [
+    "A formed retreat in good order",
+    "A charge in three battles, as at dawn",
+    "To wait for the Dauphin's reserves",
+    "Disorder, that has spoiled them, shall friend them now: let us on heaps go offer up our lives"
+   ],
+   "answer": 3,
+   "explain": "The apostle of discipline ends by embracing disorder — the army's collapse is complete in the sentence.",
+   "quote": "Disorder, that hath spoil’d us, friend us now!",
+   "anchor": "Act IV, Scene V · Another part of the field",
+   "part": 21
+  },
+  {
+   "q": "What is Bourbon's parting resolve?",
+   "choices": [
+    "He will live to revenge this day",
+    "The devil take order now — life be short, else shame will be too long",
+    "He will never fight the English again",
+    "He will take the blame before the King"
+   ],
+   "answer": 1,
+   "explain": "The scene's last line prices honour exactly: a short life is cheaper than a long shame.",
+   "quote": "Let life be short, else shame will be too long.",
+   "anchor": "Act IV, Scene V · Another part of the field",
+   "part": 21
+  },
+  {
+   "q": "What does Exeter report of York's fighting before his death?",
+   "choices": [
+    "He never left the King's side",
+    "Thrice within the hour Henry saw him down, thrice up again and fighting; from helmet to the spur all blood he was",
+    "He was wounded at the first charge and retired",
+    "He fought on foot among the archers"
+   ],
+   "answer": 1,
+   "explain": "The report makes York's death the price of the vaward he begged for on his knee that morning.",
+   "quote": "From helmet to the spur all blood he was.",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "In what order did Suffolk and York die?",
+   "choices": [
+    "Suffolk first died; and York, all haggled over, came to him where in gore he lay insteeped",
+    "York died first, comforting Suffolk",
+    "They died together by the same blow",
+    "Suffolk died at dawn, York at noon"
+   ],
+   "answer": 0,
+   "explain": "The sequence matters because York's last act is a journey across the field to his cousin's body.",
+   "quote": "Suffolk first died; and York, all haggled over,",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "What were York's dying words, as Exeter reports them?",
+   "choices": [
+    "Dear my lord, commend my service to my sovereign — spoken with a feeble gripe of Exeter's hand",
+    "Tell the King the vaward held",
+    "Avenge me on the Constable",
+    "I die content, for England"
+   ],
+   "answer": 0,
+   "explain": "His last strength is spent on the message, and on kissing Suffolk's gashes and throwing his wounded arm over his neck.",
+   "quote": "Commend my service to my sovereign.",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "What did York promise Suffolk as he lay dying?",
+   "choices": [
+    "That Suffolk's lands would go to his own son",
+    "That he would bury him in England",
+    "That the King would be told of his valour",
+    "Tarry, my cousin Suffolk — my soul shall thine keep company to heaven; tarry, sweet soul, for mine, then fly abreast"
+   ],
+   "answer": 3,
+   "explain": "The promise echoes their life: as in this glorious field we kept together in our chivalry, so in death.",
+   "quote": "My soul shall thine keep company to heaven;",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "How does Exeter describe his own tears at the scene?",
+   "choices": [
+    "He did not weep; soldiers must not",
+    "He wept only when the King arrived",
+    "He laughed for joy at so noble an end",
+    "All my mother came into mine eyes and gave me up to tears — the sweet manner of it forced the waters he would have stopped"
+   ],
+   "answer": 3,
+   "explain": "The veteran's breakdown is the report's guarantee: this was a testament of noble-ending love.",
+   "quote": "And all my mother came into mine eyes And gave me up to tears.",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "How does Henry answer Exeter's tears?",
+   "choices": [
+    "He rebukes him gently for unmanliness",
+    "I blame you not — hearing this, he must compound with mistful eyes himself, or they will issue too",
+    "He orders the bodies removed at once",
+    "He says nothing and turns away"
+   ],
+   "answer": 1,
+   "explain": "For one moment the King allows himself the camp's grief — then the alarum recalls him to command.",
+   "quote": "I must perforce compound With mistful eyes, or they will issue too.",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "What order follows the new alarum, and why?",
+   "choices": [
+    "The army is to fall back on the camp",
+    "The French have reinforced their scattered men, so every soldier is to kill his prisoners — give the word through",
+    "The prisoners are to be ransomed at once",
+    "The heralds are to be sent to Rouen"
+   ],
+   "answer": 1,
+   "explain": "The order is the battle's darkest stroke, given in two flat lines as the scene breaks off.",
+   "quote": "Then every soldier kill his prisoners;",
+   "anchor": "Act IV, Scene VI · Another part of the field",
+   "part": 22
+  },
+  {
+   "q": "What has been done that Fluellen calls expressly against the law of arms?",
+   "choices": [
+    "The French have used cannon against horsemen",
+    "The English have burned a church",
+    "The boys and the luggage have been killed and plundered — an arrant piece of knavery, as can be offered",
+    "Prisoners have been taken after sunset"
+   ],
+   "answer": 2,
+   "explain": "The Boy's Act IV fear is fulfilled offstage: the fugitive French fell on the undefended camp.",
+   "quote": "Kill the poys and the luggage! ’Tis expressly against the law of arms.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "How does Gower explain Henry's order to kill the prisoners?",
+   "choices": [
+    "The prisoners had risen against their guards",
+    "The cowardly rascals that ran from the battle did this slaughter and burned the King's tent — wherefore the King most worthily caused every soldier to cut his prisoner's throat",
+    "The French refused all ransom",
+    "The order was Exeter's, not the King's"
+   ],
+   "answer": 1,
+   "explain": "Gower's 'most worthily' and 'O, 'tis a gallant king!' give the official reading; the scene leaves both accounts standing.",
+   "quote": "wherefore the King, most worthily, hath caus’d every soldier to cut his prisoner’s throat.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What comparison is Fluellen building between Alexander and Henry?",
+   "choices": [
+    "Both conquered France in a single summer",
+    "Macedon and Monmouth are alike — a river in each, and salmons in both — so Harry of Monmouth's life comes after Alexander's indifferent well",
+    "Both were born in the same month",
+    "Both killed their best friends in anger"
+   ],
+   "answer": 1,
+   "explain": "The geography is nonsense and the instinct sound: Fluellen is making a Welsh Plutarch, lives in parallel.",
+   "quote": "There is a river in Macedon; and there is also moreover a river at Monmouth;",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What difference does Gower insist on between Alexander and Henry?",
+   "choices": [
+    "Alexander never lost a battle",
+    "Henry has conquered more countries",
+    "Alexander was not born in a town with a river",
+    "Alexander in his rages and his cups killed his best friend Cleitus; our King never killed any of his friends"
+   ],
+   "answer": 3,
+   "explain": "Fluellen, corrected, finds the true parallel: not Cleitus murdered, but Falstaff turned away.",
+   "quote": "Our King is not like him in that. He never kill’d any of his friends.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "How does Fluellen complete the comparison in Henry's favour?",
+   "choices": [
+    "Henry banished his archbishop, as Alexander banished his seer",
+    "As Alexander killed Cleitus in his ales, so Harry Monmouth, in his right wits and good judgments, turned away the fat knight with the great-belly doublet",
+    "Henry has never drunk wine in his life",
+    "Henry wept for Cleitus at the reading"
+   ],
+   "answer": 1,
+   "explain": "The parallel defends the rejection of Falstaff as policy, not cruelty — done sober, in judgment.",
+   "quote": "turn’d away the fat knight with the great belly doublet.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What message does Henry send to the French horsemen on the hill?",
+   "choices": [
+    "Ask them to name a ransom for the day",
+    "Invite them to bury their dead under truce",
+    "If they will fight, bid them come down; or void the field — they offend our sight; and the throats of the prisoners taken will be cut",
+    "Offer them the field and withdraw"
+   ],
+   "answer": 2,
+   "explain": "It is the first time in the play Henry speaks from victory, and his anger since he came to France dates from this instant.",
+   "quote": "If they will fight with us, bid them come down, Or void the field; they do offend our sight.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What does Montjoy ask for this time?",
+   "choices": [
+    "A ransom for the Constable",
+    "Permission to carry the Dauphin home",
+    "A truce of three days",
+    "Charitable license to wander over the bloody field, to book the French dead and bury them, and to sort their nobles from their common men"
+   ],
+   "answer": 3,
+   "explain": "The herald who came all day for ransom now comes for graves — the change of errand is the battle's verdict.",
+   "quote": "To sort our nobles from our common men.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What does Montjoy concede when Henry doubts the day is won?",
+   "choices": [
+    "The French hold the hill still",
+    "The Constable yet lives",
+    "The day is yours",
+    "The battle must be fought again tomorrow"
+   ],
+   "answer": 2,
+   "explain": "Henry's answer gives the victory away from his own arm at once: praised be God, and not our strength, for it.",
+   "quote": "The day is yours.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "How does Henry receive the concession?",
+   "choices": [
+    "He orders a triumph to be prepared",
+    "He claims the victory for his archers",
+    "He laughs and dismisses the herald",
+    "Praised be God, and not our strength, for it — the credit is assigned upward before anything else is done"
+   ],
+   "answer": 3,
+   "explain": "The discipline of Act IV, Scene VIII — death to any man who boasts — begins in this sentence.",
+   "quote": "Praised be God, and not our strength, for it!",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "How does the field get its name?",
+   "choices": [
+    "Montjoy names it for the nearest village in Picardy",
+    "Fluellen names it for a Welsh saint",
+    "The castle hard by is called Agincourt, so Henry names this the field of Agincourt, fought on the day of Crispin Crispianus",
+    "The heralds name it for the river"
+   ],
+   "answer": 2,
+   "explain": "The Crispin speech's prophecy is fulfilled in the naming: the day and the place are fixed together for memory.",
+   "quote": "Then call we this the field of Agincourt,",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What honourable badge does Fluellen remind Henry of?",
+   "choices": [
+    "The red rose worn since Crécy",
+    "The garter worn by Welsh archers",
+    "The Welshmen's good service in a garden where leeks grew, wearing leeks in their Monmouth caps — a badge of the service to this hour",
+    "The dragon banner of Cadwallader"
+   ],
+   "answer": 2,
+   "explain": "Henry answers as a countryman: I wear it for a memorable honour, for I am Welsh, you know.",
+   "quote": "wearing leeks in their Monmouth caps; which, your Majesty know, to this hour is an honourable badge of the service;",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What trick does Henry set up with the glove and Fluellen?",
+   "choices": [
+    "He gives Fluellen his own glove as a knighthood",
+    "He orders Fluellen to challenge the Constable",
+    "He gives Fluellen the glove he plucked from Alençon's helm, saying any man who challenges it is Alençon's friend and Henry's enemy — though the glove is really Williams's",
+    "He hides the glove in Williams's cap himself"
+   ],
+   "answer": 2,
+   "explain": "The King stages a second reckoning for Williams, with Warwick and Gloucester sent after to see no harm is done.",
+   "quote": "When Alençon and myself were down together, I pluck’d this glove from his helm.",
+   "anchor": "Act IV, Scene VII · Another part of the field",
+   "part": 23
+  },
+  {
+   "q": "What does Williams do when he sees the glove in Fluellen's cap?",
+   "choices": [
+    "He challenges it and strikes Fluellen — he has been as good as his word to the man he thinks he swore against",
+    "He kneels and begs Fluellen's pardon",
+    "He offers Fluellen money for the glove",
+    "He reports Fluellen to Captain Gower"
+   ],
+   "answer": 0,
+   "explain": "Williams keeps the vow exactly as sworn in the dark — which is why the King can reward rather than punish him.",
+   "quote": "I know this; and thus I challenge it.",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "What does Fluellen charge Williams with?",
+   "choices": [
+    "Treason — he is a friend of the Duke Alençon's, whose glove he has struck",
+    "Stealing the glove from the luggage",
+    "Desertion from Captain Gower's company",
+    "Striking an officer, a hanging offence only"
+   ],
+   "answer": 0,
+   "explain": "The comedy is real danger wearing a false face: Fluellen demands his neck answer for it, if there is any martial law in the world.",
+   "quote": "he’s a friend of the Duke Alençon’s.",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "What is Williams's defence before the King?",
+   "choices": [
+    "He was drunk and knew nothing",
+    "All offences come from the heart, and none came from his that might offend: the King came not like himself, but appeared a common man, in the night, in lowly garments",
+    "Bates put him up to the quarrel",
+    "He never made any such vow"
+   ],
+   "answer": 1,
+   "explain": "It is the night scene's argument returned as a plea — what Henry suffered under that shape, he must take for his own fault.",
+   "quote": "Your Majesty came not like yourself. You appear’d to me but as a common man;",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "How does Henry reward Williams?",
+   "choices": [
+    "He knights him on the field",
+    "He gives him a company of archers",
+    "He pardons him and gives him nothing",
+    "He has Exeter fill the glove with crowns, and bids Williams keep it and wear it for an honour in his cap until Henry challenges it"
+   ],
+   "answer": 3,
+   "explain": "The gage of a quarrel becomes a purse and a badge — the King's answer to honest plainness from below.",
+   "quote": "Here, uncle Exeter, fill this glove with crowns,",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "What does Fluellen add to the reward?",
+   "choices": [
+    "A leek for his cap",
+    "A written pardon",
+    "Twelve pence, to mend his shoes — with advice to serve God and keep out of brawls, prabbles, quarrels and dissensions",
+    "His own gloves"
+   ],
+   "answer": 2,
+   "explain": "Williams refuses the money — it is with a good will, Fluellen insists, and 'tis a good shilling.",
+   "quote": "Hold, there is twelve pence for you;",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "Which great prisoners does Exeter list?",
+   "choices": [
+    "The Dauphin and the Constable",
+    "Charles Duke of Orleans, John Duke of Bourbon and Lord Boucicault — and fifteen hundred other lords, barons, knights and squires besides common men",
+    "The French King himself",
+    "Only unnamed knights"
+   ],
+   "answer": 1,
+   "explain": "The catch is a royal fellowship of prisoners to match the royal fellowship of death in the other list.",
+   "quote": "Charles Duke of Orleans, nephew to the King;",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "How many French does the herald's note report slain?",
+   "choices": [
+    "Five thousand, mostly mercenaries",
+    "Ten thousand — of whom one hundred twenty-six are princes and banner-bearing nobles, and eight thousand four hundred knights, esquires and gentlemen",
+    "Twenty thousand",
+    "Eight hundred and four"
+   ],
+   "answer": 1,
+   "explain": "Only sixteen hundred of the ten thousand were mercenaries; the rest were of blood and quality — France's chivalry in one field.",
+   "quote": "This note doth tell me of ten thousand French That in the field lie slain;",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "How many English dead of name are there, and how many others?",
+   "choices": [
+    "Two hundred, including three earls",
+    "Edward Duke of York, the Earl of Suffolk, Sir Richard Ketly and Davy Gam — none else of name, and of all other men but five and twenty",
+    "None at all",
+    "Fifty, including the Earl of Warwick"
+   ],
+   "answer": 1,
+   "explain": "Henry's response is theological, not statistical: when was ever known so great and little loss on one part and on the other?",
+   "quote": "None else of name; and of all other men But five and twenty.",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "To whom does Henry ascribe the victory?",
+   "choices": [
+    "To the archers of England",
+    "To his own generalship",
+    "To God alone: O God, thy arm was here, and not to us, but to thy arm alone ascribe we all",
+    "To the French lack of order"
+   ],
+   "answer": 2,
+   "explain": "Without stratagem, in plain shock and even play of battle — the disproportion itself is read as the signature of God.",
+   "quote": "O God, thy arm was here; And not to us, but to thy arm alone, Ascribe we all!",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "What law does Henry proclaim for the march to the village?",
+   "choices": [
+    "A day of feasting for the whole host",
+    "Death to any man who boasts of the victory or takes that praise from God which is His only",
+    "Every man to keep what he has plundered",
+    "Silence until Calais is reached"
+   ],
+   "answer": 1,
+   "explain": "Fluellen's test question gets the formula: yes, tell the numbers, but with this acknowledgment, that God fought for us.",
+   "quote": "And be it death proclaimed through our host To boast of this",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "How does the army close the day?",
+   "choices": [
+    "With a bonfire of the French banners",
+    "With the prisoners paraded before the host",
+    "With a tournament in the field",
+    "With holy rites — Non nobis and Te Deum sung, the dead with charity enclosed in clay — and then to Calais, and to England"
+   ],
+   "answer": 3,
+   "explain": "Non nobis — not unto us — is the victory's own text set to music; the play's theology and its discipline agree.",
+   "quote": "Let there be sung Non nobis and Te Deum,",
+   "anchor": "Act IV, Scene VIII · Before King Henry’s pavilion",
+   "part": 24
+  },
+  {
+   "q": "For whom does this Chorus ask indulgence at the start?",
+   "choices": [
+    "For those that have not read the story, whom he may prompt — and of those that have, he begs excuse for the omissions of time, numbers and due course of things",
+    "For the actors, who are tired",
+    "For the French, who are beaten",
+    "For Henry, who is to marry"
+   ],
+   "answer": 0,
+   "explain": "Years of negotiation must be jumped: the Chorus is now stage-managing history itself, not just scenes.",
+   "quote": "Which cannot in their huge and proper life Be here presented.",
+   "anchor": "Act V",
+   "part": 25
+  },
+  {
+   "q": "How is Henry's return to London pictured?",
+   "choices": [
+    "He enters secretly at night",
+    "The city refuses him entry until the army disbands",
+    "The mayor and his brethren, like the senators of antique Rome with the plebeians swarming at their heels, go forth to fetch their conquering Caesar in",
+    "He comes by river to Westminster alone"
+   ],
+   "answer": 2,
+   "explain": "The Roman comparison is affectionate and dangerous at once — London fetching a Caesar is a republic's welcome to a conqueror.",
+   "quote": "Like to the senators of th’ antique Rome,",
+   "anchor": "Act V",
+   "part": 25
+  },
+  {
+   "q": "What does Henry forbid for his entry into London?",
+   "choices": [
+    "Music and bells in the streets",
+    "The prisoners to be shown in chains",
+    "That his bruised helmet and bended sword be borne before him through the city — he gives full trophy, signal and ostent quite from himself to God",
+    "Any sermon on the victory"
+   ],
+   "answer": 2,
+   "explain": "The refusal matches Agincourt's own law: no boasting, the praise is God's only.",
+   "quote": "Giving full trophy, signal, and ostent Quite from himself to God.",
+   "anchor": "Act V",
+   "part": 25
+  },
+  {
+   "q": "What lesser welcome does the Chorus compare London's to?",
+   "choices": [
+    "A mayor's procession at Michaelmas",
+    "The general of our gracious empress returning from Ireland, bringing rebellion broached on his sword — many would quit the peaceful city to welcome him; much more, and with much more cause, did they this Harry",
+    "The King's coronation procession",
+    "A fleet returning from Calais"
+   ],
+   "answer": 1,
+   "explain": "The aside dates the play to its own present — and flatters the audience's London as much as its king.",
+   "quote": "Bringing rebellion broached on his sword,",
+   "anchor": "Act V",
+   "part": 25
+  },
+  {
+   "q": "What great business does the Chorus say must be omitted?",
+   "choices": [
+    "The building of the new fleet",
+    "The trial of the Southampton traitors",
+    "The marriage negotiations in detail",
+    "The Emperor's coming in behalf of France to order peace between the kingdoms — and all occurrences whatever chanced, till Harry's back-return again to France"
+   ],
+   "answer": 3,
+   "explain": "The omission is the point: diplomacy has no battles in it, so the stage skips to the wooing that seals it.",
+   "quote": "The Emperor’s coming in behalf of France, To order peace between them;",
+   "anchor": "Act V",
+   "part": 25
+  },
+  {
+   "q": "What does the Chorus ask the audience to do at the end?",
+   "choices": [
+    "Remember the dead of Agincourt",
+    "Brook abridgement, and advance their eyes after their thoughts, straight back again to France",
+    "Applaud the King",
+    "Read the chronicles for the rest"
+   ],
+   "answer": 1,
+   "explain": "Thought has been the play's real transport all along — winged thoughts now carry the King across the sea a second time.",
+   "quote": "Then brook abridgement, and your eyes advance After your thoughts, straight back again to France.",
+   "anchor": "Act V",
+   "part": 25
+  },
+  {
+   "q": "Why is Fluellen still wearing his leek after Saint Davy's day?",
+   "choices": [
+    "He has forgotten to take it off",
+    "The King ordered all Welshmen to wear leeks all year",
+    "Pistol came to him with bread and salt and bade him eat his leek, in a place where Fluellen could breed no contention — so he wears it in his cap until he sees Pistol once again",
+    "It is a charm against sickness"
+   ],
+   "answer": 2,
+   "explain": "There are occasions and causes why and wherefore in all things: the mock, deferred, is now to be repaid with interest.",
+   "quote": "he is come to me and prings me pread and salt yesterday, look you, and bid me eat my leek.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "How does Gower announce Pistol's entrance?",
+   "choices": [
+    "Here he comes, creeping like a snail",
+    "Here he comes with his crowns",
+    "Here he comes, drunk as a lord",
+    "Here he comes, swelling like a turkey-cock"
+   ],
+   "answer": 3,
+   "explain": "The stage direction in words fixes Pistol's whole character: all inflation, no substance.",
+   "quote": "Why, here he comes, swelling like a turkey-cock.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "On what grounds does Fluellen demand that Pistol eat the leek?",
+   "choices": [
+    "Precisely because Pistol does not love it — his affections, appetites and digestions do not agree with it — at Fluellen's desires, requests and petitions",
+    "Because the leek is poisoned and Fluellen wants him dead",
+    "Because the King has ordered a leek-eating",
+    "Because Pistol wagered he would eat one"
+   ],
+   "answer": 0,
+   "explain": "The politeness of the demand is the torture's form: beseeching, heartily, at every sentence, with the cudgel in reserve.",
+   "quote": "I would desire you to eat it.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What does Pistol refuse by?",
+   "choices": [
+    "Not for Cadwallader and all his goats",
+    "Not for the King of France",
+    "Not for a thousand crowns",
+    "Not while he lives"
+   ],
+   "answer": 0,
+   "explain": "The Welsh king and his goats are Pistol's grand refusal — answered by one goat, Fluellen says, and a blow.",
+   "quote": "Not for Cadwallader and all his goats.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What is Fluellen's clinching argument about mocking and eating?",
+   "choices": [
+    "He who wears a leek must eat a leek",
+    "A leek mocked is a leek wasted",
+    "Soldiers must eat what they are given",
+    "If you can mock a leek, you can eat a leek"
+   ],
+   "answer": 3,
+   "explain": "The sentence is proverb-shaped and unanswerable — the scene's whole justice in one line.",
+   "quote": "if you can mock a leek, you can eat a leek.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What 'sauce' does Fluellen serve with the leek?",
+   "choices": [
+    "Salt and bread, as Pistol once served him",
+    "Blows — the leek, he says, is good for Pistol's green wound and his bloody coxcomb",
+    "Wine and mustard",
+    "A groat's worth of ale"
+   ],
+   "answer": 1,
+   "explain": "Sauce for it is a stroke of the cudgel; the medicine is for wounds the cudgel itself is making.",
+   "quote": "it is good for your green wound and your ploody coxcomb.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What does Fluellen give Pistol when the eating is done?",
+   "choices": [
+    "A noble for his ransom money",
+    "His sword back",
+    "A letter to the King",
+    "A groat to heal his pate — or, if he refuses it, another leek from Fluellen's pocket to eat"
+   ],
+   "answer": 3,
+   "explain": "Payment and threat in one gesture: Fluellen's justice is exact, down to the coin.",
+   "quote": "Hold you, there is a groat to heal your pate.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What lesson does Gower draw for Pistol?",
+   "choices": [
+    "Never mock any man's country again",
+    "Soldiers should learn Welsh",
+    "Let a Welsh correction teach him a good English condition — he thought Fluellen could not handle an English cudgel because he could not speak English in the native garb",
+    "Bragging is no crime in an ancient"
+   ],
+   "answer": 2,
+   "explain": "Gower's moral closes the Fluellen-Pistol account opened on the night before Agincourt, when Pistol promised to knock the leek about his pate.",
+   "quote": "henceforth let a Welsh correction teach you a good English condition.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What news does Pistol report of his own affairs?",
+   "choices": [
+    "Nell Quickly has inherited a tavern",
+    "His Doll is dead in the hospital of a malady of France, and his rendezvous is quite cut off",
+    "He has been promoted to ancient",
+    "The King has given him a pension"
+   ],
+   "answer": 1,
+   "explain": "Mistress Quickly already dead, Doll dead now: the Eastcheap world is being wound up around him.",
+   "quote": "News have I, that my Doll is dead i’ the spital Of malady of France;",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What does Pistol resolve to become in England?",
+   "choices": [
+    "A bawd and a cutpurse — he will steal, and there steal; and with patches on these cudgelled scars, swear he got them in the Gallia wars",
+    "A sutler to the court",
+    "A recruiting officer",
+    "A keeper of an alehouse"
+   ],
+   "answer": 0,
+   "explain": "The counterfeit soldier's last plan is to counterfeit his wounds too — Gower's Act III portrait made flesh.",
+   "quote": "And swear I got them in the Gallia wars.",
+   "anchor": "Act V, Scene I · France. The English camp",
+   "part": 26
+  },
+  {
+   "q": "What has become of France in Burgundy's great speech for Peace?",
+   "choices": [
+    "France has grown rich on the war",
+    "The vineyards have doubled their yield",
+    "Peace, the dear nurse of arts, plenties and joyful births, has too long been chased from France, and all her husbandry lies on heaps, corrupting in its own fertility",
+    "The people have forgotten the war entirely"
+   ],
+   "answer": 2,
+   "explain": "Burgundy itemises the ruin — vine, hedges, fallows, meads — before he reaches the people grown like savages.",
+   "quote": "Her vine, the merry cheerer of the heart, Unpruned dies;",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "What has the war done to the French themselves, in Burgundy's account?",
+   "choices": [
+    "They have become too fond of dancing",
+    "Houses, selves and children have lost the sciences that should become their country, and grow like savages, as soldiers will, meditating on blood",
+    "They have all learned English",
+    "They have grown richer and prouder"
+   ],
+   "answer": 1,
+   "explain": "The speech is the play's cost-accounting of war, spoken by the man who laboured to bring the kings face to face.",
+   "quote": "But grow like savages,—as soldiers will That nothing do but meditate on blood,—",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "On what condition will Henry grant the peace Burgundy pleads for?",
+   "choices": [
+    "Burgundy must surrender his dukedom",
+    "The Dauphin must apologise in person",
+    "France must buy it with full accord to all Henry's just demands, as scheduled in the articles in Burgundy's hands",
+    "France must pay for the English fleet"
+   ],
+   "answer": 2,
+   "explain": "The rhetoric of the ruined garden is answered with a schedule: the peace lies in the French King's answer to the articles.",
+   "quote": "you must buy that peace With full accord to all our just demands;",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "How does the French King handle the articles?",
+   "choices": [
+    "He signs them on the spot",
+    "He burns them before the court",
+    "He has only glanced at them with a cursory eye, and proposes that councillors of both sides sit again with better heed to re-survey them",
+    "He rejects the first article outright"
+   ],
+   "answer": 2,
+   "explain": "The deferral is genuine statecraft, not refusal — he promises suddenly to pass his accept and peremptory answer.",
+   "quote": "To re-survey them, we will suddenly Pass our accept and peremptory answer.",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "Why does Queen Isabel go with the councillors?",
+   "choices": [
+    "She distrusts Burgundy",
+    "She wishes to see the articles herself",
+    "She is commanded by her husband",
+    "Haply a woman's voice may do some good, when articles are too nicely urged and stood on"
+   ],
+   "answer": 3,
+   "explain": "Her errand balances Henry's: she goes to soften terms while he stays to win the capital demand.",
+   "quote": "Haply a woman’s voice may do some good,",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "What is Henry's capital demand?",
+   "choices": [
+    "Katharine herself — comprised within the fore-rank of his articles",
+    "The city of Rouen",
+    "The Dauphin's dukedom",
+    "A million crowns in gold"
+   ],
+   "answer": 0,
+   "explain": "The treaty and the love-suit are the same negotiation: she is asked for in the articles before she is wooed in person.",
+   "quote": "She is our capital demand, compris’d Within the fore-rank of our articles.",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "How does Henry describe his own wooing?",
+   "choices": [
+    "He is the most eloquent lover in England",
+    "He is a plain soldier with no cunning in protestation — only downright oaths, which he never uses till urged, nor ever breaks for urging",
+    "He has written sonnets for her in French",
+    "He wooes by proxy, through Alice"
+   ],
+   "answer": 1,
+   "explain": "The plain style is itself the suit: fellows of infinite tongue reason themselves out of ladies' favours again.",
+   "quote": "only downright oaths, which I never use till urg’d, nor never break for urging.",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "What is a good heart, in Henry's figure for Katharine?",
+   "choices": [
+    "The sun and the moon — or rather the sun, not the moon — for it shines bright and never changes, but keeps his course truly",
+    "A garden that wants no pruning",
+    "A sword that never rusts",
+    "A star fixed in the north"
+   ],
+   "answer": 0,
+   "explain": "Legs fall, backs stoop, beards whiten — the catalogue of decay is answered by the one thing that keeps its course.",
+   "quote": "but a good heart, Kate, is the sun and the moon;",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "How does Henry answer Katharine's question — can she love the enemy of France?",
+   "choices": [
+    "By promising to leave France at once",
+    "By offering to give up Calais",
+    "By saying love is no subject for reason",
+    "No; but in loving him she should love the friend of France, for he loves France so well he will not part with a village of it"
+   ],
+   "answer": 3,
+   "explain": "The paradox is the treaty's logic in miniature: when France is his and he is hers, France is hers and she is his.",
+   "quote": "Is it possible dat I should love de enemy of France?",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "How does Henry describe his French before he attempts it?",
+   "choices": [
+    "It is better than his English",
+    "Alice has taught him perfectly",
+    "He learned it from the prisoners",
+    "It will hang upon his tongue like a new-married wife about her husband's neck, hardly to be shook off"
+   ],
+   "answer": 3,
+   "explain": "His broken French and her broken English meet in the middle — she tells him his French is false enough to deceive the wisest demoiselle in France.",
+   "quote": "which I am sure will hang upon my tongue like a new-married wife about her husband’s neck,",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "What custom does Katharine plead against the kiss, and how does Henry overrule it?",
+   "choices": [
+    "She says her father forbids it; he offers to ask him",
+    "It is not the fashion for the maids of France to kiss before they are married; Henry answers that nice customs curtsy to great kings, for kings are the makers of manners",
+    "She says Alice must be present; he sends Alice away",
+    "She pleads a vow; he releases her from it"
+   ],
+   "answer": 1,
+   "explain": "The kiss is statecraft again: the liberty that follows their places stops the mouth of all find-faults.",
+   "quote": "O Kate, nice customs curtsy to great kings.",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "What single article has the French King not yet subscribed?",
+   "choices": [
+    "The surrender of Harfleur",
+    "Katharine's dowry in land",
+    "The payment of the army's costs",
+    "That in grants he shall style Henry, in French, Notre très-cher fils Henri, Roi d’Angleterre, Héritier de France — Henry Plantagenet named heir of France"
+   ],
+   "answer": 3,
+   "explain": "Exeter reads the formula aloud in both languages: the marriage's price is a title — Henry is to be written into the succession of France.",
+   "quote": "shall name your Highness in this form and with this addition, in French, Notre très-cher fils Henri, Roi d’Angleterre, Héritier de France;",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "What does the French King pray for as he gives Katharine to Henry?",
+   "choices": [
+    "That Henry will never return to France in arms",
+    "That the Dauphin will forgive the insult of the balls",
+    "That from her blood issue may rise, so that the contending kingdoms may cease their hatred and plant neighbourhood and Christian-like accord in their sweet bosoms",
+    "That Burgundy will witness the marriage"
+   ],
+   "answer": 2,
+   "explain": "Queen Isabel's Amen seals it in the language of Genesis: as man and wife are one in love, so be the kingdoms one.",
+   "quote": "May cease their hatred; and this dear conjunction Plant neighbourhood and Christian-like accord",
+   "anchor": "Act V, Scene II · France. A royal palace",
+   "part": 27
+  },
+  {
+   "q": "How does the Chorus describe the author's work?",
+   "choices": [
+    "He has followed the chronicles word for word",
+    "He has shown everything in its huge and proper life",
+    "With rough and all-unable pen he has pursued the story, in little room confining mighty men, mangling by starts the full course of their glory",
+    "He has written a comedy by mistake"
+   ],
+   "answer": 2,
+   "explain": "The apology bookends the Prologue: the same small stage, the same mighty subject, now completed.",
+   "quote": "In little room confining mighty men,",
+   "anchor": "Epilogue",
+   "part": 28
+  },
+  {
+   "q": "What is Henry called in the Epilogue's summary of his life?",
+   "choices": [
+    "This star of England — small time, but in that small most greatly lived",
+    "The mirror of all Christian kings",
+    "The scourge of France",
+    "The last of the Plantagenets"
+   ],
+   "answer": 0,
+   "explain": "The superlative is measured against brevity: the reign was short, and in that shortness most greatly lived.",
+   "quote": "This star of England. Fortune made his sword,",
+   "anchor": "Epilogue",
+   "part": 28
+  },
+  {
+   "q": "What did Henry achieve and leave, by the Epilogue's account?",
+   "choices": [
+    "By his sword he achieved the world's best garden — France — and left his son imperial lord of it",
+    "He left England bankrupt",
+    "He left France to the Dauphin after all",
+    "He left his crown to his brother Bedford"
+   ],
+   "answer": 0,
+   "explain": "The garden image completes Burgundy's: the best garden of the world, won by the sword, is now an inheritance.",
+   "quote": "And of it left his son imperial lord.",
+   "anchor": "Epilogue",
+   "part": 28
+  },
+  {
+   "q": "Who succeeded Henry, and in what state?",
+   "choices": [
+    "His brother Gloucester, as regent for life",
+    "The Dauphin, by the treaty's failure",
+    "Henry the Sixth, in infant bands crowned King of France and England",
+    "Katharine, as queen regnant"
+   ],
+   "answer": 2,
+   "explain": "An infant in bands holding two crowns: the Epilogue's whole tragedy is in the management that follows.",
+   "quote": "Henry the Sixth, in infant bands crown’d King Of France and England, did this king succeed;",
+   "anchor": "Epilogue",
+   "part": 28
+  },
+  {
+   "q": "What did the many managers of Henry the Sixth's state do?",
+   "choices": [
+    "They held France for fifty years",
+    "They lost France and made his England bleed — which the stage has often shown",
+    "They won Scotland for the crown",
+    "They kept the peace Henry made"
+   ],
+   "answer": 1,
+   "explain": "The audience is sent out with the sequel's shadow: this acceptance is asked for the sake of plays already seen.",
+   "quote": "That they lost France and made his England bleed:",
+   "anchor": "Epilogue",
+   "part": 28
+  }
+ ]
+}
