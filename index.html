@@ -1342,7 +1342,7 @@ function openMotto(){S.motto=S.motto||{};const qs=(S.notes||[]).filter(n=>n.quot
     el("div",{class:"qfoot"},el("button",{class:"btn",text:"Clear",onclick:()=>{S.motto={};save();renderMotto();closeModal()}}),el("button",{class:"btn primary",text:"Use my words",onclick:()=>{const t=own.value.trim();if(!t)return;S.motto={t:t.slice(0,200)};save();renderMotto();closeModal();toast("Motto chosen ✦")}})),rot))}
 $("#pMotto").addEventListener("click",openMotto);
 /* ===== scholar's notes: short study guides written by the team's scholars (books/guides/<id>.json) ===== */
-const GUIDES=["republic","prince","boethius","meditations","apology","iliad","frankenstein","beowulf"];
+const GUIDES=["republic","prince","boethius","meditations","apology","iliad","frankenstein","beowulf","odyssey","hamlet"];
 async function openGuide(){if(!BOOK)return;let g;try{g=await (await fetch("books/guides/"+BOOK.id+".json")).json()}catch{toast("The notes are on a shelf we can't reach right now.");return}
   const d=el("div",{class:"guide"});const H=t=>el("h3",{text:t});
   d.append(H("Who and when"),el("p",{text:g.who}),H("Background"),el("p",{text:g.background}),H("Key ideas"));
