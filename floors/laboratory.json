@@ -46,6 +46,24 @@
    "equiv": "Like a geology minor plus a gemmology diploma"
   }
  ],
+ "courses": [
+  {
+   "id": "L1",
+   "name": "Minerals and Crystals: The Bench Course"
+  },
+  {
+   "id": "L2",
+   "name": "Rocks and the Rock Cycle"
+  },
+  {
+   "id": "L3",
+   "name": "Earth Processes and the Face of the Land"
+  },
+  {
+   "id": "L4",
+   "name": "Deep Time, Fossils, and Gems"
+  }
+ ],
  "stations": [
   {
    "type": "identify",
@@ -171,7 +189,8 @@
       ],
       "ok": 1,
       "why": "Granite is a mixture of minerals: quartz, feldspar and mica."
-     }
+     },
+     "course": "L1"
     },
     {
      "id": "mohs",
@@ -200,7 +219,8 @@
       ],
       "ok": 1,
       "why": "Harder than glass (about 5.5) but softer than quartz (7)."
-     }
+     },
+     "course": "L1"
     },
     {
      "id": "streak",
@@ -229,7 +249,8 @@
       ],
       "ok": 1,
       "why": "Fool's gold: pyrite's streak is greenish-black."
-     }
+     },
+     "course": "L1"
     },
     {
      "id": "crystals",
@@ -258,7 +279,8 @@
       ],
       "ok": 0,
       "why": "Mica has one perfect cleavage, so it peels like pages."
-     }
+     },
+     "course": "L1"
     },
     {
      "id": "rocks",
@@ -287,7 +309,8 @@
       ],
       "ok": 1,
       "why": "Limestone is sedimentary, often built from shells and skeletons."
-     }
+     },
+     "course": "L2"
     },
     {
      "id": "deeptime",
@@ -323,7 +346,8 @@
       "age"
      ],
      "confidence": 93,
-     "confWhy": "Radiometric dating agrees across many methods; the clock times are rounded"
+     "confWhy": "Radiometric dating agrees across many methods; the clock times are rounded",
+     "course": "L4"
     },
     {
      "id": "gems",
@@ -352,7 +376,8 @@
       ],
       "ok": 1,
       "why": "Corundum: red from chromium is ruby; other colours are sapphire."
-     }
+     },
+     "course": "L4"
     }
    ],
    "sources": [
@@ -378,7 +403,8 @@
      ],
      "ok": 0,
      "why": "Talc is 1; you can scratch it with a fingernail.",
-     "topic": "Hardness"
+     "topic": "Hardness",
+     "course": "L1"
     },
     {
      "q": "What is the hardest natural mineral?",
@@ -390,7 +416,8 @@
      ],
      "ok": 2,
      "why": "Diamond is 10.",
-     "topic": "Hardness"
+     "topic": "Hardness",
+     "course": "L1"
     },
     {
      "q": "About how hard is a fingernail on the Mohs scale?",
@@ -402,7 +429,8 @@
      ],
      "ok": 1,
      "why": "About 2.5: it scratches talc and gypsum.",
-     "topic": "Hardness"
+     "topic": "Hardness",
+     "course": "L1"
     },
     {
      "q": "Which mineral fizzes in weak acid?",
@@ -414,7 +442,8 @@
      ],
      "ok": 1,
      "why": "Calcite is calcium carbonate; acid releases carbon dioxide bubbles.",
-     "topic": "Tests"
+     "topic": "Tests",
+     "course": "L1"
     },
     {
      "q": "Which mineral is strongly magnetic?",
@@ -426,7 +455,8 @@
      ],
      "ok": 0,
      "why": "Magnetite pulls a magnet and can even be a natural magnet, lodestone.",
-     "topic": "Tests"
+     "topic": "Tests",
+     "course": "L1"
     },
     {
      "q": "What is the streak of hematite?",
@@ -438,7 +468,8 @@
      ],
      "ok": 1,
      "why": "Reddish-brown, even when the lump looks silver or black.",
-     "topic": "Streak"
+     "topic": "Streak",
+     "course": "L1"
     },
     {
      "q": "What is fool's gold?",
@@ -450,7 +481,8 @@
      ],
      "ok": 0,
      "why": "Pyrite: brassy yellow, but harder than gold and with a greenish-black streak.",
-     "topic": "Minerals"
+     "topic": "Minerals",
+     "course": "L1"
     },
     {
      "q": "Which mineral tastes salty?",
@@ -462,7 +494,8 @@
      ],
      "ok": 0,
      "why": "Halite is rock salt. (In a real lab, don't lick unknown specimens!)",
-     "topic": "Minerals"
+     "topic": "Minerals",
+     "course": "L1"
     },
     {
      "q": "Which mineral is most common in beach sand?",
@@ -474,7 +507,8 @@
      ],
      "ok": 0,
      "why": "Quartz is hard and doesn't dissolve, so it survives as sand.",
-     "topic": "Minerals"
+     "topic": "Minerals",
+     "course": "L1"
     },
     {
      "q": "Very heavy, silver-grey cubes are probably…",
@@ -486,7 +520,8 @@
      ],
      "ok": 0,
      "why": "Galena, lead ore, is dense and breaks into cubes.",
-     "topic": "Minerals"
+     "topic": "Minerals",
+     "course": "L1"
     },
     {
      "q": "What is the gem form of olivine called?",
@@ -498,7 +533,8 @@
      ],
      "ok": 0,
      "why": "Peridot, a green gem.",
-     "topic": "Gems"
+     "topic": "Gems",
+     "course": "L4"
     },
     {
      "q": "Emerald is a green variety of which mineral?",
@@ -510,7 +546,8 @@
      ],
      "ok": 0,
      "why": "Beryl; blue beryl is aquamarine.",
-     "topic": "Gems"
+     "topic": "Gems",
+     "course": "L4"
     },
     {
      "q": "Amethyst is a purple variety of…",
@@ -522,7 +559,8 @@
      ],
      "ok": 0,
      "why": "Quartz, coloured by iron and natural radiation.",
-     "topic": "Gems"
+     "topic": "Gems",
+     "course": "L4"
     },
     {
      "q": "Which rock forms from cooled lava so fast that no crystals grow?",
@@ -534,7 +572,8 @@
      ],
      "ok": 0,
      "why": "Obsidian is natural volcanic glass.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     },
     {
      "q": "Marble is made when heat and pressure change…",
@@ -546,7 +585,8 @@
      ],
      "ok": 0,
      "why": "Marble is metamorphosed limestone.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     },
     {
      "q": "Slate forms from which rock?",
@@ -558,7 +598,8 @@
      ],
      "ok": 0,
      "why": "Shale, a mudstone, becomes slate under pressure.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     },
     {
      "q": "Which family does sandstone belong to?",
@@ -570,7 +611,8 @@
      ],
      "ok": 1,
      "why": "It is cemented sand grains.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     },
     {
      "q": "Granite has big crystals because it…",
@@ -582,7 +624,8 @@
      ],
      "ok": 0,
      "why": "Slow cooling gives crystals time to grow.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     },
     {
      "q": "Which rock can float on water?",
@@ -594,7 +637,8 @@
      ],
      "ok": 0,
      "why": "Pumice is a volcanic froth full of gas bubbles.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     },
     {
      "q": "How old is Earth?",
@@ -610,7 +654,8 @@
      "sources": [
       "age",
       "earle"
-     ]
+     ],
+     "course": "L4"
     },
     {
      "q": "In undisturbed layers of rock, which layer is usually oldest?",
@@ -622,7 +667,8 @@
      ],
      "ok": 1,
      "why": "Layers pile up over time, so the bottom ones came first.",
-     "topic": "Deep time"
+     "topic": "Deep time",
+     "course": "L4"
     },
     {
      "q": "The streak plate is made of…",
@@ -634,7 +680,8 @@
      ],
      "ok": 0,
      "why": "Rough white porcelain, about 6.5 to 7 hard.",
-     "topic": "Streak"
+     "topic": "Streak",
+     "course": "L1"
     },
     {
      "q": "Which mineral breaks into perfect slanted boxes (rhombs)?",
@@ -646,7 +693,8 @@
      ],
      "ok": 0,
      "why": "Calcite has three cleavage directions that aren't at right angles.",
-     "topic": "Cleavage"
+     "topic": "Cleavage",
+     "course": "L1"
     },
     {
      "q": "What does 'conchoidal fracture' look like?",
@@ -658,7 +706,8 @@
      ],
      "ok": 0,
      "why": "Like broken glass; quartz and obsidian break this way.",
-     "topic": "Cleavage"
+     "topic": "Cleavage",
+     "course": "L1"
     },
     {
      "q": "Fluorite gave its name to which glowing effect?",
@@ -670,7 +719,8 @@
      ],
      "ok": 0,
      "why": "Many fluorites glow under ultraviolet light.",
-     "topic": "Minerals"
+     "topic": "Minerals",
+     "course": "L1"
     },
     {
      "q": "Ruby gets its red colour from a little…",
@@ -682,7 +732,8 @@
      ],
      "ok": 0,
      "why": "Chromium in corundum.",
-     "topic": "Gems"
+     "topic": "Gems",
+     "course": "L4"
     },
     {
      "q": "Diamond and graphite (pencil lead) are both made of…",
@@ -694,7 +745,8 @@
      ],
      "ok": 0,
      "why": "Same element, different atomic stacking: one is the hardest mineral, the other one of the softest.",
-     "topic": "Minerals"
+     "topic": "Minerals",
+     "course": "L1"
     },
     {
      "q": "What is a geode?",
@@ -706,7 +758,8 @@
      ],
      "ok": 0,
      "why": "Crystals grow inward from the walls of a hollow space.",
-     "topic": "Rocks"
+     "topic": "Rocks",
+     "course": "L2"
     }
    ],
    "sources": [
@@ -775,95 +828,9 @@
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
-  },
-  {
-   "name": "Calcite",
-   "color": "#f2e6c8",
-   "props": {
-    "hardness": "3: a copper coin scratches it",
-    "streak": "White",
-    "lustre": "Glassy to pearly",
-    "special": "Fizzes in weak acid; breaks into slanted boxes; clear pieces show a double image",
-    "gem": "Too soft for jewellery"
-   },
-   "note": "Calcium carbonate, the stuff of limestone, marble and seashells.",
-   "sources": [
-    "earle",
-    {
-     "title": "Wikipedia: Calcite",
-     "url": "https://en.wikipedia.org/wiki/Calcite",
-     "kind": "encyclopedia",
-     "licence": "CC BY-SA"
-    },
-    "mohs"
-   ]
-  },
-  {
-   "name": "Fluorite",
-   "color": "#b98cf0",
-   "props": {
-    "hardness": "4: a steel knife scratches it easily",
-    "streak": "White",
-    "lustre": "Glassy",
-    "special": "Many specimens glow under ultraviolet light; splits into eight-sided shapes",
-    "gem": "Collectors' gem, rather soft"
-   },
-   "note": "Fluorescence was named after it.",
-   "sources": [
-    "earle",
-    {
-     "title": "Wikipedia: Fluorite",
-     "url": "https://en.wikipedia.org/wiki/Fluorite",
-     "kind": "encyclopedia",
-     "licence": "CC BY-SA"
-    },
-    "mohs"
-   ]
-  },
-  {
-   "name": "Halite",
-   "color": "#f4f4f4",
-   "props": {
-    "hardness": "2.5: about a fingernail",
-    "streak": "White",
-    "lustre": "Glassy",
-    "special": "Tastes salty; dissolves in water; breaks into cubes",
-    "gem": "No"
-   },
-   "note": "Rock salt, left behind when salty water dries up.",
-   "sources": [
-    "earle",
-    {
-     "title": "Wikipedia: Halite",
-     "url": "https://en.wikipedia.org/wiki/Halite",
-     "kind": "encyclopedia",
-     "licence": "CC BY-SA"
-    },
-    "mohs"
-   ]
-  },
-  {
-   "name": "Gypsum",
-   "color": "#efe7d8",
-   "props": {
-    "hardness": "2: a fingernail scratches it",
-    "streak": "White",
-    "lustre": "Glassy to pearly",
-    "special": "Clear blades bend slightly before they break",
-    "gem": "Alabaster is carved, not cut as a gem"
-   },
-   "note": "Used to make plaster and drywall; the giant crystals of Mexico's Naica cave are gypsum.",
-   "sources": [
-    "earle",
-    {
-     "title": "Wikipedia: Gypsum",
-     "url": "https://en.wikipedia.org/wiki/Gypsum",
-     "kind": "encyclopedia",
-     "licence": "CC BY-SA"
-    },
-    "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by hardness"
   },
   {
    "name": "Talc",
@@ -885,95 +852,57 @@
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by hardness"
   },
   {
-   "name": "Pyrite",
-   "color": "#e8b04a",
+   "name": "Gypsum",
+   "color": "#efe7d8",
    "props": {
-    "hardness": "6 to 6.5: scratches glass",
-    "streak": "Greenish-black",
-    "lustre": "Metallic",
-    "special": "Often grows perfect cubes",
-    "gem": "Sold as marcasite jewellery"
+    "hardness": "2: a fingernail scratches it",
+    "streak": "White",
+    "lustre": "Glassy to pearly",
+    "special": "Clear blades bend slightly before they break",
+    "gem": "Alabaster is carved, not cut as a gem"
    },
-   "note": "Fool's gold. Real gold is soft and leaves a gold-yellow streak.",
+   "note": "Used to make plaster and drywall; the giant crystals of Mexico's Naica cave are gypsum.",
    "sources": [
     "earle",
     {
-     "title": "Wikipedia: Pyrite",
-     "url": "https://en.wikipedia.org/wiki/Pyrite",
+     "title": "Wikipedia: Gypsum",
+     "url": "https://en.wikipedia.org/wiki/Gypsum",
      "kind": "encyclopedia",
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by hardness"
   },
   {
-   "name": "Magnetite",
-   "color": "#2e2e33",
+   "name": "Fluorite",
+   "color": "#b98cf0",
    "props": {
-    "hardness": "5.5 to 6.5",
-    "streak": "Black",
-    "lustre": "Metallic",
-    "special": "Strongly magnetic: pulls a magnet and moves a compass",
-    "gem": "No"
+    "hardness": "4: a steel knife scratches it easily",
+    "streak": "White",
+    "lustre": "Glassy",
+    "special": "Many specimens glow under ultraviolet light; splits into eight-sided shapes",
+    "gem": "Collectors' gem, rather soft"
    },
-   "note": "Natural magnets of magnetite, called lodestones, made the first compasses.",
+   "note": "Fluorescence was named after it.",
    "sources": [
     "earle",
     {
-     "title": "Wikipedia: Magnetite",
-     "url": "https://en.wikipedia.org/wiki/Magnetite",
+     "title": "Wikipedia: Fluorite",
+     "url": "https://en.wikipedia.org/wiki/Fluorite",
      "kind": "encyclopedia",
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
-  },
-  {
-   "name": "Hematite",
-   "color": "#6b6e78",
-   "props": {
-    "hardness": "5 to 6.5",
-    "streak": "Reddish-brown",
-    "lustre": "Metallic to earthy",
-    "special": "Heavy for its size; the red streak never changes",
-    "gem": "Polished as beads"
-   },
-   "note": "The main ore of iron, and the reason Mars is red.",
-   "sources": [
-    "earle",
-    {
-     "title": "Wikipedia: Hematite",
-     "url": "https://en.wikipedia.org/wiki/Hematite",
-     "kind": "encyclopedia",
-     "licence": "CC BY-SA"
-    },
-    "mohs"
-   ]
-  },
-  {
-   "name": "Galena",
-   "color": "#9a9ca6",
-   "props": {
-    "hardness": "2.5: about a fingernail",
-    "streak": "Lead-grey",
-    "lustre": "Metallic",
-    "special": "Very heavy; breaks into perfect cubes",
-    "gem": "No"
-   },
-   "note": "The main ore of lead. Wash your hands after handling it.",
-   "sources": [
-    "earle",
-    {
-     "title": "Wikipedia: Galena",
-     "url": "https://en.wikipedia.org/wiki/Galena",
-     "kind": "encyclopedia",
-     "licence": "CC BY-SA"
-    },
-    "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by hardness"
   },
   {
    "name": "Orthoclase",
@@ -995,7 +924,9 @@
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by hardness"
   },
   {
    "name": "Corundum",
@@ -1017,7 +948,81 @@
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by hardness"
+  },
+  {
+   "name": "Hematite",
+   "color": "#6b6e78",
+   "props": {
+    "hardness": "5 to 6.5",
+    "streak": "Reddish-brown",
+    "lustre": "Metallic to earthy",
+    "special": "Heavy for its size; the red streak never changes",
+    "gem": "Polished as beads"
+   },
+   "note": "The main ore of iron, and the reason Mars is red.",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Hematite",
+     "url": "https://en.wikipedia.org/wiki/Hematite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    "mohs"
+   ],
+   "course": "L1",
+   "group": "Settled by streak"
+  },
+  {
+   "name": "Pyrite",
+   "color": "#e8b04a",
+   "props": {
+    "hardness": "6 to 6.5: scratches glass",
+    "streak": "Greenish-black",
+    "lustre": "Metallic",
+    "special": "Often grows perfect cubes",
+    "gem": "Sold as marcasite jewellery"
+   },
+   "note": "Fool's gold. Real gold is soft and leaves a gold-yellow streak.",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Pyrite",
+     "url": "https://en.wikipedia.org/wiki/Pyrite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    "mohs"
+   ],
+   "course": "L1",
+   "group": "Settled by streak"
+  },
+  {
+   "name": "Galena",
+   "color": "#9a9ca6",
+   "props": {
+    "hardness": "2.5: about a fingernail",
+    "streak": "Lead-grey",
+    "lustre": "Metallic",
+    "special": "Very heavy; breaks into perfect cubes",
+    "gem": "No"
+   },
+   "note": "The main ore of lead. Wash your hands after handling it.",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Galena",
+     "url": "https://en.wikipedia.org/wiki/Galena",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    "mohs"
+   ],
+   "course": "L1",
+   "group": "Settled by streak"
   },
   {
    "name": "Muscovite",
@@ -1039,7 +1044,9 @@
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by lustre and look"
   },
   {
    "name": "Olivine",
@@ -1061,7 +1068,81 @@
      "licence": "CC BY-SA"
     },
     "mohs"
-   ]
+   ],
+   "course": "L1",
+   "group": "Settled by lustre and look"
+  },
+  {
+   "name": "Calcite",
+   "color": "#f2e6c8",
+   "props": {
+    "hardness": "3: a copper coin scratches it",
+    "streak": "White",
+    "lustre": "Glassy to pearly",
+    "special": "Fizzes in weak acid; breaks into slanted boxes; clear pieces show a double image",
+    "gem": "Too soft for jewellery"
+   },
+   "note": "Calcium carbonate, the stuff of limestone, marble and seashells.",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Calcite",
+     "url": "https://en.wikipedia.org/wiki/Calcite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    "mohs"
+   ],
+   "course": "L1",
+   "group": "Settled by a special test"
+  },
+  {
+   "name": "Magnetite",
+   "color": "#2e2e33",
+   "props": {
+    "hardness": "5.5 to 6.5",
+    "streak": "Black",
+    "lustre": "Metallic",
+    "special": "Strongly magnetic: pulls a magnet and moves a compass",
+    "gem": "No"
+   },
+   "note": "Natural magnets of magnetite, called lodestones, made the first compasses.",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Magnetite",
+     "url": "https://en.wikipedia.org/wiki/Magnetite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    "mohs"
+   ],
+   "course": "L1",
+   "group": "Settled by a special test"
+  },
+  {
+   "name": "Halite",
+   "color": "#f4f4f4",
+   "props": {
+    "hardness": "2.5: about a fingernail",
+    "streak": "White",
+    "lustre": "Glassy",
+    "special": "Tastes salty; dissolves in water; breaks into cubes",
+    "gem": "No"
+   },
+   "note": "Rock salt, left behind when salty water dries up.",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Halite",
+     "url": "https://en.wikipedia.org/wiki/Halite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    "mohs"
+   ],
+   "course": "L1",
+   "group": "Settled by a special test"
   }
  ],
  "links": [
