@@ -165,6 +165,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .tw-bub>div:last-child::before{content:"";position:absolute;left:-7px;top:14px;border:7px solid transparent;border-left:0;border-right-color:#fff8e8}.tw-bub b{color:#7a1f2b}.tw-bub ol{margin:6px 0 0;padding-left:22px}
 .tw-step{font-family:Cinzel,serif;font-size:14px;color:var(--t-ac);margin:14px 0 4px}
 .tw-crs{margin-top:14px}.tw-crs h3{display:flex;gap:8px;align-items:baseline}.tw-crs h3 small{margin-left:auto;font:13px/1.2 "EB Garamond",serif;color:var(--t-card-dim,var(--t-dim))}.tw-grp{font-size:14px;color:var(--t-card-dim,var(--t-dim));margin:8px 0 4px;font-style:italic}
+.tw-xtal{margin:10px 0 4px;background:#16100d;border-radius:6px;padding:6px 6px 10px;color:#f1e4cc}.tw-xtal svg{display:block;width:100%;height:auto}.tw-xtal figcaption{font-size:15px;line-height:1.4;padding:0 6px;color:#e6d6b8}.tw-xtal b{color:#f5d76e}
 .tw-fact{margin-top:8px;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
 .tw-fact summary{cursor:pointer;min-height:32px;padding:4px 0}
 .tw-fact b{color:var(--t-card-ink)}.tw-fact ul{margin:4px 0;padding-left:20px}.tw-fact a{color:var(--t-ac)}.tw-fact p{margin:4px 0}
@@ -290,6 +291,72 @@ function fact(...chain){
   return `<details class="tw-fact"><summary>${conf!=null?`<span class="tw-conf"><i style="width:${conf}%"></i></span>How sure is science? <b>${conf}%</b>, ${lab}`:"Where this comes from"}${list.length?` · ${list.length} source${list.length>1?"s":""}`:""}</summary>${why?`<p>${esc(why)}</p>`:""}${list.length?`<ul>${list.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`:esc(x.title)}${x.kind?` <span class="sm">(${esc(x.kind)}${x.licence?", "+esc(x.licence):""})</span>`:""}</li>`).join("")}</ul>`:""}</details>`;
 }
 
+/* ---------- crystal diagrams ----------
+   A mineral may carry "diagram": {shape, deco, labels:[[text,[x,y,z]]], system, habit, cleavage}.
+   Shapes are point clouds; the solid is their convex hull, drawn from a fixed viewpoint, lit from the upper left.
+   Anchors are in the shape's own coordinates (y is up, each shape fits in about -1..1). */
+const SHAPES=(()=>{
+  const ring=(n,r,y,o=0)=>Array.from({length:n},(_,i)=>{const a=(i/n+o)*Math.PI*2;return [r*Math.cos(a),y,r*Math.sin(a)]});
+  const box=(a,b,c,f=p=>p)=>[-1,1].flatMap(x=>[-1,1].flatMap(y=>[-1,1].map(z=>f([x*a,y*b,z*c]))));
+  const d=1/Math.sqrt(3);
+  return {
+    cube:()=>box(.6,.6,.6),
+    octahedron:()=>[[.85,0,0],[-.85,0,0],[0,.85,0],[0,-.85,0],[0,0,.85],[0,0,-.85]],
+    rhombohedron:()=>box(.55,.55,.55,p=>{const k=(p[0]+p[1]+p[2])*d*.45;return [p[0]-k*d,p[1]-k*d,p[2]-k*d]}).map(([x,y,z])=>{const c=Math.cos(.6),s=Math.sin(.6);return [x*c-z*s,y,x*s+z*c]}),
+    quartz:()=>[...ring(6,.42,-.85,1/12),...ring(6,.42,.3,1/12),[0,.95,0]],
+    barrel:()=>[...ring(6,.28,-.95,1/12),...ring(6,.5,-.45,1/12),...ring(6,.5,.45,1/12),...ring(6,.28,.95,1/12)],
+    plate:()=>[...ring(6,.85,-.13,1/12),...ring(6,.85,.13,1/12)],
+    book:()=>[...ring(6,.75,-.3,1/12),...ring(6,.75,.3,1/12)],
+    blade:()=>box(.32,.85,.1,([x,y,z])=>[x+.28*y,y,z]),
+    prism:()=>box(.42,.62,.32,([x,y,z])=>[x,y+(y>0?.22*x:0),z]),
+    wedge:()=>[...box(.34,.45,.42),[0,.78,.28],[0,.78,-.28],[0,-.78,.28],[0,-.78,-.28]]
+  };
+})();
+function hull(P){
+  const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],cr=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dt=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  const C=P.reduce((s,p)=>[s[0]+p[0]/P.length,s[1]+p[1]/P.length,s[2]+p[2]/P.length],[0,0,0]),F=[];
+  for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++)for(let k=j+1;k<P.length;k++){
+    let n=cr(sub(P[j],P[i]),sub(P[k],P[i]));const L=Math.hypot(...n);if(L<1e-6)continue;n=n.map(v=>v/L);let o=dt(n,P[i]);
+    if(dt(n,C)>o){n=n.map(v=>-v);o=-o}
+    if(P.some(p=>dt(n,p)>o+1e-6))continue;
+    if(F.some(f=>dt(f.n,n)>1-1e-6&&Math.abs(f.o-o)<1e-6))continue;
+    const on=P.filter(p=>Math.abs(dt(n,p)-o)<1e-6),c=on.reduce((s,p)=>[s[0]+p[0]/on.length,s[1]+p[1]/on.length,s[2]+p[2]/on.length],[0,0,0]);
+    const u=sub(on[0],c),v=cr(n,u);on.sort((a,b)=>Math.atan2(dt(sub(a,c),v),dt(sub(a,c),u))-Math.atan2(dt(sub(b,c),v),dt(sub(b,c),u)));
+    F.push({n,o,pts:on,c})}
+  return F;
+}
+function crystalSVG(dg,color){
+  const S=SHAPES[dg.shape];if(!S)return "";const P=S(),F=hull(P);
+  const ay=-.55,ax=.38,cy=Math.cos(ay),sy=Math.sin(ay),cx=Math.cos(ax),sx=Math.sin(ax);
+  const rot=([x,y,z])=>{const x1=x*cy+z*sy,z1=-x*sy+z*cy;return [x1,y*cx-z1*sx,y*sx+z1*cx]};
+  const W=340,H=220,K=86,ox=170,oy=110,pr=p=>{const r=rot(p);return [ox+r[0]*K,oy-r[1]*K]};
+  const hex=color&&/^#[0-9a-f]{6}$/i.test(color)?color:"#c8c0b0",rgb=[1,3,5].map(i=>Math.max(78,parseInt(hex.slice(i,i+2),16)));
+  const shade=t=>"rgb("+rgb.map(v=>Math.round(t<1?v*t:v+(255-v)*(t-1))).join(",")+")";
+  const Lt=[-.45,.75,.5],ln=Math.hypot(...Lt);let o="";
+  const vis=F.filter(f=>rot(f.n)[2]>1e-3);
+  vis.forEach(f=>{const n=rot(f.n),b=Math.max(0,(n[0]*Lt[0]+n[1]*Lt[1]+n[2]*Lt[2])/ln);
+    o+=`<polygon points="${f.pts.map(p=>pr(p).map(v=>v.toFixed(1)).join(",")).join(" ")}" fill="${shade(.55+b*.6)}" stroke="#2a1c16" stroke-width="1.4" stroke-linejoin="round"/>`;
+    /* surface lines: growth striations or the edges of thin sheets */
+    const lines=(k,m)=>{const vs=f.pts.map(p=>p[k]),lo=Math.min(...vs),hi=Math.max(...vs);for(let i=1;i<m;i++){const lv=lo+(hi-lo)*i/m,seg=[];
+      f.pts.forEach((p,j)=>{const q=f.pts[(j+1)%f.pts.length];if((p[k]-lv)*(q[k]-lv)<0){const t=(lv-p[k])/(q[k]-p[k]);seg.push(p.map((v,e)=>v+(q[e]-v)*t))}});
+      if(seg.length===2){const[a,c]=seg.map(pr);o+=`<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${c[0].toFixed(1)}" y2="${c[1].toFixed(1)}" stroke="#2a1c16" stroke-width=".7" opacity=".45"/>`}}};
+    const ax3=f.n.map(Math.abs),big=ax3.indexOf(Math.max(...ax3));
+    if(dg.deco==="striped-cube")lines([2,0,1][big],6);
+    if((dg.deco==="side-lines"||dg.deco==="sheets")&&Math.abs(f.n[1])<.2)lines(1,dg.deco==="sheets"?9:7);
+  });
+  /* labels in two columns with leader lines */
+  const FF=vis.slice().sort((a,b)=>rot(b.n)[2]-rot(a.n)[2]);
+  const L=(dg.labels||[]).map(([t,a])=>{const p=pr(typeof a==="string"?(a[0]==="f"?FF[+a.slice(2)].c:P[+a.slice(2)]):a);
+    const words=t.split(" "),rows=[""];words.forEach(w=>{if((rows[rows.length-1]+" "+w).trim().length>14&&rows[rows.length-1])rows.push(w);else rows[rows.length-1]=(rows[rows.length-1]+" "+w).trim()});
+    return {t,p,rows,h:rows.length*14,left:p[0]<ox}});
+  ["left","right"].forEach(side=>{const g=L.filter(l=>(side==="left")===l.left).sort((a,b)=>a.p[1]-b.p[1]);let last=4;
+    g.forEach(l=>{l.y=Math.max(l.p[1]-l.h/2,last+8);last=l.y+l.h});const over=last-(H-4);if(over>0)g.forEach(l=>l.y-=over);
+    g.forEach(l=>{const tx=l.left?4:W-4,ex=l.left?96:W-96,my=l.y+l.h/2-4;
+      o+=`<path d="M${ex} ${my.toFixed(1)} L${l.p[0].toFixed(1)} ${l.p[1].toFixed(1)}" stroke="#f5d76e" stroke-width="1.1" fill="none"/><circle cx="${l.p[0].toFixed(1)}" cy="${l.p[1].toFixed(1)}" r="3" fill="#f5d76e" stroke="#2a1c16" stroke-width=".8"/>`+
+        `<text y="${(l.y+10).toFixed(1)}" text-anchor="${l.left?"start":"end"}" font-size="13" fill="currentColor" font-family="EB Garamond,Georgia,serif">${l.rows.map((r,i)=>`<tspan x="${tx}" dy="${i?14:0}">${esc(r)}</tspan>`).join("")}</text>`})});
+  return `<figure class="tw-xtal"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((dg.habit||"Crystal")+" diagram")}">${o}</svg><figcaption>${dg.habit?`<b>${esc(dg.habit)}</b>`:""}${dg.system?` · ${esc(dg.system)} crystal system`:""}${dg.cleavage?`<br>Cleavage: ${esc(dg.cleavage)}`:""}</figcaption></figure>`;
+}
+
 /* ---------- station kinds (reusable by any floor) ---------- */
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function ask(box,q,opts,ans,why,onDone,fx){
@@ -332,14 +399,14 @@ const KINDS={
       $("#twTests").querySelectorAll(".tw-opt").forEach(t=>t.onclick=()=>{const k=t.dataset.k;if(ran.has(k))return;ran.add(k);t.classList.add("on");
         $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(s.tests.find(x=>x.key===k).label)}.</b> ${esc(item.props[k]||"No result.")}</div>`);
         if(ran.size===s.tests.length){const ok=guess===item.name;$("#twM").textContent=(ok?`Your guess was right: ${item.name}. `:`It's ${item.name}, not ${guess}. `)+(item.note||"");
-          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",fact(item,s));
+          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",(item.diagram?crystalSVG(item.diagram,item.color):"")+fact(item,s));
           $("#twM").insertAdjacentHTML("afterend",`<button class="tw-opt" id="twNext" style="margin-top:8px">Next ${esc(s.noun||"specimen")}</button>`);$("#twNext").onclick=()=>KINDS.identify(w,s)}})});
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
   cabinet(w,s){
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`,null,"tw-chips")}<div id="twCab"></div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{w.querySelectorAll(".tw-opt").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
-      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
+      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3>${x.diagram?crystalSVG(x.diagram,x.color)+fact(x.diagram,x,s):""}<dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
   },
   /* the scientist's loop: hypothesis, readings before the clock runs out, verdict */
   mission(w,s){
