@@ -87,7 +87,7 @@ function sceneHTML(id){seed=id.length*97+3;const th=DATA[id].theme;
   return `<div class="tw-scene"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(SCENES[id]||(()=>genericScene(th)))()}</svg><span class="tw-sch">${L.scholarSVG(p)}</span><span class="tw-fam">${L.famSVG(f.kind)}</span></div>`}
 
 /* ---------- styles ---------- */
-document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Silkscreen&display=swap"><style>
+document.head.insertAdjacentHTML("beforeend",`<style>
 #tower{position:fixed;inset:0;z-index:30;overflow-y:auto;overscroll-behavior:contain;background:var(--t-bg);color:var(--t-ink);font:17px/1.5 "EB Garamond",Georgia,serif;transition:background .4s;
   --t-bg:#16100d;--t-panel:#241914;--t-ink:#f1e4cc;--t-dim:#b8a68a;--t-ac:#e0b14a;--t-ac2:#7a1f2b;--t-glow:#f2b544;--t-line:#d9a441;--t-card-ink:var(--t-ink);--t-head:"Cinzel",serif}
 #tower[hidden]{display:none}
@@ -144,9 +144,9 @@ document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https
 .tw-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.tw-chips .tw-opt{padding:8px 12px}
 .tw-chips .tw-opt.on{box-shadow:0 0 0 2px var(--t-ac) inset}
 .tw-msg{min-height:1.4em;color:var(--t-ac);font-weight:600;margin-top:8px}
-.tw-lbl{font-family:Silkscreen,monospace;font-size:13px;color:var(--t-ac);margin:6px 0 2px}
+.tw-lbl{font-family:Cinzel,serif;font-size:13px;letter-spacing:.04em;color:var(--t-ac);margin:6px 0 2px}
 .tw-log{border-left:4px solid var(--t-ac);padding:6px 10px;margin-top:8px;font-size:16px;background:#00000014}
-.tw-timer{display:flex;align-items:center;gap:10px;margin-top:12px;font-family:Silkscreen,monospace;font-size:13px}.tw-timer b{font-family:"Pixelify Sans";font-size:22px;color:var(--t-ac)}.tw-timer .bar{flex:1;margin:0!important}
+.tw-timer{display:flex;align-items:center;gap:10px;margin-top:12px;font-family:Cinzel,serif;font-size:13px}.tw-timer b{font-family:Cinzel,serif;font-size:20px;color:var(--t-ac)}.tw-timer .bar{flex:1;margin:0!important}
 .tw-lad{display:grid;gap:10px;margin-top:6px}
 .tw-lad>div{display:grid;grid-template-columns:22px 1fr auto;gap:4px 10px;align-items:start}
 .tw-lad em{width:16px;height:16px;margin:4px 3px;border:2px solid var(--t-ac);transform:rotate(45deg);display:block}
@@ -159,6 +159,12 @@ document.head.insertAdjacentHTML("beforeend",`<link rel="stylesheet" href="https
 @keyframes twf{50%{opacity:.7}}.tw-flick{animation:twf 2.4s infinite alternate}
 @media(prefers-reduced-motion:reduce){.tw-flick{animation:none}}
 .hbtn#btnTower svg{width:16px;height:16px}
+.tw-ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.tw-ctl .tw-btn{font-size:13px;padding:6px 10px}
+.tw-stairs{display:flex;flex-direction:column;gap:8px;align-items:center;margin-top:20px}.tw-stairs .tw-btn{min-width:min(100%,300px)}
+.tw-bub{display:flex;gap:10px;align-items:flex-start;margin:10px 0}.tw-bub .pic{width:44px;flex:none}.tw-bub>div:last-child{position:relative;background:#fff8e8;color:#2a1c16;border-radius:10px;padding:8px 12px;font-size:16px;line-height:1.45}
+.tw-bub>div:last-child::before{content:"";position:absolute;left:-7px;top:14px;border:7px solid transparent;border-left:0;border-right-color:#fff8e8}.tw-bub b{color:#7a1f2b}.tw-bub ol{margin:6px 0 0;padding-left:22px}
+.tw-step{font-family:Cinzel,serif;font-size:14px;color:var(--t-ac);margin:14px 0 4px}
+.tw-crs{margin-top:14px}.tw-crs h3{display:flex;gap:8px;align-items:baseline}.tw-crs h3 small{margin-left:auto;font:13px/1.2 "EB Garamond",serif;color:var(--t-card-dim,var(--t-dim))}.tw-grp{font-size:14px;color:var(--t-card-dim,var(--t-dim));margin:8px 0 4px;font-style:italic}
 .tw-fact{margin-top:8px;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
 .tw-fact summary{cursor:pointer;min-height:32px;padding:4px 0}
 .tw-fact b{color:var(--t-card-ink)}.tw-fact ul{margin:4px 0;padding-left:20px}.tw-fact a{color:var(--t-ac)}.tw-fact p{margin:4px 0}
@@ -217,10 +223,34 @@ function pickCard(){
   const box=$("#twPick");if(!box)return;
   if(f.planned||(!f.kind&&!DATA[f.id])){box.innerHTML=`<h3>${esc(f.name)}</h3><p class="sm">${esc(f.subject)}. This floor is still being built. Its window will light up when it opens.</p>`;return}
   const scr=f.kind==="scriptorium",k=rankIdx(f.id),rk=scr?L.RANKS[k][1]:DATA[f.id].ranks[k].name,n=scr?L.RANKS.length:DATA[f.id].ranks.length;
-  box.innerHTML=`<h3>${esc(f.name)}</h3><p class="sm">${esc(f.subject)} · ${esc(f.short)} · you are ${esc(rk)}</p><div class="bar"><i style="width:${k/(n-1)*100}%"></i></div><button class="tw-climb" id="twGo">${scr?"Go down to the Scriptorium":"Climb the stairs"}</button>`;
+  box.innerHTML=`<h3>${esc(f.name)}</h3><p class="sm">${esc(f.subject)} · ${esc(f.short)} · you are ${esc(rk)}</p><div class="bar"><i style="width:${k/(n-1)*100}%"></i></div><button class="tw-climb" id="twGo">${esc(stairWord(f))}</button>`;
   $("#twGo").onclick=()=>go(f.id);
 }
 
+/* stairs always say where they go, in the true direction (the Scriptorium is the ground floor) */
+const OPEN=()=>FLOORS.filter(f=>!f.planned&&(f.kind||DATA[f.id]));
+function stairWord(f,from){
+  const ord=FLOORS.map(x=>x.id),a=ord.indexOf(from||"scriptorium"),b=ord.indexOf(f.id),nm=f.name;
+  if(f.kind==="scriptorium"&&!from)return "Enter the Scriptorium";
+  return b<a?`Up to the ${nm}`:`Down to the ${nm}`}
+function stairsHTML(id){
+  const o=OPEN(),i=o.findIndex(f=>f.id===id),upF=o[i-1],dnF=o[i+1];
+  return `<div class="tw-stairs">${upF?`<button class="tw-btn" data-go="${upF.id}">↑ ${esc(stairWord(upF,id))}</button>`:""}${dnF?`<button class="tw-btn" data-go="${dnF.id}">↓ ${esc(stairWord(dnF,id))}</button>`:""}<button class="tw-btn" data-go="tower">Back to the whole tower</button></div>`}
+/* the scholar's own controls (wardrobe, music) work on every floor: they press the Scriptorium's buttons */
+function ctlHTML(){const m=$("#musicLbl");return `<div class="tw-ctl"><button class="tw-btn" data-ctl="btnWardrobe">Wardrobe</button><button class="tw-btn" data-ctl="btnMusic" id="twMus">${esc(m?m.textContent:"Music")}</button></div>`}
+function wireCtl(box){box.querySelectorAll("[data-ctl]").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.ctl);if(!t)return;t.click();const m=$("#musicLbl"),x=$("#twMus");if(m&&x)x.textContent=m.textContent})}
+/* the familiar speaks the steps */
+function say(html){const f=L.S.familiar;return `<div class="tw-bub"><div class="pic">${L.famSVG(f.kind)}</div><div><b>${esc(f.name)}:</b> ${html}</div></div>`}
+/* the four courses: any list can be shown under the floor's courses, then by its "group" field */
+function byCourse(list,btn,doneKey,cls="tw-opts"){
+  const C=DATA[cur].courses;const groups=(arr)=>{const g=[];arr.forEach(x=>{let e=g.find(y=>y.k===(x.it.group||""));if(!e)g.push(e={k:x.it.group||"",xs:[]});e.xs.push(x)});
+    return g.map(e=>`${e.k?`<p class="tw-grp">${esc(e.k)}</p>`:""}<div class="${cls}">${e.xs.map(x=>btn(x.it,x.i)).join("")}</div>`).join("")};
+  const all=list.map((it,i)=>({it,i}));
+  if(!C)return groups(all);
+  const ds=doneSet(cur);
+  return C.map(c=>{const xs=all.filter(x=>x.it.course===c.id),n=doneKey?xs.filter(x=>ds[doneKey(x.it)]).length:0;
+    return `<div class="tw-crs"><h3>${esc(c.id)} · ${esc(c.name)}${xs.length&&doneKey?`<small>${n} of ${xs.length} done</small>`:""}</h3>${xs.length?groups(xs):`<p class="sm">Coming when this course opens.</p>`}</div>`}).join("")+
+   (all.some(x=>!C.find(c=>c.id===x.it.course))?`<div class="tw-crs"><h3>More</h3>${groups(all.filter(x=>!C.find(c=>c.id===x.it.course)))}</div>`:"")}
 function renderChip(){const c=$("#twChip");if(c&&DATA[cur])c.textContent=DATA[cur].ranks[rankIdx(cur)].name}
 function renderLadder(){
   const box=$("#twLad");if(!box||!DATA[cur])return;const d=DATA[cur],k=rankIdx(cur),xp=xpOf(cur),nxt=d.ranks[k+1];
@@ -232,14 +262,14 @@ function renderLadder(){
 
 function renderFloor(id){
   const d=DATA[id];theme(d.theme);station=null;
-  IN().innerHTML=`<div class="tw-top"><button class="tw-btn" id="twBack" aria-label="Back to the tower stairs">↕ Stairs</button><h2>${esc(d.name)}</h2><span class="tw-chip" id="twChip"></span></div>
+  IN().innerHTML=`<div class="tw-top"><button class="tw-btn" id="twBack" aria-label="Back to the whole tower">◂ Tower</button><h2>${esc(d.name)}</h2><span class="tw-chip" id="twChip"></span></div>${ctlHTML()}
   ${sceneHTML(id)}<p class="tw-say"><b>${esc(L.S.familiar.name)}:</b> ${esc(d.greet)}</p><p class="sm">${esc(d.vibe)}</p>
   <div class="tw-st" id="twSt">${d.stations.map((s,i)=>`<button data-i="${i}" aria-pressed="false"><b>${esc(s.title)}</b><span>${esc(s.blurb)}</span></button>`).join("")}</div>
   <div class="card" id="twWork" hidden></div>
   <div class="card"><h3 id="twLadH"></h3><div class="tw-lad" id="twLad"></div></div>
   ${d.links?`<div class="card"><h3>Further study</h3>${d.links.map(l=>`<p><a href="${esc(l.url)}" style="color:var(--t-ac)" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="sm">${esc(l.note||"")}</span></p>`).join("")}</div>`:""}
-  <p style="text-align:center;margin-top:20px"><button class="tw-btn" id="twBack2">Back down the stairs</button></p>`;
-  $("#twBack").onclick=$("#twBack2").onclick=()=>go("tower");
+  ${stairsHTML(id)}`;
+  $("#twBack").onclick=()=>go("tower");IN().querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));wireCtl(IN());
   $("#twSt").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("#twSt").querySelectorAll("button").forEach(c=>c.setAttribute("aria-pressed",c===b));openStation(+b.dataset.i)});
   renderChip();renderLadder();root.scrollTop=0;
 }
@@ -273,17 +303,19 @@ const KINDS={
   /* lesson units: read a few cards, then one check question. Good for the Study Alcove of any floor. */
   lessons(w,s){
     const ds=doneSet(cur);
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"No timer here. Read at your own pace.")}</p><div class="tw-opts">${s.units.map((u,i)=>`<button class="tw-opt" data-i="${i}">${ds["L:"+u.id]?"✦ ":""}${esc(u.title)} <span class="sm">· ${esc(u.level||"")}</span></button>`).join("")}</div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"No timer here. Read at your own pace.")}</p>${byCourse(s.units,(u,i)=>`<button class="tw-opt" data-i="${i}">${ds["L:"+u.id]?"✦ ":""}${esc(u.title)}${u.level?` <span class="sm">· ${esc(u.level)}</span>`:""}</button>`,u=>"L:"+u.id)}`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>unit(w,s,s.units[+b.dataset.i]));
   },
   /* a quiz round of 5, favouring questions you have missed or not seen (simple spaced repetition) */
-  quiz(w,s){
-    const box=T().box[cur]||(T().box[cur]={});
-    const pool=s.questions.map((q,i)=>({q,i,b:box[i]??-1})).sort((a,b)=>a.b-b.b||Math.random()-.5).slice(0,5);
+  quiz(w,s,crs){
+    const box=T().box[cur]||(T().box[cur]={}),C=(DATA[cur].courses||[]).filter(c=>s.questions.some(q=>q.course===c.id));
+    if(C.length&&crs===undefined){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">Practise one course at a time, or mix them all as review.</p><div class="tw-opts"><button class="tw-opt" data-c="">Mixed review · all courses</button>${C.map(c=>`<button class="tw-opt" data-c="${esc(c.id)}">${esc(c.id)} · ${esc(c.name)} <span class="sm">· ${s.questions.filter(q=>q.course===c.id).length} questions</span></button>`).join("")}</div>`;
+      w.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>KINDS.quiz(w,s,b.dataset.c));return}
+    const pool=s.questions.map((q,i)=>({q,i,b:box[i]??-1})).filter(x=>!crs||x.q.course===crs).sort((a,b)=>a.b-b.b||Math.random()-.5).slice(0,5);
     let n=0,right=0;
-    const next=()=>{if(n>=pool.length){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><h3>${right} of ${pool.length} right</h3><p class="sm">Missed ones come back sooner next round.</p><button class="tw-opt" id="twAgain">Another round</button>`;$("#twAgain").onclick=()=>KINDS.quiz(w,s);return}
+    const next=()=>{if(n>=pool.length){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><h3>${right} of ${pool.length} right</h3><p class="sm">Missed ones come back sooner next round.</p><div class="tw-chips"><button class="tw-opt" id="twAgain">Another round</button>${C.length?`<button class="tw-opt" id="twPickC">Pick a course</button>`:""}</div>`;$("#twAgain").onclick=()=>KINDS.quiz(w,s,crs);if(C.length)$("#twPickC").onclick=()=>KINDS.quiz(w,s);return}
       const {q,i}=pool[n];const order=shuffle(q.a.map((t,k)=>({t,k})));
-      w.innerHTML=`<p class="tw-lbl">${esc(s.title)} · ${n+1} of ${pool.length}${q.topic?" · "+esc(q.topic):""}</p><div id="twQ"></div>`;
+      w.innerHTML=`<p class="tw-lbl">${esc(s.title)} · ${crs?esc(crs)+" · ":""}${n+1} of ${pool.length}${q.topic?" · "+esc(q.topic):""}</p><div id="twQ"></div>`;
       ask($("#twQ"),q.q,order.map(o=>o.t),order.findIndex(o=>o.k===q.ok),q.why,first=>{box[i]=first?(box[i]>0?box[i]+1:1):0;if(first){right++;award(cur,2,3)}else L.save();
         $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twNext">${n+1<pool.length?"Next question":"See my score"}</button>`);$("#twNext").onclick=()=>{n++;next()}},fact(q,s))};
     next();
@@ -305,25 +337,27 @@ const KINDS={
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
   cabinet(w,s){
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-chips">${s.items.map((x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`).join("")}</div><div id="twCab"></div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`,null,"tw-chips")}<div id="twCab"></div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{w.querySelectorAll(".tw-opt").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
       $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
   },
   /* the scientist's loop: hypothesis, readings before the clock runs out, verdict */
   mission(w,s){
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-opts">${s.missions.map((m,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["M:"+m.id]?"✦ ":""}${esc(m.target)} <span class="sm">· ${esc(m.level||"")}</span></button>`).join("")}</div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.missions,(m,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["M:"+m.id]?"✦ ":""}${esc(m.target)}${m.level?` <span class="sm">· ${esc(m.level)}</span>`:""}</button>`,m=>"M:"+m.id)}`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runMission(w,s,s.missions[+b.dataset.i]));
   },
   /* star map: tap the named stars; lines and names appear as you find them */
   sky(w,s){
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-opts">${s.sets.map((c,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["S:"+c.name]?"✦ ":""}${esc(c.name)} <span class="sm">· ${esc(c.when)}</span></button>`).join("")}</div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.sets,(c,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["S:"+c.name]?"✦ ":""}${esc(c.name)} <span class="sm">· ${esc(c.when)}</span></button>`,c=>"S:"+c.name)}`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runSky(w,s,s.sets[+b.dataset.i]));
   },
   /* space probes and missions, grouped by status; each finding carries its own sources and certainty */
   probes(w,s){
-    const G=[["active","Working now"],["extended mission","On an extended mission"],["en route","On the way"],["silent but tracked","Silent, but still tracked"]];
-    const items=s.items||[];
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${G.map(([k,l])=>{const g=items.filter(p=>p.status===k);return g.length?`<h3 style="margin-top:12px">${l}</h3><div class="tw-chips">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)}</button>`).join("")}</div>`:""}).join("")}<div id="twPr"></div>`;
+    const ST={"active":["working now",0],"en route":["on the way",0],"extended mission":["extended mission",1],"silent but tracked":["silent, still tracked",2]};
+    const D=s.destinations||[],items=(s.items||[]).slice().sort((a,b)=>(ST[a.status]?.[1]??3)-(ST[b.status]?.[1]??3));
+    const heads=[...D,...new Set(items.map(p=>p.dest).filter(x=>!D.includes(x)))],rest=items.filter(p=>!p.dest);
+    const chips=g=>`<div class="tw-chips">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)} <span class="sm">· ${esc(ST[p.status]?.[0]||p.status||"")}</span></button>`).join("")}</div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${heads.map(k=>{const g=items.filter(p=>p.dest===k);return g.length?`<h3 style="margin-top:12px">${esc(k)}</h3>${chips(g)}`:""}).join("")}${rest.length?`<h3 style="margin-top:12px">${heads.length?"Elsewhere":"All probes"}</h3>${chips(rest)}`:""}<div id="twPr"></div>`;
     w.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-id]").forEach(c=>c.classList.toggle("on",c===b));const p=items.find(x=>x.id===b.dataset.id);
       const row=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:"";
       $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3><dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",p.status+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}${row("Where now",p.where)}${row("Its goal",p.goal)}</dl>
@@ -344,22 +378,29 @@ function unit(w,s,u){
 }
 let tick=null;const stopTimer=()=>{clearInterval(tick);tick=null};
 function runMission(w,s,m){
-  stopTimer();const total=m.time||120;let left=total,hyp=-1;const got=new Set();
+  stopTimer();const total=m.time||120;let left=total,hyp=-1;const got=new Set();const nm=esc(m.short||m.target);
   const fmt=t=>`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;
-  w.innerHTML=`<p class="tw-lbl">Now observing: ${esc(m.target)}</p><h3>${esc(m.q)}</h3><p class="sm">Make your hypothesis, then take every reading before ${esc(m.short||m.target)} sets.</p>
+  w.innerHTML=`<p class="tw-lbl">Telescope · ${esc(m.target)}</p>${say(`Let's study ${nm}. Here's how:<ol><li>Ask a question about the world.</li><li>Make your best guess.</li><li>Take the telescope readings to check your guess.</li><li>See if you were right, and how sure we can be.</li></ol>`)}
+  <p class="tw-step">Step 1 · The question</p><h3>${esc(m.q)}</h3>
+  <p class="tw-step">Step 2 · Your guess</p><div id="twSay2">${say(`What do you think? Pick your best guess. (Scientists call a guess you can test a <i>hypothesis</i>.)`)}</div>
   <div class="tw-opts" id="twH">${m.hyp.map((h,i)=>`<button class="tw-opt" data-i="${i}">${esc(h)}</button>`).join("")}</div>
-  <div class="tw-timer">${esc(m.short||m.target)} sets in <b id="twTm">${fmt(total)}</b><div class="bar"><i id="twTb" style="width:100%"></i></div></div><div id="twR"></div><div id="twLog"></div><p class="tw-msg" id="twM"></p>`;
+  <div id="twR"></div><div id="twLog"></div><div id="twEnd"></div><p class="tw-msg" id="twM"></p>`;
   w.querySelectorAll("#twH .tw-opt").forEach(b=>b.onclick=()=>{if(hyp>=0)return;hyp=+b.dataset.i;b.classList.add("pick");
-    $("#twLog").innerHTML=`<div class="tw-log"><b>Observing log.</b> Hypothesis: ${esc(m.hyp[hyp])}.</div>`;
-    $("#twR").innerHTML=`<p style="margin-top:12px"><b>Point an instrument:</b></p><div class="tw-chips">${m.readings.map((r,i)=>`<button class="tw-opt" data-i="${i}">${esc(r.tool)}</button>`).join("")}</div>`;
+    $("#twR").innerHTML=`<p class="tw-step">Step 3 · Check with the telescope</p>${say(`Good guess. Now tap each instrument to take a reading. ${nm} will sink below the horizon soon, so we have ${fmt(total)} tonight.`)}
+    <div class="tw-chips">${m.readings.map((r,i)=>`<button class="tw-opt" data-i="${i}">${esc(r.tool)}</button>`).join("")}</div>
+    <div class="tw-timer">Time left tonight <b id="twTm">${fmt(total)}</b><div class="bar"><i id="twTb" style="width:100%"></i></div></div>`;
+    $("#twLog").innerHTML=`<div class="tw-log"><b>Your guess.</b> ${esc(m.hyp[hyp])}.</div>`;
     $("#twR").querySelectorAll(".tw-opt").forEach(c=>c.onclick=()=>{const i=+c.dataset.i;if(got.has(i)||!tick)return;got.add(i);c.classList.add("on");
+      const more=m.readings.length-got.size;
       $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(m.readings[i].tool)}.</b> ${esc(m.readings[i].text)}${fact(m.readings[i],m,s)}</div>`);
-      if(got.size===m.readings.length){stopTimer();const V=typeof m.verdict==="string"?{text:m.verdict}:m.verdict;$("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>What scientists think.</b> ${esc(V.text)}${fact(V,m,s)}</div>`);
-        $("#twM").textContent=(m.fit?.[hyp]||"Now you have evidence to decide.")+" A wrong guess is never a loss: it's data.";
-        const d=doneSet(cur),was=d["M:"+m.id];d["M:"+m.id]=1;award(cur,was?3:10,was?3:15,was?null:"mission logged");
-        if(m.check){$("#twM").insertAdjacentHTML("afterend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)},fact(m.check,V,m,s))}}});
+      if(more){$("#twM").textContent=`${more} more reading${more>1?"s":""} to go.`;return}
+      stopTimer();$("#twM").textContent="";const V=typeof m.verdict==="string"?{text:m.verdict}:m.verdict;
+      $("#twEnd").innerHTML=`<p class="tw-step">Step 4 · Were you right?</p>${say(`${esc(m.fit?.[hyp]||"Now we have evidence to decide.")} A wrong guess is never a loss: it's data.`)}<div class="tw-log"><b>What scientists think.</b> ${esc(V.text)}${fact(V,m,s)}</div><p class="sm">Open "How sure is science?" above to see how certain we can be, and where it comes from.</p>`;
+      const d=doneSet(cur),was=d["M:"+m.id];d["M:"+m.id]=1;award(cur,was?3:10,was?3:15,was?null:"mission logged");
+      if(m.check){$("#twEnd").insertAdjacentHTML("beforeend",`<div id="twQ" style="margin-top:12px"></div>`);ask($("#twQ"),m.check.q,m.check.a,m.check.ok,m.check.why,f=>{if(f)award(cur,2,3)},fact(m.check,V,m,s))}
+      $("#twEnd").insertAdjacentHTML("beforeend",`<p style="margin-top:10px"><button class="tw-opt" id="twMore">Back to the missions</button></p>`);$("#twMore").onclick=()=>KINDS.mission(w,s)});
     tick=setInterval(()=>{left--;$("#twTm").textContent=fmt(left);$("#twTb").style.width=left/total*100+"%";
-      if(left<=0){stopTimer();$("#twM").innerHTML=`${esc(m.short||m.target)} has set. Your readings stay in the log. `;const b=document.createElement("button");b.className="tw-opt";b.textContent="Try again tomorrow night";b.onclick=()=>runMission(w,s,m);$("#twM").append(b)}},1000)});
+      if(left<=0){stopTimer();$("#twM").innerHTML="";$("#twEnd").innerHTML=say(`${nm} has gone below the horizon for tonight. Your readings stay in the log.`);const b=document.createElement("button");b.className="tw-opt";b.textContent="Try again tomorrow night";b.onclick=()=>runMission(w,s,m);$("#twEnd").append(b)}},1000)});
 }
 function runSky(w,s,c){
   seed=c.name.length*31;let bg="";for(let i=0;i<46;i++)bg+=`<circle cx="${(rnd()*120).toFixed(1)}" cy="${(rnd()*100).toFixed(1)}" r="${(rnd()*.6+.25).toFixed(2)}" fill="#c9d3f0" opacity=".55"/>`;

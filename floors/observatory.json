@@ -15,7 +15,7 @@
   "line": "#e8a83a",
   "cardInk": "#123a40",
   "cardDim": "#4f7d72",
-  "head": "\"Pixelify Sans\", Cinzel, sans-serif"
+  "head": "Cinzel, serif"
  },
  "ranks": [
   {
@@ -49,12 +49,30 @@
    "equiv": "Like three or four university astronomy courses, with real data and coding"
   }
  ],
+ "courses": [
+  {
+   "id": "O1",
+   "name": "Foundations: The Sky You Can See"
+  },
+  {
+   "id": "O2",
+   "name": "The Solar System, World by World"
+  },
+  {
+   "id": "O3",
+   "name": "The Sun, the Stars, and the Deep Sky"
+  },
+  {
+   "id": "O4",
+   "name": "Gravity and Method: How Astronomy Knows"
+  }
+ ],
  "stations": [
   {
    "type": "mission",
    "title": "Telescope",
-   "blurb": "Guess, then measure before the world sets",
-   "intro": "Pick a world. Your familiar asks a question, you make a hypothesis, then take every reading before it sinks below the horizon.",
+   "blurb": "Guess first, then check with the telescope",
+   "intro": "Pick a world. Your familiar walks you through four steps: a question, your guess, the telescope readings, and the answer.",
    "missions": [
     {
      "id": "europa",
@@ -90,7 +108,7 @@
       "confWhy": "The ocean is strongly supported; its size and the ice thickness are estimates, and life is unknown"
      },
      "fit": [
-      "Your hypothesis fits the readings.",
+      "Your guess fits the readings!",
       "The readings point the other way.",
       "Now you have evidence to decide."
      ],
@@ -115,7 +133,9 @@
       }
      ],
      "confidence": 80,
-     "confWhy": "Strong evidence from Galileo's magnetometer; ice thickness estimates vary a lot"
+     "confWhy": "Strong evidence from Galileo's magnetometer; ice thickness estimates vary a lot",
+     "course": "O2",
+     "group": "Icy moons"
     },
     {
      "id": "titan",
@@ -152,7 +172,7 @@
      "verdict": "Titan is the only world besides Earth known to have liquid lakes, rivers and rain on its surface, but the liquid is methane and ethane, not water. NASA's Dragonfly, a flying drone lander, is planned to launch in 2028 to explore it.",
      "fit": [
       "Not water: the readings show it is too cold for that.",
-      "Your hypothesis fits the readings.",
+      "Your guess fits the readings!",
       "The radar found lakes after all."
      ],
      "check": {
@@ -176,7 +196,9 @@
       }
      ],
      "confidence": 95,
-     "confWhy": "Mapped directly by Cassini's radar and spectrometers"
+     "confWhy": "Mapped directly by Cassini's radar and spectrometers",
+     "course": "O2",
+     "group": "Big moons of the giant planets"
     },
     {
      "id": "mars",
@@ -210,7 +232,7 @@
      ],
      "verdict": "Billions of years ago Mars had rivers and lakes. Today its water is mostly frozen. Whether life ever began there is still an open question; Perseverance has sealed rock samples that a future mission may bring back to Earth.",
      "fit": [
-      "Your hypothesis fits the readings.",
+      "Your guess fits the readings!",
       "The rocks and river valleys say otherwise.",
       "Long ago, yes, but not today: it is too cold and the air is too thin."
      ],
@@ -235,7 +257,9 @@
       }
      ],
      "confidence": 95,
-     "confWhy": "Seen by orbiters and rovers again and again"
+     "confWhy": "Seen by orbiters and rovers again and again",
+     "course": "O2",
+     "group": "Rocky planets"
     },
     {
      "id": "enceladus",
@@ -271,7 +295,7 @@
      ],
      "verdict": "Enceladus has a salty ocean under its ice, and it sprays some of it into space. That spray even makes one of Saturn's rings, the E ring. It is one of the best places in the solar system to look for life.",
      "fit": [
-      "Your hypothesis fits the readings.",
+      "Your guess fits the readings!",
       "No lava here: the jets are water.",
       "Not dust: the jets come from cracks, and they are water."
      ],
@@ -295,7 +319,9 @@
       }
      ],
      "confidence": 93,
-     "confWhy": "Measured directly when Cassini flew through the plumes"
+     "confWhy": "Measured directly when Cassini flew through the plumes",
+     "course": "O2",
+     "group": "Icy moons"
     },
     {
      "id": "venus",
@@ -334,7 +360,7 @@
      },
      "fit": [
       "Same size as Earth, but nothing like it: the readings say no.",
-      "Your hypothesis fits the readings.",
+      "Your guess fits the readings!",
       "The poles are just as hot: the thick air spreads the heat everywhere."
      ],
      "check": {
@@ -357,7 +383,9 @@
       }
      ],
      "confidence": 97,
-     "confWhy": "Measured by many landers and orbiters"
+     "confWhy": "Measured by many landers and orbiters",
+     "course": "O2",
+     "group": "Rocky planets"
     }
    ]
   },
@@ -366,7 +394,16 @@
    "title": "Probes and missions",
    "blurb": "Every spacecraft exploring right now",
    "intro": "Real spacecraft and what they found. Status changes, so each shows the date it was last checked.",
-   "itemsFile": "floors/probes.json"
+   "itemsFile": "floors/probes.json",
+   "destinations": [
+    "The Sun",
+    "The inner planets",
+    "Mars",
+    "Asteroids",
+    "Jupiter and the outer planets",
+    "Beyond the planets",
+    "Space telescopes"
+   ]
   },
   {
    "type": "sky",
@@ -497,7 +534,8 @@
        "why": "Sirius, the Dog Star: about 8.6 light-years away."
       }
      ],
-     "done": "Star-hopping, like following the belt to Sirius, is how astronomers find their way around the sky."
+     "done": "Star-hopping, like following the belt to Sirius, is how astronomers find their way around the sky.",
+     "course": "O1"
     },
     {
      "name": "The Big Dipper and the North Star",
@@ -627,7 +665,8 @@
        "why": "Sharp eyes can see a faint companion, Alcor, right beside Mizar. It was an old eyesight test."
       }
      ],
-     "done": "Face Polaris and you are facing north. The whole sky seems to turn around it through the night."
+     "done": "Face Polaris and you are facing north. The whole sky seems to turn around it through the night.",
+     "course": "O1"
     },
     {
      "name": "Cassiopeia, the queen",
@@ -697,7 +736,8 @@
        "why": "Schedar is an orange giant star, its name from the Arabic for breast."
       }
      ],
-     "done": "When the Big Dipper is low, Cassiopeia is high, and the other way round. Between them, they always help you find north."
+     "done": "When the Big Dipper is low, Cassiopeia is high, and the other way round. Between them, they always help you find north.",
+     "course": "O1"
     },
     {
      "name": "The Summer Triangle",
@@ -800,7 +840,8 @@
        ]
       }
      ],
-     "done": "On a dark night the Milky Way runs right through the Summer Triangle."
+     "done": "On a dark night the Milky Way runs right through the Summer Triangle.",
+     "course": "O1"
     },
     {
      "name": "Scorpius, the scorpion",
@@ -921,7 +962,8 @@
        "why": "Shaula means the raised tail, in Arabic."
       }
      ],
-     "done": "In Greek myth, Scorpius and Orion are enemies, so they are never in the sky together: one rises as the other sets."
+     "done": "In Greek myth, Scorpius and Orion are enemies, so they are never in the sky together: one rises as the other sets.",
+     "course": "O1"
     }
    ],
    "sources": [
@@ -969,7 +1011,8 @@
       ],
       "ok": 1,
       "why": "Earth spins once a day, so the whole sky seems to turn."
-     }
+     },
+     "course": "O1"
     },
     {
      "id": "moon",
@@ -998,7 +1041,8 @@
       ],
       "ok": 1,
       "why": "The Sun always lights half of it; we see different amounts of that half."
-     }
+     },
+     "course": "O1"
     },
     {
      "id": "planets",
@@ -1027,7 +1071,8 @@
       ],
       "ok": 1,
       "why": "Mars is one of the four small rocky inner planets."
-     }
+     },
+     "course": "O1"
     },
     {
      "id": "light",
@@ -1056,7 +1101,8 @@
       ],
       "ok": 2,
       "why": "Blue-white stars are the hottest, red ones the coolest."
-     }
+     },
+     "course": "O3"
     },
     {
      "id": "scale",
@@ -1085,7 +1131,8 @@
       ],
       "ok": 1,
       "why": "It is the distance light travels in one year."
-     }
+     },
+     "course": "O3"
     },
     {
      "id": "telescopes",
@@ -1114,7 +1161,8 @@
       ],
       "ok": 0,
       "why": "A wider lens or mirror collects more light."
-     }
+     },
+     "course": "O4"
     },
     {
      "id": "gravity",
@@ -1143,7 +1191,8 @@
       ],
       "ok": 0,
       "why": "A planet speeds up as it swings close to the Sun."
-     }
+     },
+     "course": "O4"
     },
     {
      "id": "method",
@@ -1172,7 +1221,8 @@
       ],
       "ok": 1,
       "why": "Surprising data are how science moves forward."
-     }
+     },
+     "course": "O4"
     }
    ],
    "sources": [
@@ -1203,7 +1253,8 @@
      ],
      "ok": 0,
      "why": "Mercury, about 0.39 AU from the Sun.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "Which planet is the largest?",
@@ -1215,7 +1266,8 @@
      ],
      "ok": 1,
      "why": "Jupiter: more than twice the mass of all the other planets together.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "Which is the hottest planet?",
@@ -1227,7 +1279,8 @@
      ],
      "ok": 1,
      "why": "Venus, at about 465 °C, because of its greenhouse atmosphere.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "Which planet has the shortest year?",
@@ -1239,7 +1292,8 @@
      ],
      "ok": 0,
      "why": "Mercury goes around the Sun in about 88 Earth days.",
-     "topic": "Orbits"
+     "topic": "Orbits",
+     "course": "O4"
     },
     {
      "q": "Which planet spins on its side, like a rolling ball?",
@@ -1251,7 +1305,8 @@
      ],
      "ok": 0,
      "why": "Uranus is tipped over by about 98 degrees.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "What is Jupiter's Great Red Spot?",
@@ -1263,7 +1318,8 @@
      ],
      "ok": 0,
      "why": "A storm wider than Earth that has been watched for more than 150 years.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "What are Saturn's rings mostly made of?",
@@ -1275,7 +1331,8 @@
      ],
      "ok": 0,
      "why": "Mostly chunks of water ice, from dust-sized to house-sized.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "Roughly how long does sunlight take to reach Earth?",
@@ -1287,7 +1344,8 @@
      ],
      "ok": 1,
      "why": "About 8 minutes 20 seconds.",
-     "topic": "Light"
+     "topic": "Light",
+     "course": "O3"
     },
     {
      "q": "Which colour of star is coolest?",
@@ -1299,7 +1357,8 @@
      ],
      "ok": 2,
      "why": "Red stars are the coolest.",
-     "topic": "Light"
+     "topic": "Light",
+     "course": "O3"
     },
     {
      "q": "What is the Sun?",
@@ -1311,7 +1370,8 @@
      ],
      "ok": 1,
      "why": "A fairly ordinary yellow star.",
-     "topic": "Stars"
+     "topic": "Stars",
+     "course": "O3"
     },
     {
      "q": "What is the nearest star to Earth?",
@@ -1323,7 +1383,8 @@
      ],
      "ok": 2,
      "why": "The Sun. After it comes Proxima Centauri, about 4.2 light-years away.",
-     "topic": "Stars"
+     "topic": "Stars",
+     "course": "O3"
     },
     {
      "q": "Which star stays almost still in the northern sky?",
@@ -1335,7 +1396,8 @@
      ],
      "ok": 1,
      "why": "Polaris sits almost above Earth's North Pole.",
-     "topic": "Sky"
+     "topic": "Sky",
+     "course": "O1"
     },
     {
      "q": "What do Orion's belt stars point down to?",
@@ -1347,7 +1409,8 @@
      ],
      "ok": 1,
      "why": "Follow the belt down-left to Sirius, the brightest star in the night sky.",
-     "topic": "Sky"
+     "topic": "Sky",
+     "course": "O1"
     },
     {
      "q": "About how long is the Moon's cycle of phases?",
@@ -1359,7 +1422,8 @@
      ],
      "ok": 1,
      "why": "From new moon to new moon is about 29.5 days.",
-     "topic": "Moon"
+     "topic": "Moon",
+     "course": "O1"
     },
     {
      "q": "During a solar eclipse, what blocks the Sun?",
@@ -1371,7 +1435,8 @@
      ],
      "ok": 1,
      "why": "The Moon passes between Earth and the Sun.",
-     "topic": "Moon"
+     "topic": "Moon",
+     "course": "O1"
     },
     {
      "q": "What colour does the Moon often turn during a total lunar eclipse?",
@@ -1383,7 +1448,8 @@
      ],
      "ok": 1,
      "why": "Sunlight bent through Earth's air, red like a sunset, still reaches it.",
-     "topic": "Moon"
+     "topic": "Moon",
+     "course": "O1"
     },
     {
      "q": "What does 1 AU measure?",
@@ -1395,7 +1461,8 @@
      ],
      "ok": 0,
      "why": "About 150 million km.",
-     "topic": "Scale"
+     "topic": "Scale",
+     "course": "O3"
     },
     {
      "q": "Who first turned a telescope to the sky and saw Jupiter's moons, in 1610?",
@@ -1407,7 +1474,8 @@
      ],
      "ok": 1,
      "why": "Galileo found Io, Europa, Ganymede and Callisto.",
-     "topic": "History"
+     "topic": "History",
+     "course": "O4"
     },
     {
      "q": "Which is the biggest moon in the solar system?",
@@ -1419,7 +1487,8 @@
      ],
      "ok": 1,
      "why": "Jupiter's Ganymede is even bigger than the planet Mercury.",
-     "topic": "Moons"
+     "topic": "Moons",
+     "course": "O2"
     },
     {
      "q": "Which moon has the most active volcanoes?",
@@ -1431,7 +1500,8 @@
      ],
      "ok": 0,
      "why": "Io, heated by Jupiter's tides, has hundreds of active volcanoes.",
-     "topic": "Moons"
+     "topic": "Moons",
+     "course": "O2"
     },
     {
      "q": "Why is Pluto called a dwarf planet?",
@@ -1443,7 +1513,8 @@
      ],
      "ok": 0,
      "why": "In 2006 astronomers decided a full planet must clear its orbital path. Pluto shares its zone with many icy bodies.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "Which telescope, launched in 2021, sees in infrared from far out in space?",
@@ -1455,7 +1526,8 @@
      ],
      "ok": 1,
      "why": "The James Webb Space Telescope.",
-     "topic": "Telescopes"
+     "topic": "Telescopes",
+     "course": "O4"
     },
     {
      "q": "Planets move in what shape of orbit, according to Kepler?",
@@ -1467,7 +1539,8 @@
      ],
      "ok": 1,
      "why": "Ellipses, slightly stretched circles.",
-     "topic": "Orbits"
+     "topic": "Orbits",
+     "course": "O4"
     },
     {
      "q": "Why do we have seasons on Earth?",
@@ -1479,7 +1552,8 @@
      ],
      "ok": 1,
      "why": "The tilt means each hemisphere leans toward the Sun for part of the year.",
-     "topic": "Sky"
+     "topic": "Sky",
+     "course": "O1"
     },
     {
      "q": "What is the name of our galaxy?",
@@ -1491,7 +1565,8 @@
      ],
      "ok": 1,
      "why": "The Milky Way, a spiral of hundreds of billions of stars.",
-     "topic": "Stars"
+     "topic": "Stars",
+     "course": "O3"
     },
     {
      "q": "Which part of a telescope matters most for seeing faint things?",
@@ -1503,7 +1578,8 @@
      ],
      "ok": 0,
      "why": "The wider the lens or mirror, the more light it gathers.",
-     "topic": "Telescopes"
+     "topic": "Telescopes",
+     "course": "O4"
     },
     {
      "q": "Which world has lakes of liquid methane?",
@@ -1515,7 +1591,8 @@
      ],
      "ok": 1,
      "why": "Saturn's moon Titan.",
-     "topic": "Moons"
+     "topic": "Moons",
+     "course": "O2"
     },
     {
      "q": "Twinkling is usually a sign that a light in the sky is…",
@@ -1527,7 +1604,8 @@
      ],
      "ok": 0,
      "why": "Stars are tiny points, so air ripples make them twinkle; planets shine steadier.",
-     "topic": "Sky"
+     "topic": "Sky",
+     "course": "O1"
     },
     {
      "q": "Mars looks red because of…",
@@ -1539,7 +1617,8 @@
      ],
      "ok": 0,
      "why": "Iron-rich dust has rusted.",
-     "topic": "Planets"
+     "topic": "Planets",
+     "course": "O2"
     },
     {
      "q": "Which shape is the constellation Cassiopeia?",
@@ -1551,7 +1630,8 @@
      ],
      "ok": 0,
      "why": "A W or an M, depending on the time of night.",
-     "topic": "Sky"
+     "topic": "Sky",
+     "course": "O1"
     }
    ],
    "sources": [
@@ -1610,7 +1690,9 @@
       "moons": "0",
       "temp": "−180 °C at night to 430 °C by day"
      },
-     "note": "No air to hold heat in, so it swings from freezing to scorching."
+     "note": "No air to hold heat in, so it swings from freezing to scorching.",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Venus",
@@ -1623,7 +1705,9 @@
       "moons": "0",
       "temp": "About 465 °C"
      },
-     "note": "The hottest planet, under clouds of sulfuric acid."
+     "note": "The hottest planet, under clouds of sulfuric acid.",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Earth",
@@ -1636,7 +1720,9 @@
       "moons": "1",
       "temp": "About 15 °C"
      },
-     "note": "The only world known to have life, and liquid water oceans on its surface."
+     "note": "The only world known to have life, and liquid water oceans on its surface.",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Mars",
@@ -1649,7 +1735,9 @@
       "moons": "2 (Phobos and Deimos)",
       "temp": "About −60 °C"
      },
-     "note": "Home of Olympus Mons, the biggest volcano in the solar system."
+     "note": "Home of Olympus Mons, the biggest volcano in the solar system.",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Jupiter",
@@ -1664,7 +1752,9 @@
      },
      "note": "The biggest planet, with the Great Red Spot storm.",
      "confidence": 85,
-     "confWhy": "Moon counts keep rising as telescopes find small moons"
+     "confWhy": "Moon counts keep rising as telescopes find small moons",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Saturn",
@@ -1679,7 +1769,9 @@
      },
      "note": "Its rings are mostly ice; it is so light it would float in a big enough bath.",
      "confidence": 85,
-     "confWhy": "Moon counts keep rising as telescopes find small moons"
+     "confWhy": "Moon counts keep rising as telescopes find small moons",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Uranus",
@@ -1694,7 +1786,9 @@
      },
      "note": "Tipped on its side, so each pole gets 42 years of sunlight then 42 of darkness.",
      "confidence": 85,
-     "confWhy": "Moon counts keep rising as telescopes find small moons"
+     "confWhy": "Moon counts keep rising as telescopes find small moons",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Neptune",
@@ -1707,7 +1801,9 @@
       "moons": "16",
       "temp": "About −200 °C"
      },
-     "note": "Its winds are the fastest in the solar system, over 2,000 km/h."
+     "note": "Its winds are the fastest in the solar system, over 2,000 km/h.",
+     "course": "O2",
+     "group": "Planets, in order from the Sun"
     },
     {
      "name": "Pluto",
@@ -1720,7 +1816,9 @@
       "moons": "5",
       "temp": "About −230 °C"
      },
-     "note": "New Horizons flew past in 2015 and found a heart-shaped glacier of nitrogen ice."
+     "note": "New Horizons flew past in 2015 and found a heart-shaped glacier of nitrogen ice.",
+     "course": "O2",
+     "group": "Dwarf planets"
     },
     {
      "name": "The Moon",
@@ -1733,7 +1831,9 @@
       "moons": "·",
       "temp": "−170 °C at night to 120 °C by day"
      },
-     "note": "It always shows Earth the same face. Twelve people walked on it between 1969 and 1972."
+     "note": "It always shows Earth the same face. Twelve people walked on it between 1969 and 1972.",
+     "course": "O2",
+     "group": "Moons worth their own card"
     },
     {
      "name": "Europa",
@@ -1746,7 +1846,9 @@
       "moons": "·",
       "temp": "About −160 °C"
      },
-     "note": "A hidden salty ocean under the ice."
+     "note": "A hidden salty ocean under the ice.",
+     "course": "O2",
+     "group": "Moons worth their own card"
     },
     {
      "name": "Titan",
@@ -1759,7 +1861,9 @@
       "moons": "·",
       "temp": "About −179 °C"
      },
-     "note": "Thick orange haze, and lakes of liquid methane."
+     "note": "Thick orange haze, and lakes of liquid methane.",
+     "course": "O2",
+     "group": "Moons worth their own card"
     }
    ],
    "sources": [
