@@ -774,7 +774,7 @@
    "type": "cabinet",
    "title": "Collection cabinet",
    "blurb": "Every mineral's properties in one place",
-   "intro": "Tap a specimen to see its properties. These are the ones the test bench uses.",
+   "intro": "Tap a specimen to see its crystal shape and properties. These are the ones the test bench uses.",
    "fields": [
     {
      "key": "hardness",
@@ -830,7 +830,50 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by hardness"
+   "group": "Settled by hardness",
+   "diagram": {
+    "shape": "quartz",
+    "deco": "side-lines",
+    "system": "Trigonal",
+    "habit": "Six-sided prism with a pointed tip",
+    "cleavage": "none; it breaks with curved, shell-like (conchoidal) surfaces",
+    "labels": [
+     [
+      "Pointed tip",
+      [
+       0,
+       0.95,
+       0
+      ]
+     ],
+     [
+      "Six-sided prism",
+      [
+       0.36,
+       -0.2,
+       0.0
+      ]
+     ],
+     [
+      "Fine lines across the prism faces",
+      [
+       -0.18,
+       -0.4,
+       0.32
+      ]
+     ],
+     [
+      "Flat base, where it grew from the rock",
+      [
+       0.0,
+       -0.85,
+       0.3
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Talc",
@@ -854,7 +897,34 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by hardness"
+   "group": "Settled by hardness",
+   "diagram": {
+    "shape": "plate",
+    "deco": "sheets",
+    "system": "Monoclinic or triclinic",
+    "habit": "Flaky layers; crystals are rare thin plates",
+    "cleavage": "perfect in 1 direction: flakes feel soapy and bend, but don't spring back",
+    "labels": [
+     [
+      "Flat, flaky top",
+      [
+       0,
+       0.13,
+       0
+      ]
+     ],
+     [
+      "Layers that slide over each other",
+      [
+       0.7,
+       0,
+       0.2
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Gypsum",
@@ -878,7 +948,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by hardness"
+   "group": "Settled by hardness",
+   "diagram": {
+    "shape": "blade",
+    "system": "Monoclinic",
+    "habit": "Flat blade",
+    "cleavage": "perfect in 1 direction (and two weaker ones): it peels into thin sheets that bend",
+    "labels": [
+     [
+      "Thin, flat blade",
+      [
+       0,
+       0,
+       0.1
+      ]
+     ],
+     [
+      "Slanted sides (a parallelogram)",
+      [
+       0.5,
+       0.6,
+       0.1
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Fluorite",
@@ -902,7 +998,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by hardness"
+   "group": "Settled by hardness",
+   "diagram": {
+    "shape": "cube",
+    "system": "Isometric (cubic)",
+    "habit": "Cube",
+    "cleavage": "perfect in 4 directions, so it splits into eight-sided octahedra",
+    "labels": [
+     [
+      "Square cube faces",
+      [
+       0,
+       0,
+       0.6
+      ]
+     ],
+     [
+      "Cleavage slices off corners like this one",
+      [
+       0.6,
+       0.6,
+       0.6
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Orthoclase",
@@ -926,7 +1048,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by hardness"
+   "group": "Settled by hardness",
+   "diagram": {
+    "shape": "prism",
+    "system": "Monoclinic",
+    "habit": "Short, blocky prism",
+    "cleavage": "good in 2 directions at right angles (its name means 'breaks straight')",
+    "labels": [
+     [
+      "Two cleavages meet at 90° along this edge",
+      [
+       0.42,
+       0,
+       0.32
+      ]
+     ],
+     [
+      "Sloping end face",
+      [
+       0,
+       0.62,
+       0
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Corundum",
@@ -950,7 +1098,41 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by hardness"
+   "group": "Settled by hardness",
+   "diagram": {
+    "shape": "barrel",
+    "system": "Trigonal",
+    "habit": "Six-sided barrel, tapered at both ends",
+    "cleavage": "none; it parts (splits) along flat planes",
+    "labels": [
+     [
+      "Six-sided barrel",
+      [
+       0.43,
+       0,
+       0
+      ]
+     ],
+     [
+      "Tapering end",
+      [
+       0.2,
+       0.7,
+       0.2
+      ]
+     ],
+     [
+      "Flat top",
+      [
+       0,
+       0.95,
+       0
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Hematite",
@@ -974,7 +1156,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by streak"
+   "group": "Settled by streak",
+   "diagram": {
+    "shape": "plate",
+    "system": "Trigonal",
+    "habit": "Thin six-sided plates, or rounded bubbly lumps",
+    "cleavage": "none",
+    "labels": [
+     [
+      "Flat six-sided plate",
+      [
+       0,
+       0.13,
+       0
+      ]
+     ],
+     [
+      "Thin edge",
+      [
+       0.7,
+       0,
+       0.2
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Pyrite",
@@ -998,7 +1206,34 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by streak"
+   "group": "Settled by streak",
+   "diagram": {
+    "shape": "cube",
+    "deco": "striped-cube",
+    "system": "Isometric (cubic)",
+    "habit": "Cube with striped faces",
+    "cleavage": "none worth using; it breaks unevenly",
+    "labels": [
+     [
+      "Fine stripes (striations)",
+      [
+       0,
+       0,
+       0.6
+      ]
+     ],
+     [
+      "On the next face the stripes turn 90°",
+      [
+       0.6,
+       0.1,
+       0
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Galena",
@@ -1022,7 +1257,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by streak"
+   "group": "Settled by streak",
+   "diagram": {
+    "shape": "cube",
+    "system": "Isometric (cubic)",
+    "habit": "Cube",
+    "cleavage": "perfect in 3 directions at right angles, so it breaks into little cubes",
+    "labels": [
+     [
+      "Bright metallic faces",
+      [
+       0,
+       0,
+       0.6
+      ]
+     ],
+     [
+      "Every corner is 90°",
+      [
+       0.6,
+       0.6,
+       0.6
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Muscovite",
@@ -1046,7 +1307,34 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by lustre and look"
+   "group": "Settled by lustre and look",
+   "diagram": {
+    "shape": "book",
+    "deco": "sheets",
+    "system": "Monoclinic",
+    "habit": "A 'book' of thin six-sided sheets",
+    "cleavage": "perfect in 1 direction: it peels into thin sheets that spring back",
+    "labels": [
+     [
+      "Flat top sheet",
+      [
+       0,
+       0.3,
+       0
+      ]
+     ],
+     [
+      "Sheets stacked like the pages of a book",
+      [
+       0.65,
+       0,
+       0.2
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Olivine",
@@ -1070,7 +1358,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by lustre and look"
+   "group": "Settled by lustre and look",
+   "diagram": {
+    "shape": "wedge",
+    "system": "Orthorhombic",
+    "habit": "Short prism with wedge-shaped ends (usually seen as grains)",
+    "cleavage": "poor; it breaks with curved, shell-like (conchoidal) surfaces",
+    "labels": [
+     [
+      "Wedge-shaped end",
+      [
+       0,
+       0.78,
+       0
+      ]
+     ],
+     [
+      "Short prism",
+      [
+       0.34,
+       0,
+       0
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Calcite",
@@ -1094,7 +1408,25 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by a special test"
+   "group": "Settled by a special test",
+   "diagram": {
+    "shape": "rhombohedron",
+    "system": "Trigonal",
+    "habit": "Rhombohedron, a slanted box",
+    "cleavage": "perfect in 3 directions, not at right angles, so it breaks into more rhombohedra",
+    "labels": [
+     [
+      "Every face is a rhombus",
+      "f:0"
+     ],
+     [
+      "Corners of about 75° and 105°, never 90°",
+      "v:7"
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Magnetite",
@@ -1118,7 +1450,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by a special test"
+   "group": "Settled by a special test",
+   "diagram": {
+    "shape": "octahedron",
+    "system": "Isometric (cubic)",
+    "habit": "Octahedron, 8 triangle faces",
+    "cleavage": "none (it can part along flat planes)",
+    "labels": [
+     [
+      "Triangle faces",
+      [
+       0.28,
+       0.28,
+       0.28
+      ]
+     ],
+     [
+      "Two four-sided pyramids, base to base",
+      [
+       0.85,
+       0,
+       0
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   },
   {
    "name": "Halite",
@@ -1142,7 +1500,33 @@
     "mohs"
    ],
    "course": "L1",
-   "group": "Settled by a special test"
+   "group": "Settled by a special test",
+   "diagram": {
+    "shape": "cube",
+    "system": "Isometric (cubic)",
+    "habit": "Cube",
+    "cleavage": "perfect in 3 directions at right angles, so it breaks into smaller cubes",
+    "labels": [
+     [
+      "Square faces",
+      [
+       0,
+       0,
+       0.6
+      ]
+     ],
+     [
+      "Every corner is 90°",
+      [
+       0.6,
+       0.6,
+       0.6
+      ]
+     ]
+    ],
+    "confidence": 95,
+    "confWhy": "Crystal systems, shapes and cleavage are standard mineralogy, the same in every textbook. Real crystals are often lumpy or broken, so this is the ideal shape."
+   }
   }
  ],
  "links": [
