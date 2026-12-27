@@ -40,7 +40,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Beyond the planets"
  },
  {
   "id": "voyager-2",
@@ -78,7 +79,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Beyond the planets"
  },
  {
   "id": "new-horizons",
@@ -116,7 +118,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Beyond the planets"
  },
  {
   "id": "parker-solar-probe",
@@ -154,7 +157,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "The Sun"
  },
  {
   "id": "jwst",
@@ -192,7 +196,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Space telescopes"
  },
  {
   "id": "curiosity",
@@ -230,7 +235,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Mars"
  },
  {
   "id": "perseverance",
@@ -268,7 +274,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Mars"
  },
  {
   "id": "europa-clipper",
@@ -301,7 +308,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Jupiter and the outer planets"
  },
  {
   "id": "juice",
@@ -334,7 +342,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Jupiter and the outer planets"
  },
  {
   "id": "lucy",
@@ -367,7 +376,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Asteroids"
  },
  {
   "id": "psyche",
@@ -400,7 +410,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Asteroids"
  },
  {
   "id": "bepicolombo",
@@ -433,7 +444,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "The inner planets"
  },
  {
   "id": "hera",
@@ -466,7 +478,8 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Asteroids"
  },
  {
   "id": "osiris-apex",
@@ -499,6 +512,7 @@
     "kind": "encyclopedia",
     "licence": "CC BY-SA"
    }
-  ]
+  ],
+  "dest": "Asteroids"
  }
 ]
