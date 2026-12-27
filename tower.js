@@ -325,7 +325,7 @@ function hull(P){
     F.push({n,o,pts:on,c})}
   return F;
 }
-function crystalSVG(dg,color){
+function crystalSVG(dg,color,thumb){
   const S=SHAPES[dg.shape];if(!S)return "";const P=S(),F=hull(P);
   const ay=-.55,ax=.38,cy=Math.cos(ay),sy=Math.sin(ay),cx=Math.cos(ax),sx=Math.sin(ax);
   const rot=([x,y,z])=>{const x1=x*cy+z*sy,z1=-x*sy+z*cy;return [x1,y*cx-z1*sx,y*sx+z1*cx]};
@@ -344,6 +344,7 @@ function crystalSVG(dg,color){
     if(dg.deco==="striped-cube")lines([2,0,1][big],6);
     if((dg.deco==="side-lines"||dg.deco==="sheets")&&Math.abs(f.n[1])<.2)lines(1,dg.deco==="sheets"?9:7);
   });
+  if(thumb)return `<svg viewBox="${ox-K*1.15} ${oy-K*1.1} ${K*2.3} ${K*2.2}" class="tw-thumb" aria-hidden="true">${o}</svg>`;
   /* labels in two columns with leader lines */
   const FF=vis.slice().sort((a,b)=>rot(b.n)[2]-rot(a.n)[2]);
   const L=(dg.labels||[]).map(([t,a])=>{const p=pr(typeof a==="string"?(a[0]==="f"?FF[+a.slice(2)].c:P[+a.slice(2)]):a);
@@ -399,7 +400,7 @@ const KINDS={
       $("#twTests").querySelectorAll(".tw-opt").forEach(t=>t.onclick=()=>{const k=t.dataset.k;if(ran.has(k))return;ran.add(k);t.classList.add("on");
         $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(s.tests.find(x=>x.key===k).label)}.</b> ${esc(item.props[k]||"No result.")}</div>`);
         if(ran.size===s.tests.length){const ok=guess===item.name;$("#twM").textContent=(ok?`Your guess was right: ${item.name}. `:`It's ${item.name}, not ${guess}. `)+(item.note||"");
-          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",(item.diagram?crystalSVG(item.diagram,item.color):"")+fact(item,s));
+          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",(item.diagram?crystalSVG(item.diagram,item.color):PICS.organ.big(item))+fact(item,s));
           $("#twM").insertAdjacentHTML("afterend",`<button class="tw-opt" id="twNext" style="margin-top:8px">Next ${esc(s.noun||"specimen")}</button>`);$("#twNext").onclick=()=>KINDS.identify(w,s)}})});
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
@@ -443,6 +444,44 @@ function unit(w,s,u){
       $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)},fact(q,u,s))};
   show();
 }
+/* ---------- picture cabinets: organs and crystals as tiles, short cards ----------
+   A cabinet station with "art":"organ" or "art":"crystal" shows picture tiles. Its card leads with the picture,
+   shows the fields named in "chips" as short tags, and folds the full property list away. */
+const OK="#3a1a1e";
+const ORGANS={
+  heart:`<path d="M42 22 q-2 -12 6 -14 M54 22 q2 -14 14 -12 q8 2 6 10" stroke="#7a2a3a" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M50 72 C30 60 22 44 28 32 C33 22 44 22 50 30 C56 22 70 22 72 34 C75 48 66 62 50 72z" fill="#b23a48" stroke="${OK}" stroke-width="1.6"/><path d="M50 30 Q46 46 54 64" stroke="#7a1f2b" stroke-width="1.4" fill="none"/><path d="M34 38 q6 -4 10 2" stroke="#e07a86" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+  lungs:`<path d="M50 6 V30 M50 30 L40 40 M50 30 L60 40" stroke="#c9b8b0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M44 30 C30 26 20 44 20 62 C20 72 30 74 44 68z" fill="#e08a96" stroke="${OK}" stroke-width="1.6"/><path d="M56 30 C70 26 80 44 80 62 C80 72 70 74 56 68z" fill="#e08a96" stroke="${OK}" stroke-width="1.6"/><path d="M40 40 l-8 10 M40 40 l-4 16 M60 40 l8 10 M60 40 l4 16" stroke="#b25a68" stroke-width="1.4" fill="none"/>`,
+  liver:`<path d="M14 34 C20 20 60 16 86 26 C90 30 84 38 70 44 C52 54 30 62 20 56 C12 50 10 42 14 34z" fill="#8a3a2a" stroke="${OK}" stroke-width="1.6"/><path d="M56 22 Q54 36 60 48" stroke="#5a2418" stroke-width="1.4" fill="none"/><ellipse cx="46" cy="52" rx="6" ry="4" fill="#6a9a3a" stroke="${OK}"/>`,
+  stomach:`<path d="M36 6 Q38 18 44 22" stroke="#d98a7a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M42 18 C60 10 80 22 76 44 C72 66 44 76 30 64 C22 58 30 50 40 54 C50 58 58 48 54 38 C50 30 42 30 42 18z" fill="#e3a090" stroke="${OK}" stroke-width="1.6"/><path d="M34 62 q-8 4 -6 12" stroke="#d98a7a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M58 28 q10 8 8 20 M50 60 q10 -2 16 -10" stroke="#c07060" stroke-width="1.2" fill="none"/>`,
+  kidneys:`<path d="M24 16 C12 20 12 54 24 58 C34 62 38 48 32 40 C28 34 36 26 34 20 C32 14 28 14 24 16z" fill="#a8424a" stroke="${OK}" stroke-width="1.6"/><path d="M76 16 C88 20 88 54 76 58 C66 62 62 48 68 40 C72 34 64 26 66 20 C68 14 72 14 76 16z" fill="#a8424a" stroke="${OK}" stroke-width="1.6"/><path d="M32 40 Q40 56 44 76 M68 40 Q60 56 56 76" stroke="#e8d8a0" stroke-width="2.4" fill="none"/>`,
+  brain:`<path d="M18 46 C12 24 34 8 54 10 C76 10 90 26 84 44 C82 54 72 58 60 56 L56 66 L48 66 L46 56 C30 58 20 54 18 46z" fill="#e8b8c0" stroke="${OK}" stroke-width="1.6"/><path d="M60 56 C66 64 80 62 82 52" fill="#d8a0ac" stroke="${OK}" stroke-width="1.4"/><path d="M28 26 q6 6 0 12 q6 4 12 0 M44 16 q-2 8 6 10 q4 6 -2 12 M62 18 q-4 8 4 12 q6 2 4 10 M74 30 q-6 4 -2 10 M30 46 q8 -4 14 2 q6 -6 12 0" stroke="#b8808c" stroke-width="1.4" fill="none" stroke-linecap="round"/>`,
+  "small intestine":`<rect x="16" y="12" width="68" height="58" rx="10" fill="#f0c8a8" stroke="${OK}" stroke-width="1.4" opacity=".35"/><path d="M22 20 H78 Q84 20 84 26 Q84 32 78 32 H22 Q16 32 16 38 Q16 44 22 44 H78 Q84 44 84 50 Q84 56 78 56 H22 Q16 56 16 62 Q16 68 22 68 H70" stroke="#e8a088" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 20 H78 Q84 20 84 26 Q84 32 78 32 H22 Q16 32 16 38 Q16 44 22 44 H78 Q84 44 84 50 Q84 56 78 56 H22 Q16 56 16 62 Q16 68 22 68 H70" stroke="#c87868" stroke-width="1" fill="none"/>`,
+  skin:`<rect x="10" y="14" width="80" height="6" fill="#e8c4a0" stroke="${OK}"/><rect x="10" y="20" width="80" height="26" fill="#e89a9a" stroke="${OK}"/><rect x="10" y="46" width="80" height="22" fill="#f2dc8a" stroke="${OK}"/><path d="M40 4 Q42 14 40 22 L40 36" stroke="#4a3020" stroke-width="1.6" fill="none"/><ellipse cx="40" cy="38" rx="4" ry="6" fill="#d07a7a" stroke="${OK}"/><path d="M60 46 Q64 34 70 30 M22 46 Q26 36 18 28" stroke="#b02a3a" stroke-width="1.4" fill="none"/>${[18,30,52,66,80].map(x=>`<circle cx="${x}" cy="57" r="4" fill="#f8e8a8" stroke="#c8a850" stroke-width=".8"/>`).join("")}<text x="92" y="19" font-size="6" fill="currentColor" text-anchor="end" opacity=".0">.</text>`
+};
+const BODY_SPOT={heart:[33,46,5],lungs:[30,46,11],liver:[25,58,6],stomach:[35,58,5],kidneys:[30,65,8],brain:[30,12,8],"small intestine":[30,72,8],skin:null};
+function bodyMap(key){
+  const spot=BODY_SPOT[key],hl="#f5d76e";
+  const fig=`<circle cx="30" cy="13" r="10"/><rect x="26" y="22" width="8" height="5"/><path d="M16 28 Q30 24 44 28 L46 82 Q30 86 14 82z"/><path d="M16 30 L8 70 L12 71 L19 40z M44 30 L52 70 L48 71 L41 40z"/><path d="M16 82 L18 124 L26 124 L29 86z M44 82 L42 124 L34 124 L31 86z"/>`;
+  return `<svg viewBox="0 0 60 130" class="tw-body" aria-hidden="true"><g fill="${spot===null?hl:"#5a4a44"}" ${spot===null?'opacity=".75"':""} stroke="#2a1c16" stroke-width="1">${fig}</g>${spot?`<circle cx="${spot[0]}" cy="${spot[1]}" r="${spot[2]+3}" fill="${hl}" opacity=".3"/><circle cx="${spot[0]}" cy="${spot[1]}" r="${spot[2]}" fill="${hl}" stroke="#2a1c16" stroke-width=".8"/>`:""}</svg>`;
+}
+const PICS={
+  organ:{thumb:x=>{const k=x.name.toLowerCase();return ORGANS[k]?`<svg viewBox="0 0 100 80" class="tw-thumb tw-thumb-l" aria-hidden="true">${ORGANS[k]}</svg>`:""},
+    big:x=>{const k=x.name.toLowerCase();return ORGANS[k]?`<div class="tw-pic2">${bodyMap(k)}<svg viewBox="0 0 100 80" role="img" aria-label="Drawing of the ${esc(x.name.toLowerCase())}">${ORGANS[k]}</svg></div><p class="sm" style="text-align:center;margin:0">The gold spot shows where it sits in the body.</p>`:""}},
+  crystal:{thumb:x=>x.diagram?crystalSVG(x.diagram,x.color,1):"",big:x=>x.diagram?crystalSVG(x.diagram,x.color)+fact(x.diagram,x):""}
+};
+function picCabinet(w,s){
+  const P=PICS[s.art];
+  w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${P.thumb(x)}${esc(x.name)}</button>`,null,"tw-tiles")}<div id="twCab"></div>`;
+  w.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-i]").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
+    const ch=(s.chips||[]).map(k=>s.fields.find(f=>f.key===k)).filter(f=>f&&x.props[f.key]);
+    $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3>${P.big(x)}${ch.length?`<div class="tw-keys">${ch.map(f=>`<span><b>${esc(f.label)}:</b> ${esc(String(x.props[f.key]).split(/[:;,(]/)[0])}</span>`).join("")}</div>`:""}
+      <p>${esc(x.note||"")}</p><details style="margin-top:6px"><summary>All properties</summary><dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl></details>${fact(x,s)}`;
+    $("#twCab").scrollIntoView({behavior:"smooth",block:"start"})});
+}
+document.head.insertAdjacentHTML("beforeend",`<style>.tw-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px;margin:6px 0}.tw-tiles .tw-opt{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;text-align:center;font-size:14px;line-height:1.2;min-height:0}
+.tw-thumb{width:72px;height:50px;display:block;background:#0d1026;border-radius:5px;padding:2px}.tw-thumb-l{background:#f3e6cf}.tw-keys{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.tw-keys span{background:#00000022;border-radius:12px;padding:3px 10px;font-size:14px}
+.tw-pic2{display:grid;grid-template-columns:1fr 2fr;gap:8px;align-items:center;background:#f3e6cf;color:#2a1c16;border-radius:6px;padding:8px;margin:10px 0 4px}.tw-pic2 svg{width:100%;height:auto;display:block}.tw-body{max-height:170px}</style>`);
+{const cab=KINDS.cabinet;KINDS.cabinet=(w,s)=>s.art&&PICS[s.art]?picCabinet(w,s):cab(w,s)}
 let tick=null;const stopTimer=()=>{clearInterval(tick);tick=null};
 function runMission(w,s,m){
   stopTimer();const total=m.time||120;let left=total,hyp=-1;const got=new Set();const nm=esc(m.short||m.target);

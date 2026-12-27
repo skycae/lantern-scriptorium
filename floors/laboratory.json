@@ -804,7 +804,13 @@
     "streak"
    ],
    "confidence": 97,
-   "confWhy": "Standard mineral properties, tested in labs for over a century"
+   "confWhy": "Standard mineral properties, tested in labs for over a century",
+   "art": "crystal",
+   "chips": [
+    "hardness",
+    "streak",
+    "lustre"
+   ]
   }
  ],
  "minerals": [
