@@ -429,7 +429,12 @@
     "medline"
    ],
    "confidence": 97,
-   "confWhy": "Basic anatomy, settled for a long time"
+   "confWhy": "Basic anatomy, settled for a long time",
+   "art": "organ",
+   "chips": [
+    "system",
+    "size"
+   ]
   },
   {
    "type": "quiz",
