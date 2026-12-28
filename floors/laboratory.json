@@ -313,6 +313,158 @@
      "course": "L2"
     },
     {
+     "id": "cycle",
+     "title": "The rock cycle",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Rocks change",
+       "p": "Given millions of years, any rock can turn into any other kind. Geologists call this the rock cycle."
+      },
+      {
+       "h": "Melt and cool",
+       "p": "Rock that melts becomes magma. When it cools it makes new igneous rock, like granite or basalt.",
+       "pic": "rock:granite"
+      },
+      {
+       "h": "Break and settle",
+       "p": "Rain, ice and wind break rock into sand and mud. Rivers carry it away; buried layers harden into sedimentary rock.",
+       "pic": "rock:sandstone"
+      },
+      {
+       "h": "Squeeze and heat",
+       "p": "Deep burial heats and squeezes rock without melting it. Shale becomes slate; limestone becomes marble.",
+       "pic": "rock:marble"
+      }
+     ],
+     "check": {
+      "q": "Heat and pressure change limestone into what, without melting it?",
+      "a": [
+       "Marble",
+       "Granite",
+       "Sandstone"
+      ],
+      "ok": 0,
+      "why": "Marble is metamorphic limestone."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+    },
+    {
+     "id": "plates",
+     "title": "Moving plates",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "A cracked shell",
+       "p": "Earth's rocky outer shell is broken into about a dozen big plates. They move a few centimetres a year, about as fast as your fingernails grow."
+      },
+      {
+       "h": "Pulling apart",
+       "p": "Where plates pull apart, magma rises and makes new sea floor, like the Mid-Atlantic Ridge."
+      },
+      {
+       "h": "Crashing together",
+       "p": "Where plates collide, one may dive under the other, or both crumple into mountains like the Himalayas.",
+       "pic": "land:fold"
+      },
+      {
+       "h": "Sliding past",
+       "p": "Where plates slide past each other, rocks catch and then slip: earthquakes, as on the San Andreas Fault.",
+       "pic": "land:fault"
+      }
+     ],
+     "check": {
+      "q": "About how fast do the plates move?",
+      "a": [
+       "They don't move",
+       "A few centimetres a year",
+       "A few metres a day"
+      ],
+      "ok": 1,
+      "why": "About as fast as fingernails grow."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+    },
+    {
+     "id": "quakes",
+     "title": "Volcanoes and earthquakes",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "The Ring of Fire",
+       "p": "Most of the world's volcanoes and earthquakes sit along plate edges, especially around the Pacific Ocean.",
+       "pic": "land:volcano"
+      },
+      {
+       "h": "Two kinds of volcano",
+       "p": "Runny lava builds wide, gentle shield volcanoes like Mauna Loa. Sticky, gassy lava builds steep cones like Mount Fuji, which erupt more explosively."
+      },
+      {
+       "h": "Measuring a quake",
+       "p": "Each step up the magnitude scale releases about 32 times more energy. A magnitude 7 is about 1,000 times stronger than a 5."
+      }
+     ],
+     "check": {
+      "q": "Which kind of volcano is Mauna Loa?",
+      "a": [
+       "A steep cone",
+       "It is not a volcano",
+       "A shield volcano"
+      ],
+      "ok": 2,
+      "why": "Runny lava spreads out into a wide shield."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+    },
+    {
+     "id": "erosion",
+     "title": "Weathering, erosion and landforms",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "Weathering",
+       "p": "Rock breaks down where it sits: water freezes in cracks and wedges them open, roots split stone, and acid rain dissolves it."
+      },
+      {
+       "h": "Erosion",
+       "p": "Water, wind, ice and gravity carry the pieces away. Rivers carve V-shaped valleys; glaciers grind U-shaped ones.",
+       "pic": "land:uvalley"
+      },
+      {
+       "h": "Deposition",
+       "p": "When water or wind slows down, it drops what it carries: deltas at river mouths, dunes in deserts, sand on beaches.",
+       "pic": "land:delta"
+      }
+     ],
+     "check": {
+      "q": "A U-shaped valley was most likely carved by…",
+      "a": [
+       "A glacier",
+       "A river",
+       "The wind"
+      ],
+      "ok": 0,
+      "why": "Rivers make V shapes; glaciers make U shapes."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+    },
+    {
      "id": "deeptime",
      "title": "Deep time",
      "level": "Beginner",
@@ -378,6 +530,122 @@
       "why": "Corundum: red from chromium is ruby; other colours are sapphire."
      },
      "course": "L4"
+    },
+    {
+     "id": "fossils",
+     "title": "How fossils form",
+     "course": "L4",
+     "cards": [
+      {
+       "h": "Buried fast",
+       "p": "A fossil usually forms when a living thing is buried quickly in mud or sand, before it rots or is eaten.",
+       "pic": "fossil:ammonite"
+      },
+      {
+       "h": "Turned to stone",
+       "p": "Hard parts like shells, bones and teeth last best. Minerals seep in and fill the spaces until it is stone.",
+       "pic": "fossil:bone"
+      },
+      {
+       "h": "Not just bodies",
+       "p": "Footprints, burrows and even droppings can be fossils too. They are called trace fossils."
+      },
+      {
+       "h": "A rare gift",
+       "p": "Almost nothing that ever lived became a fossil, so every one is a lucky survivor."
+      }
+     ],
+     "check": {
+      "q": "Which part of an animal is most likely to become a fossil?",
+      "a": [
+       "Its eyes",
+       "Its teeth",
+       "Its skin"
+      ],
+      "ok": 1,
+      "why": "Hard parts like teeth and bones last longest."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+    },
+    {
+     "id": "dating",
+     "title": "How old is that rock?",
+     "course": "L4",
+     "cards": [
+      {
+       "h": "Which came first?",
+       "p": "In undisturbed layers, the lowest is oldest. A crack of lava that cuts through layers is younger than they are.",
+       "pic": "land:canyon"
+      },
+      {
+       "h": "Atomic clocks",
+       "p": "Some atoms, like uranium, slowly change into others at a steady rate. Measuring how much has changed tells a rock's age in years."
+      },
+      {
+       "h": "The oldest bits",
+       "p": "Tiny zircon crystals from Western Australia are about 4.4 billion years old, the oldest known pieces of Earth."
+      },
+      {
+       "h": "Earth's age",
+       "p": "Meteorites and the oldest rocks give Earth an age of about 4.54 billion years."
+      }
+     ],
+     "check": {
+      "q": "A lava crack cuts through three rock layers. Which is youngest?",
+      "a": [
+       "The bottom layer",
+       "The top layer",
+       "The lava crack"
+      ],
+      "ok": 2,
+      "why": "Something that cuts through layers must be younger than them."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+    },
+    {
+     "id": "gems2",
+     "title": "From rock to gem",
+     "course": "L4",
+     "cards": [
+      {
+       "h": "Same mineral, new name",
+       "p": "Many gems are common minerals in rare colours. Ruby and sapphire are corundum; emerald is beryl; amethyst is quartz.",
+       "pic": "gem:ruby"
+      },
+      {
+       "h": "Born deep",
+       "p": "Diamonds grow about 150 km down and ride up in rare, fast volcanic eruptions.",
+       "pic": "gem:diamond"
+      },
+      {
+       "h": "Cut to sparkle",
+       "p": "A gem cutter grinds flat faces, called facets, at angles that bounce light back to your eye.",
+       "pic": "gem:emerald"
+      }
+     ],
+     "check": {
+      "q": "What mineral is a sapphire?",
+      "a": [
+       "Corundum",
+       "Quartz",
+       "Beryl"
+      ],
+      "ok": 0,
+      "why": "Sapphire is corundum of any colour except red."
+     },
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
     }
    ],
    "sources": [
@@ -760,6 +1028,266 @@
      "why": "Crystals grow inward from the walls of a hollow space.",
      "topic": "Rocks",
      "course": "L2"
+    },
+    {
+     "q": "Which rock is so full of gas bubbles that it can float?",
+     "a": [
+      "Pumice",
+      "Basalt",
+      "Marble",
+      "Shale"
+     ],
+     "ok": 0,
+     "why": "Pumice is frothy volcanic glass.",
+     "topic": "Rocks",
+     "course": "L2"
+    },
+    {
+     "q": "Slate forms when what happens to shale?",
+     "a": [
+      "It is squeezed and heated",
+      "It melts",
+      "It is worn into sand",
+      "It dissolves"
+     ],
+     "ok": 0,
+     "why": "Slate is metamorphic shale.",
+     "topic": "Rocks",
+     "course": "L2"
+    },
+    {
+     "q": "Gneiss is easy to spot by its…",
+     "a": [
+      "Light and dark stripes",
+      "Floating",
+      "Fizzing in acid",
+      "Glassy shine"
+     ],
+     "ok": 0,
+     "why": "Its minerals sort into bands.",
+     "topic": "Rocks",
+     "course": "L2"
+    },
+    {
+     "q": "What does a conglomerate's rounded pebbles tell you?",
+     "a": [
+      "They tumbled in water",
+      "They cooled from lava",
+      "They were squeezed",
+      "They fell from space"
+     ],
+     "ok": 0,
+     "why": "Water rounds pebbles as it rolls them.",
+     "topic": "Rocks",
+     "course": "L2"
+    },
+    {
+     "q": "Which rock family forms when magma cools?",
+     "a": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic",
+      "Fossil"
+     ],
+     "ok": 0,
+     "why": "Igneous means 'from fire'.",
+     "topic": "Rock cycle",
+     "course": "L2"
+    },
+    {
+     "q": "What happens where two plates pull apart under the ocean?",
+     "a": [
+      "New sea floor forms",
+      "Mountains crumple",
+      "Nothing",
+      "The ocean freezes"
+     ],
+     "ok": 0,
+     "why": "Magma rises and makes new crust.",
+     "topic": "Plates",
+     "course": "L3"
+    },
+    {
+     "q": "The Himalayas formed because…",
+     "a": [
+      "India pushed into Asia",
+      "A volcano erupted",
+      "A glacier dug them",
+      "Wind piled them up"
+     ],
+     "ok": 0,
+     "why": "Colliding plates crumple rock into mountains.",
+     "topic": "Plates",
+     "course": "L3"
+    },
+    {
+     "q": "An earthquake happens when…",
+     "a": [
+      "Rocks slip suddenly along a fault",
+      "Lava cools",
+      "A river floods",
+      "A glacier melts"
+     ],
+     "ok": 0,
+     "why": "The sudden slip sends out shaking waves.",
+     "topic": "Earthquakes",
+     "course": "L3"
+    },
+    {
+     "q": "Each step up the earthquake magnitude scale releases about how much more energy?",
+     "a": [
+      "32 times",
+      "2 times",
+      "10 times",
+      "1,000 times"
+     ],
+     "ok": 0,
+     "why": "Two steps is about 1,000 times.",
+     "topic": "Earthquakes",
+     "course": "L3"
+    },
+    {
+     "q": "Where are most of the world's volcanoes?",
+     "a": [
+      "Along plate edges",
+      "In the middle of deserts",
+      "At the North Pole",
+      "Spread out evenly"
+     ],
+     "ok": 0,
+     "why": "Especially around the Pacific Ring of Fire.",
+     "topic": "Volcanoes",
+     "course": "L3"
+    },
+    {
+     "q": "Which shape of valley does a river usually carve?",
+     "a": [
+      "V-shaped",
+      "U-shaped",
+      "Square",
+      "Round"
+     ],
+     "ok": 0,
+     "why": "Glaciers make U shapes.",
+     "topic": "Landforms",
+     "course": "L3"
+    },
+    {
+     "q": "A delta forms where a river…",
+     "a": [
+      "Slows and drops sediment",
+      "Freezes",
+      "Falls over a cliff",
+      "Starts in the hills"
+     ],
+     "ok": 0,
+     "why": "Slow water can't carry its sand and mud.",
+     "topic": "Landforms",
+     "course": "L3"
+    },
+    {
+     "q": "Stalactites hang from a cave's…",
+     "a": [
+      "Ceiling",
+      "Floor",
+      "Walls only",
+      "Entrance"
+     ],
+     "ok": 0,
+     "why": "Stalagmites grow up from the floor.",
+     "topic": "Landforms",
+     "course": "L3"
+    },
+    {
+     "q": "Water freezing in a crack breaks rock because ice…",
+     "a": [
+      "Takes up more space",
+      "Is very hot",
+      "Is acidic",
+      "Is heavier than rock"
+     ],
+     "ok": 0,
+     "why": "Water expands about 9% when it freezes.",
+     "topic": "Weathering",
+     "course": "L3"
+    },
+    {
+     "q": "Ammonites were relatives of…",
+     "a": [
+      "Squid and octopus",
+      "Snails only",
+      "Crabs",
+      "Fish"
+     ],
+     "ok": 0,
+     "why": "They were shelled cephalopods.",
+     "topic": "Fossils",
+     "course": "L4"
+    },
+    {
+     "q": "A dinosaur footprint is called a…",
+     "a": [
+      "Trace fossil",
+      "Body fossil",
+      "Mineral",
+      "Gem"
+     ],
+     "ok": 0,
+     "why": "Trace fossils record what an animal did.",
+     "topic": "Fossils",
+     "course": "L4"
+    },
+    {
+     "q": "Which living animals are dinosaurs?",
+     "a": [
+      "Birds",
+      "Lizards",
+      "Crocodiles",
+      "Frogs"
+     ],
+     "ok": 0,
+     "why": "Birds evolved from small feathered dinosaurs.",
+     "topic": "Fossils",
+     "course": "L4"
+    },
+    {
+     "q": "About how old are the oldest known bits of Earth, zircon crystals from Australia?",
+     "a": [
+      "4.4 billion years",
+      "4,400 years",
+      "44 million years",
+      "440 billion years"
+     ],
+     "ok": 0,
+     "why": "Older than any whole rock found.",
+     "topic": "Deep time",
+     "course": "L4"
+    },
+    {
+     "q": "Most blue topaz in shops got its colour from…",
+     "a": [
+      "Radiation and heat treatment",
+      "Natural chromium",
+      "Paint",
+      "Sea water"
+     ],
+     "ok": 0,
+     "why": "It starts out colourless.",
+     "topic": "Gems",
+     "course": "L4"
+    },
+    {
+     "q": "What makes the rainbow flashes in opal?",
+     "a": [
+      "Tiny stacked balls of silica",
+      "Oil inside it",
+      "Paint",
+      "Trapped insects"
+     ],
+     "ok": 0,
+     "why": "The spheres split light like a prism.",
+     "topic": "Gems",
+     "course": "L4"
     }
    ],
    "sources": [
@@ -774,7 +1302,7 @@
    "type": "cabinet",
    "title": "Collection cabinet",
    "blurb": "Every mineral's properties in one place",
-   "intro": "Tap a specimen to see its crystal shape and properties. These are the ones the test bench uses.",
+   "intro": "Tap a picture to see what it is. Minerals, then rocks, landforms, fossils and gems: one shelf for each course.",
    "fields": [
     {
      "key": "hardness",
@@ -797,14 +1325,113 @@
      "label": "As a gem"
     }
    ],
-   "items": "@minerals",
+   "items": [
+    "@minerals",
+    "@rocks",
+    "@landforms",
+    "@fossils",
+    "@gems"
+   ],
    "sources": [
     "earle",
     "mohs",
     "streak"
    ],
    "confidence": 97,
-   "confWhy": "Standard mineral properties, tested in labs for over a century"
+   "confWhy": "Standard mineral properties, tested in labs for over a century",
+   "art": "crystal",
+   "chips": [
+    "hardness",
+    "streak",
+    "lustre"
+   ],
+   "sets": {
+    "rock": {
+     "fields": [
+      {
+       "key": "family",
+       "label": "Family"
+      },
+      {
+       "key": "how",
+       "label": "How it forms"
+      },
+      {
+       "key": "grain",
+       "label": "Grains"
+      },
+      {
+       "key": "where",
+       "label": "Where"
+      }
+     ],
+     "chips": [
+      "family"
+     ]
+    },
+    "land": {
+     "fields": [
+      {
+       "key": "process",
+       "label": "What happens"
+      },
+      {
+       "key": "by",
+       "label": "Made by"
+      },
+      {
+       "key": "example",
+       "label": "See it at"
+      },
+      {
+       "key": "speed",
+       "label": "How fast"
+      }
+     ],
+     "chips": [
+      "example"
+     ]
+    },
+    "fossil": {
+     "fields": [
+      {
+       "key": "what",
+       "label": "What it is"
+      },
+      {
+       "key": "age",
+       "label": "When"
+      },
+      {
+       "key": "how",
+       "label": "How it fossilised"
+      }
+     ],
+     "chips": [
+      "age"
+     ]
+    },
+    "gem": {
+     "fields": [
+      {
+       "key": "mineral",
+       "label": "Mineral"
+      },
+      {
+       "key": "colour",
+       "label": "Colour"
+      },
+      {
+       "key": "hardness",
+       "label": "Hardness"
+      }
+     ],
+     "chips": [
+      "mineral",
+      "hardness"
+     ]
+    }
+   }
   }
  ],
  "minerals": [
@@ -1577,6 +2204,886 @@
    "url": "https://en.wikipedia.org/wiki/Age_of_Earth",
    "kind": "encyclopedia",
    "licence": "CC BY-SA"
+  },
+  "earle-rocks": {
+   "title": "Earle, Physical Geology: Igneous, Sedimentary and Metamorphic Rocks (ch. 3, 6, 7)",
+   "url": "https://opentextbc.ca/physicalgeology2ed/part/chapter-3-intrusive-igneous-rocks/",
+   "kind": "textbook",
+   "licence": "CC BY 4.0"
+  },
+  "earle-plates": {
+   "title": "Earle, Physical Geology: Plate Tectonics (ch. 10)",
+   "url": "https://opentextbc.ca/physicalgeology2ed/part/chapter-10-plate-tectonics/",
+   "kind": "textbook",
+   "licence": "CC BY 4.0"
+  },
+  "earle-time": {
+   "title": "Earle, Physical Geology: Geological Time (ch. 8)",
+   "url": "https://opentextbc.ca/physicalgeology2ed/part/chapter-8-geological-time/",
+   "kind": "textbook",
+   "licence": "CC BY 4.0"
+  },
+  "usgs-volc": {
+   "title": "USGS Volcano Hazards Program",
+   "url": "https://www.usgs.gov/programs/VHP",
+   "kind": "agency",
+   "licence": "PD"
+  },
+  "usgs-quake": {
+   "title": "USGS Earthquake Hazards Program",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards",
+   "kind": "agency",
+   "licence": "PD"
+  },
+  "nps": {
+   "title": "US National Park Service: geology",
+   "url": "https://www.nps.gov/subjects/geology/index.htm",
+   "kind": "agency",
+   "licence": "PD"
   }
- }
+ },
+ "rocks": [
+  {
+   "name": "Granite",
+   "art": "rock",
+   "look": "granite",
+   "props": {
+    "family": "Igneous (intrusive)",
+    "how": "Magma cooled slowly, deep underground",
+    "grain": "Coarse: big crystals of quartz, feldspar and mica you can see",
+    "where": "The roots of continents; countertops and old buildings"
+   },
+   "note": "Slow cooling gives crystals time to grow big.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Granite",
+     "url": "https://en.wikipedia.org/wiki/Granite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Igneous: cooled underground"
+  },
+  {
+   "name": "Basalt",
+   "art": "rock",
+   "look": "basalt",
+   "props": {
+    "family": "Igneous (extrusive)",
+    "how": "Lava cooled quickly at the surface",
+    "grain": "Fine: crystals too small to see",
+    "where": "The ocean floor, Hawaii, Iceland"
+   },
+   "note": "The most common rock of the ocean floor.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Basalt",
+     "url": "https://en.wikipedia.org/wiki/Basalt",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Igneous: cooled at the surface"
+  },
+  {
+   "name": "Obsidian",
+   "art": "rock",
+   "look": "obsidian",
+   "props": {
+    "family": "Igneous (volcanic glass)",
+    "how": "Lava cooled so fast no crystals grew",
+    "grain": "None: it is a natural glass",
+    "where": "Young volcanic areas"
+   },
+   "note": "Breaks with razor-sharp curved edges; people made blades from it.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Obsidian",
+     "url": "https://en.wikipedia.org/wiki/Obsidian",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Igneous: cooled at the surface"
+  },
+  {
+   "name": "Pumice",
+   "art": "rock",
+   "look": "pumice",
+   "props": {
+    "family": "Igneous (volcanic)",
+    "how": "Frothy, gassy lava that cooled full of bubbles",
+    "grain": "Glassy foam full of holes",
+    "where": "Explosive volcanoes"
+   },
+   "note": "So full of air bubbles it can float on water.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Pumice",
+     "url": "https://en.wikipedia.org/wiki/Pumice",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Igneous: cooled at the surface"
+  },
+  {
+   "name": "Sandstone",
+   "art": "rock",
+   "look": "sandstone",
+   "props": {
+    "family": "Sedimentary",
+    "how": "Sand grains buried and cemented together",
+    "grain": "Sand-sized grains, often in layers",
+    "where": "Old deserts, beaches and river beds"
+   },
+   "note": "Run a finger over it and you feel the sand.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Sandstone",
+     "url": "https://en.wikipedia.org/wiki/Sandstone",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Sedimentary: made of bits"
+  },
+  {
+   "name": "Conglomerate",
+   "art": "rock",
+   "look": "conglomerate",
+   "props": {
+    "family": "Sedimentary",
+    "how": "Rounded pebbles cemented in sand",
+    "grain": "Pebbles you can see, in finer sand",
+    "where": "Old river beds and beaches"
+   },
+   "note": "Rounded pebbles mean they tumbled in water first.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Conglomerate",
+     "url": "https://en.wikipedia.org/wiki/Conglomerate",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Sedimentary: made of bits"
+  },
+  {
+   "name": "Shale",
+   "art": "rock",
+   "look": "shale",
+   "props": {
+    "family": "Sedimentary",
+    "how": "Mud and clay pressed into rock",
+    "grain": "Very fine; splits into thin layers",
+    "where": "Old lake and sea floors"
+   },
+   "note": "The most common sedimentary rock.",
+   "confidence": 90,
+   "confWhy": "Shale and other mudrocks are widely reported as the most abundant sedimentary rocks",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Shale",
+     "url": "https://en.wikipedia.org/wiki/Shale",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Sedimentary: made of bits"
+  },
+  {
+   "name": "Limestone",
+   "art": "rock",
+   "look": "limestone",
+   "props": {
+    "family": "Sedimentary",
+    "how": "Mostly calcite, often from shells and skeletons of sea creatures",
+    "grain": "Fine to shelly; may hold fossils",
+    "where": "Old warm, shallow seas"
+   },
+   "note": "Fizzes in weak acid, because it is calcite.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Limestone",
+     "url": "https://en.wikipedia.org/wiki/Limestone",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Sedimentary: from living things"
+  },
+  {
+   "name": "Slate",
+   "art": "rock",
+   "look": "slate",
+   "props": {
+    "family": "Metamorphic (from shale)",
+    "how": "Shale squeezed and gently heated",
+    "grain": "Very fine; splits into flat sheets",
+    "where": "Mountain belts"
+   },
+   "note": "Used for roofs and old school blackboards.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Slate",
+     "url": "https://en.wikipedia.org/wiki/Slate",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Metamorphic: changed by heat and pressure"
+  },
+  {
+   "name": "Schist",
+   "art": "rock",
+   "look": "schist",
+   "props": {
+    "family": "Metamorphic (from mudrock)",
+    "how": "Mudrock heated and squeezed more than slate",
+    "grain": "Shiny, sparkly flakes of mica lined up",
+    "where": "Deep in old mountain belts"
+   },
+   "note": "Often sparkles with mica and holds red garnets.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Schist",
+     "url": "https://en.wikipedia.org/wiki/Schist",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Metamorphic: changed by heat and pressure"
+  },
+  {
+   "name": "Gneiss",
+   "art": "rock",
+   "look": "gneiss",
+   "props": {
+    "family": "Metamorphic (high grade)",
+    "how": "Rock heated and squeezed so hard its minerals sorted into bands",
+    "grain": "Coarse, with light and dark stripes",
+    "where": "The cores of ancient mountains"
+   },
+   "note": "Some of Earth's oldest rocks are gneiss, about 4 billion years old.",
+   "confidence": 94,
+   "confWhy": "The Acasta Gneiss in Canada is dated at about 4.0 billion years",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Gneiss",
+     "url": "https://en.wikipedia.org/wiki/Gneiss",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Metamorphic: changed by heat and pressure"
+  },
+  {
+   "name": "Marble",
+   "art": "rock",
+   "look": "marble",
+   "props": {
+    "family": "Metamorphic (from limestone)",
+    "how": "Limestone heated until its calcite grew new crystals",
+    "grain": "Sugary crystals; often veined",
+    "where": "Mountain belts; famous quarries in Carrara, Italy"
+   },
+   "note": "Michelangelo's David is carved from Carrara marble.",
+   "confidence": 96,
+   "confWhy": "Standard rock classification, the same in every geology textbook",
+   "sources": [
+    "earle-rocks",
+    {
+     "title": "Wikipedia: Marble",
+     "url": "https://en.wikipedia.org/wiki/Marble",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L2",
+   "group": "Metamorphic: changed by heat and pressure"
+  }
+ ],
+ "landforms": [
+  {
+   "name": "Volcano",
+   "art": "land",
+   "look": "volcano",
+   "props": {
+    "process": "Melted rock rises and erupts at the surface",
+    "by": "Heat inside the Earth; plate edges and hot spots",
+    "example": "Mount Fuji, Japan; Mauna Loa, Hawaii",
+    "speed": "One eruption can build new land in days"
+   },
+   "note": "Most volcanoes sit along plate boundaries, especially around the Pacific's 'Ring of Fire'.",
+   "confidence": 95,
+   "confWhy": "Mapped by volcano observatories worldwide",
+   "sources": [
+    "usgs-volc",
+    {
+     "title": "Wikipedia: Volcano",
+     "url": "https://en.wikipedia.org/wiki/Volcano",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Made by forces inside the Earth"
+  },
+  {
+   "name": "Fault",
+   "art": "land",
+   "look": "fault",
+   "props": {
+    "process": "Rocks break and slide past each other",
+    "by": "Moving tectonic plates",
+    "example": "San Andreas Fault, California",
+    "speed": "Sudden slips cause earthquakes"
+   },
+   "note": "When a fault slips suddenly, the shaking is an earthquake.",
+   "confidence": 97,
+   "confWhy": "Measured directly by seismometers and GPS",
+   "sources": [
+    "usgs-quake",
+    {
+     "title": "Wikipedia: San Andreas Fault",
+     "url": "https://en.wikipedia.org/wiki/San_Andreas_Fault",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Made by forces inside the Earth"
+  },
+  {
+   "name": "Fold mountains",
+   "art": "land",
+   "look": "fold",
+   "props": {
+    "process": "Two plates push together and rock layers crumple",
+    "by": "Colliding plates",
+    "example": "The Himalayas, where India pushes into Asia",
+    "speed": "Millions of years; still rising a few mm a year"
+   },
+   "note": "Sea-floor fossils sit near the top of Mount Everest, pushed up from an ancient sea.",
+   "confidence": 93,
+   "confWhy": "Plate collision is settled; the exact uplift rate varies by place",
+   "sources": [
+    "earle-plates",
+    {
+     "title": "Wikipedia: Himalayas",
+     "url": "https://en.wikipedia.org/wiki/Himalayas",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Made by forces inside the Earth"
+  },
+  {
+   "name": "River canyon",
+   "art": "land",
+   "look": "canyon",
+   "props": {
+    "process": "A river cuts down through rock layers",
+    "by": "Running water and the sand it carries",
+    "example": "The Grand Canyon, cut by the Colorado River",
+    "speed": "Millions of years"
+   },
+   "note": "The rocks at the bottom of the Grand Canyon are almost 2 billion years old.",
+   "confidence": 85,
+   "confWhy": "Rock ages are well measured; how fast the canyon was carved is still debated",
+   "sources": [
+    "nps",
+    {
+     "title": "Wikipedia: Grand Canyon",
+     "url": "https://en.wikipedia.org/wiki/Grand_Canyon",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Carved by water, ice and wind"
+  },
+  {
+   "name": "Glacier valley",
+   "art": "land",
+   "look": "uvalley",
+   "props": {
+    "process": "A glacier grinds a valley into a U shape",
+    "by": "Moving ice dragging rocks along",
+    "example": "Yosemite Valley, California",
+    "speed": "Thousands of years"
+   },
+   "note": "Rivers carve V-shaped valleys; glaciers carve U-shaped ones.",
+   "confidence": 95,
+   "confWhy": "Standard glacial geology",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: U-shaped valley",
+     "url": "https://en.wikipedia.org/wiki/U-shaped_valley",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Carved by water, ice and wind"
+  },
+  {
+   "name": "Sand dunes",
+   "art": "land",
+   "look": "dunes",
+   "props": {
+    "process": "Wind piles up loose sand",
+    "by": "Wind",
+    "example": "The Sahara Desert",
+    "speed": "Some dunes creep several metres a year"
+   },
+   "note": "Dunes move: wind lifts sand up the gentle side and it slides down the steep side.",
+   "confidence": 92,
+   "confWhy": "Dune movement is measured; speeds differ a lot",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Dune",
+     "url": "https://en.wikipedia.org/wiki/Dune",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Carved by water, ice and wind"
+  },
+  {
+   "name": "River delta",
+   "art": "land",
+   "look": "delta",
+   "props": {
+    "process": "A river slows at the sea and drops its sand and mud",
+    "by": "Water slowing down",
+    "example": "The Nile Delta, Egypt",
+    "speed": "Grows over thousands of years"
+   },
+   "note": "Named after the Greek letter delta, because the Nile's is a triangle.",
+   "confidence": 94,
+   "confWhy": "Standard; the name's origin goes back to Herodotus",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: River delta",
+     "url": "https://en.wikipedia.org/wiki/River_delta",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Built from dropped sediment"
+  },
+  {
+   "name": "Limestone cave",
+   "art": "land",
+   "look": "cave",
+   "props": {
+    "process": "Slightly acidic rainwater dissolves limestone",
+    "by": "Water, with dripping calcite building stalactites",
+    "example": "Mammoth Cave, Kentucky, the longest known cave system",
+    "speed": "Stalactites grow about the thickness of a coin in years"
+   },
+   "note": "Stalactites hang from the ceiling; stalagmites grow up from the floor.",
+   "confidence": 90,
+   "confWhy": "Cave formation is settled; growth rates vary widely",
+   "sources": [
+    "nps",
+    {
+     "title": "Wikipedia: Mammoth Cave National Park",
+     "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L3",
+   "group": "Built from dropped sediment"
+  }
+ ],
+ "fossils": [
+  {
+   "name": "Trilobite",
+   "art": "fossil",
+   "look": "trilobite",
+   "props": {
+    "what": "An extinct sea animal with a hard, three-lobed shell, related to insects and crabs",
+    "age": "About 521 to 252 million years ago",
+    "how": "Hard shell buried in sea-floor mud"
+   },
+   "note": "Trilobites had some of the earliest complex eyes, made of calcite crystals.",
+   "confidence": 95,
+   "confWhy": "Dates from the international time scale; the eye lenses are well studied",
+   "sources": [
+    "earle-time",
+    {
+     "title": "Wikipedia: Trilobite",
+     "url": "https://en.wikipedia.org/wiki/Trilobite",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Fossils"
+  },
+  {
+   "name": "Ammonite",
+   "art": "fossil",
+   "look": "ammonite",
+   "props": {
+    "what": "An extinct sea animal with a coiled shell, related to squid and octopus",
+    "age": "About 400 to 66 million years ago",
+    "how": "Shell buried and filled with minerals"
+   },
+   "note": "They died out with the dinosaurs. Geologists use them to date rock layers.",
+   "confidence": 92,
+   "confWhy": "Range from the time scale; first appearance depends on how ammonoids are defined",
+   "sources": [
+    "earle-time",
+    {
+     "title": "Wikipedia: Ammonoidea",
+     "url": "https://en.wikipedia.org/wiki/Ammonoidea",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Fossils"
+  },
+  {
+   "name": "Fern fossil",
+   "art": "fossil",
+   "look": "fern",
+   "props": {
+    "what": "The print of a fern leaf",
+    "age": "Common from about 359 to 299 million years ago (the Carboniferous)",
+    "how": "Leaf pressed flat in mud, leaving a dark film"
+   },
+   "note": "Swamp plants like these became much of the world's coal.",
+   "confidence": 93,
+   "confWhy": "Carboniferous dates from the time scale",
+   "sources": [
+    "earle-time",
+    {
+     "title": "Wikipedia: Carboniferous",
+     "url": "https://en.wikipedia.org/wiki/Carboniferous",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Fossils"
+  },
+  {
+   "name": "Shark tooth",
+   "art": "fossil",
+   "look": "tooth",
+   "props": {
+    "what": "A shark tooth; sharks lose and regrow teeth all their lives",
+    "age": "Sharks: over 400 million years; megalodon died out about 3.6 million years ago",
+    "how": "Hard tooth enamel lasts where skeletons of cartilage rot"
+   },
+   "note": "Megalodon teeth can be bigger than your hand.",
+   "confidence": 80,
+   "confWhy": "Shark origins are well dated; megalodon's extinction date is still debated",
+   "sources": [
+    "earle-time",
+    {
+     "title": "Wikipedia: Megalodon",
+     "url": "https://en.wikipedia.org/wiki/Megalodon",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Fossils"
+  },
+  {
+   "name": "Dinosaur bone",
+   "art": "fossil",
+   "look": "bone",
+   "props": {
+    "what": "Bone turned to stone as minerals filled its spaces",
+    "age": "Dinosaurs: about 230 to 66 million years ago",
+    "how": "Bone buried fast, then minerals seeped in"
+   },
+   "note": "Birds are living dinosaurs, so dinosaurs never fully died out.",
+   "confidence": 95,
+   "confWhy": "Dates from the time scale; the bird link is strongly supported",
+   "sources": [
+    "earle-time",
+    {
+     "title": "Wikipedia: Dinosaur",
+     "url": "https://en.wikipedia.org/wiki/Dinosaur",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Fossils"
+  },
+  {
+   "name": "Amber",
+   "art": "fossil",
+   "look": "amber",
+   "props": {
+    "what": "Fossilised tree resin, sometimes with insects trapped inside",
+    "age": "Baltic amber is about 40 million years old",
+    "how": "Sticky resin trapped the insect and hardened"
+   },
+   "note": "Amber can keep a tiny insect perfect for tens of millions of years.",
+   "confidence": 80,
+   "confWhy": "Baltic amber ages are given as roughly 34 to 48 million years",
+   "sources": [
+    "earle-time",
+    {
+     "title": "Wikipedia: Amber",
+     "url": "https://en.wikipedia.org/wiki/Amber",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Fossils"
+  }
+ ],
+ "gems": [
+  {
+   "name": "Diamond",
+   "art": "gem",
+   "look": "#e8f6ff",
+   "props": {
+    "mineral": "Carbon",
+    "colour": "Clear; tiny traces add yellow, blue or pink",
+    "hardness": "10, the hardest natural mineral"
+   },
+   "note": "Forms about 150 km deep and is carried up in rare, fast volcanic pipes.",
+   "confidence": 92,
+   "confWhy": "Depth of formation is well established; exact depth varies",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Diamond",
+     "url": "https://en.wikipedia.org/wiki/Diamond",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Ruby",
+   "art": "gem",
+   "look": "#c8203a",
+   "props": {
+    "mineral": "Corundum",
+    "colour": "Red, from a little chromium",
+    "hardness": "9"
+   },
+   "note": "Ruby and sapphire are the same mineral in different colours.",
+   "confidence": 97,
+   "confWhy": "Standard gemmology",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Ruby",
+     "url": "https://en.wikipedia.org/wiki/Ruby",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Sapphire",
+   "art": "gem",
+   "look": "#2a4fc8",
+   "props": {
+    "mineral": "Corundum",
+    "colour": "Blue from iron and titanium; other colours too",
+    "hardness": "9"
+   },
+   "note": "Any gem corundum that is not red is called sapphire.",
+   "confidence": 96,
+   "confWhy": "Standard gemmology",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Sapphire",
+     "url": "https://en.wikipedia.org/wiki/Sapphire",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Emerald",
+   "art": "gem",
+   "look": "#1f9a5a",
+   "props": {
+    "mineral": "Beryl",
+    "colour": "Green, from chromium or vanadium",
+    "hardness": "7.5 to 8"
+   },
+   "note": "Most emeralds have tiny inside flaws, which gemmologists call their 'garden'.",
+   "confidence": 94,
+   "confWhy": "Standard gemmology",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Emerald",
+     "url": "https://en.wikipedia.org/wiki/Emerald",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Amethyst",
+   "art": "gem",
+   "look": "#8a4cc8",
+   "props": {
+    "mineral": "Quartz",
+    "colour": "Purple, from iron plus natural radiation",
+    "hardness": "7"
+   },
+   "note": "Its name comes from the Greek for 'not drunk'.",
+   "confidence": 92,
+   "confWhy": "Colour cause and name origin are standard",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Amethyst",
+     "url": "https://en.wikipedia.org/wiki/Amethyst",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Opal",
+   "art": "gem",
+   "look": "#bfe6e0",
+   "props": {
+    "mineral": "Silica with water (not a true crystal)",
+    "colour": "Flashes of rainbow colour",
+    "hardness": "5.5 to 6.5"
+   },
+   "note": "Tiny stacked balls of silica split light into colours. Australia mines most of it.",
+   "confidence": 90,
+   "confWhy": "The cause of the colour is settled; production shares change",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Opal",
+     "url": "https://en.wikipedia.org/wiki/Opal",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Garnet",
+   "art": "gem",
+   "look": "#8a1a2a",
+   "props": {
+    "mineral": "Garnet (a family of minerals)",
+    "colour": "Usually deep red; also green, orange",
+    "hardness": "6.5 to 7.5"
+   },
+   "note": "Often grows as small red crystals in schist.",
+   "confidence": 95,
+   "confWhy": "Standard mineralogy",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Garnet",
+     "url": "https://en.wikipedia.org/wiki/Garnet",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  },
+  {
+   "name": "Topaz",
+   "art": "gem",
+   "look": "#f2c060",
+   "props": {
+    "mineral": "Topaz",
+    "colour": "Clear, golden, pink; most blue topaz is treated",
+    "hardness": "8"
+   },
+   "note": "Most blue topaz in shops was colourless topaz changed by radiation and heat.",
+   "confidence": 92,
+   "confWhy": "Treatment of blue topaz is well documented",
+   "sources": [
+    "earle",
+    {
+     "title": "Wikipedia: Topaz",
+     "url": "https://en.wikipedia.org/wiki/Topaz",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    }
+   ],
+   "course": "L4",
+   "group": "Gems"
+  }
+ ]
 }
