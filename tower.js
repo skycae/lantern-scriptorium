@@ -165,6 +165,8 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .tw-bub>div:last-child::before{content:"";position:absolute;left:-7px;top:14px;border:7px solid transparent;border-left:0;border-right-color:#fff8e8}.tw-bub b{color:#7a1f2b}.tw-bub ol{margin:6px 0 0;padding-left:22px}
 .tw-step{font-family:Cinzel,serif;font-size:14px;color:var(--t-ac);margin:14px 0 4px}
 .tw-crs{margin-top:14px}.tw-crs h3{display:flex;gap:8px;align-items:baseline}.tw-crs h3 small{margin-left:auto;font:13px/1.2 "EB Garamond",serif;color:var(--t-card-dim,var(--t-dim))}.tw-grp{font-size:14px;color:var(--t-card-dim,var(--t-dim));margin:8px 0 4px;font-style:italic}
+.tw-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px;margin:6px 0}.tw-tiles .tw-opt{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;text-align:center;font-size:14px;line-height:1.2;min-height:0}.tw-tiles .tw-opt .sm{font-size:12px}.tw-thumb{width:72px;height:50px;display:block;background:#0d1026;border-radius:5px;padding:2px}
+.tw-art{display:block;width:100%;height:auto;border-radius:6px;margin:10px 0 6px}.tw-keys{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.tw-keys span{background:#00000022;border-radius:12px;padding:3px 10px;font-size:14px}
 .tw-xtal{margin:10px 0 4px;background:#16100d;border-radius:6px;padding:6px 6px 10px;color:#f1e4cc}.tw-xtal svg{display:block;width:100%;height:auto}.tw-xtal figcaption{font-size:15px;line-height:1.4;padding:0 6px;color:#e6d6b8}.tw-xtal b{color:#f5d76e}
 .tw-fact{margin-top:8px;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
 .tw-fact summary{cursor:pointer;min-height:32px;padding:4px 0}
@@ -358,6 +360,76 @@ function crystalSVG(dg,color,thumb){
   return `<figure class="tw-xtal"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((dg.habit||"Crystal")+" diagram")}">${o}</svg><figcaption>${dg.habit?`<b>${esc(dg.habit)}</b>`:""}${dg.system?` · ${esc(dg.system)} crystal system`:""}${dg.cleavage?`<br>Cleavage: ${esc(dg.cleavage)}`:""}</figcaption></figure>`;
 }
 
+/* ---------- pictures drawn in code: probes and worlds ----------
+   probeSVG(p) draws a spacecraft from p.look (a preset name, defaults to the probe id) over its destination.
+   worldSVG(item) draws a world from item.look (defaults to its name). Both are flat, original drawings. */
+const WORLDS={
+  mercury:{c:"#9a9086",cr:1},venus:{c:"#e6c98a",band:"#d8b46a"},earth:{c:"#3a78c4",land:"#5d9a4a",cap:1},mars:{c:"#c8623a",cap:1,dark:"#9a4428"},
+  jupiter:{c:"#d9a679",bands:["#b9805a","#efd6b0","#a86c48","#f2e0c0"],spot:"#b5452f"},saturn:{c:"#e3cc92",bands:["#cbb07a","#efe0b4"],ring:1},
+  uranus:{c:"#9fd8dc",thin:1},neptune:{c:"#4d72d6",bands:["#3f63c4"],spot:"#2b3f8a"},pluto:{c:"#c9a989",heart:1},
+  "the moon":{c:"#b9b4ac",cr:1},europa:{c:"#e8dcc4",cracks:1},titan:{c:"#e0a64a",haze:1},
+  io:{c:"#e8d35a",cr:1},sun:{c:"#ffcf4a",sun:1},asteroid:{c:"#8c8070",lump:1}
+};
+function worldDisc(cx,cy,r,key,id){
+  const w=WORLDS[key]||{c:"#aaa"};const cl=`<clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath>`;let o="",back="";
+  if(w.sun)return `<circle cx="${cx}" cy="${cy}" r="${r*1.6}" fill="#ffcf4a" opacity=".18"/><circle cx="${cx}" cy="${cy}" r="${r*1.25}" fill="#ffd866" opacity=".3"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffcf4a"/><circle cx="${cx-r*.3}" cy="${cy-r*.3}" r="${r*.5}" fill="#fff2b0" opacity=".6"/>`;
+  if(w.lump)return `<path d="M${cx-r} ${cy} q${r*.2} ${-r*.9} ${r*.9} ${-r*.8} q${r*.9} ${r*.1} ${r*1.1} ${r*.7} q0 ${r*.9} ${-r*.9} ${r*.9} q${-r*.9} 0 ${-r*1.1} ${-r*.8}z" fill="${w.c}" stroke="#3a322a" stroke-width="1"/><circle cx="${cx+r*.2}" cy="${cy-r*.1}" r="${r*.2}" fill="#6e6458"/><circle cx="${cx-r*.4}" cy="${cy+r*.3}" r="${r*.13}" fill="#6e6458"/>`;
+  if(w.ring)back=`<ellipse cx="${cx}" cy="${cy}" rx="${r*2.1}" ry="${r*.55}" fill="none" stroke="#d9c38c" stroke-width="${r*.32}" opacity=".85"/><ellipse cx="${cx}" cy="${cy}" rx="${r*1.65}" ry="${r*.42}" fill="none" stroke="#a8925e" stroke-width="${r*.08}"/>`;
+  o+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${w.c}"/>`;
+  (w.bands||[]).forEach((b,i,a)=>{for(let k=-2;k<=2;k++){const y=cy+(k*a.length+i)*r/(a.length*2.6);o+=`<rect x="${cx-r}" y="${y.toFixed(1)}" width="${2*r}" height="${(r/(a.length*5)).toFixed(1)}" fill="${b}"/>`}});
+  if(w.band)o+=`<path d="M${cx-r} ${cy-r*.2} q${r} ${r*.3} ${2*r} 0" stroke="${w.band}" stroke-width="${r*.25}" fill="none"/>`;
+  if(w.spot)o+=`<ellipse cx="${cx+r*.35}" cy="${cy+r*.3}" rx="${r*.22}" ry="${r*.13}" fill="${w.spot}"/>`;
+  if(w.land)o+=`<path d="M${cx-r*.6} ${cy-r*.5} q${r*.4} ${-r*.2} ${r*.6} ${r*.2} q${-r*.1} ${r*.5} ${-r*.5} ${r*.6} q${-r*.3} ${-r*.3} ${-r*.1} ${-r*.8}z M${cx+r*.2} ${cy+r*.1} q${r*.5} ${-r*.1} ${r*.5} ${r*.4} q${-r*.2} ${r*.4} ${-r*.5} ${r*.2}z" fill="${w.land}"/>`;
+  if(w.dark)o+=`<path d="M${cx-r*.7} ${cy+r*.1} q${r*.6} ${-r*.3} ${r*1.3} ${r*.1}" stroke="${w.dark}" stroke-width="${r*.18}" fill="none"/>`;
+  if(w.cap)o+=`<ellipse cx="${cx}" cy="${cy-r*.93}" rx="${r*.45}" ry="${r*.16}" fill="#f4f6fa"/>`;
+  if(w.cr)[[-.4,-.3,.16],[.3,.2,.22],[.1,-.5,.1],[-.2,.45,.12]].forEach(([x,y,s])=>o+=`<circle cx="${cx+x*r}" cy="${cy+y*r}" r="${s*r}" fill="#000" opacity=".16"/>`);
+  if(w.heart)o+=`<path d="M${cx+r*.05} ${cy+r*.55} l${-r*.45} ${-r*.45} a${r*.22} ${r*.22} 0 0 1 ${r*.45} ${-r*.2} a${r*.22} ${r*.22} 0 0 1 ${r*.45} ${r*.2}z" fill="#f2e4cc"/>`;
+  if(w.cracks)o+=`<path d="M${cx-r} ${cy-r*.3} l${r*.8} ${r*.5} l${r*1.2} ${-r*.2} M${cx-r*.5} ${cy+r*.7} l${r*.6} ${-r*.9} l${r*.9} ${r*.4}" stroke="#b46a48" stroke-width="${r*.06}" fill="none"/>`;
+  if(w.haze)o+=`<circle cx="${cx}" cy="${cy}" r="${r*1.06}" fill="none" stroke="#f0c070" stroke-width="${r*.12}" opacity=".5"/>`;
+  if(w.thin)o+=`<ellipse cx="${cx}" cy="${cy}" rx="${r*.25}" ry="${r*1.35}" fill="none" stroke="#cfeef0" stroke-width="${r*.05}" opacity=".7"/>`;
+  const shade=`<circle cx="${cx+r*.35}" cy="${cy+r*.3}" r="${r*1.05}" fill="#000" opacity=".28" clip-path="url(#${id}s)"/>`;
+  return `<defs>${cl}<clipPath id="${id}s"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath><radialGradient id="${id}g" cx=".35" cy=".3" r=".8"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient></defs>${back}<g clip-path="url(#${id})">${o}</g><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#${id}g)"/>${w.ring?`<path d="M${cx-r*2.1} ${cy} a${r*2.1} ${r*.55} 0 0 0 ${r*4.2} 0" fill="none" stroke="#d9c38c" stroke-width="${r*.32}" opacity=".85"/>`:""}`;
+}
+let artN=0;
+function stars(w,h,n,s){let o="",x=s;const r=()=>(x=(x*9301+49297)%233280)/233280;for(let i=0;i<n;i++)o+=`<circle cx="${(r()*w).toFixed(1)}" cy="${(r()*h).toFixed(1)}" r="${(r()*.9+.3).toFixed(2)}" fill="#e8ecff" opacity="${(r()*.6+.3).toFixed(2)}"/>`;return o}
+function worldSVG(item,big){const key=(item.look||item.name).toLowerCase(),id="w"+(artN++);
+  return big?`<svg viewBox="0 0 320 150" class="tw-art" role="img" aria-label="${esc(item.name)}"><rect width="320" height="150" fill="#0d1026"/>${stars(320,150,40,key.length*7)}${worldDisc(160,75,WORLDS[key]?.ring?36:52,key,id)}</svg>`
+    :`<svg viewBox="0 0 60 60" class="tw-thumb" aria-hidden="true">${worldDisc(30,30,WORLDS[key]?.ring?13:20,key,id)}</svg>`}
+/* spacecraft parts, in a 100x70 box centred on (50,35) */
+const PART={
+  dish:(x,y,r)=>`<path d="M${x-r} ${y} q${r} ${r*.7} ${2*r} 0z" fill="#eef0f2" stroke="#3a3f48" stroke-width="1"/><line x1="${x}" y1="${y+r*.35}" x2="${x}" y2="${y-r*.5}" stroke="#3a3f48" stroke-width="1.2"/>`,
+  bus:(x,y,w,h,c="#d9a441")=>`<rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" fill="${c}" stroke="#3a2a10" stroke-width="1"/><path d="M${x-w/2} ${y-h/2+2} h${w}" stroke="#fff4c8" stroke-width=".8" opacity=".6"/>`,
+  wing:(x,y,w,h,n=4)=>{let o=`<rect x="${x}" y="${y-h/2}" width="${w}" height="${h}" fill="#26407a" stroke="#c9d3f0" stroke-width=".8"/>`;for(let i=1;i<n;i++)o+=`<line x1="${x+w*i/n}" y1="${y-h/2}" x2="${x+w*i/n}" y2="${y+h/2}" stroke="#7d94cf" stroke-width=".6"/>`;return o},
+  boom:(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#c9ccd2" stroke-width="1.2"/>`,
+  rtg:(x,y)=>`<rect x="${x-3}" y="${y-6}" width="6" height="12" rx="2" fill="#5a5f68" stroke="#2a2d33"/>`,
+  round:(x,y,r)=>{let o=`<circle cx="${x}" cy="${y}" r="${r}" fill="#26407a" stroke="#c9d3f0" stroke-width=".8"/>`;for(let i=0;i<6;i++){const a=i*Math.PI/3;o+=`<line x1="${x}" y1="${y}" x2="${(x+r*Math.cos(a)).toFixed(1)}" y2="${(y+r*Math.sin(a)).toFixed(1)}" stroke="#7d94cf" stroke-width=".6"/>`}return o},
+  wheel:(x,y)=>`<circle cx="${x}" cy="${y}" r="5" fill="#2a2d33" stroke="#8a8f98" stroke-width="1"/>`
+};
+const LOOKS={
+  voyager:()=>PART.boom(50,38,92,30)+PART.boom(50,38,14,52)+PART.rtg(18,51)+PART.bus(50,40,14,8)+PART.dish(50,30,20),
+  "new-horizons":()=>PART.boom(46,42,22,50)+PART.rtg(22,50)+`<path d="M36 50 L64 50 L56 34 L44 34z" fill="#d9a441" stroke="#3a2a10"/>`+PART.dish(50,30,12),
+  parker:()=>PART.wing(56,38,10,6,2)+PART.wing(34,38,10,6,2)+PART.bus(50,42,12,14,"#c9ccd2")+`<rect x="30" y="18" width="40" height="7" rx="2" fill="#f4f4f0" stroke="#3a3f48"/><rect x="30" y="18" width="40" height="2" fill="#ffd27a"/>`,
+  jwst:()=>{let o=`<path d="M12 56 L50 44 L88 56 L50 64z" fill="#b98ad0" stroke="#5a3a70"/><path d="M18 56 L50 47 L82 56" stroke="#e0c8f0" fill="none"/>`;
+    [[0,0],[1,0],[-1,0],[.5,-.87],[-.5,-.87],[.5,.87],[-.5,.87],[1.5,-.87],[-1.5,-.87],[1.5,.87],[-1.5,.87],[0,-1.73],[1,-1.73],[-1,-1.73],[0,1.73]].forEach(([a,b])=>{const x=50+a*8,y=26+b*8*.95;o+=`<path d="M${x-4.6} ${y} l2.3 -4 h4.6 l2.3 4 l-2.3 4 h-4.6z" fill="#e8b23c" stroke="#8a6010" stroke-width=".6"/>`});return o+PART.boom(50,26,50,44)},
+  rover:(c="#e8e4dc")=>[28,46,64].map(x=>PART.wheel(x+4,54)).join("")+`<rect x="26" y="38" width="50" height="11" fill="${c}" stroke="#3a3f48"/><line x1="66" y1="38" x2="66" y2="20" stroke="#3a3f48" stroke-width="2"/><rect x="61" y="15" width="11" height="6" fill="${c}" stroke="#3a3f48"/><circle cx="70" cy="18" r="1.4" fill="#2a6ad0"/><path d="M28 42 l-8 6 l-4 -6" stroke="#3a3f48" stroke-width="1.6" fill="none"/>`+PART.rtg(30,34),
+  "europa-clipper":()=>PART.wing(4,38,34,10,6)+PART.wing(62,38,34,10,6)+PART.bus(50,40,14,18,"#c9ccd2")+PART.dish(50,28,10),
+  juice:()=>PART.wing(4,34,34,8,5)+PART.wing(62,34,34,8,5)+PART.wing(4,44,34,8,5)+PART.wing(62,44,34,8,5)+PART.bus(50,40,12,18)+PART.dish(50,28,9),
+  lucy:()=>PART.round(22,38,17)+PART.round(78,38,17)+PART.boom(39,38,61,38)+PART.bus(50,40,12,12)+PART.dish(50,30,9),
+  psyche:()=>`<g transform="rotate(30 50 38)">${PART.wing(4,38,32,9,5)+PART.wing(64,38,32,9,5)}</g>`+`<g transform="rotate(-30 50 38)">${PART.wing(4,38,32,9,5)+PART.wing(64,38,32,9,5)}</g>`+PART.bus(50,38,14,14,"#c9ccd2"),
+  bepicolombo:()=>PART.wing(56,30,40,8,6)+PART.bus(50,28,14,10,"#d9a441")+PART.bus(50,40,16,12,"#c9ccd2")+PART.bus(50,52,12,10,"#9aa0a8"),
+  hera:()=>PART.wing(8,38,30,9,4)+PART.wing(62,38,30,9,4)+PART.bus(50,40,14,14)+PART.dish(50,30,8)+`<rect x="80" y="18" width="5" height="5" fill="#c9ccd2"/><rect x="14" y="56" width="5" height="5" fill="#c9ccd2"/>`,
+  "osiris-apex":()=>PART.wing(8,34,30,9,4)+PART.wing(62,34,30,9,4)+PART.bus(50,36,14,14)+PART.dish(50,26,8)+`<path d="M52 43 l10 14" stroke="#c9ccd2" stroke-width="1.6"/><circle cx="62" cy="58" r="2.4" fill="#c9ccd2"/>`
+};
+const PROBE_LOOK={"voyager-1":"voyager","voyager-2":"voyager",curiosity:"rover",perseverance:"rover","parker-solar-probe":"parker"};
+const DEST_WORLD={"The Sun":"sun","The inner planets":"mercury","Mars":"mars","Asteroids":"asteroid","Jupiter and the outer planets":"jupiter","Beyond the planets":"","Space telescopes":""};
+function probeSVG(p,big){
+  const look=p.look||PROBE_LOOK[p.id]||p.id,f=LOOKS[look];if(!f)return "";const id="p"+(artN++),wk=p.world||DEST_WORLD[p.dest]||"";
+  const craft=look==="rover"?f(p.id==="perseverance"?"#f2efe8":"#d8d0c0"):f();
+  if(!big)return `<svg viewBox="0 0 100 70" class="tw-thumb" aria-hidden="true">${craft}</svg>`;
+  const ground=look==="rover"?`<rect y="118" width="320" height="32" fill="#b8562e"/><rect y="118" width="320" height="3" fill="#d87a4a"/>`:"";
+  return `<svg viewBox="0 0 320 150" class="tw-art" role="img" aria-label="Drawing of ${esc(p.name)}"><rect width="320" height="150" fill="${look==="rover"?"#d9a07a":"#0d1026"}"/>${look==="rover"?"":stars(320,150,46,p.id.length*13)}${wk&&look!=="rover"?worldDisc(262,40,wk==="sun"?30:24,wk,id):""}${ground}<g transform="translate(${look==="rover"?70:60} ${look==="rover"?10:4}) scale(${look==="rover"?1.9:2})">${craft}</g></svg>`;
+}
+
 /* ---------- station kinds (reusable by any floor) ---------- */
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function ask(box,q,opts,ans,why,onDone,fx){
@@ -405,9 +477,9 @@ const KINDS={
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
   cabinet(w,s){
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`,null,"tw-chips")}<div id="twCab"></div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${s.art==="world"?byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${worldSVG(x)}${esc(x.name)}</button>`,null,"tw-tiles"):byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${x.color?`<span style="display:inline-block;width:11px;height:11px;background:${x.color};transform:rotate(45deg);margin-right:8px"></span>`:""}${esc(x.name)}</button>`,null,"tw-chips")}<div id="twCab"></div>`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>{w.querySelectorAll(".tw-opt").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
-      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3>${x.diagram?crystalSVG(x.diagram,x.color)+fact(x.diagram,x,s):""}<dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
+      $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3>${s.art==="world"?worldSVG(x,1):""}${x.diagram?crystalSVG(x.diagram,x.color)+fact(x.diagram,x,s):""}<dl class="tw-stats">${s.fields.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl><p class="sm">${esc(x.note||"")}</p>${fact(x,s)}`});
   },
   /* the scientist's loop: hypothesis, readings before the clock runs out, verdict */
   mission(w,s){
@@ -424,12 +496,15 @@ const KINDS={
     const ST={"active":["working now",0],"en route":["on the way",0],"extended mission":["extended mission",1],"silent but tracked":["silent, still tracked",2]};
     const D=s.destinations||[],items=(s.items||[]).slice().sort((a,b)=>(ST[a.status]?.[1]??3)-(ST[b.status]?.[1]??3));
     const heads=[...D,...new Set(items.map(p=>p.dest).filter(x=>!D.includes(x)))],rest=items.filter(p=>!p.dest);
-    const chips=g=>`<div class="tw-chips">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)} <span class="sm">· ${esc(ST[p.status]?.[0]||p.status||"")}</span></button>`).join("")}</div>`;
+    const chips=g=>`<div class="tw-tiles">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${probeSVG(p)}${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)}<span class="sm">${esc(ST[p.status]?.[0]||p.status||"")}</span></button>`).join("")}</div>`;
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${heads.map(k=>{const g=items.filter(p=>p.dest===k);return g.length?`<h3 style="margin-top:12px">${esc(k)}</h3>${chips(g)}`:""}).join("")}${rest.length?`<h3 style="margin-top:12px">${heads.length?"Elsewhere":"All probes"}</h3>${chips(rest)}`:""}<div id="twPr"></div>`;
     w.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-id]").forEach(c=>c.classList.toggle("on",c===b));const p=items.find(x=>x.id===b.dataset.id);
       const row=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:"";
-      $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3><dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",p.status+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}${row("Where now",p.where)}${row("Its goal",p.goal)}</dl>
-        ${(p.findings||[]).length?`<p style="margin-top:10px"><b>What it found</b></p>${p.findings.map(f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`).join("")}`:""}${p.next?`<p style="margin-top:10px"><b>Next:</b> ${esc(p.next)}</p>`:""}${fact({sources:p.sources})}`;
+      const F=p.findings||[],fd=f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`;
+      $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3>${probeSVG(p,1)}<div class="tw-keys">${[p.agency,p.launched&&"launched "+(String(p.launched).match(/\d{4}/)||[p.launched])[0],ST[p.status]?.[0]||p.status].filter(Boolean).map(k=>`<span>${esc(k)}</span>`).join("")}</div>
+        <p><b>Where now:</b> ${esc(p.where||"")}</p>${p.goal?`<p class="sm">${esc(p.goal)}</p>`:""}
+        ${F.length?`<p style="margin-top:10px"><b>Best find</b></p>${fd(F[0])}${F.length>1?`<details style="margin-top:6px"><summary>${F.length-1} more find${F.length>2?"s":""}</summary>${F.slice(1).map(fd).join("")}</details>`:""}`:""}${p.next?`<details style="margin-top:6px"><summary>What's next</summary><p>${esc(p.next)}</p></details>`:""}<details style="margin-top:6px"><summary>Details</summary><dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",p.status+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}</dl></details>${fact({sources:p.sources})}`;
+      $("#twPr").scrollIntoView({behavior:"smooth",block:"start"});
       const d=doneSet(cur);if(!d["P:"+p.id]){d["P:"+p.id]=1;award(cur,2,2)}});
   },
   /* a link out to a whole interactive lesson somewhere else */
