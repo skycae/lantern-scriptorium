@@ -250,7 +250,7 @@ function byCourse(list,btn,doneKey,cls="tw-opts"){
   if(!C)return groups(all);
   const ds=doneSet(cur);
   return C.map(c=>{const xs=all.filter(x=>x.it.course===c.id),n=doneKey?xs.filter(x=>ds[doneKey(x.it)]).length:0;
-    return `<div class="tw-crs"><h3>${esc(c.id)} · ${esc(c.name)}${xs.length&&doneKey?`<small>${n} of ${xs.length} done</small>`:""}</h3>${xs.length?groups(xs):`<p class="sm">Coming when this course opens.</p>`}</div>`}).join("")+
+    if(!xs.length&&!doneKey)return "";return `<div class="tw-crs"><h3>${esc(c.id)} · ${esc(c.name)}${xs.length&&doneKey?`<small>${n} of ${xs.length} done</small>`:""}</h3>${xs.length?groups(xs):`<p class="sm">Coming when this course opens.</p>`}</div>`}).join("")+
    (all.some(x=>!C.find(c=>c.id===x.it.course))?`<div class="tw-crs"><h3>More</h3>${groups(all.filter(x=>!C.find(c=>c.id===x.it.course)))}</div>`:"")}
 function renderChip(){const c=$("#twChip");if(c&&DATA[cur])c.textContent=DATA[cur].ranks[rankIdx(cur)].name}
 function renderLadder(){
@@ -325,7 +325,7 @@ function hull(P){
     F.push({n,o,pts:on,c})}
   return F;
 }
-function crystalSVG(dg,color){
+function crystalSVG(dg,color,thumb){
   const S=SHAPES[dg.shape];if(!S)return "";const P=S(),F=hull(P);
   const ay=-.55,ax=.38,cy=Math.cos(ay),sy=Math.sin(ay),cx=Math.cos(ax),sx=Math.sin(ax);
   const rot=([x,y,z])=>{const x1=x*cy+z*sy,z1=-x*sy+z*cy;return [x1,y*cx-z1*sx,y*sx+z1*cx]};
@@ -344,6 +344,7 @@ function crystalSVG(dg,color){
     if(dg.deco==="striped-cube")lines([2,0,1][big],6);
     if((dg.deco==="side-lines"||dg.deco==="sheets")&&Math.abs(f.n[1])<.2)lines(1,dg.deco==="sheets"?9:7);
   });
+  if(thumb)return `<svg viewBox="${ox-K*1.15} ${oy-K*1.1} ${K*2.3} ${K*2.2}" class="tw-thumb" aria-hidden="true">${o}</svg>`;
   /* labels in two columns with leader lines */
   const FF=vis.slice().sort((a,b)=>rot(b.n)[2]-rot(a.n)[2]);
   const L=(dg.labels||[]).map(([t,a])=>{const p=pr(typeof a==="string"?(a[0]==="f"?FF[+a.slice(2)].c:P[+a.slice(2)]):a);
@@ -399,7 +400,7 @@ const KINDS={
       $("#twTests").querySelectorAll(".tw-opt").forEach(t=>t.onclick=()=>{const k=t.dataset.k;if(ran.has(k))return;ran.add(k);t.classList.add("on");
         $("#twLog").insertAdjacentHTML("beforeend",`<div class="tw-log"><b>${esc(s.tests.find(x=>x.key===k).label)}.</b> ${esc(item.props[k]||"No result.")}</div>`);
         if(ran.size===s.tests.length){const ok=guess===item.name;$("#twM").textContent=(ok?`Your guess was right: ${item.name}. `:`It's ${item.name}, not ${guess}. `)+(item.note||"");
-          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",(item.diagram?crystalSVG(item.diagram,item.color):"")+fact(item,s));
+          award(cur,ok?5:2,ok?6:2);const d=doneSet(cur);d["I:"+item.name]=1;$("#twM").insertAdjacentHTML("afterend",(item.diagram?crystalSVG(item.diagram,item.color):PICS.organ.big(item))+fact(item,s));
           $("#twM").insertAdjacentHTML("afterend",`<button class="tw-opt" id="twNext" style="margin-top:8px">Next ${esc(s.noun||"specimen")}</button>`);$("#twNext").onclick=()=>KINDS.identify(w,s)}})});
   },
   /* reference cards (a cabinet, an atlas): tap an item to see all its properties */
@@ -436,13 +437,111 @@ const KINDS={
 };
 function unit(w,s,u){
   let k=0;const show=()=>{const c=u.cards[k];
-    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p>${fact(c,u,s)}<div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
+    w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · ${k+1} of ${u.cards.length+1}</p><h3>${esc(c.h)}</h3>${c.pic?picRef(c.pic):""}<p>${esc(c.p)}</p>${fact(c,u,s)}<div class="tw-chips"><button class="tw-opt" id="twBk">Back to lessons</button><button class="tw-opt" id="twNx">Next</button></div>`;
     $("#twBk").onclick=()=>KINDS.lessons(w,s);$("#twNx").onclick=()=>{k++;k<u.cards.length?show():check()}};
   const check=()=>{const q=u.check;w.innerHTML=`<p class="tw-lbl">${esc(u.title)} · check</p><div id="twQ"></div>`;
     ask($("#twQ"),q.q,q.a,q.ok,q.why,first=>{const d=doneSet(cur),was=d["L:"+u.id];d["L:"+u.id]=1;award(cur,was?1:5,was?1:8,was?null:"lesson learned");
       $("#twQ").insertAdjacentHTML("beforeend",`<button class="tw-opt" id="twBk">Back to lessons</button>`);$("#twBk").onclick=()=>KINDS.lessons(w,s)},fact(q,u,s))};
   show();
 }
+/* ---------- picture cabinets: organs and crystals as tiles, short cards ----------
+   A cabinet station with "art":"organ" or "art":"crystal" shows picture tiles. Its card leads with the picture,
+   shows the fields named in "chips" as short tags, and folds the full property list away. */
+const OK="#3a1a1e";
+const ORGANS={
+  heart:`<path d="M42 22 q-2 -12 6 -14 M54 22 q2 -14 14 -12 q8 2 6 10" stroke="#7a2a3a" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M50 72 C30 60 22 44 28 32 C33 22 44 22 50 30 C56 22 70 22 72 34 C75 48 66 62 50 72z" fill="#b23a48" stroke="${OK}" stroke-width="1.6"/><path d="M50 30 Q46 46 54 64" stroke="#7a1f2b" stroke-width="1.4" fill="none"/><path d="M34 38 q6 -4 10 2" stroke="#e07a86" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+  lungs:`<path d="M50 6 V30 M50 30 L40 40 M50 30 L60 40" stroke="#c9b8b0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M44 30 C30 26 20 44 20 62 C20 72 30 74 44 68z" fill="#e08a96" stroke="${OK}" stroke-width="1.6"/><path d="M56 30 C70 26 80 44 80 62 C80 72 70 74 56 68z" fill="#e08a96" stroke="${OK}" stroke-width="1.6"/><path d="M40 40 l-8 10 M40 40 l-4 16 M60 40 l8 10 M60 40 l4 16" stroke="#b25a68" stroke-width="1.4" fill="none"/>`,
+  liver:`<path d="M14 34 C20 20 60 16 86 26 C90 30 84 38 70 44 C52 54 30 62 20 56 C12 50 10 42 14 34z" fill="#8a3a2a" stroke="${OK}" stroke-width="1.6"/><path d="M56 22 Q54 36 60 48" stroke="#5a2418" stroke-width="1.4" fill="none"/><ellipse cx="46" cy="52" rx="6" ry="4" fill="#6a9a3a" stroke="${OK}"/>`,
+  stomach:`<path d="M36 6 Q38 18 44 22" stroke="#d98a7a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M42 18 C60 10 80 22 76 44 C72 66 44 76 30 64 C22 58 30 50 40 54 C50 58 58 48 54 38 C50 30 42 30 42 18z" fill="#e3a090" stroke="${OK}" stroke-width="1.6"/><path d="M34 62 q-8 4 -6 12" stroke="#d98a7a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M58 28 q10 8 8 20 M50 60 q10 -2 16 -10" stroke="#c07060" stroke-width="1.2" fill="none"/>`,
+  kidneys:`<path d="M24 16 C12 20 12 54 24 58 C34 62 38 48 32 40 C28 34 36 26 34 20 C32 14 28 14 24 16z" fill="#a8424a" stroke="${OK}" stroke-width="1.6"/><path d="M76 16 C88 20 88 54 76 58 C66 62 62 48 68 40 C72 34 64 26 66 20 C68 14 72 14 76 16z" fill="#a8424a" stroke="${OK}" stroke-width="1.6"/><path d="M32 40 Q40 56 44 76 M68 40 Q60 56 56 76" stroke="#e8d8a0" stroke-width="2.4" fill="none"/>`,
+  brain:`<path d="M18 46 C12 24 34 8 54 10 C76 10 90 26 84 44 C82 54 72 58 60 56 L56 66 L48 66 L46 56 C30 58 20 54 18 46z" fill="#e8b8c0" stroke="${OK}" stroke-width="1.6"/><path d="M60 56 C66 64 80 62 82 52" fill="#d8a0ac" stroke="${OK}" stroke-width="1.4"/><path d="M28 26 q6 6 0 12 q6 4 12 0 M44 16 q-2 8 6 10 q4 6 -2 12 M62 18 q-4 8 4 12 q6 2 4 10 M74 30 q-6 4 -2 10 M30 46 q8 -4 14 2 q6 -6 12 0" stroke="#b8808c" stroke-width="1.4" fill="none" stroke-linecap="round"/>`,
+  "small intestine":`<rect x="16" y="12" width="68" height="58" rx="10" fill="#f0c8a8" stroke="${OK}" stroke-width="1.4" opacity=".35"/><path d="M22 20 H78 Q84 20 84 26 Q84 32 78 32 H22 Q16 32 16 38 Q16 44 22 44 H78 Q84 44 84 50 Q84 56 78 56 H22 Q16 56 16 62 Q16 68 22 68 H70" stroke="#e8a088" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 20 H78 Q84 20 84 26 Q84 32 78 32 H22 Q16 32 16 38 Q16 44 22 44 H78 Q84 44 84 50 Q84 56 78 56 H22 Q16 56 16 62 Q16 68 22 68 H70" stroke="#c87868" stroke-width="1" fill="none"/>`,
+  skin:`<rect x="10" y="14" width="80" height="6" fill="#e8c4a0" stroke="${OK}"/><rect x="10" y="20" width="80" height="26" fill="#e89a9a" stroke="${OK}"/><rect x="10" y="46" width="80" height="22" fill="#f2dc8a" stroke="${OK}"/><path d="M40 4 Q42 14 40 22 L40 36" stroke="#4a3020" stroke-width="1.6" fill="none"/><ellipse cx="40" cy="38" rx="4" ry="6" fill="#d07a7a" stroke="${OK}"/><path d="M60 46 Q64 34 70 30 M22 46 Q26 36 18 28" stroke="#b02a3a" stroke-width="1.4" fill="none"/>${[18,30,52,66,80].map(x=>`<circle cx="${x}" cy="57" r="4" fill="#f8e8a8" stroke="#c8a850" stroke-width=".8"/>`).join("")}<text x="92" y="19" font-size="6" fill="currentColor" text-anchor="end" opacity=".0">.</text>`
+};
+const BODY_SPOT={heart:[33,46,5],lungs:[30,46,11],liver:[25,58,6],stomach:[35,58,5],kidneys:[30,65,8],brain:[30,12,8],"small intestine":[30,72,8],skin:null};
+function bodyMap(key){
+  const spot=BODY_SPOT[key],hl="#f5d76e";
+  const fig=`<circle cx="30" cy="13" r="10"/><rect x="26" y="22" width="8" height="5"/><path d="M16 28 Q30 24 44 28 L46 82 Q30 86 14 82z"/><path d="M16 30 L8 70 L12 71 L19 40z M44 30 L52 70 L48 71 L41 40z"/><path d="M16 82 L18 124 L26 124 L29 86z M44 82 L42 124 L34 124 L31 86z"/>`;
+  return `<svg viewBox="0 0 60 130" class="tw-body" aria-hidden="true"><g fill="${spot===null?hl:"#5a4a44"}" ${spot===null?'opacity=".75"':""} stroke="#2a1c16" stroke-width="1">${fig}</g>${spot?`<circle cx="${spot[0]}" cy="${spot[1]}" r="${spot[2]+3}" fill="${hl}" opacity=".3"/><circle cx="${spot[0]}" cy="${spot[1]}" r="${spot[2]}" fill="${hl}" stroke="#2a1c16" stroke-width=".8"/>`:""}</svg>`;
+}
+const PICS={
+  organ:{thumb:x=>{const k=x.name.toLowerCase();return ORGANS[k]?`<svg viewBox="0 0 100 80" class="tw-thumb tw-thumb-l" aria-hidden="true">${ORGANS[k]}</svg>`:""},
+    big:x=>{const k=x.name.toLowerCase();return ORGANS[k]?`<div class="tw-pic2">${bodyMap(k)}<svg viewBox="0 0 100 80" role="img" aria-label="Drawing of the ${esc(x.name.toLowerCase())}">${ORGANS[k]}</svg></div><p class="sm" style="text-align:center;margin:0">The gold spot shows where it sits in the body.</p>`:""}},
+  crystal:{thumb:x=>x.diagram?crystalSVG(x.diagram,x.color,1):"",big:x=>x.diagram?crystalSVG(x.diagram,x.color)+fact(x.diagram,x):""}
+};
+function picCabinet(w,s){
+  const PK=x=>PICS[x.art]||PICS[s.art],SET=x=>(s.sets&&s.sets[x.art])||s;
+  w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.items,(x,i)=>`<button class="tw-opt" data-i="${i}">${PK(x).thumb(x)}${esc(x.name)}</button>`,null,"tw-tiles")}<div id="twCab"></div>`;
+  w.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-i]").forEach(c=>c.classList.toggle("on",c===b));const x=s.items[+b.dataset.i];
+    const st=SET(x),FL=st.fields||s.fields,ch=(st.chips||[]).map(k=>FL.find(f=>f.key===k)).filter(f=>f&&x.props[f.key]);
+    $("#twCab").innerHTML=`<h3 style="margin-top:12px">${esc(x.name)}</h3>${PK(x).big(x)}${ch.length?`<div class="tw-keys">${ch.map(f=>`<span><b>${esc(f.label)}:</b> ${esc(String(x.props[f.key]).split(x.art?/[;(]/:/[:;,(]/)[0].trim())}</span>`).join("")}</div>`:""}
+      <p>${esc(x.note||"")}</p><details style="margin-top:6px"><summary>All properties</summary><dl class="tw-stats">${FL.map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(x.props[f.key]||"·")}</dd>`).join("")}</dl></details>${fact(x,s)}`;
+    $("#twCab").scrollIntoView({behavior:"smooth",block:"start"})});
+}
+document.head.insertAdjacentHTML("beforeend",`<style>.tw-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px;margin:6px 0}.tw-tiles .tw-opt{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;text-align:center;font-size:14px;line-height:1.2;min-height:0}
+.tw-thumb{width:72px;height:50px;display:block;background:#0d1026;border-radius:5px;padding:2px}.tw-thumb-l{background:#f3e6cf}.tw-keys{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.tw-keys span{background:#00000022;border-radius:12px;padding:3px 10px;font-size:14px}
+.tw-pic2{display:grid;grid-template-columns:1fr 2fr;gap:8px;align-items:center;background:#f3e6cf;color:#2a1c16;border-radius:6px;padding:8px;margin:10px 0 4px}.tw-pic2 svg{width:100%;height:auto;display:block}.tw-body{max-height:170px}</style>`);
+let rockN=0;
+/* ---------- Gem Lab pictures: rocks, landforms, fossils and gems, all drawn in code ---------- */
+function rng(s){let x=s%233280||7;return ()=>(x=(x*9301+49297)%233280)/233280}
+const ROCKS={granite:{b:"#d9c6bc",sp:[["#e6a59a",40,2.2],["#1e1c1c",30,1.6],["#f6f2ee",30,2]]},basalt:{b:"#3b3b40",sp:[["#55555c",60,.8]],holes:5},
+  obsidian:{b:"#121216",glass:1},pumice:{b:"#d6d1c4",holes:40},sandstone:{b:"#d6a565",bands:["#c58c4c","#e2b87a"],sp:[["#b07a40",50,.6]]},
+  conglomerate:{b:"#b89a70",peb:1,sp:[["#9a7e58",40,.6]]},shale:{b:"#4a4a52",lines:16},limestone:{b:"#dcd6c4",shell:1,sp:[["#b8b0a0",30,.7]]},
+  slate:{b:"#46505f",flat:1,slant:1},schist:{b:"#8a8a90",wavy:["#c8c8d0","#5a5a62"],sp:[["#a8243a",6,2.4]],shine:1},gneiss:{b:"#e2d9cc",wavy:["#3a3430","#3a3430","#8a7a6a"]},marble:{b:"#f3f1eb",veins:1}};
+function rockSVG(look,W=100,H=70){
+  const R=ROCKS[look]||{b:"#999"},r=rng(look.length*977+look.charCodeAt(0)),id="r"+(rockN++);
+  const lump=R.flat?`M10 44 L22 28 L80 24 L92 36 L84 50 L18 54z`:`M12 46 C8 30 26 14 46 16 C64 10 88 20 90 38 C92 54 72 60 50 58 C30 60 14 58 12 46z`;
+  let o=`<rect width="${W}" height="${H}" fill="${R.b}"/>`;
+  (R.bands||[]).forEach((c,i)=>{for(let y=8+i*9;y<H;y+=18)o+=`<path d="M0 ${y} q50 4 100 -2" stroke="${c}" stroke-width="5" fill="none"/>`});
+  (R.wavy||[]).forEach((c,i)=>{for(let y=10+i*7;y<H;y+=20)o+=`<path d="M0 ${y} q15 -6 30 0 t30 0 t30 0 t30 0" stroke="${c}" stroke-width="${R.shine?1.6:3.2}" fill="none"/>`});
+  if(R.lines)for(let i=0;i<R.lines;i++)o+=`<line x1="0" x2="${W}" y1="${10+i*3.2}" y2="${12+i*3.2}" stroke="#2e2e34" stroke-width=".8"/>`;
+  if(R.slant)for(let i=-8;i<20;i++)o+=`<line x1="${i*7}" y1="0" x2="${i*7+40}" y2="${H}" stroke="#36404e" stroke-width=".7"/>`;
+  if(R.peb)for(let i=0;i<14;i++){const g=["#7a7a80","#c8c0b0","#8a6a50","#5a5a60","#d8d0c0"][i%5];o+=`<ellipse cx="${(r()*W).toFixed(1)}" cy="${(14+r()*44).toFixed(1)}" rx="${(3+r()*5).toFixed(1)}" ry="${(2.5+r()*3.5).toFixed(1)}" fill="${g}" stroke="#4a3a2a" stroke-width=".5"/>`}
+  (R.sp||[]).forEach(([c,n,s])=>{for(let i=0;i<n;i++)o+=`<rect x="${(r()*W).toFixed(1)}" y="${(r()*H).toFixed(1)}" width="${(s*(0.6+r())).toFixed(1)}" height="${(s*(0.6+r())).toFixed(1)}" fill="${c}"/>`});
+  if(R.holes)for(let i=0;i<R.holes;i++)o+=`<circle cx="${(r()*W).toFixed(1)}" cy="${(r()*H).toFixed(1)}" r="${(.6+r()*1.8).toFixed(1)}" fill="#00000055"/>`;
+  if(R.shell)for(let i=0;i<7;i++){const x=10+r()*80,y=18+r()*36;o+=`<path d="M${x} ${y} a4 4 0 0 1 8 0z" fill="#f2ecdc" stroke="#a8a090" stroke-width=".6"/>`}
+  if(R.veins)o+=`<path d="M8 20 q20 10 30 4 t40 14 M20 56 q16 -16 36 -10 t30 -16 M50 16 q-4 14 6 24" stroke="#9a9aa2" stroke-width="1" fill="none"/>`;
+  if(R.glass)o+=`<path d="M30 26 q14 -8 30 2 M24 38 q22 -10 44 0 M36 50 q14 -6 26 0" stroke="#fff" stroke-width="1.2" fill="none" opacity=".35"/><ellipse cx="40" cy="26" rx="10" ry="4" fill="#fff" opacity=".18"/>`;
+  return `<defs><clipPath id="${id}"><path d="${lump}"/></clipPath><radialGradient id="${id}g" cx=".35" cy=".3" r=".9"><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></radialGradient></defs><ellipse cx="50" cy="60" rx="38" ry="4" fill="#000" opacity=".25"/><g clip-path="url(#${id})">${o}</g><path d="${lump}" fill="url(#${id}g)" stroke="#1e1612" stroke-width="1.2"/>`;
+}
+const LANDS={
+  volcano:()=>`<rect width="160" height="100" fill="#f2b880"/><rect y="78" width="160" height="22" fill="#6a8a4a"/><path d="M30 82 L70 30 L90 30 L130 82z" fill="#6a5040" stroke="#2a1c16"/><path d="M70 30 L90 30 L84 36 L76 36z" fill="#f05a28"/><path d="M76 34 l-6 22 l4 0 l-4 14" stroke="#f05a28" stroke-width="3" fill="none"/><circle cx="80" cy="18" r="9" fill="#8a8288"/><circle cx="92" cy="10" r="8" fill="#a29aa0"/><circle cx="70" cy="9" r="6" fill="#a29aa0"/>`,
+  fault:()=>{let o=`<rect width="160" height="100" fill="#bfe0f0"/>`;const C=["#c8905a","#e0c088","#a86a48","#d8b070","#8a5a3a"];C.forEach((c,i)=>{o+=`<path d="M10 ${40+i*10} L78 ${40+i*10} L84 ${50+i*10} L84 ${60+i*10} L10 ${50+i*10}z" fill="${c}"/><path d="M82 ${30+i*10} L150 ${30+i*10} L150 ${40+i*10} L88 ${40+i*10}z" fill="${c}"/>`});return o+`<path d="M78 30 L92 100" stroke="#2a1c16" stroke-width="2"/><path d="M60 24 l12 0 m-4 -4 l4 4 l-4 4 M112 18 l-12 0 m4 -4 l-4 4 l4 4" stroke="#b02020" stroke-width="2" fill="none"/>`},
+  fold:()=>{let o=`<rect width="160" height="100" fill="#cfe6f2"/>`;["#8a6a50","#c8a070","#a07850","#e0c898","#7a5a40"].forEach((c,i)=>{o+=`<path d="M0 ${70+i*6} Q40 ${30+i*6} 80 ${50+i*6} T160 ${60+i*6} L160 100 L0 100z" fill="${c}"/>`});return o+`<path d="M60 40 L80 14 L100 40z" fill="#f4f6fa" opacity=".9"/>`},
+  canyon:()=>{let o=`<rect width="160" height="100" fill="#f6c890"/>`;["#c85a32","#e08a50","#b8482a","#d8a070","#a03a26","#6a4a4a"].forEach((c,i)=>o+=`<rect y="${30+i*11}" width="160" height="11" fill="${c}"/>`);return o+`<path d="M44 30 L70 94 L90 94 L116 30z" fill="#f6c890"/><path d="M44 30 L70 94 L90 94 L116 30" fill="none" stroke="#7a3a22" stroke-width="1.4"/><rect x="70" y="90" width="20" height="5" fill="#3a8ac8"/>`},
+  uvalley:()=>`<rect width="160" height="100" fill="#cfe6f2"/><path d="M0 90 L0 30 L30 10 L50 40 Q80 96 110 40 L130 10 L160 30 L160 90z" fill="#7a7a84"/><path d="M30 10 L40 24 L22 22z M130 10 L140 24 L120 22z" fill="#fff"/><path d="M56 50 Q80 92 104 50" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/><rect y="88" width="160" height="12" fill="#5a8a4a"/><path d="M66 78 Q80 88 94 78" fill="#dff2ff"/>`,
+  dunes:()=>`<rect width="160" height="100" fill="#f8d890"/><circle cx="130" cy="20" r="10" fill="#fff2b0"/><path d="M0 70 Q40 30 70 60 Q100 40 160 64 L160 100 L0 100z" fill="#e0a85a"/><path d="M0 84 Q50 56 90 82 Q120 66 160 80 L160 100 L0 100z" fill="#c88a40"/><path d="M40 42 Q55 52 70 60" stroke="#b07430" stroke-width="1.4" fill="none"/>`,
+  delta:()=>`<rect width="160" height="100" fill="#3a7ac0"/><path d="M60 0 L100 0 L130 70 Q80 90 30 70z" fill="#6aa04a"/><path d="M80 0 Q82 30 80 40 M80 40 Q60 60 44 72 M80 40 Q84 62 82 80 M80 40 Q104 58 118 72 M80 40 Q72 60 62 78" stroke="#3a7ac0" stroke-width="3" fill="none"/>`,
+  cave:()=>{let o=`<rect width="160" height="100" fill="#6a5a4a"/><path d="M10 100 L10 40 Q80 0 150 40 L150 100z" fill="#1a1412"/>`;[30,50,70,95,115,132].forEach((x,i)=>{const h=10+(i*7)%16;o+=`<path d="M${x-4} ${28-((x-80)*(x-80))/600} L${x+4} ${28-((x-80)*(x-80))/600} L${x} ${28+h-((x-80)*(x-80))/600}z" fill="#d8c8a8"/>`});[40,64,104,124].forEach((x,i)=>{const h=8+(i*5)%12;o+=`<path d="M${x-5} 100 L${x+5} 100 L${x} ${100-h}z" fill="#d8c8a8"/>`});return o}
+};
+function landSVG(look){const f=LANDS[look];return f?f():""}
+const FOSSILS={
+  trilobite:`<ellipse cx="50" cy="36" rx="22" ry="28" fill="#8a7a66" stroke="#3a2e22" stroke-width="1.4"/><path d="M28 18 Q50 6 72 18" fill="#9a8a74" stroke="#3a2e22"/><path d="M42 12 L42 62 M58 12 L58 62" stroke="#3a2e22" stroke-width="1.2"/>${[22,28,34,40,46,52].map(y=>`<path d="M30 ${y} Q50 ${y+3} 70 ${y}" stroke="#3a2e22" stroke-width=".8" fill="none"/>`).join("")}<circle cx="40" cy="16" r="2" fill="#3a2e22"/><circle cx="60" cy="16" r="2" fill="#3a2e22"/>`,
+  ammonite:`<circle cx="50" cy="36" r="27" fill="#b09070" stroke="#4a3626" stroke-width="1.4"/><path d="${Array.from({length:120},(_,i)=>{const t=i/119*Math.PI*5,r=2+t*1.6;return (i?"L":"M")+(50+r*Math.cos(t)).toFixed(1)+" "+(36+r*Math.sin(t)).toFixed(1)}).join(" ")}" fill="none" stroke="#4a3626" stroke-width="1.4"/>${Array.from({length:18},(_,i)=>{const a=i/18*Math.PI*2;return `<line x1="${(50+19*Math.cos(a)).toFixed(1)}" y1="${(36+19*Math.sin(a)).toFixed(1)}" x2="${(50+26*Math.cos(a)).toFixed(1)}" y2="${(36+26*Math.sin(a)).toFixed(1)}" stroke="#6a5036" stroke-width=".8"/>`}).join("")}`,
+  fern:`<rect x="12" y="6" width="76" height="60" rx="6" fill="#6a6a6e"/><path d="M50 62 Q48 36 54 10" stroke="#2a2a2e" stroke-width="1.4" fill="none"/>${Array.from({length:9},(_,i)=>{const y=56-i*5.4,l=16-i*1.3;return `<path d="M${50+i*.4} ${y} q${-l*.6} -2 ${-l} -6 M${50+i*.4} ${y} q${l*.6} -2 ${l} -6" stroke="#2a2a2e" stroke-width="2.2" fill="none" stroke-linecap="round"/>`}).join("")}`,
+  tooth:`<path d="M30 58 L50 8 L70 58 Q50 66 30 58z" fill="#3a3a44" stroke="#14141a" stroke-width="1.4"/><path d="M30 58 Q50 50 70 58 L72 64 Q50 70 28 64z" fill="#7a6a5a"/>${Array.from({length:10},(_,i)=>`<path d="M${31+i*2} ${56-i*4.8} l-2 1" stroke="#14141a"/><path d="M${69-i*2} ${56-i*4.8} l2 1" stroke="#14141a"/>`).join("")}<path d="M44 20 L48 50" stroke="#6a6a76" stroke-width="2"/>`,
+  bone:`<path d="M24 30 a8 8 0 1 1 6 -12 L70 30 a8 8 0 1 1 10 6 a8 8 0 1 1 -6 12 L30 36 a8 8 0 1 1 -10 -6z" fill="#c8a880" stroke="#4a3626" stroke-width="1.4" transform="rotate(12 50 34)"/><path d="M34 30 L66 36" stroke="#9a7a58" stroke-width="1" transform="rotate(12 50 34)"/>`,
+  amber:`<path d="M20 40 C16 18 44 8 62 12 C84 16 88 40 78 54 C66 68 28 64 20 40z" fill="#e8962a" stroke="#7a4010" stroke-width="1.4" opacity=".95"/><ellipse cx="40" cy="24" rx="12" ry="5" fill="#fff" opacity=".3"/><ellipse cx="52" cy="40" rx="7" ry="3.5" fill="#3a2010"/><circle cx="44" cy="40" r="3" fill="#3a2010"/><path d="M50 37 l-6 -8 M54 37 l6 -8 M48 43 l-4 6 M56 43 l4 6" stroke="#3a2010" stroke-width="1"/><path d="M50 36 q6 -10 14 -6 M54 36 q10 -4 12 4" stroke="#c8e0f0" fill="none" stroke-width="1" opacity=".8"/>`
+};
+function gemSVG(name,c){
+  const k=name.toLowerCase();
+  if(k==="opal")return `<ellipse cx="50" cy="36" rx="30" ry="22" fill="#cfeee8" stroke="#3a4a48" stroke-width="1.4"/>${[["#f06aa0",38,30],["#4ac8f0",58,28],["#6ae08a",48,44],["#f0d24a",64,42],["#8a6af0",36,40]].map(([f,x,y])=>`<ellipse cx="${x}" cy="${y}" rx="7" ry="4" fill="${f}" opacity=".75"/>`).join("")}<ellipse cx="40" cy="24" rx="12" ry="5" fill="#fff" opacity=".5"/>`;
+  if(k==="emerald")return `<rect x="22" y="14" width="56" height="44" fill="${c}" stroke="#0a3a20" stroke-width="1.4"/><rect x="30" y="20" width="40" height="32" fill="#fff" opacity=".12" stroke="#0a3a20" stroke-width=".8"/><rect x="38" y="27" width="24" height="18" fill="#fff" opacity=".18" stroke="#0a3a20" stroke-width=".8"/><path d="M22 14 L38 27 M78 14 L62 27 M22 58 L38 45 M78 58 L62 45" stroke="#0a3a20" stroke-width=".8"/>`;
+  return `<path d="M20 30 L34 16 L66 16 L80 30 L50 64z" fill="${c}" stroke="#1a1a24" stroke-width="1.4"/><path d="M20 30 L80 30 M34 16 L42 30 L50 16 L58 30 L66 16 M42 30 L50 64 L58 30 M20 30 L50 64 L80 30" stroke="#1a1a24" stroke-width=".7" fill="none" opacity=".8"/><path d="M34 16 L42 30 L20 30z" fill="#fff" opacity=".35"/><path d="M50 16 L58 30 L42 30z" fill="#fff" opacity=".2"/><path d="M58 30 L50 64 L80 30z" fill="#000" opacity=".22"/>`;
+}
+Object.assign(PICS,{
+  rock:{thumb:x=>`<svg viewBox="0 0 100 70" class="tw-thumb tw-thumb-l" aria-hidden="true">${rockSVG(x.look)}</svg>`,big:x=>`<svg viewBox="0 0 100 70" class="tw-art" role="img" aria-label="Drawing of ${esc(x.name)}" style="background:#f3e6cf">${rockSVG(x.look)}</svg>`},
+  land:{thumb:x=>`<svg viewBox="0 0 160 100" class="tw-thumb" aria-hidden="true">${landSVG(x.look)}</svg>`,big:x=>`<svg viewBox="0 0 160 100" class="tw-art" role="img" aria-label="Drawing of a ${esc(x.name.toLowerCase())}">${landSVG(x.look)}</svg>`},
+  fossil:{thumb:x=>`<svg viewBox="0 0 100 70" class="tw-thumb tw-thumb-l" aria-hidden="true">${FOSSILS[x.look]||""}</svg>`,big:x=>`<svg viewBox="0 0 100 70" class="tw-art" role="img" aria-label="Drawing of ${esc(x.name)}" style="background:#f3e6cf">${FOSSILS[x.look]||""}</svg>`},
+  gem:{thumb:x=>`<svg viewBox="0 0 100 70" class="tw-thumb" aria-hidden="true">${gemSVG(x.name,x.look)}</svg>`,big:x=>`<svg viewBox="0 0 100 70" class="tw-art" role="img" aria-label="Drawing of a cut ${esc(x.name.toLowerCase())}" style="background:#0d1026">${gemSVG(x.name,x.look)}</svg>`}
+});
+/* a lesson card may carry "pic": "rock:granite", "land:volcano", "fossil:ammonite" or "gem:ruby" */
+function picRef(ref){
+  const [art,key]=String(ref).split(":"),D=DATA[cur]||{};
+  for(const v of Object.values(D))if(Array.isArray(v)){const x=v.find(i=>i&&i.art===art&&((i.look||"")===key||i.name?.toLowerCase()===key));if(x&&PICS[art])return PICS[art].big(x)}
+  return "";
+}
+{const cab=KINDS.cabinet;KINDS.cabinet=(w,s)=>s.art&&PICS[s.art]?picCabinet(w,s):cab(w,s)}
 let tick=null;const stopTimer=()=>{clearInterval(tick);tick=null};
 function runMission(w,s,m){
   stopTimer();const total=m.time||120;let left=total,hyp=-1;const got=new Set();const nm=esc(m.short||m.target);
@@ -502,7 +601,7 @@ const hb=$(".hud-btns");if(hb){const b=document.createElement("button");b.classN
 
 (async function boot(){
   try{FLOORS=await (await fetch("floors/floors.json")).json()}catch(e){console.warn("tower: no floor list",e);return}
-  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();for(const st of d.stations){if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[];if(st.itemsFile){try{const x=await (await fetch(st.itemsFile)).json();st.items=Array.isArray(x)?x:(x.probes||x.items||[])}catch(e){st.items=st.items||[]}}}DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
+  await Promise.all(FLOORS.filter(f=>f.file&&!f.planned).map(async f=>{try{const d=await (await fetch(f.file)).json();for(const st of d.stations){if(typeof st.items==="string"&&st.items[0]==="@")st.items=d[st.items.slice(1)]||[];else if(Array.isArray(st.items)&&typeof st.items[0]==="string")st.items=st.items.flatMap(k=>d[k.replace(/^@/,"")]||[]);if(st.itemsFile){try{const x=await (await fetch(st.itemsFile)).json();st.items=Array.isArray(x)?x:(x.probes||x.items||[])}catch(e){st.items=st.items||[]}}}DATA[f.id]=d}catch(e){console.warn("tower: floor failed",f.id,e)}}));
   let first=false;try{first=sessionStorage.getItem("tower-seen")!=="1";sessionStorage.setItem("tower-seen","1")}catch{}
   if(!location.hash&&first)history.replaceState(null,"","#tower");
   route();
