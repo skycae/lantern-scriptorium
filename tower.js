@@ -145,6 +145,28 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .tw-chips .tw-opt.on{box-shadow:0 0 0 2px var(--t-ac) inset}
 .tw-msg{min-height:1.4em;color:var(--t-ac);font-weight:600;margin-top:8px}
 .tw-lbl{font-family:Cinzel,serif;font-size:13px;letter-spacing:.04em;color:var(--t-ac);margin:6px 0 2px}
+.tw-screen{background:radial-gradient(ellipse at 50% 0%,#0f3a44 0%,#061419 70%) !important;color:#bff7ec !important;border:2px solid #2fd6c3 !important;box-shadow:0 0 0 1px #0a2a30,0 0 18px #2fd6c355,inset 0 0 30px #00000088;position:relative;overflow:hidden;border-radius:14px}
+.tw-screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff08 0 1px,transparent 1px 3px)}
+.tw-screen::before{content:"";position:absolute;inset:6px;pointer-events:none;border:1px solid #2fd6c333;border-radius:10px}
+.tw-screen h3{color:#7dffe6 !important;text-shadow:0 0 6px #2fd6c399;font-size:18px}.tw-scr-k{font:600 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;color:#5fd8c4;display:block}
+.tw-screen h3 .tw-scr-k[style]{display:inline;margin-top:-18px}
+.tw-blink{font-style:normal;animation:twBl 1s steps(1) infinite}@keyframes twBl{50%{opacity:0}}
+.tw-screen .tw-lad>div{border-bottom:1px solid #2fd6c322;padding:8px 0;grid-template-columns:44px 1fr auto;align-items:center}.tw-screen .tw-lad small{grid-column:2/4}.tw-screen .tw-lad>div:last-child{display:block}.tw-screen .tw-lad b{color:#e9fffb}.tw-screen .tw-lad small,.tw-screen .tw-lad .h,.tw-screen .sm{color:#7fb8ae !important}
+.tw-screen .tw-lad .no{opacity:.45;filter:grayscale(.7)}.tw-screen .tw-lad .cur .tw-rk{box-shadow:0 0 0 2px #7dffb0,0 0 14px #7dffb0aa;animation:twPulse 2s ease-in-out infinite}@keyframes twPulse{50%{box-shadow:0 0 0 2px #7dffb0,0 0 4px #7dffb044}}
+.tw-rk{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:9px;background:#0a2830;border:1px solid #2fd6c366;margin-right:6px;flex:none}.tw-rk-ic{width:32px;height:32px}
+.tw-screen .bar{background:#0a2830;border:1px solid #2fd6c366;height:10px;border-radius:2px}.tw-screen .bar i{background:repeating-linear-gradient(90deg,#7dffb0 0 6px,transparent 6px 8px);box-shadow:0 0 8px #7dffb0aa}
+@media (prefers-reduced-motion:reduce){.tw-blink,.tw-screen .cur .tw-rk{animation:none}}
+.tw-story{border:1px solid var(--t-ac);border-radius:12px;padding:10px;margin:10px 0;background:#0b0e2208}
+.tw-tl{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px;position:relative}.tw-tl button{flex:none;border:1px solid var(--t-ac);background:transparent;color:inherit;border-radius:12px;padding:3px 9px;font-size:13px;cursor:pointer}.tw-tl button.past{opacity:.6}.tw-tl button.on{background:var(--t-ac);color:#fff}
+.tw-ch{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;margin:6px 0}.tw-ch canvas{width:80px !important;height:auto !important;aspect-ratio:auto;border-radius:8px}.tw-ch canvas.tw-thumb-sq{width:72px !important;height:72px !important}.tw-ch b{font-family:var(--t-head);color:var(--t-ac)}.tw-ch p{margin:4px 0 0;font-size:16.5px;line-height:1.4}
+.tw-nav{display:flex;gap:8px}.tw-nav .tw-opt{flex:1;text-align:center}.tw-nav .tw-opt[disabled]{opacity:.4}
+.tw-map{position:relative;margin:8px 0 0;line-height:0}.tw-map canvas{border-radius:8px;max-width:100%}
+.tw-pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;border:2px solid #7dffb0;background:transparent;color:#eafff2;font:700 12px/1 sans-serif;padding:0;cursor:pointer;box-shadow:0 0 0 3px #0006}.tw-pin b{position:absolute;right:-12px;top:-14px;font-size:11px;background:#1f4a3a;border:1px solid #7dffb0;border-radius:9px;padding:2px 5px;line-height:1}
+.tw-pin:active{transform:translate(-50%,-50%) scale(.92)}
+.tw-ship{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;background:#ffe27a;box-shadow:0 0 6px 2px #ffd24a;opacity:0;pointer-events:none;image-rendering:pixelated}
+.tw-seg{display:inline-flex;border:1px solid var(--t-ac);border-radius:20px;overflow:hidden;margin:6px 0}.tw-seg button{background:transparent;color:inherit;border:0;padding:6px 14px;font:inherit;font-size:15px;cursor:pointer}.tw-seg button.on{background:var(--t-ac);color:var(--t-bg,#111)}
+.tw-now{border:1px solid var(--t-ac);border-radius:10px;padding:8px 10px;margin:8px 0;background:#00000022}
+canvas.px{image-rendering:pixelated;image-rendering:crisp-edges}canvas.tw-thumb{width:80px;height:56px;padding:0}canvas.tw-thumb-sq{width:60px;height:60px}canvas.tw-art{max-width:100%}
 .tw-photo{margin:10px 0 4px;text-align:center}.tw-photo img{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:2px solid var(--t-ac);box-shadow:0 4px 14px #0005;background:#0003}.tw-photo figcaption{font-size:12px;opacity:.75;margin-top:4px}.tw-photo a{color:inherit}
 .tw-log{border-left:4px solid var(--t-ac);padding:6px 10px;margin-top:8px;font-size:16px;background:#00000014}
 .tw-timer{display:flex;align-items:center;gap:10px;margin-top:12px;font-family:Cinzel,serif;font-size:13px}.tw-timer b{font-family:Cinzel,serif;font-size:20px;color:var(--t-ac)}.tw-timer .bar{flex:1;margin:0!important}
@@ -176,6 +198,16 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 #tower .tw-st button:active{transform:scale(.98)}#tower .tw-st .tw-ic{grid-row:1/4;width:40px;height:40px;border-radius:12px;background:color-mix(in srgb,var(--t-ac) 22%,transparent);color:var(--t-ac);display:grid;place-items:center}#tower .tw-st .tw-ic svg{width:24px;height:24px}
 #tower .tw-st button b{font-size:15px;line-height:1.15}#tower .tw-st button span{font-size:13.5px;line-height:1.3}#tower .tw-st button small{font-size:12px;color:var(--t-ac);margin-top:4px;opacity:.9}#tower .tw-st button[aria-pressed=true]{box-shadow:0 0 0 2px var(--t-ac) inset,0 4px 14px #0004}
 @media (max-width:360px){#tower .tw-st{grid-template-columns:1fr}}
+#tower .tw-st-scr button{grid-template-columns:1fr;background:linear-gradient(180deg,#0c2a31,#071a1f);border:1.5px solid #2fd6c3aa;box-shadow:0 0 12px #2fd6c333,0 4px 14px #0006;color:#bff7ec;padding:8px 8px 10px}
+#tower .tw-st-scr .tw-ic{grid-row:auto;width:auto;height:66px;border-radius:8px;margin-bottom:8px;position:relative;overflow:hidden;color:#7dffe6;background:radial-gradient(circle at 50% 55%,#12505a 0%,#06161b 75%);border:1px solid #2fd6c355;box-shadow:inset 0 0 18px #000a}
+#tower .tw-st-scr .tw-ic svg{width:34px;height:34px;filter:drop-shadow(0 0 4px #2fd6c3)}
+#tower .tw-st-scr .tw-ic::before{content:attr(data-n) " · ONLINE";position:absolute;left:6px;top:4px;font:600 9px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;color:#5fd8c4;opacity:.85}
+#tower .tw-st-scr .tw-ic::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff0a 0 1px,transparent 1px 3px),linear-gradient(90deg,transparent 0%,#7dffe633 50%,transparent 52%);background-size:auto,250% 100%;animation:twSweep 3.2s linear infinite}
+@keyframes twSweep{from{background-position:0 0,120% 0}to{background-position:0 0,-120% 0}}
+#tower .tw-st-scr button b{color:#e9fffb;text-shadow:0 0 6px #2fd6c366}#tower .tw-st-scr button span{color:#8fc9be}#tower .tw-st-scr button small{color:#7dffb0;font:600 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em}
+#tower .tw-st-scr button[aria-pressed=true]{box-shadow:0 0 0 2px #7dffb0 inset,0 0 18px #7dffb066}
+#tower .tw-st-scr button[aria-pressed=true] .tw-ic{background:radial-gradient(circle at 50% 55%,#1a6a5a 0%,#06161b 75%)}
+@media (prefers-reduced-motion:reduce){#tower .tw-st-scr .tw-ic::after{animation:none}}
 .tw-fact{margin-top:8px;font-size:14px;color:var(--t-card-dim,var(--t-dim))}
 .tw-fact summary{cursor:pointer;min-height:32px;padding:4px 0}
 .tw-fact b{color:var(--t-card-ink)}.tw-fact ul{margin:4px 0;padding-left:20px}.tw-fact a{color:var(--t-ac)}.tw-fact p{margin:4px 0}
@@ -284,11 +316,22 @@ function stProgress(s){const d=doneSet(cur),n=(p,arr)=>arr.filter(x=>d[p+x]).len
   if(s.type==="cabinet")return `${(s.items||[]).length} to explore`;
   return "";}
 function renderChip(){const c=$("#twChip");if(!c||!DATA[cur])return;const d=DATA[cur],k=rankIdx(cur),xp=xpOf(cur),nx=d.ranks[k+1];c.textContent=d.ranks[k].name+(nx?` · ${(nx.at-xp).toLocaleString()} to ${nx.name}`:"");const b=$("#twChipBar");if(b)b.style.width=(nx?Math.min(100,(xp-d.ranks[k].at)/(nx.at-d.ranks[k].at)*100):100)+"%"}
+/* little rank icons (16x16, drawn as pixel sprites) for floors whose ranks name an "icon" */
+const RANK_IC={
+  cadet:`<path d="M8 1l2 4h4l-3 3 1 5-4-2-4 2 1-5-3-3h4z" fill="#ffd866" stroke="#7a5a10" stroke-width=".6"/>`,
+  stargazer:`<path d="M2 10l9-5 1.6 3-9 5z" fill="#9fe8ff" stroke="#1c4a5a" stroke-width=".6"/><path d="M7 11l-2 4M8 11l2 4" stroke="#c9ccd2" stroke-width="1"/><circle cx="14" cy="2.5" r="1.2" fill="#fff6c0"/>`,
+  explorer:`<path d="M8 1c3 2 4 6 3 10H5C4 7 5 3 8 1z" fill="#e8ecf2" stroke="#3a3f48" stroke-width=".6"/><circle cx="8" cy="6" r="1.4" fill="#4ab0ff"/><path d="M5 9l-2 3h2zM11 9l2 3h-2z" fill="#e0503a"/><path d="M6.5 11.5h3l-1.5 3.5z" fill="#ffb02a"/>`,
+  scientist:`<ellipse cx="8" cy="8" rx="7" ry="2.6" fill="none" stroke="#7dffb0" stroke-width="1"/><ellipse cx="8" cy="8" rx="7" ry="2.6" transform="rotate(60 8 8)" fill="none" stroke="#7dffb0" stroke-width="1"/><ellipse cx="8" cy="8" rx="7" ry="2.6" transform="rotate(-60 8 8)" fill="none" stroke="#7dffb0" stroke-width="1"/><circle cx="8" cy="8" r="1.8" fill="#ff7ad9"/>`,
+  researcher:`<path d="M2 10a7 7 0 0 1 10-7z" fill="#e8ecf2" stroke="#3a3f48" stroke-width=".6"/><path d="M7 7l3 -3" stroke="#3a3f48" stroke-width="1"/><path d="M5 10l-1 5h8l-2-5" fill="#9aa0a8"/><path d="M12 2a3 3 0 0 1 2 2M12.5 0.5a5 5 0 0 1 3 3" stroke="#7dffb0" stroke-width=".8" fill="none"/>`
+};
+function rankIcon(r,i){const ic=RANK_IC[r.icon];return ic?px(`<svg viewBox="0 0 16 16">${ic}</svg>`,16,16,"tw-rk-ic",1,r.name):"<em></em>"}
 function renderLadder(){
   const box=$("#twLad");if(!box||!DATA[cur])return;const d=DATA[cur],k=rankIdx(cur),xp=xpOf(cur),nxt=d.ranks[k+1];
   const mins=Math.round((T().sec[cur]||0)/60);
   $("#twLadH").textContent=`${d.rankLabel||d.subject} ranks · you are ${d.ranks[k].name}`;
-  box.innerHTML=d.ranks.map((r,i)=>`<div class="${i<=k?"got":"no"}"><em></em><b>${esc(r.name)}</b><span class="h">${r.hours?"about "+r.hours.toLocaleString()+" hrs":"start"}</span><small>${esc(r.equiv)}</small></div>`).join("")+
+  const scr=d.ladderStyle==="screen";box.closest(".card").classList.toggle("tw-screen",scr);
+  if(scr)$("#twLadH").innerHTML=`<span class="tw-scr-k">// RANK SYSTEM</span>${esc(d.rankLabel||d.subject)} ranks<span class="tw-scr-k" style="float:right">YOU: ${esc(d.ranks[k].name.toUpperCase())}<i class="tw-blink">_</i></span>`;
+  box.innerHTML=d.ranks.map((r,i)=>`<div class="${i<=k?"got":"no"}${i===k?" cur":""}">${scr?`<span class="tw-rk">${rankIcon(r,i)}</span>`:"<em></em>"}<b>${scr?`<span class="tw-scr-k">${String(i+1).padStart(2,"0")} </span>`:""}${esc(r.name)}</b><span class="h">${r.hours?"about "+r.hours.toLocaleString()+" hrs":"start"}</span><small>${esc(r.equiv)}</small></div>`).join("")+
    `<div style="display:block"><div class="bar"><i style="width:${nxt?Math.min(100,(xp-d.ranks[k].at)/(nxt.at-d.ranks[k].at)*100):100}%"></i></div><p class="sm">${mins} min studied here · ${xp.toLocaleString()} study points${nxt?`, ${(nxt.at-xp).toLocaleString()} more to ${esc(nxt.name)}`:""}. A minute of study is 1 point; right answers add more.</p></div>`;
 }
 
@@ -296,7 +339,7 @@ function renderFloor(id){
   const d=DATA[id];theme(d.theme);station=null;
   IN().innerHTML=`<div class="tw-hud"><div class="tw-crest"><div class="who">${esc(L.S.profile.name)}</div><h2>${esc(d.name)}</h2><span class="tw-chip" id="twChip"></span><div class="bar"><i id="twChipBar"></i></div></div>${ctlHTML()}</div>
   ${sceneHTML(id)}<p class="tw-say"><b>${esc(L.S.familiar.name)}:</b> ${esc(d.greet)}</p>
-  <div class="tw-st" id="twSt">${d.stations.map((s,i)=>`<button data-i="${i}" aria-pressed="false"><i class="tw-ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ST_ICON[s.type]||ST_ICON.link}</svg></i><b>${esc(s.title)}</b><span>${esc(s.blurb)}</span><small>${esc(stProgress(s))}</small></button>`).join("")}</div>
+  <div class="tw-st${d.tileStyle==="screen"?" tw-st-scr":""}" id="twSt">${d.stations.map((s,i)=>`<button data-i="${i}" aria-pressed="false"><i class="tw-ic" data-n="STN-${String(i+1).padStart(2,"0")}"><svg viewBox="0 0 24 24" aria-hidden="true">${ST_ICON[s.type]||ST_ICON.link}</svg></i><b>${esc(s.title)}</b><span>${esc(s.blurb)}</span><small>${esc(stProgress(s))}</small></button>`).join("")}</div>
   <div class="card" id="twWork" hidden></div>
   <div class="card"><h3 id="twLadH"></h3><div class="tw-lad" id="twLad"></div></div>
   ${d.links?`<div class="card"><h3>Further study</h3>${d.links.map(l=>`<p><a href="${esc(l.url)}" style="color:var(--t-ac)" target="_blank" rel="noopener">${esc(l.title)}</a> <span class="sm">${esc(l.note||"")}</span></p>`).join("")}</div>`:""}
@@ -389,6 +432,26 @@ function crystalSVG(dg,color,thumb){
   return `<figure class="tw-xtal"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc((dg.habit||"Crystal")+" diagram")}">${o}</svg><figcaption>${dg.habit?`<b>${esc(dg.habit)}</b>`:""}${dg.system?` · ${esc(dg.system)} crystal system`:""}${dg.cleavage?`<br>Cleavage: ${esc(dg.cleavage)}`:""}</figcaption></figure>`;
 }
 
+/* ---------- pixel art: turns any drawing into true pixel art on a grid ----------
+   px(svg,w,h,cls,sprite) gives a canvas w x h pixels. The drawing is shrunk to that grid, colours snap to a small
+   palette, and sprites get hard edges with a dark outline. Canvases with "px-fit" grow only by whole-number steps,
+   so every art pixel stays square and lined up. */
+const PXQ=[];
+function px(svg,w,h,cls,sprite,label){const i=PXQ.push({svg,sprite})-1;return `<canvas class="px ${cls||""}" width="${w}" height="${h}" data-px="${i}" role="img" aria-label="${esc(label||"")}"></canvas>`}
+function pxFit(c){if(!c.classList.contains("px-fit"))return;const W=(c.parentElement&&c.parentElement.clientWidth)||320,k=Math.max(1,Math.floor(W/c.width));c.style.width=c.width*k+"px";c.style.height=c.height*k+"px"}
+function pxDraw(c){const q=PXQ[c.dataset.px];c.dataset.done=1;if(!q)return;PXQ[c.dataset.px]=null;const w=c.width,h=c.height;
+  const src=q.svg.replace(/^<svg /,`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" `);
+  const im=new Image();im.onload=()=>{const x=c.getContext("2d");x.drawImage(im,0,0,w,h);const d=x.getImageData(0,0,w,h),a=d.data;
+    for(let i=0;i<a.length;i+=4){a[i+3]=q.sprite?(a[i+3]>110?255:0):255;for(let k=0;k<3;k++)a[i+k]=Math.min(255,Math.round(a[i+k]/32)*32)}
+    if(q.sprite){const edge=[];for(let y=0;y<h;y++)for(let X=0;X<w;X++){if(a[(y*w+X)*4+3])continue;
+      if([[1,0],[-1,0],[0,1],[0,-1]].some(([dx,dy])=>{const u=X+dx,v=y+dy;return u>=0&&v>=0&&u<w&&v<h&&a[(v*w+u)*4+3]===255}))edge.push((y*w+X)*4)}
+      edge.forEach(j=>{a[j]=20;a[j+1]=18;a[j+2]=34;a[j+3]=255})}
+    x.putImageData(d,0,0);pxFit(c)};
+  im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(src)}
+function pxScan(){document.querySelectorAll("canvas.px:not([data-done])").forEach(pxDraw)}
+new MutationObserver(pxScan).observe(document.documentElement,{childList:true,subtree:true});
+addEventListener("resize",()=>document.querySelectorAll("canvas.px-fit").forEach(pxFit));
+
 /* ---------- pictures drawn in code: probes and worlds ----------
    probeSVG(p) draws a spacecraft from p.look (a preset name, defaults to the probe id) over its destination.
    worldSVG(item) draws a world from item.look (defaults to its name). Both are flat, original drawings. */
@@ -422,8 +485,8 @@ function worldDisc(cx,cy,r,key,id){
 let artN=0;
 function stars(w,h,n,s){let o="",x=s;const r=()=>(x=(x*9301+49297)%233280)/233280;for(let i=0;i<n;i++)o+=`<circle cx="${(r()*w).toFixed(1)}" cy="${(r()*h).toFixed(1)}" r="${(r()*.9+.3).toFixed(2)}" fill="#e8ecff" opacity="${(r()*.6+.3).toFixed(2)}"/>`;return o}
 function worldSVG(item,big){const key=(item.look||item.name).toLowerCase(),id="w"+(artN++);
-  return big?`<svg viewBox="0 0 320 150" class="tw-art" role="img" aria-label="${esc(item.name)}"><rect width="320" height="150" fill="#0d1026"/>${stars(320,150,40,key.length*7)}${worldDisc(160,75,WORLDS[key]?.ring?36:52,key,id)}</svg>`
-    :`<svg viewBox="0 0 60 60" class="tw-thumb" aria-hidden="true">${worldDisc(30,30,WORLDS[key]?.ring?13:20,key,id)}</svg>`}
+  return big?px(`<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#0d1026"/>${stars(320,150,40,key.length*7)}${worldDisc(160,75,WORLDS[key]?.ring?36:52,key,id)}</svg>`,160,75,"tw-art px-fit",0,item.name)
+    :px(`<svg viewBox="0 0 60 60">${worldDisc(30,30,WORLDS[key]?.ring?13:20,key,id)}</svg>`,30,30,"tw-thumb tw-thumb-sq",1)}
 /* spacecraft parts, in a 100x70 box centred on (50,35) */
 const PART={
   dish:(x,y,r)=>`<path d="M${x-r} ${y} q${r} ${r*.7} ${2*r} 0z" fill="#eef0f2" stroke="#3a3f48" stroke-width="1"/><line x1="${x}" y1="${y+r*.35}" x2="${x}" y2="${y-r*.5}" stroke="#3a3f48" stroke-width="1.2"/>`,
@@ -449,15 +512,27 @@ const LOOKS={
   hera:()=>PART.wing(8,38,30,9,4)+PART.wing(62,38,30,9,4)+PART.bus(50,40,14,14)+PART.dish(50,30,8)+`<rect x="80" y="18" width="5" height="5" fill="#c9ccd2"/><rect x="14" y="56" width="5" height="5" fill="#c9ccd2"/>`,
   "osiris-apex":()=>PART.wing(8,34,30,9,4)+PART.wing(62,34,30,9,4)+PART.bus(50,36,14,14)+PART.dish(50,26,8)+`<path d="M52 43 l10 14" stroke="#c9ccd2" stroke-width="1.6"/><circle cx="62" cy="58" r="2.4" fill="#c9ccd2"/>`
 };
-const PROBE_LOOK={"voyager-1":"voyager","voyager-2":"voyager",curiosity:"rover",perseverance:"rover","parker-solar-probe":"parker"};
-const DEST_WORLD={"The Sun":"sun","The inner planets":"mercury","Mars":"mars","Asteroids":"asteroid","Jupiter and the outer planets":"jupiter","Beyond the planets":"","Space telescopes":""};
+Object.assign(LOOKS,{
+  orbiter:(c="#d9a441")=>PART.wing(6,38,30,9,4)+PART.wing(64,38,30,9,4)+PART.bus(50,40,14,14,c)+PART.dish(50,28,11),
+  juno:()=>[0,120,240].map(r=>`<g transform="rotate(${r} 50 36)">${PART.wing(57,36,38,8,6)}</g>`).join("")+PART.bus(50,36,13,13,"#c9ccd2")+PART.dish(50,31,7),
+  mro:()=>PART.wing(4,44,30,9,4)+PART.wing(66,44,30,9,4)+PART.bus(50,46,12,14,"#c9ccd2")+PART.dish(50,30,18),
+  "solar-orbiter":()=>PART.wing(4,42,30,7,4)+PART.wing(66,42,30,7,4)+PART.bus(50,44,16,14,"#d9a441")+`<rect x="34" y="14" width="32" height="22" fill="#2a2a2e" stroke="#8a8f98"/><path d="M50 46 v14" stroke="#c9ccd2" stroke-width="1.4"/>`,
+  soho:()=>PART.wing(6,42,28,10,4)+PART.wing(66,42,28,10,4)+PART.bus(50,34,22,14,"#e8e4dc")+PART.bus(50,48,16,12,"#d9a441"),
+  hayabusa2:()=>PART.wing(8,38,30,13,3)+PART.wing(62,38,30,13,3)+PART.bus(50,40,14,16,"#d9a441")+`<rect x="43" y="26" width="14" height="4" fill="#eef0f2" stroke="#3a3f48"/><path d="M50 48 v12" stroke="#c9ccd2" stroke-width="2.4"/>`,
+  sampler:()=>LOOKS.orbiter("#e0c070")+`<path d="M50 47 l6 13" stroke="#c9ccd2" stroke-width="2"/><circle cx="56" cy="60" r="2.4" fill="#c9ccd2"/>`,
+  twins:()=>`<g transform="translate(-14 -10) scale(.62) translate(30 20)">${LOOKS.orbiter("#2a6ad0")}</g><g transform="translate(26 14) scale(.62) translate(30 20)">${LOOKS.orbiter("#d9a441")}</g>`,
+  lander:()=>LOOKS.orbiter("#e8e4dc")+`<path d="M44 47 l-6 12 M56 47 l6 12" stroke="#c9ccd2" stroke-width="1.6"/>`,
+  roman:()=>PART.wing(20,54,60,9,6)+`<rect x="38" y="12" width="24" height="38" rx="3" fill="#e8e4dc" stroke="#3a3f48"/><ellipse cx="50" cy="13" rx="12" ry="3.5" fill="#2a2d33"/>`,
+  euclid:()=>`<rect x="64" y="10" width="8" height="48" fill="#26407a" stroke="#c9d3f0"/><rect x="40" y="16" width="22" height="34" rx="3" fill="#c9ccd2" stroke="#3a3f48"/><ellipse cx="51" cy="17" rx="11" ry="3" fill="#2a2d33"/>`+PART.bus(51,54,20,8,"#d9a441")
+});
+const PROBE_LOOK={"voyager-1":"voyager","voyager-2":"voyager",curiosity:"rover",perseverance:"rover","parker-solar-probe":"parker","mars-express":"orbiter",tgo:"orbiter",hope:"orbiter","tianwen-1":"orbiter",lro:"orbiter","mars-odyssey":"orbiter",maven:"orbiter","tianwen-2":"sampler",escapade:"twins",mmx:"lander"};
+const DEST_WORLD={"The Sun":"sun","The inner planets":"mercury","Mars":"mars","Asteroids":"asteroid","Jupiter and the outer planets":"jupiter","Beyond the planets":"","Space telescopes":"","The Moon":"the moon"};
 function probeSVG(p,big){
-  const look=p.look||PROBE_LOOK[p.id]||p.id,f=LOOKS[look];if(!f)return "";const id="p"+(artN++),wk=p.world||DEST_WORLD[p.dest]||"";
+  const look=p.look||PROBE_LOOK[p.id]||p.id,f=LOOKS[look]||LOOKS.orbiter;const id="p"+(artN++),wk=p.seeWorld!=null?p.seeWorld:(p.world||DEST_WORLD[p.dest]||"");
   const craft=look==="rover"?f(p.id==="perseverance"?"#f2efe8":"#d8d0c0"):f();
-  if(!big)return `<svg viewBox="0 0 100 70" class="tw-thumb" aria-hidden="true">${craft}</svg>`;
+  if(!big)return px(`<svg viewBox="0 0 100 70">${craft}</svg>`,40,28,"tw-thumb",1);
   const ground=look==="rover"?`<rect y="118" width="320" height="32" fill="#b8562e"/><rect y="118" width="320" height="3" fill="#d87a4a"/>`:"";
-  return `<svg viewBox="0 0 320 150" class="tw-art" role="img" aria-label="Drawing of ${esc(p.name)}"><rect width="320" height="150" fill="${look==="rover"?"#d9a07a":"#0d1026"}"/>${look==="rover"?"":stars(320,150,46,p.id.length*13)}${wk&&look!=="rover"?worldDisc(262,40,wk==="sun"?30:24,wk,id):""}${ground}<g transform="translate(${look==="rover"?70:60} ${look==="rover"?10:4}) scale(${look==="rover"?1.9:2})">${craft}</g></svg>`;
-}
+  return px(`<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="${look==="rover"?"#d9a07a":"#0d1026"}"/>${look==="rover"?"":stars(320,150,46,p.id.length*13)}${wk&&look!=="rover"?worldDisc(262,40,wk==="sun"?30:24,wk,id):""}${ground}<g transform="translate(${look==="rover"?70:60} ${look==="rover"?10:4}) scale(${look==="rover"?1.9:2})">${craft}</g></svg>`,160,75,"tw-art px-fit",0,"Pixel drawing of "+p.name)}
 
 /* ---------- station kinds (reusable by any floor) ---------- */
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -522,21 +597,68 @@ const KINDS={
     w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${byCourse(s.sets,(c,i)=>`<button class="tw-opt" data-i="${i}">${doneSet(cur)["S:"+c.name]?"✦ ":""}${esc(c.name)} <span class="sm">· ${esc(c.when)}</span></button>`,c=>"S:"+c.name)}`;
     w.querySelectorAll(".tw-opt").forEach(b=>b.onclick=()=>runSky(w,s,s.sets[+b.dataset.i]));
   },
-  /* space probes and missions, grouped by status; each finding carries its own sources and certainty */
+  /* space probes: a map of the solar system to explore. Travel to a place, meet the probes there, and see through their eyes.
+     Each probe has three levels (simple, more, expert) and a "right now" note with its date and sources. */
   probes(w,s){
-    const ST={"active":["working now",0],"en route":["on the way",0],"extended mission":["extended mission",1],"silent but tracked":["silent, still tracked",2]};
-    const D=s.destinations||[],items=(s.items||[]).slice().sort((a,b)=>(ST[a.status]?.[1]??3)-(ST[b.status]?.[1]??3));
-    const heads=[...D,...new Set(items.map(p=>p.dest).filter(x=>!D.includes(x)))],rest=items.filter(p=>!p.dest);
-    const chips=g=>`<div class="tw-tiles">${g.map(p=>`<button class="tw-opt" data-id="${esc(p.id)}">${probeSVG(p)}${doneSet(cur)["P:"+p.id]?"✦ ":""}${esc(p.name)}<span class="sm">${esc(ST[p.status]?.[0]||p.status||"")}</span></button>`).join("")}</div>`;
-    w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p>${heads.map(k=>{const g=items.filter(p=>p.dest===k);return g.length?`<h3 style="margin-top:12px">${esc(k)}</h3>${chips(g)}`:""}).join("")}${rest.length?`<h3 style="margin-top:12px">${heads.length?"Elsewhere":"All probes"}</h3>${chips(rest)}`:""}<div id="twPr"></div>`;
-    w.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{w.querySelectorAll("[data-id]").forEach(c=>c.classList.toggle("on",c===b));const p=items.find(x=>x.id===b.dataset.id);
-      const row=(l,v)=>v?`<dt>${l}</dt><dd>${esc(v)}</dd>`:"";
-      const F=p.findings||[],fd=f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`;
-      $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3>${probeSVG(p,1)}<div class="tw-keys">${[p.agency,p.launched&&"launched "+(String(p.launched).match(/\d{4}/)||[p.launched])[0],ST[p.status]?.[0]||p.status].filter(Boolean).map(k=>`<span>${esc(k)}</span>`).join("")}</div>
-        <p><b>Where now:</b> ${esc(p.where||"")}</p>${p.goal?`<p class="sm">${esc(p.goal)}</p>`:""}
-        ${F.length?`<p style="margin-top:10px"><b>Best find</b></p>${fd(F[0])}${F.length>1?`<details style="margin-top:6px"><summary>${F.length-1} more find${F.length>2?"s":""}</summary>${F.slice(1).map(fd).join("")}</details>`:""}`:""}${p.next?`<details style="margin-top:6px"><summary>What's next</summary><p>${esc(p.next)}</p></details>`:""}<details style="margin-top:6px"><summary>Details</summary><dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",p.status+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}</dl></details>${fact({sources:p.sources})}`;
-      $("#twPr").scrollIntoView({behavior:"smooth",block:"start"});
-      const d=doneSet(cur);if(!d["P:"+p.id]){d["P:"+p.id]=1;award(cur,2,2)}});
+    const ST={"active":["working now",0],"en route":["on the way",0],"extended mission":["extended mission",1],"silent but tracked":["silent, still tracked",2],"mission ended":["mission ended",4]};
+    const items=(s.items||[]).slice().sort((a,b)=>(ST[a.status]?.[1]??3)-(ST[b.status]?.[1]??3));
+    const lg=au=>Math.log2(1+au*2),R=au=>au?16+15.5*lg(au):0;
+    const PL=[["sun","The Sun",0,0,"sun"],["mercury","Mercury",.39,-50,"mercury"],["venus","Venus",.72,55,"venus"],["earth","Earth and its neighbours",1,-28,"earth",["earth","moon","l1","l2"]],["mars","Mars",1.52,32,"mars"],["asteroids","Asteroids",2.7,-18,"asteroid"],["jupiter","Jupiter",5.2,22,"jupiter"],["saturn","Saturn",9.5,-14,"saturn"],["uranus","Uranus",19.2,10,"uranus"],["neptune","Neptune",30.1,-8,"neptune"],["kuiper","Kuiper belt",55,8,"pluto"],["interstellar","Interstellar space",150,-4,""]]
+      .map(([id,name,au,ang,world,inc])=>{const r=R(au),t=ang*Math.PI/180;return {id,name,au,world,inc:inc||[id],x:8+r*Math.cos(t),y:50+r*.55*Math.sin(t)}});
+    const here=P=>items.filter(p=>P.inc.includes(p.place));
+    const pal=d=>doneSet(cur)["P:"+d]?"✦ ":"";
+    const chip=p=>`<button class="tw-opt" data-id="${esc(p.id)}">${probeSVG(p)}${pal(p.id)}${esc(p.name)}<span class="sm">${esc((p.enroute&&p.status!=="en route"?"on the way · ":"")+(ST[p.status]?.[0]||p.status||""))}</span></button>`;
+    const mapSVG=()=>{let o=`<svg viewBox="0 0 160 100"><rect width="160" height="100" fill="#0b0e22"/>${stars(160,100,60,7)}`;
+      PL.forEach(P=>{if(P.au&&P.id!=="interstellar"&&P.id!=="kuiper"&&P.id!=="asteroids")o+=`<ellipse cx="8" cy="50" rx="${R(P.au).toFixed(1)}" ry="${(R(P.au)*.55).toFixed(1)}" fill="none" stroke="#3c4a7a" stroke-width=".7"/>`});
+      o+=`<ellipse cx="8" cy="50" rx="${R(2.7)}" ry="${R(2.7)*.55}" fill="none" stroke="#8a7a66" stroke-width="2.2" stroke-dasharray="1 1.4" opacity=".8"/><ellipse cx="8" cy="50" rx="${R(55)}" ry="${R(55)*.55}" fill="none" stroke="#6a7aa0" stroke-width="3" stroke-dasharray="1 2" opacity=".6"/><ellipse cx="8" cy="50" rx="${R(120)}" ry="${R(120)*.55}" fill="none" stroke="#5aa0c8" stroke-width=".8" stroke-dasharray="3 2"/>`;
+      PL.forEach((P,n)=>{if(P.world&&P.id!=="asteroids"&&P.id!=="kuiper")o+=worldDisc(P.x,P.y,P.id==="sun"?7:P.id==="jupiter"?4.2:P.id==="saturn"?3.2:2.6,P.world,"m"+n+artN)});
+      PL.forEach(P=>{if(here(P).some(p=>p.status!=="mission ended"))o+=`<rect x="${(P.x-1).toFixed(0)}" y="${(P.y-7).toFixed(0)}" width="2" height="2" fill="#7dffb0"/>`});
+      return o+`</svg>`};
+    const mapView=()=>{
+      w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">Probes are our eyes in space. Tap a place to travel there, then look through each probe's eyes.</p>
+      <div class="tw-seg"><button class="on">Map</button><button id="twList">All probes</button></div>
+      <div class="tw-map" id="twMap">${px(mapSVG(),160,100,"px-fit",0,"Pixel map of the solar system")}${PL.filter(P=>here(P).length).map(P=>`<button class="tw-pin" data-pl="${P.id}" style="left:${Math.min(94,P.x/160*100).toFixed(1)}%;top:${(P.y/100*100).toFixed(1)}%" aria-label="${esc(P.name)}"><b>${here(P).filter(p=>p.status!=="mission ended").length}</b></button>`).join("")}<span class="tw-ship" id="twShip"></span></div>
+      <p class="sm" style="margin-top:4px">Distances are squeezed: each ring outward is much farther than it looks. The blue dashed ring is the edge of the Sun's bubble.</p>
+      <div class="tw-chips">${PL.filter(P=>here(P).length).map(P=>`<button class="tw-opt" data-pl="${P.id}">${esc(P.name)} · ${here(P).length}</button>`).join("")}</div><div id="twPr"></div>`;
+      w.querySelectorAll("[data-pl]").forEach(b=>b.onclick=()=>travel(PL.find(P=>P.id===b.dataset.pl)));
+      $("#twList").onclick=listView};
+    const listView=()=>{const D=s.destinations||[],heads=[...D,...new Set(items.map(p=>p.dest).filter(x=>!D.includes(x)))];
+      w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p class="sm">${esc(s.intro||"")}</p><div class="tw-seg"><button id="twMapB">Map</button><button class="on">All probes</button></div>${heads.map(k=>{const g=items.filter(p=>p.dest===k);return g.length?`<h3 style="margin-top:12px">${esc(k)}</h3><div class="tw-tiles">${g.map(chip).join("")}</div>`:""}).join("")}<div id="twPr"></div>`;
+      $("#twMapB").onclick=mapView;w.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>probe(items.find(x=>x.id===b.dataset.id)))};
+    const travel=P=>{const sh=$("#twShip"),E=PL.find(x=>x.id==="earth");if(sh&&!matchMedia("(prefers-reduced-motion: reduce)").matches){sh.style.transition="none";sh.style.left=E.x/1.6+"%";sh.style.top=E.y+"%";sh.style.opacity=1;sh.offsetWidth;sh.style.transition="left .9s ease-in-out,top .9s ease-in-out";sh.style.left=P.x/1.6+"%";sh.style.top=P.y+"%";setTimeout(()=>{sh.style.opacity=0;place(P)},950)}else place(P)};
+    const place=P=>{const g=here(P),act=g.filter(p=>!p.enroute&&p.status!=="mission ended"),way=g.filter(p=>p.enroute),gone=g.filter(p=>p.status==="mission ended");
+      const big=P.world?worldDisc(P.id==="sun"?150:120,75,P.id==="sun"?60:P.id==="asteroids"?34:48,P.world,"pl"+artN++):"";
+      const extra=P.id==="earth"?worldDisc(206,40,11,"the moon","mo"+artN++):"";
+      const crafts=act.slice(0,6).map((p,n)=>{const f=LOOKS[p.look||PROBE_LOOK[p.id]||p.id]||LOOKS.orbiter,c=(PROBE_LOOK[p.id]||p.id)==="rover";const pos=[[214,70],[30,20],[236,100],[24,96],[210,10],[60,112]][n];return c?"":`<g transform="translate(${pos[0]} ${pos[1]}) scale(.6)">${f()}</g>`}).join("");
+      $("#twPr").innerHTML=`<h3 style="margin-top:14px">${esc(P.name)}</h3>${px(`<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#0b0e22"/>${stars(320,150,50,P.id.length*11)}${big}${extra}${crafts}</svg>`,160,75,"tw-art px-fit",0,"Pixel view of "+P.name)}
+        <p class="sm">${act.length} working here${way.length?`, ${way.length} on the way`:""}${gone.length?`, ${gone.length} recently ended`:""}. Tap a probe to see through its eyes.</p>
+        ${act.length?`<div class="tw-tiles">${act.map(chip).join("")}</div>`:""}${way.length?`<p style="margin-top:8px"><b>On the way here</b></p><div class="tw-tiles">${way.map(chip).join("")}</div>`:""}${gone.length?`<p style="margin-top:8px"><b>Recently ended</b></p><div class="tw-tiles">${gone.map(chip).join("")}</div>`:""}<div id="twEye"></div>`;
+      $("#twPr").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>probe(items.find(x=>x.id===b.dataset.id),"#twEye"));
+      $("#twPr").scrollIntoView({behavior:"smooth",block:"start"})};
+    const LV=[["simple","Simple"],["more","More"],["expert","Expert"]];
+    const probe=(p,into="#twPr")=>{const box=$(into);let lv=T().probeLv||"more";
+      const row=(l,v)=>v?`<dt>${esc(l)}</dt><dd>${esc(v)}</dd>`:"";const F=p.findings||[],fd=f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`;
+      const now=p.now?`<div class="tw-now"><p class="tw-lbl" style="margin:0">Right now · checked ${esc(p.statusAsOf||p.now.asOf||"")}</p><p style="margin:4px 0 0">${esc(p.now.text)}</p>${fact(p.now)}</div>`:"";
+      const eye=p.photo?`<figure class="tw-photo"><img src="${esc(p.photo.file)}" alt="${esc(p.photo.alt||"Picture taken by "+p.name)}" loading="lazy"><figcaption>${esc(p.photo.caption||"")} Image: ${esc(p.photo.author)}, <a href="${esc(p.photo.url)}" target="_blank" rel="noopener">${esc(p.photo.licence)}</a></figcaption></figure>`:probeSVG(p,1);
+      const body=()=>lv==="simple"?`<p style="font-size:19px">${esc(p.kid||p.goal||"")}</p>${now}`
+        :lv==="more"?`${now}<p style="margin-top:8px"><b>Where:</b> ${esc(p.where||"")}</p>${p.goal?`<p class="sm">${esc(p.goal)}</p>`:""}${F.length?`<p style="margin-top:10px"><b>Best finds</b></p>${F.map(fd).join("")}`:""}${p.next?`<p style="margin-top:8px"><b>What's next:</b> ${esc(p.next)}</p>`:""}`
+        :`${now}<dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",(p.status||"")+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}${(p.expert||[]).map(([k,v])=>row(k,v)).join("")}</dl>${F.map(fd).join("")}${fact({sources:p.sources})}`;
+      const draw=()=>{box.innerHTML=`<h3 style="margin-top:14px">${esc(p.name)}</h3><div class="tw-keys">${[p.agency,p.launched&&"launched "+(String(p.launched).match(/\d{4}/)||[p.launched])[0],ST[p.status]?.[0]||p.status].filter(Boolean).map(k=>`<span>${esc(k)}</span>`).join("")}</div>
+        <p class="tw-lbl" style="margin-top:10px">${p.photo?"Through its eyes":"Pixel portrait"}</p>${eye}${p.sees?`<p class="sm">${esc(p.sees)}</p>`:""}
+        ${(p.story||[]).length?`<div class="tw-story" id="twStory"></div>`:""}<div class="tw-seg" style="margin-top:10px">${LV.map(([k,l])=>`<button data-lv="${k}" class="${k===lv?"on":""}">${l}</button>`).join("")}</div><div>${body()}</div>`;
+        box.querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{lv=T().probeLv=b.dataset.lv;L.save();draw()});story(0)};
+      /* the probe's story: short chapters, one at a time, each with a pixel picture, and a timeline to jump along */
+      const story=k=>{const el=box.querySelector("#twStory"),C=p.story||[];if(!el||!C.length)return;const c=C[k];
+        const pic=c.pic==="craft"?probeSVG(p):px(`<svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#0b0e22"/>${stars(60,60,10,k*7+3)}${worldDisc(30,30,WORLDS[c.pic]?.ring?13:20,c.pic,"st"+artN++)}</svg>`,30,30,"tw-thumb tw-thumb-sq",0);
+        el.innerHTML=`<p class="tw-lbl" style="margin:0 0 6px">${esc(p.name)}'s story · ${k+1} of ${C.length}</p>
+          <div class="tw-tl">${C.map((x,i)=>`<button data-k="${i}" class="${i===k?"on":""}${i<k?" past":""}" aria-label="Chapter ${i+1}">${esc(x.y||"·")}</button>`).join("")}</div>
+          <div class="tw-ch">${pic}<div><b>${esc(c.t)}</b><p>${esc(c.x)}</p></div></div>
+          <div class="tw-nav"><button class="tw-opt" data-d="-1" ${k?"":"disabled"}>Back</button><button class="tw-opt" data-d="1">${k<C.length-1?"Next chapter":"Start again"}</button></div>`;
+        el.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>story(+b.dataset.k));
+        el.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>story((k+ +b.dataset.d+C.length)%C.length))};
+      draw();box.scrollIntoView({behavior:"smooth",block:"start"});
+      const d=doneSet(cur);if(!d["P:"+p.id]){d["P:"+p.id]=1;award(cur,2,2)}};
+    mapView();
   },
   /* a link out to a whole interactive lesson somewhere else */
   link(w,s){w.innerHTML=`<p class="tw-lbl">${esc(s.title)}</p><p>${esc(s.text)}</p><p><a class="tw-opt" style="display:inline-block;text-decoration:none" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.button||"Open it")}</a></p>`}

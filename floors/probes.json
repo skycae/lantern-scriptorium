@@ -6,7 +6,7 @@
   "launched": "5 September 1977",
   "target": "Jupiter, Saturn, then interstellar space",
   "status": "active",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "In interstellar space, the farthest spacecraft from Earth (over 24 billion km)",
   "goal": "Explore the outer planets, then the space between the stars",
   "findings": [
@@ -41,7 +41,86 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Beyond the planets"
+  "dest": "Beyond the planets",
+  "place": "interstellar",
+  "seeWorld": "earth",
+  "kid": "The farthest machine people have ever made. It left the planets behind and is now sailing between the stars.",
+  "sees": "Voyager 1 has no working cameras now, but in 1990 it turned around and took the Pale Blue Dot: Earth as a speck in a sunbeam, 6 billion km away.",
+  "expert": [
+   [
+    "Power",
+    "3 radioisotope generators; output falls about 4 watts a year"
+   ],
+   [
+    "Radio",
+    "23-watt transmitter; a signal takes about 23 hours to reach Earth"
+   ],
+   [
+    "Instruments on",
+    "Plasma wave subsystem, magnetometer"
+   ],
+   [
+    "Speed",
+    "About 17 km/s away from the Sun"
+   ]
+  ],
+  "now": {
+   "text": "About 25 billion km from Earth. Two science instruments are still on: one listens to plasma waves and one measures magnetic fields. In November 2026 it stopped sending readable data for about five weeks; engineers fixed it in December using a trick first worked out in 1981.",
+   "confidence": 88,
+   "confWhy": "NASA blog and several news reports agree; details of the December fix are still coming out",
+   "sources": [
+    {
+     "title": "NASA Voyager blog, April 2026",
+     "url": "https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/",
+     "kind": "agency",
+     "licence": "PD"
+    },
+    {
+     "title": "Popular Science: Voyager 1 is online again",
+     "url": "https://www.popsci.com/science/voyager-1-back-online-2026",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "1977",
+    "t": "A rare lineup",
+    "x": "The outer planets lined up in a way that happens about once every 175 years, so one spacecraft could swing from planet to planet. Voyager 1 launched on 5 September 1977.",
+    "pic": "craft"
+   },
+   {
+    "y": "1979",
+    "t": "Volcanoes on Io",
+    "x": "Passing Jupiter, it saw plumes erupting from the moon Io: the first active volcanoes found beyond Earth. Linda Morabito spotted them in a navigation photo.",
+    "pic": "io"
+   },
+   {
+    "y": "1980",
+    "t": "Titan's orange haze",
+    "x": "Scientists chose a close look at Saturn's moon Titan over visiting Pluto. Titan's thick haze hid its surface, a mystery Cassini solved decades later.",
+    "pic": "titan"
+   },
+   {
+    "y": "1990",
+    "t": "The Pale Blue Dot",
+    "x": "Carl Sagan asked the team to turn the cameras back toward home. Earth showed up as a dot smaller than a pixel, caught in a sunbeam.",
+    "pic": "earth"
+   },
+   {
+    "y": "2012",
+    "t": "Into interstellar space",
+    "x": "On 25 August 2012 it crossed the heliopause, the edge of the Sun's bubble of wind. It was the first human-made object in interstellar space.",
+    "pic": "craft"
+   },
+   {
+    "y": "2026",
+    "t": "Still talking",
+    "x": "It is about 25 billion km away, so its signal takes about 23 hours to reach us. It carries the Golden Record, with greetings in 55 languages and music from Bach to Chuck Berry.",
+    "pic": "craft"
+   }
+  ]
  },
  {
   "id": "voyager-2",
@@ -50,7 +129,7 @@
   "launched": "20 August 1977",
   "target": "Jupiter, Saturn, Uranus, Neptune",
   "status": "active",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "In interstellar space, about 20 billion km away",
   "goal": "Grand tour of the four giant planets",
   "findings": [
@@ -80,7 +159,74 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Beyond the planets"
+  "dest": "Beyond the planets",
+  "place": "interstellar",
+  "seeWorld": "neptune",
+  "kid": "The only spacecraft to visit Uranus and Neptune. Now it is in interstellar space too, a little behind Voyager 1.",
+  "sees": "Its best views were Neptune in 1989: a deep blue world with a dark storm and white clouds racing across it.",
+  "expert": [
+   [
+    "Power",
+    "3 radioisotope generators, slowly fading"
+   ],
+   [
+    "Signal time",
+    "About 19 hours one way"
+   ],
+   [
+    "Only one dish",
+    "Only NASA's Canberra dish can send it commands, because it is far below Earth's equator"
+   ],
+   [
+    "Launched",
+    "20 August 1977, 16 days before Voyager 1"
+   ]
+  ],
+  "now": {
+   "text": "About 21 billion km from Earth, in interstellar space since 2018. Instruments are being switched off one by one to save power.",
+   "confidence": 90,
+   "confWhy": "Distances from NASA's live tracker; power plan published by NASA",
+   "sources": [
+    {
+     "title": "NASA: Where are Voyager 1 and 2 now?",
+     "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "1977",
+    "t": "Launched first",
+    "x": "Voyager 2 actually launched 16 days before Voyager 1, on a slower path that let it visit all four giant planets.",
+    "pic": "craft"
+   },
+   {
+    "y": "1979",
+    "t": "Jupiter and Saturn",
+    "x": "It took close looks at Jupiter's moons and Saturn's rings, filling in what Voyager 1 had missed.",
+    "pic": "saturn"
+   },
+   {
+    "y": "1986",
+    "t": "Uranus, tipped over",
+    "x": "It is still the only spacecraft to visit Uranus. It found 10 new moons and a planet rolling around the Sun on its side.",
+    "pic": "uranus"
+   },
+   {
+    "y": "1989",
+    "t": "Neptune's storms",
+    "x": "At Neptune it found the Great Dark Spot and the fastest winds in the solar system, over 2,000 km/h, and geysers on the moon Triton.",
+    "pic": "neptune"
+   },
+   {
+    "y": "2018",
+    "t": "Crossing the edge",
+    "x": "On 5 November 2018 it became the second spacecraft to reach interstellar space.",
+    "pic": "craft"
+   }
+  ]
  },
  {
   "id": "new-horizons",
@@ -89,7 +235,7 @@
   "launched": "19 January 2006",
   "target": "Pluto and the Kuiper belt",
   "status": "extended mission",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "In the Kuiper belt, beyond Pluto",
   "goal": "First close look at Pluto and the icy worlds beyond Neptune",
   "findings": [
@@ -119,7 +265,70 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Beyond the planets"
+  "dest": "Beyond the planets",
+  "place": "kuiper",
+  "seeWorld": "pluto",
+  "kid": "It flew past Pluto in 2015 and showed us a heart of ice. Now it is exploring the frozen Kuiper belt.",
+  "sees": "Pluto, close up: a pale world with a huge heart-shaped glacier of nitrogen ice and mountains of water ice.",
+  "expert": [
+   [
+    "Power",
+    "One radioisotope generator, under 200 watts"
+   ],
+   [
+    "Arrokoth",
+    "Flew past this snowman-shaped Kuiper belt object on 1 January 2019"
+   ],
+   [
+    "Fastest launch",
+    "Left Earth faster than any spacecraft before it, about 16 km/s"
+   ]
+  ],
+  "now": {
+   "text": "About 9.5 billion km from Earth. It woke from a 321-day hibernation in June 2026 in good health and is studying hydrogen gas at the edge of the Sun's bubble.",
+   "confidence": 90,
+   "confWhy": "NASA mission news, July 2026",
+   "sources": [
+    {
+     "title": "NASA: New Horizons wakes from hibernation",
+     "url": "https://science.nasa.gov/missions/new-horizons/nasas-new-horizons-spacecraft-wakes-from-hibernation-in-good-health/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2006",
+    "t": "The fastest launch",
+    "x": "It left Earth at about 16 km/s, the fastest launch ever, and passed the Moon's orbit in about 9 hours.",
+    "pic": "craft"
+   },
+   {
+    "y": "2007",
+    "t": "A slingshot from Jupiter",
+    "x": "A flyby of Jupiter sped it up and cut years off the trip. It photographed a volcano erupting on Io on the way.",
+    "pic": "jupiter"
+   },
+   {
+    "y": "2015",
+    "t": "The heart of Pluto",
+    "x": "On 14 July 2015 it flew 12,500 km above Pluto and found a huge heart-shaped plain of nitrogen ice, Sputnik Planitia, slowly churning like a lava lamp.",
+    "pic": "pluto"
+   },
+   {
+    "y": "2019",
+    "t": "Arrokoth, the snowman",
+    "x": "On New Year's Day 2019 it flew past Arrokoth, two lumps stuck gently together: a fossil from when planets first formed. It is the farthest object ever explored up close.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2026",
+    "t": "Napping in the dark",
+    "x": "To save power it hibernates for months at a time. It woke in June 2026 and is measuring the faint glow of hydrogen at the edge of the Sun's bubble.",
+    "pic": "craft"
+   }
+  ]
  },
  {
   "id": "parker-solar-probe",
@@ -128,7 +337,7 @@
   "launched": "12 August 2018",
   "target": "The Sun",
   "status": "active",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Looping around the Sun, diving close on each orbit",
   "goal": "Touch the Sun's outer atmosphere and find out what heats it and drives the solar wind",
   "findings": [
@@ -158,7 +367,76 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "The Sun"
+  "dest": "The Sun",
+  "place": "sun",
+  "seeWorld": "sun",
+  "kid": "It flies closer to the Sun than anything ever built, hiding behind a thick heat shield that faces the Sun.",
+  "sees": "It has no camera pointed at the Sun (that would melt). Its camera looks sideways at the solar wind streaming out past it.",
+  "expert": [
+   [
+    "Top speed",
+    "About 690,000 km/h at closest approach, the fastest human-made object"
+   ],
+   [
+    "Heat shield",
+    "11.4 cm thick carbon foam; the front reaches about 1,400 °C"
+   ],
+   [
+    "Orbit",
+    "About 88 days around the Sun"
+   ]
+  ],
+  "now": {
+   "text": "Its 30th close pass of the Sun was on 1 December 2026, about 6.1 million km (3.8 million miles) from the surface. It is healthy, and the mission has been extended through 2029.",
+   "confidence": 94,
+   "confWhy": "NASA mission blog, December 2026",
+   "sources": [
+    {
+     "title": "NASA: Parker marks 30th solar encounter",
+     "url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "1958",
+    "t": "Named for a scientist",
+    "x": "It is named after Eugene Parker, who predicted the solar wind in 1958 when few believed him. It was the first NASA probe named after a living person; he watched it launch in 2018.",
+    "pic": "sun"
+   },
+   {
+    "y": "2018",
+    "t": "Falling toward the Sun",
+    "x": "Getting close to the Sun is hard: you have to cancel Earth's sideways speed. It used seven Venus flybys to shrink its orbit step by step.",
+    "pic": "venus"
+   },
+   {
+    "y": "2021",
+    "t": "Touching the Sun",
+    "x": "In April 2021 it flew through the corona, the Sun's outer atmosphere, for the first time: the first spacecraft to \"touch\" the Sun.",
+    "pic": "sun"
+   },
+   {
+    "y": "2024",
+    "t": "Closest ever",
+    "x": "On 24 December 2024 it passed 6.1 million km from the Sun's surface at about 690,000 km/h, the fastest any human-made object has ever flown.",
+    "pic": "sun"
+   },
+   {
+    "y": "",
+    "t": "The shield",
+    "x": "Its front shield of carbon foam gets to about 1,400 °C, but the instruments behind it stay near room temperature. Water pumps through its solar panels to keep them cool.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Switchbacks",
+    "x": "It found \"switchbacks\": sudden S-shaped kinks in the Sun's magnetic field, rushing out with the solar wind. Where they start is still being studied.",
+    "pic": "sun"
+   }
+  ]
  },
  {
   "id": "jwst",
@@ -167,7 +445,7 @@
   "launched": "25 December 2021",
   "target": "The early universe, stars, planets",
   "status": "active",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "About 1.5 million km from Earth, at a point called L2",
   "goal": "See the first galaxies and look at the air of planets around other stars",
   "findings": [
@@ -197,7 +475,70 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Space telescopes"
+  "dest": "Space telescopes",
+  "place": "l2",
+  "seeWorld": "",
+  "kid": "The biggest telescope in space. It sees heat (infrared), so it can look through dust and back to the first galaxies.",
+  "sees": "Clouds of gas and dust where new stars are being born, glowing in infrared light.",
+  "expert": [
+   [
+    "Mirror",
+    "6.5 m wide, 18 gold-coated hexagons"
+   ],
+   [
+    "Sunshield",
+    "5 layers, about the size of a tennis court"
+   ],
+   [
+    "Cold side",
+    "About −233 °C so its own heat doesn't blind it"
+   ]
+  ],
+  "now": {
+   "text": "Working normally at L2, about 1.5 million km from Earth, now in its fifth year of science.",
+   "confidence": 92,
+   "confWhy": "No reported problems; NASA mission pages",
+   "sources": [
+    {
+     "title": "NASA: Webb",
+     "url": "https://science.nasa.gov/mission/webb/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "1996",
+    "t": "A long build",
+    "x": "Planning began in 1996 and it launched on 25 December 2021. It had to unfold its mirror and sunshield in space, with over 300 steps that all had to work.",
+    "pic": "craft"
+   },
+   {
+    "y": "2022",
+    "t": "First pictures",
+    "x": "On 12 July 2022 the first images came out, including the \"Cosmic Cliffs\" of the Carina Nebula: a wall of gas where stars are being born.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Seeing heat",
+    "x": "It sees infrared light, which passes through dust. That lets it look inside clouds where stars form, and see galaxies whose light has been stretched by the expanding universe.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "The early universe",
+    "x": "It has found bright galaxies that existed less than 400 million years after the Big Bang, earlier and brighter than many scientists expected.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Other worlds' air",
+    "x": "When a planet passes in front of its star, Webb can read the light that shines through its air. It found carbon dioxide on planet WASP-39b.",
+    "pic": "craft"
+   }
+  ]
  },
  {
   "id": "curiosity",
@@ -206,7 +547,7 @@
   "launched": "26 November 2011",
   "target": "Mars, Gale Crater",
   "status": "active",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Climbing Mount Sharp in Gale Crater, Mars",
   "goal": "Find out if Mars could once have supported life",
   "findings": [
@@ -236,7 +577,70 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Mars"
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "kid": "A car-sized robot geologist on Mars, slowly climbing a mountain to read its rock layers like pages in a book.",
+  "sees": "Layered rocks and dusty slopes of Mount Sharp, under a butterscotch sky.",
+  "expert": [
+   [
+    "Landed",
+    "6 August 2012, with the sky crane"
+   ],
+   [
+    "Power",
+    "One radioisotope generator"
+   ],
+   [
+    "Lab inside",
+    "SAM and CheMin analyse powdered rock"
+   ]
+  ],
+  "now": {
+   "text": "Climbing Mount Sharp in Gale Crater toward wind-carved cliffs. It has drilled 49 holes and, around 23 December 2026, became the longest-working spacecraft on another planet (5,112 sols).",
+   "confidence": 90,
+   "confWhy": "NASA JPL news, 8 December 2026; the record date was planned, not yet confirmed in that release",
+   "sources": [
+    {
+     "title": "NASA: Mars rovers close out year of records",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-mars-rovers-close-out-year-of-records-new-science/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2012",
+    "t": "The sky crane",
+    "x": "On 6 August 2012 a rocket-powered \"sky crane\" lowered the rover on cables into Gale Crater. Engineers called the landing \"seven minutes of terror\".",
+    "pic": "mars"
+   },
+   {
+    "y": "2013",
+    "t": "A lake that could support life",
+    "x": "Drilling into a rock called John Klein, it found clay and chemicals showing Gale Crater once held a calm lake of fresh water: a place where microbes could have lived.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Mount Sharp",
+    "x": "It is climbing Mount Sharp, a 5 km mountain of layered rock. Each layer is like a page in a book about how Mars dried out.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Organic molecules",
+    "x": "It has found organic molecules (carbon-based chemicals) in old rocks, and methane that comes and goes with the seasons. Neither proves life, but they keep the question open.",
+    "pic": "mars"
+   },
+   {
+    "y": "2026",
+    "t": "A record",
+    "x": "Around Christmas 2026 it became the longest-working spacecraft on another planet, beating Opportunity's 5,111 Martian days.",
+    "pic": "mars"
+   }
+  ]
  },
  {
   "id": "perseverance",
@@ -245,7 +649,7 @@
   "launched": "30 July 2020",
   "target": "Mars, Jezero Crater",
   "status": "active",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Exploring the rim of Jezero Crater, Mars",
   "goal": "Look for signs of ancient life and collect rock samples",
   "findings": [
@@ -275,7 +679,70 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Mars"
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "kid": "A rover hunting for signs of ancient life on Mars, and packing rock samples into tubes for one day bringing home.",
+  "sees": "Old rocks on the rim of Jezero, a crater that once held a lake.",
+  "expert": [
+   [
+    "Landed",
+    "18 February 2021"
+   ],
+   [
+    "Samples",
+    "Rock cores sealed in titanium tubes"
+   ],
+   [
+    "Helper",
+    "The Ingenuity helicopter made 72 flights before it was damaged in 2024"
+   ]
+  ],
+  "now": {
+   "text": "Studying rocks over 3.7 billion years old just west of Jezero Crater's rim. On 11 October 2026 it set the record for the farthest drive on another world: 45.22 km.",
+   "confidence": 93,
+   "confWhy": "NASA JPL news, 8 December 2026",
+   "sources": [
+    {
+     "title": "NASA: Mars rovers close out year of records",
+     "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-mars-rovers-close-out-year-of-records-new-science/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2021",
+    "t": "Landing in a lake",
+    "x": "It landed in Jezero Crater on 18 February 2021. Billions of years ago, a river flowed into a lake here and left a delta of mud and sand.",
+    "pic": "mars"
+   },
+   {
+    "y": "2021",
+    "t": "The first flight on another world",
+    "x": "Its helicopter Ingenuity made the first powered flight on another planet on 19 April 2021. It was meant to fly 5 times and flew 72.",
+    "pic": "mars"
+   },
+   {
+    "y": "2023",
+    "t": "Oxygen from Mars air",
+    "x": "A toaster-sized machine called MOXIE turned carbon dioxide from the Martian air into oxygen, a test for future astronauts.",
+    "pic": "mars"
+   },
+   {
+    "y": "2024",
+    "t": "Leopard spots",
+    "x": "It found a rock nicknamed Cheyava Falls with \"leopard spots\" that on Earth are often made by microbes. It could also be chemistry; scientists need the rock in a lab to know.",
+    "pic": "mars"
+   },
+   {
+    "y": "2026",
+    "t": "Farthest drive",
+    "x": "On 11 October 2026 it passed 45.2 km of driving, the farthest any vehicle has travelled on another world.",
+    "pic": "mars"
+   }
+  ]
  },
  {
   "id": "europa-clipper",
@@ -284,7 +751,7 @@
   "launched": "14 October 2024",
   "target": "Jupiter's moon Europa",
   "status": "en route",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Cruising toward Jupiter",
   "goal": "Find out if Europa's hidden ocean could support life",
   "findings": [
@@ -309,7 +776,71 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Jupiter and the outer planets"
+  "dest": "Jupiter and the outer planets",
+  "place": "jupiter",
+  "enroute": true,
+  "seeWorld": "europa",
+  "kid": "On its way to Jupiter's moon Europa, which hides a salty ocean under its ice. Could it be a home for life?",
+  "sees": "Not yet: it arrives in 2030. Its goal is Europa's cracked, icy face.",
+  "expert": [
+   [
+    "Size",
+    "The largest NASA planetary spacecraft: solar arrays over 30 m tip to tip"
+   ],
+   [
+    "Plan",
+    "About 49 close flybys of Europa"
+   ],
+   [
+    "Radiation",
+    "Electronics sit in a thick-walled vault"
+   ]
+  ],
+  "now": {
+   "text": "Flew past Earth on 3 December 2026 for its last gravity boost, and is healthy and on course to reach Jupiter in 2030.",
+   "confidence": 95,
+   "confWhy": "NASA mission blog, December 2026",
+   "sources": [
+    {
+     "title": "NASA: Europa Clipper Earth gravity assist",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2024",
+    "t": "Launched",
+    "x": "It launched on 14 October 2024 on a Falcon Heavy rocket. With its solar arrays out it is longer than a basketball court.",
+    "pic": "craft"
+   },
+   {
+    "y": "2025",
+    "t": "Mars flyby",
+    "x": "In March 2025 it swung past Mars to gain speed, and tested its heat camera on the red planet.",
+    "pic": "mars"
+   },
+   {
+    "y": "2026",
+    "t": "Last look home",
+    "x": "On 3 December 2026 it flew 3,228 km over Earth for its final speed boost, then turned toward Jupiter.",
+    "pic": "earth"
+   },
+   {
+    "y": "2030",
+    "t": "The ocean moon",
+    "x": "Europa hides a salty ocean under its ice, with maybe twice the water of all Earth's oceans. Clipper will check whether it has what life needs.",
+    "pic": "europa"
+   },
+   {
+    "y": "",
+    "t": "Dodging radiation",
+    "x": "Jupiter's radiation is fierce, so Clipper won't orbit Europa. It will loop around Jupiter and dive past Europa about 49 times.",
+    "pic": "jupiter"
+   }
+  ]
  },
  {
   "id": "juice",
@@ -318,7 +849,7 @@
   "launched": "14 April 2023",
   "target": "Jupiter's icy moons, especially Ganymede",
   "status": "en route",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Cruising toward Jupiter",
   "goal": "Study Ganymede, Callisto and Europa and their hidden oceans",
   "findings": [
@@ -343,7 +874,73 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Jupiter and the outer planets"
+  "dest": "Jupiter and the outer planets",
+  "place": "jupiter",
+  "enroute": true,
+  "seeWorld": "jupiter",
+  "kid": "Europe's explorer of Jupiter's icy moons. It will be the first spacecraft to orbit a moon other than our own.",
+  "sees": "Not yet: it arrives in 2031. Then Ganymede, the biggest moon in the solar system.",
+  "expert": [
+   [
+    "Solar arrays",
+    "85 m², the largest ever on a planetary probe"
+   ],
+   [
+    "Final orbit",
+    "Ganymede, from 2034"
+   ]
+  ],
+  "now": {
+   "text": "Cruising, after an Earth flyby in September 2026. Arrives at Jupiter in July 2031.",
+   "confidence": 88,
+   "confWhy": "ESA and Planetary Society calendars",
+   "sources": [
+    {
+     "title": "ESA: Juice",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Juice",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    },
+    {
+     "title": "Planetary Society: Calendar of space events 2026",
+     "url": "https://planetary.org/articles/calendar-of-space-events-2026",
+     "kind": "society",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2023",
+    "t": "Launched from Europe",
+    "x": "JUICE launched on 14 April 2023 on an Ariane 5, the last one to carry a science mission.",
+    "pic": "craft"
+   },
+   {
+    "y": "2024",
+    "t": "A first: Moon and Earth",
+    "x": "In August 2024 it flew past the Moon and then Earth just a day later: the first double flyby of this kind.",
+    "pic": "the moon"
+   },
+   {
+    "y": "2025",
+    "t": "Venus",
+    "x": "In August 2025 it swung past Venus, despite a radio problem that briefly cut it off. Engineers fixed it in time.",
+    "pic": "venus"
+   },
+   {
+    "y": "2031",
+    "t": "Jupiter's icy moons",
+    "x": "It will study Ganymede, Callisto and Europa, three moons that may hide oceans.",
+    "pic": "jupiter"
+   },
+   {
+    "y": "2034",
+    "t": "Orbiting Ganymede",
+    "x": "Then it will orbit Ganymede, the largest moon in the solar system and the only one with its own magnetic field.",
+    "pic": "craft"
+   }
+  ]
  },
  {
   "id": "lucy",
@@ -352,7 +949,7 @@
   "launched": "16 October 2021",
   "target": "Jupiter's Trojan asteroids",
   "status": "en route",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Between asteroid flybys",
   "goal": "Visit the Trojan asteroids, leftovers from when the planets formed",
   "findings": [
@@ -377,7 +974,61 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Asteroids"
+  "dest": "Asteroids",
+  "place": "asteroids",
+  "enroute": true,
+  "seeWorld": "asteroid",
+  "kid": "Visiting the Trojans: two swarms of ancient asteroids that share Jupiter's orbit, leftovers from when the planets formed.",
+  "sees": "Small asteroids so far, like Dinkinesh, which turned out to have its own tiny moon.",
+  "expert": [
+   [
+    "Plan",
+    "8 asteroids in 12 years"
+   ],
+   [
+    "Name",
+    "Named after the Lucy fossil, because it studies fossils of planet formation"
+   ]
+  ],
+  "now": {
+   "text": "Testing its cameras ahead of its first Trojan asteroid flyby, Eurybates, in 2027.",
+   "confidence": 88,
+   "confWhy": "NASA Lucy blog, August 2026",
+   "sources": [
+    {
+     "title": "NASA: Lucy begins camera tests",
+     "url": "https://science.nasa.gov/blogs/lucy/2026/08/06/nasas-lucy-begins-camera-tests-ahead-of-2027-trojan-flybys/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2021",
+    "t": "A diamond-studded plaque",
+    "x": "Lucy launched on 16 October 2021. It carries a plaque with messages from people like Carl Sagan and the Beatles, for future humans.",
+    "pic": "craft"
+   },
+   {
+    "y": "2023",
+    "t": "A surprise moon",
+    "x": "Its first asteroid, little Dinkinesh, turned out to have a moon, Selam, which itself is two rocks stuck together.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2025",
+    "t": "Donaldjohanson",
+    "x": "In April 2025 it flew past the asteroid Donaldjohanson, named after the scientist who found the Lucy fossil.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2027",
+    "t": "The Trojans",
+    "x": "The Trojans are two swarms of asteroids that lead and follow Jupiter around the Sun, leftovers from when the planets formed.",
+    "pic": "jupiter"
+   }
+  ]
  },
  {
   "id": "psyche",
@@ -386,7 +1037,7 @@
   "launched": "13 October 2023",
   "target": "Asteroid 16 Psyche",
   "status": "en route",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Cruising toward the asteroid belt",
   "goal": "Visit an asteroid that may be the metal core of a broken-up baby planet",
   "findings": [
@@ -411,7 +1062,67 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Asteroids"
+  "dest": "Asteroids",
+  "place": "asteroids",
+  "enroute": true,
+  "seeWorld": "asteroid",
+  "kid": "Heading for a strange asteroid that may be made largely of metal, perhaps the leftover core of a baby planet.",
+  "sees": "Not yet: it arrives in 2029.",
+  "expert": [
+   [
+    "Engine",
+    "Hall-effect thrusters that push with glowing xenon"
+   ],
+   [
+    "Laser test",
+    "Carried a laser radio experiment that sent data from deep space"
+   ]
+  ],
+  "now": {
+   "text": "Flew past Mars in May 2026 for a gravity boost; on course to reach the asteroid Psyche in 2029.",
+   "confidence": 85,
+   "confWhy": "Planned events on the Planetary Society calendar; NASA mission page",
+   "sources": [
+    {
+     "title": "NASA: Psyche",
+     "url": "https://science.nasa.gov/mission/psyche/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2023",
+    "t": "Launched",
+    "x": "It launched on 13 October 2023 on a Falcon Heavy.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "A world of metal?",
+    "x": "Asteroid Psyche is about 220 km across and may be partly metal, possibly the exposed core of a baby planet that lost its rocky outside.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2023",
+    "t": "Talking by laser",
+    "x": "It tested sending data home by laser from 16 million km away, much faster than radio.",
+    "pic": "craft"
+   },
+   {
+    "y": "2026",
+    "t": "Mars boost",
+    "x": "In May 2026 it flew past Mars to bend its path toward the asteroid belt.",
+    "pic": "mars"
+   },
+   {
+    "y": "2029",
+    "t": "Arrival",
+    "x": "It will orbit Psyche for about two years, mapping it and measuring its gravity and magnetism.",
+    "pic": "asteroid"
+   }
+  ]
  },
  {
   "id": "bepicolombo",
@@ -419,9 +1130,9 @@
   "agency": "ESA and JAXA",
   "launched": "20 October 2018",
   "target": "Mercury",
-  "status": "en route",
-  "statusAsOf": "mid-2026",
-  "where": "Arriving at Mercury",
+  "status": "active",
+  "statusAsOf": "December 2026",
+  "where": "In orbit around Mercury",
   "goal": "Two orbiters to study Mercury's surface, insides and magnetic field",
   "findings": [
    {
@@ -445,7 +1156,60 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "The inner planets"
+  "dest": "The inner planets",
+  "place": "mercury",
+  "seeWorld": "mercury",
+  "kid": "Two orbiters, one European and one Japanese, that rode to Mercury stacked together and have now split up to study it.",
+  "sees": "Mercury: a grey, cratered world, baked on one side and frozen on the other.",
+  "expert": [
+   [
+    "Journey",
+    "About 8 years and 9 planetary flybys to slow down enough"
+   ],
+   [
+    "Orbiters",
+    "ESA's MPO and JAXA's Mio"
+   ]
+  ],
+  "now": {
+   "text": "Entered orbit around Mercury on 21 November 2026. The two orbiters separated on 9 December. Science starts in spring 2027. ESA is checking whether a sunshield failed to drop away; the spacecraft is safe.",
+   "confidence": 90,
+   "confWhy": "ESA live updates page, 18 December 2026",
+   "sources": [
+    {
+     "title": "ESA: Latest updates, BepiColombo's arrival",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2018",
+    "t": "Two spacecraft in one",
+    "x": "It launched on 20 October 2018: Europe's MPO and Japan's Mio stacked together with a propulsion module.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Why Mercury is hard",
+    "x": "Falling toward the Sun makes you speed up, so you need a lot of braking. It used 9 flybys of Earth, Venus and Mercury to slow down.",
+    "pic": "mercury"
+   },
+   {
+    "y": "2026",
+    "t": "Arrived",
+    "x": "On 21 November 2026 it went into orbit around Mercury, and on 9 December the two orbiters separated.",
+    "pic": "mercury"
+   },
+   {
+    "y": "",
+    "t": "Mysteries to solve",
+    "x": "Mercury has a magnetic field, a huge iron core and ice in craters at its poles, even though it is the closest planet to the Sun.",
+    "pic": "mercury"
+   }
+  ]
  },
  {
   "id": "hera",
@@ -453,9 +1217,9 @@
   "agency": "ESA",
   "launched": "7 October 2024",
   "target": "Asteroid Didymos and its moon Dimorphos",
-  "status": "en route",
-  "statusAsOf": "mid-2026",
-  "where": "Arriving at Didymos",
+  "status": "active",
+  "statusAsOf": "December 2026",
+  "where": "Flying around the asteroid Didymos and its moonlet Dimorphos",
   "goal": "Study the moon NASA's DART spacecraft crashed into in 2022, to learn how to steer an asteroid away from Earth",
   "findings": [
    {
@@ -479,7 +1243,60 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Asteroids"
+  "dest": "Asteroids",
+  "place": "asteroids",
+  "seeWorld": "asteroid",
+  "kid": "A detective visiting the scene of a crash: in 2022 NASA's DART smashed into a tiny asteroid moon to nudge it. Hera is measuring what happened.",
+  "sees": "Didymos and its little moon Dimorphos, reshaped by DART's impact.",
+  "expert": [
+   [
+    "CubeSats",
+    "Carries two tiny satellites, Milani and Juventas"
+   ],
+   [
+    "Why",
+    "Planetary defence: can we push an asteroid off course?"
+   ]
+  ],
+  "now": {
+   "text": "Arrived at the Didymos pair in November 2026 and is flying slow \"rectangular\" orbits about 20 to 30 km away, moving closer for detailed study.",
+   "confidence": 90,
+   "confWhy": "ESA news, November 2026",
+   "sources": [
+    {
+     "title": "ESA: Hera in rectangular orbit",
+     "url": "https://www.esa.int/articles/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2022",
+    "t": "DART's punch",
+    "x": "In September 2022 NASA's DART crashed into Dimorphos, a 160 m moonlet of asteroid Didymos, and shortened its orbit by about 33 minutes.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2024",
+    "t": "A detective sets off",
+    "x": "Hera launched on 7 October 2024 to measure exactly what DART did.",
+    "pic": "craft"
+   },
+   {
+    "y": "2025",
+    "t": "Past Mars and Deimos",
+    "x": "In March 2025 it flew past Mars and photographed its small moon Deimos.",
+    "pic": "mars"
+   },
+   {
+    "y": "2026",
+    "t": "At the crime scene",
+    "x": "It arrived in November 2026 and is mapping both asteroids. Two cubesats, Milani and Juventas, will fly even closer.",
+    "pic": "asteroid"
+   }
+  ]
  },
  {
   "id": "osiris-apex",
@@ -488,7 +1305,7 @@
   "launched": "8 September 2016 (as OSIRIS-REx)",
   "target": "Asteroid Apophis",
   "status": "en route",
-  "statusAsOf": "mid-2026",
+  "statusAsOf": "December 2026",
   "where": "Cruising toward Apophis",
   "goal": "Study Apophis right after it passes close to Earth in April 2029",
   "findings": [
@@ -513,6 +1330,1315 @@
     "licence": "CC BY-SA"
    }
   ],
-  "dest": "Asteroids"
+  "dest": "Asteroids",
+  "place": "asteroids",
+  "enroute": true,
+  "seeWorld": "asteroid",
+  "kid": "The spacecraft that brought asteroid Bennu dust home, now off to meet Apophis just after it swings close to Earth.",
+  "sees": "Not yet: it reaches Apophis in 2029.",
+  "expert": [
+   [
+    "Earlier life",
+    "As OSIRIS-REx, it returned 121.6 g of Bennu in 2023"
+   ],
+   [
+    "Apophis",
+    "About 340 m wide; will pass closer than our TV satellites"
+   ]
+  ],
+  "now": {
+   "text": "Cruising toward the asteroid Apophis, arriving in 2029 after Apophis passes close to Earth on 13 April 2029.",
+   "confidence": 90,
+   "confWhy": "NASA mission page",
+   "sources": [
+    {
+     "title": "NASA: OSIRIS-APEX",
+     "url": "https://science.nasa.gov/mission/osiris-apex/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "story": [
+   {
+    "y": "2020",
+    "t": "Grabbing Bennu",
+    "x": "As OSIRIS-REx, it touched asteroid Bennu on 20 October 2020. The surface was so loose its sampler sank in like it was a ball pit.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2023",
+    "t": "Delivery",
+    "x": "On 24 September 2023 its capsule landed in Utah with 121.6 g of Bennu, the biggest asteroid sample ever returned.",
+    "pic": "earth"
+   },
+   {
+    "y": "",
+    "t": "What was inside",
+    "x": "Bennu's dust contains amino acids and salty minerals left by water, ingredients for life.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2029",
+    "t": "Meeting Apophis",
+    "x": "On 13 April 2029, asteroid Apophis will pass closer to Earth than some satellites. OSIRIS-APEX will meet it right after.",
+    "pic": "asteroid"
+   }
+  ]
+ },
+ {
+  "id": "juno",
+  "name": "Juno",
+  "agency": "NASA",
+  "launched": "5 August 2011",
+  "target": "Jupiter",
+  "status": "extended mission",
+  "dest": "Jupiter and the outer planets",
+  "place": "jupiter",
+  "seeWorld": "jupiter",
+  "where": "In a long, looping orbit around Jupiter",
+  "goal": "Find out what Jupiter is made of and how it formed",
+  "kid": "A solar-powered spacecraft swooping low over Jupiter's poles, taking colourful pictures of storms bigger than Earth.",
+  "sees": "Jupiter's poles: clusters of giant cyclones packed together, and swirling cloud bands.",
+  "now": {
+   "text": "Still in orbit and in contact as of August 2026. Its mission was extended, and it will keep working until contact is lost; there is no plan to crash it on purpose.",
+   "confidence": 75,
+   "confWhy": "Wikipedia summary of NASA statements; NASA has said little in 2026, so this could change",
+   "sources": [
+    {
+     "title": "Wikipedia: Juno (spacecraft)",
+     "url": "https://en.wikipedia.org/wiki/Juno_(spacecraft)",
+     "kind": "encyclopedia",
+     "licence": "CC BY-SA"
+    },
+    {
+     "title": "AIAA: Juno delivers new science, March 2026",
+     "url": "https://aiaa.org/2026/03/24/nasas-juno-delivers-new-science-while-its-future-remains-uncertain/",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Jupiter's poles are covered in clusters of cyclones, each thousands of kilometres wide.",
+    "confidence": 96,
+    "confWhy": "Imaged directly by JunoCam and the infrared camera"
+   },
+   {
+    "text": "Jupiter's core seems \"fuzzy\": spread out, not a small solid ball.",
+    "confidence": 80,
+    "confWhy": "From gravity measurements; models still debated"
+   }
+  ],
+  "next": "Keeps orbiting while the spacecraft lasts.",
+  "expert": [
+   [
+    "Power",
+    "Three solar arrays, 9 m long each, the farthest a solar-powered probe has worked"
+   ],
+   [
+    "Radiation vault",
+    "Titanium box protecting its electronics"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "NASA: Juno",
+    "url": "https://science.nasa.gov/mission/juno/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Juno (spacecraft)",
+    "url": "https://en.wikipedia.org/wiki/Juno_(spacecraft)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2011",
+    "t": "Solar power at Jupiter",
+    "x": "Launched 5 August 2011, it was the first solar-powered spacecraft at Jupiter, with three arrays 9 m long.",
+    "pic": "craft"
+   },
+   {
+    "y": "2016",
+    "t": "Arrival",
+    "x": "It entered orbit on 4 July 2016 into long loops that dive over Jupiter's poles.",
+    "pic": "jupiter"
+   },
+   {
+    "y": "",
+    "t": "Polar cyclones",
+    "x": "Over the poles it found clusters of giant cyclones packed in geometric patterns, like a ring around a central storm.",
+    "pic": "jupiter"
+   },
+   {
+    "y": "",
+    "t": "JunoCam and you",
+    "x": "Its colour camera was added for the public: anyone can download the raw pictures and process them, and amateurs have made many famous Jupiter images.",
+    "pic": "jupiter"
+   },
+   {
+    "y": "2021",
+    "t": "Moon visits",
+    "x": "In extra missions it flew close to Ganymede, Europa and Io, catching lava lakes on Io.",
+    "pic": "io"
+   }
+  ]
+ },
+ {
+  "id": "mro",
+  "name": "Mars Reconnaissance Orbiter",
+  "agency": "NASA",
+  "launched": "12 August 2005",
+  "target": "Mars",
+  "status": "extended mission",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Orbiting Mars",
+  "goal": "Map Mars in detail and relay messages from rovers",
+  "kid": "A sharp-eyed satellite around Mars. Its camera can spot a rover from orbit, and it passes rover messages back to Earth.",
+  "sees": "Mars from above, so sharp you can see dunes, gullies and even the rovers' tracks.",
+  "now": {
+   "text": "Still working; one of five orbiters left at Mars after MAVEN and Mars Odyssey ended in 2026.",
+   "confidence": 90,
+   "confWhy": "IFLScience, 9 December 2026, citing NASA",
+   "sources": [
+    {
+     "title": "IFLScience: NASA has lost a second Mars orbiter this year",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Spotted fresh craters that dug up buried ice just below the surface.",
+    "confidence": 95,
+    "confWhy": "Imaged by HiRISE"
+   }
+  ],
+  "expert": [
+   [
+    "HiRISE",
+    "A camera that sees things about 1 m across from 300 km up"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "NASA: MRO",
+    "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Mars Reconnaissance Orbiter",
+    "url": "https://en.wikipedia.org/wiki/Mars_Reconnaissance_Orbiter",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2006",
+    "t": "The sharpest eye at Mars",
+    "x": "It arrived in 2006 with HiRISE, a camera that can see things the size of a kitchen table from orbit.",
+    "pic": "mars"
+   },
+   {
+    "y": "2012",
+    "t": "Catching a landing",
+    "x": "It photographed Curiosity hanging under its parachute as it came down.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Mail carrier",
+    "x": "It passes messages between the rovers and Earth, and has sent home more data than all other Mars missions combined.",
+    "pic": "mars"
+   }
+  ]
+ },
+ {
+  "id": "mars-express",
+  "name": "Mars Express",
+  "agency": "ESA",
+  "launched": "2 June 2003",
+  "target": "Mars",
+  "status": "extended mission",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Orbiting Mars",
+  "goal": "Map Mars in 3D and study its air and ice",
+  "kid": "Europe's first trip to another planet. It has been mapping Mars in 3D for over 20 years.",
+  "sees": "Wide, colour 3D views of canyons, volcanoes and the ice caps.",
+  "now": {
+   "text": "Still working at Mars as of December 2026.",
+   "confidence": 85,
+   "confWhy": "Listed as one of five active Mars orbiters in December 2026 news",
+   "sources": [
+    {
+     "title": "IFLScience: NASA has lost a second Mars orbiter this year",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Its radar found signs of buried water ice at the south pole.",
+    "confidence": 90,
+    "confWhy": "Radar measurements; whether liquid water lies beneath is still debated"
+   }
+  ],
+  "expert": [
+   [
+    "Camera",
+    "HRSC, the High Resolution Stereo Camera"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "ESA: Mars Express",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
+    "kind": "agency",
+    "licence": "CC BY-SA 3.0 IGO"
+   },
+   {
+    "title": "Wikipedia: Mars Express",
+    "url": "https://en.wikipedia.org/wiki/Mars_Express",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2003",
+    "t": "Europe goes to Mars",
+    "x": "Launched in 2003, it is Europe's longest-working planetary mission.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "In 3D",
+    "x": "Its stereo camera maps Mars in 3D colour, showing canyons and volcanoes as if you were flying over them.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Phobos up close",
+    "x": "It has flown closer to the moon Phobos than any other spacecraft, which helps plan Japan's MMX mission.",
+    "pic": "asteroid"
+   }
+  ]
+ },
+ {
+  "id": "tgo",
+  "name": "ExoMars Trace Gas Orbiter",
+  "agency": "ESA and Roscosmos",
+  "launched": "14 March 2016",
+  "target": "Mars",
+  "status": "active",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Orbiting Mars",
+  "goal": "Sniff the Martian air for rare gases like methane",
+  "kid": "A satellite that tastes the air of Mars, looking for tiny traces of gases that could hint at life or volcanoes.",
+  "sees": "The thin edge of Mars's atmosphere, as sunlight shines through it.",
+  "now": {
+   "text": "Still working at Mars as of December 2026.",
+   "confidence": 85,
+   "confWhy": "Listed as active in December 2026 news",
+   "sources": [
+    {
+     "title": "IFLScience: NASA has lost a second Mars orbiter this year",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Found far less methane high in the air than rovers measured near the ground, a mystery still being worked on.",
+    "confidence": 85,
+    "confWhy": "Measured, but why the numbers differ is debated"
+   }
+  ],
+  "expert": [
+   [
+    "Relay",
+    "Also passes messages from NASA's rovers"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "ESA: ExoMars TGO",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars",
+    "kind": "agency",
+    "licence": "CC BY-SA 3.0 IGO"
+   },
+   {
+    "title": "Wikipedia: Trace Gas Orbiter",
+    "url": "https://en.wikipedia.org/wiki/Trace_Gas_Orbiter",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2016",
+    "t": "A gas detective",
+    "x": "It arrived in 2016 to look for rare gases like methane, which on Earth often come from life.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "A puzzle",
+    "x": "It measured almost no methane high up, while Curiosity smells bursts near the ground. Both may be right; nobody knows why yet.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Water underground",
+    "x": "Its neutron detector found lots of water ice just under the surface in Valles Marineris.",
+    "pic": "mars"
+   }
+  ]
+ },
+ {
+  "id": "hope",
+  "name": "Hope",
+  "agency": "UAE Space Agency (MBRSC)",
+  "launched": "19 July 2020",
+  "target": "Mars",
+  "status": "active",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Orbiting Mars",
+  "goal": "Watch the weather of Mars over a whole day and year",
+  "kid": "The Arab world's first trip to another planet, studying Mars's weather like a weather satellite.",
+  "sees": "Whole-disc views of Mars with dust storms and thin clouds.",
+  "now": {
+   "text": "Still working at Mars as of December 2026.",
+   "confidence": 85,
+   "confWhy": "Listed as active in December 2026 news",
+   "sources": [
+    {
+     "title": "IFLScience: NASA has lost a second Mars orbiter this year",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Photographed \"discrete aurora\" glowing over the night side of Mars.",
+    "confidence": 90,
+    "confWhy": "Imaged by its ultraviolet spectrometer"
+   }
+  ],
+  "expert": [
+   [
+    "Orbit",
+    "Very wide orbit, so it sees the whole planet at once"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Emirates Mars Mission",
+    "url": "https://www.emiratesmarsmission.ae/",
+    "kind": "agency",
+    "licence": "all rights reserved (link only)"
+   },
+   {
+    "title": "Wikipedia: Emirates Mars Mission",
+    "url": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2021",
+    "t": "The Arab world's first",
+    "x": "It arrived at Mars on 9 February 2021, the UAE's first planetary mission.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "A weather satellite for Mars",
+    "x": "Its wide orbit lets it see the whole planet and watch weather change through the day.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Aurora",
+    "x": "It photographed patchy auroras on Mars's night side, where the solar wind hits leftover magnetic fields in the crust.",
+    "pic": "mars"
+   }
+  ]
+ },
+ {
+  "id": "tianwen-1",
+  "name": "Tianwen-1 orbiter",
+  "agency": "CNSA (China)",
+  "launched": "23 July 2020",
+  "target": "Mars",
+  "status": "extended mission",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Orbiting Mars",
+  "goal": "Map Mars and relay data",
+  "kid": "China's first Mars mission. It put the Zhurong rover on the ground and keeps mapping from orbit.",
+  "sees": "Mars from orbit; its rover Zhurong has been asleep since 2022.",
+  "now": {
+   "text": "The orbiter is still working as of December 2026.",
+   "confidence": 80,
+   "confWhy": "Listed as active in December 2026 news; China publishes fewer updates",
+   "sources": [
+    {
+     "title": "IFLScience: NASA has lost a second Mars orbiter this year",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Zhurong drove about 1.9 km in Utopia Planitia before going to sleep in 2022.",
+    "confidence": 88,
+    "confWhy": "Reported by CNSA"
+   }
+  ],
+  "expert": [
+   [
+    "First try",
+    "First mission to orbit, land and rove on its first visit to Mars"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tianwen-1",
+    "url": "https://en.wikipedia.org/wiki/Tianwen-1",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2021",
+    "t": "All at once",
+    "x": "China's first Mars mission went into orbit, landed and roved on its first try, in 2021.",
+    "pic": "mars"
+   },
+   {
+    "y": "2021",
+    "t": "Zhurong",
+    "x": "The rover Zhurong explored Utopia Planitia and found signs of water from long ago. It went to sleep in May 2022 and didn't wake up.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Still mapping",
+    "x": "The orbiter keeps mapping Mars and relaying data.",
+    "pic": "mars"
+   }
+  ]
+ },
+ {
+  "id": "solar-orbiter",
+  "name": "Solar Orbiter",
+  "agency": "ESA and NASA",
+  "launched": "10 February 2020",
+  "target": "The Sun",
+  "status": "active",
+  "dest": "The Sun",
+  "place": "sun",
+  "seeWorld": "sun",
+  "where": "Looping around the Sun, inside Mercury's orbit at its closest",
+  "goal": "Take the first pictures of the Sun's poles",
+  "kid": "A sun-watcher that tilts its orbit a little more each time it passes Venus, so it can peek at the Sun's top and bottom.",
+  "sees": "The Sun's glowing surface, its tangled magnetic loops, and for the first time its poles.",
+  "now": {
+   "text": "Working normally. Each Venus flyby tilts its orbit more; in 2025 it took the first ever pictures of the Sun's south pole.",
+   "confidence": 88,
+   "confWhy": "ESA news; the exact tilt after each flyby is from ESA's planned timeline",
+   "sources": [
+    {
+     "title": "ESA: Solar Orbiter perihelia and flybys",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_perihelia_and_flybys",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Spotted tiny flares, nicknamed \"campfires\", all over the Sun.",
+    "confidence": 92,
+    "confWhy": "Imaged directly"
+   }
+  ],
+  "expert": [
+   [
+    "Heat shield",
+    "Titanium shield with a black \"bone char\" coating"
+   ],
+   [
+    "Closest",
+    "About 0.28 AU, inside Mercury's orbit"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "ESA: Solar Orbiter",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter",
+    "kind": "agency",
+    "licence": "CC BY-SA 3.0 IGO"
+   },
+   {
+    "title": "Wikipedia: Solar Orbiter",
+    "url": "https://en.wikipedia.org/wiki/Solar_Orbiter",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2020",
+    "t": "Launched",
+    "x": "It launched on 10 February 2020, a joint ESA and NASA mission.",
+    "pic": "craft"
+   },
+   {
+    "y": "2020",
+    "t": "Campfires",
+    "x": "Its first images showed tiny flares all over the Sun, nicknamed \"campfires\".",
+    "pic": "sun"
+   },
+   {
+    "y": "2025",
+    "t": "The Sun's south pole",
+    "x": "Venus flybys tilt its orbit; in 2025 it took the first ever pictures of the Sun's pole.",
+    "pic": "sun"
+   },
+   {
+    "y": "",
+    "t": "Why the poles matter",
+    "x": "The Sun's magnetic field flips about every 11 years, and the poles are where scientists can watch it happen.",
+    "pic": "sun"
+   }
+  ]
+ },
+ {
+  "id": "soho",
+  "name": "SOHO",
+  "agency": "ESA and NASA",
+  "launched": "2 December 1995",
+  "target": "The Sun",
+  "status": "extended mission",
+  "dest": "The Sun",
+  "place": "l1",
+  "seeWorld": "sun",
+  "where": "At L1, 1.5 million km toward the Sun from Earth",
+  "goal": "Watch the Sun nonstop",
+  "kid": "A 30-year-old sun-watcher parked between Earth and the Sun. Amateurs have used its pictures to find over 5,000 comets.",
+  "sees": "The Sun's outer glow, with storms of gas blasting into space.",
+  "now": {
+   "text": "Still watching the Sun from L1, over 30 years after launch.",
+   "confidence": 85,
+   "confWhy": "ESA and NASA mission pages; no reported end",
+   "sources": [
+    {
+     "title": "ESA: SOHO",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/SOHO_overview2",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "The most prolific comet finder in history, with over 5,000 comets.",
+    "confidence": 95,
+    "confWhy": "Counted by NASA's Sungrazer project"
+   }
+  ],
+  "expert": [
+   [
+    "Coronagraph",
+    "LASCO blocks the bright Sun to see its faint outer atmosphere"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "NASA: SOHO",
+    "url": "https://science.nasa.gov/mission/soho/",
+    "kind": "agency",
+    "licence": "PD"
+   },
+   {
+    "title": "Wikipedia: Solar and Heliospheric Observatory",
+    "url": "https://en.wikipedia.org/wiki/Solar_and_Heliospheric_Observatory",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "1995",
+    "t": "A 2-year mission",
+    "x": "It launched in 1995 for a 2-year mission. Thirty years later it is still working.",
+    "pic": "craft"
+   },
+   {
+    "y": "1998",
+    "t": "Lost and found",
+    "x": "In 1998 it was lost for weeks, spinning out of control. Engineers found it with a radio telescope and brought it back.",
+    "pic": "earth"
+   },
+   {
+    "y": "",
+    "t": "Comet hunter",
+    "x": "Its coronagraph blocks the Sun, revealing comets diving toward it. Volunteers have found over 5,000 in its pictures.",
+    "pic": "sun"
+   }
+  ]
+ },
+ {
+  "id": "hayabusa2",
+  "name": "Hayabusa2",
+  "agency": "JAXA (Japan)",
+  "launched": "3 December 2014",
+  "target": "Asteroids Torifune and 1998 KY26",
+  "status": "extended mission",
+  "dest": "Asteroids",
+  "place": "asteroids",
+  "enroute": true,
+  "seeWorld": "asteroid",
+  "where": "Cruising toward asteroid 1998 KY26",
+  "goal": "Visit a tiny fast-spinning asteroid",
+  "kid": "It brought home dust from asteroid Ryugu in 2020. Now it is on a bonus trip, flying past more asteroids.",
+  "sees": "In July 2026 it raced past Torifune, a snowman-shaped asteroid.",
+  "now": {
+   "text": "Flew past the asteroid Torifune in July 2026 and sent back photos. Next it heads for the tiny asteroid 1998 KY26, arriving in 2031.",
+   "confidence": 90,
+   "confWhy": "JAXA press release, July 2026",
+   "sources": [
+    {
+     "title": "JAXA: Hayabusa2 captures images of Torifune",
+     "url": "https://global.jaxa.jp/press/2026/07/20260706-3_e.html",
+     "kind": "agency",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Ryugu dust contains amino acids, building blocks of proteins.",
+    "confidence": 90,
+    "confWhy": "Found in returned samples by several labs"
+   }
+  ],
+  "expert": [
+   [
+    "Sample",
+    "5.4 g of Ryugu returned in December 2020"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Hayabusa2",
+    "url": "https://en.wikipedia.org/wiki/Hayabusa2",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2018",
+    "t": "Ryugu",
+    "x": "It reached the asteroid Ryugu in 2018 and fired a copper bullet into it to make a crater, then collected samples from inside.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2020",
+    "t": "Home delivery",
+    "x": "Its capsule landed in Australia in December 2020 with 5.4 g of Ryugu.",
+    "pic": "earth"
+   },
+   {
+    "y": "2026",
+    "t": "A bonus flyby",
+    "x": "In July 2026 it flew past the asteroid Torifune, shaped like a snowman.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2031",
+    "t": "Next: 1998 KY26",
+    "x": "It will meet a tiny asteroid that spins once every 10 minutes.",
+    "pic": "asteroid"
+   }
+  ]
+ },
+ {
+  "id": "tianwen-2",
+  "name": "Tianwen-2",
+  "agency": "CNSA (China)",
+  "launched": "28 May 2025",
+  "target": "Asteroid Kamoʻoalewa, then comet 311P",
+  "status": "active",
+  "dest": "Asteroids",
+  "place": "earth",
+  "seeWorld": "asteroid",
+  "where": "At Kamoʻoalewa, a small asteroid that travels beside Earth",
+  "goal": "Bring back a piece of an asteroid that may have come from the Moon",
+  "kid": "It is grabbing dust from a tiny asteroid that follows Earth around the Sun, and might be a chip knocked off the Moon long ago.",
+  "sees": "Kamoʻoalewa: a small, fast-spinning rock about 40 to 100 m across.",
+  "now": {
+   "text": "Arrived in July 2026 and touched down to collect a sample on 5 December 2026. A second try is planned, then it heads home, dropping the sample at Earth by the end of 2027.",
+   "confidence": 88,
+   "confWhy": "Planetary Society, December 2026, citing CNSA",
+   "sources": [
+    {
+     "title": "Planetary Society: Tianwen-2 has collected a sample",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+     "kind": "society",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [],
+  "expert": [
+   [
+    "After that",
+    "Flies on to comet 311P/PANSTARRS in the mid-2030s"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tianwen-2",
+    "url": "https://en.wikipedia.org/wiki/Tianwen-2",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2025",
+    "t": "Launched",
+    "x": "China launched Tianwen-2 on 28 May 2025.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "A chip off the Moon?",
+    "x": "Kamoʻoalewa travels beside Earth around the Sun. Its colours match Moon rock, so it may have been knocked off the Moon by an impact.",
+    "pic": "the moon"
+   },
+   {
+    "y": "2026",
+    "t": "Touch and go",
+    "x": "On 5 December 2026 it touched the asteroid and collected material.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "2027",
+    "t": "Home, then a comet",
+    "x": "It will drop the sample at Earth in 2027, then fly on to a comet in the asteroid belt.",
+    "pic": "earth"
+   }
+  ]
+ },
+ {
+  "id": "escapade",
+  "name": "ESCAPADE",
+  "agency": "NASA",
+  "launched": "13 November 2025",
+  "target": "Mars",
+  "status": "en route",
+  "dest": "Mars",
+  "place": "mars",
+  "enroute": true,
+  "seeWorld": "mars",
+  "where": "Cruising to Mars",
+  "goal": "Two small twins that will study how the solar wind strips Mars's air",
+  "kid": "Twin small spacecraft, nicknamed Blue and Gold, flying to Mars together to measure space weather.",
+  "sees": "Not yet: they reach Mars in 2027.",
+  "now": {
+   "text": "Waited near Earth for a year, then swung past Earth in November 2026 and are now on the way to Mars.",
+   "confidence": 85,
+   "confWhy": "NASA mission page, November 2026; arrival date not yet given",
+   "sources": [
+    {
+     "title": "NASA: ESCAPADE",
+     "url": "https://science.nasa.gov/mission/escapade/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "findings": [],
+  "expert": [
+   [
+    "Launch",
+    "First NASA planetary mission on Blue Origin's New Glenn rocket"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: ESCAPADE",
+    "url": "https://en.wikipedia.org/wiki/ESCAPADE",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2025",
+    "t": "Twins",
+    "x": "Two small identical spacecraft, Blue and Gold, launched on 13 November 2025.",
+    "pic": "craft"
+   },
+   {
+    "y": "2026",
+    "t": "Waiting near Earth",
+    "x": "They waited a year near Earth, then swung past it in November 2026 toward Mars.",
+    "pic": "earth"
+   },
+   {
+    "y": "2027",
+    "t": "Space weather at Mars",
+    "x": "Flying in formation, they will measure how the solar wind strips away Mars's air.",
+    "pic": "mars"
+   }
+  ]
+ },
+ {
+  "id": "mmx",
+  "name": "MMX",
+  "agency": "JAXA (Japan)",
+  "launched": "October 2026",
+  "target": "Mars's moons Phobos and Deimos",
+  "status": "en route",
+  "dest": "Mars",
+  "place": "mars",
+  "enroute": true,
+  "seeWorld": "mars",
+  "where": "Cruising to Mars",
+  "goal": "Land on Phobos and bring a sample home",
+  "kid": "Japan's mission to Mars's little moon Phobos. It carries a small rover and will bring some Phobos soil back to Earth.",
+  "sees": "Not yet: it reaches Mars in 2027.",
+  "now": {
+   "text": "Launched in October 2026 on an H3 rocket; cruising to Mars.",
+   "confidence": 85,
+   "confWhy": "ESA image release, October 2026",
+   "sources": [
+    {
+     "title": "ESA: MMX lifts off to Mars's moon Phobos",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_lifts_off_to_Mars_s_moon_Phobos",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    }
+   ]
+  },
+  "findings": [],
+  "expert": [
+   [
+    "Rover",
+    "IDEFIX, built by France and Germany"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "JAXA: MMX",
+    "url": "https://www.mmx.jaxa.jp/en/",
+    "kind": "agency",
+    "licence": "all rights reserved (link only)"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2026",
+    "t": "Launched",
+    "x": "Japan launched MMX in October 2026.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Where did Phobos come from?",
+    "x": "Phobos may be a captured asteroid or debris from a giant impact on Mars. A sample can tell which.",
+    "pic": "asteroid"
+   },
+   {
+    "y": "",
+    "t": "A rover on a tiny moon",
+    "x": "It carries IDEFIX, a small rover built by France and Germany, to drive on Phobos.",
+    "pic": "asteroid"
+   }
+  ]
+ },
+ {
+  "id": "roman",
+  "name": "Nancy Grace Roman Space Telescope",
+  "agency": "NASA",
+  "launched": "2026",
+  "target": "Dark energy, exoplanets, the whole sky",
+  "status": "active",
+  "dest": "Space telescopes",
+  "place": "l2",
+  "seeWorld": "",
+  "where": "At L2, 1.5 million km from Earth",
+  "goal": "Map huge areas of sky and find thousands of planets",
+  "kid": "A new telescope with a giant camera. Each picture covers about 100 times more sky than Hubble's.",
+  "sees": "Vast fields of galaxies and stars, wider than any space telescope before.",
+  "now": {
+   "text": "Launched in 2026, reached L2 and passed its first tests; its first images have been released.",
+   "confidence": 80,
+   "confWhy": "NASA launch news and later reports; exact dates not checked twice",
+   "sources": [
+    {
+     "title": "NASA: Roman launch",
+     "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "findings": [],
+  "expert": [
+   [
+    "Camera",
+    "300 megapixels, infrared"
+   ],
+   [
+    "Mirror",
+    "2.4 m, the same size as Hubble's"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nancy Grace Roman Space Telescope",
+    "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2026",
+    "t": "Launched",
+    "x": "The Nancy Grace Roman Space Telescope launched in 2026. Nancy Grace Roman was NASA's first chief of astronomy.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "A huge camera",
+    "x": "Its 300-megapixel camera sees about 100 times more sky at once than Hubble's infrared camera.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Planet hunter",
+    "x": "It will find thousands of planets, including ones that float alone without a star.",
+    "pic": "craft"
+   }
+  ]
+ },
+ {
+  "id": "euclid",
+  "name": "Euclid",
+  "agency": "ESA",
+  "launched": "1 July 2023",
+  "target": "Dark matter and dark energy",
+  "status": "active",
+  "dest": "Space telescopes",
+  "place": "l2",
+  "seeWorld": "",
+  "where": "At L2, 1.5 million km from Earth",
+  "goal": "Make a 3D map of billions of galaxies",
+  "kid": "A telescope mapping a third of the sky to learn about the invisible \"dark\" stuff that shapes the universe.",
+  "sees": "Huge fields of galaxies, some bent into arcs by the gravity of dark matter.",
+  "now": {
+   "text": "Surveying the sky; its first big data release (DR1) came out in late 2026.",
+   "confidence": 82,
+   "confWhy": "University and ESA science news, November 2026",
+   "sources": [
+    {
+     "title": "ESA: Euclid DR1",
+     "url": "https://www.cosmos.esa.int/web/euclid/euclid-dr1",
+     "kind": "agency",
+     "licence": "CC BY-SA 3.0 IGO"
+    }
+   ]
+  },
+  "findings": [],
+  "expert": [
+   [
+    "Survey",
+    "About 14,000 square degrees of sky"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "ESA: Euclid",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid",
+    "kind": "agency",
+    "licence": "CC BY-SA 3.0 IGO"
+   },
+   {
+    "title": "Wikipedia: Euclid (spacecraft)",
+    "url": "https://en.wikipedia.org/wiki/Euclid_(spacecraft)",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2023",
+    "t": "Launched",
+    "x": "Euclid launched on 1 July 2023.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Mapping the dark",
+    "x": "It is mapping billions of galaxies to measure dark matter and dark energy, which make up about 95% of the universe and that no one can see directly.",
+    "pic": "craft"
+   },
+   {
+    "y": "",
+    "t": "Bent light",
+    "x": "Dark matter bends light from galaxies behind it. Euclid measures those tiny bends to map the invisible.",
+    "pic": "craft"
+   }
+  ]
+ },
+ {
+  "id": "lro",
+  "name": "Lunar Reconnaissance Orbiter",
+  "agency": "NASA",
+  "launched": "18 June 2009",
+  "target": "The Moon",
+  "status": "extended mission",
+  "dest": "The Moon",
+  "place": "moon",
+  "seeWorld": "the moon",
+  "where": "Orbiting the Moon",
+  "goal": "Map the Moon for future landings",
+  "kid": "A satellite around the Moon that has mapped almost every crater, and even photographed the Apollo landing sites.",
+  "sees": "The Moon's grey, cratered surface, close enough to see the Apollo astronauts' footpaths.",
+  "now": {
+   "text": "Still mapping the Moon after more than 17 years.",
+   "confidence": 82,
+   "confWhy": "NASA mission page; no reported end",
+   "sources": [
+    {
+     "title": "NASA: LRO",
+     "url": "https://science.nasa.gov/mission/lro/",
+     "kind": "agency",
+     "licence": "PD"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Photographed all six Apollo landing sites, with tracks still visible.",
+    "confidence": 98,
+    "confWhy": "Public images"
+   }
+  ],
+  "expert": [
+   [
+    "Camera",
+    "LROC, sharp to about 0.5 m"
+   ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lunar Reconnaissance Orbiter",
+    "url": "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2009",
+    "t": "Moon mapper",
+    "x": "It reached the Moon in June 2009 to map it for future landings.",
+    "pic": "the moon"
+   },
+   {
+    "y": "",
+    "t": "Apollo traces",
+    "x": "It photographed all six Apollo landing sites, with the astronauts' footpaths still visible.",
+    "pic": "the moon"
+   },
+   {
+    "y": "",
+    "t": "Coldest places",
+    "x": "It found craters near the poles colder than −240 °C, where water ice can last for billions of years.",
+    "pic": "the moon"
+   }
+  ]
+ },
+ {
+  "id": "mars-odyssey",
+  "name": "Mars Odyssey (ended)",
+  "agency": "NASA",
+  "launched": "7 April 2001",
+  "target": "Mars",
+  "status": "mission ended",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Mission over: it ran out of fuel in December 2026",
+  "goal": "The longest-working Mars spacecraft ever",
+  "kid": "Worked at Mars for 25 years, longer than any other. Its mission ended in December 2026 when its fuel ran out.",
+  "sees": "It mapped Mars in heat-sensing infrared, day and night.",
+  "now": {
+   "text": "NASA sent its final command on 7 December 2026 after a reaction wheel failed and it ran nearly out of fuel.",
+   "confidence": 92,
+   "confWhy": "IFLScience, 9 December 2026, citing NASA",
+   "sources": [
+    {
+     "title": "IFLScience: NASA has lost a second Mars orbiter this year",
+     "url": "https://www.iflscience.com/rip-mars-odyssey-nasa-has-lost-a-second-mars-orbiter-this-year-85407",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Found hydrogen just under the surface near the poles, a sign of buried ice.",
+    "confidence": 95,
+    "confWhy": "Confirmed by Phoenix lander in 2008"
+   }
+  ],
+  "expert": [],
+  "sources": [
+   {
+    "title": "Wikipedia: 2001 Mars Odyssey",
+    "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2001",
+    "t": "Long life",
+    "x": "It reached Mars in 2001 and worked for 25 years, longer than any other Mars spacecraft.",
+    "pic": "mars"
+   },
+   {
+    "y": "2002",
+    "t": "Ice under the soil",
+    "x": "It found hydrogen just below the surface near the poles: buried water ice.",
+    "pic": "mars"
+   },
+   {
+    "y": "2026",
+    "t": "Goodbye",
+    "x": "Its fuel ran out in December 2026 and NASA sent a final command on 7 December.",
+    "pic": "mars"
+   }
+  ]
+ },
+ {
+  "id": "maven",
+  "name": "MAVEN (ended)",
+  "agency": "NASA",
+  "launched": "18 November 2013",
+  "target": "Mars's upper air",
+  "status": "mission ended",
+  "dest": "Mars",
+  "place": "mars",
+  "seeWorld": "mars",
+  "where": "Mission over: contact lost in December 2025",
+  "goal": "Study how Mars lost its air",
+  "kid": "Studied how the Sun's wind stripped away most of Mars's air. It went silent in late 2025.",
+  "sees": "The thin, high air of Mars, glowing in ultraviolet.",
+  "now": {
+   "text": "Went silent in December 2025; NASA declared the mission over in June 2026 after six months of trying to reach it.",
+   "confidence": 93,
+   "confWhy": "NPR, PBS and Astronomy, June 2026",
+   "sources": [
+    {
+     "title": "NPR: A hardworking spacecraft in Mars orbit has gone dark",
+     "url": "https://www.npr.org/2026/06/10/nx-s1-5846835/a-hardworking-spacecraft-in-mars-orbit-has-gone-dark",
+     "kind": "news",
+     "licence": "all rights reserved (link only)"
+    }
+   ]
+  },
+  "findings": [
+   {
+    "text": "Showed the solar wind strips gas from Mars's upper air, which helps explain how Mars dried out.",
+    "confidence": 92,
+    "confWhy": "Measured over many years"
+   }
+  ],
+  "expert": [],
+  "sources": [
+   {
+    "title": "Wikipedia: MAVEN",
+    "url": "https://en.wikipedia.org/wiki/MAVEN",
+    "kind": "encyclopedia",
+    "licence": "CC BY-SA"
+   }
+  ],
+  "statusAsOf": "December 2026",
+  "story": [
+   {
+    "y": "2014",
+    "t": "How Mars lost its air",
+    "x": "MAVEN arrived in 2014 to study the top of Mars's atmosphere.",
+    "pic": "mars"
+   },
+   {
+    "y": "",
+    "t": "Stripped by the Sun",
+    "x": "It showed the solar wind strips gas from Mars, which helps explain how a once-wetter planet became cold and dry.",
+    "pic": "mars"
+   },
+   {
+    "y": "2025",
+    "t": "Silence",
+    "x": "It went silent in December 2025, and NASA ended the mission in June 2026.",
+    "pic": "mars"
+   }
+  ]
  }
 ]
