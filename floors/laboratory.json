@@ -12,7 +12,8 @@
   "ac": "#f0a840",
   "ac2": "#5d7a3a",
   "glow": "#f0a840",
-  "line": "#c99a4a"
+  "line": "#c99a4a",
+  "btn": "#1f4a3a"
  },
  "ranks": [
   {
@@ -68,7 +69,7 @@
   {
    "type": "identify",
    "title": "Test bench",
-   "blurb": "Guess the mystery specimen, then test it",
+   "blurb": "Guess a real specimen from its photo, then test it",
    "noun": "specimen",
    "testsLabel": "Lab stations",
    "tests": [
@@ -101,7 +102,7 @@
     },
     {
      "item": "Fluorite",
-     "clue": "A purple, glassy cube that breaks into neat little pyramids"
+     "clue": "Purple, glassy crystals in a grey rock that break into neat little pyramids"
     },
     {
      "item": "Halite",
@@ -109,7 +110,7 @@
     },
     {
      "item": "Gypsum",
-     "clue": "A soft, clear blade from a desert cave"
+     "clue": "A soft, clear blade of crystal from a dried-up lake"
     },
     {
      "item": "Talc",
@@ -117,7 +118,7 @@
     },
     {
      "item": "Pyrite",
-     "clue": "A brassy, golden cube from a mine in Spain"
+     "clue": "A brassy, golden lump that glints like gold"
     },
     {
      "item": "Magnetite",
@@ -125,7 +126,7 @@
     },
     {
      "item": "Hematite",
-     "clue": "A shiny, steel-grey pebble, oddly heavy for its size"
+     "clue": "A shiny, steel-grey crystal, oddly heavy for its size"
     },
     {
      "item": "Galena",
@@ -133,11 +134,11 @@
     },
     {
      "item": "Orthoclase",
-     "clue": "A pink, blocky crystal from a granite quarry"
+     "clue": "Pale, blocky crystals from a granite quarry"
     },
     {
      "item": "Corundum",
-     "clue": "A barrel-shaped crystal, blue-grey, from a river gravel"
+     "clue": "A barrel-shaped crystal, brownish, from a river gravel"
     },
     {
      "item": "Muscovite",
@@ -145,7 +146,7 @@
     },
     {
      "item": "Olivine",
-     "clue": "Green glassy grains from a volcanic beach"
+     "clue": "A clear green, glassy crystal from volcanic rock"
     }
    ],
    "sources": [
@@ -154,163 +155,1116 @@
     "streak"
    ],
    "confidence": 97,
-   "confWhy": "Standard mineral properties, tested in labs for over a century"
+   "confWhy": "Standard mineral properties, tested in labs for over a century",
+   "photos": {
+    "Calcite": {
+     "file": "images/specimens/calcite.jpg",
+     "author": "Stephanie Clifford from Arlington, VA, USA",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Calcite_(2932194243).jpg"
+    },
+    "Corundum": {
+     "file": "images/specimens/corundum.jpg",
+     "author": "Robert M. Lavinsky",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Corundum-251489.jpg"
+    },
+    "Fluorite": {
+     "file": "images/specimens/fluorite.jpg",
+     "author": "James St. John",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fluorite_in_carbonate_rock_(Stoneco_Incorporated%27s_Auglaize_Quarry,_near_Junction,_Ohio,_USA)_12_-_54443199104.jpg"
+    },
+    "Galena": {
+     "file": "images/specimens/galena.jpg",
+     "author": "Ivar Leidus",
+     "licence": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Galena_-_Huallanca,_Bologesi,_Ancash,_Peru.jpg"
+    },
+    "Gypsum": {
+     "file": "images/specimens/gypsum.jpg",
+     "author": "JJ Harrison",
+     "licence": "CC BY-SA 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Gypsum_var._selenite_from_Andamooka_Ranges_-_Lake_Torrens_area,_South_Australia.jpg"
+    },
+    "Halite": {
+     "file": "images/specimens/halite.jpg",
+     "author": "IvanSakhno",
+     "licence": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Halite_crystal_with_water_bubble.jpg"
+    },
+    "Hematite": {
+     "file": "images/specimens/hematite.jpg",
+     "author": "James St. John",
+     "licence": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hematite_(Ouro_Preto_area,_Minas_Gerais_State,_Brazil)_2.jpg"
+    },
+    "Magnetite": {
+     "file": "images/specimens/magnetite.jpg",
+     "author": "Robert M. Lavinsky",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Magnetite-114171.jpg"
+    },
+    "Muscovite": {
+     "file": "images/specimens/muscovite.jpg",
+     "author": "Robert M. Lavinsky",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Muscovite-120514.jpg"
+    },
+    "Olivine": {
+     "file": "images/specimens/olivine.jpg",
+     "author": "Robert M. Lavinsky",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Olivine-23909.jpg"
+    },
+    "Orthoclase": {
+     "file": "images/specimens/orthoclase.jpg",
+     "author": "Robert M. Lavinsky",
+     "licence": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Orthoclase-246312.jpg"
+    },
+    "Pyrite": {
+     "file": "images/specimens/pyrite.jpg",
+     "author": "Jan Helebrant",
+     "licence": "CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Pyrite_(FeS2)_(9508676612).jpg"
+    },
+    "Quartz": {
+     "file": "images/specimens/quartz.jpg",
+     "author": "JJ Harrison",
+     "licence": "CC BY-SA 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg"
+    },
+    "Talc": {
+     "file": "images/specimens/talc.jpg",
+     "author": "John Krygier",
+     "licence": "Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Talc-386100.jpg"
+    }
+   }
   },
   {
    "type": "lessons",
    "title": "Study Alcove",
-   "blurb": "Lesson cards, with no timer",
+   "blurb": "Short lesson cards, with no timer",
    "intro": "Learn before you test. Read the cards, then answer one question.",
    "units": [
     {
      "id": "mineral",
      "title": "What is a mineral?",
-     "level": "Beginner",
+     "course": "L1",
      "cards": [
       {
-       "h": "Made by nature, solid, ordered",
-       "p": "A mineral forms naturally, is solid, has a set chemical recipe, and its atoms are stacked in a repeating pattern called a crystal structure."
+       "h": "Five tests",
+       "p": "Geologists call something a mineral only if it passes five tests: it forms naturally, it is solid, it is inorganic (not made by life), it has a set chemical recipe, and its atoms sit in a repeating pattern."
+      },
+      {
+       "h": "A set recipe",
+       "p": "Quartz is always one silicon atom for every two oxygen atoms, written SiO2. Halite, rock salt, is always sodium and chlorine in equal numbers: NaCl.",
+       "term": {
+        "w": "chemical formula",
+        "m": "a short code for which atoms are in a mineral, and how many"
+       }
+      },
+      {
+       "h": "Ordered atoms",
+       "p": "Inside a mineral the atoms are stacked like bricks in a wall, the same pattern repeated millions of times. That hidden order is why minerals grow flat faces.",
+       "term": {
+        "w": "crystal structure",
+        "m": "the repeating 3D pattern of atoms inside a mineral"
+       },
+       "pic": "rock:granite"
       },
       {
        "h": "Rocks are mixtures",
-       "p": "A rock is a mixture of minerals. Granite, for example, is mostly quartz, feldspar and mica, which you can often see as different-coloured grains."
+       "p": "A rock is a mixture of minerals. Granite is mostly quartz, feldspar and mica: look closely and you can see grains of different colours."
       },
       {
-       "h": "Identify by testing",
-       "p": "Colour can fool you: one mineral can come in many colours. So mineralogists test properties that don't change, like hardness and streak."
+       "h": "Not quite minerals",
+       "p": "Glass, like obsidian, has no repeating pattern, so it is not a mineral. Pearl and amber come from living things. Geologists call such almost-minerals 'mineraloids'.",
+       "term": {
+        "w": "mineraloid",
+        "m": "a natural solid that fails one mineral test, such as obsidian or opal"
+       }
+      },
+      {
+       "h": "How many?",
+       "p": "About 6,000 minerals are known, and a few dozen new ones are named every year. Yet only a few dozen are common enough to make up almost all the rocks you will ever see."
+      },
+      {
+       "h": "Why colour fools you",
+       "p": "Colour is the first thing you notice and the least reliable. A tiny trace of another element can turn colourless quartz purple, pink or smoky. So we test properties that do not change."
       }
      ],
-     "check": {
-      "q": "Which is a rock rather than a mineral?",
-      "a": [
-       "Quartz",
-       "Granite",
-       "Calcite"
-      ],
-      "ok": 1,
-      "why": "Granite is a mixture of minerals: quartz, feldspar and mica."
-     },
-     "course": "L1"
+     "checks": [
+      {
+       "q": "Which is a rock rather than a mineral?",
+       "a": [
+        "Granite",
+        "Quartz",
+        "Calcite"
+       ],
+       "ok": 0,
+       "why": "Granite is a mixture of quartz, feldspar and mica."
+      },
+      {
+       "q": "Why is obsidian not a true mineral?",
+       "a": [
+        "Its atoms have no repeating pattern",
+        "It is too soft",
+        "It is made by animals"
+       ],
+       "ok": 0,
+       "why": "It is a natural glass: a mineraloid."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "atoms",
+     "title": "What minerals are made of",
+     "course": "L1",
+     "cards": [
+      {
+       "h": "Eight elements",
+       "p": "Just eight elements make up about 98% of Earth's crust by weight. Oxygen comes first, nearly half, then silicon, aluminium, iron, calcium, sodium, potassium and magnesium."
+      },
+      {
+       "h": "The silicate family",
+       "p": "Because oxygen and silicon are so common, most crust minerals are silicates: built from tiny pyramids of one silicon and four oxygen atoms. Quartz, feldspar, mica and olivine are all silicates.",
+       "term": {
+        "w": "silicate",
+        "m": "a mineral built from silicon-oxygen pyramids; the biggest mineral family"
+       }
+      },
+      {
+       "h": "How the pyramids link",
+       "p": "Silicate pyramids can sit alone (olivine), join in chains (pyroxene), sheets (mica, which is why it peels) or a full 3D frame (quartz, which is why it is hard and has no cleavage).",
+       "pic": "rock:schist"
+      },
+      {
+       "h": "Other families",
+       "p": "Carbonates hold carbon and oxygen (calcite). Oxides pair metal with oxygen (hematite, corundum). Sulfides pair metal with sulfur (pyrite, galena). Halides hold chlorine or fluorine (halite, fluorite)."
+      },
+      {
+       "h": "Native elements",
+       "p": "A few minerals are a single element on its own: gold, silver, copper, sulfur, graphite and diamond. Diamond and graphite are both pure carbon, arranged in different patterns.",
+       "term": {
+        "w": "native element",
+        "m": "a mineral made of just one element, like gold or diamond"
+       },
+       "pic": "gem:diamond"
+      },
+      {
+       "h": "Same atoms, new mineral",
+       "p": "Carbon stacked in flat sheets makes soft, grey graphite. Carbon locked in a 3D frame under huge pressure makes diamond, the hardest natural mineral. Structure matters as much as recipe.",
+       "term": {
+        "w": "polymorph",
+        "m": "minerals with the same recipe but a different atom pattern"
+       }
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which element makes up nearly half of Earth's crust?",
+       "a": [
+        "Oxygen",
+        "Iron",
+        "Gold"
+       ],
+       "ok": 0,
+       "why": "Oxygen is about 46% of the crust by weight."
+      },
+      {
+       "q": "Mica peels into sheets because its silicate pyramids are linked…",
+       "a": [
+        "In flat sheets",
+        "In a 3D frame",
+        "Not at all"
+       ],
+       "ok": 0,
+       "why": "Weak bonds between the sheets let them peel apart."
+      },
+      {
+       "q": "Diamond and graphite are both made of…",
+       "a": [
+        "Carbon",
+        "Silicon",
+        "Iron"
+       ],
+       "ok": 0,
+       "why": "Same atoms, different patterns."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "crystals",
+     "title": "Crystals and their shapes",
+     "course": "L1",
+     "cards": [
+      {
+       "h": "Faces from order",
+       "p": "When a mineral grows with room around it, its ordered atoms show up as flat, shiny faces at fixed angles. Danish scientist Nicolas Steno noticed in 1669 that the angles between matching faces of quartz never change."
+      },
+      {
+       "h": "Seven systems",
+       "p": "Every crystal fits one of seven crystal systems, sorted by its symmetry: cubic (isometric), tetragonal, hexagonal, trigonal, orthorhombic, monoclinic and triclinic.",
+       "term": {
+        "w": "crystal system",
+        "m": "one of seven groups crystals are sorted into by symmetry"
+       }
+      },
+      {
+       "h": "Cubic",
+       "p": "Cubic crystals are the most symmetrical: cubes and octahedra. Halite, galena, pyrite, fluorite, magnetite, garnet and diamond are all cubic.",
+       "pic": "gem:diamond"
+      },
+      {
+       "h": "Six-sided",
+       "p": "Quartz, calcite, corundum and beryl belong to the hexagonal and trigonal systems, which share a six-sided look. A quartz crystal is a six-sided prism with a point."
+      },
+      {
+       "h": "Slanted ones",
+       "p": "In monoclinic and triclinic crystals the axes lean. Gypsum, orthoclase and mica are monoclinic, which is why their crystals look like slanted boxes and blades."
+      },
+      {
+       "h": "Habit",
+       "p": "The usual shape a mineral grows in is its habit: needles, blades, cubes, sheets, or bubbly lumps. Hematite often grows as rounded, bubbly 'kidney ore'.",
+       "term": {
+        "w": "habit",
+        "m": "the usual shape a mineral grows in"
+       }
+      },
+      {
+       "h": "Twins and imperfect crystals",
+       "p": "Two crystals can grow through each other as twins, like gypsum's 'swallowtail'. Most real crystals are crowded and broken, so perfect ones are prized."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which crystal system is the most symmetrical?",
+       "a": [
+        "Cubic (isometric)",
+        "Triclinic",
+        "Monoclinic"
+       ],
+       "ok": 0,
+       "why": "Cubes and octahedra have the most symmetry."
+      },
+      {
+       "q": "What is a mineral's habit?",
+       "a": [
+        "The shape it usually grows in",
+        "How hard it is",
+        "Its colour"
+       ],
+       "ok": 0,
+       "why": "Needles, cubes, blades and so on."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "mohs",
      "title": "The Mohs hardness scale",
-     "level": "Beginner",
+     "course": "L1",
      "cards": [
       {
-       "h": "Who scratches whom",
-       "p": "In 1812 Friedrich Mohs ranked ten minerals by which can scratch which: 1 talc, 2 gypsum, 3 calcite, 4 fluorite, 5 apatite, 6 orthoclase, 7 quartz, 8 topaz, 9 corundum, 10 diamond."
+       "h": "Scratch to compare",
+       "p": "Hardness is how well a mineral resists being scratched. A harder mineral scratches a softer one, never the other way round.",
+       "term": {
+        "w": "hardness",
+        "m": "how well a mineral resists scratching"
+       }
       },
       {
-       "h": "Everyday tools",
-       "p": "A fingernail is about 2.5, a copper coin about 3, a steel knife about 5.5, and glass about 5.5. If a mineral scratches glass, it is harder than about 5.5."
+       "h": "Ten steps",
+       "p": "In 1812 Friedrich Mohs picked ten minerals as markers, from softest to hardest: talc, gypsum, calcite, fluorite, apatite, orthoclase, quartz, topaz, corundum, diamond."
       },
       {
-       "h": "Not evenly spaced",
-       "p": "The numbers are just an order. Diamond (10) is several times harder than corundum (9), a much bigger jump than from 1 to 2."
+       "h": "Everyday testers",
+       "p": "You can test hardness with things in your pocket: a fingernail is about 2.5, a copper coin about 3.5, a steel knife or glass about 5.5, and a steel file about 6.5."
+      },
+      {
+       "h": "Not an even ruler",
+       "p": "The scale only gives order, not size. Diamond (10) is about four times harder than corundum (9), while corundum is only about twice as hard as topaz (8).",
+       "pic": "gem:diamond"
+      },
+      {
+       "h": "How to test",
+       "p": "Press the point of one specimen firmly across a flat face of another. Rub away the powder: a real scratch is a groove. A soft mineral can leave a line of its own powder that looks like a scratch but wipes off."
+      },
+      {
+       "h": "Why it matters",
+       "p": "Quartz at 7 is harder than glass, so it is great for sandpaper. Talc at 1 is so soft it becomes talcum powder. Gems need to be 7 or more to stay shiny, because household dust contains quartz."
       }
      ],
-     "check": {
-      "q": "A mineral scratches glass but can't scratch quartz. What could its hardness be?",
-      "a": [
-       "3",
-       "6",
-       "9"
-      ],
-      "ok": 1,
-      "why": "Harder than glass (about 5.5) but softer than quartz (7)."
-     },
-     "course": "L1"
+     "checks": [
+      {
+       "q": "What is the softest mineral on the Mohs scale?",
+       "a": [
+        "Talc",
+        "Gypsum",
+        "Quartz"
+       ],
+       "ok": 0,
+       "why": "Talc is 1; you can scratch it with a fingernail."
+      },
+      {
+       "q": "A mineral scratches glass but not topaz. Its hardness is about…",
+       "a": [
+        "6 to 7",
+        "2",
+        "10"
+       ],
+       "ok": 0,
+       "why": "Glass is about 5.5; topaz is 8."
+      },
+      {
+       "q": "Why should a ring gem be at least hardness 7?",
+       "a": [
+        "Dust contains quartz, which is 7",
+        "Softer gems are heavier",
+        "It is a law"
+       ],
+       "ok": 0,
+       "why": "Quartz dust would scratch anything softer."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "streak",
      "title": "Streak and lustre",
-     "level": "Beginner",
+     "course": "L1",
      "cards": [
       {
-       "h": "The streak plate",
-       "p": "Rub a mineral on rough white porcelain and look at the colour of its powder. The streak is more reliable than the colour of the lump."
+       "h": "The streak test",
+       "p": "Rub a mineral across a white, unglazed porcelain tile. The colour of its powder is its streak, and it is far more reliable than the colour of the lump.",
+       "term": {
+        "w": "streak",
+        "m": "the colour of a mineral's powder"
+       }
       },
       {
-       "h": "A famous trick",
-       "p": "Hematite can look black or silver, but its streak is always reddish-brown. Pyrite looks gold, but its streak is greenish-black. Real gold leaves a gold-yellow streak."
+       "h": "Hematite's secret",
+       "p": "Hematite can be black, silver or red, but its streak is always red-brown. The name comes from the Greek for blood."
+      },
+      {
+       "h": "Fool's gold",
+       "p": "Pyrite looks gold, but its streak is greenish-black. Real gold leaves a gold-yellow streak and is soft enough to dent with a pin."
+      },
+      {
+       "h": "No streak?",
+       "p": "Minerals harder than the tile (about 7) just scratch it and leave no powder. For quartz, topaz and corundum, the streak test does not help."
       },
       {
        "h": "Lustre",
-       "p": "Lustre is how a surface reflects light: metallic like a coin, glassy (vitreous), pearly, greasy, silky, or dull and earthy. Diamond's brilliant lustre has its own name: adamantine."
-      }
-     ],
-     "check": {
-      "q": "A gold-coloured mineral leaves a greenish-black streak. What is it?",
-      "a": [
-       "Gold",
-       "Pyrite",
-       "Calcite"
-      ],
-      "ok": 1,
-      "why": "Fool's gold: pyrite's streak is greenish-black."
-     },
-     "course": "L1"
-    },
-    {
-     "id": "crystals",
-     "title": "Crystals and cleavage",
-     "level": "Beginner",
-     "cards": [
-      {
-       "h": "Shapes from the inside",
-       "p": "Crystal faces grow from the way atoms stack. Halite grows cubes, quartz grows six-sided columns, and garnet grows ball-like twelve-sided shapes."
+       "p": "Lustre is how a surface reflects light. Metallic lustre shines like metal (galena, pyrite). Non-metallic lustres include glassy, pearly, silky, greasy and earthy.",
+       "term": {
+        "w": "lustre",
+        "m": "how a mineral's surface reflects light"
+       }
       },
       {
-       "h": "Cleavage",
-       "p": "Some minerals split along flat planes where their atomic bonds are weak. Mica peels in one direction into thin sheets; halite and galena break into cubes; calcite breaks into slanted boxes called rhombs."
+       "h": "Words for shine",
+       "p": "Quartz is glassy (vitreous). Talc and the flat faces of gypsum can look pearly. Satin spar gypsum is silky. Diamond's bright fire is called adamantine.",
+       "pic": "gem:diamond"
+      }
+     ],
+     "checks": [
+      {
+       "q": "What colour is hematite's streak?",
+       "a": [
+        "Red-brown",
+        "Black",
+        "Gold"
+       ],
+       "ok": 0,
+       "why": "Even black hematite leaves red-brown powder."
+      },
+      {
+       "q": "Why doesn't quartz leave a streak?",
+       "a": [
+        "It is harder than the tile",
+        "It is colourless",
+        "It is too wet"
+       ],
+       "ok": 0,
+       "why": "It scratches the porcelain instead."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "cleavage",
+     "title": "Cleavage and fracture",
+     "course": "L1",
+     "cards": [
+      {
+       "h": "Breaking along weak planes",
+       "p": "Some minerals break along flat planes where their atomic bonds are weakest. This is cleavage, and it gives smooth, mirror-like surfaces.",
+       "term": {
+        "w": "cleavage",
+        "m": "breaking along flat planes of weak bonds"
+       }
+      },
+      {
+       "h": "Counting directions",
+       "p": "Mica has one direction and peels into sheets. Feldspar has two, nearly at right angles. Halite and galena have three at right angles, so they break into cubes."
+      },
+      {
+       "h": "Not at right angles",
+       "p": "Calcite also has three cleavage directions, but they meet at about 75° and 105°, so it breaks into slanted boxes called rhombohedra."
       },
       {
        "h": "Fracture",
-       "p": "Minerals without cleavage break unevenly. Quartz breaks with curved, shell-like surfaces, called conchoidal fracture, like broken glass."
+       "p": "Minerals without cleavage break unevenly, which is called fracture. Quartz and obsidian break with smooth, curved, shell-like surfaces: conchoidal fracture.",
+       "term": {
+        "w": "conchoidal fracture",
+        "m": "curved, shell-like breaks, as in quartz and glass"
+       },
+       "pic": "rock:obsidian"
+      },
+      {
+       "h": "Cleavage or crystal face?",
+       "p": "A crystal face is where the mineral stopped growing. A cleavage plane is where it broke. Cleavage planes repeat in parallel steps, like a staircase."
       }
      ],
-     "check": {
-      "q": "Which mineral peels into thin, flexible sheets?",
-      "a": [
-       "Mica",
-       "Quartz",
-       "Pyrite"
-      ],
-      "ok": 0,
-      "why": "Mica has one perfect cleavage, so it peels like pages."
-     },
-     "course": "L1"
+     "checks": [
+      {
+       "q": "Halite breaks into cubes because it has…",
+       "a": [
+        "Three cleavages at right angles",
+        "No cleavage",
+        "One cleavage"
+       ],
+       "ok": 0,
+       "why": "Three directions at 90° make cubes."
+      },
+      {
+       "q": "Quartz breaks with curved, shell-like surfaces. This is called…",
+       "a": [
+        "Conchoidal fracture",
+        "Perfect cleavage",
+        "Streak"
+       ],
+       "ok": 0,
+       "why": "Quartz has no cleavage."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "special",
+     "title": "Special tests",
+     "course": "L1",
+     "cards": [
+      {
+       "h": "Fizz",
+       "p": "A drop of weak acid makes calcite bubble, giving off carbon dioxide. Dolomite fizzes only weakly, and only when powdered.",
+       "pic": "rock:limestone"
+      },
+      {
+       "h": "Magnet",
+       "p": "Magnetite is strongly magnetic: it pulls a magnet and some pieces, called lodestones, are magnets themselves. People used lodestones for the first compasses."
+      },
+      {
+       "h": "Heft",
+       "p": "Pick it up! Density tells you a lot. Galena feels about three times heavier than quartz of the same size, because lead atoms are heavy.",
+       "term": {
+        "w": "density",
+        "m": "how heavy something is for its size"
+       }
+      },
+      {
+       "h": "Taste and feel",
+       "p": "Halite tastes salty and talc feels soapy. Geologists do lick rocks, but never taste an unknown mineral: some contain arsenic or lead."
+      },
+      {
+       "h": "Glow",
+       "p": "Under ultraviolet light, many fluorite samples glow. The word 'fluorescence' comes from fluorite.",
+       "term": {
+        "w": "fluorescence",
+        "m": "glowing under ultraviolet light"
+       }
+      },
+      {
+       "h": "Double vision",
+       "p": "Look through clear calcite (Iceland spar) at a word and you see it twice. Calcite splits light into two rays, called double refraction."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which mineral fizzes in weak acid?",
+       "a": [
+        "Calcite",
+        "Quartz",
+        "Talc"
+       ],
+       "ok": 0,
+       "why": "It gives off carbon dioxide."
+      },
+      {
+       "q": "Looking through clear calcite you see writing twice. This is…",
+       "a": [
+        "Double refraction",
+        "Fluorescence",
+        "Lustre"
+       ],
+       "ok": 0,
+       "why": "Calcite splits light into two rays."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "key",
+     "title": "Putting it together: the bench key",
+     "course": "L1",
+     "cards": [
+      {
+       "h": "Order of tests",
+       "p": "A good identification follows a key: first lustre (metallic or not), then hardness, then streak, then cleavage, then special tests. Each answer narrows the list.",
+       "term": {
+        "w": "identification key",
+        "m": "a list of yes-or-no steps that narrows down what something is"
+       }
+      },
+      {
+       "h": "Metallic branch",
+       "p": "Metallic and black streak, cubic and heavy: galena. Metallic, brassy, greenish-black streak: pyrite. Red-brown streak: hematite. Magnetic: magnetite."
+      },
+      {
+       "h": "Soft branch",
+       "p": "Non-metallic and scratched by a fingernail: talc (soapy) or gypsum. Scratched by a coin: calcite (fizzes, rhombs) or halite (salty, cubes)."
+      },
+      {
+       "h": "Hard branch",
+       "p": "Scratches glass: quartz (no cleavage, six-sided crystals), orthoclase (two cleavages at right angles), corundum (very hard, barrel shapes) or olivine (green, glassy grains)."
+      },
+      {
+       "h": "Use the bench",
+       "p": "The Test bench works the same way: guess first, then run the tests and see which clues settled it. Real geologists make a first guess too, then test it."
+      }
+     ],
+     "checks": [
+      {
+       "q": "A metallic mineral with a greenish-black streak is probably…",
+       "a": [
+        "Pyrite",
+        "Hematite",
+        "Gold"
+       ],
+       "ok": 0,
+       "why": "Fool's gold gives itself away by its streak."
+      },
+      {
+       "q": "A soft, salty mineral that breaks into cubes is…",
+       "a": [
+        "Halite",
+        "Calcite",
+        "Quartz"
+       ],
+       "ok": 0,
+       "why": "Rock salt."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "rocks",
      "title": "The three rock families",
-     "level": "Beginner",
+     "course": "L2",
      "cards": [
       {
-       "h": "Igneous",
-       "p": "Igneous rocks form when molten rock cools. Cooled slowly underground, crystals grow big (granite). Cooled fast at the surface, they stay tiny (basalt), or there are none at all (obsidian, a natural glass)."
+       "h": "Fire",
+       "p": "Igneous rocks form when melted rock cools and hardens. The word comes from the Latin for fire.",
+       "term": {
+        "w": "igneous",
+        "m": "rock made from cooled magma or lava"
+       },
+       "pic": "rock:granite"
       },
       {
-       "h": "Sedimentary",
-       "p": "Sedimentary rocks form from layers of sand, mud, shells or salt that are pressed and cemented together: sandstone, shale, limestone. Most fossils are found in them."
+       "h": "Layers",
+       "p": "Sedimentary rocks form from bits of other rock, shells or minerals that settle in layers and harden. They cover most of the land surface but are only a thin skin over the crust.",
+       "term": {
+        "w": "sedimentary",
+        "m": "rock made from settled and cemented layers"
+       },
+       "pic": "rock:sandstone"
       },
       {
-       "h": "Metamorphic",
-       "p": "Metamorphic rocks are rocks changed by heat and pressure without melting. Limestone becomes marble; shale becomes slate. Over millions of years the rock cycle turns any family into any other."
+       "h": "Change",
+       "p": "Metamorphic rocks are rocks changed by heat and pressure without melting. The name means 'change of form'.",
+       "term": {
+        "w": "metamorphic",
+        "m": "rock changed by heat and pressure without melting"
+       },
+       "pic": "rock:gneiss"
+      },
+      {
+       "h": "Telling them apart",
+       "p": "Interlocking crystals, often speckled: igneous. Grains, layers or fossils: sedimentary. Bands, sparkly flakes or flat splitting: metamorphic."
+      },
+      {
+       "h": "Where fossils hide",
+       "p": "Fossils are found almost only in sedimentary rocks. Melting destroys them, and strong metamorphism stretches and wipes them out.",
+       "pic": "rock:limestone"
       }
      ],
-     "check": {
-      "q": "Where are you most likely to find a fossil?",
-      "a": [
-       "In granite",
-       "In limestone",
-       "In obsidian"
-      ],
-      "ok": 1,
-      "why": "Limestone is sedimentary, often built from shells and skeletons."
-     },
-     "course": "L2"
+     "checks": [
+      {
+       "q": "Where are you most likely to find a fossil?",
+       "a": [
+        "In limestone",
+        "In granite",
+        "In obsidian"
+       ],
+       "ok": 0,
+       "why": "Limestone is sedimentary, often built from shells."
+      },
+      {
+       "q": "Metamorphic rocks are changed by…",
+       "a": [
+        "Heat and pressure, without melting",
+        "Melting completely",
+        "Wind and rain"
+       ],
+       "ok": 0,
+       "why": "If they melted they would become igneous."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "igneous",
+     "title": "Igneous rocks: fast and slow",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Inside or outside",
+       "p": "Magma that cools underground makes intrusive rock. Lava that erupts and cools at the surface makes extrusive rock.",
+       "term": {
+        "w": "intrusive",
+        "m": "igneous rock that cooled underground"
+       }
+      },
+      {
+       "h": "Crystal size tells the story",
+       "p": "Slow cooling, over thousands of years deep underground, lets big crystals grow (granite). Fast cooling at the surface gives tiny crystals (basalt).",
+       "pic": "rock:granite"
+      },
+      {
+       "h": "Too fast for crystals",
+       "p": "Lava chilled in seconds, as when it hits water, freezes into glass: obsidian. Gassy lava froths up into pumice.",
+       "pic": "rock:pumice"
+      },
+      {
+       "h": "Two-speed rocks",
+       "p": "Some rocks have big crystals floating in fine ones. They started cooling slowly underground, then erupted. Geologists call this texture porphyritic.",
+       "term": {
+        "w": "porphyritic",
+        "m": "big crystals set in a fine-grained background"
+       }
+      },
+      {
+       "h": "Light and dark",
+       "p": "Light-coloured igneous rocks (granite, rhyolite) are rich in silica, quartz and feldspar. Dark ones (basalt, gabbro) are rich in iron and magnesium.",
+       "term": {
+        "w": "felsic and mafic",
+        "m": "light, silica-rich rocks and dark, iron-rich rocks"
+       },
+       "pic": "rock:basalt"
+      },
+      {
+       "h": "Twins of different speed",
+       "p": "Granite and rhyolite share a recipe; so do gabbro and basalt. The only difference is where they cooled, and so how big the crystals grew."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Granite has big crystals because it…",
+       "a": [
+        "Cooled slowly underground",
+        "Cooled fast in water",
+        "Was squeezed"
+       ],
+       "ok": 0,
+       "why": "Slow cooling gives crystals time to grow."
+      },
+      {
+       "q": "Basalt is dark because it is rich in…",
+       "a": [
+        "Iron and magnesium",
+        "Quartz",
+        "Salt"
+       ],
+       "ok": 0,
+       "why": "It is a mafic rock."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "volcanic",
+     "title": "Rocks from volcanoes",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Runny or sticky",
+       "p": "Lava low in silica, like basalt, is runny and flows far. Lava high in silica is thick and sticky, traps gas, and tends to explode.",
+       "pic": "land:volcano"
+      },
+      {
+       "h": "Ropes and rubble",
+       "p": "Runny basalt lava can cool into smooth, ropy pahoehoe or rough, clinkery a'a. Both words come from Hawaiian."
+      },
+      {
+       "h": "Columns",
+       "p": "Thick basalt flows can shrink as they cool and crack into six-sided columns, like the Giant's Causeway in Northern Ireland."
+      },
+      {
+       "h": "Ash into rock",
+       "p": "Explosive eruptions blast out ash. When it settles and hardens it becomes tuff, a rock that once rained from the sky.",
+       "term": {
+        "w": "tuff",
+        "m": "rock made of hardened volcanic ash"
+       }
+      },
+      {
+       "h": "Floating stone",
+       "p": "Pumice is so full of gas bubbles it floats. After big undersea eruptions, rafts of pumice can drift across oceans for months.",
+       "pic": "rock:pumice"
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which lava is most likely to explode?",
+       "a": [
+        "Thick, silica-rich lava",
+        "Runny basalt lava",
+        "Cold lava"
+       ],
+       "ok": 0,
+       "why": "Sticky lava traps gas until it bursts."
+      },
+      {
+       "q": "Rock made from hardened volcanic ash is…",
+       "a": [
+        "Tuff",
+        "Marble",
+        "Shale"
+       ],
+       "ok": 0,
+       "why": "Ash that rained from the sky."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "sediment",
+     "title": "From rock to sediment",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Breaking down",
+       "p": "Wind, water, ice and roots break rock into pieces. Geologists sort the pieces by size: clay is finest, then silt, sand, and gravel.",
+       "term": {
+        "w": "sediment",
+        "m": "loose bits of rock, shell or mineral"
+       }
+      },
+      {
+       "h": "Sorted by water",
+       "p": "Fast water carries big pebbles; slow water drops them and carries only mud. So a layer's grain size tells how fast the water once flowed."
+      },
+      {
+       "h": "Rounded or sharp",
+       "p": "The longer a pebble travels, the rounder it gets. Sharp, angular bits have not moved far.",
+       "pic": "rock:conglomerate"
+      },
+      {
+       "h": "Into stone",
+       "p": "As layers pile up they are pressed tight (compaction), and minerals dissolved in water glue grains together (cementation).",
+       "term": {
+        "w": "cementation",
+        "m": "minerals gluing sediment grains together"
+       }
+      },
+      {
+       "h": "Names by size",
+       "p": "Cemented gravel makes conglomerate, sand makes sandstone, and mud and clay make shale and mudstone.",
+       "pic": "rock:sandstone"
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which is the finest sediment?",
+       "a": [
+        "Clay",
+        "Sand",
+        "Gravel"
+       ],
+       "ok": 0,
+       "why": "Clay grains are too small to see."
+      },
+      {
+       "q": "Rounded pebbles in a rock mean they…",
+       "a": [
+        "Travelled far in water",
+        "Cooled from lava",
+        "Fell from space"
+       ],
+       "ok": 0,
+       "why": "Tumbling rounds them off."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "layers",
+     "title": "Reading sedimentary layers",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Layers in order",
+       "p": "Sediment settles in flat, horizontal layers called beds. Each bed is a page in Earth's diary.",
+       "term": {
+        "w": "bed",
+        "m": "one layer of sedimentary rock"
+       },
+       "pic": "land:canyon"
+      },
+      {
+       "h": "Ripples",
+       "p": "Ripple marks frozen in sandstone show where water or wind once moved across sand, just like ripples on a beach today."
+      },
+      {
+       "h": "Sloping layers",
+       "p": "Cross-bedding is sets of sloping layers inside a bed. It forms on the faces of moving dunes and river bars, and shows which way the wind or water flowed.",
+       "term": {
+        "w": "cross-bedding",
+        "m": "sloping layers that record the flow direction"
+       },
+       "pic": "land:dunes"
+      },
+      {
+       "h": "Mud cracks",
+       "p": "When wet mud dries in the sun it cracks into polygons. Fossil mud cracks prove that place was once wet, then dry."
+      },
+      {
+       "h": "Clues to old worlds",
+       "p": "Put the clues together and a cliff becomes a story: a beach, then a deep sea, then a desert of dunes, all in the same place over millions of years."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Ripple marks in sandstone show…",
+       "a": [
+        "Water or wind once moved over sand",
+        "A volcano erupted",
+        "The rock was melted"
+       ],
+       "ok": 0,
+       "why": "Just like ripples on a beach."
+      },
+      {
+       "q": "Fossil mud cracks tell you the place was…",
+       "a": [
+        "Wet, then dried out",
+        "Always underwater",
+        "Frozen"
+       ],
+       "ok": 0,
+       "why": "Drying mud shrinks and cracks."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "chemical",
+     "title": "Rocks made by water and life",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Not all from bits",
+       "p": "Some sedimentary rocks grow from minerals dissolved in water, or from the remains of living things."
+      },
+      {
+       "h": "Shells into stone",
+       "p": "Limestone is mostly calcite, often made from shells, corals and tiny plankton skeletons on warm, shallow sea floors.",
+       "pic": "rock:limestone"
+      },
+      {
+       "h": "Chalk",
+       "p": "Chalk is a very pure limestone made of the tiny plates of microscopic algae called coccolithophores. The White Cliffs of Dover are chalk."
+      },
+      {
+       "h": "Salt",
+       "p": "When a salty lake or sea dries up, the salt is left behind as rock salt (halite) and gypsum. These are called evaporites.",
+       "term": {
+        "w": "evaporite",
+        "m": "rock left behind when salty water dries up"
+       }
+      },
+      {
+       "h": "Coal",
+       "p": "Coal forms from thick layers of swamp plants buried before they could rot, then pressed and heated over millions of years.",
+       "pic": "fossil:fern"
+      }
+     ],
+     "checks": [
+      {
+       "q": "Chalk is made of…",
+       "a": [
+        "Tiny plates of microscopic algae",
+        "Volcanic ash",
+        "Sand"
+       ],
+       "ok": 0,
+       "why": "Coccolithophores."
+      },
+      {
+       "q": "Rock salt forms when…",
+       "a": [
+        "Salty water dries up",
+        "Lava cools",
+        "Mud is squeezed"
+       ],
+       "ok": 0,
+       "why": "It is an evaporite."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "meta",
+     "title": "How rocks change",
+     "course": "L2",
+     "cards": [
+      {
+       "h": "Heat, pressure, fluids",
+       "p": "Rocks change when they are buried deep, squeezed by moving plates, baked by nearby magma, or soaked in hot fluids."
+      },
+      {
+       "h": "Grade",
+       "p": "Gentle change is low grade; intense change is high grade. Shale becomes slate, then phyllite, then schist, then gneiss as heat and pressure rise.",
+       "term": {
+        "w": "metamorphic grade",
+        "m": "how much heat and pressure changed a rock"
+       },
+       "pic": "rock:slate"
+      },
+      {
+       "h": "Lined up",
+       "p": "Under squeezing, flat minerals like mica line up at right angles to the push. This layered look is called foliation.",
+       "term": {
+        "w": "foliation",
+        "m": "minerals lined up in layers by squeezing"
+       },
+       "pic": "rock:schist"
+      },
+      {
+       "h": "Stripes",
+       "p": "At high grade, light and dark minerals separate into bands. That is gneiss, some of the oldest rock on Earth.",
+       "pic": "rock:gneiss"
+      },
+      {
+       "h": "Not foliated",
+       "p": "Rocks of one main mineral grow bigger crystals without layers: limestone becomes marble, and sandstone becomes very hard quartzite.",
+       "pic": "rock:marble"
+      },
+      {
+       "h": "Baked edges",
+       "p": "Where magma pushes into cold rock, it bakes a rim around itself. This is contact metamorphism. Squeezing over a whole mountain belt is regional metamorphism."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Shale changes to which rock at low grade?",
+       "a": [
+        "Slate",
+        "Marble",
+        "Granite"
+       ],
+       "ok": 0,
+       "why": "Then schist and gneiss as grade rises."
+      },
+      {
+       "q": "Sandstone heated and squeezed becomes…",
+       "a": [
+        "Quartzite",
+        "Marble",
+        "Coal"
+       ],
+       "ok": 0,
+       "why": "Its quartz grains fuse together."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "cycle",
@@ -318,40 +1272,126 @@
      "course": "L2",
      "cards": [
       {
-       "h": "Rocks change",
-       "p": "Given millions of years, any rock can turn into any other kind. Geologists call this the rock cycle."
+       "h": "No beginning, no end",
+       "p": "Given millions of years, any rock can become any other. The rock cycle is driven by Earth's inner heat and by the Sun, which powers rain, wind and rivers."
       },
       {
-       "h": "Melt and cool",
-       "p": "Rock that melts becomes magma. When it cools it makes new igneous rock, like granite or basalt.",
-       "pic": "rock:granite"
+       "h": "Up and down",
+       "p": "Mountains push rocks up; weathering wears them down; sediment is buried; heat and pressure deep down change or melt it; magma rises again.",
+       "pic": "land:fold"
       },
       {
-       "h": "Break and settle",
-       "p": "Rain, ice and wind break rock into sand and mud. Rivers carry it away; buried layers harden into sedimentary rock.",
-       "pic": "rock:sandstone"
+       "h": "Shortcuts",
+       "p": "Not every rock goes all the way round. Granite can be weathered straight into sand; slate can be squeezed into schist without ever reaching the surface."
       },
       {
-       "h": "Squeeze and heat",
-       "p": "Deep burial heats and squeezes rock without melting it. Shale becomes slate; limestone becomes marble.",
-       "pic": "rock:marble"
+       "h": "Plates drive it",
+       "p": "Plate tectonics keeps the cycle turning: subduction carries rock down to melt, collisions build mountains, and spreading ridges make new crust."
+      },
+      {
+       "h": "Recycled Earth",
+       "p": "Because rocks are always recycled, very old rocks are rare. Earth's oldest rocks are about 4 billion years old, but the planet itself is 4.54 billion.",
+       "pic": "rock:gneiss"
       }
      ],
-     "check": {
-      "q": "Heat and pressure change limestone into what, without melting it?",
-      "a": [
-       "Marble",
-       "Granite",
-       "Sandstone"
-      ],
-      "ok": 0,
-      "why": "Marble is metamorphic limestone."
-     },
+     "checks": [
+      {
+       "q": "Heat and pressure change limestone into what, without melting it?",
+       "a": [
+        "Marble",
+        "Granite",
+        "Sandstone"
+       ],
+       "ok": 0,
+       "why": "Marble is metamorphic limestone."
+      },
+      {
+       "q": "What powers the weathering half of the rock cycle?",
+       "a": [
+        "The Sun, through weather",
+        "The Moon",
+        "Earth's magnetic field"
+       ],
+       "ok": 0,
+       "why": "Sunlight drives rain, wind and rivers."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "layers3",
+     "title": "Inside the Earth",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "Like an egg",
+       "p": "Earth has layers: a thin rocky crust, a thick hot mantle, a liquid outer core and a solid inner core. The crust is thinner, compared with Earth, than an eggshell is compared with an egg."
+      },
+      {
+       "h": "Crust",
+       "p": "Continental crust is thick (about 35 km on average, up to 70 km under big mountains) and light, mostly granite-like rock. Ocean crust is thin (about 7 km) and made of basalt.",
+       "term": {
+        "w": "crust",
+        "m": "Earth's thin, rocky outer skin"
+       },
+       "pic": "rock:basalt"
+      },
+      {
+       "h": "Mantle",
+       "p": "The mantle is solid rock, but so hot that over millions of years it slowly flows, like very stiff putty. It makes up about 84% of Earth's volume.",
+       "term": {
+        "w": "mantle",
+        "m": "the thick, hot, slowly flowing rock layer under the crust"
+       }
+      },
+      {
+       "h": "Core",
+       "p": "The outer core is liquid iron and nickel; its swirling makes Earth's magnetic field. The inner core is solid, kept solid by enormous pressure, even though it is about as hot as the Sun's surface."
+      },
+      {
+       "h": "Plates float on soft rock",
+       "p": "The crust and the stiff top of the mantle form the lithosphere, broken into plates. Beneath it, the softer asthenosphere lets the plates slide.",
+       "term": {
+        "w": "lithosphere",
+        "m": "the stiff outer shell that is broken into plates"
+       }
+      },
+      {
+       "h": "How we know",
+       "p": "Nobody has drilled through the crust. We know the layers from earthquake waves, which bend, slow down or stop as they pass through different materials."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which layer of the Earth is liquid?",
+       "a": [
+        "The outer core",
+        "The inner core",
+        "The crust"
+       ],
+       "ok": 0,
+       "why": "Its swirling iron makes the magnetic field."
+      },
+      {
+       "q": "How do we know what is deep inside Earth?",
+       "a": [
+        "From earthquake waves",
+        "From deep mines",
+        "From volcano photos"
+       ],
+       "ok": 0,
+       "why": "Waves change speed and direction at each layer."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "plates",
@@ -360,176 +1400,780 @@
      "cards": [
       {
        "h": "A cracked shell",
-       "p": "Earth's rocky outer shell is broken into about a dozen big plates. They move a few centimetres a year, about as fast as your fingernails grow."
+       "p": "Earth's lithosphere is broken into about 15 major plates and many smaller ones. They move a few centimetres a year, about as fast as your fingernails grow."
       },
+      {
+       "h": "Wegener's idea",
+       "p": "In 1912 Alfred Wegener said the continents had drifted. He noticed South America and Africa fit like puzzle pieces, with matching rocks and fossils on both sides."
+      },
+      {
+       "h": "Matching fossils",
+       "p": "Fossils of Mesosaurus, a small freshwater reptile, are found in both South America and southern Africa. It could not have swum the Atlantic, so the continents were once joined."
+      },
+      {
+       "h": "Proof from the sea floor",
+       "p": "In the 1950s and 60s, ships mapped the ocean floor. Rock is youngest at mid-ocean ridges and older further away, with magnetic stripes matching on both sides. The sea floor is spreading."
+      },
+      {
+       "h": "What moves them",
+       "p": "Hot mantle rock slowly rises and cool rock sinks. Old, cold, heavy ocean plate sinking into the mantle pulls the rest of the plate along behind it.",
+       "term": {
+        "w": "subduction",
+        "m": "one plate sinking under another into the mantle"
+       }
+      },
+      {
+       "h": "Pangaea",
+       "p": "About 300 to 200 million years ago, the continents were joined in one supercontinent, Pangaea. Then it split apart, and the Atlantic Ocean opened."
+      }
+     ],
+     "checks": [
+      {
+       "q": "About how fast do the plates move?",
+       "a": [
+        "A few centimetres a year",
+        "A few metres a day",
+        "They don't move"
+       ],
+       "ok": 0,
+       "why": "About as fast as fingernails grow."
+      },
+      {
+       "q": "Mesosaurus fossils on two continents suggest…",
+       "a": [
+        "The continents were once joined",
+        "It could swim oceans",
+        "It lived in the sea"
+       ],
+       "ok": 0,
+       "why": "It lived in fresh water."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "bounds",
+     "title": "Where plates meet",
+     "course": "L3",
+     "cards": [
       {
        "h": "Pulling apart",
-       "p": "Where plates pull apart, magma rises and makes new sea floor, like the Mid-Atlantic Ridge."
+       "p": "At divergent boundaries plates move apart and magma fills the gap, making new crust. The Mid-Atlantic Ridge runs down the middle of the Atlantic; Iceland sits right on top of it.",
+       "term": {
+        "w": "divergent boundary",
+        "m": "where plates pull apart"
+       }
       },
       {
-       "h": "Crashing together",
-       "p": "Where plates collide, one may dive under the other, or both crumple into mountains like the Himalayas.",
+       "h": "Pushing together",
+       "p": "At convergent boundaries plates collide. Heavy ocean plate dives under lighter plate, making deep trenches and chains of volcanoes like the Andes and Japan.",
+       "term": {
+        "w": "convergent boundary",
+        "m": "where plates push together"
+       },
+       "pic": "land:volcano"
+      },
+      {
+       "h": "Continent meets continent",
+       "p": "Continents are too light to sink, so when two collide they crumple upward. India hitting Asia built the Himalayas, which are still rising.",
        "pic": "land:fold"
       },
       {
        "h": "Sliding past",
-       "p": "Where plates slide past each other, rocks catch and then slip: earthquakes, as on the San Andreas Fault.",
+       "p": "At transform boundaries plates grind sideways past each other. The San Andreas Fault in California is the famous example; no crust is made or destroyed.",
+       "term": {
+        "w": "transform boundary",
+        "m": "where plates slide past each other"
+       },
        "pic": "land:fault"
+      },
+      {
+       "h": "Deepest place",
+       "p": "The Mariana Trench, where the Pacific Plate dives under another plate, is about 11 km deep: deeper than Mount Everest is tall."
+      },
+      {
+       "h": "Hot spots",
+       "p": "Some volcanoes sit in the middle of plates, over hot plumes in the mantle. As the Pacific Plate slides over the Hawaiian hot spot, it leaves a chain of islands.",
+       "term": {
+        "w": "hot spot",
+        "m": "a fixed plume of heat that makes volcanoes away from plate edges"
+       }
       }
      ],
-     "check": {
-      "q": "About how fast do the plates move?",
-      "a": [
-       "They don't move",
-       "A few centimetres a year",
-       "A few metres a day"
-      ],
-      "ok": 1,
-      "why": "About as fast as fingernails grow."
-     },
+     "checks": [
+      {
+       "q": "Iceland sits on top of which kind of boundary?",
+       "a": [
+        "Divergent (pulling apart)",
+        "Transform",
+        "Continental collision"
+       ],
+       "ok": 0,
+       "why": "It straddles the Mid-Atlantic Ridge."
+      },
+      {
+       "q": "Why don't continents sink when they collide?",
+       "a": [
+        "They are too light",
+        "They are frozen",
+        "They are glued"
+       ],
+       "ok": 0,
+       "why": "They crumple into mountains instead."
+      },
+      {
+       "q": "The Hawaiian islands formed over…",
+       "a": [
+        "A hot spot",
+        "A transform fault",
+        "A glacier"
+       ],
+       "ok": 0,
+       "why": "The plate slides over a fixed plume."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "quakes",
-     "title": "Volcanoes and earthquakes",
+     "title": "Earthquakes",
      "course": "L3",
      "cards": [
       {
-       "h": "The Ring of Fire",
-       "p": "Most of the world's volcanoes and earthquakes sit along plate edges, especially around the Pacific Ocean.",
+       "h": "Stuck, then slip",
+       "p": "Rocks on either side of a fault push against each other but stick. Strain builds for years, then the rock suddenly slips and releases the energy as waves: an earthquake.",
+       "pic": "land:fault"
+      },
+      {
+       "h": "Focus and epicentre",
+       "p": "The point underground where the rock slips is the focus. The point on the surface right above it is the epicentre.",
+       "term": {
+        "w": "epicentre",
+        "m": "the spot on the surface right above where a quake starts"
+       }
+      },
+      {
+       "h": "Fast and slow waves",
+       "p": "P waves (primary) arrive first: they push and pull like a slinky. S waves (secondary) come next and shake side to side. Surface waves come last and do the most damage."
+      },
+      {
+       "h": "Finding the quake",
+       "p": "The longer the gap between P and S waves at a station, the farther away the quake. Three stations together pin down the epicentre."
+      },
+      {
+       "h": "Magnitude",
+       "p": "Each whole step up the magnitude scale means about 32 times more energy. A magnitude 7 releases about 1,000 times the energy of a magnitude 5.",
+       "term": {
+        "w": "magnitude",
+        "m": "a measure of the energy an earthquake releases"
+       }
+      },
+      {
+       "h": "The biggest",
+       "p": "The largest earthquake ever recorded was magnitude 9.5, in Chile in 1960. Most earthquakes are too small for anyone to feel."
+      },
+      {
+       "h": "Staying safe",
+       "p": "If the ground shakes: drop, cover under something sturdy, and hold on. Undersea quakes can cause tsunamis, so on a coast, head to high ground after a strong one."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Which earthquake waves arrive first?",
+       "a": [
+        "P waves",
+        "S waves",
+        "Surface waves"
+       ],
+       "ok": 0,
+       "why": "P waves are the fastest."
+      },
+      {
+       "q": "A magnitude 7 releases about how much more energy than a magnitude 5?",
+       "a": [
+        "About 1,000 times",
+        "2 times",
+        "About 10 times"
+       ],
+       "ok": 0,
+       "why": "Each step is about 32 times."
+      },
+      {
+       "q": "The epicentre is…",
+       "a": [
+        "The surface point above where a quake starts",
+        "The deepest point",
+        "The strongest shaking"
+       ],
+       "ok": 0,
+       "why": "The focus is underground."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "volc",
+     "title": "Volcanoes",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "Where they are",
+       "p": "Most volcanoes sit along plate edges, especially the 'Ring of Fire' around the Pacific. Others sit over hot spots, like Hawaii and Yellowstone.",
        "pic": "land:volcano"
       },
       {
-       "h": "Two kinds of volcano",
-       "p": "Runny lava builds wide, gentle shield volcanoes like Mauna Loa. Sticky, gassy lava builds steep cones like Mount Fuji, which erupt more explosively."
+       "h": "Shield volcanoes",
+       "p": "Runny basalt lava builds broad, gentle shield volcanoes. Mauna Loa in Hawaii is the largest active volcano on Earth.",
+       "term": {
+        "w": "shield volcano",
+        "m": "a broad, gently sloping volcano built by runny lava"
+       }
       },
       {
-       "h": "Measuring a quake",
-       "p": "Each step up the magnitude scale releases about 32 times more energy. A magnitude 7 is about 1,000 times stronger than a 5."
+       "h": "Stratovolcanoes",
+       "p": "Sticky lava and ash pile up in layers into steep cones like Mount Fuji, Mount St Helens and Vesuvius. They are the most explosive.",
+       "term": {
+        "w": "stratovolcano",
+        "m": "a steep cone of lava and ash layers"
+       }
+      },
+      {
+       "h": "Pyroclastic flows",
+       "p": "The deadliest danger is a pyroclastic flow: an avalanche of hot gas and ash racing downhill faster than a car. One buried Pompeii in AD 79."
+      },
+      {
+       "h": "Watching volcanoes",
+       "p": "Scientists watch for warning signs: small earthquakes, swelling ground, and gases like sulfur dioxide. These often come before eruptions."
+      },
+      {
+       "h": "Good gifts",
+       "p": "Volcanoes also build land, make rich soils, and heat water for geothermal power. Iceland gets most of its heating from underground heat."
       }
      ],
-     "check": {
-      "q": "Which kind of volcano is Mauna Loa?",
-      "a": [
-       "A steep cone",
-       "It is not a volcano",
-       "A shield volcano"
-      ],
-      "ok": 2,
-      "why": "Runny lava spreads out into a wide shield."
-     },
+     "checks": [
+      {
+       "q": "Which volcano type erupts most explosively?",
+       "a": [
+        "Stratovolcano",
+        "Shield volcano",
+        "Hot spring"
+       ],
+       "ok": 0,
+       "why": "Sticky, gassy lava builds steep cones."
+      },
+      {
+       "q": "What buried Pompeii in AD 79?",
+       "a": [
+        "A pyroclastic flow from Vesuvius",
+        "A lava river",
+        "A tsunami"
+       ],
+       "ok": 0,
+       "why": "Hot gas and ash, moving very fast."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
-     "id": "erosion",
-     "title": "Weathering, erosion and landforms",
+     "id": "mountains",
+     "title": "Folds, faults and mountains",
      "course": "L3",
      "cards": [
       {
-       "h": "Weathering",
-       "p": "Rock breaks down where it sits: water freezes in cracks and wedges them open, roots split stone, and acid rain dissolves it."
+       "h": "Bending rock",
+       "p": "Squeezed slowly, deep and warm, rock bends instead of breaking. Upward arches are anticlines; downward troughs are synclines.",
+       "term": {
+        "w": "anticline",
+        "m": "an upward arch in folded rock"
+       },
+       "pic": "land:fold"
       },
       {
-       "h": "Erosion",
-       "p": "Water, wind, ice and gravity carry the pieces away. Rivers carve V-shaped valleys; glaciers grind U-shaped ones.",
-       "pic": "land:uvalley"
+       "h": "Breaking rock",
+       "p": "Near the surface, cold rock snaps. A fault is a break where rocks have moved past each other.",
+       "pic": "land:fault"
       },
       {
-       "h": "Deposition",
-       "p": "When water or wind slows down, it drops what it carries: deltas at river mouths, dunes in deserts, sand on beaches.",
-       "pic": "land:delta"
+       "h": "Three kinds of fault",
+       "p": "Pulled apart, one side drops down: a normal fault. Squeezed, one side is pushed up: a reverse fault. Sheared sideways: a strike-slip fault."
+      },
+      {
+       "h": "Mountain belts",
+       "p": "Great ranges like the Himalayas, Alps and Appalachians are built where plates collide, folding and stacking rock. The Appalachians were once as tall as the Himalayas."
+      },
+      {
+       "h": "Worn down",
+       "p": "As mountains rise, weather wears them down. Old ranges like the Appalachians are rounded; young ranges like the Himalayas are sharp and steep."
       }
      ],
-     "check": {
-      "q": "A U-shaped valley was most likely carved by…",
-      "a": [
-       "A glacier",
-       "A river",
-       "The wind"
-      ],
-      "ok": 0,
-      "why": "Rivers make V shapes; glaciers make U shapes."
-     },
+     "checks": [
+      {
+       "q": "An upward arch in folded rock is called…",
+       "a": [
+        "An anticline",
+        "A syncline",
+        "A delta"
+       ],
+       "ok": 0,
+       "why": "Synclines are troughs."
+      },
+      {
+       "q": "A fault where one side drops down as rock is pulled apart is a…",
+       "a": [
+        "Normal fault",
+        "Reverse fault",
+        "Strike-slip fault"
+       ],
+       "ok": 0,
+       "why": "Pulling apart lets one side slip down."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "erosion",
+     "title": "Weathering and erosion",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "Two steps",
+       "p": "Weathering breaks rock down where it sits. Erosion carries the pieces away. Together they shape every landscape.",
+       "term": {
+        "w": "weathering",
+        "m": "rock breaking down where it sits"
+       }
+      },
+      {
+       "h": "Frost",
+       "p": "Water seeps into cracks, freezes and expands by about 9%, prying the crack wider. Repeated thousands of times, it splits boulders."
+      },
+      {
+       "h": "Roots and creatures",
+       "p": "Tree roots grow into cracks and wedge them apart. Burrowing animals, lichens and mosses all help break rock down."
+      },
+      {
+       "h": "Chemical weathering",
+       "p": "Rainwater is slightly acidic. It dissolves limestone and slowly turns feldspar in granite into soft clay. That clay is the start of soil.",
+       "pic": "rock:limestone"
+      },
+      {
+       "h": "Carried away",
+       "p": "Water is the biggest mover, then ice, wind and gravity. Landslides are gravity erosion at its fastest.",
+       "term": {
+        "w": "erosion",
+        "m": "carrying weathered rock away"
+       }
+      },
+      {
+       "h": "Soil",
+       "p": "Soil is weathered rock mixed with rotting plants, air, water and tiny living things. Making a few centimetres of soil can take hundreds of years."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Ice breaks rock because water…",
+       "a": [
+        "Expands when it freezes",
+        "Is acidic",
+        "Gets very hot"
+       ],
+       "ok": 0,
+       "why": "About 9% bigger as ice."
+      },
+      {
+       "q": "Chemical weathering turns feldspar into…",
+       "a": [
+        "Clay",
+        "Quartz",
+        "Gold"
+       ],
+       "ok": 0,
+       "why": "Clay is the start of soil."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "shapers",
+     "title": "Rivers, ice, wind and waves",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "Rivers",
+       "p": "Rivers carve V-shaped valleys and canyons. Near the sea they slow, wind into loops called meanders, and drop sediment to build deltas.",
+       "pic": "land:canyon"
+      },
+      {
+       "h": "The Grand Canyon",
+       "p": "The Colorado River cut the Grand Canyon about 1.8 km deep. The rocks at the bottom are nearly 2 billion years old.",
+       "pic": "land:canyon"
+      },
+      {
+       "h": "Glaciers",
+       "p": "Glaciers grind valleys into U shapes, carve sharp peaks, and leave piles of rubble called moraines. Big boulders they dropped far from home are called erratics.",
+       "term": {
+        "w": "moraine",
+        "m": "a ridge of rock rubble left by a glacier"
+       },
+       "pic": "land:uvalley"
+      },
+      {
+       "h": "Ice ages",
+       "p": "At the peak of the last ice age, about 20,000 years ago, ice sheets covered much of Canada and northern Europe. Many lakes, including the Great Lakes, were shaped by that ice."
+      },
+      {
+       "h": "Wind",
+       "p": "Wind lifts sand and dust, piles dunes, and blasts rocks into odd shapes. Dust from the Sahara blows all the way across the Atlantic.",
+       "pic": "land:dunes"
+      },
+      {
+       "h": "Waves",
+       "p": "Waves wear cliffs back into caves, arches and sea stacks, and carry sand along beaches."
+      },
+      {
+       "h": "Building up",
+       "p": "Where rivers slow down they drop sediment: deltas at the sea, fans at the foot of mountains, and flat floodplains.",
+       "pic": "land:delta"
+      }
+     ],
+     "checks": [
+      {
+       "q": "A U-shaped valley was most likely carved by…",
+       "a": [
+        "A glacier",
+        "A river",
+        "The wind"
+       ],
+       "ok": 0,
+       "why": "Rivers make V shapes; glaciers make U shapes."
+      },
+      {
+       "q": "A ridge of rubble left by a glacier is a…",
+       "a": [
+        "Moraine",
+        "Delta",
+        "Dune"
+       ],
+       "ok": 0,
+       "why": "Glaciers push and drop rubble."
+      },
+      {
+       "q": "Rivers loop into meanders where they…",
+       "a": [
+        "Flow slowly over flat land",
+        "Fall over cliffs",
+        "Start in mountains"
+       ],
+       "ok": 0,
+       "why": "Slow water swings from side to side."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "caves",
+     "title": "Water underground and caves",
+     "course": "L3",
+     "cards": [
+      {
+       "h": "Water in rock",
+       "p": "Rain soaks into the ground and fills the tiny spaces in rock and soil. The top of this soaked zone is the water table.",
+       "term": {
+        "w": "water table",
+        "m": "the top of the ground water"
+       }
+      },
+      {
+       "h": "Aquifers",
+       "p": "Rock that holds and passes plenty of water, like sandstone, is an aquifer. Wells draw drinking water from aquifers.",
+       "term": {
+        "w": "aquifer",
+        "m": "rock that holds and passes ground water"
+       },
+       "pic": "rock:sandstone"
+      },
+      {
+       "h": "Dissolving caves",
+       "p": "Slightly acidic ground water dissolves limestone along cracks, widening them over thousands of years into caves.",
+       "pic": "land:cave"
+      },
+      {
+       "h": "Stalactites and stalagmites",
+       "p": "Water dripping in caves leaves behind calcite. Stalactites hang from the ceiling; stalagmites grow up from the floor. When they meet they make a column.",
+       "pic": "land:cave"
+      },
+      {
+       "h": "Karst",
+       "p": "Landscapes full of caves, sinkholes and disappearing streams are called karst. Mammoth Cave in Kentucky is the world's longest known cave system.",
+       "term": {
+        "w": "karst",
+        "m": "limestone land full of caves and sinkholes"
+       }
+      }
+     ],
+     "checks": [
+      {
+       "q": "Stalactites grow from the…",
+       "a": [
+        "Ceiling",
+        "Floor",
+        "Water table"
+       ],
+       "ok": 0,
+       "why": "Stalagmites grow up from the floor."
+      },
+      {
+       "q": "A rock layer that holds and passes ground water is an…",
+       "a": [
+        "Aquifer",
+        "Anticline",
+        "Epicentre"
+       ],
+       "ok": 0,
+       "why": "Wells tap aquifers."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "deeptime",
      "title": "Deep time",
-     "level": "Beginner",
+     "course": "L4",
      "cards": [
       {
        "h": "4.54 billion years",
-       "p": "Earth formed about 4.54 billion years ago. The oldest mineral grains found, zircons from Western Australia, are about 4.4 billion years old."
+       "p": "Earth formed about 4.54 billion years ago. That number is so big we need tricks to feel it.",
+       "term": {
+        "w": "deep time",
+        "m": "the enormous span of Earth's history"
+       }
       },
       {
-       "h": "Earth's history as one day",
-       "p": "Squeeze it all into 24 hours. The first simple life appears before 6 in the morning. Dinosaurs arrive at about 10:47 at night and are gone by 11:39. Modern humans appear in the last six seconds before midnight."
+       "h": "One day",
+       "p": "Squeeze Earth's history into one day. The first life appears around 4 am, animals around 9 pm, dinosaurs at about 10:47 pm, and all of human history in the last few seconds."
       },
       {
-       "h": "Reading the layers",
-       "p": "In layered rocks, lower layers are usually older. Geologists use that rule, fossils, and the steady decay of radioactive atoms to date rocks."
+       "h": "A calendar of eras",
+       "p": "Geologists divide time into eons, eras, periods and epochs. The last 539 million years, when animals with shells and skeletons were common, is the Phanerozoic Eon.",
+       "term": {
+        "w": "eon",
+        "m": "the biggest division of geologic time"
+       }
+      },
+      {
+       "h": "Three eras",
+       "p": "The Phanerozoic splits into the Paleozoic (old life), Mesozoic (middle life, the age of dinosaurs) and Cenozoic (new life, the age of mammals).",
+       "pic": "fossil:trilobite"
+      },
+      {
+       "h": "Boundaries are events",
+       "p": "Many era boundaries mark mass extinctions. The Mesozoic ended 66 million years ago when an asteroid struck near Mexico's Yucatan Peninsula."
+      },
+      {
+       "h": "James Hutton",
+       "p": "In 1788 Scottish geologist James Hutton looked at tilted layers at Siccar Point and realised Earth must be unimaginably old. He wrote that he saw 'no vestige of a beginning, no prospect of an end'."
       }
      ],
-     "check": {
-      "q": "On the one-day clock of Earth's history, when do modern humans appear?",
-      "a": [
-       "At noon",
-       "Around 6 in the evening",
-       "In the last few seconds before midnight"
-      ],
-      "ok": 2,
-      "why": "About 300,000 years is only a few seconds of the 4.54-billion-year day."
-     },
-     "sources": [
-      "earle",
-      "time",
-      "age"
+     "checks": [
+      {
+       "q": "How old is Earth?",
+       "a": [
+        "About 4.54 billion years",
+        "About 6,000 years",
+        "About 100 million years"
+       ],
+       "ok": 0,
+       "why": "From meteorites and the oldest rocks."
+      },
+      {
+       "q": "The Mesozoic Era is known as the age of…",
+       "a": [
+        "Dinosaurs",
+        "Mammals",
+        "Trilobites"
+       ],
+       "ok": 0,
+       "why": "It ended 66 million years ago."
+      }
      ],
-     "confidence": 93,
-     "confWhy": "Radiometric dating agrees across many methods; the clock times are rounded",
-     "course": "L4"
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
-     "id": "gems",
-     "title": "What makes a gem?",
-     "level": "Rockhound",
+     "id": "relative",
+     "title": "Which came first?",
+     "course": "L4",
      "cards": [
       {
-       "h": "Beauty, durability, rarity",
-       "p": "A gem is a mineral (or sometimes something like amber or pearl) that is beautiful, hard enough to wear, and rare. Most gems are 7 or harder on the Mohs scale."
+       "h": "Order without numbers",
+       "p": "Relative dating puts events in order without saying exactly how long ago they happened, like knowing your grandparents are older than you without knowing their birthdays.",
+       "term": {
+        "w": "relative dating",
+        "m": "putting events in order, oldest to youngest"
+       }
       },
       {
-       "h": "Same mineral, different gem",
-       "p": "Ruby and sapphire are both corundum: chromium makes it red; iron and titanium make it blue. Emerald and aquamarine are both beryl."
+       "h": "Bottom is oldest",
+       "p": "In undisturbed layers, each bed was laid on top of the one before, so the lowest is oldest. This is the principle of superposition.",
+       "term": {
+        "w": "superposition",
+        "m": "in undisturbed layers, lower is older"
+       },
+       "pic": "land:canyon"
       },
       {
-       "h": "Cut, not just found",
-       "p": "Gem cutters grind flat facets at exact angles so light bounces inside the stone and comes back out of the top as sparkle."
+       "h": "Laid flat",
+       "p": "Sediment settles in flat layers. If layers are tilted or folded, something moved them after they formed.",
+       "pic": "land:fold"
+      },
+      {
+       "h": "Cutting through",
+       "p": "A crack of magma or a fault that cuts across layers must be younger than the layers it cuts.",
+       "pic": "land:fault"
+      },
+      {
+       "h": "Bits inside",
+       "p": "If a rock contains pebbles of another rock, the pebbles are older: they had to exist before they could be included.",
+       "pic": "rock:conglomerate"
+      },
+      {
+       "h": "Missing time",
+       "p": "A gap where layers were eroded away before new ones were laid down is an unconformity. The Grand Canyon has one where more than a billion years are missing.",
+       "term": {
+        "w": "unconformity",
+        "m": "a gap in the rock record"
+       }
       }
      ],
-     "check": {
-      "q": "Ruby and sapphire are both which mineral?",
-      "a": [
-       "Quartz",
-       "Corundum",
-       "Beryl"
-      ],
-      "ok": 1,
-      "why": "Corundum: red from chromium is ruby; other colours are sapphire."
-     },
-     "course": "L4"
+     "checks": [
+      {
+       "q": "A lava crack cuts through three rock layers. Which is youngest?",
+       "a": [
+        "The lava crack",
+        "The bottom layer",
+        "The top layer"
+       ],
+       "ok": 0,
+       "why": "Something that cuts through layers is younger than them."
+      },
+      {
+       "q": "Pebbles inside a conglomerate are…",
+       "a": [
+        "Older than the conglomerate",
+        "Younger than it",
+        "The same age"
+       ],
+       "ok": 0,
+       "why": "They existed first."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "dating",
+     "title": "Atomic clocks",
+     "course": "L4",
+     "cards": [
+      {
+       "h": "Unsteady atoms",
+       "p": "Some atoms are radioactive: they slowly change into other atoms at a fixed rate. Uranium slowly becomes lead; potassium becomes argon; carbon-14 becomes nitrogen."
+      },
+      {
+       "h": "Half-life",
+       "p": "The time for half of a radioactive element to change is its half-life. After one half-life, half is left; after two, a quarter; after three, an eighth.",
+       "term": {
+        "w": "half-life",
+        "m": "the time for half of a radioactive element to change"
+       }
+      },
+      {
+       "h": "Reading the clock",
+       "p": "Measure how much parent and daughter atoms a crystal holds, and the half-life tells you how long ago the crystal formed. This is radiometric dating.",
+       "term": {
+        "w": "radiometric dating",
+        "m": "finding a rock's age from radioactive atoms"
+       }
+      },
+      {
+       "h": "Different clocks",
+       "p": "Uranium-lead (half-life 4.5 billion years for uranium-238) dates the oldest rocks. Carbon-14 (half-life about 5,730 years) only works for things that lived in the last 50,000 years or so."
+      },
+      {
+       "h": "Oldest pieces",
+       "p": "Tiny zircon crystals from the Jack Hills of Western Australia are about 4.4 billion years old, the oldest known bits of Earth."
+      },
+      {
+       "h": "Not for dinosaurs",
+       "p": "Carbon dating can't date dinosaurs: after 66 million years no carbon-14 is left. Their ages come from dating volcanic ash layers above and below the fossils.",
+       "pic": "fossil:bone"
+      }
+     ],
+     "checks": [
+      {
+       "q": "After two half-lives, how much of the original element is left?",
+       "a": [
+        "A quarter",
+        "Half",
+        "None"
+       ],
+       "ok": 0,
+       "why": "Half of a half."
+      },
+      {
+       "q": "Why can't carbon-14 date a dinosaur?",
+       "a": [
+        "None is left after 66 million years",
+        "Dinosaurs had no carbon",
+        "It only works on rocks"
+       ],
+       "ok": 0,
+       "why": "Its half-life is only about 5,730 years."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "fossils",
@@ -539,113 +2183,322 @@
       {
        "h": "Buried fast",
        "p": "A fossil usually forms when a living thing is buried quickly in mud or sand, before it rots or is eaten.",
+       "term": {
+        "w": "fossil",
+        "m": "any trace of ancient life preserved in rock"
+       },
        "pic": "fossil:ammonite"
       },
       {
        "h": "Turned to stone",
-       "p": "Hard parts like shells, bones and teeth last best. Minerals seep in and fill the spaces until it is stone.",
+       "p": "Hard parts like shells, bones and teeth last best. Minerals seep in and fill the tiny spaces until the bone becomes stone. This is permineralisation.",
        "pic": "fossil:bone"
       },
       {
-       "h": "Not just bodies",
-       "p": "Footprints, burrows and even droppings can be fossils too. They are called trace fossils."
+       "h": "Moulds and casts",
+       "p": "Sometimes the shell dissolves and leaves a hollow mould. If minerals fill it, they make a cast: a stone copy of the shell.",
+       "term": {
+        "w": "mould and cast",
+        "m": "a hollow print, and the stone copy that fills it"
+       }
       },
       {
-       "h": "A rare gift",
-       "p": "Almost nothing that ever lived became a fossil, so every one is a lucky survivor."
+       "h": "Trace fossils",
+       "p": "Footprints, burrows, bite marks and even droppings (coprolites) are trace fossils. They show how animals moved and lived."
+      },
+      {
+       "h": "Rare treasures",
+       "p": "Amber traps insects whole. Frozen mammoths keep hair and skin. Tar pits like La Brea in Los Angeles hold thousands of Ice Age animals.",
+       "pic": "fossil:amber"
+      },
+      {
+       "h": "A lucky few",
+       "p": "Almost nothing that ever lived became a fossil. Soft animals like jellyfish are very rare in the record, so we only see part of the story."
       }
      ],
-     "check": {
-      "q": "Which part of an animal is most likely to become a fossil?",
-      "a": [
-       "Its eyes",
-       "Its teeth",
-       "Its skin"
-      ],
-      "ok": 1,
-      "why": "Hard parts like teeth and bones last longest."
-     },
+     "checks": [
+      {
+       "q": "Which part of an animal is most likely to become a fossil?",
+       "a": [
+        "Its teeth",
+        "Its skin",
+        "Its eyes"
+       ],
+       "ok": 0,
+       "why": "Hard parts last longest."
+      },
+      {
+       "q": "A dinosaur footprint is a…",
+       "a": [
+        "Trace fossil",
+        "Cast",
+        "Mineral"
+       ],
+       "ok": 0,
+       "why": "It records what the animal did."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
-     "id": "dating",
-     "title": "How old is that rock?",
+     "id": "record",
+     "title": "Reading the fossil record",
      "course": "L4",
      "cards": [
       {
-       "h": "Which came first?",
-       "p": "In undisturbed layers, the lowest is oldest. A crack of lava that cuts through layers is younger than they are.",
-       "pic": "land:canyon"
+       "h": "Index fossils",
+       "p": "Some species lived only a short time but spread widely. Find one and you know the rock's age. Ammonites and trilobites are classic index fossils.",
+       "term": {
+        "w": "index fossil",
+        "m": "a fossil that pins down a rock layer's age"
+       },
+       "pic": "fossil:ammonite"
       },
       {
-       "h": "Atomic clocks",
-       "p": "Some atoms, like uranium, slowly change into others at a steady rate. Measuring how much has changed tells a rock's age in years."
+       "h": "Same fossils, same age",
+       "p": "William Smith, a canal surveyor, noticed in the 1790s that the same fossils appear in the same order across England. In 1815 he published the first geological map of a whole country."
       },
       {
-       "h": "The oldest bits",
-       "p": "Tiny zircon crystals from Western Australia are about 4.4 billion years old, the oldest known pieces of Earth."
+       "h": "Changing life",
+       "p": "Lower, older layers hold simpler, stranger life; higher layers hold forms more like today's. The record shows life changing over time."
       },
       {
-       "h": "Earth's age",
-       "p": "Meteorites and the oldest rocks give Earth an age of about 4.54 billion years."
+       "h": "Five big extinctions",
+       "p": "Five times, most species died out fast. The worst, 252 million years ago at the end of the Permian, wiped out most sea species, including the last trilobites.",
+       "term": {
+        "w": "mass extinction",
+        "m": "when a large share of species die out quickly"
+       },
+       "pic": "fossil:trilobite"
+      },
+      {
+       "h": "The dinosaurs' end",
+       "p": "66 million years ago an asteroid about 10 km wide hit near Mexico. Non-bird dinosaurs, ammonites and many others vanished, and mammals spread into the empty world."
       }
      ],
-     "check": {
-      "q": "A lava crack cuts through three rock layers. Which is youngest?",
-      "a": [
-       "The bottom layer",
-       "The top layer",
-       "The lava crack"
-      ],
-      "ok": 2,
-      "why": "Something that cuts through layers must be younger than them."
-     },
+     "checks": [
+      {
+       "q": "An index fossil helps you…",
+       "a": [
+        "Tell a rock layer's age",
+        "Find gold",
+        "Measure hardness"
+       ],
+       "ok": 0,
+       "why": "It lived briefly but widely."
+      },
+      {
+       "q": "Which was the worst mass extinction?",
+       "a": [
+        "End of the Permian, 252 million years ago",
+        "End of the dinosaurs",
+        "Last ice age"
+       ],
+       "ok": 0,
+       "why": "Most sea species died out."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "life",
+     "title": "A short history of life",
+     "course": "L4",
+     "cards": [
+      {
+       "h": "First life",
+       "p": "The oldest widely accepted signs of life are about 3.5 billion years old: layered mounds called stromatolites, built by microbes in shallow seas.",
+       "term": {
+        "w": "stromatolite",
+        "m": "layered rock mounds built by microbes"
+       }
+      },
+      {
+       "h": "Oxygen",
+       "p": "Tiny microbes making oxygen slowly filled the air. Around 2.4 billion years ago oxygen began building up, and iron in the seas rusted into red banded rocks."
+      },
+      {
+       "h": "Cambrian explosion",
+       "p": "About 539 million years ago, animals with shells, eyes and legs appeared quickly in the record. Trilobites were among the stars.",
+       "pic": "fossil:trilobite"
+      },
+      {
+       "h": "Onto land",
+       "p": "Plants moved onto land about 470 million years ago, then insects, then four-legged animals about 375 million years ago.",
+       "pic": "fossil:fern"
+      },
+      {
+       "h": "Dinosaurs and mammals",
+       "p": "Dinosaurs appeared about 230 million years ago, and mammals not long after. Mammals stayed small until the dinosaurs (except birds) died out.",
+       "pic": "fossil:bone"
+      },
+      {
+       "h": "Us",
+       "p": "Our species, Homo sapiens, appeared about 300,000 years ago in Africa: a blink in deep time."
+      }
+     ],
+     "checks": [
+      {
+       "q": "Stromatolites were built by…",
+       "a": [
+        "Microbes",
+        "Dinosaurs",
+        "Volcanoes"
+       ],
+       "ok": 0,
+       "why": "Layer by layer in shallow seas."
+      },
+      {
+       "q": "The Cambrian explosion is when…",
+       "a": [
+        "Animals with shells and eyes appeared quickly",
+        "Dinosaurs died out",
+        "The Moon formed"
+       ],
+       "ok": 0,
+       "why": "About 539 million years ago."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
+    },
+    {
+     "id": "gems",
+     "title": "What makes a gem?",
+     "course": "L4",
+     "cards": [
+      {
+       "h": "Beauty, rarity, toughness",
+       "p": "A gem is a mineral (or a few other materials) that is beautiful, rare and durable enough to wear.",
+       "pic": "gem:emerald"
+      },
+      {
+       "h": "Hard enough",
+       "p": "Most valuable gems are 7 or harder on the Mohs scale, so they stay polished. Softer ones, like opal and pearl, need gentle care."
+      },
+      {
+       "h": "Colour from traces",
+       "p": "Many gems are colourless minerals tinted by traces of other elements. Chromium makes ruby red and emerald green; iron and titanium make sapphire blue.",
+       "pic": "gem:ruby"
+      },
+      {
+       "h": "Light play",
+       "p": "Diamond splits white light into colours, called fire. Opal's tiny silica balls make flashes of colour. Some stones show a star or a cat's-eye from needle-like inclusions.",
+       "pic": "gem:opal"
+      },
+      {
+       "h": "Where gems grow",
+       "p": "Diamonds form deep in the mantle. Many gems grow in pegmatites (very coarse granite), in metamorphic rock like schist, or wash into river gravels.",
+       "pic": "rock:schist"
+      }
+     ],
+     "checks": [
+      {
+       "q": "What makes ruby red?",
+       "a": [
+        "A little chromium",
+        "Iron rust",
+        "Paint"
+       ],
+       "ok": 0,
+       "why": "The same element turns emerald green."
+      },
+      {
+       "q": "Why do most fine gems need to be 7 or harder?",
+       "a": [
+        "So dust can't scratch them",
+        "So they float",
+        "So they glow"
+       ],
+       "ok": 0,
+       "why": "Dust contains quartz, hardness 7."
+      }
+     ],
+     "sources": [
+      "earle"
+     ],
+     "confidence": 94,
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     },
     {
      "id": "gems2",
-     "title": "From rock to gem",
+     "title": "From rock to jewel",
      "course": "L4",
      "cards": [
       {
        "h": "Same mineral, new name",
-       "p": "Many gems are common minerals in rare colours. Ruby and sapphire are corundum; emerald is beryl; amethyst is quartz.",
-       "pic": "gem:ruby"
+       "p": "Ruby and sapphire are both corundum; emerald and aquamarine are both beryl; amethyst and citrine are both quartz.",
+       "pic": "gem:sapphire"
       },
       {
-       "h": "Born deep",
-       "p": "Diamonds grow about 150 km down and ride up in rare, fast volcanic eruptions.",
+       "h": "Diamonds' long ride",
+       "p": "Diamonds grow about 150 km down and ride up in rare, fast volcanic pipes of a rock called kimberlite.",
+       "term": {
+        "w": "kimberlite",
+        "m": "the deep volcanic rock that carries diamonds up"
+       },
        "pic": "gem:diamond"
       },
       {
-       "h": "Cut to sparkle",
-       "p": "A gem cutter grinds flat faces, called facets, at angles that bounce light back to your eye.",
-       "pic": "gem:emerald"
+       "h": "Cutting",
+       "p": "A lapidary grinds flat faces, called facets, at exact angles so light bounces back out through the top. The round brilliant cut has 57 or 58 facets.",
+       "term": {
+        "w": "facet",
+        "m": "a flat polished face on a cut gem"
+       }
+      },
+      {
+       "h": "The 4 Cs",
+       "p": "Diamond buyers grade colour, clarity (how few inclusions), cut and carat (weight; one carat is 0.2 grams)."
+      },
+      {
+       "h": "Treatments",
+       "p": "Many gems are heated or irradiated to improve colour. Most sapphires are heated; most blue topaz started colourless.",
+       "pic": "gem:topaz"
+      },
+      {
+       "h": "Lab-grown",
+       "p": "Rubies, sapphires and diamonds can now be grown in labs. They are the same mineral as natural stones; only their origin differs, and experts can usually tell them apart."
       }
      ],
-     "check": {
-      "q": "What mineral is a sapphire?",
-      "a": [
-       "Corundum",
-       "Quartz",
-       "Beryl"
-      ],
-      "ok": 0,
-      "why": "Sapphire is corundum of any colour except red."
-     },
+     "checks": [
+      {
+       "q": "What mineral is a sapphire?",
+       "a": [
+        "Corundum",
+        "Quartz",
+        "Beryl"
+       ],
+       "ok": 0,
+       "why": "Sapphire is corundum of any colour except red."
+      },
+      {
+       "q": "One carat weighs…",
+       "a": [
+        "0.2 grams",
+        "1 gram",
+        "5 grams"
+       ],
+       "ok": 0,
+       "why": "A carat is a fifth of a gram."
+      }
+     ],
      "sources": [
       "earle"
      ],
      "confidence": 94,
-     "confWhy": "Standard introductory geology, checked against an open textbook and an encyclopedia"
+     "confWhy": "Standard introductory geology, as taught in open university textbooks; individual numbers are rounded"
     }
    ],
    "sources": [
@@ -1301,7 +3154,7 @@
   {
    "type": "cabinet",
    "title": "Collection cabinet",
-   "blurb": "Every mineral's properties in one place",
+   "blurb": "Minerals, rocks, landforms, fossils and gems",
    "intro": "Tap a picture to see what it is. Minerals, then rocks, landforms, fossils and gems: one shelf for each course.",
    "fields": [
     {
