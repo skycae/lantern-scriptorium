@@ -160,6 +160,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .tw-tl{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px;position:relative}.tw-tl button{flex:none;border:1px solid var(--t-ac);background:transparent;color:inherit;border-radius:12px;padding:3px 9px;font-size:13px;cursor:pointer}.tw-tl button.past{opacity:.6}.tw-tl button.on{background:var(--t-ac);color:#fff}
 .tw-ch{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;margin:6px 0}.tw-ch canvas{width:80px !important;height:auto !important;aspect-ratio:auto;border-radius:8px}.tw-ch canvas.tw-thumb-sq{width:72px !important;height:72px !important}.tw-ch b{font-family:var(--t-head);color:var(--t-ac)}.tw-ch p{margin:4px 0 0;font-size:16.5px;line-height:1.4}
 .tw-nav{display:flex;gap:8px}.tw-nav .tw-opt{flex:1;text-align:center}.tw-nav .tw-opt[disabled]{opacity:.4}
+.tw-photo-pr img{object-fit:contain;background:#000}
 .tw-map{position:relative;margin:8px 0 0;line-height:0}.tw-map canvas{border-radius:8px;max-width:100%}
 .tw-pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;border:2px solid #7dffb0;background:transparent;color:#eafff2;font:700 12px/1 sans-serif;padding:0;cursor:pointer;box-shadow:0 0 0 3px #0006}.tw-pin b{position:absolute;right:-12px;top:-14px;font-size:11px;background:#1f4a3a;border:1px solid #7dffb0;border-radius:9px;padding:2px 5px;line-height:1}
 .tw-pin:active{transform:translate(-50%,-50%) scale(.92)}
@@ -639,7 +640,7 @@ const KINDS={
     const probe=(p,into="#twPr")=>{const box=$(into);let lv=T().probeLv||"more";
       const row=(l,v)=>v?`<dt>${esc(l)}</dt><dd>${esc(v)}</dd>`:"";const F=p.findings||[],fd=f=>`<div class="tw-log">${esc(f.text)}${fact(f,p)}</div>`;
       const now=p.now?`<div class="tw-now"><p class="tw-lbl" style="margin:0">Right now · checked ${esc(p.statusAsOf||p.now.asOf||"")}</p><p style="margin:4px 0 0">${esc(p.now.text)}</p>${fact(p.now)}</div>`:"";
-      const eye=p.photo?`<figure class="tw-photo"><img src="${esc(p.photo.file)}" alt="${esc(p.photo.alt||"Picture taken by "+p.name)}" loading="lazy"><figcaption>${esc(p.photo.caption||"")} Image: ${esc(p.photo.author)}, <a href="${esc(p.photo.url)}" target="_blank" rel="noopener">${esc(p.photo.licence)}</a></figcaption></figure>`:probeSVG(p,1);
+      const eye=p.photo?`<figure class="tw-photo tw-photo-pr"><img src="${esc(p.photo.file)}" alt="${esc(p.photo.alt||"Picture taken by "+p.name)}" loading="lazy"><figcaption>${esc(p.photo.caption||"")} Image: ${esc(p.photo.author)}, <a href="${esc(p.photo.url)}" target="_blank" rel="noopener">${esc(p.photo.licence)}</a></figcaption></figure>`:probeSVG(p,1);
       const body=()=>lv==="simple"?`<p style="font-size:19px">${esc(p.kid||p.goal||"")}</p>${now}`
         :lv==="more"?`${now}<p style="margin-top:8px"><b>Where:</b> ${esc(p.where||"")}</p>${p.goal?`<p class="sm">${esc(p.goal)}</p>`:""}${F.length?`<p style="margin-top:10px"><b>Best finds</b></p>${F.map(fd).join("")}`:""}${p.next?`<p style="margin-top:8px"><b>What's next:</b> ${esc(p.next)}</p>`:""}`
         :`${now}<dl class="tw-stats">${row("Agency",p.agency)}${row("Launched",p.launched)}${row("Target",p.target)}${row("Status",(p.status||"")+(p.statusAsOf?" (as of "+p.statusAsOf+")":""))}${(p.expert||[]).map(([k,v])=>row(k,v)).join("")}</dl>${F.map(fd).join("")}${fact({sources:p.sources})}`;

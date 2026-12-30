@@ -120,7 +120,15 @@
     "x": "It is about 25 billion km away, so its signal takes about 23 hours to reach us. It carries the Golden Record, with greetings in 55 languages and music from Bach to Chuck Berry.",
     "pic": "craft"
    }
-  ]
+  ],
+  "photo": {
+   "file": "images/probes/voyager-1.jpg",
+   "author": "NASA/JPL",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png",
+   "caption": "The Pale Blue Dot, 1990: Earth is the tiny speck in the brown band on the right.",
+   "alt": "The Pale Blue Dot, 1990: Earth is the tiny speck in the brown band on the right."
+  }
  },
  {
   "id": "voyager-2",
@@ -226,7 +234,15 @@
     "x": "On 5 November 2018 it became the second spacecraft to reach interstellar space.",
     "pic": "craft"
    }
-  ]
+  ],
+  "photo": {
+   "file": "images/probes/voyager-2.jpg",
+   "author": "NASA",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+   "caption": "Neptune, photographed by Voyager 2 in 1989.",
+   "alt": "Neptune, photographed by Voyager 2 in 1989."
+  }
  },
  {
   "id": "new-horizons",
@@ -328,7 +344,15 @@
     "x": "To save power it hibernates for months at a time. It woke in June 2026 and is measuring the faint glow of hydrogen at the edge of the Sun's bubble.",
     "pic": "craft"
    }
-  ]
+  ],
+  "photo": {
+   "file": "images/probes/new-horizons.jpg",
+   "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+   "caption": "Pluto, photographed by New Horizons on 14 July 2015.",
+   "alt": "Pluto, photographed by New Horizons on 14 July 2015."
+  }
  },
  {
   "id": "parker-solar-probe",
@@ -538,7 +562,15 @@
     "x": "When a planet passes in front of its star, Webb can read the light that shines through its air. It found carbon dioxide on planet WASP-39b.",
     "pic": "craft"
    }
-  ]
+  ],
+  "photo": {
+   "file": "images/probes/jwst.jpg",
+   "author": "SCIENCE: NASA, ESA, CSA, STScI; IMAGE PROCESSING: Joseph DePasquale (STScI), Anton M. Koekemoer (STScI), Alyssa Pagan (STScI)",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Pillars_of_Creation_(NIRCam_Image).jpg",
+   "caption": "The Pillars of Creation, seen by Webb's NIRCam in infrared.",
+   "alt": "The Pillars of Creation, seen by Webb's NIRCam in infrared."
+  }
  },
  {
   "id": "curiosity",
@@ -640,7 +672,15 @@
     "x": "Around Christmas 2026 it became the longest-working spacecraft on another planet, beating Opportunity's 5,111 Martian days.",
     "pic": "mars"
    }
-  ]
+  ],
+  "photo": {
+   "file": "images/probes/curiosity.jpg",
+   "author": "NASA",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+   "caption": "Curiosity's selfie at the Big Sky drill site, made from many arm-camera photos.",
+   "alt": "Curiosity's selfie at the Big Sky drill site, made from many arm-camera photos."
+  }
  },
  {
   "id": "perseverance",
@@ -840,7 +880,15 @@
     "x": "Jupiter's radiation is fierce, so Clipper won't orbit Europa. It will loop around Jupiter and dive past Europa about 49 times.",
     "pic": "jupiter"
    }
-  ]
+  ],
+  "photo": {
+   "file": "images/probes/europa-clipper.jpg",
+   "author": "NASA/JPL/DLR",
+   "licence": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Europa-moon-with-margins.jpg",
+   "caption": "Europa, photographed by the Galileo probe in the 1990s: the world Clipper is going to explore.",
+   "alt": "Europa, photographed by the Galileo probe in the 1990s: the world Clipper is going to explore."
+  }
  },
  {
   "id": "juice",

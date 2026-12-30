@@ -16,3 +16,14 @@ Real specimen photos in images/specimens/ come from Wikimedia Commons. Each is r
 - images/specimens/pyrite.jpg: Pyrite. Photo by Jan Helebrant, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Pyrite_(FeS2)_(9508676612).jpg
 - images/specimens/quartz.jpg: Quartz. Photo by JJ Harrison, CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg
 - images/specimens/talc.jpg: Talc. Photo by John Krygier, Public domain. https://commons.wikimedia.org/wiki/File:Talc-386100.jpg
+
+## Probe pictures
+
+Pictures in images/probes/ come from Wikimedia Commons. NASA pictures are public domain; ESA pictures are CC BY-SA 3.0 IGO. Each is resized; nothing else is changed.
+
+- images/probes/curiosity.jpg: Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg. By NASA, Public domain. https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg (resized)
+- images/probes/europa-clipper.jpg: Europa-moon-with-margins.jpg. By NASA/JPL/DLR, Public domain. https://commons.wikimedia.org/wiki/File:Europa-moon-with-margins.jpg (resized)
+- images/probes/jwst.jpg: Pillars of Creation (NIRCam Image).jpg. By SCIENCE: NASA, ESA, CSA, STScI; IMAGE PROCESSING: Joseph DePasquale (STScI), Anton M. Koekemoer (STScI), Alyssa Pagan (STScI), Public domain. https://commons.wikimedia.org/wiki/File:Pillars_of_Creation_(NIRCam_Image).jpg (resized)
+- images/probes/new-horizons.jpg: Pluto in True Color - High-Res.jpg. By NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker, Public domain. https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg (resized)
+- images/probes/voyager-1.jpg: Pale Blue Dot.png. By NASA/JPL, Public domain. https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png (resized)
+- images/probes/voyager-2.jpg: Neptune Full.jpg. By NASA, Public domain. https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg (resized)
