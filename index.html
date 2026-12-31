@@ -513,6 +513,14 @@ h3.sec:first-child{margin-top:0}
   .app[data-view="read"] .pages{padding-block:14px 48px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.inkpop{position:fixed;z-index:60;pointer-events:none;font:700 15px/1 "Cinzel",serif;color:#ffd98a;text-shadow:0 0 6px #ffb84d,0 1px 0 #000;animation:inkpop 1.3s ease-out forwards}
+.inkpop i{position:absolute;width:4px;height:4px;background:#ffe9b0;box-shadow:0 0 4px #ffd27a;animation:inkspark .9s ease-out forwards}
+@keyframes inkpop{0%{opacity:0;transform:translate(-50%,6px) scale(.6)}15%{opacity:1;transform:translate(-50%,-4px) scale(1.15)}100%{opacity:0;transform:translate(-50%,-46px) scale(1)}}
+.inkpop.down{animation-name:inkpopdown}
+@keyframes inkpopdown{0%{opacity:0;transform:translate(-50%,-6px) scale(.6)}15%{opacity:1;transform:translate(-50%,4px) scale(1.15)}100%{opacity:0;transform:translate(-50%,40px) scale(1)}}
+@keyframes inkspark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+.inkbar.glow{animation:inkglow .8s ease-out}
+@keyframes inkglow{0%{box-shadow:0 0 0 #ffd27a}35%{box-shadow:0 0 12px #ffd27a}100%{box-shadow:0 0 0 #ffd27a}}
 </style>
 
 </head>
@@ -735,9 +743,14 @@ const _flush=flush;flush=async function(){S._at=Date.now();return _flush()};
 /* ================= ink & ranks ================= */
 function rankOf(ink){let i=0;for(let k=0;k<RANKS.length;k++)if(ink>=RANKS[k][0])i=k;return i}
 function level(){return rankOf(S.ink)+1}
+/* a little "+N" ink drop that floats up from the ink bar, with sparkles, each time ink is earned */
+function inkPop(n){if(n<=0)return;const bar=$("#hudInkBar");if(!bar||!bar.offsetParent)return;const r=bar.getBoundingClientRect();
+  const p=el("div",{class:"inkpop",text:"+"+n+" ✒"});p.style.left=(r.left+r.width*Math.min(.92,Math.max(.08,(S.ink%97)/97)))+"px";if(r.top<70){p.classList.add("down");p.style.top=(r.bottom+2)+"px"}else p.style.top=(r.top-4)+"px";
+  for(let k=0;k<5;k++){const sp=document.createElement("i"),a=Math.PI*2*k/5+Math.random()*.6,d=14+Math.random()*10;sp.style.left="50%";sp.style.top="50%";sp.style.setProperty("--dx",Math.cos(a)*d+"px");sp.style.setProperty("--dy",Math.sin(a)*d+"px");p.append(sp)}
+  document.body.append(p);setTimeout(()=>p.remove(),1400);bar.classList.remove("glow");void bar.offsetWidth;bar.classList.add("glow")}
 function gainInk(n,why){
   if(!n)return;const before=rankOf(S.ink);S.ink+=n;const after=rankOf(S.ink);
-  renderHud();save();
+  renderHud();save();inkPop(n);
   if(after>before){toast("New rank: "+RANKS[after][1]+"! New things unlocked in the wardrobe.",true);say(`<b>${esc(S.familiar.name)}</b> hops about: you are now a ${esc(RANKS[after][1])}!`);renderTrinkets()}
   else if(why)toast("+"+n+" ink · "+why);
 }
