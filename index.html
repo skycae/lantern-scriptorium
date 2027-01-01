@@ -521,6 +521,17 @@ h3.sec:first-child{margin-top:0}
 @keyframes inkspark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
 .inkbar.glow{animation:inkglow .8s ease-out}
 @keyframes inkglow{0%{box-shadow:0 0 0 #ffd27a}35%{box-shadow:0 0 12px #ffd27a}100%{box-shadow:0 0 0 #ffd27a}}
+.rankup{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:radial-gradient(circle,rgba(46,28,18,.94),rgba(10,6,4,.97));animation:ruIn .35s ease-out;cursor:pointer}
+.rankup .card{text-align:center;color:#f6e7c8;animation:ruPop .6s cubic-bezier(.2,1.6,.4,1)}
+.rankup .card .ricon{width:96px;height:96px;filter:drop-shadow(0 0 14px #ffd27a);animation:ruBob 1.6s ease-in-out infinite}
+.rankup h2{font:700 13px "Cinzel",serif;letter-spacing:.2em;color:#e8c27a;margin:10px 0 2px}
+.rankup .nm{font:700 26px "Cinzel",serif;text-shadow:0 0 10px #ffb84d}
+.rankup .sm{font-size:13px;opacity:.8;margin-top:8px}
+.rankup b.cf{position:absolute;left:50%;top:45%;width:6px;height:6px;animation:ruCf 1.4s cubic-bezier(.1,.7,.3,1) forwards}
+@keyframes ruIn{from{opacity:0}}
+@keyframes ruPop{0%{transform:scale(.3);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes ruBob{50%{transform:translateY(-6px)}}
+@keyframes ruCf{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 </style>
 
 </head>
@@ -748,10 +759,15 @@ function inkPop(n){if(n<=0)return;const bar=$("#hudInkBar");if(!bar||!bar.offset
   const p=el("div",{class:"inkpop",text:"+"+n+" ✒"});p.style.left=(r.left+r.width*Math.min(.92,Math.max(.08,(S.ink%97)/97)))+"px";if(r.top<70){p.classList.add("down");p.style.top=(r.bottom+2)+"px"}else p.style.top=(r.top-4)+"px";
   for(let k=0;k<5;k++){const sp=document.createElement("i"),a=Math.PI*2*k/5+Math.random()*.6,d=14+Math.random()*10;sp.style.left="50%";sp.style.top="50%";sp.style.setProperty("--dx",Math.cos(a)*d+"px");sp.style.setProperty("--dy",Math.sin(a)*d+"px");p.append(sp)}
   document.body.append(p);setTimeout(()=>p.remove(),1400);bar.classList.remove("glow");void bar.offsetWidth;bar.classList.add("glow")}
+/* new rank: a short celebration card with the rank's pixel symbol and a burst of pixel confetti (tap to close) */
+function rankParty(r){const card=el("div",{class:"card"});card.innerHTML=rankIcon(r);card.append(el("h2",{text:"NEW RANK"}),el("div",{class:"nm",text:RANKS[r][1]}),el("div",{class:"sm",text:"New things are waiting in the wardrobe ✨"}));
+  const o=el("div",{class:"rankup",role:"dialog","aria-label":"New rank: "+RANKS[r][1]},card);const cols=["#f4a7c0","#b7d3a8","#c9b3e6","#ffd27a","#fff3d6"];
+  for(let k=0;k<36;k++){const c=document.createElement("b");c.className="cf";const a=Math.random()*Math.PI*2,d=90+Math.random()*160;c.style.background=cols[k%cols.length];c.style.setProperty("--dx",Math.cos(a)*d+"px");c.style.setProperty("--dy",Math.sin(a)*d+60+"px");c.style.setProperty("--r",(Math.random()*720-360)+"deg");c.style.animationDelay=Math.random()*.15+"s";o.append(c)}
+  const close=()=>{o.remove()};o.addEventListener("click",close);document.body.append(o);chime();setTimeout(close,4500)}
 function gainInk(n,why){
   if(!n)return;const before=rankOf(S.ink);S.ink+=n;const after=rankOf(S.ink);
   renderHud();save();inkPop(n);
-  if(after>before){toast("New rank: "+RANKS[after][1]+"! New things unlocked in the wardrobe.",true);say(`<b>${esc(S.familiar.name)}</b> hops about: you are now a ${esc(RANKS[after][1])}!`);renderTrinkets()}
+  if(after>before){rankParty(after);say(`<b>${esc(S.familiar.name)}</b> hops about: you are now a ${esc(RANKS[after][1])}!`);renderTrinkets()}
   else if(why)toast("+"+n+" ink · "+why);
 }
 /* stars: every rank has 3 stars, so there is always a step close by; past the top rank, a new lantern star every 1,500 ink */
