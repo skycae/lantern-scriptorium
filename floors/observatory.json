@@ -22,31 +22,36 @@
    "name": "Cadet",
    "at": 0,
    "hours": 0,
-   "equiv": "Where every astronomer begins"
+   "equiv": "Where every astronomer begins",
+   "icon": "cadet"
   },
   {
    "name": "Stargazer",
    "at": 1200,
    "hours": 20,
-   "equiv": "Like a primary school space unit: the sky, the Moon, the planets"
+   "equiv": "Like a primary school space unit: the sky, the Moon, the planets",
+   "icon": "stargazer"
   },
   {
    "name": "Explorer",
    "at": 3600,
    "hours": 60,
-   "equiv": "Like an evening amateur astronomy class"
+   "equiv": "Like an evening amateur astronomy class",
+   "icon": "explorer"
   },
   {
    "name": "Scientist",
    "at": 12000,
    "hours": 200,
-   "equiv": "Like high school earth and space science plus a first-year university astronomy course"
+   "equiv": "Like high school earth and space science plus a first-year university astronomy course",
+   "icon": "scientist"
   },
   {
    "name": "Researcher",
    "at": 30000,
    "hours": 500,
-   "equiv": "Like three or four university astronomy courses, with real data and coding"
+   "equiv": "Like three or four university astronomy courses, with real data and coding",
+   "icon": "researcher"
   }
  ],
  "courses": [
@@ -1960,5 +1965,7 @@
    "kind": "agency",
    "licence": "—"
   }
- }
+ },
+ "ladderStyle": "screen",
+ "tileStyle": "screen"
 }
